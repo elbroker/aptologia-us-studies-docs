@@ -1,0 +1,104 @@
+---
+title: "Educational Attainment in ZIP Code 83646 (Meridian, ID)"
+description: "In ZIP Code 83646 (Meridian, ID), 44.3% of adults hold a bachelor's degree or higher. That is 8.6 percentage points above the U.S. share (35.7%). It a"
+---
+
+# Educational Attainment in ZIP Code 83646 (Meridian, ID)
+
+In ZIP Code 83646 (Meridian, ID), 44.3% of adults hold a bachelor's degree or higher. That is 8.6 percentage points above the U.S. share (35.7%). It also…
+
+In ZIP Code 83646 (Meridian, ID), 44.3% of adults hold a bachelor's degree or higher. That is 8.6 percentage points above the U.S. share (35.7%).
+
+It also stands out on “No high school diploma”: 3.7%, against 10.4% nationwide.
+
+ZIP 83646 has the 18th highest share of 175 Idaho ZIP codes.
+
+## How it compares
+
+ZIP 83646 44.3% Ada County 44.6% Idaho 31.8% United States 35.7%
+
+## The full picture in ZIP 83646
+
+The dark line marks the U.S. share.
+
+No high school diploma 3.7% High school or GED 19.5% Some college, no degree 23.2% Associate's 9.4% Bachelor's 29.4% Master's 10.4% Professional or doctorate 4.5% Group Adults Share Idaho U.S.
+
+No high school diploma 1,831 3.7% 8.1% 10.4%
+
+High school or GED 9,693 19.5% 26.1% 26.0%
+
+Some college, no degree 11,528 23.2% 24.2% 19.1%
+
+Associate's 4,660 9.4% 9.7% 8.8%
+
+Bachelor's 14,600 29.4% 21.3% 21.6%
+
+Master's 5,170 10.4% 7.4% 10.1%
+
+Professional or doctorate 2,232 4.5% 3.1% 4.0%
+
+## Where ZIP 83646 falls among Idaho ZIP codes
+
+Each bar counts Idaho ZIP codes. The purple bar is where ZIP 83646 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 157 Idaho ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of adults with a bachelor's degree (correlation 0.73). ZIP 83646's median home value is $542,500. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 35.4%. It is 44.3%.
+
+↑ Share of adults with a bachelor's degree (7.7% to 64.6%) Median home value ($204,700 to $952,100) → Each dot is one of the Idaho ZIP codes. The purple dot is ZIP 83646. Two things moving together does not mean one causes the other.
+
+## ZIP 83646's statistical twins
+
+We compared ZIP 83646 with 158 other Idaho ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 83642.
+
+ZIP code Residents Share of adults with a bachelor's degree
+
+ZIP 83646 76,023 44.3%
+
+ZIP 83642 62,279 44.1%
+
+ZIP 83709 58,928 37.2%
+
+ZIP 83669 16,827 35.0%
+
+ZIP 83716 21,402 59.3%
+
+ZIP 83713 31,549 41.7%
+
+## What else is unusual about ZIP 83646
+
+Measure ZIP 83646 Against U.S. ZIP codes
+
+Share of homes built since 2010 38.3% higher than about 99%
+
+## Highest and lowest in Ada County
+
+ZIP code Share of adults with a bachelor's degree
+
+ZIP 83712 64.6%
+
+ZIP 83702 61.5%
+
+ZIP 83706 57.3%
+
+ZIP 83616 56.4%
+
+ZIP 83703 52.8%
+
+ZIP 83705 39.2%
+
+ZIP 83709 37.2%
+
+ZIP 83669 35.0%
+
+ZIP 83704 34.8%
+
+ZIP 83634 23.0%
+
+14 ZIP codes in Ada County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/83646](https://www.aptologia.com/us/studies/educational-attainment/83646)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
