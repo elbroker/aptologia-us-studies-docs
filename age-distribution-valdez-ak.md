@@ -1,0 +1,92 @@
+---
+title: "Age Distribution in Valdez, AK: 9.9% Are 65 or Older"
+description: "In Valdez, AK, 9.9% of residents are 65 or older. That is 7.3 percentage points below the U.S. share (17.2%). It is lower than in about 91% of U.S. ci"
+---
+
+# Age Distribution in Valdez, AK: 9.9% Are 65 or Older
+
+In Valdez, AK, 9.9% of residents are 65 or older. That is 7.3 percentage points below the U.S. share (17.2%). It is lower than in about 91% of U.S. cities…
+
+# Age Distribution in Valdez, AK
+
+In Valdez, AK, 9.9% of residents are 65 or older. That is 7.3 percentage points below the U.S. share (17.2%).
+
+It is lower than in about 91% of U.S. cities and towns.
+
+It also stands out on “35–44”: 18.7%, against 13.2% nationwide.
+
+Valdez has the 40th lowest share of 128 Alaska cities and towns.
+
+## How it compares
+
+Valdez 9.9% Chugach Census Area 13.9% Alaska 13.8% United States 17.2%
+
+## The full picture in Valdez
+
+The dark line marks the U.S. share.
+
+Under 18 21.8% 18–24 7.6% 25–34 15.9% 35–44 18.7% 45–54 13.4% 55–64 12.7% 65–74 7.2% 75–84 2.0% 85 and older 0.7% Group Residents Share Alaska U.S.
+
+Under 18 839 21.8% 24.1% 22.0%
+
+18–24 292 7.6% 9.2% 9.1%
+
+25–34 610 15.9% 15.4% 13.7%
+
+35–44 718 18.7% 14.2% 13.2%
+
+45–54 517 13.4% 11.3% 12.2%
+
+55–64 489 12.7% 11.9% 12.7%
+
+65–74 278 7.2% 9.2% 10.2%
+
+75–84 77 2.0% 3.7% 5.1%
+
+85 and older 27 0.7% 0.9% 1.9%
+
+## Where Valdez falls among Alaska cities and towns
+
+Each bar counts Alaska cities and towns. The purple bar is where Valdez falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 57 Alaska cities and towns with 1,000 or more residents, those with a higher median rent tend to have a lower share of residents 65 or older (correlation -0.60). Valdez's median rent is $1,481. Going by that alone, you would expect its share of residents 65 or older to be about 13.5%. It is 9.9%.
+
+↑ Share of residents 65 or older (0.0% to 27.7%) Median rent ($775 to $2,710) → Each dot is one of the Alaska cities and towns. The purple dot is Valdez. Two things moving together does not mean one causes the other.
+
+## Valdez's statistical twins
+
+We compared Valdez with 70 other Alaska cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is College.
+
+City or town Residents Share of residents 65 or older
+
+Valdez 3,847 9.9%
+
+College 11,924 17.4%
+
+Badger 18,677 12.1%
+
+Anchorage 288,976 12.9%
+
+Cordova 2,453 20.3%
+
+Kenai 7,641 12.5%
+
+## What else is unusual about Valdez
+
+Measure Valdez Against U.S. cities and towns
+
+Share of residents who came from another state 10.7% higher than about 99%
+
+Share of homes heated with electricity 3.9% lower than about 98%
+
+Share of renters spending 30% or more on rent 32.9% lower than about 95%
+
+Share of commuters traveling an hour or more 1.4% lower than about 94%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/valdez-ak](https://www.aptologia.com/us/studies/age-distribution/valdez-ak)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
