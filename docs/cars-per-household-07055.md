@@ -1,0 +1,114 @@
+---
+title: "Cars per Household in ZIP Code 07055 (Passaic, NJ): 25.7% Have No Car"
+description: "In ZIP Code 07055 (Passaic, NJ), 25.7% of households have no car. That is 3.1 times the U.S. share (8.4%). It is higher than in about 98% of U.S. ZIP "
+---
+
+# Cars per Household in ZIP Code 07055 (Passaic, NJ): 25.7% Have No Car
+
+In ZIP Code 07055 (Passaic, NJ), 25.7% of households have no car. That is 3.1 times the U.S. share (8.4%). It is higher than in about 98% of U.S. ZIP codes.
+
+# Cars per Household in ZIP Code 07055 (Passaic, NJ)
+
+In ZIP Code 07055 (Passaic, NJ), 25.7% of households have no car. That is 3.1 times the U.S. share (8.4%).
+
+It is higher than in about 98% of U.S. ZIP codes.
+
+It also stands out on “2 cars”: 21.6%, against 36.6% nationwide.
+
+ZIP 07055 has the 36th highest share of 525 New Jersey ZIP codes.
+
+## How it compares
+
+ZIP 07055 25.7% Passaic County 13.9% New Jersey 11.1% United States 8.4%
+
+## The full picture in ZIP 07055
+
+The dark line marks the U.S. share.
+
+No car 25.7% 1 car 45.4% 2 cars 21.6% 3 cars 5.7% 4 or more 1.6% Group Households Share New Jersey U.S.
+
+No car 5,431 25.7% 11.1% 8.4%
+
+1 car 9,606 45.4% 35.1% 33.1%
+
+2 cars 4,560 21.6% 35.5% 36.6%
+
+3 cars 1,216 5.7% 12.5% 14.5%
+
+4 or more 338 1.6% 5.8% 7.4%
+
+## Where ZIP 07055 falls among New Jersey ZIP codes
+
+Each bar counts New Jersey ZIP codes. The purple bar is where ZIP 07055 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 526 New Jersey ZIP codes with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households without a car (correlation 0.80). ZIP 07055's share of households that rent is 76.2%. Going by that alone, you would expect its share of households without a car to be about 24.6%. It is 25.7%, close to what you would expect.
+
+↑ Share of households without a car (0.0% to 45.1%) Share of households that rent (1.5% to 90.6%) → Each dot is one of the New Jersey ZIP codes; 176 of 526 are drawn. The purple dot is ZIP 07055. Two things moving together does not mean one causes the other.
+
+## ZIP 07055's statistical twins
+
+We compared ZIP 07055 with 528 other New Jersey ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 07107.
+
+ZIP code Residents Share of households without a car
+
+ZIP 07055 70,002 25.7%
+
+ZIP 07107 43,293 33.0%
+
+ZIP 07522 23,040 23.0%
+
+ZIP 08861 59,351 19.8%
+
+ZIP 07524 13,808 30.4%
+
+ZIP 07504 13,123 15.0%
+
+## What else is unusual about ZIP 07055
+
+Measure ZIP 07055 Against U.S. ZIP codes
+
+Share of homeowners spending 30% or more on housing 45.9% higher than about 99%
+
+Share of households with only a smartphone 30.5% higher than about 99%
+
+Share of households that rent 76.2% higher than about 99%
+
+Share of adults who are veterans 0.9% lower than about 99%
+
+Share of residents without health insurance 22.6% higher than about 97%
+
+Unemployment rate 12.5% higher than about 96%
+
+## Highest and lowest in Passaic County
+
+ZIP code Share of households without a car
+
+ZIP 07505 50.2%
+
+ZIP 07501 38.3%
+
+ZIP 07524 30.4%
+
+ZIP 07055 25.7%
+
+ZIP 07513 24.1%
+
+ZIP 07442 2.5%
+
+ZIP 07465 2.1%
+
+ZIP 07421 1.3%
+
+ZIP 07456 1.1%
+
+ZIP 07014 0.4%
+
+27 ZIP codes in Passaic County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/07055](https://www.aptologia.com/us/studies/cars-per-household/07055)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
