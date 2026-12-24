@@ -1,0 +1,86 @@
+---
+title: "People Without Health Insurance in Murray County, OK: 12.5% Are Uninsured"
+description: "In Murray County, OK, 12.5% of residents have no health insurance. That is 4.1 percentage points above the U.S. share (8.4%). It also stands out on…"
+---
+
+# People Without Health Insurance in Murray County, OK: 12.5% Are Uninsured
+
+In Murray County, OK, 12.5% of residents have no health insurance. That is 4.1 percentage points above the U.S. share (8.4%). It also stands out on…
+
+# People Without Health Insurance in Murray County, OK
+
+In Murray County, OK, 12.5% of residents have no health insurance. That is 4.1 percentage points above the U.S. share (8.4%).
+
+It also stands out on “Insured”: 87.5%, against 91.6% nationwide.
+
+Murray County has the 36th lowest share of 77 Oklahoma counties.
+
+## How it compares
+
+Murray County 12.5% Oklahoma 12.9% United States 8.4%
+
+## The full picture in Murray County
+
+The dark line marks the U.S. share.
+
+Insured 87.5% Uninsured, under 19 1.9% Uninsured, 19–25 2.2% Uninsured, 26–34 2.1% Uninsured, 35–44 2.0% Uninsured, 45–54 1.8% Uninsured, 55–64 2.4% Uninsured, 65 and older 0.1% Group Civilian residents Share Oklahoma U.S.
+
+Insured 11,647 87.5% 87.1% 91.6%
+
+Uninsured, under 19 254 1.9% 2.1% 1.3%
+
+Uninsured, 19–25 298 2.2% 2.1% 1.2%
+
+Uninsured, 26–34 282 2.1% 2.7% 1.8%
+
+Uninsured, 35–44 264 2.0% 2.4% 1.6%
+
+Uninsured, 45–54 242 1.8% 1.9% 1.3%
+
+Uninsured, 55–64 319 2.4% 1.5% 1.0%
+
+Uninsured, 65 and older 8 0.1% 0.1% 0.1%
+
+## Where Murray County falls among Oklahoma counties
+
+Each bar counts Oklahoma counties. The purple bar is where Murray County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 77 Oklahoma counties with 1,000 or more residents, those with a higher share of households with only a smartphone tend to have a higher share of residents without health insurance (correlation 0.61). Murray County's share of households with only a smartphone is 20.6%. Going by that alone, you would expect its share of residents without health insurance to be about 14.5%. It is 12.5%.
+
+↑ Share of residents without health insurance (5.8% to 22.4%) Share of households with only a smartphone (8.3% to 27.6%) → Each dot is one of the Oklahoma counties. The purple dot is Murray County. Two things moving together does not mean one causes the other.
+
+## Murray County's statistical twins
+
+We compared Murray County with 76 other Oklahoma counties across up to 35 measures of housing, income, work and daily life. The closest match is Love County.
+
+County Residents Share of residents without health insurance
+
+Murray County 13,753 12.5%
+
+Love County 10,261 13.2%
+
+Pawnee County 15,795 12.3%
+
+Carter County 48,555 14.3%
+
+Garvin County 25,860 16.1%
+
+Sequoyah County 39,860 15.1%
+
+## Cities and towns in Murray County
+
+City or town Residents Share of residents without health insurance
+
+Sulphur 4,874 12.2%
+
+Davis 2,814 16.8%
+
+Dougherty 249 7.2%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/people-without-health-insurance/murray-county-ok](https://www.aptologia.com/us/studies/people-without-health-insurance/murray-county-ok)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

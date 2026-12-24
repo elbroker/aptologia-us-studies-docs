@@ -7700,3 +7700,295 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [People Without Health Insurance in Evanston, WY: 13.1% Are Uninsured](people-without-health-insurance-evanston-wy.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/evanston-wy>
 - [People Without Health Insurance in Fairmont, WV: 7.9% Are Uninsured](people-without-health-insurance-fairmont-wv.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/fairmont-wv>
 - [People Without Health Insurance in Farr West, UT: 1.6% Are Uninsured](people-without-health-insurance-farr-west-ut.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/farr-west-ut>
+- [People Without Health Insurance in Findlay, OH: 6.2% Are Uninsured](people-without-health-insurance-findlay-oh.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/findlay-oh>
+- [People Without Health Insurance in Foard County, TX: 19.1% Are Uninsured](people-without-health-insurance-foard-county-tx.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/foard-county-tx>
+- [People Without Health Insurance in Fort Knox, KY: 5.4% Are Uninsured](people-without-health-insurance-fort-knox-ky.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/fort-knox-ky>
+- [People Without Health Insurance in Four Square Mile, CO: 10.0% Are Uninsured](people-without-health-insurance-four-square-mile-co.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/four-square-mile-co>
+- [People Without Health Insurance in Franklin, KY: 9.0% Are Uninsured](people-without-health-insurance-franklin-ky.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/franklin-ky>
+- [People Without Health Insurance in Fritz Creek, AK: 14.0% Are Uninsured](people-without-health-insurance-fritz-creek-ak.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/fritz-creek-ak>
+- [People Without Health Insurance in Gallatin, TN: 8.6% Are Uninsured](people-without-health-insurance-gallatin-tn.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/gallatin-tn>
+- [People Without Health Insurance in Gasconade County, MO: 5.8% Are Uninsured](people-without-health-insurance-gasconade-county-mo.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/gasconade-county-mo>
+- [People Without Health Insurance in Gilbert, IA: 0.9% Are Uninsured](people-without-health-insurance-gilbert-ia.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/gilbert-ia>
+- [People Without Health Insurance in Glidden, IA: 1.0% Are Uninsured](people-without-health-insurance-glidden-ia.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/glidden-ia>
+- [People Without Health Insurance in Goshen County, WY: 11.7% Are Uninsured](people-without-health-insurance-goshen-county-wy.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/goshen-county-wy>
+- [People Without Health Insurance in Grant County, IN: 6.8% Are Uninsured](people-without-health-insurance-grant-county-in.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/grant-county-in>
+- [People Without Health Insurance in Greeley, CO: 10.3% Are Uninsured](people-without-health-insurance-greeley-co.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/greeley-co>
+- [People Without Health Insurance in Greensburg, IN: 1.6% Are Uninsured](people-without-health-insurance-greensburg-in.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/greensburg-in>
+- [People Without Health Insurance in Grimsley, TN: 45.3% Are Uninsured](people-without-health-insurance-grimsley-tn.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/grimsley-tn>
+- [People Without Health Insurance in Hale County, AL: 6.2% Are Uninsured](people-without-health-insurance-hale-county-al.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/hale-county-al>
+- [People Without Health Insurance in Hampton, VA: 7.0% Are Uninsured](people-without-health-insurance-hampton-va.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/hampton-va>
+- [People Without Health Insurance in Hardin, MT: 13.1% Are Uninsured](people-without-health-insurance-hardin-mt.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/hardin-mt>
+- [People Without Health Insurance in Harrisonburg, VA: 10.5% Are Uninsured](people-without-health-insurance-harrisonburg-va.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/harrisonburg-va>
+- [People Without Health Insurance in Hayden, ID: 9.0% Are Uninsured](people-without-health-insurance-hayden-id.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/hayden-id>
+- [People Without Health Insurance in Henderson County, IL: 2.6% Are Uninsured](people-without-health-insurance-henderson-county-il.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/henderson-county-il>
+- [People Without Health Insurance in Herndon, VA: 16.9% Are Uninsured](people-without-health-insurance-herndon-va.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/herndon-va>
+- [People Without Health Insurance in Hillsboro, OR: 6.2% Are Uninsured](people-without-health-insurance-hillsboro-or.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/hillsboro-or>
+- [People Without Health Insurance in Hollywood, FL: 15.5% Are Uninsured](people-without-health-insurance-hollywood-fl.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/hollywood-fl>
+- [People Without Health Insurance in Horry County, SC: 11.7% Are Uninsured](people-without-health-insurance-horry-county-sc.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/horry-county-sc>
+- [People Without Health Insurance in Hughes County, SD: 6.7% Are Uninsured](people-without-health-insurance-hughes-county-sd.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/hughes-county-sd>
+- [People Without Health Insurance in Idaho County, ID: 14.2% Are Uninsured](people-without-health-insurance-idaho-county-id.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/idaho-county-id>
+- [People Without Health Insurance in Iowa County, WI: 3.4% Are Uninsured](people-without-health-insurance-iowa-county-wi.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/iowa-county-wi>
+- [People Without Health Insurance in Jackson County, GA: 11.6% Are Uninsured](people-without-health-insurance-jackson-county-ga.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/jackson-county-ga>
+- [People Without Health Insurance in Janesville, WI: 5.6% Are Uninsured](people-without-health-insurance-janesville-wi.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/janesville-wi>
+- [People Without Health Insurance in Jefferson County, TN: 9.0% Are Uninsured](people-without-health-insurance-jefferson-county-tn.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/jefferson-county-tn>
+- [People Without Health Insurance in Johnson County, KS: 4.9% Are Uninsured](people-without-health-insurance-johnson-county-ks.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/johnson-county-ks>
+- [People Without Health Insurance in Kahaluu-Keauhou, HI: 0.9% Are Uninsured](people-without-health-insurance-kahaluu-keauhou-hi.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/kahaluu-keauhou-hi>
+- [People Without Health Insurance in Kearny, NJ: 14.8% Are Uninsured](people-without-health-insurance-kearny-nj.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/kearny-nj>
+- [People Without Health Insurance in Keokuk County, IA: 4.0% Are Uninsured](people-without-health-insurance-keokuk-county-ia.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/keokuk-county-ia>
+- [People Without Health Insurance in Kingman County, KS: 7.2% Are Uninsured](people-without-health-insurance-kingman-county-ks.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/kingman-county-ks>
+- [People Without Health Insurance in Knik-Fairview, AK: 14.8% Are Uninsured](people-without-health-insurance-knik-fairview-ak.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/knik-fairview-ak>
+- [People Without Health Insurance in La Grange, KY: 4.5% Are Uninsured](people-without-health-insurance-la-grange-ky.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/la-grange-ky>
+- [People Without Health Insurance in Lake and Peninsula Borough, AK](people-without-health-insurance-lake-and-peninsula-borough-ak.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/lake-and-peninsula-borough-ak>
+- [People Without Health Insurance in Lakeland, NY: 0.0% Are Uninsured](people-without-health-insurance-lakeland-ny.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/lakeland-ny>
+- [People Without Health Insurance in Lanier County, GA: 17.1% Are Uninsured](people-without-health-insurance-lanier-county-ga.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/lanier-county-ga>
+- [People Without Health Insurance in Laurel, MT: 7.0% Are Uninsured](people-without-health-insurance-laurel-mt.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/laurel-mt>
+- [People Without Health Insurance in Leake County, MS: 15.5% Are Uninsured](people-without-health-insurance-leake-county-ms.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/leake-county-ms>
+- [People Without Health Insurance in Leipsic, OH: 15.9% Are Uninsured](people-without-health-insurance-leipsic-oh.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/leipsic-oh>
+- [People Without Health Insurance in Lewisville, TX: 15.3% Are Uninsured](people-without-health-insurance-lewisville-tx.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/lewisville-tx>
+- [People Without Health Insurance in Lincoln County, KY: 7.8% Are Uninsured](people-without-health-insurance-lincoln-county-ky.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/lincoln-county-ky>
+- [People Without Health Insurance in Linton Hall, VA: 3.2% Are Uninsured](people-without-health-insurance-linton-hall-va.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/linton-hall-va>
+- [People Without Health Insurance in Logan County, OH: 6.0% Are Uninsured](people-without-health-insurance-logan-county-oh.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/logan-county-oh>
+- [People Without Health Insurance in Los Ranchos de Albuquerque, NM](people-without-health-insurance-los-ranchos-de-albuquerque-nm.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/los-ranchos-de-albuquerque-nm>
+- [People Without Health Insurance in Lyman, WY: 5.9% Are Uninsured](people-without-health-insurance-lyman-wy.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/lyman-wy>
+- [People Without Health Insurance in Madison County, FL: 12.3% Are Uninsured](people-without-health-insurance-madison-county-fl.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/madison-county-fl>
+- [People Without Health Insurance in Makaha, HI: 7.2% Are Uninsured](people-without-health-insurance-makaha-hi.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/makaha-hi>
+- [People Without Health Insurance in Maple Valley, WA: 2.0% Are Uninsured](people-without-health-insurance-maple-valley-wa.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/maple-valley-wa>
+- [People Without Health Insurance in Marion, WI: 10.7% Are Uninsured](people-without-health-insurance-marion-wi.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/marion-wi>
+- [People Without Health Insurance in Marysville, WA: 6.4% Are Uninsured](people-without-health-insurance-marysville-wa.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/marysville-wa>
+- [People Without Health Insurance in McComb, MS: 15.0% Are Uninsured](people-without-health-insurance-mccomb-ms.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/mccomb-ms>
+- [People Without Health Insurance in McNair, VA: 10.1% Are Uninsured](people-without-health-insurance-mcnair-va.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/mcnair-va>
+- [People Without Health Insurance in Memphis, TN: 14.7% Are Uninsured](people-without-health-insurance-memphis-tn.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/memphis-tn>
+- [People Without Health Insurance in Mesilla, NM: 0.3% Are Uninsured](people-without-health-insurance-mesilla-nm.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/mesilla-nm>
+- [People Without Health Insurance in Midland, TX: 14.4% Are Uninsured](people-without-health-insurance-midland-tx.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/midland-tx>
+- [People Without Health Insurance in Milton, GA: 2.9% Are Uninsured](people-without-health-insurance-milton-ga.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/milton-ga>
+- [People Without Health Insurance in Missoula, MT: 6.1% Are Uninsured](people-without-health-insurance-missoula-mt.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/missoula-mt>
+- [People Without Health Insurance in Monroe County, NY: 3.1% Are Uninsured](people-without-health-insurance-monroe-county-ny.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/monroe-county-ny>
+- [People Without Health Insurance in Montgomery County, TN: 9.1% Are Uninsured](people-without-health-insurance-montgomery-county-tn.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/montgomery-county-tn>
+- [People Without Health Insurance in Morgan County, GA: 11.1% Are Uninsured](people-without-health-insurance-morgan-county-ga.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/morgan-county-ga>
+- [People Without Health Insurance in Mount Juliet, TN: 4.6% Are Uninsured](people-without-health-insurance-mount-juliet-tn.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/mount-juliet-tn>
+- [People Without Health Insurance in Murray County, OK: 12.5% Are Uninsured](people-without-health-insurance-murray-county-ok.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/murray-county-ok>
+- [People Without Health Insurance in Nassau County, FL: 7.2% Are Uninsured](people-without-health-insurance-nassau-county-fl.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/nassau-county-fl>
+- [People Without Health Insurance in New Braunfels, TX: 10.6% Are Uninsured](people-without-health-insurance-new-braunfels-tx.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/new-braunfels-tx>
+- [People Without Health Insurance in Newark, DE: 3.5% Are Uninsured](people-without-health-insurance-newark-de.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/newark-de>
+- [People Without Health Insurance in Niagara Falls, NY: 4.1% Are Uninsured](people-without-health-insurance-niagara-falls-ny.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/niagara-falls-ny>
+- [People Without Health Insurance in North Bend, NE: 12.9% Are Uninsured](people-without-health-insurance-north-bend-ne.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/north-bend-ne>
+- [People Without Health Insurance in North Valley, NM: 10.0% Are Uninsured](people-without-health-insurance-north-valley-nm.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/north-valley-nm>
+- [People Without Health Insurance in Nutter Fort, WV: 10.8% Are Uninsured](people-without-health-insurance-nutter-fort-wv.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/nutter-fort-wv>
+- [People Without Health Insurance in Ocala, FL: 12.3% Are Uninsured](people-without-health-insurance-ocala-fl.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/ocala-fl>
+- [People Without Health Insurance in Oklahoma County, OK: 13.7% Are Uninsured](people-without-health-insurance-oklahoma-county-ok.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/oklahoma-county-ok>
+- [People Without Health Insurance in Opelika, AL: 8.8% Are Uninsured](people-without-health-insurance-opelika-al.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/opelika-al>
+- [People Without Health Insurance in Osceola, AR: 12.2% Are Uninsured](people-without-health-insurance-osceola-ar.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/osceola-ar>
+- [People Without Health Insurance in Owings Mills, MD: 9.8% Are Uninsured](people-without-health-insurance-owings-mills-md.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/owings-mills-md>
+- [People Without Health Insurance in Panaca, NV: 2.5% Are Uninsured](people-without-health-insurance-panaca-nv.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/panaca-nv>
+- [People Without Health Insurance in Pasadena, TX: 28.5% Are Uninsured](people-without-health-insurance-pasadena-tx.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/pasadena-tx>
+- [People Without Health Insurance in Pelham, AL: 7.4% Are Uninsured](people-without-health-insurance-pelham-al.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/pelham-al>
+- [People Without Health Insurance in Perry County, TN: 13.4% Are Uninsured](people-without-health-insurance-perry-county-tn.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/perry-county-tn>
+- [People Without Health Insurance in Picacho Hills, NM: 1.6% Are Uninsured](people-without-health-insurance-picacho-hills-nm.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/picacho-hills-nm>
+- [People Without Health Insurance in Pinch, WV: 7.4% Are Uninsured](people-without-health-insurance-pinch-wv.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/pinch-wv>
+- [People Without Health Insurance in Plano, TX: 10.7% Are Uninsured](people-without-health-insurance-plano-tx.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/plano-tx>
+- [People Without Health Insurance in Polk County, IA: 5.3% Are Uninsured](people-without-health-insurance-polk-county-ia.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/polk-county-ia>
+- [People Without Health Insurance in Portage, IN: 5.8% Are Uninsured](people-without-health-insurance-portage-in.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/portage-in>
+- [People Without Health Insurance in Prairie Grove, AR: 12.1% Are Uninsured](people-without-health-insurance-prairie-grove-ar.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/prairie-grove-ar>
+- [People Without Health Insurance in Providence County, RI: 5.4% Are Uninsured](people-without-health-insurance-providence-county-ri.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/providence-county-ri>
+- [People Without Health Insurance in Queen Anne's County, MD: 5.7% Are Uninsured](people-without-health-insurance-queen-annes-county-md.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/queen-annes-county-md>
+- [People Without Health Insurance in Randolph County, GA: 8.0% Are Uninsured](people-without-health-insurance-randolph-county-ga.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/randolph-county-ga>
+- [People Without Health Insurance in Red Lodge, MT: 10.1% Are Uninsured](people-without-health-insurance-red-lodge-mt.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/red-lodge-mt>
+- [People Without Health Insurance in Ricardo, TX: 0.0% Are Uninsured](people-without-health-insurance-ricardo-tx.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/ricardo-tx>
+- [People Without Health Insurance in Ringgold County, IA: 6.6% Are Uninsured](people-without-health-insurance-ringgold-county-ia.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/ringgold-county-ia>
+- [People Without Health Insurance in Robertson County, TN: 10.2% Are Uninsured](people-without-health-insurance-robertson-county-tn.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/robertson-county-tn>
+- [People Without Health Insurance in Roger Mills County, OK: 10.5% Are Uninsured](people-without-health-insurance-roger-mills-county-ok.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/roger-mills-county-ok>
+- [People Without Health Insurance in Rouse, CA: 19.6% Are Uninsured](people-without-health-insurance-rouse-ca.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/rouse-ca>
+- [People Without Health Insurance in Sacaton, AZ: 34.8% Are Uninsured](people-without-health-insurance-sacaton-az.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/sacaton-az>
+- [People Without Health Insurance in Salyersville, KY: 1.2% Are Uninsured](people-without-health-insurance-salyersville-ky.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/salyersville-ky>
+- [People Without Health Insurance in Sandia Heights, NM: 2.9% Are Uninsured](people-without-health-insurance-sandia-heights-nm.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/sandia-heights-nm>
+- [People Without Health Insurance in Saratoga Springs, NY: 2.4% Are Uninsured](people-without-health-insurance-saratoga-springs-ny.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/saratoga-springs-ny>
+- [People Without Health Insurance in Scott County, AR: 11.3% Are Uninsured](people-without-health-insurance-scott-county-ar.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/scott-county-ar>
+- [People Without Health Insurance in Seminole County, FL: 9.5% Are Uninsured](people-without-health-insurance-seminole-county-fl.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/seminole-county-fl>
+- [People Without Health Insurance in Sharp County, AR: 8.2% Are Uninsured](people-without-health-insurance-sharp-county-ar.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/sharp-county-ar>
+- [People Without Health Insurance in Sheridan, CA: 21.5% Are Uninsured](people-without-health-insurance-sheridan-ca.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/sheridan-ca>
+- [People Without Health Insurance in Sierra Vista Southeast, AZ](people-without-health-insurance-sierra-vista-southeast-az.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/sierra-vista-southeast-az>
+- [People Without Health Insurance in Smith County, KS: 6.6% Are Uninsured](people-without-health-insurance-smith-county-ks.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/smith-county-ks>
+- [People Without Health Insurance in Sorgho, KY: 0.6% Are Uninsured](people-without-health-insurance-sorgho-ky.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/sorgho-ky>
+- [People Without Health Insurance in South St. Paul, MN: 6.8% Are Uninsured](people-without-health-insurance-south-st-paul-mn.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/south-st-paul-mn>
+- [People Without Health Insurance in Spring Hill, KS: 3.7% Are Uninsured](people-without-health-insurance-spring-hill-ks.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/spring-hill-ks>
+- [People Without Health Insurance in St. Gabriel, LA: 22.0% Are Uninsured](people-without-health-insurance-st-gabriel-la.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/st-gabriel-la>
+- [People Without Health Insurance in St. Peters, MO: 3.8% Are Uninsured](people-without-health-insurance-st-peters-mo.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/st-peters-mo>
+- [People Without Health Insurance in Steele County, MN: 3.5% Are Uninsured](people-without-health-insurance-steele-county-mn.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/steele-county-mn>
+- [People Without Health Insurance in Stonegate, CO: 1.2% Are Uninsured](people-without-health-insurance-stonegate-co.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/stonegate-co>
+- [People Without Health Insurance in Sullivan County, NY: 5.5% Are Uninsured](people-without-health-insurance-sullivan-county-ny.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/sullivan-county-ny>
+- [People Without Health Insurance in Sunrise Manor, NV: 17.6% Are Uninsured](people-without-health-insurance-sunrise-manor-nv.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/sunrise-manor-nv>
+- [People Without Health Insurance in Talbot County, GA: 11.8% Are Uninsured](people-without-health-insurance-talbot-county-ga.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/talbot-county-ga>
+- [People Without Health Insurance in Tea, SD: 3.0% Are Uninsured](people-without-health-insurance-tea-sd.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/tea-sd>
+- [People Without Health Insurance in The Woodlands, TX: 6.9% Are Uninsured](people-without-health-insurance-the-woodlands-tx.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/the-woodlands-tx>
+- [People Without Health Insurance in Tipton County, TN: 8.2% Are Uninsured](people-without-health-insurance-tipton-county-tn.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/tipton-county-tn>
+- [People Without Health Insurance in Towns County, GA: 11.5% Are Uninsured](people-without-health-insurance-towns-county-ga.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/towns-county-ga>
+- [People Without Health Insurance in Truth or Consequences, NM](people-without-health-insurance-truth-or-consequences-nm.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/truth-or-consequences-nm>
+- [People Without Health Insurance in Uinta County, WY: 10.7% Are Uninsured](people-without-health-insurance-uinta-county-wy.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/uinta-county-wy>
+- [People Without Health Insurance in Upper Arlington, OH: 1.8% Are Uninsured](people-without-health-insurance-upper-arlington-oh.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/upper-arlington-oh>
+- [People Without Health Insurance in Van Buren County, IA: 17.4% Are Uninsured](people-without-health-insurance-van-buren-county-ia.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/van-buren-county-ia>
+- [People Without Health Insurance in Vilas County, WI: 5.6% Are Uninsured](people-without-health-insurance-vilas-county-wi.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/vilas-county-wi>
+- [People Without Health Insurance in Wailua, HI: 14.3% Are Uninsured](people-without-health-insurance-wailua-hi.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/wailua-hi>
+- [People Without Health Insurance in Walworth County, SD: 10.6% Are Uninsured](people-without-health-insurance-walworth-county-sd.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/walworth-county-sd>
+- [People Without Health Insurance in Warwick, RI: 3.3% Are Uninsured](people-without-health-insurance-warwick-ri.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/warwick-ri>
+- [People Without Health Insurance in Washington County, WI: 2.8% Are Uninsured](people-without-health-insurance-washington-county-wi.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/washington-county-wi>
+- [People Without Health Insurance in Waverly, NE: 0.8% Are Uninsured](people-without-health-insurance-waverly-ne.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/waverly-ne>
+- [People Without Health Insurance in Webster County, MS: 10.8% Are Uninsured](people-without-health-insurance-webster-county-ms.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/webster-county-ms>
+- [People Without Health Insurance in West Chester, PA: 6.0% Are Uninsured](people-without-health-insurance-west-chester-pa.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/west-chester-pa>
+- [People Without Health Insurance in West Simsbury, CT: 0.0% Are Uninsured](people-without-health-insurance-west-simsbury-ct.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/west-simsbury-ct>
+- [People Without Health Insurance in Wetumka, OK: 25.8% Are Uninsured](people-without-health-insurance-wetumka-ok.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/wetumka-ok>
+- [People Without Health Insurance in Whitehorn Cove, OK: 6.0% Are Uninsured](people-without-health-insurance-whitehorn-cove-ok.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/whitehorn-cove-ok>
+- [People Without Health Insurance in Williamson County, IL: 4.6% Are Uninsured](people-without-health-insurance-williamson-county-il.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/williamson-county-il>
+- [People Without Health Insurance in Windsor, CO: 6.0% Are Uninsured](people-without-health-insurance-windsor-co.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/windsor-co>
+- [People Without Health Insurance in Wood County, OH: 4.2% Are Uninsured](people-without-health-insurance-wood-county-oh.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/wood-county-oh>
+- [People Without Health Insurance in Worth County, IA: 7.0% Are Uninsured](people-without-health-insurance-worth-county-ia.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/worth-county-ia>
+- [People Without Health Insurance in Yazoo City, MS: 13.6% Are Uninsured](people-without-health-insurance-yazoo-city-ms.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/yazoo-city-ms>
+- [Rent Burden in ZIP Code 01020 (Chicopee, MA): 56.7% Spend 30% or More](rent-burden-01020.md) — source: <https://www.aptologia.com/us/studies/rent-burden/01020>
+- [Rent Burden in ZIP Code 01930 (Gloucester, MA): 55.1% Spend 30% or More](rent-burden-01930.md) — source: <https://www.aptologia.com/us/studies/rent-burden/01930>
+- [Rent Burden in ZIP Code 02472 (Watertown, MA): 42.6% Spend 30% or More](rent-burden-02472.md) — source: <https://www.aptologia.com/us/studies/rent-burden/02472>
+- [Rent Burden in ZIP Code 02905 (Providence, RI): 52.1% Spend 30% or More](rent-burden-02905.md) — source: <https://www.aptologia.com/us/studies/rent-burden/02905>
+- [Rent Burden in ZIP Code 03242 (Henniker, NH): 43.5% Spend 30% or More](rent-burden-03242.md) — source: <https://www.aptologia.com/us/studies/rent-burden/03242>
+- [Rent Burden in ZIP Code 03904 (Kittery, ME): 37.8% Spend 30% or More](rent-burden-03904.md) — source: <https://www.aptologia.com/us/studies/rent-burden/03904>
+- [Rent Burden in ZIP Code 04444 (Hampden, ME): 26.3% Spend 30% or More](rent-burden-04444.md) — source: <https://www.aptologia.com/us/studies/rent-burden/04444>
+- [Rent Burden in ZIP Code 05478 (Saint Albans, VT): 56.4% Spend 30% or More](rent-burden-05478.md) — source: <https://www.aptologia.com/us/studies/rent-burden/05478>
+- [Rent Burden in ZIP Code 06112 (Hartford, CT): 65.5% Spend 30% or More](rent-burden-06112.md) — source: <https://www.aptologia.com/us/studies/rent-burden/06112>
+- [Rent Burden in ZIP Code 06705 (Waterbury, CT): 60.4% Spend 30% or More](rent-burden-06705.md) — source: <https://www.aptologia.com/us/studies/rent-burden/06705>
+- [Rent Burden in ZIP Code 07083 (Union, NJ): 52.7% Spend 30% or More](rent-burden-07083.md) — source: <https://www.aptologia.com/us/studies/rent-burden/07083>
+- [Rent Burden in ZIP Code 08094 (Williamstown, NJ): 42.6% Spend 30% or More](rent-burden-08094.md) — source: <https://www.aptologia.com/us/studies/rent-burden/08094>
+- [Rent Burden in ZIP Code 10027 (New York, NY): 50.5% Spend 30% or More](rent-burden-10027.md) — source: <https://www.aptologia.com/us/studies/rent-burden/10027>
+- [Rent Burden in ZIP Code 11212 (Brooklyn, NY): 57.1% Spend 30% or More](rent-burden-11212.md) — source: <https://www.aptologia.com/us/studies/rent-burden/11212>
+- [Rent Burden in ZIP Code 14580 (Webster, NY): 54.5% Spend 30% or More](rent-burden-14580.md) — source: <https://www.aptologia.com/us/studies/rent-burden/14580>
+- [Rent Burden in ZIP Code 18702 (Wilkes Barre, PA): 50.4% Spend 30% or More](rent-burden-18702.md) — source: <https://www.aptologia.com/us/studies/rent-burden/18702>
+- [Rent Burden in ZIP Code 19380 (West Chester, PA): 50.6% Spend 30% or More](rent-burden-19380.md) — source: <https://www.aptologia.com/us/studies/rent-burden/19380>
+- [Rent Burden in ZIP Code 19958 (Lewes, DE): 51.7% Spend 30% or More](rent-burden-19958.md) — source: <https://www.aptologia.com/us/studies/rent-burden/19958>
+- [Rent Burden in ZIP Code 20148 (Ashburn, VA): 40.7% Spend 30% or More](rent-burden-20148.md) — source: <https://www.aptologia.com/us/studies/rent-burden/20148>
+- [Rent Burden in ZIP Code 20901 (Silver Spring, MD): 50.6% Spend 30% or More](rent-burden-20901.md) — source: <https://www.aptologia.com/us/studies/rent-burden/20901>
+- [Rent Burden in ZIP Code 21230 (Baltimore, MD): 51.1% Spend 30% or More](rent-burden-21230.md) — source: <https://www.aptologia.com/us/studies/rent-burden/21230>
+- [Rent Burden in ZIP Code 22630 (Front Royal, VA): 44.5% Spend 30% or More](rent-burden-22630.md) — source: <https://www.aptologia.com/us/studies/rent-burden/22630>
+- [Rent Burden in ZIP Code 23666 (Hampton, VA): 52.4% Spend 30% or More](rent-burden-23666.md) — source: <https://www.aptologia.com/us/studies/rent-burden/23666>
+- [Rent Burden in ZIP Code 25414 (Charles Town, WV): 29.4% Spend 30% or More](rent-burden-25414.md) — source: <https://www.aptologia.com/us/studies/rent-burden/25414>
+- [Rent Burden in ZIP Code 26330 (Bridgeport, WV): 39.9% Spend 30% or More](rent-burden-26330.md) — source: <https://www.aptologia.com/us/studies/rent-burden/26330>
+- [Rent Burden in ZIP Code 27560 (Morrisville, NC): 29.0% Spend 30% or More](rent-burden-27560.md) — source: <https://www.aptologia.com/us/studies/rent-burden/27560>
+- [Rent Burden in ZIP Code 28216 (Charlotte, NC): 54.6% Spend 30% or More](rent-burden-28216.md) — source: <https://www.aptologia.com/us/studies/rent-burden/28216>
+- [Rent Burden in ZIP Code 29301 (Spartanburg, SC): 54.6% Spend 30% or More](rent-burden-29301.md) — source: <https://www.aptologia.com/us/studies/rent-burden/29301>
+- [Rent Burden in ZIP Code 29621 (Anderson, SC): 42.0% Spend 30% or More](rent-burden-29621.md) — source: <https://www.aptologia.com/us/studies/rent-burden/29621>
+- [Rent Burden in ZIP Code 30038 (Lithonia, GA): 53.0% Spend 30% or More](rent-burden-30038.md) — source: <https://www.aptologia.com/us/studies/rent-burden/30038>
+- [Rent Burden in ZIP Code 30165 (Rome, GA): 46.4% Spend 30% or More](rent-burden-30165.md) — source: <https://www.aptologia.com/us/studies/rent-burden/30165>
+- [Rent Burden in ZIP Code 32068 (Middleburg, FL): 43.1% Spend 30% or More](rent-burden-32068.md) — source: <https://www.aptologia.com/us/studies/rent-burden/32068>
+- [Rent Burden in ZIP Code 33027 (Hollywood, FL): 72.7% Spend 30% or More](rent-burden-33027.md) — source: <https://www.aptologia.com/us/studies/rent-burden/33027>
+- [Rent Burden in ZIP Code 34293 (Venice, FL): 55.6% Spend 30% or More](rent-burden-34293.md) — source: <https://www.aptologia.com/us/studies/rent-burden/34293>
+- [Rent Burden in ZIP Code 35611 (Athens, AL): 42.2% Spend 30% or More](rent-burden-35611.md) — source: <https://www.aptologia.com/us/studies/rent-burden/35611>
+- [Rent Burden in ZIP Code 36535 (Foley, AL): 61.1% Spend 30% or More](rent-burden-36535.md) — source: <https://www.aptologia.com/us/studies/rent-burden/36535>
+- [Rent Burden in ZIP Code 37160 (Shelbyville, TN): 46.9% Spend 30% or More](rent-burden-37160.md) — source: <https://www.aptologia.com/us/studies/rent-burden/37160>
+- [Rent Burden in ZIP Code 37921 (Knoxville, TN): 53.2% Spend 30% or More](rent-burden-37921.md) — source: <https://www.aptologia.com/us/studies/rent-burden/37921>
+- [Rent Burden in ZIP Code 38701 (Greenville, MS): 57.4% Spend 30% or More](rent-burden-38701.md) — source: <https://www.aptologia.com/us/studies/rent-burden/38701>
+- [Rent Burden in ZIP Code 39367 (Waynesboro, MS): 75.5% Spend 30% or More](rent-burden-39367.md) — source: <https://www.aptologia.com/us/studies/rent-burden/39367>
+- [Rent Burden in ZIP Code 40059 (Prospect, KY): 52.7% Spend 30% or More](rent-burden-40059.md) — source: <https://www.aptologia.com/us/studies/rent-burden/40059>
+- [Rent Burden in ZIP Code 40504 (Lexington, KY): 45.5% Spend 30% or More](rent-burden-40504.md) — source: <https://www.aptologia.com/us/studies/rent-burden/40504>
+- [Rent Burden in ZIP Code 42431 (Madisonville, KY): 47.5% Spend 30% or More](rent-burden-42431.md) — source: <https://www.aptologia.com/us/studies/rent-burden/42431>
+- [Rent Burden in ZIP Code 44039 (North Ridgeville, OH): 40.8% Spend 30% or More](rent-burden-44039.md) — source: <https://www.aptologia.com/us/studies/rent-burden/44039>
+- [Rent Burden in ZIP Code 45211 (Cincinnati, OH): 50.8% Spend 30% or More](rent-burden-45211.md) — source: <https://www.aptologia.com/us/studies/rent-burden/45211>
+- [Rent Burden in ZIP Code 46222 (Indianapolis, IN): 54.1% Spend 30% or More](rent-burden-46222.md) — source: <https://www.aptologia.com/us/studies/rent-burden/46222>
+- [Rent Burden in ZIP Code 46947 (Logansport, IN): 43.5% Spend 30% or More](rent-burden-46947.md) — source: <https://www.aptologia.com/us/studies/rent-burden/46947>
+- [Rent Burden in ZIP Code 48146 (Lincoln Park, MI): 46.8% Spend 30% or More](rent-burden-48146.md) — source: <https://www.aptologia.com/us/studies/rent-burden/48146>
+- [Rent Burden in ZIP Code 48823 (East Lansing, MI): 66.8% Spend 30% or More](rent-burden-48823.md) — source: <https://www.aptologia.com/us/studies/rent-burden/48823>
+- [Rent Burden in ZIP Code 50112 (Grinnell, IA): 42.1% Spend 30% or More](rent-burden-50112.md) — source: <https://www.aptologia.com/us/studies/rent-burden/50112>
+- [Rent Burden in ZIP Code 51105 (Sioux City, IA): 39.4% Spend 30% or More](rent-burden-51105.md) — source: <https://www.aptologia.com/us/studies/rent-burden/51105>
+- [Rent Burden in ZIP Code 53051 (Menomonee Falls, WI): 46.6% Spend 30% or More](rent-burden-53051.md) — source: <https://www.aptologia.com/us/studies/rent-burden/53051>
+- [Rent Burden in ZIP Code 53403 (Racine, WI): 53.8% Spend 30% or More](rent-burden-53403.md) — source: <https://www.aptologia.com/us/studies/rent-burden/53403>
+- [Rent Burden in ZIP Code 54901 (Oshkosh, WI): 42.0% Spend 30% or More](rent-burden-54901.md) — source: <https://www.aptologia.com/us/studies/rent-burden/54901>
+- [Rent Burden in ZIP Code 55128 (Saint Paul, MN): 55.1% Spend 30% or More](rent-burden-55128.md) — source: <https://www.aptologia.com/us/studies/rent-burden/55128>
+- [Rent Burden in ZIP Code 55448 (Minneapolis, MN): 51.5% Spend 30% or More](rent-burden-55448.md) — source: <https://www.aptologia.com/us/studies/rent-burden/55448>
+- [Rent Burden in ZIP Code 57701 (Rapid City, SD): 53.8% Spend 30% or More](rent-burden-57701.md) — source: <https://www.aptologia.com/us/studies/rent-burden/57701>
+- [Rent Burden in ZIP Code 59101 (Billings, MT): 48.1% Spend 30% or More](rent-burden-59101.md) — source: <https://www.aptologia.com/us/studies/rent-burden/59101>
+- [Rent Burden in ZIP Code 59937 (Whitefish, MT): 62.5% Spend 30% or More](rent-burden-59937.md) — source: <https://www.aptologia.com/us/studies/rent-burden/59937>
+- [Rent Burden in ZIP Code 60565 (Naperville, IL): 40.6% Spend 30% or More](rent-burden-60565.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60565>
+- [Rent Burden in ZIP Code 60660 (Chicago, IL): 49.7% Spend 30% or More](rent-burden-60660.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60660>
+- [Rent Burden in ZIP Code 63366 (O Fallon, MO): 46.8% Spend 30% or More](rent-burden-63366.md) — source: <https://www.aptologia.com/us/studies/rent-burden/63366>
+- [Rent Burden in ZIP Code 65109 (Jefferson City, MO): 34.2% Spend 30% or More](rent-burden-65109.md) — source: <https://www.aptologia.com/us/studies/rent-burden/65109>
+- [Rent Burden in ZIP Code 66202 (Mission, KS): 46.9% Spend 30% or More](rent-burden-66202.md) — source: <https://www.aptologia.com/us/studies/rent-burden/66202>
+- [Rent Burden in ZIP Code 67205 (Wichita, KS): 53.2% Spend 30% or More](rent-burden-67205.md) — source: <https://www.aptologia.com/us/studies/rent-burden/67205>
+- [Rent Burden in ZIP Code 68106 (Omaha, NE): 49.3% Spend 30% or More](rent-burden-68106.md) — source: <https://www.aptologia.com/us/studies/rent-burden/68106>
+- [Rent Burden in ZIP Code 68504 (Lincoln, NE): 39.6% Spend 30% or More](rent-burden-68504.md) — source: <https://www.aptologia.com/us/studies/rent-burden/68504>
+- [Rent Burden in ZIP Code 70043 (Chalmette, LA): 56.9% Spend 30% or More](rent-burden-70043.md) — source: <https://www.aptologia.com/us/studies/rent-burden/70043>
+- [Rent Burden in ZIP Code 70510 (Abbeville, LA): 55.8% Spend 30% or More](rent-burden-70510.md) — source: <https://www.aptologia.com/us/studies/rent-burden/70510>
+- [Rent Burden in ZIP Code 71292 (West Monroe, LA): 53.0% Spend 30% or More](rent-burden-71292.md) — source: <https://www.aptologia.com/us/studies/rent-burden/71292>
+- [Rent Burden in ZIP Code 72120 (Sherwood, AR): 42.7% Spend 30% or More](rent-burden-72120.md) — source: <https://www.aptologia.com/us/studies/rent-burden/72120>
+- [Rent Burden in ZIP Code 72761 (Siloam Springs, AR): 40.4% Spend 30% or More](rent-burden-72761.md) — source: <https://www.aptologia.com/us/studies/rent-burden/72761>
+- [Rent Burden in ZIP Code 73127 (Oklahoma City, OK): 47.6% Spend 30% or More](rent-burden-73127.md) — source: <https://www.aptologia.com/us/studies/rent-burden/73127>
+- [Rent Burden in ZIP Code 74115 (Tulsa, OK): 49.6% Spend 30% or More](rent-burden-74115.md) — source: <https://www.aptologia.com/us/studies/rent-burden/74115>
+- [Rent Burden in ZIP Code 75228 (Dallas, TX): 56.1% Spend 30% or More](rent-burden-75228.md) — source: <https://www.aptologia.com/us/studies/rent-burden/75228>
+- [Rent Burden in ZIP Code 78046 (Laredo, TX): 58.4% Spend 30% or More](rent-burden-78046.md) — source: <https://www.aptologia.com/us/studies/rent-burden/78046>
+- [Rent Burden in ZIP Code 80015 (Aurora, CO): 60.4% Spend 30% or More](rent-burden-80015.md) — source: <https://www.aptologia.com/us/studies/rent-burden/80015>
+- [Rent Burden in ZIP Code 80239 (Denver, CO): 46.7% Spend 30% or More](rent-burden-80239.md) — source: <https://www.aptologia.com/us/studies/rent-burden/80239>
+- [Rent Burden in ZIP Code 81504 (Grand Junction, CO): 50.3% Spend 30% or More](rent-burden-81504.md) — source: <https://www.aptologia.com/us/studies/rent-burden/81504>
+- [Rent Burden in ZIP Code 83330 (Gooding, ID): 60.3% Spend 30% or More](rent-burden-83330.md) — source: <https://www.aptologia.com/us/studies/rent-burden/83330>
+- [Rent Burden in ZIP Code 83704 (Boise, ID): 50.6% Spend 30% or More](rent-burden-83704.md) — source: <https://www.aptologia.com/us/studies/rent-burden/83704>
+- [Rent Burden in ZIP Code 84058 (Orem, UT): 45.5% Spend 30% or More](rent-burden-84058.md) — source: <https://www.aptologia.com/us/studies/rent-burden/84058>
+- [Rent Burden in ZIP Code 84123 (Salt Lake City, UT): 51.9% Spend 30% or More](rent-burden-84123.md) — source: <https://www.aptologia.com/us/studies/rent-burden/84123>
+- [Rent Burden in ZIP Code 85035 (Phoenix, AZ): 59.1% Spend 30% or More](rent-burden-85035.md) — source: <https://www.aptologia.com/us/studies/rent-burden/85035>
+- [Rent Burden in ZIP Code 85286 (Chandler, AZ): 43.0% Spend 30% or More](rent-burden-85286.md) — source: <https://www.aptologia.com/us/studies/rent-burden/85286>
+- [Rent Burden in ZIP Code 87020 (Grants, NM): 58.0% Spend 30% or More](rent-burden-87020.md) — source: <https://www.aptologia.com/us/studies/rent-burden/87020>
+- [Rent Burden in ZIP Code 87901 (Truth Or Consequences, NM)](rent-burden-87901.md) — source: <https://www.aptologia.com/us/studies/rent-burden/87901>
+- [Rent Burden in ZIP Code 89052 (Henderson, NV): 60.3% Spend 30% or More](rent-burden-89052.md) — source: <https://www.aptologia.com/us/studies/rent-burden/89052>
+- [Rent Burden in ZIP Code 89147 (Las Vegas, NV): 55.8% Spend 30% or More](rent-burden-89147.md) — source: <https://www.aptologia.com/us/studies/rent-burden/89147>
+- [Rent Burden in ZIP Code 90250 (Hawthorne, CA): 58.2% Spend 30% or More](rent-burden-90250.md) — source: <https://www.aptologia.com/us/studies/rent-burden/90250>
+- [Rent Burden in ZIP Code 92683 (Westminster, CA): 64.2% Spend 30% or More](rent-burden-92683.md) — source: <https://www.aptologia.com/us/studies/rent-burden/92683>
+- [Rent Burden in ZIP Code 95630 (Folsom, CA): 47.0% Spend 30% or More](rent-burden-95630.md) — source: <https://www.aptologia.com/us/studies/rent-burden/95630>
+- [Rent Burden in ZIP Code 96813 (Honolulu, HI): 53.8% Spend 30% or More](rent-burden-96813.md) — source: <https://www.aptologia.com/us/studies/rent-burden/96813>
+- [Rent Burden in ZIP Code 97203 (Portland, OR): 53.4% Spend 30% or More](rent-burden-97203.md) — source: <https://www.aptologia.com/us/studies/rent-burden/97203>
+- [Rent Burden in ZIP Code 97405 (Eugene, OR): 57.9% Spend 30% or More](rent-burden-97405.md) — source: <https://www.aptologia.com/us/studies/rent-burden/97405>
+- [Rent Burden in ZIP Code 98052 (Redmond, WA): 35.5% Spend 30% or More](rent-burden-98052.md) — source: <https://www.aptologia.com/us/studies/rent-burden/98052>
+- [Rent Burden in ZIP Code 98445 (Tacoma, WA): 54.2% Spend 30% or More](rent-burden-98445.md) — source: <https://www.aptologia.com/us/studies/rent-burden/98445>
+- [Rent Burden in ZIP Code 99516 (Anchorage, AK): 46.1% Spend 30% or More](rent-burden-99516.md) — source: <https://www.aptologia.com/us/studies/rent-burden/99516>
+- [Rent Burden in Adair County, IA: 33.2% Spend 30% or More](rent-burden-adair-county-ia.md) — source: <https://www.aptologia.com/us/studies/rent-burden/adair-county-ia>
+- [Rent Burden in Albany County, WY: 51.1% Spend 30% or More](rent-burden-albany-county-wy.md) — source: <https://www.aptologia.com/us/studies/rent-burden/albany-county-wy>
+- [Rent Burden in Allendale, MI: 64.0% Spend 30% or More](rent-burden-allendale-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/allendale-mi>
+- [Rent Burden in Androscoggin County, ME: 51.4% Spend 30% or More](rent-burden-androscoggin-county-me.md) — source: <https://www.aptologia.com/us/studies/rent-burden/androscoggin-county-me>
+- [Rent Burden in Arlington Heights, IL: 40.1% Spend 30% or More](rent-burden-arlington-heights-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/arlington-heights-il>
+- [Rent Burden in Athens, TN: 48.0% Spend 30% or More](rent-burden-athens-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/athens-tn>
+- [Rent Burden in Avoyelles Parish, LA: 55.9% Spend 30% or More](rent-burden-avoyelles-parish-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/avoyelles-parish-la>
+- [Rent Burden in Bardstown, KY: 52.7% Spend 30% or More](rent-burden-bardstown-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/bardstown-ky>
+- [Rent Burden in Bay Shore, NY: 60.1% Spend 30% or More](rent-burden-bay-shore-ny.md) — source: <https://www.aptologia.com/us/studies/rent-burden/bay-shore-ny>
+- [Rent Burden in Bell County, KY: 54.9% Spend 30% or More](rent-burden-bell-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/bell-county-ky>
+- [Rent Burden in Benton County, TN: 39.1% Spend 30% or More](rent-burden-benton-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/benton-county-tn>
+- [Rent Burden in Biddeford, ME: 37.2% Spend 30% or More](rent-burden-biddeford-me.md) — source: <https://www.aptologia.com/us/studies/rent-burden/biddeford-me>
+- [Rent Burden in Blue Earth County, MN: 48.1% Spend 30% or More](rent-burden-blue-earth-county-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/blue-earth-county-mn>
+- [Rent Burden in Braxton County, WV: 36.1% Spend 30% or More](rent-burden-braxton-county-wv.md) — source: <https://www.aptologia.com/us/studies/rent-burden/braxton-county-wv>
+- [Rent Burden in Brooklyn Center, MN: 50.2% Spend 30% or More](rent-burden-brooklyn-center-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/brooklyn-center-mn>
+- [Rent Burden in Buckeye, AZ: 45.7% Spend 30% or More](rent-burden-buckeye-az.md) — source: <https://www.aptologia.com/us/studies/rent-burden/buckeye-az>
+- [Rent Burden in Burton, MI: 50.6% Spend 30% or More](rent-burden-burton-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/burton-mi>
+- [Rent Burden in Calhoun County, FL: 61.9% Spend 30% or More](rent-burden-calhoun-county-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/calhoun-county-fl>
+- [Rent Burden in Carney, MD: 52.5% Spend 30% or More](rent-burden-carney-md.md) — source: <https://www.aptologia.com/us/studies/rent-burden/carney-md>
+- [Rent Burden in Carver County, MN: 42.9% Spend 30% or More](rent-burden-carver-county-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/carver-county-mn>
+- [Rent Burden in Cedar Falls, IA: 57.4% Spend 30% or More](rent-burden-cedar-falls-ia.md) — source: <https://www.aptologia.com/us/studies/rent-burden/cedar-falls-ia>
+- [Rent Burden in Cherokee County, GA: 56.7% Spend 30% or More](rent-burden-cherokee-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/cherokee-county-ga>
+- [Rent Burden in Chippewa County, MI: 47.3% Spend 30% or More](rent-burden-chippewa-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/chippewa-county-mi>
+- [Rent Burden in Clark County, IL: 47.1% Spend 30% or More](rent-burden-clark-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/clark-county-il>
+- [Rent Burden in Clinton County, IN: 38.0% Spend 30% or More](rent-burden-clinton-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-burden/clinton-county-in>
+- [Rent Burden in Cole County, MO: 34.5% Spend 30% or More](rent-burden-cole-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/cole-county-mo>
+- [Rent Burden in Columbus, MS: 52.9% Spend 30% or More](rent-burden-columbus-ms.md) — source: <https://www.aptologia.com/us/studies/rent-burden/columbus-ms>
+- [Rent Burden in Copiah County, MS: 47.2% Spend 30% or More](rent-burden-copiah-county-ms.md) — source: <https://www.aptologia.com/us/studies/rent-burden/copiah-county-ms>
+- [Rent Burden in Craig County, OK: 37.6% Spend 30% or More](rent-burden-craig-county-ok.md) — source: <https://www.aptologia.com/us/studies/rent-burden/craig-county-ok>
+- [Rent Burden in Crowley, LA: 65.7% Spend 30% or More](rent-burden-crowley-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/crowley-la>
+- [Rent Burden in Dakota County, MN: 49.8% Spend 30% or More](rent-burden-dakota-county-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/dakota-county-mn>
+- [Rent Burden in Defiance County, OH: 30.7% Spend 30% or More](rent-burden-defiance-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/defiance-county-oh>
+- [Rent Burden in Derby, KS: 43.8% Spend 30% or More](rent-burden-derby-ks.md) — source: <https://www.aptologia.com/us/studies/rent-burden/derby-ks>
+- [Rent Burden in Dover, DE: 58.4% Spend 30% or More](rent-burden-dover-de.md) — source: <https://www.aptologia.com/us/studies/rent-burden/dover-de>
+- [Rent Burden in Duval County, FL: 56.3% Spend 30% or More](rent-burden-duval-county-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/duval-county-fl>
+- [Rent Burden in Eaton County, MI: 41.0% Spend 30% or More](rent-burden-eaton-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/eaton-county-mi>
+- [Rent Burden in El Segundo, CA: 35.7% Spend 30% or More](rent-burden-el-segundo-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/el-segundo-ca>
+- [Rent Burden in Elmwood, LA: 24.1% Spend 30% or More](rent-burden-elmwood-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/elmwood-la>
+- [Rent Burden in Fairland, MD: 60.6% Spend 30% or More](rent-burden-fairland-md.md) — source: <https://www.aptologia.com/us/studies/rent-burden/fairland-md>
+- [Rent Burden in Fayette County, WV: 52.7% Spend 30% or More](rent-burden-fayette-county-wv.md) — source: <https://www.aptologia.com/us/studies/rent-burden/fayette-county-wv>
+- [Rent Burden in Flower Mound, TX: 45.7% Spend 30% or More](rent-burden-flower-mound-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/flower-mound-tx>
+- [Rent Burden in Fort Lee, NJ: 48.4% Spend 30% or More](rent-burden-fort-lee-nj.md) — source: <https://www.aptologia.com/us/studies/rent-burden/fort-lee-nj>
+- [Rent Burden in Franklin County, AR: 44.8% Spend 30% or More](rent-burden-franklin-county-ar.md) — source: <https://www.aptologia.com/us/studies/rent-burden/franklin-county-ar>
+- [Rent Burden in Frederickson, WA: 44.9% Spend 30% or More](rent-burden-frederickson-wa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/frederickson-wa>
+- [Rent Burden in Gainesville, FL: 68.0% Spend 30% or More](rent-burden-gainesville-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/gainesville-fl>
+- [Rent Burden in Glacier County, MT: 40.6% Spend 30% or More](rent-burden-glacier-county-mt.md) — source: <https://www.aptologia.com/us/studies/rent-burden/glacier-county-mt>
+- [Rent Burden in Gooding County, ID: 43.6% Spend 30% or More](rent-burden-gooding-county-id.md) — source: <https://www.aptologia.com/us/studies/rent-burden/gooding-county-id>
+- [Rent Burden in Grant County, KY: 35.2% Spend 30% or More](rent-burden-grant-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/grant-county-ky>
+- [Rent Burden in Greenbelt, MD: 53.7% Spend 30% or More](rent-burden-greenbelt-md.md) — source: <https://www.aptologia.com/us/studies/rent-burden/greenbelt-md>
+- [Rent Burden in Greenwood Village, CO: 48.1% Spend 30% or More](rent-burden-greenwood-village-co.md) — source: <https://www.aptologia.com/us/studies/rent-burden/greenwood-village-co>
+- [Rent Burden in Guthrie, OK: 61.4% Spend 30% or More](rent-burden-guthrie-ok.md) — source: <https://www.aptologia.com/us/studies/rent-burden/guthrie-ok>
+- [Rent Burden in Hammonton, NJ: 61.2% Spend 30% or More](rent-burden-hammonton-nj.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hammonton-nj>
