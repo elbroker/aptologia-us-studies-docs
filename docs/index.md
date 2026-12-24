@@ -9469,3 +9469,302 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [When People Leave for Work in Pinal County, AZ: 30.1% Leave Before 6 a.m.](when-people-leave-for-work-pinal-county-az.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/pinal-county-az>
 - [When People Leave for Work in Pleasant Grove, UT: 10.5% Leave Before 6 a.m.](when-people-leave-for-work-pleasant-grove-ut.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/pleasant-grove-ut>
 - [When People Leave for Work in Pompano Beach, FL: 14.7% Leave Before 6 a.m.](when-people-leave-for-work-pompano-beach-fl.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/pompano-beach-fl>
+- [When People Leave for Work in Post Falls, ID: 15.0% Leave Before 6 a.m.](when-people-leave-for-work-post-falls-id.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/post-falls-id>
+- [When People Leave for Work in Presidio County, TX: 7.3% Leave Before 6 a.m.](when-people-leave-for-work-presidio-county-tx.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/presidio-county-tx>
+- [When People Leave for Work in Pulaski County, VA: 15.6% Leave Before 6 a.m.](when-people-leave-for-work-pulaski-county-va.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/pulaski-county-va>
+- [When People Leave for Work in Ramsey County, MN: 11.5% Leave Before 6 a.m.](when-people-leave-for-work-ramsey-county-mn.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/ramsey-county-mn>
+- [When People Leave for Work in Real County, TX: 8.6% Leave Before 6 a.m.](when-people-leave-for-work-real-county-tx.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/real-county-tx>
+- [When People Leave for Work in Richardson County, NE: 16.2% Leave Before 6 a.m.](when-people-leave-for-work-richardson-county-ne.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/richardson-county-ne>
+- [When People Leave for Work in Rio Rico, AZ: 19.0% Leave Before 6 a.m.](when-people-leave-for-work-rio-rico-az.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/rio-rico-az>
+- [When People Leave for Work in Rochester, NY: 10.4% Leave Before 6 a.m.](when-people-leave-for-work-rochester-ny.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/rochester-ny>
+- [When People Leave for Work in Roosevelt County, MT: 8.7% Leave Before 6 a.m.](when-people-leave-for-work-roosevelt-county-mt.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/roosevelt-county-mt>
+- [When People Leave for Work in Russell County, KY: 31.1% Leave Before 6 a.m.](when-people-leave-for-work-russell-county-ky.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/russell-county-ky>
+- [When People Leave for Work in Saline County, NE: 13.3% Leave Before 6 a.m.](when-people-leave-for-work-saline-county-ne.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/saline-county-ne>
+- [When People Leave for Work in San Patricio County, TX](when-people-leave-for-work-san-patricio-county-tx.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/san-patricio-county-tx>
+- [When People Leave for Work in Sarasota County, FL: 9.9% Leave Before 6 a.m.](when-people-leave-for-work-sarasota-county-fl.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/sarasota-county-fl>
+- [When People Leave for Work in Scott County, IA: 13.6% Leave Before 6 a.m.](when-people-leave-for-work-scott-county-ia.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/scott-county-ia>
+- [When People Leave for Work in Seminole County, GA: 10.1% Leave Before 6 a.m.](when-people-leave-for-work-seminole-county-ga.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/seminole-county-ga>
+- [When People Leave for Work in Sheboygan County, WI: 19.5% Leave Before 6 a.m.](when-people-leave-for-work-sheboygan-county-wi.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/sheboygan-county-wi>
+- [When People Leave for Work in Sherman County, KS: 13.2% Leave Before 6 a.m.](when-people-leave-for-work-sherman-county-ks.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/sherman-county-ks>
+- [When People Leave for Work in Silver City, NM: 11.6% Leave Before 6 a.m.](when-people-leave-for-work-silver-city-nm.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/silver-city-nm>
+- [When People Leave for Work in Smyrna, GA: 7.1% Leave Before 6 a.m.](when-people-leave-for-work-smyrna-ga.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/smyrna-ga>
+- [When People Leave for Work in South Greeley, WY: 33.4% Leave Before 6 a.m.](when-people-leave-for-work-south-greeley-wy.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/south-greeley-wy>
+- [When People Leave for Work in Spartanburg, SC: 16.2% Leave Before 6 a.m.](when-people-leave-for-work-spartanburg-sc.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/spartanburg-sc>
+- [When People Leave for Work in St. Bernard Parish, LA](when-people-leave-for-work-st-bernard-parish-la.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/st-bernard-parish-la>
+- [When People Leave for Work in St. Lucie County, FL: 14.3% Leave Before 6 a.m.](when-people-leave-for-work-st-lucie-county-fl.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/st-lucie-county-fl>
+- [When People Leave for Work in State Line, PA: 31.1% Leave Before 6 a.m.](when-people-leave-for-work-state-line-pa.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/state-line-pa>
+- [When People Leave for Work in Stokes County, NC: 15.8% Leave Before 6 a.m.](when-people-leave-for-work-stokes-county-nc.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/stokes-county-nc>
+- [When People Leave for Work in Sulphur, OK: 25.8% Leave Before 6 a.m.](when-people-leave-for-work-sulphur-ok.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/sulphur-ok>
+- [When People Leave for Work in Surry County, NC: 15.6% Leave Before 6 a.m.](when-people-leave-for-work-surry-county-nc.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/surry-county-nc>
+- [When People Leave for Work in Tamarac, FL: 9.4% Leave Before 6 a.m.](when-people-leave-for-work-tamarac-fl.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/tamarac-fl>
+- [When People Leave for Work in Temple, TX: 15.3% Leave Before 6 a.m.](when-people-leave-for-work-temple-tx.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/temple-tx>
+- [When People Leave for Work in Thruston, KY: 3.5% Leave Before 6 a.m.](when-people-leave-for-work-thruston-ky.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/thruston-ky>
+- [When People Leave for Work in Tontitown, AR: 4.5% Leave Before 6 a.m.](when-people-leave-for-work-tontitown-ar.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/tontitown-ar>
+- [When People Leave for Work in Trousdale County, TN: 22.7% Leave Before 6 a.m.](when-people-leave-for-work-trousdale-county-tn.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/trousdale-county-tn>
+- [When People Leave for Work in Twin Falls, ID: 13.6% Leave Before 6 a.m.](when-people-leave-for-work-twin-falls-id.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/twin-falls-id>
+- [When People Leave for Work in Union Hill-Novelty Hill, WA](when-people-leave-for-work-union-hill-novelty-hill-wa.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/union-hill-novelty-hill-wa>
+- [When People Leave for Work in Valley County, NE: 14.1% Leave Before 6 a.m.](when-people-leave-for-work-valley-county-ne.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/valley-county-ne>
+- [When People Leave for Work in Victorville, CA: 28.2% Leave Before 6 a.m.](when-people-leave-for-work-victorville-ca.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/victorville-ca>
+- [When People Leave for Work in Wahoo, NE: 11.4% Leave Before 6 a.m.](when-people-leave-for-work-wahoo-ne.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/wahoo-ne>
+- [When People Leave for Work in Walthall County, MS: 28.2% Leave Before 6 a.m.](when-people-leave-for-work-walthall-county-ms.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/walthall-county-ms>
+- [When People Leave for Work in Warwick, RI: 10.8% Leave Before 6 a.m.](when-people-leave-for-work-warwick-ri.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/warwick-ri>
+- [When People Leave for Work in Washington, DC: 6.2% Leave Before 6 a.m.](when-people-leave-for-work-washington-dc.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/washington-dc>
+- [When People Leave for Work in Waverly, IA: 10.6% Leave Before 6 a.m.](when-people-leave-for-work-waverly-ia.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/waverly-ia>
+- [When People Leave for Work in Webster County, NE: 12.2% Leave Before 6 a.m.](when-people-leave-for-work-webster-county-ne.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/webster-county-ne>
+- [When People Leave for Work in West Hartford, CT: 5.2% Leave Before 6 a.m.](when-people-leave-for-work-west-hartford-ct.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/west-hartford-ct>
+- [When People Leave for Work in Westfield, IN: 9.6% Leave Before 6 a.m.](when-people-leave-for-work-westfield-in.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/westfield-in>
+- [When People Leave for Work in White County, AR: 17.0% Leave Before 6 a.m.](when-people-leave-for-work-white-county-ar.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/white-county-ar>
+- [When People Leave for Work in Wilder, VT: 3.6% Leave Before 6 a.m.](when-people-leave-for-work-wilder-vt.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/wilder-vt>
+- [When People Leave for Work in Winamac, IN: 39.8% Leave Before 6 a.m.](when-people-leave-for-work-winamac-in.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/winamac-in>
+- [When People Leave for Work in Wise, VA: 2.9% Leave Before 6 a.m.](when-people-leave-for-work-wise-va.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/wise-va>
+- [When People Leave for Work in Worth County, IA: 23.7% Leave Before 6 a.m.](when-people-leave-for-work-worth-county-ia.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/worth-county-ia>
+- [When People Leave for Work in Yelm, WA: 40.7% Leave Before 6 a.m.](when-people-leave-for-work-yelm-wa.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/yelm-wa>
+- [When Residents Moved In in ZIP Code 01085 (Westfield, MA)](when-residents-moved-in-01085.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/01085>
+- [When Residents Moved In in ZIP Code 01970 (Salem, MA)](when-residents-moved-in-01970.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/01970>
+- [When Residents Moved In in ZIP Code 02478 (Belmont, MA)](when-residents-moved-in-02478.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/02478>
+- [When Residents Moved In in ZIP Code 02871 (Portsmouth, RI)](when-residents-moved-in-02871.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/02871>
+- [When Residents Moved In in ZIP Code 03038 (Derry, NH)](when-residents-moved-in-03038.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/03038>
+- [When Residents Moved In in ZIP Code 03275 (Suncook, NH)](when-residents-moved-in-03275.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/03275>
+- [When Residents Moved In in ZIP Code 03874 (Seabrook, NH)](when-residents-moved-in-03874.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/03874>
+- [When Residents Moved In in ZIP Code 04102 (Portland, ME)](when-residents-moved-in-04102.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/04102>
+- [When Residents Moved In in ZIP Code 04743 (Fort Kent, ME)](when-residents-moved-in-04743.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/04743>
+- [When Residents Moved In in ZIP Code 05403 (South Burlington, VT)](when-residents-moved-in-05403.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/05403>
+- [When Residents Moved In in ZIP Code 05679 (Williamstown, VT)](when-residents-moved-in-05679.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/05679>
+- [When Residents Moved In in ZIP Code 06105 (Hartford, CT)](when-residents-moved-in-06105.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/06105>
+- [When Residents Moved In in ZIP Code 06605 (Bridgeport, CT)](when-residents-moved-in-06605.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/06605>
+- [When Residents Moved In in ZIP Code 07036 (Linden, NJ)](when-residents-moved-in-07036.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/07036>
+- [When Residents Moved In in ZIP Code 08016 (Burlington, NJ)](when-residents-moved-in-08016.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/08016>
+- [When Residents Moved In in ZIP Code 10002 (New York, NY)](when-residents-moved-in-10002.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/10002>
+- [When Residents Moved In in ZIP Code 11206 (Brooklyn, NY)](when-residents-moved-in-11206.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/11206>
+- [When Residents Moved In in ZIP Code 11691 (Far Rockaway, NY)](when-residents-moved-in-11691.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/11691>
+- [When Residents Moved In in ZIP Code 18015 (Bethlehem, PA)](when-residents-moved-in-18015.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/18015>
+- [When Residents Moved In in ZIP Code 19148 (Philadelphia, PA)](when-residents-moved-in-19148.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19148>
+- [When Residents Moved In in ZIP Code 19901 (Dover, DE)](when-residents-moved-in-19901.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/19901>
+- [When Residents Moved In in ZIP Code 20005 (Washington, DC)](when-residents-moved-in-20005.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/20005>
+- [When Residents Moved In in ZIP Code 20721 (Bowie, MD)](when-residents-moved-in-20721.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/20721>
+- [When Residents Moved In in ZIP Code 21061 (Glen Burnie, MD)](when-residents-moved-in-21061.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/21061>
+- [When Residents Moved In in ZIP Code 21742 (Hagerstown, MD)](when-residents-moved-in-21742.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/21742>
+- [When Residents Moved In in ZIP Code 23220 (Richmond, VA)](when-residents-moved-in-23220.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/23220>
+- [When Residents Moved In in ZIP Code 24740 (Princeton, WV)](when-residents-moved-in-24740.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/24740>
+- [When Residents Moved In in ZIP Code 25541 (Milton, WV)](when-residents-moved-in-25541.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/25541>
+- [When Residents Moved In in ZIP Code 26525 (Bruceton Mills, WV)](when-residents-moved-in-26525.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/26525>
+- [When Residents Moved In in ZIP Code 27612 (Raleigh, NC)](when-residents-moved-in-27612.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/27612>
+- [When Residents Moved In in ZIP Code 28277 (Charlotte, NC)](when-residents-moved-in-28277.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/28277>
+- [When Residents Moved In in ZIP Code 29407 (Charleston, SC)](when-residents-moved-in-29407.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/29407>
+- [When Residents Moved In in ZIP Code 29650 (Greer, SC)](when-residents-moved-in-29650.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/29650>
+- [When Residents Moved In in ZIP Code 30045 (Lawrenceville, GA)](when-residents-moved-in-30045.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/30045>
+- [When Residents Moved In in ZIP Code 30238 (Jonesboro, GA)](when-residents-moved-in-30238.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/30238>
+- [When Residents Moved In in ZIP Code 32218 (Jacksonville, FL)](when-residents-moved-in-32218.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/32218>
+- [When Residents Moved In in ZIP Code 33068 (Pompano Beach, FL)](when-residents-moved-in-33068.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/33068>
+- [When Residents Moved In in ZIP Code 34787 (Winter Garden, FL)](when-residents-moved-in-34787.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/34787>
+- [When Residents Moved In in ZIP Code 35661 (Muscle Shoals, AL)](when-residents-moved-in-35661.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/35661>
+- [When Residents Moved In in ZIP Code 36608 (Mobile, AL)](when-residents-moved-in-36608.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/36608>
+- [When Residents Moved In in ZIP Code 37209 (Nashville, TN)](when-residents-moved-in-37209.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/37209>
+- [When Residents Moved In in ZIP Code 38016 (Cordova, TN)](when-residents-moved-in-38016.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/38016>
+- [When Residents Moved In in ZIP Code 38863 (Pontotoc, MS)](when-residents-moved-in-38863.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/38863>
+- [When Residents Moved In in ZIP Code 39452 (Lucedale, MS)](when-residents-moved-in-39452.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/39452>
+- [When Residents Moved In in ZIP Code 40207 (Louisville, KY)](when-residents-moved-in-40207.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/40207>
+- [When Residents Moved In in ZIP Code 40517 (Lexington, KY)](when-residents-moved-in-40517.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/40517>
+- [When Residents Moved In in ZIP Code 43017 (Dublin, OH)](when-residents-moved-in-43017.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/43017>
+- [When Residents Moved In in ZIP Code 44109 (Cleveland, OH)](when-residents-moved-in-44109.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/44109>
+- [When Residents Moved In in ZIP Code 45385 (Xenia, OH)](when-residents-moved-in-45385.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/45385>
+- [When Residents Moved In in ZIP Code 46235 (Indianapolis, IN)](when-residents-moved-in-46235.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/46235>
+- [When Residents Moved In in ZIP Code 47362 (New Castle, IN)](when-residents-moved-in-47362.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/47362>
+- [When Residents Moved In in ZIP Code 48180 (Taylor, MI)](when-residents-moved-in-48180.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/48180>
+- [When Residents Moved In in ZIP Code 49009 (Kalamazoo, MI)](when-residents-moved-in-49009.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/49009>
+- [When Residents Moved In in ZIP Code 50208 (Newton, IA)](when-residents-moved-in-50208.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/50208>
+- [When Residents Moved In in ZIP Code 51501 (Council Bluffs, IA)](when-residents-moved-in-51501.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/51501>
+- [When Residents Moved In in ZIP Code 53132 (Franklin, WI)](when-residents-moved-in-53132.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/53132>
+- [When Residents Moved In in ZIP Code 53562 (Middleton, WI)](when-residents-moved-in-53562.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/53562>
+- [When Residents Moved In in ZIP Code 54952 (Menasha, WI)](when-residents-moved-in-54952.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/54952>
+- [When Residents Moved In in ZIP Code 55318 (Chaska, MN)](when-residents-moved-in-55318.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/55318>
+- [When Residents Moved In in ZIP Code 55912 (Austin, MN)](when-residents-moved-in-55912.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/55912>
+- [When Residents Moved In in ZIP Code 57106 (Sioux Falls, SD)](when-residents-moved-in-57106.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/57106>
+- [When Residents Moved In in ZIP Code 57702 (Rapid City, SD)](when-residents-moved-in-57702.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/57702>
+- [When Residents Moved In in ZIP Code 58203 (Grand Forks, ND)](when-residents-moved-in-58203.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58203>
+- [When Residents Moved In in ZIP Code 58554 (Mandan, ND)](when-residents-moved-in-58554.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/58554>
+- [When Residents Moved In in ZIP Code 59105 (Billings, MT)](when-residents-moved-in-59105.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59105>
+- [When Residents Moved In in ZIP Code 59730 (Gallatin Gateway, MT)](when-residents-moved-in-59730.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/59730>
+- [When Residents Moved In in ZIP Code 60025 (Glenview, IL)](when-residents-moved-in-60025.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60025>
+- [When Residents Moved In in ZIP Code 60613 (Chicago, IL)](when-residents-moved-in-60613.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/60613>
+- [When Residents Moved In in ZIP Code 61761 (Normal, IL)](when-residents-moved-in-61761.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/61761>
+- [When Residents Moved In in ZIP Code 63385 (Wentzville, MO)](when-residents-moved-in-63385.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/63385>
+- [When Residents Moved In in ZIP Code 65301 (Sedalia, MO)](when-residents-moved-in-65301.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/65301>
+- [When Residents Moved In in ZIP Code 66209 (Leawood, KS)](when-residents-moved-in-66209.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/66209>
+- [When Residents Moved In in ZIP Code 67212 (Wichita, KS)](when-residents-moved-in-67212.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/67212>
+- [When Residents Moved In in ZIP Code 68111 (Omaha, NE)](when-residents-moved-in-68111.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/68111>
+- [When Residents Moved In in ZIP Code 68508 (Lincoln, NE)](when-residents-moved-in-68508.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/68508>
+- [When Residents Moved In in ZIP Code 70072 (Marrero, LA)](when-residents-moved-in-70072.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/70072>
+- [When Residents Moved In in ZIP Code 70601 (Lake Charles, LA)](when-residents-moved-in-70601.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/70601>
+- [When Residents Moved In in ZIP Code 71601 (Pine Bluff, AR)](when-residents-moved-in-71601.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/71601>
+- [When Residents Moved In in ZIP Code 72206 (Little Rock, AR)](when-residents-moved-in-72206.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/72206>
+- [When Residents Moved In in ZIP Code 72830 (Clarksville, AR)](when-residents-moved-in-72830.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/72830>
+- [When Residents Moved In in ZIP Code 73135 (Oklahoma City, OK)](when-residents-moved-in-73135.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/73135>
+- [When Residents Moved In in ZIP Code 74135 (Tulsa, OK)](when-residents-moved-in-74135.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/74135>
+- [When Residents Moved In in ZIP Code 76179 (Fort Worth, TX)](when-residents-moved-in-76179.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/76179>
+- [When Residents Moved In in ZIP Code 78251 (San Antonio, TX)](when-residents-moved-in-78251.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/78251>
+- [When Residents Moved In in ZIP Code 80022 (Commerce City, CO)](when-residents-moved-in-80022.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/80022>
+- [When Residents Moved In in ZIP Code 80501 (Longmont, CO)](when-residents-moved-in-80501.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/80501>
+- [When Residents Moved In in ZIP Code 82070 (Laramie, WY)](when-residents-moved-in-82070.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/82070>
+- [When Residents Moved In in ZIP Code 82834 (Buffalo, WY)](when-residents-moved-in-82834.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/82834>
+- [When Residents Moved In in ZIP Code 83402 (Idaho Falls, ID)](when-residents-moved-in-83402.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/83402>
+- [When Residents Moved In in ZIP Code 83703 (Boise, ID)](when-residents-moved-in-83703.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/83703>
+- [When Residents Moved In in ZIP Code 84045 (Saratoga Springs, UT)](when-residents-moved-in-84045.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/84045>
+- [When Residents Moved In in ZIP Code 84119 (West Valley City, UT)](when-residents-moved-in-84119.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/84119>
+- [When Residents Moved In in ZIP Code 85027 (Phoenix, AZ)](when-residents-moved-in-85027.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/85027>
+- [When Residents Moved In in ZIP Code 85260 (Scottsdale, AZ)](when-residents-moved-in-85260.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/85260>
+- [When Residents Moved In in ZIP Code 85756 (Tucson, AZ)](when-residents-moved-in-85756.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/85756>
+- [When Residents Moved In in ZIP Code 87401 (Farmington, NM)](when-residents-moved-in-87401.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/87401>
+- [When Residents Moved In in ZIP Code 88203 (Roswell, NM)](when-residents-moved-in-88203.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/88203>
+- [When Residents Moved In in ZIP Code 89115 (Las Vegas, NV)](when-residents-moved-in-89115.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/89115>
+- [When Residents Moved In in ZIP Code 89434 (Sparks, NV)](when-residents-moved-in-89434.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/89434>
+- [When Residents Moved In in ZIP Code 91744 (La Puente, CA)](when-residents-moved-in-91744.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/91744>
+- [When Residents Moved In in ZIP Code 93536 (Lancaster, CA)](when-residents-moved-in-93536.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/93536>
+- [When Residents Moved In in ZIP Code 96717 (Hauula, HI)](when-residents-moved-in-96717.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/96717>
+- [When Residents Moved In in ZIP Code 96781 (Papaikou, HI)](when-residents-moved-in-96781.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/96781>
+- [When Residents Moved In in ZIP Code 97068 (West Linn, OR)](when-residents-moved-in-97068.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/97068>
+- [When Residents Moved In in ZIP Code 97304 (Salem, OR)](when-residents-moved-in-97304.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/97304>
+- [When Residents Moved In in ZIP Code 98006 (Bellevue, WA)](when-residents-moved-in-98006.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/98006>
+- [When Residents Moved In in ZIP Code 98225 (Bellingham, WA)](when-residents-moved-in-98225.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/98225>
+- [When Residents Moved In in ZIP Code 99301 (Pasco, WA)](when-residents-moved-in-99301.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/99301>
+- [When Residents Moved In in ZIP Code 99676 (Talkeetna, AK)](when-residents-moved-in-99676.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/99676>
+- [When Residents Moved In in Ada, OH: 49.0% Moved In Since 2020](when-residents-moved-in-ada-oh.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/ada-oh>
+- [When Residents Moved In in Alafaya, FL: 28.9% Moved In Since 2020](when-residents-moved-in-alafaya-fl.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/alafaya-fl>
+- [When Residents Moved In in Alleghany County, VA: 10.4% Moved In Since 2020](when-residents-moved-in-alleghany-county-va.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/alleghany-county-va>
+- [When Residents Moved In in Amory, MS: 21.0% Moved In Since 2020](when-residents-moved-in-amory-ms.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/amory-ms>
+- [When Residents Moved In in Apex, NC: 31.6% Moved In Since 2020](when-residents-moved-in-apex-nc.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/apex-nc>
+- [When Residents Moved In in Ascension Parish, LA: 21.8% Moved In Since 2020](when-residents-moved-in-ascension-parish-la.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/ascension-parish-la>
+- [When Residents Moved In in Attleboro, MA: 17.0% Moved In Since 2020](when-residents-moved-in-attleboro-ma.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/attleboro-ma>
+- [When Residents Moved In in Bailey County, TX: 23.7% Moved In Since 2020](when-residents-moved-in-bailey-county-tx.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/bailey-county-tx>
+- [When Residents Moved In in Barnes County, ND: 20.7% Moved In Since 2020](when-residents-moved-in-barnes-county-nd.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/barnes-county-nd>
+- [When Residents Moved In in Bayfield County, WI: 16.1% Moved In Since 2020](when-residents-moved-in-bayfield-county-wi.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/bayfield-county-wi>
+- [When Residents Moved In in Bel Aire, KS: 34.9% Moved In Since 2020](when-residents-moved-in-bel-aire-ks.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/bel-aire-ks>
+- [When Residents Moved In in Benton County, MN: 26.7% Moved In Since 2020](when-residents-moved-in-benton-county-mn.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/benton-county-mn>
+- [When Residents Moved In in Bethesda, MD: 30.3% Moved In Since 2020](when-residents-moved-in-bethesda-md.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/bethesda-md>
+- [When Residents Moved In in Blackwell, OK: 20.0% Moved In Since 2020](when-residents-moved-in-blackwell-ok.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/blackwell-ok>
+- [When Residents Moved In in Boise City, ID: 28.2% Moved In Since 2020](when-residents-moved-in-boise-city-id.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/boise-city-id>
+- [When Residents Moved In in Boulder County, CO: 32.9% Moved In Since 2020](when-residents-moved-in-boulder-county-co.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/boulder-county-co>
+- [When Residents Moved In in Breathitt County, KY: 10.6% Moved In Since 2020](when-residents-moved-in-breathitt-county-ky.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/breathitt-county-ky>
+- [When Residents Moved In in Brockton, MA: 21.9% Moved In Since 2020](when-residents-moved-in-brockton-ma.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/brockton-ma>
+- [When Residents Moved In in Brown Station, MD: 2.5% Moved In Since 2020](when-residents-moved-in-brown-station-md.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/brown-station-md>
+- [When Residents Moved In in Bullitt County, KY: 16.9% Moved In Since 2020](when-residents-moved-in-bullitt-county-ky.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/bullitt-county-ky>
+- [When Residents Moved In in Butts County, GA: 20.6% Moved In Since 2020](when-residents-moved-in-butts-county-ga.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/butts-county-ga>
+- [When Residents Moved In in Callaway County, MO: 22.9% Moved In Since 2020](when-residents-moved-in-callaway-county-mo.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/callaway-county-mo>
+- [When Residents Moved In in Cannon Falls, MN: 12.7% Moved In Since 2020](when-residents-moved-in-cannon-falls-mn.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/cannon-falls-mn>
+- [When Residents Moved In in Carrboro, NC: 38.9% Moved In Since 2020](when-residents-moved-in-carrboro-nc.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/carrboro-nc>
+- [When Residents Moved In in Cascade Valley, WA: 10.6% Moved In Since 2020](when-residents-moved-in-cascade-valley-wa.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/cascade-valley-wa>
+- [When Residents Moved In in Cedar Falls, IA: 36.0% Moved In Since 2020](when-residents-moved-in-cedar-falls-ia.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/cedar-falls-ia>
+- [When Residents Moved In in Champaign, IL: 44.6% Moved In Since 2020](when-residents-moved-in-champaign-il.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/champaign-il>
+- [When Residents Moved In in Chautauqua County, NY: 17.9% Moved In Since 2020](when-residents-moved-in-chautauqua-county-ny.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/chautauqua-county-ny>
+- [When Residents Moved In in Chester, WV: 28.1% Moved In Since 2020](when-residents-moved-in-chester-wv.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/chester-wv>
+- [When Residents Moved In in Chula Vista, CA: 22.4% Moved In Since 2020](when-residents-moved-in-chula-vista-ca.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/chula-vista-ca>
+- [When Residents Moved In in Clark County, WI: 17.3% Moved In Since 2020](when-residents-moved-in-clark-county-wi.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/clark-county-wi>
+- [When Residents Moved In in Clayton, MO: 33.6% Moved In Since 2020](when-residents-moved-in-clayton-mo.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/clayton-mo>
+- [When Residents Moved In in Clinton, MD: 13.1% Moved In Since 2020](when-residents-moved-in-clinton-md.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/clinton-md>
+- [When Residents Moved In in College, AK: 27.1% Moved In Since 2020](when-residents-moved-in-college-ak.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/college-ak>
+- [When Residents Moved In in Columbus, MN: 11.7% Moved In Since 2020](when-residents-moved-in-columbus-mn.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/columbus-mn>
+- [When Residents Moved In in Cook County, MN: 22.9% Moved In Since 2020](when-residents-moved-in-cook-county-mn.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/cook-county-mn>
+- [When Residents Moved In in Cottonwood County, MN: 21.7% Moved In Since 2020](when-residents-moved-in-cottonwood-county-mn.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/cottonwood-county-mn>
+- [When Residents Moved In in Crescent Springs, KY: 16.1% Moved In Since 2020](when-residents-moved-in-crescent-springs-ky.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/crescent-springs-ky>
+- [When Residents Moved In in Cumberland County, NJ: 17.3% Moved In Since 2020](when-residents-moved-in-cumberland-county-nj.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/cumberland-county-nj>
+- [When Residents Moved In in Dallas County, AR: 13.6% Moved In Since 2020](when-residents-moved-in-dallas-county-ar.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/dallas-county-ar>
+- [When Residents Moved In in Davis County, IA: 18.0% Moved In Since 2020](when-residents-moved-in-davis-county-ia.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/davis-county-ia>
+- [When Residents Moved In in Deerfield Beach, FL: 28.4% Moved In Since 2020](when-residents-moved-in-deerfield-beach-fl.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/deerfield-beach-fl>
+- [When Residents Moved In in Denver County, CO: 39.3% Moved In Since 2020](when-residents-moved-in-denver-county-co.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/denver-county-co>
+- [When Residents Moved In in Difficult Run, VA: 12.9% Moved In Since 2020](when-residents-moved-in-difficult-run-va.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/difficult-run-va>
+- [When Residents Moved In in Douglas County, NE: 28.7% Moved In Since 2020](when-residents-moved-in-douglas-county-ne.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/douglas-county-ne>
+- [When Residents Moved In in Dundee, OR: 14.5% Moved In Since 2020](when-residents-moved-in-dundee-or.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/dundee-or>
+- [When Residents Moved In in East Dennis, MA: 8.2% Moved In Since 2020](when-residents-moved-in-east-dennis-ma.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/east-dennis-ma>
+- [When Residents Moved In in Edgecombe County, NC: 19.3% Moved In Since 2020](when-residents-moved-in-edgecombe-county-nc.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/edgecombe-county-nc>
+- [When Residents Moved In in Eldorado at Santa Fe, NM: 15.2% Moved In Since 2020](when-residents-moved-in-eldorado-at-santa-fe-nm.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/eldorado-at-santa-fe-nm>
+- [When Residents Moved In in Elmont, NY: 11.1% Moved In Since 2020](when-residents-moved-in-elmont-ny.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/elmont-ny>
+- [When Residents Moved In in Erlanger, KY: 21.6% Moved In Since 2020](when-residents-moved-in-erlanger-ky.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/erlanger-ky>
+- [When Residents Moved In in Everett, MA: 24.1% Moved In Since 2020](when-residents-moved-in-everett-ma.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/everett-ma>
+- [When Residents Moved In in Fallon County, MT: 27.8% Moved In Since 2020](when-residents-moved-in-fallon-county-mt.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/fallon-county-mt>
+- [When Residents Moved In in Fayetteville, GA: 26.6% Moved In Since 2020](when-residents-moved-in-fayetteville-ga.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/fayetteville-ga>
+- [When Residents Moved In in Florence, SC: 29.3% Moved In Since 2020](when-residents-moved-in-florence-sc.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/florence-sc>
+- [When Residents Moved In in Fort Belvoir, VA: 71.0% Moved In Since 2020](when-residents-moved-in-fort-belvoir-va.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/fort-belvoir-va>
+- [When Residents Moved In in Fort Wayne, IN: 27.5% Moved In Since 2020](when-residents-moved-in-fort-wayne-in.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/fort-wayne-in>
+- [When Residents Moved In in Franklin County, NE: 16.6% Moved In Since 2020](when-residents-moved-in-franklin-county-ne.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/franklin-county-ne>
+- [When Residents Moved In in Fremont, NE: 26.0% Moved In Since 2020](when-residents-moved-in-fremont-ne.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/fremont-ne>
+- [When Residents Moved In in Galax city, VA: 27.7% Moved In Since 2020](when-residents-moved-in-galax-city-va.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/galax-city-va>
+- [When Residents Moved In in Gary, IN: 23.1% Moved In Since 2020](when-residents-moved-in-gary-in.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/gary-in>
+- [When Residents Moved In in Giles County, VA: 14.9% Moved In Since 2020](when-residents-moved-in-giles-county-va.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/giles-county-va>
+- [When Residents Moved In in Gloucester, MA: 17.3% Moved In Since 2020](when-residents-moved-in-gloucester-ma.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/gloucester-ma>
+- [When Residents Moved In in Grady County, GA: 20.7% Moved In Since 2020](when-residents-moved-in-grady-county-ga.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/grady-county-ga>
+- [When Residents Moved In in Grant County, ND: 13.5% Moved In Since 2020](when-residents-moved-in-grant-county-nd.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/grant-county-nd>
+- [When Residents Moved In in Green, OH: 22.8% Moved In Since 2020](when-residents-moved-in-green-oh.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/green-oh>
+- [When Residents Moved In in Greenville, RI: 14.7% Moved In Since 2020](when-residents-moved-in-greenville-ri.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/greenville-ri>
+- [When Residents Moved In in Guadalupe County, TX: 27.2% Moved In Since 2020](when-residents-moved-in-guadalupe-county-tx.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/guadalupe-county-tx>
+- [When Residents Moved In in Hamilton County, IA: 17.4% Moved In Since 2020](when-residents-moved-in-hamilton-county-ia.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/hamilton-county-ia>
+- [When Residents Moved In in Hancock County, WV: 15.2% Moved In Since 2020](when-residents-moved-in-hancock-county-wv.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/hancock-county-wv>
+- [When Residents Moved In in Harrington, DE: 43.1% Moved In Since 2020](when-residents-moved-in-harrington-de.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/harrington-de>
+- [When Residents Moved In in Haverhill, MA: 22.5% Moved In Since 2020](when-residents-moved-in-haverhill-ma.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/haverhill-ma>
+- [When Residents Moved In in Helper, UT: 16.9% Moved In Since 2020](when-residents-moved-in-helper-ut.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/helper-ut>
+- [When Residents Moved In in Hershey, PA: 26.8% Moved In Since 2020](when-residents-moved-in-hershey-pa.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/hershey-pa>
+- [When Residents Moved In in Hillsborough County, NH: 21.9% Moved In Since 2020](when-residents-moved-in-hillsborough-county-nh.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/hillsborough-county-nh>
+- [When Residents Moved In in Holmes County, OH: 15.9% Moved In Since 2020](when-residents-moved-in-holmes-county-oh.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/holmes-county-oh>
+- [When Residents Moved In in Hot Springs Village, AR: 20.3% Moved In Since 2020](when-residents-moved-in-hot-springs-village-ar.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/hot-springs-village-ar>
+- [When Residents Moved In in Hunterdon County, NJ: 17.0% Moved In Since 2020](when-residents-moved-in-hunterdon-county-nj.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/hunterdon-county-nj>
+- [When Residents Moved In in Indian Hills, KY: 13.2% Moved In Since 2020](when-residents-moved-in-indian-hills-ky.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/indian-hills-ky>
+- [When Residents Moved In in Isanti, MN: 38.6% Moved In Since 2020](when-residents-moved-in-isanti-mn.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/isanti-mn>
+- [When Residents Moved In in Jackson, MI: 27.8% Moved In Since 2020](when-residents-moved-in-jackson-mi.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/jackson-mi>
+- [When Residents Moved In in Jefferson City, MO: 28.8% Moved In Since 2020](when-residents-moved-in-jefferson-city-mo.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/jefferson-city-mo>
+- [When Residents Moved In in Jennings County, IN: 14.8% Moved In Since 2020](when-residents-moved-in-jennings-county-in.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/jennings-county-in>
+- [When Residents Moved In in Jones County, GA: 14.6% Moved In Since 2020](when-residents-moved-in-jones-county-ga.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/jones-county-ga>
+- [When Residents Moved In in Kankakee County, IL: 21.3% Moved In Since 2020](when-residents-moved-in-kankakee-county-il.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/kankakee-county-il>
+- [When Residents Moved In in Kennesaw, GA: 32.0% Moved In Since 2020](when-residents-moved-in-kennesaw-ga.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/kennesaw-ga>
+- [When Residents Moved In in King and Queen County, VA](when-residents-moved-in-king-and-queen-county-va.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/king-and-queen-county-va>
+- [When Residents Moved In in Kittitas County, WA: 30.4% Moved In Since 2020](when-residents-moved-in-kittitas-county-wa.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/kittitas-county-wa>
+- [When Residents Moved In in La Grande, OR: 31.6% Moved In Since 2020](when-residents-moved-in-la-grande-or.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/la-grande-or>
+- [When Residents Moved In in Lake Charles, LA: 29.2% Moved In Since 2020](when-residents-moved-in-lake-charles-la.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/lake-charles-la>
+- [When Residents Moved In in Lakewood, OH: 35.4% Moved In Since 2020](when-residents-moved-in-lakewood-oh.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/lakewood-oh>
+- [When Residents Moved In in Laramie County, WY: 29.2% Moved In Since 2020](when-residents-moved-in-laramie-county-wy.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/laramie-county-wy>
+- [When Residents Moved In in Lawrence County, IL: 25.3% Moved In Since 2020](when-residents-moved-in-lawrence-county-il.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/lawrence-county-il>
+- [When Residents Moved In in Lee County, AL: 30.8% Moved In Since 2020](when-residents-moved-in-lee-county-al.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/lee-county-al>
+- [When Residents Moved In in Leslie County, KY: 11.6% Moved In Since 2020](when-residents-moved-in-leslie-county-ky.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/leslie-county-ky>
+- [When Residents Moved In in Liberty Hill, TX: 52.5% Moved In Since 2020](when-residents-moved-in-liberty-hill-tx.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/liberty-hill-tx>
+- [When Residents Moved In in Lincoln Park, MI: 19.1% Moved In Since 2020](when-residents-moved-in-lincoln-park-mi.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/lincoln-park-mi>
+- [When Residents Moved In in Lochsloy, WA: 12.3% Moved In Since 2020](when-residents-moved-in-lochsloy-wa.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/lochsloy-wa>
+- [When Residents Moved In in Lorain, OH: 23.1% Moved In Since 2020](when-residents-moved-in-lorain-oh.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/lorain-oh>
+- [When Residents Moved In in Lumberton, NC: 26.6% Moved In Since 2020](when-residents-moved-in-lumberton-nc.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/lumberton-nc>
+- [When Residents Moved In in Madawaska, ME: 30.2% Moved In Since 2020](when-residents-moved-in-madawaska-me.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/madawaska-me>
+- [When Residents Moved In in Mahnomen County, MN: 14.7% Moved In Since 2020](when-residents-moved-in-mahnomen-county-mn.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/mahnomen-county-mn>
+- [When Residents Moved In in Maple Valley, WA: 26.3% Moved In Since 2020](when-residents-moved-in-maple-valley-wa.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/maple-valley-wa>
+- [When Residents Moved In in Marion, SC: 11.6% Moved In Since 2020](when-residents-moved-in-marion-sc.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/marion-sc>
+- [When Residents Moved In in Marysville, KS: 16.7% Moved In Since 2020](when-residents-moved-in-marysville-ks.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/marysville-ks>
+- [When Residents Moved In in McCook, NE: 28.8% Moved In Since 2020](when-residents-moved-in-mccook-ne.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/mccook-ne>
+- [When Residents Moved In in McNairy County, TN: 18.2% Moved In Since 2020](when-residents-moved-in-mcnairy-county-tn.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/mcnairy-county-tn>
+- [When Residents Moved In in Menard County, IL: 15.6% Moved In Since 2020](when-residents-moved-in-menard-county-il.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/menard-county-il>
+- [When Residents Moved In in Metairie, LA: 23.0% Moved In Since 2020](when-residents-moved-in-metairie-la.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/metairie-la>
+- [When Residents Moved In in Milam County, TX: 19.8% Moved In Since 2020](when-residents-moved-in-milam-county-tx.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/milam-county-tx>
+- [When Residents Moved In in Minden, LA: 18.7% Moved In Since 2020](when-residents-moved-in-minden-la.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/minden-la>
+- [When Residents Moved In in Mobile County, AL: 23.1% Moved In Since 2020](when-residents-moved-in-mobile-county-al.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/mobile-county-al>
+- [When Residents Moved In in Monroeville, PA: 21.5% Moved In Since 2020](when-residents-moved-in-monroeville-pa.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/monroeville-pa>
+- [When Residents Moved In in Montrose County, CO: 22.2% Moved In Since 2020](when-residents-moved-in-montrose-county-co.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/montrose-county-co>
+- [When Residents Moved In in Morristown, TN: 22.5% Moved In Since 2020](when-residents-moved-in-morristown-tn.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/morristown-tn>
+- [When Residents Moved In in Mountrail County, ND: 17.7% Moved In Since 2020](when-residents-moved-in-mountrail-county-nd.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/mountrail-county-nd>
+- [When Residents Moved In in Napa County, CA: 20.4% Moved In Since 2020](when-residents-moved-in-napa-county-ca.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/napa-county-ca>
+- [When Residents Moved In in Nevada, IA: 25.7% Moved In Since 2020](when-residents-moved-in-nevada-ia.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/nevada-ia>
+- [When Residents Moved In in New River, AZ: 13.5% Moved In Since 2020](when-residents-moved-in-new-river-az.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/new-river-az>
+- [When Residents Moved In in Newton, MS: 9.8% Moved In Since 2020](when-residents-moved-in-newton-ms.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/newton-ms>
+- [When Residents Moved In in Norristown, PA: 27.7% Moved In Since 2020](when-residents-moved-in-norristown-pa.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/norristown-pa>
+- [When Residents Moved In in North Wantagh, NY: 7.3% Moved In Since 2020](when-residents-moved-in-north-wantagh-ny.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/north-wantagh-ny>
+- [When Residents Moved In in Nuckolls County, NE: 12.2% Moved In Since 2020](when-residents-moved-in-nuckolls-county-ne.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/nuckolls-county-ne>
+- [When Residents Moved In in Ocean Springs, MS: 25.6% Moved In Since 2020](when-residents-moved-in-ocean-springs-ms.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/ocean-springs-ms>
+- [When Residents Moved In in Okolona, MS: 12.9% Moved In Since 2020](when-residents-moved-in-okolona-ms.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/okolona-ms>
+- [When Residents Moved In in Orange County, IN: 15.3% Moved In Since 2020](when-residents-moved-in-orange-county-in.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/orange-county-in>
+- [When Residents Moved In in Oskaloosa, IA: 26.8% Moved In Since 2020](when-residents-moved-in-oskaloosa-ia.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/oskaloosa-ia>
+- [When Residents Moved In in Oxford, AL: 20.4% Moved In Since 2020](when-residents-moved-in-oxford-al.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/oxford-al>
+- [When Residents Moved In in Paradise, NV: 32.7% Moved In Since 2020](when-residents-moved-in-paradise-nv.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/paradise-nv>
+- [When Residents Moved In in Patrick County, VA: 19.1% Moved In Since 2020](when-residents-moved-in-patrick-county-va.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/patrick-county-va>
+- [When Residents Moved In in Pendleton, OR: 26.0% Moved In Since 2020](when-residents-moved-in-pendleton-or.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/pendleton-or>
+- [When Residents Moved In in Pike County, IL: 18.6% Moved In Since 2020](when-residents-moved-in-pike-county-il.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/pike-county-il>
+- [When Residents Moved In in Placer County, CA: 24.3% Moved In Since 2020](when-residents-moved-in-placer-county-ca.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/placer-county-ca>
+- [When Residents Moved In in Polk County, AR: 22.2% Moved In Since 2020](when-residents-moved-in-polk-county-ar.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/polk-county-ar>
+- [When Residents Moved In in Portage County, WI: 24.5% Moved In Since 2020](when-residents-moved-in-portage-county-wi.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/portage-county-wi>
+- [When Residents Moved In in Prairie Grove, AR: 37.2% Moved In Since 2020](when-residents-moved-in-prairie-grove-ar.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/prairie-grove-ar>
+- [When Residents Moved In in Provincetown, MA: 30.0% Moved In Since 2020](when-residents-moved-in-provincetown-ma.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/provincetown-ma>
+- [When Residents Moved In in Quitman County, GA: 5.4% Moved In Since 2020](when-residents-moved-in-quitman-county-ga.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/quitman-county-ga>
+- [When Residents Moved In in Ranson, WV: 20.2% Moved In Since 2020](when-residents-moved-in-ranson-wv.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/ranson-wv>
+- [When Residents Moved In in Reisterstown, MD: 16.0% Moved In Since 2020](when-residents-moved-in-reisterstown-md.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/reisterstown-md>
