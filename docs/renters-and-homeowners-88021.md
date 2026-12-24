@@ -1,0 +1,98 @@
+---
+title: "Renters and Homeowners in ZIP Code 88021 (Anthony, NM): 24.4% Rent"
+description: "In ZIP Code 88021 (Anthony, NM), 24.4% of households rent their home. That is 10.4 percentage points below the U.S. share (34.8%). It also stands out "
+---
+
+# Renters and Homeowners in ZIP Code 88021 (Anthony, NM): 24.4% Rent
+
+In ZIP Code 88021 (Anthony, NM), 24.4% of households rent their home. That is 10.4 percentage points below the U.S. share (34.8%). It also stands out on…
+
+# Renters and Homeowners in ZIP Code 88021 (Anthony, NM)
+
+In ZIP Code 88021 (Anthony, NM), 24.4% of households rent their home. That is 10.4 percentage points below the U.S. share (34.8%).
+
+It also stands out on “Own”: 75.6%, against 65.2% nationwide.
+
+ZIP 88021 has the 75th highest share of 158 New Mexico ZIP codes.
+
+## How it compares
+
+ZIP 88021 24.4% Doña Ana County 34.5% New Mexico 30.0% United States 34.8%
+
+## The full picture in ZIP 88021
+
+The dark line marks the U.S. share.
+
+Own 75.6% Rent 24.4% Group Occupied homes Share New Mexico U.S.
+
+Own 4,232 75.6% 70.0% 65.2%
+
+Rent 1,365 24.4% 30.0% 34.8%
+
+## Where ZIP 88021 falls among New Mexico ZIP codes
+
+Each bar counts New Mexico ZIP codes. The purple bar is where ZIP 88021 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 176 New Mexico ZIP codes with 1,000 or more residents, those with a higher share of households that moved in since 2020 tend to have a higher share of households that rent (correlation 0.68). ZIP 88021's share of households that moved in since 2020 is 14.4%. Going by that alone, you would expect its share of households that rent to be about 21.0%. It is 24.4%, close to what you would expect.
+
+↑ Share of households that rent (0.0% to 100.0%) Share of households that moved in since 2020 (0.0% to 63.5%) → Each dot is one of the New Mexico ZIP codes. The purple dot is ZIP 88021. Two things moving together does not mean one causes the other.
+
+## ZIP 88021's statistical twins
+
+We compared ZIP 88021 with 178 other New Mexico ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 88081.
+
+ZIP code Residents Share of households that rent
+
+ZIP 88021 16,298 24.4%
+
+ZIP 88081 19,663 30.6%
+
+ZIP 88063 10,881 31.7%
+
+ZIP 87105 54,367 25.8%
+
+ZIP 88007 26,254 18.5%
+
+ZIP 87410 15,012 23.9%
+
+## What else is unusual about ZIP 88021
+
+Measure ZIP 88021 Against U.S. ZIP codes
+
+Median rent $608 lower than about 99%
+
+Share of residents without health insurance 18.7% higher than about 94%
+
+## Highest and lowest in Doña Ana County
+
+ZIP code Share of households that rent
+
+ZIP 88001 58.3%
+
+ZIP 88011 40.2%
+
+ZIP 88005 39.2%
+
+ZIP 87937 34.2%
+
+ZIP 88063 31.7%
+
+ZIP 88007 18.5%
+
+ZIP 88048 18.5%
+
+ZIP 88047 17.3%
+
+ZIP 88044 14.9%
+
+ZIP 88008 14.5%
+
+13 ZIP codes in Doña Ana County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/renters-and-homeowners/88021](https://www.aptologia.com/us/studies/renters-and-homeowners/88021)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
