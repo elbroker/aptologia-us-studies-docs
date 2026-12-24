@@ -3561,3 +3561,302 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Household Income Distribution in ZIP Code 84095 (South Jordan, UT)](household-income-distribution-84095.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/84095>
 - [Household Income Distribution in ZIP Code 84651 (Payson, UT)](household-income-distribution-84651.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/84651>
 - [Household Income Distribution in ZIP Code 85203 (Mesa, AZ)](household-income-distribution-85203.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/85203>
+- [Household Income Distribution in ZIP Code 85365 (Yuma, AZ)](household-income-distribution-85365.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/85365>
+- [Household Income Distribution in ZIP Code 87110 (Albuquerque, NM)](household-income-distribution-87110.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/87110>
+- [Household Income Distribution in ZIP Code 87801 (Socorro, NM)](household-income-distribution-87801.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/87801>
+- [Household Income Distribution in ZIP Code 89044 (Henderson, NV)](household-income-distribution-89044.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/89044>
+- [Household Income Distribution in ZIP Code 89145 (Las Vegas, NV)](household-income-distribution-89145.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/89145>
+- [Household Income Distribution in ZIP Code 90044 (Los Angeles, CA)](household-income-distribution-90044.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/90044>
+- [Household Income Distribution in ZIP Code 92618 (Irvine, CA)](household-income-distribution-92618.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/92618>
+- [Household Income Distribution in ZIP Code 95206 (Stockton, CA)](household-income-distribution-95206.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/95206>
+- [Household Income Distribution in ZIP Code 96752 (Kekaha, HI)](household-income-distribution-96752.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/96752>
+- [Household Income Distribution in ZIP Code 96821 (Honolulu, HI)](household-income-distribution-96821.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/96821>
+- [Household Income Distribution in ZIP Code 97217 (Portland, OR)](household-income-distribution-97217.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/97217>
+- [Household Income Distribution in ZIP Code 97504 (Medford, OR)](household-income-distribution-97504.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/97504>
+- [Household Income Distribution in ZIP Code 98105 (Seattle, WA)](household-income-distribution-98105.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/98105>
+- [Household Income Distribution in ZIP Code 98607 (Camas, WA)](household-income-distribution-98607.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/98607>
+- [Household Income Distribution in ZIP Code 99576 (Dillingham, AK)](household-income-distribution-99576.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/99576>
+- [Household Income Distribution in ZIP Code 99835 (Sitka, AK)](household-income-distribution-99835.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/99835>
+- [Household Income Distribution in Agawam Town, MA: 11.2% Earn $200,000 or More](household-income-distribution-agawam-town-ma.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/agawam-town-ma>
+- [Household Income Distribution in Alexander County, NC](household-income-distribution-alexander-county-nc.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/alexander-county-nc>
+- [Household Income Distribution in Altamont, OR: 4.2% Earn $200,000 or More](household-income-distribution-altamont-or.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/altamont-or>
+- [Household Income Distribution in Annandale, VA: 27.9% Earn $200,000 or More](household-income-distribution-annandale-va.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/annandale-va>
+- [Household Income Distribution in Arlington, TN: 23.9% Earn $200,000 or More](household-income-distribution-arlington-tn.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/arlington-tn>
+- [Household Income Distribution in Athens, AL: 10.3% Earn $200,000 or More](household-income-distribution-athens-al.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/athens-al>
+- [Household Income Distribution in Austintown, OH: 3.6% Earn $200,000 or More](household-income-distribution-austintown-oh.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/austintown-oh>
+- [Household Income Distribution in Banks County, GA: 5.3% Earn $200,000 or More](household-income-distribution-banks-county-ga.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/banks-county-ga>
+- [Household Income Distribution in Bates County, MO: 3.5% Earn $200,000 or More](household-income-distribution-bates-county-mo.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/bates-county-mo>
+- [Household Income Distribution in Beaver County, PA: 7.6% Earn $200,000 or More](household-income-distribution-beaver-county-pa.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/beaver-county-pa>
+- [Household Income Distribution in Bellingham, WA: 10.1% Earn $200,000 or More](household-income-distribution-bellingham-wa.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/bellingham-wa>
+- [Household Income Distribution in Berkeley, CA: 30.7% Earn $200,000 or More](household-income-distribution-berkeley-ca.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/berkeley-ca>
+- [Household Income Distribution in Big Horn County, WY](household-income-distribution-big-horn-county-wy.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/big-horn-county-wy>
+- [Household Income Distribution in Blennerhassett, WV](household-income-distribution-blennerhassett-wv.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/blennerhassett-wv>
+- [Household Income Distribution in Boone County, AR: 4.1% Earn $200,000 or More](household-income-distribution-boone-county-ar.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/boone-county-ar>
+- [Household Income Distribution in Box Elder, SD: 4.7% Earn $200,000 or More](household-income-distribution-box-elder-sd.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/box-elder-sd>
+- [Household Income Distribution in Bridgeport, CT: 6.3% Earn $200,000 or More](household-income-distribution-bridgeport-ct.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/bridgeport-ct>
+- [Household Income Distribution in Brooklyn Park, MN](household-income-distribution-brooklyn-park-mn.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/brooklyn-park-mn>
+- [Household Income Distribution in Buckhall, VA: 42.6% Earn $200,000 or More](household-income-distribution-buckhall-va.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/buckhall-va>
+- [Household Income Distribution in Burlington County, NJ](household-income-distribution-burlington-county-nj.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/burlington-county-nj>
+- [Household Income Distribution in Caldwell County, KY](household-income-distribution-caldwell-county-ky.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/caldwell-county-ky>
+- [Household Income Distribution in Camden County, NJ](household-income-distribution-camden-county-nj.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/camden-county-nj>
+- [Household Income Distribution in Carbon County, PA: 6.1% Earn $200,000 or More](household-income-distribution-carbon-county-pa.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/carbon-county-pa>
+- [Household Income Distribution in Carrollton, GA: 7.1% Earn $200,000 or More](household-income-distribution-carrollton-ga.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/carrollton-ga>
+- [Household Income Distribution in Castle Pines, CO: 47.7% Earn $200,000 or More](household-income-distribution-castle-pines-co.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/castle-pines-co>
+- [Household Income Distribution in Centerville, TN: 0.0% Earn $200,000 or More](household-income-distribution-centerville-tn.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/centerville-tn>
+- [Household Income Distribution in Charles Town, WV: 10.7% Earn $200,000 or More](household-income-distribution-charles-town-wv.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/charles-town-wv>
+- [Household Income Distribution in Chenango County, NY](household-income-distribution-chenango-county-ny.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/chenango-county-ny>
+- [Household Income Distribution in Chicopee, MA: 5.2% Earn $200,000 or More](household-income-distribution-chicopee-ma.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/chicopee-ma>
+- [Household Income Distribution in Claiborne County, TN](household-income-distribution-claiborne-county-tn.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/claiborne-county-tn>
+- [Household Income Distribution in Clay County, FL: 9.9% Earn $200,000 or More](household-income-distribution-clay-county-fl.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/clay-county-fl>
+- [Household Income Distribution in Clemson, SC: 7.8% Earn $200,000 or More](household-income-distribution-clemson-sc.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/clemson-sc>
+- [Household Income Distribution in Clovis, NM: 4.6% Earn $200,000 or More](household-income-distribution-clovis-nm.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/clovis-nm>
+- [Household Income Distribution in Collier County, FL](household-income-distribution-collier-county-fl.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/collier-county-fl>
+- [Household Income Distribution in Comanche County, KS](household-income-distribution-comanche-county-ks.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/comanche-county-ks>
+- [Household Income Distribution in Coosa County, AL: 2.9% Earn $200,000 or More](household-income-distribution-coosa-county-al.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/coosa-county-al>
+- [Household Income Distribution in Covington County, MS](household-income-distribution-covington-county-ms.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/covington-county-ms>
+- [Household Income Distribution in Creve Coeur, IL: 0.0% Earn $200,000 or More](household-income-distribution-creve-coeur-il.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/creve-coeur-il>
+- [Household Income Distribution in Cumberland County, TN](household-income-distribution-cumberland-county-tn.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/cumberland-county-tn>
+- [Household Income Distribution in Dallas, TX: 12.6% Earn $200,000 or More](household-income-distribution-dallas-tx.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/dallas-tx>
+- [Household Income Distribution in Dawson County, NE: 6.4% Earn $200,000 or More](household-income-distribution-dawson-county-ne.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/dawson-county-ne>
+- [Household Income Distribution in DeKalb County, GA](household-income-distribution-dekalb-county-ga.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/dekalb-county-ga>
+- [Household Income Distribution in Derry, NH: 11.5% Earn $200,000 or More](household-income-distribution-derry-nh.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/derry-nh>
+- [Household Income Distribution in Divide County, ND](household-income-distribution-divide-county-nd.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/divide-county-nd>
+- [Household Income Distribution in Douglasville, GA: 10.6% Earn $200,000 or More](household-income-distribution-douglasville-ga.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/douglasville-ga>
+- [Household Income Distribution in DuPage County, IL](household-income-distribution-dupage-county-il.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/dupage-county-il>
+- [Household Income Distribution in East Los Angeles, CA](household-income-distribution-east-los-angeles-ca.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/east-los-angeles-ca>
+- [Household Income Distribution in Edmonson County, KY](household-income-distribution-edmonson-county-ky.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/edmonson-county-ky>
+- [Household Income Distribution in Elk Grove Village, IL](household-income-distribution-elk-grove-village-il.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/elk-grove-village-il>
+- [Household Income Distribution in Emmet County, MI: 11.5% Earn $200,000 or More](household-income-distribution-emmet-county-mi.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/emmet-county-mi>
+- [Household Income Distribution in Estill County, KY: 2.4% Earn $200,000 or More](household-income-distribution-estill-county-ky.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/estill-county-ky>
+- [Household Income Distribution in Fairfield County, SC](household-income-distribution-fairfield-county-sc.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/fairfield-county-sc>
+- [Household Income Distribution in Fayette County, IA](household-income-distribution-fayette-county-ia.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/fayette-county-ia>
+- [Household Income Distribution in Flagler County, FL](household-income-distribution-flagler-county-fl.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/flagler-county-fl>
+- [Household Income Distribution in Fordyce, AR: 0.0% Earn $200,000 or More](household-income-distribution-fordyce-ar.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/fordyce-ar>
+- [Household Income Distribution in Fort Scott, KS: 3.8% Earn $200,000 or More](household-income-distribution-fort-scott-ks.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/fort-scott-ks>
+- [Household Income Distribution in Franklin County, IN](household-income-distribution-franklin-county-in.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/franklin-county-in>
+- [Household Income Distribution in Frederickson, WA: 13.2% Earn $200,000 or More](household-income-distribution-frederickson-wa.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/frederickson-wa>
+- [Household Income Distribution in Furnas County, NE: 2.4% Earn $200,000 or More](household-income-distribution-furnas-county-ne.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/furnas-county-ne>
+- [Household Income Distribution in Georgetown, TX: 13.0% Earn $200,000 or More](household-income-distribution-georgetown-tx.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/georgetown-tx>
+- [Household Income Distribution in Glen Cove, NY: 17.6% Earn $200,000 or More](household-income-distribution-glen-cove-ny.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/glen-cove-ny>
+- [Household Income Distribution in Gooding County, ID](household-income-distribution-gooding-county-id.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/gooding-county-id>
+- [Household Income Distribution in Grand Rapids, MI: 5.9% Earn $200,000 or More](household-income-distribution-grand-rapids-mi.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/grand-rapids-mi>
+- [Household Income Distribution in Great Falls, MT: 6.1% Earn $200,000 or More](household-income-distribution-great-falls-mt.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/great-falls-mt>
+- [Household Income Distribution in Greensboro, NC: 7.5% Earn $200,000 or More](household-income-distribution-greensboro-nc.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/greensboro-nc>
+- [Household Income Distribution in Groton, CT: 9.8% Earn $200,000 or More](household-income-distribution-groton-ct.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/groton-ct>
+- [Household Income Distribution in Hall County, TX: 6.1% Earn $200,000 or More](household-income-distribution-hall-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/hall-county-tx>
+- [Household Income Distribution in Hancock County, KY](household-income-distribution-hancock-county-ky.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/hancock-county-ky>
+- [Household Income Distribution in Harney County, OR: 6.5% Earn $200,000 or More](household-income-distribution-harney-county-or.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/harney-county-or>
+- [Household Income Distribution in Haskell County, OK](household-income-distribution-haskell-county-ok.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/haskell-county-ok>
+- [Household Income Distribution in Helemano, HI: 4.2% Earn $200,000 or More](household-income-distribution-helemano-hi.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/helemano-hi>
+- [Household Income Distribution in Hermiston, OR: 2.3% Earn $200,000 or More](household-income-distribution-hermiston-or.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/hermiston-or>
+- [Household Income Distribution in Hill County, TX: 5.7% Earn $200,000 or More](household-income-distribution-hill-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/hill-county-tx>
+- [Household Income Distribution in Holladay, UT: 24.9% Earn $200,000 or More](household-income-distribution-holladay-ut.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/holladay-ut>
+- [Household Income Distribution in Horizon West, FL: 24.1% Earn $200,000 or More](household-income-distribution-horizon-west-fl.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/horizon-west-fl>
+- [Household Income Distribution in Huerfano County, CO](household-income-distribution-huerfano-county-co.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/huerfano-county-co>
+- [Household Income Distribution in Iberia Parish, LA: 5.0% Earn $200,000 or More](household-income-distribution-iberia-parish-la.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/iberia-parish-la>
+- [Household Income Distribution in Iowa County, IA: 5.5% Earn $200,000 or More](household-income-distribution-iowa-county-ia.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/iowa-county-ia>
+- [Household Income Distribution in Jackson County, IL](household-income-distribution-jackson-county-il.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/jackson-county-il>
+- [Household Income Distribution in Jasper County, IA: 7.0% Earn $200,000 or More](household-income-distribution-jasper-county-ia.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/jasper-county-ia>
+- [Household Income Distribution in Jefferson County, WV](household-income-distribution-jefferson-county-wv.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/jefferson-county-wv>
+- [Household Income Distribution in Johnson County, WY](household-income-distribution-johnson-county-wy.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/johnson-county-wy>
+- [Household Income Distribution in Kalkaska County, MI](household-income-distribution-kalkaska-county-mi.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/kalkaska-county-mi>
+- [Household Income Distribution in Kenai, AK: 10.9% Earn $200,000 or More](household-income-distribution-kenai-ak.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/kenai-ak>
+- [Household Income Distribution in Kewaskum, WI: 1.2% Earn $200,000 or More](household-income-distribution-kewaskum-wi.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/kewaskum-wi>
+- [Household Income Distribution in Kiowa County, KS: 7.2% Earn $200,000 or More](household-income-distribution-kiowa-county-ks.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/kiowa-county-ks>
+- [Household Income Distribution in Kosciusko County, IN](household-income-distribution-kosciusko-county-in.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/kosciusko-county-in>
+- [Household Income Distribution in Lafayette County, MO](household-income-distribution-lafayette-county-mo.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/lafayette-county-mo>
+- [Household Income Distribution in Lake Norman of Iredell, NC](household-income-distribution-lake-norman-of-iredell-nc.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/lake-norman-of-iredell-nc>
+- [Household Income Distribution in Landover, MD: 7.5% Earn $200,000 or More](household-income-distribution-landover-md.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/landover-md>
+- [Household Income Distribution in Laurel, MD: 13.6% Earn $200,000 or More](household-income-distribution-laurel-md.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/laurel-md>
+- [Household Income Distribution in Leawood, KS: 46.2% Earn $200,000 or More](household-income-distribution-leawood-ks.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/leawood-ks>
+- [Household Income Distribution in Lenawee County, MI](household-income-distribution-lenawee-county-mi.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/lenawee-county-mi>
+- [Household Income Distribution in Liberal, KS: 4.6% Earn $200,000 or More](household-income-distribution-liberal-ks.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/liberal-ks>
+- [Household Income Distribution in Lincoln, ME: 1.3% Earn $200,000 or More](household-income-distribution-lincoln-me.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/lincoln-me>
+- [Household Income Distribution in Llano County, TX: 11.9% Earn $200,000 or More](household-income-distribution-llano-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/llano-county-tx>
+- [Household Income Distribution in Longview, TX: 5.8% Earn $200,000 or More](household-income-distribution-longview-tx.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/longview-tx>
+- [Household Income Distribution in Lucas County, OH: 7.0% Earn $200,000 or More](household-income-distribution-lucas-county-oh.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/lucas-county-oh>
+- [Household Income Distribution in Macon, MS: 0.2% Earn $200,000 or More](household-income-distribution-macon-ms.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/macon-ms>
+- [Household Income Distribution in Magoffin County, KY](household-income-distribution-magoffin-county-ky.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/magoffin-county-ky>
+- [Household Income Distribution in Mansfield, TX: 23.0% Earn $200,000 or More](household-income-distribution-mansfield-tx.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/mansfield-tx>
+- [Household Income Distribution in Marion, IA: 11.5% Earn $200,000 or More](household-income-distribution-marion-ia.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/marion-ia>
+- [Household Income Distribution in Maryland Heights, MO](household-income-distribution-maryland-heights-mo.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/maryland-heights-mo>
+- [Household Income Distribution in McCone County, MT: 3.3% Earn $200,000 or More](household-income-distribution-mccone-county-mt.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/mccone-county-mt>
+- [Household Income Distribution in McNair, VA: 22.5% Earn $200,000 or More](household-income-distribution-mcnair-va.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/mcnair-va>
+- [Household Income Distribution in Mellette County, SD](household-income-distribution-mellette-county-sd.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/mellette-county-sd>
+- [Household Income Distribution in Merrimack County, NH](household-income-distribution-merrimack-county-nh.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/merrimack-county-nh>
+- [Household Income Distribution in Midland, TX: 18.0% Earn $200,000 or More](household-income-distribution-midland-tx.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/midland-tx>
+- [Household Income Distribution in Milton, MA: 46.0% Earn $200,000 or More](household-income-distribution-milton-ma.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/milton-ma>
+- [Household Income Distribution in Mitchell County, GA](household-income-distribution-mitchell-county-ga.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/mitchell-county-ga>
+- [Household Income Distribution in Monroe County, PA](household-income-distribution-monroe-county-pa.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/monroe-county-pa>
+- [Household Income Distribution in Montgomery County, PA](household-income-distribution-montgomery-county-pa.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/montgomery-county-pa>
+- [Household Income Distribution in Morgan County, OH: 2.9% Earn $200,000 or More](household-income-distribution-morgan-county-oh.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/morgan-county-oh>
+- [Household Income Distribution in Mount Union, PA: 0.5% Earn $200,000 or More](household-income-distribution-mount-union-pa.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/mount-union-pa>
+- [Household Income Distribution in Muskegon County, MI](household-income-distribution-muskegon-county-mi.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/muskegon-county-mi>
+- [Household Income Distribution in Nellis AFB, NV: 0.0% Earn $200,000 or More](household-income-distribution-nellis-afb-nv.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/nellis-afb-nv>
+- [Household Income Distribution in New Iberia, LA: 4.4% Earn $200,000 or More](household-income-distribution-new-iberia-la.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/new-iberia-la>
+- [Household Income Distribution in Newport, SC: 18.2% Earn $200,000 or More](household-income-distribution-newport-sc.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/newport-sc>
+- [Household Income Distribution in Nome, AK: 19.2% Earn $200,000 or More](household-income-distribution-nome-ak.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/nome-ak>
+- [Household Income Distribution in North Platte, NE: 2.6% Earn $200,000 or More](household-income-distribution-north-platte-ne.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/north-platte-ne>
+- [Household Income Distribution in Norwalk, CT: 22.2% Earn $200,000 or More](household-income-distribution-norwalk-ct.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/norwalk-ct>
+- [Household Income Distribution in Oakville, MO: 17.1% Earn $200,000 or More](household-income-distribution-oakville-mo.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/oakville-mo>
+- [Household Income Distribution in Okauchee Lake, WI](household-income-distribution-okauchee-lake-wi.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/okauchee-lake-wi>
+- [Household Income Distribution in Ontario, CA: 10.9% Earn $200,000 or More](household-income-distribution-ontario-ca.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/ontario-ca>
+- [Household Income Distribution in Osage City, KS: 0.6% Earn $200,000 or More](household-income-distribution-osage-city-ks.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/osage-city-ks>
+- [Household Income Distribution in Overland, MO: 4.2% Earn $200,000 or More](household-income-distribution-overland-mo.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/overland-mo>
+- [Household Income Distribution in Palmetto, GA: 0.6% Earn $200,000 or More](household-income-distribution-palmetto-ga.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/palmetto-ga>
+- [Household Income Distribution in Pasadena, CA: 23.5% Earn $200,000 or More](household-income-distribution-pasadena-ca.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/pasadena-ca>
+- [Household Income Distribution in Pelham, AL: 15.0% Earn $200,000 or More](household-income-distribution-pelham-al.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/pelham-al>
+- [Household Income Distribution in Perry County, PA: 7.7% Earn $200,000 or More](household-income-distribution-perry-county-pa.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/perry-county-pa>
+- [Household Income Distribution in Picayune, MS: 2.9% Earn $200,000 or More](household-income-distribution-picayune-ms.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/picayune-ms>
+- [Household Income Distribution in Pine Hills, FL: 2.5% Earn $200,000 or More](household-income-distribution-pine-hills-fl.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/pine-hills-fl>
+- [Household Income Distribution in Pleasant Ridge, MI](household-income-distribution-pleasant-ridge-mi.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/pleasant-ridge-mi>
+- [Household Income Distribution in Pompano Beach, FL: 7.4% Earn $200,000 or More](household-income-distribution-pompano-beach-fl.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/pompano-beach-fl>
+- [Household Income Distribution in Potomac, MD: 57.7% Earn $200,000 or More](household-income-distribution-potomac-md.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/potomac-md>
+- [Household Income Distribution in Presque Isle, ME: 2.4% Earn $200,000 or More](household-income-distribution-presque-isle-me.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/presque-isle-me>
+- [Household Income Distribution in Pullman, WA: 7.7% Earn $200,000 or More](household-income-distribution-pullman-wa.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/pullman-wa>
+- [Household Income Distribution in Ralston, NE: 6.2% Earn $200,000 or More](household-income-distribution-ralston-ne.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/ralston-ne>
+- [Household Income Distribution in Rayville, LA: 0.9% Earn $200,000 or More](household-income-distribution-rayville-la.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/rayville-la>
+- [Household Income Distribution in Rhea County, TN: 4.1% Earn $200,000 or More](household-income-distribution-rhea-county-tn.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/rhea-county-tn>
+- [Household Income Distribution in Rio Blanco County, CO](household-income-distribution-rio-blanco-county-co.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/rio-blanco-county-co>
+- [Household Income Distribution in Rochester Hills, MI](household-income-distribution-rochester-hills-mi.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/rochester-hills-mi>
+- [Household Income Distribution in Rolla, MO: 3.1% Earn $200,000 or More](household-income-distribution-rolla-mo.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/rolla-mo>
+- [Household Income Distribution in Rush County, IN: 3.0% Earn $200,000 or More](household-income-distribution-rush-county-in.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/rush-county-in>
+- [Household Income Distribution in Saline County, IL: 5.3% Earn $200,000 or More](household-income-distribution-saline-county-il.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/saline-county-il>
+- [Household Income Distribution in San Mateo County, CA](household-income-distribution-san-mateo-county-ca.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/san-mateo-county-ca>
+- [Household Income Distribution in Santa Teresa, NM: 3.4% Earn $200,000 or More](household-income-distribution-santa-teresa-nm.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/santa-teresa-nm>
+- [Household Income Distribution in Scioto County, OH: 3.7% Earn $200,000 or More](household-income-distribution-scioto-county-oh.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/scioto-county-oh>
+- [Household Income Distribution in Seminole County, FL](household-income-distribution-seminole-county-fl.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/seminole-county-fl>
+- [Household Income Distribution in Shawnee, KS: 20.6% Earn $200,000 or More](household-income-distribution-shawnee-ks.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/shawnee-ks>
+- [Household Income Distribution in Sherman County, TX](household-income-distribution-sherman-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/sherman-county-tx>
+- [Household Income Distribution in Simsbury Center, CT](household-income-distribution-simsbury-center-ct.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/simsbury-center-ct>
+- [Household Income Distribution in Snow Hill, MD: 3.5% Earn $200,000 or More](household-income-distribution-snow-hill-md.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/snow-hill-md>
+- [Household Income Distribution in South Jordan, UT: 26.8% Earn $200,000 or More](household-income-distribution-south-jordan-ut.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/south-jordan-ut>
+- [Household Income Distribution in Sparks, TX: 0.0% Earn $200,000 or More](household-income-distribution-sparks-tx.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/sparks-tx>
+- [Household Income Distribution in St. Anthony, ID: 1.6% Earn $200,000 or More](household-income-distribution-st-anthony-id.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/st-anthony-id>
+- [Household Income Distribution in St. Lucie County, FL](household-income-distribution-st-lucie-county-fl.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/st-lucie-county-fl>
+- [Household Income Distribution in Staunton city, VA: 4.5% Earn $200,000 or More](household-income-distribution-staunton-city-va.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/staunton-city-va>
+- [Household Income Distribution in Stone County, MS: 3.2% Earn $200,000 or More](household-income-distribution-stone-county-ms.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/stone-county-ms>
+- [Household Income Distribution in Summit, AZ: 1.2% Earn $200,000 or More](household-income-distribution-summit-az.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/summit-az>
+- [Household Income Distribution in Sussex, WI: 23.3% Earn $200,000 or More](household-income-distribution-sussex-wi.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/sussex-wi>
+- [Household Income Distribution in Taos, NM: 10.0% Earn $200,000 or More](household-income-distribution-taos-nm.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/taos-nm>
+- [Household Income Distribution in Terry County, TX: 2.1% Earn $200,000 or More](household-income-distribution-terry-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/terry-county-tx>
+- [Household Income Distribution in Tilton, IL: 0.0% Earn $200,000 or More](household-income-distribution-tilton-il.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/tilton-il>
+- [Household Income Distribution in Topsham, ME: 15.0% Earn $200,000 or More](household-income-distribution-topsham-me.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/topsham-me>
+- [Household Income Distribution in Trumann, AR: 1.3% Earn $200,000 or More](household-income-distribution-trumann-ar.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/trumann-ar>
+- [Household Income Distribution in Tyrrell County, NC](household-income-distribution-tyrrell-county-nc.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/tyrrell-county-nc>
+- [Household Income Distribution in University Park, MD](household-income-distribution-university-park-md.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/university-park-md>
+- [Household Income Distribution in Van Buren, AR: 3.2% Earn $200,000 or More](household-income-distribution-van-buren-ar.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/van-buren-ar>
+- [Household Income Distribution in Village of Grosse Pointe Shores, MI](household-income-distribution-village-of-grosse-pointe-shores-mi.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/village-of-grosse-pointe-shores-mi>
+- [Household Income Distribution in Waimalu, HI: 13.1% Earn $200,000 or More](household-income-distribution-waimalu-hi.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/waimalu-hi>
+- [Household Income Distribution in Ward, AR: 2.8% Earn $200,000 or More](household-income-distribution-ward-ar.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/ward-ar>
+- [Household Income Distribution in Washington County, AR](household-income-distribution-washington-county-ar.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/washington-county-ar>
+- [Household Income Distribution in Washoe Valley, NV](household-income-distribution-washoe-valley-nv.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/washoe-valley-nv>
+- [Household Income Distribution in Wayne County, MO: 1.3% Earn $200,000 or More](household-income-distribution-wayne-county-mo.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/wayne-county-mo>
+- [Household Income Distribution in Welby, CO: 4.9% Earn $200,000 or More](household-income-distribution-welby-co.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/welby-co>
+- [Household Income Distribution in West Lafayette, IN](household-income-distribution-west-lafayette-in.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/west-lafayette-in>
+- [Household Income Distribution in Westminster, CO: 16.4% Earn $200,000 or More](household-income-distribution-westminster-co.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/westminster-co>
+- [Household Income Distribution in White County, TN: 3.2% Earn $200,000 or More](household-income-distribution-white-county-tn.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/white-county-tn>
+- [Household Income Distribution in Wilkinsburg, PA: 4.1% Earn $200,000 or More](household-income-distribution-wilkinsburg-pa.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/wilkinsburg-pa>
+- [Household Income Distribution in Winchester, KY: 3.6% Earn $200,000 or More](household-income-distribution-winchester-ky.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/winchester-ky>
+- [Household Income Distribution in Winston-Salem, NC: 8.0% Earn $200,000 or More](household-income-distribution-winston-salem-nc.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/winston-salem-nc>
+- [Household Income Distribution in Woodson County, KS](household-income-distribution-woodson-county-ks.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/woodson-county-ks>
+- [Household Income Distribution in Yancey County, NC: 6.6% Earn $200,000 or More](household-income-distribution-yancey-county-nc.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/yancey-county-nc>
+- [Household Income Distribution in Zapata County, TX: 0.7% Earn $200,000 or More](household-income-distribution-zapata-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/zapata-county-tx>
+- [Household Size in ZIP Code 01902 (Lynn, MA): 31.8% Live Alone](household-size-01902.md) — source: <https://www.aptologia.com/us/studies/household-size/01902>
+- [Household Size in ZIP Code 02302 (Brockton, MA): 18.1% Live Alone](household-size-02302.md) — source: <https://www.aptologia.com/us/studies/household-size/02302>
+- [Household Size in ZIP Code 02857 (North Scituate, RI): 20.4% Live Alone](household-size-02857.md) — source: <https://www.aptologia.com/us/studies/household-size/02857>
+- [Household Size in ZIP Code 02919 (Johnston, RI): 29.4% Live Alone](household-size-02919.md) — source: <https://www.aptologia.com/us/studies/household-size/02919>
+- [Household Size in ZIP Code 03242 (Henniker, NH): 21.5% Live Alone](household-size-03242.md) — source: <https://www.aptologia.com/us/studies/household-size/03242>
+- [Household Size in ZIP Code 03848 (Kingston, NH): 31.2% Live Alone](household-size-03848.md) — source: <https://www.aptologia.com/us/studies/household-size/03848>
+- [Household Size in ZIP Code 04084 (Standish, ME): 19.8% Live Alone](household-size-04084.md) — source: <https://www.aptologia.com/us/studies/household-size/04084>
+- [Household Size in ZIP Code 04530 (Bath, ME): 34.4% Live Alone](household-size-04530.md) — source: <https://www.aptologia.com/us/studies/household-size/04530>
+- [Household Size in ZIP Code 05261 (Pownal, VT): 40.7% Live Alone](household-size-05261.md) — source: <https://www.aptologia.com/us/studies/household-size/05261>
+- [Household Size in ZIP Code 05661 (Morrisville, VT): 28.6% Live Alone](household-size-05661.md) — source: <https://www.aptologia.com/us/studies/household-size/05661>
+- [Household Size in ZIP Code 06053 (New Britain, CT): 31.4% Live Alone](household-size-06053.md) — source: <https://www.aptologia.com/us/studies/household-size/06053>
+- [Household Size in ZIP Code 06512 (New Haven, CT): 35.1% Live Alone](household-size-06512.md) — source: <https://www.aptologia.com/us/studies/household-size/06512>
+- [Household Size in ZIP Code 07003 (Bloomfield, NJ): 30.3% Live Alone](household-size-07003.md) — source: <https://www.aptologia.com/us/studies/household-size/07003>
+- [Household Size in ZIP Code 07728 (Freehold, NJ): 25.4% Live Alone](household-size-07728.md) — source: <https://www.aptologia.com/us/studies/household-size/07728>
+- [Household Size in ZIP Code 08844 (Hillsborough, NJ): 20.6% Live Alone](household-size-08844.md) — source: <https://www.aptologia.com/us/studies/household-size/08844>
+- [Household Size in ZIP Code 10701 (Yonkers, NY): 32.4% Live Alone](household-size-10701.md) — source: <https://www.aptologia.com/us/studies/household-size/10701>
+- [Household Size in ZIP Code 11375 (Forest Hills, NY): 36.0% Live Alone](household-size-11375.md) — source: <https://www.aptologia.com/us/studies/household-size/11375>
+- [Household Size in ZIP Code 17404 (York, PA): 28.1% Live Alone](household-size-17404.md) — source: <https://www.aptologia.com/us/studies/household-size/17404>
+- [Household Size in ZIP Code 19139 (Philadelphia, PA): 41.3% Live Alone](household-size-19139.md) — source: <https://www.aptologia.com/us/studies/household-size/19139>
+- [Household Size in ZIP Code 19804 (Wilmington, DE): 31.6% Live Alone](household-size-19804.md) — source: <https://www.aptologia.com/us/studies/household-size/19804>
+- [Household Size in ZIP Code 19973 (Seaford, DE): 26.3% Live Alone](household-size-19973.md) — source: <https://www.aptologia.com/us/studies/household-size/19973>
+- [Household Size in ZIP Code 20170 (Herndon, VA): 15.3% Live Alone](household-size-20170.md) — source: <https://www.aptologia.com/us/studies/household-size/20170>
+- [Household Size in ZIP Code 21009 (Abingdon, MD): 20.7% Live Alone](household-size-21009.md) — source: <https://www.aptologia.com/us/studies/household-size/21009>
+- [Household Size in ZIP Code 21401 (Annapolis, MD): 40.0% Live Alone](household-size-21401.md) — source: <https://www.aptologia.com/us/studies/household-size/21401>
+- [Household Size in ZIP Code 23059 (Glen Allen, VA): 20.8% Live Alone](household-size-23059.md) — source: <https://www.aptologia.com/us/studies/household-size/23059>
+- [Household Size in ZIP Code 24018 (Roanoke, VA): 29.3% Live Alone](household-size-24018.md) — source: <https://www.aptologia.com/us/studies/household-size/24018>
+- [Household Size in ZIP Code 25430 (Kearneysville, WV): 20.7% Live Alone](household-size-25430.md) — source: <https://www.aptologia.com/us/studies/household-size/25430>
+- [Household Size in ZIP Code 26416 (Philippi, WV): 26.8% Live Alone](household-size-26416.md) — source: <https://www.aptologia.com/us/studies/household-size/26416>
+- [Household Size in ZIP Code 27540 (Holly Springs, NC): 13.9% Live Alone](household-size-27540.md) — source: <https://www.aptologia.com/us/studies/household-size/27540>
+- [Household Size in ZIP Code 28215 (Charlotte, NC): 28.0% Live Alone](household-size-28215.md) — source: <https://www.aptologia.com/us/studies/household-size/28215>
+- [Household Size in ZIP Code 29229 (Columbia, SC): 26.2% Live Alone](household-size-29229.md) — source: <https://www.aptologia.com/us/studies/household-size/29229>
+- [Household Size in ZIP Code 29617 (Greenville, SC): 31.0% Live Alone](household-size-29617.md) — source: <https://www.aptologia.com/us/studies/household-size/29617>
+- [Household Size in ZIP Code 30034 (Decatur, GA): 36.9% Live Alone](household-size-30034.md) — source: <https://www.aptologia.com/us/studies/household-size/30034>
+- [Household Size in ZIP Code 30157 (Dallas, GA): 14.9% Live Alone](household-size-30157.md) — source: <https://www.aptologia.com/us/studies/household-size/30157>
+- [Household Size in ZIP Code 31907 (Columbus, GA): 36.0% Live Alone](household-size-31907.md) — source: <https://www.aptologia.com/us/studies/household-size/31907>
+- [Household Size in ZIP Code 33025 (Hollywood, FL): 25.2% Live Alone](household-size-33025.md) — source: <https://www.aptologia.com/us/studies/household-size/33025>
+- [Household Size in ZIP Code 34221 (Palmetto, FL): 23.6% Live Alone](household-size-34221.md) — source: <https://www.aptologia.com/us/studies/household-size/34221>
+- [Household Size in ZIP Code 35601 (Decatur, AL): 37.5% Live Alone](household-size-35601.md) — source: <https://www.aptologia.com/us/studies/household-size/35601>
+- [Household Size in ZIP Code 36527 (Spanish Fort, AL): 22.4% Live Alone](household-size-36527.md) — source: <https://www.aptologia.com/us/studies/household-size/36527>
+- [Household Size in ZIP Code 37130 (Murfreesboro, TN): 32.1% Live Alone](household-size-37130.md) — source: <https://www.aptologia.com/us/studies/household-size/37130>
+- [Household Size in ZIP Code 37920 (Knoxville, TN): 30.9% Live Alone](household-size-37920.md) — source: <https://www.aptologia.com/us/studies/household-size/37920>
+- [Household Size in ZIP Code 38672 (Southaven, MS): 15.7% Live Alone](household-size-38672.md) — source: <https://www.aptologia.com/us/studies/household-size/38672>
+- [Household Size in ZIP Code 39367 (Waynesboro, MS): 31.7% Live Alone](household-size-39367.md) — source: <https://www.aptologia.com/us/studies/household-size/39367>
+- [Household Size in ZIP Code 40047 (Mount Washington, KY): 20.5% Live Alone](household-size-40047.md) — source: <https://www.aptologia.com/us/studies/household-size/40047>
+- [Household Size in ZIP Code 40503 (Lexington, KY): 32.4% Live Alone](household-size-40503.md) — source: <https://www.aptologia.com/us/studies/household-size/40503>
+- [Household Size in ZIP Code 42420 (Henderson, KY): 32.6% Live Alone](household-size-42420.md) — source: <https://www.aptologia.com/us/studies/household-size/42420>
+- [Household Size in ZIP Code 44035 (Elyria, OH): 35.2% Live Alone](household-size-44035.md) — source: <https://www.aptologia.com/us/studies/household-size/44035>
+- [Household Size in ZIP Code 45150 (Milford, OH): 29.2% Live Alone](household-size-45150.md) — source: <https://www.aptologia.com/us/studies/household-size/45150>
+- [Household Size in ZIP Code 46220 (Indianapolis, IN): 33.5% Live Alone](household-size-46220.md) — source: <https://www.aptologia.com/us/studies/household-size/46220>
+- [Household Size in ZIP Code 46902 (Kokomo, IN): 33.8% Live Alone](household-size-46902.md) — source: <https://www.aptologia.com/us/studies/household-size/46902>
+- [Household Size in ZIP Code 48126 (Dearborn, MI): 29.4% Live Alone](household-size-48126.md) — source: <https://www.aptologia.com/us/studies/household-size/48126>
+- [Household Size in ZIP Code 48706 (Bay City, MI): 33.6% Live Alone](household-size-48706.md) — source: <https://www.aptologia.com/us/studies/household-size/48706>
+- [Household Size in ZIP Code 50036 (Boone, IA): 29.0% Live Alone](household-size-50036.md) — source: <https://www.aptologia.com/us/studies/household-size/50036>
+- [Household Size in ZIP Code 51103 (Sioux City, IA): 30.2% Live Alone](household-size-51103.md) — source: <https://www.aptologia.com/us/studies/household-size/51103>
+- [Household Size in ZIP Code 52807 (Davenport, IA): 39.1% Live Alone](household-size-52807.md) — source: <https://www.aptologia.com/us/studies/household-size/52807>
+- [Household Size in ZIP Code 53402 (Racine, WI): 32.4% Live Alone](household-size-53402.md) — source: <https://www.aptologia.com/us/studies/household-size/53402>
+- [Household Size in ZIP Code 54880 (Superior, WI): 39.2% Live Alone](household-size-54880.md) — source: <https://www.aptologia.com/us/studies/household-size/54880>
+- [Household Size in ZIP Code 55126 (Saint Paul, MN): 31.7% Live Alone](household-size-55126.md) — source: <https://www.aptologia.com/us/studies/household-size/55126>
+- [Household Size in ZIP Code 55446 (Minneapolis, MN): 23.4% Live Alone](household-size-55446.md) — source: <https://www.aptologia.com/us/studies/household-size/55446>
+- [Household Size in ZIP Code 57064 (Tea, SD): 11.4% Live Alone](household-size-57064.md) — source: <https://www.aptologia.com/us/studies/household-size/57064>
+- [Household Size in ZIP Code 57555 (Mission, SD): 33.7% Live Alone](household-size-57555.md) — source: <https://www.aptologia.com/us/studies/household-size/57555>
+- [Household Size in ZIP Code 58072 (Valley City, ND): 43.8% Live Alone](household-size-58072.md) — source: <https://www.aptologia.com/us/studies/household-size/58072>
+- [Household Size in ZIP Code 58503 (Bismarck, ND): 30.4% Live Alone](household-size-58503.md) — source: <https://www.aptologia.com/us/studies/household-size/58503>
+- [Household Size in ZIP Code 59044 (Laurel, MT): 25.2% Live Alone](household-size-59044.md) — source: <https://www.aptologia.com/us/studies/household-size/59044>
+- [Household Size in ZIP Code 59711 (Anaconda, MT): 43.4% Live Alone](household-size-59711.md) — source: <https://www.aptologia.com/us/studies/household-size/59711>
+- [Household Size in ZIP Code 59923 (Libby, MT): 38.4% Live Alone](household-size-59923.md) — source: <https://www.aptologia.com/us/studies/household-size/59923>
+- [Household Size in ZIP Code 60563 (Naperville, IL): 32.7% Live Alone](household-size-60563.md) — source: <https://www.aptologia.com/us/studies/household-size/60563>
+- [Household Size in ZIP Code 60657 (Chicago, IL): 50.8% Live Alone](household-size-60657.md) — source: <https://www.aptologia.com/us/studies/household-size/60657>
+- [Household Size in ZIP Code 63303 (Saint Charles, MO): 32.1% Live Alone](household-size-63303.md) — source: <https://www.aptologia.com/us/studies/household-size/63303>
+- [Household Size in ZIP Code 64850 (Neosho, MO): 27.7% Live Alone](household-size-64850.md) — source: <https://www.aptologia.com/us/studies/household-size/64850>
+- [Household Size in ZIP Code 66112 (Kansas City, KS): 32.6% Live Alone](household-size-66112.md) — source: <https://www.aptologia.com/us/studies/household-size/66112>
+- [Household Size in ZIP Code 67204 (Wichita, KS): 28.0% Live Alone](household-size-67204.md) — source: <https://www.aptologia.com/us/studies/household-size/67204>
+- [Household Size in ZIP Code 68102 (Omaha, NE): 67.0% Live Alone](household-size-68102.md) — source: <https://www.aptologia.com/us/studies/household-size/68102>
+- [Household Size in ZIP Code 68467 (York, NE): 32.6% Live Alone](household-size-68467.md) — source: <https://www.aptologia.com/us/studies/household-size/68467>
+- [Household Size in ZIP Code 70003 (Metairie, LA): 31.5% Live Alone](household-size-70003.md) — source: <https://www.aptologia.com/us/studies/household-size/70003>
+- [Household Size in ZIP Code 70506 (Lafayette, LA): 38.5% Live Alone](household-size-70506.md) — source: <https://www.aptologia.com/us/studies/household-size/70506>
+- [Household Size in ZIP Code 71203 (Monroe, LA): 36.4% Live Alone](household-size-71203.md) — source: <https://www.aptologia.com/us/studies/household-size/71203>
+- [Household Size in ZIP Code 72117 (North Little Rock, AR): 42.9% Live Alone](household-size-72117.md) — source: <https://www.aptologia.com/us/studies/household-size/72117>
+- [Household Size in ZIP Code 72756 (Rogers, AR): 27.2% Live Alone](household-size-72756.md) — source: <https://www.aptologia.com/us/studies/household-size/72756>
+- [Household Size in ZIP Code 73115 (Oklahoma City, OK): 36.1% Live Alone](household-size-73115.md) — source: <https://www.aptologia.com/us/studies/household-size/73115>
+- [Household Size in ZIP Code 74105 (Tulsa, OK): 41.3% Live Alone](household-size-74105.md) — source: <https://www.aptologia.com/us/studies/household-size/74105>
+- [Household Size in ZIP Code 75211 (Dallas, TX): 19.7% Live Alone](household-size-75211.md) — source: <https://www.aptologia.com/us/studies/household-size/75211>
+- [Household Size in ZIP Code 77845 (College Station, TX): 27.5% Live Alone](household-size-77845.md) — source: <https://www.aptologia.com/us/studies/household-size/77845>
+- [Household Size in ZIP Code 80013 (Aurora, CO): 19.3% Live Alone](household-size-80013.md) — source: <https://www.aptologia.com/us/studies/household-size/80013>
+- [Household Size in ZIP Code 80233 (Denver, CO): 23.0% Live Alone](household-size-80233.md) — source: <https://www.aptologia.com/us/studies/household-size/80233>
+- [Household Size in ZIP Code 81007 (Pueblo, CO): 17.1% Live Alone](household-size-81007.md) — source: <https://www.aptologia.com/us/studies/household-size/81007>
+- [Household Size in ZIP Code 82721 (Moorcroft, WY): 26.8% Live Alone](household-size-82721.md) — source: <https://www.aptologia.com/us/studies/household-size/82721>
+- [Household Size in ZIP Code 83336 (Heyburn, ID): 24.5% Live Alone](household-size-83336.md) — source: <https://www.aptologia.com/us/studies/household-size/83336>
+- [Household Size in ZIP Code 83661 (Payette, ID): 25.9% Live Alone](household-size-83661.md) — source: <https://www.aptologia.com/us/studies/household-size/83661>
+- [Household Size in ZIP Code 84025 (Farmington, UT): 15.0% Live Alone](household-size-84025.md) — source: <https://www.aptologia.com/us/studies/household-size/84025>
+- [Household Size in ZIP Code 84107 (Salt Lake City, UT): 34.8% Live Alone](household-size-84107.md) — source: <https://www.aptologia.com/us/studies/household-size/84107>
+- [Household Size in ZIP Code 84790 (Saint George, UT): 20.6% Live Alone](household-size-84790.md) — source: <https://www.aptologia.com/us/studies/household-size/84790>
+- [Household Size in ZIP Code 85226 (Chandler, AZ): 23.4% Live Alone](household-size-85226.md) — source: <https://www.aptologia.com/us/studies/household-size/85226>
+- [Household Size in ZIP Code 85706 (Tucson, AZ): 19.9% Live Alone](household-size-85706.md) — source: <https://www.aptologia.com/us/studies/household-size/85706>
+- [Household Size in ZIP Code 87124 (Rio Rancho, NM): 24.1% Live Alone](household-size-87124.md) — source: <https://www.aptologia.com/us/studies/household-size/87124>
+- [Household Size in ZIP Code 88030 (Deming, NM): 34.4% Live Alone](household-size-88030.md) — source: <https://www.aptologia.com/us/studies/household-size/88030>
+- [Household Size in ZIP Code 89103 (Las Vegas, NV): 41.4% Live Alone](household-size-89103.md) — source: <https://www.aptologia.com/us/studies/household-size/89103>
+- [Household Size in ZIP Code 89179 (Las Vegas, NV): 10.9% Live Alone](household-size-89179.md) — source: <https://www.aptologia.com/us/studies/household-size/89179>
