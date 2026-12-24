@@ -1,0 +1,108 @@
+---
+title: "Year Homes Were Built in ZIP Code 02837 (Little Compton, RI)"
+description: "In ZIP Code 02837 (Little Compton, RI), 10.8% of homes were built in 2010 or later. That is 0.6 percentage points below the U.S. share (11.4%). ZIP 02"
+---
+
+# Year Homes Were Built in ZIP Code 02837 (Little Compton, RI)
+
+In ZIP Code 02837 (Little Compton, RI), 10.8% of homes were built in 2010 or later. That is 0.6 percentage points below the U.S. share (11.4%). ZIP 02837 has…
+
+In ZIP Code 02837 (Little Compton, RI), 10.8% of homes were built in 2010 or later. That is 0.6 percentage points below the U.S. share (11.4%).
+
+ZIP 02837 has the 6th highest share of 63 Rhode Island ZIP codes.
+
+It is the highest of the 6 ZIP codes measured in Newport County.
+
+It also stands out on “1940–1949”: 10.9%, against 4.4% nationwide.
+
+## How it compares
+
+ZIP 02837 10.8% Newport County 4.7% Rhode Island 4.4% United States 11.4%
+
+## The full picture in ZIP 02837
+
+The dark line marks the U.S. share.
+
+2020 or later 2.0% 2010–2019 8.8% 2000–2009 16.5% 1990–1999 3.7% 1980–1989 12.1% 1970–1979 6.3% 1960–1969 7.5% 1950–1959 11.6% 1940–1949 10.9% 1939 or earlier 20.6% Group Homes Share Rhode Island U.S.
+
+2020 or later 47 2.0% 0.7% 2.0%
+
+2010–2019 206 8.8% 3.7% 9.4%
+
+2000–2009 386 16.5% 6.1% 13.6%
+
+1990–1999 87 3.7% 7.0% 12.4%
+
+1980–1989 283 12.1% 11.6% 12.9%
+
+1970–1979 147 6.3% 11.9% 14.2%
+
+1960–1969 176 7.5% 10.8% 9.9%
+
+1950–1959 271 11.6% 11.9% 9.5%
+
+1940–1949 256 10.9% 6.2% 4.4%
+
+1939 or earlier 481 20.6% 30.1% 11.7%
+
+## Where ZIP 02837 falls among Rhode Island ZIP codes
+
+Each bar counts Rhode Island ZIP codes. The purple bar is where ZIP 02837 falls. The ends group the lowest and highest 1%.
+
+## ZIP 02837's statistical twins
+
+We compared ZIP 02837 with 65 other Rhode Island ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 02835.
+
+ZIP code Residents Share of homes built since 2010
+
+ZIP 02837 3,584 10.8%
+
+ZIP 02835 5,534 5.5%
+
+ZIP 02879 21,802 8.7%
+
+ZIP 02871 17,488 4.2%
+
+ZIP 02882 13,091 6.5%
+
+ZIP 02891 21,587 6.8%
+
+## What else is unusual about ZIP 02837
+
+Measure ZIP 02837 Against U.S. ZIP codes
+
+Share of residents without health insurance 0.2% lower than about 99%
+
+Share of remote workers aged 25 to 44 16.0% lower than about 99%
+
+Median age 60.3 years higher than about 98%
+
+Share of households that moved in since 2020 8.6% lower than about 97%
+
+Share of households that rent 6.2% lower than about 97%
+
+Share of vacant homes kept for seasonal use 93.9% higher than about 97%
+
+## Highest and lowest in Newport County
+
+ZIP code Share of homes built since 2010
+
+ZIP 02837 10.8%
+
+ZIP 02835 5.5%
+
+ZIP 02842 5.2%
+
+ZIP 02878 5.0%
+
+ZIP 02871 4.2%
+
+ZIP 02840 3.1%
+
+6 ZIP codes in Newport County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/year-homes-were-built/02837](https://www.aptologia.com/us/studies/year-homes-were-built/02837)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
