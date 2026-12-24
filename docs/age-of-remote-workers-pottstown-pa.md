@@ -1,0 +1,92 @@
+---
+title: "The Age of Remote Workers in Pottstown, PA: 52.8% Are 25 to 44"
+description: "In Pottstown, PA, 52.8% of people who work from home are 25 to 44. That is 5.5 percentage points above the U.S. share (47.3%). It also stands out on “"
+---
+
+# The Age of Remote Workers in Pottstown, PA: 52.8% Are 25 to 44
+
+In Pottstown, PA, 52.8% of people who work from home are 25 to 44. That is 5.5 percentage points above the U.S. share (47.3%). It also stands out on “16–24”…
+
+# The Age of Remote Workers in Pottstown, PA
+
+In Pottstown, PA, 52.8% of people who work from home are 25 to 44. That is 5.5 percentage points above the U.S. share (47.3%).
+
+It also stands out on “16–24”: 0.3%, against 6.4% nationwide.
+
+Pottstown has the 60th highest share of 188 Pennsylvania cities and towns.
+
+## How it compares
+
+Pottstown 52.8% Montgomery County 44.6% Pennsylvania 46.5% United States 47.3%
+
+## The full picture in Pottstown
+
+The dark line marks the U.S. share.
+
+16–24 0.3% 25–44 52.8% 45–54 19.9% 55–59 12.9% 60–64 7.8% 65 and older 6.3% Group People Share Pennsylvania U.S.
+
+16–24 4 0.3% 6.5% 6.4%
+
+25–44 606 52.8% 46.5% 47.3%
+
+45–54 228 19.9% 21.5% 21.5%
+
+55–59 148 12.9% 10.0% 9.5%
+
+60–64 90 7.8% 8.2% 7.8%
+
+65 and older 72 6.3% 7.3% 7.6%
+
+## Where Pottstown falls among Pennsylvania cities and towns
+
+Each bar counts Pennsylvania cities and towns. The purple bar is where Pottstown falls. The ends group the lowest and highest 1%.
+
+## Pottstown's statistical twins
+
+We compared Pottstown with 996 other Pennsylvania cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Coatesville.
+
+City or town Residents Share of remote workers aged 25 to 44
+
+Pottstown 23,476 52.8%
+
+Coatesville 13,353 40.5%
+
+Hanover 16,584 42.5%
+
+Carlisle 21,852 45.9%
+
+Bristol 9,902 62.8%
+
+Prospect Park 6,417 60.2%
+
+## Highest and lowest in Montgomery County
+
+City or town Share of remote workers aged 25 to 44
+
+Halfway House 81.5%
+
+Bridgeport 78.3%
+
+Conshohocken 70.3%
+
+Plymouth Meeting 63.2%
+
+Norristown 61.9%
+
+Wyndmoor 30.3%
+
+Spring House 29.8%
+
+Elkins Park 28.2%
+
+Skippack 26.8%
+
+Collegeville 24.4%
+
+37 cities and towns in Montgomery County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-of-remote-workers/pottstown-pa](https://www.aptologia.com/us/studies/age-of-remote-workers/pottstown-pa)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
