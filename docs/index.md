@@ -11615,3 +11615,272 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Computers and Smartphones at Home in Stockton, CA](computers-and-smartphones-stockton-ca.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/stockton-ca>
 - [Computers and Smartphones at Home in Sulphur, LA: 19.0% Only Have a Smartphone](computers-and-smartphones-sulphur-la.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/sulphur-la>
 - [Computers and Smartphones at Home in Superior, CO: 1.5% Only Have a Smartphone](computers-and-smartphones-superior-co.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/superior-co>
+- [Computers and Smartphones at Home in Tampa, FL: 10.3% Only Have a Smartphone](computers-and-smartphones-tampa-fl.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tampa-fl>
+- [Computers and Smartphones at Home in Temple, TX: 9.6% Only Have a Smartphone](computers-and-smartphones-temple-tx.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/temple-tx>
+- [Computers and Smartphones at Home in Thurston County, WA](computers-and-smartphones-thurston-county-wa.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/thurston-county-wa>
+- [Computers and Smartphones at Home in Tooele County, UT](computers-and-smartphones-tooele-county-ut.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/tooele-county-ut>
+- [Computers and Smartphones at Home in Trousdale County, TN](computers-and-smartphones-trousdale-county-tn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/trousdale-county-tn>
+- [Computers and Smartphones at Home in Twin Falls, ID](computers-and-smartphones-twin-falls-id.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/twin-falls-id>
+- [Computers and Smartphones at Home in Uniondale, NY](computers-and-smartphones-uniondale-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/uniondale-ny>
+- [Computers and Smartphones at Home in Van Buren County, AR](computers-and-smartphones-van-buren-county-ar.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/van-buren-county-ar>
+- [Computers and Smartphones at Home in Villa Hills, KY](computers-and-smartphones-villa-hills-ky.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/villa-hills-ky>
+- [Computers and Smartphones at Home in Wailuku, HI: 7.0% Only Have a Smartphone](computers-and-smartphones-wailuku-hi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wailuku-hi>
+- [Computers and Smartphones at Home in Wapello County, IA](computers-and-smartphones-wapello-county-ia.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wapello-county-ia>
+- [Computers and Smartphones at Home in Washington County, AR](computers-and-smartphones-washington-county-ar.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/washington-county-ar>
+- [Computers and Smartphones at Home in Washoe Valley, NV](computers-and-smartphones-washoe-valley-nv.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/washoe-valley-nv>
+- [Computers and Smartphones at Home in Wayne County, MI](computers-and-smartphones-wayne-county-mi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wayne-county-mi>
+- [Computers and Smartphones at Home in Wellesley, MA](computers-and-smartphones-wellesley-ma.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wellesley-ma>
+- [Computers and Smartphones at Home in West Loch Estate, HI](computers-and-smartphones-west-loch-estate-hi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/west-loch-estate-hi>
+- [Computers and Smartphones at Home in Westlake, OH: 5.0% Only Have a Smartphone](computers-and-smartphones-westlake-oh.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/westlake-oh>
+- [Computers and Smartphones at Home in White County, TN](computers-and-smartphones-white-county-tn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/white-county-tn>
+- [Computers and Smartphones at Home in Wilkin County, MN](computers-and-smartphones-wilkin-county-mn.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wilkin-county-mn>
+- [Computers and Smartphones at Home in Winchester, KY](computers-and-smartphones-winchester-ky.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/winchester-ky>
+- [Computers and Smartphones at Home in Wisconsin Rapids, WI](computers-and-smartphones-wisconsin-rapids-wi.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/wisconsin-rapids-wi>
+- [Computers and Smartphones at Home in Worcester County, MA](computers-and-smartphones-worcester-county-ma.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/worcester-county-ma>
+- [Computers and Smartphones at Home in Yates County, NY](computers-and-smartphones-yates-county-ny.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/yates-county-ny>
+- [Computers and Smartphones at Home in Zuni Pueblo, NM](computers-and-smartphones-zuni-pueblo-nm.md) — source: <https://www.aptologia.com/us/studies/computers-and-smartphones/zuni-pueblo-nm>
+- [Educational Attainment in ZIP Code 01923 (Danvers, MA)](educational-attainment-01923.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/01923>
+- [Educational Attainment in ZIP Code 02453 (Waltham, MA)](educational-attainment-02453.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02453>
+- [Educational Attainment in ZIP Code 02852 (North Kingstown, RI)](educational-attainment-02852.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02852>
+- [Educational Attainment in ZIP Code 02916 (Rumford, RI)](educational-attainment-02916.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/02916>
+- [Educational Attainment in ZIP Code 03229 (Contoocook, NH)](educational-attainment-03229.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03229>
+- [Educational Attainment in ZIP Code 03841 (Hampstead, NH)](educational-attainment-03841.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/03841>
+- [Educational Attainment in ZIP Code 04074 (Scarborough, ME)](educational-attainment-04074.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04074>
+- [Educational Attainment in ZIP Code 04468 (Old Town, ME)](educational-attainment-04468.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/04468>
+- [Educational Attainment in ZIP Code 05255 (Manchester Center, VT)](educational-attainment-05255.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05255>
+- [Educational Attainment in ZIP Code 05656 (Johnson, VT)](educational-attainment-05656.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/05656>
+- [Educational Attainment in ZIP Code 06042 (Manchester, CT)](educational-attainment-06042.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06042>
+- [Educational Attainment in ZIP Code 06492 (Wallingford, CT)](educational-attainment-06492.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06492>
+- [Educational Attainment in ZIP Code 06905 (Stamford, CT)](educational-attainment-06905.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/06905>
+- [Educational Attainment in ZIP Code 07712 (Asbury Park, NJ)](educational-attainment-07712.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/07712>
+- [Educational Attainment in ZIP Code 08822 (Flemington, NJ)](educational-attainment-08822.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/08822>
+- [Educational Attainment in ZIP Code 10472 (Bronx, NY): 13.6% Hold a Bachelor's](educational-attainment-10472.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/10472>
+- [Educational Attainment in ZIP Code 11372 (Jackson Heights, NY)](educational-attainment-11372.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/11372>
+- [Educational Attainment in ZIP Code 17402 (York, PA): 34.4% Hold a Bachelor's](educational-attainment-17402.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/17402>
+- [Educational Attainment in ZIP Code 19135 (Philadelphia, PA)](educational-attainment-19135.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19135>
+- [Educational Attainment in ZIP Code 19802 (Wilmington, DE)](educational-attainment-19802.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19802>
+- [Educational Attainment in ZIP Code 19968 (Milton, DE): 43.4% Hold a Bachelor's](educational-attainment-19968.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/19968>
+- [Educational Attainment in ZIP Code 20155 (Gainesville, VA)](educational-attainment-20155.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20155>
+- [Educational Attainment in ZIP Code 20904 (Silver Spring, MD)](educational-attainment-20904.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/20904>
+- [Educational Attainment in ZIP Code 21236 (Nottingham, MD)](educational-attainment-21236.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/21236>
+- [Educational Attainment in ZIP Code 22801 (Harrisonburg, VA)](educational-attainment-22801.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/22801>
+- [Educational Attainment in ZIP Code 23803 (Petersburg, VA)](educational-attainment-23803.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/23803>
+- [Educational Attainment in ZIP Code 25425 (Harpers Ferry, WV)](educational-attainment-25425.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/25425>
+- [Educational Attainment in ZIP Code 26301 (Clarksburg, WV)](educational-attainment-26301.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/26301>
+- [Educational Attainment in ZIP Code 27520 (Clayton, NC)](educational-attainment-27520.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/27520>
+- [Educational Attainment in ZIP Code 28212 (Charlotte, NC)](educational-attainment-28212.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/28212>
+- [Educational Attainment in ZIP Code 29210 (Columbia, SC)](educational-attainment-29210.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/29210>
+- [Educational Attainment in ZIP Code 29609 (Greenville, SC)](educational-attainment-29609.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/29609>
+- [Educational Attainment in ZIP Code 30022 (Alpharetta, GA)](educational-attainment-30022.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/30022>
+- [Educational Attainment in ZIP Code 30135 (Douglasville, GA)](educational-attainment-30135.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/30135>
+- [Educational Attainment in ZIP Code 31088 (Warner Robins, GA)](educational-attainment-31088.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/31088>
+- [Educational Attainment in ZIP Code 33018 (Hialeah, FL)](educational-attainment-33018.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/33018>
+- [Educational Attainment in ZIP Code 33647 (Tampa, FL): 60.6% Hold a Bachelor's](educational-attainment-33647.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/33647>
+- [Educational Attainment in ZIP Code 35405 (Tuscaloosa, AL)](educational-attainment-35405.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/35405>
+- [Educational Attainment in ZIP Code 36360 (Ozark, AL): 19.0% Hold a Bachelor's](educational-attainment-36360.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/36360>
+- [Educational Attainment in ZIP Code 37122 (Mount Juliet, TN)](educational-attainment-37122.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/37122>
+- [Educational Attainment in ZIP Code 37876 (Sevierville, TN)](educational-attainment-37876.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/37876>
+- [Educational Attainment in ZIP Code 38655 (Oxford, MS): 51.1% Hold a Bachelor's](educational-attainment-38655.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/38655>
+- [Educational Attainment in ZIP Code 39307 (Meridian, MS)](educational-attainment-39307.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/39307>
+- [Educational Attainment in ZIP Code 40004 (Bardstown, KY)](educational-attainment-40004.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/40004>
+- [Educational Attainment in ZIP Code 40422 (Danville, KY)](educational-attainment-40422.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/40422>
+- [Educational Attainment in ZIP Code 42240 (Hopkinsville, KY)](educational-attainment-42240.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/42240>
+- [Educational Attainment in ZIP Code 43560 (Sylvania, OH)](educational-attainment-43560.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/43560>
+- [Educational Attainment in ZIP Code 45069 (West Chester, OH)](educational-attainment-45069.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/45069>
+- [Educational Attainment in ZIP Code 46217 (Indianapolis, IN)](educational-attainment-46217.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/46217>
+- [Educational Attainment in ZIP Code 46835 (Fort Wayne, IN)](educational-attainment-46835.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/46835>
+- [Educational Attainment in ZIP Code 48105 (Ann Arbor, MI)](educational-attainment-48105.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/48105>
+- [Educational Attainment in ZIP Code 48601 (Saginaw, MI): 9.9% Hold a Bachelor's](educational-attainment-48601.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/48601>
+- [Educational Attainment in ZIP Code 50021 (Ankeny, IA): 49.1% Hold a Bachelor's](educational-attainment-50021.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50021>
+- [Educational Attainment in ZIP Code 50702 (Waterloo, IA)](educational-attainment-50702.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/50702>
+- [Educational Attainment in ZIP Code 52803 (Davenport, IA)](educational-attainment-52803.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/52803>
+- [Educational Attainment in ZIP Code 53222 (Milwaukee, WI)](educational-attainment-53222.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/53222>
+- [Educational Attainment in ZIP Code 54703 (Eau Claire, WI)](educational-attainment-54703.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/54703>
+- [Educational Attainment in ZIP Code 55123 (Saint Paul, MN)](educational-attainment-55123.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55123>
+- [Educational Attainment in ZIP Code 55433 (Minneapolis, MN)](educational-attainment-55433.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/55433>
+- [Educational Attainment in ZIP Code 57053 (Parker, SD): 27.1% Hold a Bachelor's](educational-attainment-57053.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57053>
+- [Educational Attainment in ZIP Code 57532 (Fort Pierre, SD)](educational-attainment-57532.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/57532>
+- [Educational Attainment in ZIP Code 58054 (Lisbon, ND): 23.4% Hold a Bachelor's](educational-attainment-58054.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/58054>
+- [Educational Attainment in ZIP Code 58474 (Oakes, ND): 28.5% Hold a Bachelor's](educational-attainment-58474.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/58474>
+- [Educational Attainment in ZIP Code 59011 (Big Timber, MT)](educational-attainment-59011.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/59011>
+- [Educational Attainment in ZIP Code 59632 (Boulder, MT)](educational-attainment-59632.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/59632>
+- [Educational Attainment in ZIP Code 59901 (Kalispell, MT)](educational-attainment-59901.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/59901>
+- [Educational Attainment in ZIP Code 60504 (Aurora, IL): 50.2% Hold a Bachelor's](educational-attainment-60504.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60504>
+- [Educational Attainment in ZIP Code 60645 (Chicago, IL)](educational-attainment-60645.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/60645>
+- [Educational Attainment in ZIP Code 63129 (Saint Louis, MO)](educational-attainment-63129.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/63129>
+- [Educational Attainment in ZIP Code 64155 (Kansas City, MO)](educational-attainment-64155.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/64155>
+- [Educational Attainment in ZIP Code 66102 (Kansas City, KS)](educational-attainment-66102.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66102>
+- [Educational Attainment in ZIP Code 67042 (El Dorado, KS)](educational-attainment-67042.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67042>
+- [Educational Attainment in ZIP Code 68025 (Fremont, NE)](educational-attainment-68025.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68025>
+- [Educational Attainment in ZIP Code 68164 (Omaha, NE): 43.0% Hold a Bachelor's](educational-attainment-68164.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68164>
+- [Educational Attainment in ZIP Code 69301 (Alliance, NE)](educational-attainment-69301.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/69301>
+- [Educational Attainment in ZIP Code 70460 (Slidell, LA)](educational-attainment-70460.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70460>
+- [Educational Attainment in ZIP Code 71111 (Bossier City, LA)](educational-attainment-71111.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71111>
+- [Educational Attainment in ZIP Code 72086 (Lonoke, AR): 11.9% Hold a Bachelor's](educational-attainment-72086.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72086>
+- [Educational Attainment in ZIP Code 72713 (Bentonville, AR)](educational-attainment-72713.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72713>
+- [Educational Attainment in ZIP Code 73107 (Oklahoma City, OK)](educational-attainment-73107.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73107>
+- [Educational Attainment in ZIP Code 74055 (Owasso, OK): 37.6% Hold a Bachelor's](educational-attainment-74055.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74055>
+- [Educational Attainment in ZIP Code 75070 (Mckinney, TX)](educational-attainment-75070.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75070>
+- [Educational Attainment in ZIP Code 77493 (Katy, TX): 46.3% Hold a Bachelor's](educational-attainment-77493.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77493>
+- [Educational Attainment in ZIP Code 80003 (Arvada, CO): 35.7% Hold a Bachelor's](educational-attainment-80003.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/80003>
+- [Educational Attainment in ZIP Code 80226 (Denver, CO): 37.6% Hold a Bachelor's](educational-attainment-80226.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/80226>
+- [Educational Attainment in ZIP Code 80920 (Colorado Springs, CO)](educational-attainment-80920.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/80920>
+- [Educational Attainment in ZIP Code 82501 (Riverton, WY)](educational-attainment-82501.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/82501>
+- [Educational Attainment in ZIP Code 83014 (Wilson, WY): 74.9% Hold a Bachelor's](educational-attainment-83014.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/83014>
+- [Educational Attainment in ZIP Code 83445 (Saint Anthony, ID)](educational-attainment-83445.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/83445>
+- [Educational Attainment in ZIP Code 83713 (Boise, ID): 41.7% Hold a Bachelor's](educational-attainment-83713.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/83713>
+- [Educational Attainment in ZIP Code 84062 (Pleasant Grove, UT)](educational-attainment-84062.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/84062>
+- [Educational Attainment in ZIP Code 84129 (Salt Lake City, UT)](educational-attainment-84129.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/84129>
+- [Educational Attainment in ZIP Code 85041 (Phoenix, AZ)](educational-attainment-85041.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/85041>
+- [Educational Attainment in ZIP Code 85296 (Gilbert, AZ)](educational-attainment-85296.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/85296>
+- [Educational Attainment in ZIP Code 87020 (Grants, NM): 18.9% Hold a Bachelor's](educational-attainment-87020.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/87020>
+- [Educational Attainment in ZIP Code 87420 (Shiprock, NM)](educational-attainment-87420.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/87420>
+- [Educational Attainment in ZIP Code 88310 (Alamogordo, NM)](educational-attainment-88310.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/88310>
+- [Educational Attainment in ZIP Code 89122 (Las Vegas, NV)](educational-attainment-89122.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/89122>
+- [Educational Attainment in ZIP Code 89503 (Reno, NV): 34.4% Hold a Bachelor's](educational-attainment-89503.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/89503>
+- [Educational Attainment in ZIP Code 92115 (San Diego, CA)](educational-attainment-92115.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/92115>
+- [Educational Attainment in ZIP Code 94509 (Antioch, CA)](educational-attainment-94509.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/94509>
+- [Educational Attainment in ZIP Code 96727 (Honokaa, HI)](educational-attainment-96727.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/96727>
+- [Educational Attainment in ZIP Code 96783 (Pepeekeo, HI)](educational-attainment-96783.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/96783>
+- [Educational Attainment in ZIP Code 97068 (West Linn, OR)](educational-attainment-97068.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/97068>
+- [Educational Attainment in ZIP Code 97304 (Salem, OR): 39.1% Hold a Bachelor's](educational-attainment-97304.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/97304>
+- [Educational Attainment in ZIP Code 98006 (Bellevue, WA)](educational-attainment-98006.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/98006>
+- [Educational Attainment in ZIP Code 98225 (Bellingham, WA)](educational-attainment-98225.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/98225>
+- [Educational Attainment in ZIP Code 99301 (Pasco, WA): 21.9% Hold a Bachelor's](educational-attainment-99301.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/99301>
+- [Educational Attainment in ZIP Code 99652 (Big Lake, AK)](educational-attainment-99652.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/99652>
+- [Educational Attainment in ZIP Code 99833 (Petersburg, AK)](educational-attainment-99833.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/99833>
+- [Educational Attainment in Adams County, PA: 25.8% Hold a Bachelor's](educational-attainment-adams-county-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/adams-county-pa>
+- [Educational Attainment in Aleutians East Borough, AK: 18.3% Hold a Bachelor's](educational-attainment-aleutians-east-borough-ak.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/aleutians-east-borough-ak>
+- [Educational Attainment in Altoona, AL: 7.7% Hold a Bachelor's](educational-attainment-altoona-al.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/altoona-al>
+- [Educational Attainment in Andrews County, TX: 17.7% Hold a Bachelor's](educational-attainment-andrews-county-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/andrews-county-tx>
+- [Educational Attainment in Arkadelphia, AR: 32.8% Hold a Bachelor's](educational-attainment-arkadelphia-ar.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/arkadelphia-ar>
+- [Educational Attainment in Atascosa County, TX: 15.7% Hold a Bachelor's](educational-attainment-atascosa-county-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/atascosa-county-tx>
+- [Educational Attainment in Austin, TX: 59.6% Hold a Bachelor's](educational-attainment-austin-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/austin-tx>
+- [Educational Attainment in Baltimore city, MD: 36.1% Hold a Bachelor's](educational-attainment-baltimore-city-md.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/baltimore-city-md>
+- [Educational Attainment in Basehor, KS: 42.8% Hold a Bachelor's](educational-attainment-basehor-ks.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/basehor-ks>
+- [Educational Attainment in Beattyville, KY: 4.4% Hold a Bachelor's](educational-attainment-beattyville-ky.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/beattyville-ky>
+- [Educational Attainment in Belle Chasse, LA: 29.8% Hold a Bachelor's](educational-attainment-belle-chasse-la.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/belle-chasse-la>
+- [Educational Attainment in Benzie County, MI: 36.9% Hold a Bachelor's](educational-attainment-benzie-county-mi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/benzie-county-mi>
+- [Educational Attainment in Bibb County, AL: 11.7% Hold a Bachelor's](educational-attainment-bibb-county-al.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/bibb-county-al>
+- [Educational Attainment in Blair, NE: 32.8% Hold a Bachelor's](educational-attainment-blair-ne.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/blair-ne>
+- [Educational Attainment in Bondurant, IA: 52.8% Hold a Bachelor's](educational-attainment-bondurant-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/bondurant-ia>
+- [Educational Attainment in Bowie, MD: 50.4% Hold a Bachelor's](educational-attainment-bowie-md.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/bowie-md>
+- [Educational Attainment in Bremerton, WA: 28.5% Hold a Bachelor's](educational-attainment-bremerton-wa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/bremerton-wa>
+- [Educational Attainment in Brook Highland, AL: 61.2% Hold a Bachelor's](educational-attainment-brook-highland-al.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/brook-highland-al>
+- [Educational Attainment in Brunswick, ME: 51.3% Hold a Bachelor's](educational-attainment-brunswick-me.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/brunswick-me>
+- [Educational Attainment in Burke County, NC: 21.0% Hold a Bachelor's](educational-attainment-burke-county-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/burke-county-nc>
+- [Educational Attainment in Cabin John, MD: 87.1% Hold a Bachelor's](educational-attainment-cabin-john-md.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/cabin-john-md>
+- [Educational Attainment in Calvert County, MD: 37.0% Hold a Bachelor's](educational-attainment-calvert-county-md.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/calvert-county-md>
+- [Educational Attainment in Canyonville, OR: 11.6% Hold a Bachelor's](educational-attainment-canyonville-or.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/canyonville-or>
+- [Educational Attainment in Carroll County, IA: 24.0% Hold a Bachelor's](educational-attainment-carroll-county-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/carroll-county-ia>
+- [Educational Attainment in Cass County, IA: 22.1% Hold a Bachelor's](educational-attainment-cass-county-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/cass-county-ia>
+- [Educational Attainment in Cedar City, UT: 35.6% Hold a Bachelor's](educational-attainment-cedar-city-ut.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/cedar-city-ut>
+- [Educational Attainment in Champaign County, IL: 46.2% Hold a Bachelor's](educational-attainment-champaign-county-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/champaign-county-il>
+- [Educational Attainment in Chattooga County, GA: 12.0% Hold a Bachelor's](educational-attainment-chattooga-county-ga.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/chattooga-county-ga>
+- [Educational Attainment in Chester County, PA: 57.1% Hold a Bachelor's](educational-attainment-chester-county-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/chester-county-pa>
+- [Educational Attainment in Choctaw, OK: 28.6% Hold a Bachelor's](educational-attainment-choctaw-ok.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/choctaw-ok>
+- [Educational Attainment in Clark County, KS: 31.1% Hold a Bachelor's](educational-attainment-clark-county-ks.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/clark-county-ks>
+- [Educational Attainment in Clay County, TN: 11.5% Hold a Bachelor's](educational-attainment-clay-county-tn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/clay-county-tn>
+- [Educational Attainment in Clinton County, IN: 16.5% Hold a Bachelor's](educational-attainment-clinton-county-in.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/clinton-county-in>
+- [Educational Attainment in Cohoe, AK: 21.6% Hold a Bachelor's](educational-attainment-cohoe-ak.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/cohoe-ak>
+- [Educational Attainment in Columbia County, NY: 39.4% Hold a Bachelor's](educational-attainment-columbia-county-ny.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/columbia-county-ny>
+- [Educational Attainment in Concordia Parish, LA: 17.2% Hold a Bachelor's](educational-attainment-concordia-parish-la.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/concordia-parish-la>
+- [Educational Attainment in Cornelius, OR: 18.9% Hold a Bachelor's](educational-attainment-cornelius-or.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/cornelius-or>
+- [Educational Attainment in Cranston, RI: 36.4% Hold a Bachelor's](educational-attainment-cranston-ri.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/cranston-ri>
+- [Educational Attainment in Crothersville, IN: 8.4% Hold a Bachelor's](educational-attainment-crothersville-in.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/crothersville-in>
+- [Educational Attainment in Custer County, SD: 31.6% Hold a Bachelor's](educational-attainment-custer-county-sd.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/custer-county-sd>
+- [Educational Attainment in Danville, VA: 19.6% Hold a Bachelor's](educational-attainment-danville-va.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/danville-va>
+- [Educational Attainment in Deadwood, SD: 21.1% Hold a Bachelor's](educational-attainment-deadwood-sd.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/deadwood-sd>
+- [Educational Attainment in Delaware County, OH: 59.4% Hold a Bachelor's](educational-attainment-delaware-county-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/delaware-county-oh>
+- [Educational Attainment in DeSoto County, MS: 29.0% Hold a Bachelor's](educational-attainment-desoto-county-ms.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/desoto-county-ms>
+- [Educational Attainment in Dodge County, GA: 17.2% Hold a Bachelor's](educational-attainment-dodge-county-ga.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/dodge-county-ga>
+- [Educational Attainment in Dover, NH: 52.0% Hold a Bachelor's](educational-attainment-dover-nh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/dover-nh>
+- [Educational Attainment in Durango, CO: 60.4% Hold a Bachelor's](educational-attainment-durango-co.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/durango-co>
+- [Educational Attainment in East Lansing, MI: 66.6% Hold a Bachelor's](educational-attainment-east-lansing-mi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/east-lansing-mi>
+- [Educational Attainment in Edina, MN: 72.7% Hold a Bachelor's](educational-attainment-edina-mn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/edina-mn>
+- [Educational Attainment in Elk City, OK: 14.5% Hold a Bachelor's](educational-attainment-elk-city-ok.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/elk-city-ok>
+- [Educational Attainment in Emery County, UT: 18.3% Hold a Bachelor's](educational-attainment-emery-county-ut.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/emery-county-ut>
+- [Educational Attainment in Essex County, VT: 21.5% Hold a Bachelor's](educational-attainment-essex-county-vt.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/essex-county-vt>
+- [Educational Attainment in Experiment, GA: 5.8% Hold a Bachelor's](educational-attainment-experiment-ga.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/experiment-ga>
+- [Educational Attainment in Falmouth, ME: 69.3% Hold a Bachelor's](educational-attainment-falmouth-me.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/falmouth-me>
+- [Educational Attainment in Federal Heights, CO: 14.2% Hold a Bachelor's](educational-attainment-federal-heights-co.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/federal-heights-co>
+- [Educational Attainment in Flowing Wells, AZ: 13.4% Hold a Bachelor's](educational-attainment-flowing-wells-az.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/flowing-wells-az>
+- [Educational Attainment in Fort Collins, CO: 60.7% Hold a Bachelor's](educational-attainment-fort-collins-co.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/fort-collins-co>
+- [Educational Attainment in Fox Chapel, PA: 85.9% Hold a Bachelor's](educational-attainment-fox-chapel-pa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/fox-chapel-pa>
+- [Educational Attainment in Franklin, KY: 15.5% Hold a Bachelor's](educational-attainment-franklin-ky.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/franklin-ky>
+- [Educational Attainment in Frontenac, MO: 79.9% Hold a Bachelor's](educational-attainment-frontenac-mo.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/frontenac-mo>
+- [Educational Attainment in Gamewell, NC: 4.0% Hold a Bachelor's](educational-attainment-gamewell-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/gamewell-nc>
+- [Educational Attainment in Gaston County, NC: 26.5% Hold a Bachelor's](educational-attainment-gaston-county-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/gaston-county-nc>
+- [Educational Attainment in Gilmer County, GA: 24.9% Hold a Bachelor's](educational-attainment-gilmer-county-ga.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/gilmer-county-ga>
+- [Educational Attainment in Glynn County, GA: 32.4% Hold a Bachelor's](educational-attainment-glynn-county-ga.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/glynn-county-ga>
+- [Educational Attainment in Governors Village, NC: 75.5% Hold a Bachelor's](educational-attainment-governors-village-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/governors-village-nc>
+- [Educational Attainment in Grant County, ND: 20.7% Hold a Bachelor's](educational-attainment-grant-county-nd.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/grant-county-nd>
+- [Educational Attainment in Green Valley, AZ: 44.0% Hold a Bachelor's](educational-attainment-green-valley-az.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/green-valley-az>
+- [Educational Attainment in Greenwood County, KS: 21.6% Hold a Bachelor's](educational-attainment-greenwood-county-ks.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/greenwood-county-ks>
+- [Educational Attainment in Guilford County, NC: 39.0% Hold a Bachelor's](educational-attainment-guilford-county-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/guilford-county-nc>
+- [Educational Attainment in Hamilton County, NE: 31.3% Hold a Bachelor's](educational-attainment-hamilton-county-ne.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/hamilton-county-ne>
+- [Educational Attainment in Hannibal, MO: 19.5% Hold a Bachelor's](educational-attainment-hannibal-mo.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/hannibal-mo>
+- [Educational Attainment in Harris County, TX: 34.2% Hold a Bachelor's](educational-attainment-harris-county-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/harris-county-tx>
+- [Educational Attainment in Hastings, MN: 30.9% Hold a Bachelor's](educational-attainment-hastings-mn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/hastings-mn>
+- [Educational Attainment in Helena, OK: 3.7% Hold a Bachelor's](educational-attainment-helena-ok.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/helena-ok>
+- [Educational Attainment in Hernando County, FL: 21.1% Hold a Bachelor's](educational-attainment-hernando-county-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/hernando-county-fl>
+- [Educational Attainment in Hillsborough, CA: 83.8% Hold a Bachelor's](educational-attainment-hillsborough-ca.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/hillsborough-ca>
+- [Educational Attainment in Hollywood, FL: 33.8% Hold a Bachelor's](educational-attainment-hollywood-fl.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/hollywood-fl>
+- [Educational Attainment in Horse Pasture, VA: 10.7% Hold a Bachelor's](educational-attainment-horse-pasture-va.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/horse-pasture-va>
+- [Educational Attainment in Huerfano County, CO: 26.4% Hold a Bachelor's](educational-attainment-huerfano-county-co.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/huerfano-county-co>
+- [Educational Attainment in Huxley, IA: 54.4% Hold a Bachelor's](educational-attainment-huxley-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/huxley-ia>
+- [Educational Attainment in Inver Grove Heights, MN: 43.5% Hold a Bachelor's](educational-attainment-inver-grove-heights-mn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/inver-grove-heights-mn>
+- [Educational Attainment in Izard County, AR: 19.7% Hold a Bachelor's](educational-attainment-izard-county-ar.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/izard-county-ar>
+- [Educational Attainment in Jaffrey, NH: 23.2% Hold a Bachelor's](educational-attainment-jaffrey-nh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/jaffrey-nh>
+- [Educational Attainment in Jefferson County, MS: 13.4% Hold a Bachelor's](educational-attainment-jefferson-county-ms.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/jefferson-county-ms>
+- [Educational Attainment in Johnson City, TN: 42.5% Hold a Bachelor's](educational-attainment-johnson-city-tn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/johnson-city-tn>
+- [Educational Attainment in Juneau, WI: 10.1% Hold a Bachelor's](educational-attainment-juneau-wi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/juneau-wi>
+- [Educational Attainment in Keaau, HI: 17.3% Hold a Bachelor's](educational-attainment-keaau-hi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/keaau-hi>
+- [Educational Attainment in Kensington, CT: 40.6% Hold a Bachelor's](educational-attainment-kensington-ct.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/kensington-ct>
+- [Educational Attainment in Kimball, NE: 16.1% Hold a Bachelor's](educational-attainment-kimball-ne.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/kimball-ne>
+- [Educational Attainment in Kitsap County, WA: 37.9% Hold a Bachelor's](educational-attainment-kitsap-county-wa.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/kitsap-county-wa>
+- [Educational Attainment in La Cienega, NM: 33.6% Hold a Bachelor's](educational-attainment-la-cienega-nm.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/la-cienega-nm>
+- [Educational Attainment in Lake Bluff, IL: 81.6% Hold a Bachelor's](educational-attainment-lake-bluff-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/lake-bluff-il>
+- [Educational Attainment in Lamar County, TX: 21.6% Hold a Bachelor's](educational-attainment-lamar-county-tx.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/lamar-county-tx>
+- [Educational Attainment in Larimer County, CO: 53.0% Hold a Bachelor's](educational-attainment-larimer-county-co.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/larimer-county-co>
+- [Educational Attainment in Lawrence County, KY: 14.6% Hold a Bachelor's](educational-attainment-lawrence-county-ky.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/lawrence-county-ky>
+- [Educational Attainment in Lee Acres, NM: 13.2% Hold a Bachelor's](educational-attainment-lee-acres-nm.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/lee-acres-nm>
+- [Educational Attainment in Leslie County, KY: 11.5% Hold a Bachelor's](educational-attainment-leslie-county-ky.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/leslie-county-ky>
+- [Educational Attainment in Licking, MO: 5.7% Hold a Bachelor's](educational-attainment-licking-mo.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/licking-mo>
+- [Educational Attainment in Lincolnshire, IL: 77.0% Hold a Bachelor's](educational-attainment-lincolnshire-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/lincolnshire-il>
+- [Educational Attainment in Lodi, NJ: 29.6% Hold a Bachelor's](educational-attainment-lodi-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/lodi-nj>
+- [Educational Attainment in Lookout Mountain, TN: 86.8% Hold a Bachelor's](educational-attainment-lookout-mountain-tn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/lookout-mountain-tn>
+- [Educational Attainment in Luce County, MI: 17.3% Hold a Bachelor's](educational-attainment-luce-county-mi.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/luce-county-mi>
+- [Educational Attainment in Macoupin County, IL: 20.3% Hold a Bachelor's](educational-attainment-macoupin-county-il.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/macoupin-county-il>
+- [Educational Attainment in Magnolia, AR: 23.0% Hold a Bachelor's](educational-attainment-magnolia-ar.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/magnolia-ar>
+- [Educational Attainment in Mankato, MN: 35.1% Hold a Bachelor's](educational-attainment-mankato-mn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/mankato-mn>
+- [Educational Attainment in Marion County, OH: 14.7% Hold a Bachelor's](educational-attainment-marion-county-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/marion-county-oh>
+- [Educational Attainment in Martin County, NC: 16.7% Hold a Bachelor's](educational-attainment-martin-county-nc.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/martin-county-nc>
+- [Educational Attainment in Maysville, OK: 6.6% Hold a Bachelor's](educational-attainment-maysville-ok.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/maysville-ok>
+- [Educational Attainment in McKinley County, NM: 13.3% Hold a Bachelor's](educational-attainment-mckinley-county-nm.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/mckinley-county-nm>
+- [Educational Attainment in Medina, OH: 35.6% Hold a Bachelor's](educational-attainment-medina-oh.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/medina-oh>
+- [Educational Attainment in Meridian Hills, IN: 80.0% Hold a Bachelor's](educational-attainment-meridian-hills-in.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/meridian-hills-in>
+- [Educational Attainment in Middleton, ID: 28.9% Hold a Bachelor's](educational-attainment-middleton-id.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/middleton-id>
+- [Educational Attainment in Millbrook, AL: 30.9% Hold a Bachelor's](educational-attainment-millbrook-al.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/millbrook-al>
+- [Educational Attainment in Minnetonka, MN: 65.0% Hold a Bachelor's](educational-attainment-minnetonka-mn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/minnetonka-mn>
+- [Educational Attainment in Moniteau County, MO: 15.8% Hold a Bachelor's](educational-attainment-moniteau-county-mo.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/moniteau-county-mo>
+- [Educational Attainment in Montezuma County, CO: 31.3% Hold a Bachelor's](educational-attainment-montezuma-county-co.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/montezuma-county-co>
+- [Educational Attainment in Moore County, TN: 24.1% Hold a Bachelor's](educational-attainment-moore-county-tn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/moore-county-tn>
+- [Educational Attainment in Morristown, NJ: 58.1% Hold a Bachelor's](educational-attainment-morristown-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/morristown-nj>
+- [Educational Attainment in Mountain Lakes, NJ: 85.9% Hold a Bachelor's](educational-attainment-mountain-lakes-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/mountain-lakes-nj>
+- [Educational Attainment in Myrtle Point, OR: 8.3% Hold a Bachelor's](educational-attainment-myrtle-point-or.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/myrtle-point-or>
+- [Educational Attainment in Nemaha County, KS: 29.9% Hold a Bachelor's](educational-attainment-nemaha-county-ks.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/nemaha-county-ks>
+- [Educational Attainment in New Martinsville, WV: 23.8% Hold a Bachelor's](educational-attainment-new-martinsville-wv.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/new-martinsville-wv>
+- [Educational Attainment in Newton County, GA: 25.0% Hold a Bachelor's](educational-attainment-newton-county-ga.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/newton-county-ga>
+- [Educational Attainment in Norfolk city, VA: 33.5% Hold a Bachelor's](educational-attainment-norfolk-city-va.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/norfolk-city-va>
+- [Educational Attainment in North Pole, AK: 29.4% Hold a Bachelor's](educational-attainment-north-pole-ak.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/north-pole-ak>
+- [Educational Attainment in Norton County, KS: 22.5% Hold a Bachelor's](educational-attainment-norton-county-ks.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/norton-county-ks>
+- [Educational Attainment in Oakton, VA: 74.5% Hold a Bachelor's](educational-attainment-oakton-va.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oakton-va>
+- [Educational Attainment in Ohio County, WV: 33.9% Hold a Bachelor's](educational-attainment-ohio-county-wv.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/ohio-county-wv>
+- [Educational Attainment in O'Neill, NE: 22.7% Hold a Bachelor's](educational-attainment-oneill-ne.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/oneill-ne>
+- [Educational Attainment in Orono, MN: 72.0% Hold a Bachelor's](educational-attainment-orono-mn.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/orono-mn>
+- [Educational Attainment in Overland, MO: 29.6% Hold a Bachelor's](educational-attainment-overland-mo.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/overland-mo>
+- [Educational Attainment in Palo Alto County, IA: 19.0% Hold a Bachelor's](educational-attainment-palo-alto-county-ia.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/palo-alto-county-ia>
+- [Educational Attainment in Parsippany, NJ: 59.8% Hold a Bachelor's](educational-attainment-parsippany-nj.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/parsippany-nj>
+- [Educational Attainment in Pearl, MS: 28.1% Hold a Bachelor's](educational-attainment-pearl-ms.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/pearl-ms>
+- [Educational Attainment in Perry County, MO: 20.9% Hold a Bachelor's](educational-attainment-perry-county-mo.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/perry-county-mo>
