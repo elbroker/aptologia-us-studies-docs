@@ -1,0 +1,104 @@
+---
+title: "When People Leave for Work in ZIP Code 59847 (Lolo, MT)"
+description: "In ZIP Code 59847 (Lolo, MT), 9.3% of commuters leave home before 6 a.m.. That is 5.0 percentage points below the U.S. share (14.4%). It also stands o"
+---
+
+# When People Leave for Work in ZIP Code 59847 (Lolo, MT)
+
+In ZIP Code 59847 (Lolo, MT), 9.3% of commuters leave home before 6 a.m.. That is 5.0 percentage points below the U.S. share (14.4%). It also stands out on…
+
+In ZIP Code 59847 (Lolo, MT), 9.3% of commuters leave home before 6 a.m.. That is 5.0 percentage points below the U.S. share (14.4%).
+
+It also stands out on “7:00–7:59”: 36.6%, against 26.3% nationwide.
+
+ZIP 59847 has the 32nd lowest share of 109 Montana ZIP codes.
+
+## How it compares
+
+ZIP 59847 9.3% Missoula County 9.0% Montana 10.7% United States 14.4%
+
+## The full picture in ZIP 59847
+
+The dark line marks the U.S. share.
+
+Midnight–4:59 a.m. 3.2% 5:00–5:59 6.1% 6:00–6:59 18.5% 7:00–7:59 36.6% 8:00–8:59 13.9% 9:00–9:59 8.1% 10 a.m.–3:59 p.m. 7.0% 4 p.m.–midnight 6.7% Group Workers Share Montana U.S.
+
+Midnight–4:59 a.m. 85 3.2% 4.0% 5.5%
+
+5:00–5:59 159 6.1% 6.7% 8.9%
+
+6:00–6:59 483 18.5% 17.0% 18.1%
+
+7:00–7:59 958 36.6% 32.9% 26.3%
+
+8:00–8:59 363 13.9% 17.4% 16.9%
+
+9:00–9:59 211 8.1% 6.3% 6.8%
+
+10 a.m.–3:59 p.m. 183 7.0% 10.5% 11.4%
+
+4 p.m.–midnight 175 6.7% 5.2% 6.2%
+
+## Where ZIP 59847 falls among Montana ZIP codes
+
+Each bar counts Montana ZIP codes. The purple bar is where ZIP 59847 falls. The ends group the lowest and highest 1%.
+
+## ZIP 59847's statistical twins
+
+We compared ZIP 59847 with 132 other Montana ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 59901.
+
+ZIP code Residents Share of commuters who leave before 6 a.m.
+
+ZIP 59847 6,015 9.3%
+
+ZIP 59901 63,161 9.8%
+
+ZIP 59105 35,480 12.1%
+
+ZIP 59047 14,092 11.3%
+
+ZIP 59602 30,754 5.6%
+
+ZIP 59044 12,302 16.5%
+
+## What else is unusual about ZIP 59847
+
+Measure ZIP 59847 Against U.S. ZIP codes
+
+Share of remote workers aged 25 to 44 72.6% higher than about 99%
+
+Share of adults who are veterans 13.7% higher than about 95%
+
+Unemployment rate 0.7% lower than about 94%
+
+## Highest and lowest in Missoula County
+
+ZIP code Share of commuters who leave before 6 a.m.
+
+ZIP 59821 19.5%
+
+ZIP 59846 19.0%
+
+ZIP 59834 11.6%
+
+ZIP 59804 11.3%
+
+ZIP 59823 10.6%
+
+ZIP 59808 10.1%
+
+ZIP 59847 9.3%
+
+ZIP 59803 8.7%
+
+ZIP 59801 8.5%
+
+ZIP 59802 5.0%
+
+10 ZIP codes in Missoula County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/when-people-leave-for-work/59847](https://www.aptologia.com/us/studies/when-people-leave-for-work/59847)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
