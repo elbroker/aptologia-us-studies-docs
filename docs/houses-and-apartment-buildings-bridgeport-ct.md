@@ -1,0 +1,114 @@
+---
+title: "Houses and Apartment Buildings in Bridgeport, CT: 22.4% In Large Buildings"
+description: "In Bridgeport, CT, 22.4% of homes are in buildings with 10 or more units. That is 7.8 percentage points above the U.S. share (14.6%). It also stands o"
+---
+
+# Houses and Apartment Buildings in Bridgeport, CT: 22.4% In Large Buildings
+
+In Bridgeport, CT, 22.4% of homes are in buildings with 10 or more units. That is 7.8 percentage points above the U.S. share (14.6%). It also stands out on…
+
+# Houses and Apartment Buildings in Bridgeport, CT
+
+In Bridgeport, CT, 22.4% of homes are in buildings with 10 or more units. That is 7.8 percentage points above the U.S. share (14.6%).
+
+It also stands out on “2–4 units”: 34.8%, against 7.7% nationwide.
+
+It is higher than in about 93% of U.S. cities and towns.
+
+Bridgeport has the 17th highest share of 153 Connecticut cities and towns.
+
+## How it compares
+
+Bridgeport 22.4% Greater Bridgeport Planning Region 13.7% Connecticut 13.7% United States 14.6%
+
+## The full picture in Bridgeport
+
+The dark line marks the U.S. share.
+
+Detached house 27.0% Attached house 9.8% 2–4 units 34.8% 5–9 units 5.7% 10–19 units 5.1% 20–49 units 6.2% 50 or more units 11.1% Mobile home 0.2% Boat, RV or van under 0.1% Group Homes Share Connecticut U.S.
+
+Detached house 16,152 27.0% 58.6% 61.3%
+
+Attached house 5,853 9.8% 6.5% 6.2%
+
+2–4 units 20,845 34.8% 15.6% 7.7%
+
+5–9 units 3,419 5.7% 4.9% 4.5%
+
+10–19 units 3,076 5.1% 3.5% 4.3%
+
+20–49 units 3,705 6.2% 3.7% 3.8%
+
+50 or more units 6,639 11.1% 6.5% 6.6%
+
+Mobile home 141 0.2% 0.7% 5.6%
+
+Boat, RV or van 14 under 0.1% under 0.1% 0.1%
+
+## Where Bridgeport falls among Connecticut cities and towns
+
+Each bar counts Connecticut cities and towns. The purple bar is where Bridgeport falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 157 Connecticut cities and towns with 1,000 or more residents, those with a higher share of households without a car tend to have a higher share of homes in buildings with 10 or more units (correlation 0.58). Bridgeport's share of households without a car is 19.5%. Going by that alone, you would expect its share of homes in buildings with 10 or more units to be about 22.6%. It is 22.4%, close to what you would expect.
+
+↑ Share of homes in buildings with 10 or more units (0.0% to 41.8%) Share of households without a car (0.0% to 26.9%) → Each dot is one of the Connecticut cities and towns. The purple dot is Bridgeport. Two things moving together does not mean one causes the other.
+
+## Bridgeport's statistical twins
+
+We compared Bridgeport with 159 other Connecticut cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Waterbury.
+
+City or town Residents Share of homes in buildings with 10 or more units
+
+Bridgeport 149,153 22.4%
+
+Waterbury 114,869 15.3%
+
+New Britain 74,223 18.1%
+
+Hartford 121,127 32.0%
+
+West Haven 55,351 22.4%
+
+Willimantic 18,096 7.7%
+
+## What else is unusual about Bridgeport
+
+Measure Bridgeport Against U.S. cities and towns
+
+Share of homeowners spending 30% or more on housing 40.3% higher than about 98%
+
+Share of households without a car 19.5% higher than about 97%
+
+## Highest and lowest in Greater Bridgeport Planning Region
+
+City or town Share of homes in buildings with 10 or more units
+
+Stratford Downtown 30.8%
+
+Bridgeport 22.4%
+
+Trumbull Center 22.0%
+
+Lordship 15.7%
+
+Westport Village 10.9%
+
+Compo 0.3%
+
+Daniels Farm 0.0%
+
+Mill Plain 0.0%
+
+Old Hill 0.0%
+
+Saugatuck 0.0%
+
+16 cities and towns in Greater Bridgeport Planning Region have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/houses-and-apartment-buildings/bridgeport-ct](https://www.aptologia.com/us/studies/houses-and-apartment-buildings/bridgeport-ct)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

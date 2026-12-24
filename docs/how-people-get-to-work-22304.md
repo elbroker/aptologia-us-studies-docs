@@ -1,0 +1,104 @@
+---
+title: "How People Get to Work in ZIP Code 22304 (Alexandria, VA)"
+description: "In ZIP Code 22304 (Alexandria, VA), 23.9% of workers work from home. That is 8.8 percentage points above the U.S. share (15.1%). It also stands out on"
+---
+
+# How People Get to Work in ZIP Code 22304 (Alexandria, VA)
+
+In ZIP Code 22304 (Alexandria, VA), 23.9% of workers work from home. That is 8.8 percentage points above the U.S. share (15.1%). It also stands out on…
+
+In ZIP Code 22304 (Alexandria, VA), 23.9% of workers work from home. That is 8.8 percentage points above the U.S. share (15.1%).
+
+It also stands out on “Public transit”: 10.2%, against 3.2% nationwide.
+
+It is higher than in about 91% of U.S. ZIP codes.
+
+ZIP 22304 has the 95th highest share of 617 Virginia ZIP codes.
+
+## How it compares
+
+ZIP 22304 23.9% Alexandria city 28.9% Virginia 18.3% United States 15.1%
+
+## The full picture in ZIP 22304
+
+The dark line marks the U.S. share.
+
+Drive alone 56.4% Carpool 5.6% Public transit 10.2% Walk 1.6% Bicycle 0.2% Taxi, motorcycle or other 2.1% Work from home 23.9% Group Workers Share Virginia U.S.
+
+Drive alone 16,405 56.4% 67.6% 68.8%
+
+Carpool 1,633 5.6% 8.0% 8.5%
+
+Public transit 2,969 10.2% 2.3% 3.2%
+
+Walk 451 1.6% 2.1% 2.4%
+
+Bicycle 44 0.2% 0.3% 0.4%
+
+Taxi, motorcycle or other 604 2.1% 1.4% 1.5%
+
+Work from home 6,958 23.9% 18.3% 15.1%
+
+## Where ZIP 22304 falls among Virginia ZIP codes
+
+Each bar counts Virginia ZIP codes. The purple bar is where ZIP 22304 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 637 Virginia ZIP codes with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a higher share of workers who work from home (correlation 0.78). ZIP 22304's share of adults with a bachelor's degree is 56.5%. Going by that alone, you would expect its share of workers who work from home to be about 23.3%. It is 23.9%, close to what you would expect.
+
+↑ Share of workers who work from home (0.0% to 42.3%) Share of adults with a bachelor's degree (6.1% to 82.7%) → Each dot is one of the Virginia ZIP codes; 213 of 637 are drawn. The purple dot is ZIP 22304. Two things moving together does not mean one causes the other.
+
+## ZIP 22304's statistical twins
+
+We compared ZIP 22304 with 648 other Virginia ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 22303.
+
+ZIP code Residents Share of workers who work from home
+
+ZIP 22304 48,613 23.9%
+
+ZIP 22303 16,922 22.2%
+
+ZIP 22204 51,921 25.4%
+
+ZIP 22312 26,768 22.0%
+
+ZIP 22044 13,996 32.3%
+
+ZIP 22041 29,183 18.0%
+
+## What else is unusual about ZIP 22304
+
+Measure ZIP 22304 Against U.S. ZIP codes
+
+Share of homes in buildings with 10 or more units 62.1% higher than about 99%
+
+Share of one-person households 46.7% higher than about 97%
+
+Share of homeowners with no mortgage 24.7% lower than about 96%
+
+Share of households that moved in since 2020 35.8% higher than about 95%
+
+## Highest and lowest in Alexandria city
+
+ZIP code Share of workers who work from home
+
+ZIP 22301 37.8%
+
+ZIP 22314 37.6%
+
+ZIP 22302 31.0%
+
+ZIP 22305 27.2%
+
+ZIP 22304 23.9%
+
+ZIP 22311 19.9%
+
+6 ZIP codes in Alexandria city have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/how-people-get-to-work/22304](https://www.aptologia.com/us/studies/how-people-get-to-work/22304)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
