@@ -1,0 +1,108 @@
+---
+title: "Internet Access at Home in Berkeley County, SC: 7.0% Have No Internet"
+description: "In Berkeley County, SC, 7.0% of households have no internet access. That is about the same as the U.S. share (6.5%). Berkeley County has the 9th lowes"
+---
+
+# Internet Access at Home in Berkeley County, SC: 7.0% Have No Internet
+
+In Berkeley County, SC, 7.0% of households have no internet access. That is about the same as the U.S. share (6.5%). Berkeley County has the 9th lowest share…
+
+# Internet Access at Home in Berkeley County, SC
+
+In Berkeley County, SC, 7.0% of households have no internet access. That is about the same as the U.S. share (6.5%).
+
+Berkeley County has the 9th lowest share of 46 South Carolina counties.
+
+## How it compares
+
+Berkeley County 7.0% South Carolina 8.3% United States 6.5%
+
+## The full picture in Berkeley County
+
+The dark line marks the U.S. share. A household can be in more than one group.
+
+Cable, fiber or DSL 76.8% Cellular data plan 85.1% Cellular plan only 10.4% Satellite 6.5% Access without paying 3.1% No internet access 7.0% Group Households Share South Carolina U.S.
+
+Cable, fiber or DSL 71,931 76.8% 72.8% 75.6%
+
+Cellular data plan 79,783 85.1% 82.9% 85.2%
+
+Cellular plan only 9,729 10.4% 12.1% 11.5%
+
+Satellite 6,085 6.5% 7.2% 6.6%
+
+Access without paying 2,882 3.1% 2.8% 2.4%
+
+No internet access 6,546 7.0% 8.3% 6.5%
+
+## Where Berkeley County falls among South Carolina counties
+
+Each bar counts South Carolina counties. The purple bar is where Berkeley County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 46 South Carolina counties with 1,000 or more residents, those with a higher share of homeowners with no mortgage tend to have a higher share of households without internet (correlation 0.90). Berkeley County's share of homeowners with no mortgage is 35.8%. Going by that alone, you would expect its share of households without internet to be about 5.5%. It is 7.0%.
+
+↑ Share of households without internet (4.0% to 24.4%) Share of homeowners with no mortgage (32.0% to 76.3%) → Each dot is one of the South Carolina counties. The purple dot is Berkeley County. Two things moving together does not mean one causes the other.
+
+## Berkeley County's statistical twins
+
+We compared Berkeley County with 45 other South Carolina counties across up to 35 measures of housing, income, work and daily life. The closest match is Dorchester County.
+
+County Residents Share of households without internet
+
+Berkeley County 246,802 7.0%
+
+Dorchester County 167,201 5.9%
+
+Lexington County 304,887 5.9%
+
+York County 293,673 4.7%
+
+Greenville County 548,166 5.8%
+
+Spartanburg County 347,852 9.4%
+
+## What else is unusual about Berkeley County
+
+Measure Berkeley County Against U.S. counties
+
+Share of homes built since 2010 32.0% higher than about 99%
+
+Share of adults who are veterans 12.4% higher than about 97%
+
+Share of households that moved in since 2020 31.0% higher than about 96%
+
+Median rent $1,654 higher than about 95%
+
+## Cities and towns in Berkeley County
+
+City or town Residents Share of households without internet
+
+Goose Creek 48,078 2.7%
+
+Hanahan 21,452 7.4%
+
+Ladson 16,140 5.3%
+
+Moncks Corner 15,485 5.8%
+
+Sangaree 8,681 1.9%
+
+Pimlico 1,765 15.4%
+
+Bonneau Beach 1,516 18.1%
+
+St. Stephen 1,462 11.3%
+
+Pinopolis 854 0.0%
+
+Bonneau 581 18.6%
+
+Russellville 392 38.8%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/internet-access/berkeley-county-sc](https://www.aptologia.com/us/studies/internet-access/berkeley-county-sc)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

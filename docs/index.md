@@ -5058,3 +5058,302 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Internet Access at Home in Adrian, MI: 8.6% Have No Internet](internet-access-adrian-mi.md) — source: <https://www.aptologia.com/us/studies/internet-access/adrian-mi>
 - [Internet Access at Home in Alexander County, IL: 35.5% Have No Internet](internet-access-alexander-county-il.md) — source: <https://www.aptologia.com/us/studies/internet-access/alexander-county-il>
 - [Internet Access at Home in Altoona, IA: 4.0% Have No Internet](internet-access-altoona-ia.md) — source: <https://www.aptologia.com/us/studies/internet-access/altoona-ia>
+- [Internet Access at Home in Anna, IL: 17.8% Have No Internet](internet-access-anna-il.md) — source: <https://www.aptologia.com/us/studies/internet-access/anna-il>
+- [Internet Access at Home in Arlington, TN: 1.2% Have No Internet](internet-access-arlington-tn.md) — source: <https://www.aptologia.com/us/studies/internet-access/arlington-tn>
+- [Internet Access at Home in Atchison County, MO: 10.7% Have No Internet](internet-access-atchison-county-mo.md) — source: <https://www.aptologia.com/us/studies/internet-access/atchison-county-mo>
+- [Internet Access at Home in Austin County, TX: 19.2% Have No Internet](internet-access-austin-county-tx.md) — source: <https://www.aptologia.com/us/studies/internet-access/austin-county-tx>
+- [Internet Access at Home in Baltimore County, MD: 5.1% Have No Internet](internet-access-baltimore-county-md.md) — source: <https://www.aptologia.com/us/studies/internet-access/baltimore-county-md>
+- [Internet Access at Home in Basehor, KS: 5.9% Have No Internet](internet-access-basehor-ks.md) — source: <https://www.aptologia.com/us/studies/internet-access/basehor-ks>
+- [Internet Access at Home in Beaver County, OK: 8.1% Have No Internet](internet-access-beaver-county-ok.md) — source: <https://www.aptologia.com/us/studies/internet-access/beaver-county-ok>
+- [Internet Access at Home in Bellevue, NE: 4.2% Have No Internet](internet-access-bellevue-ne.md) — source: <https://www.aptologia.com/us/studies/internet-access/bellevue-ne>
+- [Internet Access at Home in Berkeley County, SC: 7.0% Have No Internet](internet-access-berkeley-county-sc.md) — source: <https://www.aptologia.com/us/studies/internet-access/berkeley-county-sc>
+- [Internet Access at Home in Big Lake, AK: 7.4% Have No Internet](internet-access-big-lake-ak.md) — source: <https://www.aptologia.com/us/studies/internet-access/big-lake-ak>
+- [Internet Access at Home in Bledsoe County, TN: 13.0% Have No Internet](internet-access-bledsoe-county-tn.md) — source: <https://www.aptologia.com/us/studies/internet-access/bledsoe-county-tn>
+- [Internet Access at Home in Boone County, IN: 5.2% Have No Internet](internet-access-boone-county-in.md) — source: <https://www.aptologia.com/us/studies/internet-access/boone-county-in>
+- [Internet Access at Home in Box Elder, SD: 2.1% Have No Internet](internet-access-box-elder-sd.md) — source: <https://www.aptologia.com/us/studies/internet-access/box-elder-sd>
+- [Internet Access at Home in Bridgeport, CT: 9.1% Have No Internet](internet-access-bridgeport-ct.md) — source: <https://www.aptologia.com/us/studies/internet-access/bridgeport-ct>
+- [Internet Access at Home in Brooks County, GA: 21.9% Have No Internet](internet-access-brooks-county-ga.md) — source: <https://www.aptologia.com/us/studies/internet-access/brooks-county-ga>
+- [Internet Access at Home in Buckhannon, WV: 14.1% Have No Internet](internet-access-buckhannon-wv.md) — source: <https://www.aptologia.com/us/studies/internet-access/buckhannon-wv>
+- [Internet Access at Home in Burnet County, TX: 6.7% Have No Internet](internet-access-burnet-county-tx.md) — source: <https://www.aptologia.com/us/studies/internet-access/burnet-county-tx>
+- [Internet Access at Home in Caldwell County, MO: 15.6% Have No Internet](internet-access-caldwell-county-mo.md) — source: <https://www.aptologia.com/us/studies/internet-access/caldwell-county-mo>
+- [Internet Access at Home in Camden County, NJ: 5.7% Have No Internet](internet-access-camden-county-nj.md) — source: <https://www.aptologia.com/us/studies/internet-access/camden-county-nj>
+- [Internet Access at Home in Carbon County, UT: 9.1% Have No Internet](internet-access-carbon-county-ut.md) — source: <https://www.aptologia.com/us/studies/internet-access/carbon-county-ut>
+- [Internet Access at Home in Carrollton, GA: 7.0% Have No Internet](internet-access-carrollton-ga.md) — source: <https://www.aptologia.com/us/studies/internet-access/carrollton-ga>
+- [Internet Access at Home in Casselton, ND: 15.0% Have No Internet](internet-access-casselton-nd.md) — source: <https://www.aptologia.com/us/studies/internet-access/casselton-nd>
+- [Internet Access at Home in Centerton, AR: 2.7% Have No Internet](internet-access-centerton-ar.md) — source: <https://www.aptologia.com/us/studies/internet-access/centerton-ar>
+- [Internet Access at Home in Charleston County, SC: 5.8% Have No Internet](internet-access-charleston-county-sc.md) — source: <https://www.aptologia.com/us/studies/internet-access/charleston-county-sc>
+- [Internet Access at Home in Cherokee County, IA: 9.7% Have No Internet](internet-access-cherokee-county-ia.md) — source: <https://www.aptologia.com/us/studies/internet-access/cherokee-county-ia>
+- [Internet Access at Home in Chinle, AZ: 36.3% Have No Internet](internet-access-chinle-az.md) — source: <https://www.aptologia.com/us/studies/internet-access/chinle-az>
+- [Internet Access at Home in Claiborne Parish, LA: 45.4% Have No Internet](internet-access-claiborne-parish-la.md) — source: <https://www.aptologia.com/us/studies/internet-access/claiborne-parish-la>
+- [Internet Access at Home in Clay County, IA: 5.1% Have No Internet](internet-access-clay-county-ia.md) — source: <https://www.aptologia.com/us/studies/internet-access/clay-county-ia>
+- [Internet Access at Home in Cleveland County, AR: 15.4% Have No Internet](internet-access-cleveland-county-ar.md) — source: <https://www.aptologia.com/us/studies/internet-access/cleveland-county-ar>
+- [Internet Access at Home in Coal County, OK: 14.7% Have No Internet](internet-access-coal-county-ok.md) — source: <https://www.aptologia.com/us/studies/internet-access/coal-county-ok>
+- [Internet Access at Home in Colonial Heights city, VA: 10.0% Have No Internet](internet-access-colonial-heights-city-va.md) — source: <https://www.aptologia.com/us/studies/internet-access/colonial-heights-city-va>
+- [Internet Access at Home in Commerce City, CO: 5.3% Have No Internet](internet-access-commerce-city-co.md) — source: <https://www.aptologia.com/us/studies/internet-access/commerce-city-co>
+- [Internet Access at Home in Copper River Census Area, AK](internet-access-copper-river-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/internet-access/copper-river-census-area-ak>
+- [Internet Access at Home in Covington, LA: 5.8% Have No Internet](internet-access-covington-la.md) — source: <https://www.aptologia.com/us/studies/internet-access/covington-la>
+- [Internet Access at Home in Crockett County, TN: 11.5% Have No Internet](internet-access-crockett-county-tn.md) — source: <https://www.aptologia.com/us/studies/internet-access/crockett-county-tn>
+- [Internet Access at Home in Curry County, NM: 9.0% Have No Internet](internet-access-curry-county-nm.md) — source: <https://www.aptologia.com/us/studies/internet-access/curry-county-nm>
+- [Internet Access at Home in Daniels County, MT: 14.9% Have No Internet](internet-access-daniels-county-mt.md) — source: <https://www.aptologia.com/us/studies/internet-access/daniels-county-mt>
+- [Internet Access at Home in Dayton, WA: 14.0% Have No Internet](internet-access-dayton-wa.md) — source: <https://www.aptologia.com/us/studies/internet-access/dayton-wa>
+- [Internet Access at Home in DeKalb, IL: 4.7% Have No Internet](internet-access-dekalb-il.md) — source: <https://www.aptologia.com/us/studies/internet-access/dekalb-il>
+- [Internet Access at Home in Deschutes County, OR: 4.4% Have No Internet](internet-access-deschutes-county-or.md) — source: <https://www.aptologia.com/us/studies/internet-access/deschutes-county-or>
+- [Internet Access at Home in Dodge County, MN: 6.4% Have No Internet](internet-access-dodge-county-mn.md) — source: <https://www.aptologia.com/us/studies/internet-access/dodge-county-mn>
+- [Internet Access at Home in Dover, DE: 6.4% Have No Internet](internet-access-dover-de.md) — source: <https://www.aptologia.com/us/studies/internet-access/dover-de>
+- [Internet Access at Home in Duplin County, NC: 15.6% Have No Internet](internet-access-duplin-county-nc.md) — source: <https://www.aptologia.com/us/studies/internet-access/duplin-county-nc>
+- [Internet Access at Home in East Honolulu, HI: 1.9% Have No Internet](internet-access-east-honolulu-hi.md) — source: <https://www.aptologia.com/us/studies/internet-access/east-honolulu-hi>
+- [Internet Access at Home in Edgewood, KY: 4.3% Have No Internet](internet-access-edgewood-ky.md) — source: <https://www.aptologia.com/us/studies/internet-access/edgewood-ky>
+- [Internet Access at Home in Elizabeth, NJ: 9.1% Have No Internet](internet-access-elizabeth-nj.md) — source: <https://www.aptologia.com/us/studies/internet-access/elizabeth-nj>
+- [Internet Access at Home in Elsmere, KY: 3.2% Have No Internet](internet-access-elsmere-ky.md) — source: <https://www.aptologia.com/us/studies/internet-access/elsmere-ky>
+- [Internet Access at Home in Essex County, NJ: 7.3% Have No Internet](internet-access-essex-county-nj.md) — source: <https://www.aptologia.com/us/studies/internet-access/essex-county-nj>
+- [Internet Access at Home in Fair Oaks, VA: 1.1% Have No Internet](internet-access-fair-oaks-va.md) — source: <https://www.aptologia.com/us/studies/internet-access/fair-oaks-va>
+- [Internet Access at Home in Farmers Loop, AK: 4.8% Have No Internet](internet-access-farmers-loop-ak.md) — source: <https://www.aptologia.com/us/studies/internet-access/farmers-loop-ak>
+- [Internet Access at Home in Fergus County, MT: 10.6% Have No Internet](internet-access-fergus-county-mt.md) — source: <https://www.aptologia.com/us/studies/internet-access/fergus-county-mt>
+- [Internet Access at Home in Floyd County, GA: 8.8% Have No Internet](internet-access-floyd-county-ga.md) — source: <https://www.aptologia.com/us/studies/internet-access/floyd-county-ga>
+- [Internet Access at Home in Fort Defiance, AZ: 27.7% Have No Internet](internet-access-fort-defiance-az.md) — source: <https://www.aptologia.com/us/studies/internet-access/fort-defiance-az>
+- [Internet Access at Home in Four Corners, FL: 1.8% Have No Internet](internet-access-four-corners-fl.md) — source: <https://www.aptologia.com/us/studies/internet-access/four-corners-fl>
+- [Internet Access at Home in Franklin County, WA: 4.5% Have No Internet](internet-access-franklin-county-wa.md) — source: <https://www.aptologia.com/us/studies/internet-access/franklin-county-wa>
+- [Internet Access at Home in Frontenac, KS: 16.1% Have No Internet](internet-access-frontenac-ks.md) — source: <https://www.aptologia.com/us/studies/internet-access/frontenac-ks>
+- [Internet Access at Home in Galliano, LA: 25.1% Have No Internet](internet-access-galliano-la.md) — source: <https://www.aptologia.com/us/studies/internet-access/galliano-la>
+- [Internet Access at Home in Gastonia, NC: 7.7% Have No Internet](internet-access-gastonia-nc.md) — source: <https://www.aptologia.com/us/studies/internet-access/gastonia-nc>
+- [Internet Access at Home in Giles County, VA: 14.2% Have No Internet](internet-access-giles-county-va.md) — source: <https://www.aptologia.com/us/studies/internet-access/giles-county-va>
+- [Internet Access at Home in Goddard, KS: 1.3% Have No Internet](internet-access-goddard-ks.md) — source: <https://www.aptologia.com/us/studies/internet-access/goddard-ks>
+- [Internet Access at Home in Grafton, ND: 15.1% Have No Internet](internet-access-grafton-nd.md) — source: <https://www.aptologia.com/us/studies/internet-access/grafton-nd>
+- [Internet Access at Home in Grant County, WI: 9.4% Have No Internet](internet-access-grant-county-wi.md) — source: <https://www.aptologia.com/us/studies/internet-access/grant-county-wi>
+- [Internet Access at Home in Greenbrier County, WV: 13.2% Have No Internet](internet-access-greenbrier-county-wv.md) — source: <https://www.aptologia.com/us/studies/internet-access/greenbrier-county-wv>
+- [Internet Access at Home in Greenwood County, SC: 11.0% Have No Internet](internet-access-greenwood-county-sc.md) — source: <https://www.aptologia.com/us/studies/internet-access/greenwood-county-sc>
+- [Internet Access at Home in Gulf Park Estates, MS: 0.6% Have No Internet](internet-access-gulf-park-estates-ms.md) — source: <https://www.aptologia.com/us/studies/internet-access/gulf-park-estates-ms>
+- [Internet Access at Home in Hamilton County, NY: 7.6% Have No Internet](internet-access-hamilton-county-ny.md) — source: <https://www.aptologia.com/us/studies/internet-access/hamilton-county-ny>
+- [Internet Access at Home in Hanover, NH: 8.5% Have No Internet](internet-access-hanover-nh.md) — source: <https://www.aptologia.com/us/studies/internet-access/hanover-nh>
+- [Internet Access at Home in Harrisburg, IL: 17.9% Have No Internet](internet-access-harrisburg-il.md) — source: <https://www.aptologia.com/us/studies/internet-access/harrisburg-il>
+- [Internet Access at Home in Havana, FL: 24.0% Have No Internet](internet-access-havana-fl.md) — source: <https://www.aptologia.com/us/studies/internet-access/havana-fl>
+- [Internet Access at Home in Helemano, HI: 0.0% Have No Internet](internet-access-helemano-hi.md) — source: <https://www.aptologia.com/us/studies/internet-access/helemano-hi>
+- [Internet Access at Home in Hermiston, OR: 4.8% Have No Internet](internet-access-hermiston-or.md) — source: <https://www.aptologia.com/us/studies/internet-access/hermiston-or>
+- [Internet Access at Home in Hillsboro, MO: 1.3% Have No Internet](internet-access-hillsboro-mo.md) — source: <https://www.aptologia.com/us/studies/internet-access/hillsboro-mo>
+- [Internet Access at Home in Holmes County, MS: 24.8% Have No Internet](internet-access-holmes-county-ms.md) — source: <https://www.aptologia.com/us/studies/internet-access/holmes-county-ms>
+- [Internet Access at Home in Hot Spring County, AR: 14.8% Have No Internet](internet-access-hot-spring-county-ar.md) — source: <https://www.aptologia.com/us/studies/internet-access/hot-spring-county-ar>
+- [Internet Access at Home in Humboldt County, CA: 6.9% Have No Internet](internet-access-humboldt-county-ca.md) — source: <https://www.aptologia.com/us/studies/internet-access/humboldt-county-ca>
+- [Internet Access at Home in Imperial County, CA: 7.3% Have No Internet](internet-access-imperial-county-ca.md) — source: <https://www.aptologia.com/us/studies/internet-access/imperial-county-ca>
+- [Internet Access at Home in Irondale, AL: 3.8% Have No Internet](internet-access-irondale-al.md) — source: <https://www.aptologia.com/us/studies/internet-access/irondale-al>
+- [Internet Access at Home in Jackson County, MS: 8.2% Have No Internet](internet-access-jackson-county-ms.md) — source: <https://www.aptologia.com/us/studies/internet-access/jackson-county-ms>
+- [Internet Access at Home in Jasper County, SC: 11.3% Have No Internet](internet-access-jasper-county-sc.md) — source: <https://www.aptologia.com/us/studies/internet-access/jasper-county-sc>
+- [Internet Access at Home in Jeffersontown, KY: 5.1% Have No Internet](internet-access-jeffersontown-ky.md) — source: <https://www.aptologia.com/us/studies/internet-access/jeffersontown-ky>
+- [Internet Access at Home in Johnston, IA: 2.2% Have No Internet](internet-access-johnston-ia.md) — source: <https://www.aptologia.com/us/studies/internet-access/johnston-ia>
+- [Internet Access at Home in Kanabec County, MN: 13.3% Have No Internet](internet-access-kanabec-county-mn.md) — source: <https://www.aptologia.com/us/studies/internet-access/kanabec-county-mn>
+- [Internet Access at Home in Kendall County, TX: 3.1% Have No Internet](internet-access-kendall-county-tx.md) — source: <https://www.aptologia.com/us/studies/internet-access/kendall-county-tx>
+- [Internet Access at Home in Kiawah Island, SC: 2.1% Have No Internet](internet-access-kiawah-island-sc.md) — source: <https://www.aptologia.com/us/studies/internet-access/kiawah-island-sc>
+- [Internet Access at Home in Kirksville, MO: 12.9% Have No Internet](internet-access-kirksville-mo.md) — source: <https://www.aptologia.com/us/studies/internet-access/kirksville-mo>
+- [Internet Access at Home in Kosciusko, MS: 15.2% Have No Internet](internet-access-kosciusko-ms.md) — source: <https://www.aptologia.com/us/studies/internet-access/kosciusko-ms>
+- [Internet Access at Home in Lafayette, LA: 6.5% Have No Internet](internet-access-lafayette-la.md) — source: <https://www.aptologia.com/us/studies/internet-access/lafayette-la>
+- [Internet Access at Home in Lakeland, FL: 6.7% Have No Internet](internet-access-lakeland-fl.md) — source: <https://www.aptologia.com/us/studies/internet-access/lakeland-fl>
+- [Internet Access at Home in Lansdale, PA: 6.4% Have No Internet](internet-access-lansdale-pa.md) — source: <https://www.aptologia.com/us/studies/internet-access/lansdale-pa>
+- [Internet Access at Home in Laurens County, SC: 11.5% Have No Internet](internet-access-laurens-county-sc.md) — source: <https://www.aptologia.com/us/studies/internet-access/laurens-county-sc>
+- [Internet Access at Home in Leawood, KS: 1.1% Have No Internet](internet-access-leawood-ks.md) — source: <https://www.aptologia.com/us/studies/internet-access/leawood-ks>
+- [Internet Access at Home in Lemmon Valley, NV: 5.8% Have No Internet](internet-access-lemmon-valley-nv.md) — source: <https://www.aptologia.com/us/studies/internet-access/lemmon-valley-nv>
+- [Internet Access at Home in Lexington, SC: 4.1% Have No Internet](internet-access-lexington-sc.md) — source: <https://www.aptologia.com/us/studies/internet-access/lexington-sc>
+- [Internet Access at Home in Lincoln County, WY: 7.6% Have No Internet](internet-access-lincoln-county-wy.md) — source: <https://www.aptologia.com/us/studies/internet-access/lincoln-county-wy>
+- [Internet Access at Home in Livingston County, NY: 8.2% Have No Internet](internet-access-livingston-county-ny.md) — source: <https://www.aptologia.com/us/studies/internet-access/livingston-county-ny>
+- [Internet Access at Home in Longview, TX: 8.4% Have No Internet](internet-access-longview-tx.md) — source: <https://www.aptologia.com/us/studies/internet-access/longview-tx>
+- [Internet Access at Home in Lubbock, TX: 6.6% Have No Internet](internet-access-lubbock-tx.md) — source: <https://www.aptologia.com/us/studies/internet-access/lubbock-tx>
+- [Internet Access at Home in Macon County, NC: 15.0% Have No Internet](internet-access-macon-county-nc.md) — source: <https://www.aptologia.com/us/studies/internet-access/macon-county-nc>
+- [Internet Access at Home in Magna metro township, UT: 3.5% Have No Internet](internet-access-magna-metro-township-ut.md) — source: <https://www.aptologia.com/us/studies/internet-access/magna-metro-township-ut>
+- [Internet Access at Home in Mankato, MN: 5.7% Have No Internet](internet-access-mankato-mn.md) — source: <https://www.aptologia.com/us/studies/internet-access/mankato-mn>
+- [Internet Access at Home in Marion County, SC: 22.0% Have No Internet](internet-access-marion-county-sc.md) — source: <https://www.aptologia.com/us/studies/internet-access/marion-county-sc>
+- [Internet Access at Home in Martin County, MN: 11.2% Have No Internet](internet-access-martin-county-mn.md) — source: <https://www.aptologia.com/us/studies/internet-access/martin-county-mn>
+- [Internet Access at Home in Mayes County, OK: 9.5% Have No Internet](internet-access-mayes-county-ok.md) — source: <https://www.aptologia.com/us/studies/internet-access/mayes-county-ok>
+- [Internet Access at Home in McKinney, TX: 3.4% Have No Internet](internet-access-mckinney-tx.md) — source: <https://www.aptologia.com/us/studies/internet-access/mckinney-tx>
+- [Internet Access at Home in Medina, MN: 0.6% Have No Internet](internet-access-medina-mn.md) — source: <https://www.aptologia.com/us/studies/internet-access/medina-mn>
+- [Internet Access at Home in Meridian, MS: 13.6% Have No Internet](internet-access-meridian-ms.md) — source: <https://www.aptologia.com/us/studies/internet-access/meridian-ms>
+- [Internet Access at Home in Middletown, NY: 7.1% Have No Internet](internet-access-middletown-ny.md) — source: <https://www.aptologia.com/us/studies/internet-access/middletown-ny>
+- [Internet Access at Home in Millville, DE: 3.3% Have No Internet](internet-access-millville-de.md) — source: <https://www.aptologia.com/us/studies/internet-access/millville-de>
+- [Internet Access at Home in Mississippi County, MO: 6.9% Have No Internet](internet-access-mississippi-county-mo.md) — source: <https://www.aptologia.com/us/studies/internet-access/mississippi-county-mo>
+- [Internet Access at Home in Monroe County, IA: 11.6% Have No Internet](internet-access-monroe-county-ia.md) — source: <https://www.aptologia.com/us/studies/internet-access/monroe-county-ia>
+- [Internet Access at Home in Montgomery County, MD: 2.6% Have No Internet](internet-access-montgomery-county-md.md) — source: <https://www.aptologia.com/us/studies/internet-access/montgomery-county-md>
+- [Internet Access at Home in Morgan City, LA: 11.0% Have No Internet](internet-access-morgan-city-la.md) — source: <https://www.aptologia.com/us/studies/internet-access/morgan-city-la>
+- [Internet Access at Home in Mount Gilead, OH: 16.2% Have No Internet](internet-access-mount-gilead-oh.md) — source: <https://www.aptologia.com/us/studies/internet-access/mount-gilead-oh>
+- [Internet Access at Home in Murray, UT: 3.7% Have No Internet](internet-access-murray-ut.md) — source: <https://www.aptologia.com/us/studies/internet-access/murray-ut>
+- [Internet Access at Home in Natrona County, WY: 6.7% Have No Internet](internet-access-natrona-county-wy.md) — source: <https://www.aptologia.com/us/studies/internet-access/natrona-county-wy>
+- [Internet Access at Home in New Castle County, DE: 4.5% Have No Internet](internet-access-new-castle-county-de.md) — source: <https://www.aptologia.com/us/studies/internet-access/new-castle-county-de>
+- [Internet Access at Home in Newport County, RI: 4.3% Have No Internet](internet-access-newport-county-ri.md) — source: <https://www.aptologia.com/us/studies/internet-access/newport-county-ri>
+- [Internet Access at Home in Noblesville, IN: 2.2% Have No Internet](internet-access-noblesville-in.md) — source: <https://www.aptologia.com/us/studies/internet-access/noblesville-in>
+- [Internet Access at Home in North Middletown, NJ: 0.0% Have No Internet](internet-access-north-middletown-nj.md) — source: <https://www.aptologia.com/us/studies/internet-access/north-middletown-nj>
+- [Internet Access at Home in Northwest Hills Planning Region, CT](internet-access-northwest-hills-planning-region-ct.md) — source: <https://www.aptologia.com/us/studies/internet-access/northwest-hills-planning-region-ct>
+- [Internet Access at Home in Oakland, MD: 15.1% Have No Internet](internet-access-oakland-md.md) — source: <https://www.aptologia.com/us/studies/internet-access/oakland-md>
+- [Internet Access at Home in Ogemaw County, MI: 11.4% Have No Internet](internet-access-ogemaw-county-mi.md) — source: <https://www.aptologia.com/us/studies/internet-access/ogemaw-county-mi>
+- [Internet Access at Home in Oneida County, ID: 9.2% Have No Internet](internet-access-oneida-county-id.md) — source: <https://www.aptologia.com/us/studies/internet-access/oneida-county-id>
+- [Internet Access at Home in Orland Park, IL: 4.5% Have No Internet](internet-access-orland-park-il.md) — source: <https://www.aptologia.com/us/studies/internet-access/orland-park-il>
+- [Internet Access at Home in Otter Tail County, MN: 9.2% Have No Internet](internet-access-otter-tail-county-mn.md) — source: <https://www.aptologia.com/us/studies/internet-access/otter-tail-county-mn>
+- [Internet Access at Home in Palm Beach County, FL: 5.2% Have No Internet](internet-access-palm-beach-county-fl.md) — source: <https://www.aptologia.com/us/studies/internet-access/palm-beach-county-fl>
+- [Internet Access at Home in Parmer County, TX: 7.7% Have No Internet](internet-access-parmer-county-tx.md) — source: <https://www.aptologia.com/us/studies/internet-access/parmer-county-tx>
+- [Internet Access at Home in Pearl City, HI: 6.6% Have No Internet](internet-access-pearl-city-hi.md) — source: <https://www.aptologia.com/us/studies/internet-access/pearl-city-hi>
+- [Internet Access at Home in Perry County, IN: 11.7% Have No Internet](internet-access-perry-county-in.md) — source: <https://www.aptologia.com/us/studies/internet-access/perry-county-in>
+- [Internet Access at Home in Phoenix Lake, CA: 16.4% Have No Internet](internet-access-phoenix-lake-ca.md) — source: <https://www.aptologia.com/us/studies/internet-access/phoenix-lake-ca>
+- [Internet Access at Home in Pine County, MN: 10.4% Have No Internet](internet-access-pine-county-mn.md) — source: <https://www.aptologia.com/us/studies/internet-access/pine-county-mn>
+- [Internet Access at Home in Pleasant Grove, AL: 1.5% Have No Internet](internet-access-pleasant-grove-al.md) — source: <https://www.aptologia.com/us/studies/internet-access/pleasant-grove-al>
+- [Internet Access at Home in Polk County, WI: 8.5% Have No Internet](internet-access-polk-county-wi.md) — source: <https://www.aptologia.com/us/studies/internet-access/polk-county-wi>
+- [Internet Access at Home in Post Falls, ID: 4.0% Have No Internet](internet-access-post-falls-id.md) — source: <https://www.aptologia.com/us/studies/internet-access/post-falls-id>
+- [Internet Access at Home in Presque Isle, ME: 7.9% Have No Internet](internet-access-presque-isle-me.md) — source: <https://www.aptologia.com/us/studies/internet-access/presque-isle-me>
+- [Internet Access at Home in Pupukea, HI: 1.5% Have No Internet](internet-access-pupukea-hi.md) — source: <https://www.aptologia.com/us/studies/internet-access/pupukea-hi>
+- [Internet Access at Home in Raleigh, NC: 3.0% Have No Internet](internet-access-raleigh-nc.md) — source: <https://www.aptologia.com/us/studies/internet-access/raleigh-nc>
+- [Internet Access at Home in Raymore, MO: 3.1% Have No Internet](internet-access-raymore-mo.md) — source: <https://www.aptologia.com/us/studies/internet-access/raymore-mo>
+- [Internet Access at Home in Revere, MA: 7.4% Have No Internet](internet-access-revere-ma.md) — source: <https://www.aptologia.com/us/studies/internet-access/revere-ma>
+- [Internet Access at Home in Ridgewood, NJ: 2.3% Have No Internet](internet-access-ridgewood-nj.md) — source: <https://www.aptologia.com/us/studies/internet-access/ridgewood-nj>
+- [Internet Access at Home in Robertson County, TX: 13.0% Have No Internet](internet-access-robertson-county-tx.md) — source: <https://www.aptologia.com/us/studies/internet-access/robertson-county-tx>
+- [Internet Access at Home in Rolesville, NC: 0.3% Have No Internet](internet-access-rolesville-nc.md) — source: <https://www.aptologia.com/us/studies/internet-access/rolesville-nc>
+- [Internet Access at Home in Royal Oak, MI: 3.3% Have No Internet](internet-access-royal-oak-mi.md) — source: <https://www.aptologia.com/us/studies/internet-access/royal-oak-mi>
+- [Internet Access at Home in Saguache County, CO: 6.6% Have No Internet](internet-access-saguache-county-co.md) — source: <https://www.aptologia.com/us/studies/internet-access/saguache-county-co>
+- [Internet Access at Home in San Francisco County, CA: 4.3% Have No Internet](internet-access-san-francisco-county-ca.md) — source: <https://www.aptologia.com/us/studies/internet-access/san-francisco-county-ca>
+- [Internet Access at Home in Santa Ana, CA: 6.1% Have No Internet](internet-access-santa-ana-ca.md) — source: <https://www.aptologia.com/us/studies/internet-access/santa-ana-ca>
+- [Internet Access at Home in Schaumburg, IL: 2.9% Have No Internet](internet-access-schaumburg-il.md) — source: <https://www.aptologia.com/us/studies/internet-access/schaumburg-il>
+- [Internet Access at Home in Screven County, GA: 12.8% Have No Internet](internet-access-screven-county-ga.md) — source: <https://www.aptologia.com/us/studies/internet-access/screven-county-ga>
+- [Internet Access at Home in Seward County, KS: 11.1% Have No Internet](internet-access-seward-county-ks.md) — source: <https://www.aptologia.com/us/studies/internet-access/seward-county-ks>
+- [Internet Access at Home in Shelbyville, TN: 9.7% Have No Internet](internet-access-shelbyville-tn.md) — source: <https://www.aptologia.com/us/studies/internet-access/shelbyville-tn>
+- [Internet Access at Home in Sidney, MT: 9.1% Have No Internet](internet-access-sidney-mt.md) — source: <https://www.aptologia.com/us/studies/internet-access/sidney-mt>
+- [Internet Access at Home in Skowhegan, ME: 15.6% Have No Internet](internet-access-skowhegan-me.md) — source: <https://www.aptologia.com/us/studies/internet-access/skowhegan-me>
+- [Internet Access at Home in Somervell County, TX: 4.9% Have No Internet](internet-access-somervell-county-tx.md) — source: <https://www.aptologia.com/us/studies/internet-access/somervell-county-tx>
+- [Internet Access at Home in Southeast Fairbanks Census Area, AK](internet-access-southeast-fairbanks-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/internet-access/southeast-fairbanks-census-area-ak>
+- [Internet Access at Home in Spring Valley Lake, CA: 0.0% Have No Internet](internet-access-spring-valley-lake-ca.md) — source: <https://www.aptologia.com/us/studies/internet-access/spring-valley-lake-ca>
+- [Internet Access at Home in St. Francis County, AR: 15.0% Have No Internet](internet-access-st-francis-county-ar.md) — source: <https://www.aptologia.com/us/studies/internet-access/st-francis-county-ar>
+- [Internet Access at Home in Stamford, CT: 4.2% Have No Internet](internet-access-stamford-ct.md) — source: <https://www.aptologia.com/us/studies/internet-access/stamford-ct>
+- [Internet Access at Home in Stuttgart, AR: 12.8% Have No Internet](internet-access-stuttgart-ar.md) — source: <https://www.aptologia.com/us/studies/internet-access/stuttgart-ar>
+- [Internet Access at Home in Sun City, AZ: 7.7% Have No Internet](internet-access-sun-city-az.md) — source: <https://www.aptologia.com/us/studies/internet-access/sun-city-az>
+- [Internet Access at Home in Syracuse, NY: 8.2% Have No Internet](internet-access-syracuse-ny.md) — source: <https://www.aptologia.com/us/studies/internet-access/syracuse-ny>
+- [Internet Access at Home in Tazewell County, IL: 7.0% Have No Internet](internet-access-tazewell-county-il.md) — source: <https://www.aptologia.com/us/studies/internet-access/tazewell-county-il>
+- [Internet Access at Home in Thibodaux, LA: 15.2% Have No Internet](internet-access-thibodaux-la.md) — source: <https://www.aptologia.com/us/studies/internet-access/thibodaux-la>
+- [Internet Access at Home in Tishomingo County, MS: 14.8% Have No Internet](internet-access-tishomingo-county-ms.md) — source: <https://www.aptologia.com/us/studies/internet-access/tishomingo-county-ms>
+- [Internet Access at Home in Trego County, KS: 7.5% Have No Internet](internet-access-trego-county-ks.md) — source: <https://www.aptologia.com/us/studies/internet-access/trego-county-ks>
+- [Internet Access at Home in Tullahoma, TN: 9.9% Have No Internet](internet-access-tullahoma-tn.md) — source: <https://www.aptologia.com/us/studies/internet-access/tullahoma-tn>
+- [Internet Access at Home in Union County, IN: 6.6% Have No Internet](internet-access-union-county-in.md) — source: <https://www.aptologia.com/us/studies/internet-access/union-county-in>
+- [Internet Access at Home in Vail, AZ: 1.2% Have No Internet](internet-access-vail-az.md) — source: <https://www.aptologia.com/us/studies/internet-access/vail-az>
+- [Internet Access at Home in Vermilion Parish, LA: 9.0% Have No Internet](internet-access-vermilion-parish-la.md) — source: <https://www.aptologia.com/us/studies/internet-access/vermilion-parish-la>
+- [Internet Access at Home in Volo, IL: 0.3% Have No Internet](internet-access-volo-il.md) — source: <https://www.aptologia.com/us/studies/internet-access/volo-il>
+- [Internet Access at Home in Wake Forest, NC: 1.1% Have No Internet](internet-access-wake-forest-nc.md) — source: <https://www.aptologia.com/us/studies/internet-access/wake-forest-nc>
+- [Internet Access at Home in Warren County, IL: 13.6% Have No Internet](internet-access-warren-county-il.md) — source: <https://www.aptologia.com/us/studies/internet-access/warren-county-il>
+- [Internet Access at Home in Washington County, MN: 3.2% Have No Internet](internet-access-washington-county-mn.md) — source: <https://www.aptologia.com/us/studies/internet-access/washington-county-mn>
+- [Internet Access at Home in Waterville, ME: 10.9% Have No Internet](internet-access-waterville-me.md) — source: <https://www.aptologia.com/us/studies/internet-access/waterville-me>
+- [Internet Access at Home in Waynesboro city, VA: 6.4% Have No Internet](internet-access-waynesboro-city-va.md) — source: <https://www.aptologia.com/us/studies/internet-access/waynesboro-city-va>
+- [Internet Access at Home in West Allis, WI: 8.1% Have No Internet](internet-access-west-allis-wi.md) — source: <https://www.aptologia.com/us/studies/internet-access/west-allis-wi>
+- [Internet Access at Home in West Slope, OR: 1.6% Have No Internet](internet-access-west-slope-or.md) — source: <https://www.aptologia.com/us/studies/internet-access/west-slope-or>
+- [Internet Access at Home in Whatcom County, WA: 4.1% Have No Internet](internet-access-whatcom-county-wa.md) — source: <https://www.aptologia.com/us/studies/internet-access/whatcom-county-wa>
+- [Internet Access at Home in Whitley County, IN: 9.0% Have No Internet](internet-access-whitley-county-in.md) — source: <https://www.aptologia.com/us/studies/internet-access/whitley-county-in>
+- [Internet Access at Home in Williamstown, MA: 0.7% Have No Internet](internet-access-williamstown-ma.md) — source: <https://www.aptologia.com/us/studies/internet-access/williamstown-ma>
+- [Internet Access at Home in Winnebago County, IL: 8.3% Have No Internet](internet-access-winnebago-county-il.md) — source: <https://www.aptologia.com/us/studies/internet-access/winnebago-county-il>
+- [Internet Access at Home in Woodford County, KY: 5.1% Have No Internet](internet-access-woodford-county-ky.md) — source: <https://www.aptologia.com/us/studies/internet-access/woodford-county-ky>
+- [Internet Access at Home in Wyoming County, WV: 14.1% Have No Internet](internet-access-wyoming-county-wv.md) — source: <https://www.aptologia.com/us/studies/internet-access/wyoming-county-wv>
+- [Internet Access at Home in Youngstown, OH: 15.0% Have No Internet](internet-access-youngstown-oh.md) — source: <https://www.aptologia.com/us/studies/internet-access/youngstown-oh>
+- [Languages Spoken at Home in ZIP Code 01821 (Billerica, MA)](languages-spoken-at-home-01821.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/01821>
+- [Languages Spoken at Home in ZIP Code 02145 (Somerville, MA)](languages-spoken-at-home-02145.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/02145>
+- [Languages Spoken at Home in ZIP Code 02822 (Exeter, RI)](languages-spoken-at-home-02822.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/02822>
+- [Languages Spoken at Home in ZIP Code 02893 (West Warwick, RI)](languages-spoken-at-home-02893.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/02893>
+- [Languages Spoken at Home in ZIP Code 03060 (Nashua, NH)](languages-spoken-at-home-03060.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/03060>
+- [Languages Spoken at Home in ZIP Code 03446 (Swanzey, NH)](languages-spoken-at-home-03446.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/03446>
+- [Languages Spoken at Home in ZIP Code 03909 (York, ME)](languages-spoken-at-home-03909.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/03909>
+- [Languages Spoken at Home in ZIP Code 04260 (New Gloucester, ME)](languages-spoken-at-home-04260.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/04260>
+- [Languages Spoken at Home in ZIP Code 04950 (Madison, ME)](languages-spoken-at-home-04950.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/04950>
+- [Languages Spoken at Home in ZIP Code 05454 (Fairfax, VT)](languages-spoken-at-home-05454.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/05454>
+- [Languages Spoken at Home in ZIP Code 05764 (Poultney, VT)](languages-spoken-at-home-05764.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/05764>
+- [Languages Spoken at Home in ZIP Code 06226 (Willimantic, CT)](languages-spoken-at-home-06226.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/06226>
+- [Languages Spoken at Home in ZIP Code 06776 (New Milford, CT)](languages-spoken-at-home-06776.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/06776>
+- [Languages Spoken at Home in ZIP Code 07103 (Newark, NJ)](languages-spoken-at-home-07103.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/07103>
+- [Languages Spoken at Home in ZIP Code 08302 (Bridgeton, NJ)](languages-spoken-at-home-08302.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/08302>
+- [Languages Spoken at Home in ZIP Code 10032 (New York, NY)](languages-spoken-at-home-10032.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/10032>
+- [Languages Spoken at Home in ZIP Code 11215 (Brooklyn, NY)](languages-spoken-at-home-11215.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/11215>
+- [Languages Spoken at Home in ZIP Code 15108 (Coraopolis, PA)](languages-spoken-at-home-15108.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/15108>
+- [Languages Spoken at Home in ZIP Code 18974 (Warminster, PA)](languages-spoken-at-home-18974.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/18974>
+- [Languages Spoken at Home in ZIP Code 19403 (Norristown, PA)](languages-spoken-at-home-19403.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/19403>
+- [Languages Spoken at Home in ZIP Code 19940 (Delmar, DE)](languages-spoken-at-home-19940.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/19940>
+- [Languages Spoken at Home in ZIP Code 20010 (Washington, DC)](languages-spoken-at-home-20010.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/20010>
+- [Languages Spoken at Home in ZIP Code 20723 (Laurel, MD)](languages-spoken-at-home-20723.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/20723>
+- [Languages Spoken at Home in ZIP Code 21075 (Elkridge, MD)](languages-spoken-at-home-21075.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/21075>
+- [Languages Spoken at Home in ZIP Code 21771 (Mount Airy, MD)](languages-spoken-at-home-21771.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/21771>
+- [Languages Spoken at Home in ZIP Code 23223 (Richmond, VA)](languages-spoken-at-home-23223.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/23223>
+- [Languages Spoken at Home in ZIP Code 24901 (Lewisburg, WV)](languages-spoken-at-home-24901.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/24901>
+- [Languages Spoken at Home in ZIP Code 25550 (Point Pleasant, WV)](languages-spoken-at-home-25550.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/25550>
+- [Languages Spoken at Home in ZIP Code 26554 (Fairmont, WV)](languages-spoken-at-home-26554.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/26554>
+- [Languages Spoken at Home in ZIP Code 27613 (Raleigh, NC)](languages-spoken-at-home-27613.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/27613>
+- [Languages Spoken at Home in ZIP Code 28306 (Fayetteville, NC)](languages-spoken-at-home-28306.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/28306>
+- [Languages Spoken at Home in ZIP Code 29412 (Charleston, SC)](languages-spoken-at-home-29412.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29412>
+- [Languages Spoken at Home in ZIP Code 29651 (Greer, SC)](languages-spoken-at-home-29651.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/29651>
+- [Languages Spoken at Home in ZIP Code 30046 (Lawrenceville, GA)](languages-spoken-at-home-30046.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/30046>
+- [Languages Spoken at Home in ZIP Code 30252 (Mcdonough, GA)](languages-spoken-at-home-30252.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/30252>
+- [Languages Spoken at Home in ZIP Code 32225 (Jacksonville, FL)](languages-spoken-at-home-32225.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/32225>
+- [Languages Spoken at Home in ZIP Code 33125 (Miami, FL)](languages-spoken-at-home-33125.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/33125>
+- [Languages Spoken at Home in ZIP Code 34953 (Port Saint Lucie, FL)](languages-spoken-at-home-34953.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/34953>
+- [Languages Spoken at Home in ZIP Code 35674 (Tuscumbia, AL)](languages-spoken-at-home-35674.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/35674>
+- [Languages Spoken at Home in ZIP Code 36609 (Mobile, AL)](languages-spoken-at-home-36609.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/36609>
+- [Languages Spoken at Home in ZIP Code 37211 (Nashville, TN)](languages-spoken-at-home-37211.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/37211>
+- [Languages Spoken at Home in ZIP Code 38017 (Collierville, TN)](languages-spoken-at-home-38017.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/38017>
+- [Languages Spoken at Home in ZIP Code 38901 (Grenada, MS)](languages-spoken-at-home-38901.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/38901>
+- [Languages Spoken at Home in ZIP Code 39465 (Petal, MS)](languages-spoken-at-home-39465.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/39465>
+- [Languages Spoken at Home in ZIP Code 40211 (Louisville, KY)](languages-spoken-at-home-40211.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/40211>
+- [Languages Spoken at Home in ZIP Code 40601 (Frankfort, KY)](languages-spoken-at-home-40601.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/40601>
+- [Languages Spoken at Home in ZIP Code 43026 (Hilliard, OH)](languages-spoken-at-home-43026.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/43026>
+- [Languages Spoken at Home in ZIP Code 44111 (Cleveland, OH)](languages-spoken-at-home-44111.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/44111>
+- [Languages Spoken at Home in ZIP Code 45424 (Dayton, OH)](languages-spoken-at-home-45424.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/45424>
+- [Languages Spoken at Home in ZIP Code 46237 (Indianapolis, IN)](languages-spoken-at-home-46237.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/46237>
+- [Languages Spoken at Home in ZIP Code 47374 (Richmond, IN)](languages-spoken-at-home-47374.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/47374>
+- [Languages Spoken at Home in ZIP Code 48183 (Trenton, MI)](languages-spoken-at-home-48183.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/48183>
+- [Languages Spoken at Home in ZIP Code 49120 (Niles, MI)](languages-spoken-at-home-49120.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/49120>
+- [Languages Spoken at Home in ZIP Code 50211 (Norwalk, IA)](languages-spoken-at-home-50211.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/50211>
+- [Languages Spoken at Home in ZIP Code 51503 (Council Bluffs, IA)](languages-spoken-at-home-51503.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/51503>
+- [Languages Spoken at Home in ZIP Code 53140 (Kenosha, WI)](languages-spoken-at-home-53140.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/53140>
+- [Languages Spoken at Home in ZIP Code 53590 (Sun Prairie, WI)](languages-spoken-at-home-53590.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/53590>
+- [Languages Spoken at Home in ZIP Code 54956 (Neenah, WI)](languages-spoken-at-home-54956.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/54956>
+- [Languages Spoken at Home in ZIP Code 55330 (Elk River, MN)](languages-spoken-at-home-55330.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/55330>
+- [Languages Spoken at Home in ZIP Code 55987 (Winona, MN)](languages-spoken-at-home-55987.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/55987>
+- [Languages Spoken at Home in ZIP Code 57106 (Sioux Falls, SD)](languages-spoken-at-home-57106.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/57106>
+- [Languages Spoken at Home in ZIP Code 57702 (Rapid City, SD)](languages-spoken-at-home-57702.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/57702>
+- [Languages Spoken at Home in ZIP Code 58203 (Grand Forks, ND)](languages-spoken-at-home-58203.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/58203>
+- [Languages Spoken at Home in ZIP Code 58554 (Mandan, ND)](languages-spoken-at-home-58554.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/58554>
+- [Languages Spoken at Home in ZIP Code 59102 (Billings, MT)](languages-spoken-at-home-59102.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/59102>
+- [Languages Spoken at Home in ZIP Code 59729 (Ennis, MT)](languages-spoken-at-home-59729.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/59729>
+- [Languages Spoken at Home in ZIP Code 60016 (Des Plaines, IL)](languages-spoken-at-home-60016.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/60016>
+- [Languages Spoken at Home in ZIP Code 60610 (Chicago, IL)](languages-spoken-at-home-60610.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/60610>
+- [Languages Spoken at Home in ZIP Code 61554 (Pekin, IL)](languages-spoken-at-home-61554.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/61554>
+- [Languages Spoken at Home in ZIP Code 63379 (Troy, MO)](languages-spoken-at-home-63379.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/63379>
+- [Languages Spoken at Home in ZIP Code 65251 (Fulton, MO)](languages-spoken-at-home-65251.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/65251>
+- [Languages Spoken at Home in ZIP Code 66208 (Prairie Village, KS)](languages-spoken-at-home-66208.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/66208>
+- [Languages Spoken at Home in ZIP Code 67211 (Wichita, KS)](languages-spoken-at-home-67211.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/67211>
+- [Languages Spoken at Home in ZIP Code 68110 (Omaha, NE)](languages-spoken-at-home-68110.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/68110>
+- [Languages Spoken at Home in ZIP Code 68507 (Lincoln, NE)](languages-spoken-at-home-68507.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/68507>
+- [Languages Spoken at Home in ZIP Code 70068 (La Place, LA)](languages-spoken-at-home-70068.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/70068>
+- [Languages Spoken at Home in ZIP Code 70592 (Youngsville, LA)](languages-spoken-at-home-70592.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/70592>
+- [Languages Spoken at Home in ZIP Code 71457 (Natchitoches, LA)](languages-spoken-at-home-71457.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/71457>
+- [Languages Spoken at Home in ZIP Code 72205 (Little Rock, AR)](languages-spoken-at-home-72205.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/72205>
+- [Languages Spoken at Home in ZIP Code 72802 (Russellville, AR)](languages-spoken-at-home-72802.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/72802>
+- [Languages Spoken at Home in ZIP Code 73132 (Oklahoma City, OK)](languages-spoken-at-home-73132.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/73132>
+- [Languages Spoken at Home in ZIP Code 74134 (Tulsa, OK)](languages-spoken-at-home-74134.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/74134>
+- [Languages Spoken at Home in ZIP Code 76137 (Fort Worth, TX)](languages-spoken-at-home-76137.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/76137>
+- [Languages Spoken at Home in ZIP Code 78249 (San Antonio, TX)](languages-spoken-at-home-78249.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/78249>
+- [Languages Spoken at Home in ZIP Code 80021 (Broomfield, CO)](languages-spoken-at-home-80021.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/80021>
+- [Languages Spoken at Home in ZIP Code 80401 (Golden, CO)](languages-spoken-at-home-80401.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/80401>
+- [Languages Spoken at Home in ZIP Code 82053 (Burns, WY)](languages-spoken-at-home-82053.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/82053>
+- [Languages Spoken at Home in ZIP Code 82609 (Casper, WY)](languages-spoken-at-home-82609.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/82609>
+- [Languages Spoken at Home in ZIP Code 83122 (Grover, WY)](languages-spoken-at-home-83122.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/83122>
+- [Languages Spoken at Home in ZIP Code 83501 (Lewiston, ID)](languages-spoken-at-home-83501.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/83501>
+- [Languages Spoken at Home in ZIP Code 83801 (Athol, ID)](languages-spoken-at-home-83801.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/83801>
+- [Languages Spoken at Home in ZIP Code 84070 (Sandy, UT)](languages-spoken-at-home-84070.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/84070>
+- [Languages Spoken at Home in ZIP Code 84335 (Smithfield, UT)](languages-spoken-at-home-84335.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/84335>
+- [Languages Spoken at Home in ZIP Code 85044 (Phoenix, AZ)](languages-spoken-at-home-85044.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/85044>
+- [Languages Spoken at Home in ZIP Code 85301 (Glendale, AZ)](languages-spoken-at-home-85301.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/85301>
+- [Languages Spoken at Home in ZIP Code 87047 (Sandia Park, NM)](languages-spoken-at-home-87047.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/87047>
+- [Languages Spoken at Home in ZIP Code 87506 (Santa Fe, NM)](languages-spoken-at-home-87506.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/87506>
+- [Languages Spoken at Home in ZIP Code 88401 (Tucumcari, NM)](languages-spoken-at-home-88401.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/88401>
+- [Languages Spoken at Home in ZIP Code 89129 (Las Vegas, NV)](languages-spoken-at-home-89129.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/89129>
+- [Languages Spoken at Home in ZIP Code 89509 (Reno, NV)](languages-spoken-at-home-89509.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/89509>
+- [Languages Spoken at Home in ZIP Code 92201 (Indio, CA)](languages-spoken-at-home-92201.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/92201>
+- [Languages Spoken at Home in ZIP Code 94536 (Fremont, CA)](languages-spoken-at-home-94536.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/94536>
+- [Languages Spoken at Home in ZIP Code 96731 (Kahuku, HI)](languages-spoken-at-home-96731.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/96731>
+- [Languages Spoken at Home in ZIP Code 96785 (Volcano, HI)](languages-spoken-at-home-96785.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/96785>
+- [Languages Spoken at Home in ZIP Code 97062 (Tualatin, OR)](languages-spoken-at-home-97062.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/97062>
+- [Languages Spoken at Home in ZIP Code 97303 (Salem, OR)](languages-spoken-at-home-97303.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/97303>
+- [Languages Spoken at Home in ZIP Code 98004 (Bellevue, WA)](languages-spoken-at-home-98004.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/98004>
+- [Languages Spoken at Home in ZIP Code 98223 (Arlington, WA)](languages-spoken-at-home-98223.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/98223>
+- [Languages Spoken at Home in ZIP Code 99223 (Spokane, WA)](languages-spoken-at-home-99223.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/99223>
+- [Languages Spoken at Home in ZIP Code 99621 (Kwethluk, AK)](languages-spoken-at-home-99621.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/99621>
+- [Languages Spoken at Home in ZIP Code 99780 (Tok, AK): 89.9% Speak Only English](languages-spoken-at-home-99780.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/99780>
+- [Languages Spoken at Home in Adams County, PA: 93.3% Speak Only English](languages-spoken-at-home-adams-county-pa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/adams-county-pa>
+- [Languages Spoken at Home in Alexander County, IL: 99.7% Speak Only English](languages-spoken-at-home-alexander-county-il.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/alexander-county-il>
+- [Languages Spoken at Home in Amador County, CA: 89.5% Speak Only English](languages-spoken-at-home-amador-county-ca.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/amador-county-ca>
+- [Languages Spoken at Home in Anoka County, MN: 85.7% Speak Only English](languages-spoken-at-home-anoka-county-mn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/anoka-county-mn>
+- [Languages Spoken at Home in Armstrong County, TX: 93.5% Speak Only English](languages-spoken-at-home-armstrong-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/armstrong-county-tx>
