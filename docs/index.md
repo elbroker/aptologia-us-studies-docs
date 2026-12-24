@@ -7100,3 +7100,303 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [What People Do for Work in Doral, FL: 47.6% In Management and Science](occupations-doral-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/doral-fl>
 - [What People Do for Work in Dublin, OH: 70.8% In Management and Science](occupations-dublin-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/dublin-oh>
 - [What People Do for Work in Dyersburg, TN: 34.6% In Management and Science](occupations-dyersburg-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/dyersburg-tn>
+- [What People Do for Work in East Providence, RI](occupations-east-providence-ri.md) — source: <https://www.aptologia.com/us/studies/occupations/east-providence-ri>
+- [What People Do for Work in El Cerro Mission, NM](occupations-el-cerro-mission-nm.md) — source: <https://www.aptologia.com/us/studies/occupations/el-cerro-mission-nm>
+- [What People Do for Work in Elko, NV: 30.0% In Management and Science](occupations-elko-nv.md) — source: <https://www.aptologia.com/us/studies/occupations/elko-nv>
+- [What People Do for Work in Enterprise, AL: 32.5% In Management and Science](occupations-enterprise-al.md) — source: <https://www.aptologia.com/us/studies/occupations/enterprise-al>
+- [What People Do for Work in Eutaw, AL: 18.0% In Management and Science](occupations-eutaw-al.md) — source: <https://www.aptologia.com/us/studies/occupations/eutaw-al>
+- [What People Do for Work in Fairfield, OH: 39.0% In Management and Science](occupations-fairfield-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/fairfield-oh>
+- [What People Do for Work in Fauquier County, VA](occupations-fauquier-county-va.md) — source: <https://www.aptologia.com/us/studies/occupations/fauquier-county-va>
+- [What People Do for Work in Fitchburg, WI: 56.8% In Management and Science](occupations-fitchburg-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/fitchburg-wi>
+- [What People Do for Work in Ford County, IL: 32.4% In Management and Science](occupations-ford-county-il.md) — source: <https://www.aptologia.com/us/studies/occupations/ford-county-il>
+- [What People Do for Work in Fort Scott, KS: 30.3% In Management and Science](occupations-fort-scott-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/fort-scott-ks>
+- [What People Do for Work in Franklin County, ME](occupations-franklin-county-me.md) — source: <https://www.aptologia.com/us/studies/occupations/franklin-county-me>
+- [What People Do for Work in Fremont, CA: 67.3% In Management and Science](occupations-fremont-ca.md) — source: <https://www.aptologia.com/us/studies/occupations/fremont-ca>
+- [What People Do for Work in Gaines County, TX: 25.3% In Management and Science](occupations-gaines-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/gaines-county-tx>
+- [What People Do for Work in Garland County, AR: 32.0% In Management and Science](occupations-garland-county-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/garland-county-ar>
+- [What People Do for Work in Germantown, WI: 53.7% In Management and Science](occupations-germantown-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/germantown-wi>
+- [What People Do for Work in Glendale, CA: 52.1% In Management and Science](occupations-glendale-ca.md) — source: <https://www.aptologia.com/us/studies/occupations/glendale-ca>
+- [What People Do for Work in Goose Creek Village, VA](occupations-goose-creek-village-va.md) — source: <https://www.aptologia.com/us/studies/occupations/goose-creek-village-va>
+- [What People Do for Work in Granger, IA: 53.2% In Management and Science](occupations-granger-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/granger-ia>
+- [What People Do for Work in Great Falls, MT: 36.9% In Management and Science](occupations-great-falls-mt.md) — source: <https://www.aptologia.com/us/studies/occupations/great-falls-mt>
+- [What People Do for Work in Greenlee County, AZ](occupations-greenlee-county-az.md) — source: <https://www.aptologia.com/us/studies/occupations/greenlee-county-az>
+- [What People Do for Work in Grissom AFB, IN: 17.9% In Management and Science](occupations-grissom-afb-in.md) — source: <https://www.aptologia.com/us/studies/occupations/grissom-afb-in>
+- [What People Do for Work in Haleiwa, HI: 29.3% In Management and Science](occupations-haleiwa-hi.md) — source: <https://www.aptologia.com/us/studies/occupations/haleiwa-hi>
+- [What People Do for Work in Hanamaulu, HI: 18.0% In Management and Science](occupations-hanamaulu-hi.md) — source: <https://www.aptologia.com/us/studies/occupations/hanamaulu-hi>
+- [What People Do for Work in Harding County, SD: 53.1% In Management and Science](occupations-harding-county-sd.md) — source: <https://www.aptologia.com/us/studies/occupations/harding-county-sd>
+- [What People Do for Work in Hartley County, TX: 37.9% In Management and Science](occupations-hartley-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/hartley-county-tx>
+- [What People Do for Work in Hazardville, CT: 38.1% In Management and Science](occupations-hazardville-ct.md) — source: <https://www.aptologia.com/us/studies/occupations/hazardville-ct>
+- [What People Do for Work in Henry County, AL: 35.0% In Management and Science](occupations-henry-county-al.md) — source: <https://www.aptologia.com/us/studies/occupations/henry-county-al>
+- [What People Do for Work in Highland County, OH](occupations-highland-county-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/highland-county-oh>
+- [What People Do for Work in Holden Heights, FL: 10.1% In Management and Science](occupations-holden-heights-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/holden-heights-fl>
+- [What People Do for Work in Hopkins County, KY: 33.4% In Management and Science](occupations-hopkins-county-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/hopkins-county-ky>
+- [What People Do for Work in Hudson, IA: 53.4% In Management and Science](occupations-hudson-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/hudson-ia>
+- [What People Do for Work in Hurstbourne, KY: 62.3% In Management and Science](occupations-hurstbourne-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/hurstbourne-ky>
+- [What People Do for Work in Inver Grove Heights, MN](occupations-inver-grove-heights-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/inver-grove-heights-mn>
+- [What People Do for Work in Izard County, AR: 31.9% In Management and Science](occupations-izard-county-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/izard-county-ar>
+- [What People Do for Work in Jaffrey, NH: 31.0% In Management and Science](occupations-jaffrey-nh.md) — source: <https://www.aptologia.com/us/studies/occupations/jaffrey-nh>
+- [What People Do for Work in Jefferson County, OH](occupations-jefferson-county-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/jefferson-county-oh>
+- [What People Do for Work in Johnson County, IN: 44.9% In Management and Science](occupations-johnson-county-in.md) — source: <https://www.aptologia.com/us/studies/occupations/johnson-county-in>
+- [What People Do for Work in Kahaluu, HI: 42.7% In Management and Science](occupations-kahaluu-hi.md) — source: <https://www.aptologia.com/us/studies/occupations/kahaluu-hi>
+- [What People Do for Work in Kearny County, KS: 42.5% In Management and Science](occupations-kearny-county-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/kearny-county-ks>
+- [What People Do for Work in Kentwood, MI: 38.1% In Management and Science](occupations-kentwood-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/kentwood-mi>
+- [What People Do for Work in Kings County, CA: 26.3% In Management and Science](occupations-kings-county-ca.md) — source: <https://www.aptologia.com/us/studies/occupations/kings-county-ca>
+- [What People Do for Work in Knox County, ME: 38.3% In Management and Science](occupations-knox-county-me.md) — source: <https://www.aptologia.com/us/studies/occupations/knox-county-me>
+- [What People Do for Work in Lacey, WA: 40.1% In Management and Science](occupations-lacey-wa.md) — source: <https://www.aptologia.com/us/studies/occupations/lacey-wa>
+- [What People Do for Work in Lake County, SD: 37.9% In Management and Science](occupations-lake-county-sd.md) — source: <https://www.aptologia.com/us/studies/occupations/lake-county-sd>
+- [What People Do for Work in Lancaster County, PA](occupations-lancaster-county-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/lancaster-county-pa>
+- [What People Do for Work in Latimer County, OK: 30.8% In Management and Science](occupations-latimer-county-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/latimer-county-ok>
+- [What People Do for Work in Layton, UT: 44.9% In Management and Science](occupations-layton-ut.md) — source: <https://www.aptologia.com/us/studies/occupations/layton-ut>
+- [What People Do for Work in Leesburg, VA: 55.9% In Management and Science](occupations-leesburg-va.md) — source: <https://www.aptologia.com/us/studies/occupations/leesburg-va>
+- [What People Do for Work in Lewiston, ID: 32.5% In Management and Science](occupations-lewiston-id.md) — source: <https://www.aptologia.com/us/studies/occupations/lewiston-id>
+- [What People Do for Work in Lincoln County, NE: 33.3% In Management and Science](occupations-lincoln-county-ne.md) — source: <https://www.aptologia.com/us/studies/occupations/lincoln-county-ne>
+- [What People Do for Work in Littleton, NH: 34.7% In Management and Science](occupations-littleton-nh.md) — source: <https://www.aptologia.com/us/studies/occupations/littleton-nh>
+- [What People Do for Work in Long County, GA: 27.5% In Management and Science](occupations-long-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/long-county-ga>
+- [What People Do for Work in Lowndes County, MS: 32.8% In Management and Science](occupations-lowndes-county-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/lowndes-county-ms>
+- [What People Do for Work in Macon, MS: 16.1% In Management and Science](occupations-macon-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/macon-ms>
+- [What People Do for Work in Magna metro township, UT](occupations-magna-metro-township-ut.md) — source: <https://www.aptologia.com/us/studies/occupations/magna-metro-township-ut>
+- [What People Do for Work in Mansfield, OH: 30.1% In Management and Science](occupations-mansfield-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/mansfield-oh>
+- [What People Do for Work in Marion County, TX: 24.8% In Management and Science](occupations-marion-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/marion-county-tx>
+- [What People Do for Work in Martinsville, NJ: 75.1% In Management and Science](occupations-martinsville-nj.md) — source: <https://www.aptologia.com/us/studies/occupations/martinsville-nj>
+- [What People Do for Work in McAllen, TX: 37.6% In Management and Science](occupations-mcallen-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/mcallen-tx>
+- [What People Do for Work in McMinn County, TN: 29.6% In Management and Science](occupations-mcminn-county-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/mcminn-county-tn>
+- [What People Do for Work in Mellette County, SD](occupations-mellette-county-sd.md) — source: <https://www.aptologia.com/us/studies/occupations/mellette-county-sd>
+- [What People Do for Work in Merriam, KS: 47.1% In Management and Science](occupations-merriam-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/merriam-ks>
+- [What People Do for Work in Midland County, TX: 40.0% In Management and Science](occupations-midland-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/midland-county-tx>
+- [What People Do for Work in Milton, GA: 64.0% In Management and Science](occupations-milton-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/milton-ga>
+- [What People Do for Work in Missoula County, MT](occupations-missoula-county-mt.md) — source: <https://www.aptologia.com/us/studies/occupations/missoula-county-mt>
+- [What People Do for Work in Monroe County, MO: 31.9% In Management and Science](occupations-monroe-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/monroe-county-mo>
+- [What People Do for Work in Montgomery County, PA](occupations-montgomery-county-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/montgomery-county-pa>
+- [What People Do for Work in Morgan County, OH: 31.1% In Management and Science](occupations-morgan-county-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/morgan-county-oh>
+- [What People Do for Work in Mount Vernon, NY: 40.8% In Management and Science](occupations-mount-vernon-ny.md) — source: <https://www.aptologia.com/us/studies/occupations/mount-vernon-ny>
+- [What People Do for Work in Muskingum County, OH](occupations-muskingum-county-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/muskingum-county-oh>
+- [What People Do for Work in Nelson County, VA: 41.7% In Management and Science](occupations-nelson-county-va.md) — source: <https://www.aptologia.com/us/studies/occupations/nelson-county-va>
+- [What People Do for Work in New London, OH: 17.8% In Management and Science](occupations-new-london-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/new-london-oh>
+- [What People Do for Work in Newton County, GA: 37.0% In Management and Science](occupations-newton-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/newton-county-ga>
+- [What People Do for Work in Nome Census Area, AK](occupations-nome-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/occupations/nome-census-area-ak>
+- [What People Do for Work in North Plains, OR: 54.8% In Management and Science](occupations-north-plains-or.md) — source: <https://www.aptologia.com/us/studies/occupations/north-plains-or>
+- [What People Do for Work in Northwest Hills Planning Region, CT](occupations-northwest-hills-planning-region-ct.md) — source: <https://www.aptologia.com/us/studies/occupations/northwest-hills-planning-region-ct>
+- [What People Do for Work in Oakland City, IN: 17.3% In Management and Science](occupations-oakland-city-in.md) — source: <https://www.aptologia.com/us/studies/occupations/oakland-city-in>
+- [What People Do for Work in Ohio County, WV: 41.0% In Management and Science](occupations-ohio-county-wv.md) — source: <https://www.aptologia.com/us/studies/occupations/ohio-county-wv>
+- [What People Do for Work in Ontario County, NY: 45.3% In Management and Science](occupations-ontario-county-ny.md) — source: <https://www.aptologia.com/us/studies/occupations/ontario-county-ny>
+- [What People Do for Work in Osage City, KS: 28.0% In Management and Science](occupations-osage-city-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/osage-city-ks>
+- [What People Do for Work in Overton County, TN: 30.0% In Management and Science](occupations-overton-county-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/overton-county-tn>
+- [What People Do for Work in Pamlico County, NC: 31.3% In Management and Science](occupations-pamlico-county-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/pamlico-county-nc>
+- [What People Do for Work in Pasco County, FL: 42.0% In Management and Science](occupations-pasco-county-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/pasco-county-fl>
+- [What People Do for Work in Pelican Rapids, MN: 22.3% In Management and Science](occupations-pelican-rapids-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/pelican-rapids-mn>
+- [What People Do for Work in Perry Hall, MD: 49.5% In Management and Science](occupations-perry-hall-md.md) — source: <https://www.aptologia.com/us/studies/occupations/perry-hall-md>
+- [What People Do for Work in Piedmont, CA: 79.6% In Management and Science](occupations-piedmont-ca.md) — source: <https://www.aptologia.com/us/studies/occupations/piedmont-ca>
+- [What People Do for Work in Pinehurst, NC: 56.6% In Management and Science](occupations-pinehurst-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/pinehurst-nc>
+- [What People Do for Work in Pleasantville, NJ: 18.9% In Management and Science](occupations-pleasantville-nj.md) — source: <https://www.aptologia.com/us/studies/occupations/pleasantville-nj>
+- [What People Do for Work in Pontotoc, MS: 12.1% In Management and Science](occupations-pontotoc-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/pontotoc-ms>
+- [What People Do for Work in Pottawattamie County, IA](occupations-pottawattamie-county-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/pottawattamie-county-ia>
+- [What People Do for Work in Prien, LA: 61.2% In Management and Science](occupations-prien-la.md) — source: <https://www.aptologia.com/us/studies/occupations/prien-la>
+- [What People Do for Work in Pushmataha County, OK](occupations-pushmataha-county-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/pushmataha-county-ok>
+- [What People Do for Work in Ramsey, MN: 43.5% In Management and Science](occupations-ramsey-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/ramsey-mn>
+- [What People Do for Work in Red Bank, SC: 28.2% In Management and Science](occupations-red-bank-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/red-bank-sc>
+- [What People Do for Work in Rich County, UT: 32.7% In Management and Science](occupations-rich-county-ut.md) — source: <https://www.aptologia.com/us/studies/occupations/rich-county-ut>
+- [What People Do for Work in Rio Communities, NM](occupations-rio-communities-nm.md) — source: <https://www.aptologia.com/us/studies/occupations/rio-communities-nm>
+- [What People Do for Work in Rochester Hills, MI](occupations-rochester-hills-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/rochester-hills-mi>
+- [What People Do for Work in Romulus, MI: 29.9% In Management and Science](occupations-romulus-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/romulus-mi>
+- [What People Do for Work in Rusk County, WI: 27.3% In Management and Science](occupations-rusk-county-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/rusk-county-wi>
+- [What People Do for Work in Saline County, IL: 36.3% In Management and Science](occupations-saline-county-il.md) — source: <https://www.aptologia.com/us/studies/occupations/saline-county-il>
+- [What People Do for Work in San Luis Obispo County, CA](occupations-san-luis-obispo-county-ca.md) — source: <https://www.aptologia.com/us/studies/occupations/san-luis-obispo-county-ca>
+- [What People Do for Work in Santa Rosa, CA: 41.3% In Management and Science](occupations-santa-rosa-ca.md) — source: <https://www.aptologia.com/us/studies/occupations/santa-rosa-ca>
+- [What People Do for Work in Scissors, TX: 8.6% In Management and Science](occupations-scissors-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/scissors-tx>
+- [What People Do for Work in Seminole County, GA](occupations-seminole-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/seminole-county-ga>
+- [What People Do for Work in Shawnee, OK: 36.4% In Management and Science](occupations-shawnee-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/shawnee-ok>
+- [What People Do for Work in Sherman County, TX: 32.8% In Management and Science](occupations-sherman-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/sherman-county-tx>
+- [What People Do for Work in Silver Springs, NV: 17.9% In Management and Science](occupations-silver-springs-nv.md) — source: <https://www.aptologia.com/us/studies/occupations/silver-springs-nv>
+- [What People Do for Work in Smyrna, GA: 55.4% In Management and Science](occupations-smyrna-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/smyrna-ga>
+- [What People Do for Work in South Gull Lake, MI](occupations-south-gull-lake-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/south-gull-lake-mi>
+- [What People Do for Work in Sparks, NV: 35.4% In Management and Science](occupations-sparks-nv.md) — source: <https://www.aptologia.com/us/studies/occupations/sparks-nv>
+- [What People Do for Work in St. Augustine Beach, FL](occupations-st-augustine-beach-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/st-augustine-beach-fl>
+- [What People Do for Work in St. Lucie County, FL](occupations-st-lucie-county-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/st-lucie-county-fl>
+- [What People Do for Work in Statesville, NC: 30.9% In Management and Science](occupations-statesville-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/statesville-nc>
+- [What People Do for Work in Stokes County, NC: 32.6% In Management and Science](occupations-stokes-county-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/stokes-county-nc>
+- [What People Do for Work in Sulphur, LA: 28.3% In Management and Science](occupations-sulphur-la.md) — source: <https://www.aptologia.com/us/studies/occupations/sulphur-la>
+- [What People Do for Work in Sunset, UT: 22.2% In Management and Science](occupations-sunset-ut.md) — source: <https://www.aptologia.com/us/studies/occupations/sunset-ut>
+- [What People Do for Work in Tama County, IA: 30.1% In Management and Science](occupations-tama-county-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/tama-county-ia>
+- [What People Do for Work in Tempe, AZ: 48.3% In Management and Science](occupations-tempe-az.md) — source: <https://www.aptologia.com/us/studies/occupations/tempe-az>
+- [What People Do for Work in Thousand Oaks, CA: 53.3% In Management and Science](occupations-thousand-oaks-ca.md) — source: <https://www.aptologia.com/us/studies/occupations/thousand-oaks-ca>
+- [What People Do for Work in Tompkins County, NY](occupations-tompkins-county-ny.md) — source: <https://www.aptologia.com/us/studies/occupations/tompkins-county-ny>
+- [What People Do for Work in Triana, AL: 60.0% In Management and Science](occupations-triana-al.md) — source: <https://www.aptologia.com/us/studies/occupations/triana-al>
+- [What People Do for Work in Turner County, SD: 33.7% In Management and Science](occupations-turner-county-sd.md) — source: <https://www.aptologia.com/us/studies/occupations/turner-county-sd>
+- [What People Do for Work in Union County, OR: 33.3% In Management and Science](occupations-union-county-or.md) — source: <https://www.aptologia.com/us/studies/occupations/union-county-or>
+- [What People Do for Work in Valentine, NE: 30.9% In Management and Science](occupations-valentine-ne.md) — source: <https://www.aptologia.com/us/studies/occupations/valentine-ne>
+- [What People Do for Work in Verona, WI: 65.0% In Management and Science](occupations-verona-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/verona-wi>
+- [What People Do for Work in Wahkiakum County, WA](occupations-wahkiakum-county-wa.md) — source: <https://www.aptologia.com/us/studies/occupations/wahkiakum-county-wa>
+- [What People Do for Work in Wallowa County, OR: 46.0% In Management and Science](occupations-wallowa-county-or.md) — source: <https://www.aptologia.com/us/studies/occupations/wallowa-county-or>
+- [What People Do for Work in Warsaw, IN: 33.3% In Management and Science](occupations-warsaw-in.md) — source: <https://www.aptologia.com/us/studies/occupations/warsaw-in>
+- [What People Do for Work in Washington County, VT](occupations-washington-county-vt.md) — source: <https://www.aptologia.com/us/studies/occupations/washington-county-vt>
+- [What People Do for Work in Wayne County, GA: 28.6% In Management and Science](occupations-wayne-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/wayne-county-ga>
+- [What People Do for Work in Webster Parish, LA: 26.7% In Management and Science](occupations-webster-parish-la.md) — source: <https://www.aptologia.com/us/studies/occupations/webster-parish-la>
+- [What People Do for Work in West Hazleton, PA: 19.0% In Management and Science](occupations-west-hazleton-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/west-hazleton-pa>
+- [What People Do for Work in Westfield, NJ: 68.1% In Management and Science](occupations-westfield-nj.md) — source: <https://www.aptologia.com/us/studies/occupations/westfield-nj>
+- [What People Do for Work in White County, GA: 33.3% In Management and Science](occupations-white-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/white-county-ga>
+- [What People Do for Work in Wildwood, MO: 62.2% In Management and Science](occupations-wildwood-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/wildwood-mo>
+- [What People Do for Work in Wilsonville, OR: 47.5% In Management and Science](occupations-wilsonville-or.md) — source: <https://www.aptologia.com/us/studies/occupations/wilsonville-or>
+- [What People Do for Work in Wise County, TX: 34.7% In Management and Science](occupations-wise-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/wise-county-tx>
+- [What People Do for Work in Woodward, OK: 26.7% In Management and Science](occupations-woodward-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/woodward-ok>
+- [What People Do for Work in Yarmouth, ME: 56.1% In Management and Science](occupations-yarmouth-me.md) — source: <https://www.aptologia.com/us/studies/occupations/yarmouth-me>
+- [The Owner–Renter Income Gap in ZIP Code 01020 (Chicopee, MA): 1.93 times](owner-renter-income-gap-01020.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/01020>
+- [The Owner–Renter Income Gap in ZIP Code 01930 (Gloucester, MA): 2.55 times](owner-renter-income-gap-01930.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/01930>
+- [The Owner–Renter Income Gap in ZIP Code 02472 (Watertown, MA): 1.37 times](owner-renter-income-gap-02472.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/02472>
+- [The Owner–Renter Income Gap in ZIP Code 02886 (Warwick, RI): 2.56 times](owner-renter-income-gap-02886.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/02886>
+- [The Owner–Renter Income Gap in ZIP Code 03060 (Nashua, NH): 1.98 times](owner-renter-income-gap-03060.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/03060>
+- [The Owner–Renter Income Gap in ZIP Code 03431 (Keene, NH): 1.84 times](owner-renter-income-gap-03431.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/03431>
+- [The Owner–Renter Income Gap in ZIP Code 03908 (South Berwick, ME): 1.69 times](owner-renter-income-gap-03908.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/03908>
+- [The Owner–Renter Income Gap in ZIP Code 04252 (Lisbon Falls, ME): 1.57 times](owner-renter-income-gap-04252.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/04252>
+- [The Owner–Renter Income Gap in ZIP Code 04950 (Madison, ME): 1.29 times](owner-renter-income-gap-04950.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/04950>
+- [The Owner–Renter Income Gap in ZIP Code 05450 (Enosburg Falls, VT): 2.04 times](owner-renter-income-gap-05450.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/05450>
+- [The Owner–Renter Income Gap in ZIP Code 05759 (North Clarendon, VT)](owner-renter-income-gap-05759.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/05759>
+- [The Owner–Renter Income Gap in ZIP Code 06118 (East Hartford, CT): 2.30 times](owner-renter-income-gap-06118.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/06118>
+- [The Owner–Renter Income Gap in ZIP Code 06770 (Naugatuck, CT): 1.88 times](owner-renter-income-gap-06770.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/06770>
+- [The Owner–Renter Income Gap in ZIP Code 07093 (West New York, NJ): 2.15 times](owner-renter-income-gap-07093.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/07093>
+- [The Owner–Renter Income Gap in ZIP Code 08234 (Egg Harbor Township, NJ)](owner-renter-income-gap-08234.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/08234>
+- [The Owner–Renter Income Gap in ZIP Code 10031 (New York, NY): 1.48 times](owner-renter-income-gap-10031.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/10031>
+- [The Owner–Renter Income Gap in ZIP Code 11214 (Brooklyn, NY): 1.65 times](owner-renter-income-gap-11214.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/11214>
+- [The Owner–Renter Income Gap in ZIP Code 15068 (New Kensington, PA): 2.82 times](owner-renter-income-gap-15068.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/15068>
+- [The Owner–Renter Income Gap in ZIP Code 18966 (Southampton, PA): 1.79 times](owner-renter-income-gap-18966.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/18966>
+- [The Owner–Renter Income Gap in ZIP Code 19401 (Norristown, PA): 1.92 times](owner-renter-income-gap-19401.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19401>
+- [The Owner–Renter Income Gap in ZIP Code 19943 (Felton, DE): 1.85 times](owner-renter-income-gap-19943.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/19943>
+- [The Owner–Renter Income Gap in ZIP Code 20024 (Washington, DC): 1.55 times](owner-renter-income-gap-20024.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/20024>
+- [The Owner–Renter Income Gap in ZIP Code 20814 (Bethesda, MD): 2.05 times](owner-renter-income-gap-20814.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/20814>
+- [The Owner–Renter Income Gap in ZIP Code 21215 (Baltimore, MD): 2.81 times](owner-renter-income-gap-21215.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/21215>
+- [The Owner–Renter Income Gap in ZIP Code 22193 (Woodbridge, VA): 2.07 times](owner-renter-income-gap-22193.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/22193>
+- [The Owner–Renter Income Gap in ZIP Code 23451 (Virginia Beach, VA): 1.99 times](owner-renter-income-gap-23451.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/23451>
+- [The Owner–Renter Income Gap in ZIP Code 25313 (Charleston, WV): 1.89 times](owner-renter-income-gap-25313.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/25313>
+- [The Owner–Renter Income Gap in ZIP Code 26062 (Weirton, WV): 2.18 times](owner-renter-income-gap-26062.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/26062>
+- [The Owner–Renter Income Gap in ZIP Code 27292 (Lexington, NC): 1.76 times](owner-renter-income-gap-27292.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/27292>
+- [The Owner–Renter Income Gap in ZIP Code 28054 (Gastonia, NC): 1.66 times](owner-renter-income-gap-28054.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/28054>
+- [The Owner–Renter Income Gap in ZIP Code 29016 (Blythewood, SC): 2.14 times](owner-renter-income-gap-29016.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29016>
+- [The Owner–Renter Income Gap in ZIP Code 29486 (Summerville, SC): 1.55 times](owner-renter-income-gap-29486.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29486>
+- [The Owner–Renter Income Gap in ZIP Code 29745 (York, SC): 1.56 times](owner-renter-income-gap-29745.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/29745>
+- [The Owner–Renter Income Gap in ZIP Code 30093 (Norcross, GA): 1.76 times](owner-renter-income-gap-30093.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/30093>
+- [The Owner–Renter Income Gap in ZIP Code 30606 (Athens, GA): 2.52 times](owner-renter-income-gap-30606.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/30606>
+- [The Owner–Renter Income Gap in ZIP Code 32792 (Winter Park, FL): 1.84 times](owner-renter-income-gap-32792.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/32792>
+- [The Owner–Renter Income Gap in ZIP Code 33313 (Fort Lauderdale, FL)](owner-renter-income-gap-33313.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/33313>
+- [The Owner–Renter Income Gap in ZIP Code 35173 (Trussville, AL): 1.43 times](owner-renter-income-gap-35173.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/35173>
+- [The Owner–Renter Income Gap in ZIP Code 36066 (Prattville, AL): 1.48 times](owner-renter-income-gap-36066.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/36066>
+- [The Owner–Renter Income Gap in ZIP Code 37043 (Clarksville, TN): 2.13 times](owner-renter-income-gap-37043.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/37043>
+- [The Owner–Renter Income Gap in ZIP Code 37601 (Johnson City, TN): 1.92 times](owner-renter-income-gap-37601.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/37601>
+- [The Owner–Renter Income Gap in ZIP Code 38305 (Jackson, TN): 2.05 times](owner-renter-income-gap-38305.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/38305>
+- [The Owner–Renter Income Gap in ZIP Code 39183 (Vicksburg, MS): 2.40 times](owner-renter-income-gap-39183.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/39183>
+- [The Owner–Renter Income Gap in ZIP Code 39560 (Long Beach, MS): 1.79 times](owner-renter-income-gap-39560.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/39560>
+- [The Owner–Renter Income Gap in ZIP Code 40272 (Louisville, KY): 1.49 times](owner-renter-income-gap-40272.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/40272>
+- [The Owner–Renter Income Gap in ZIP Code 41102 (Ashland, KY): 2.57 times](owner-renter-income-gap-41102.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/41102>
+- [The Owner–Renter Income Gap in ZIP Code 43204 (Columbus, OH): 1.57 times](owner-renter-income-gap-43204.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/43204>
+- [The Owner–Renter Income Gap in ZIP Code 44281 (Wadsworth, OH): 2.07 times](owner-renter-income-gap-44281.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/44281>
+- [The Owner–Renter Income Gap in ZIP Code 46112 (Brownsburg, IN): 1.97 times](owner-renter-income-gap-46112.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/46112>
+- [The Owner–Renter Income Gap in ZIP Code 46410 (Merrillville, IN): 1.77 times](owner-renter-income-gap-46410.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/46410>
+- [The Owner–Renter Income Gap in ZIP Code 48021 (Eastpointe, MI): 1.64 times](owner-renter-income-gap-48021.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/48021>
+- [The Owner–Renter Income Gap in ZIP Code 48228 (Detroit, MI): 1.40 times](owner-renter-income-gap-48228.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/48228>
+- [The Owner–Renter Income Gap in ZIP Code 49504 (Grand Rapids, MI): 2.18 times](owner-renter-income-gap-49504.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/49504>
+- [The Owner–Renter Income Gap in ZIP Code 50317 (Des Moines, IA): 1.63 times](owner-renter-income-gap-50317.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/50317>
+- [The Owner–Renter Income Gap in ZIP Code 52404 (Cedar Rapids, IA): 1.91 times](owner-renter-income-gap-52404.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/52404>
+- [The Owner–Renter Income Gap in ZIP Code 53209 (Milwaukee, WI): 2.01 times](owner-renter-income-gap-53209.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/53209>
+- [The Owner–Renter Income Gap in ZIP Code 54303 (Green Bay, WI): 1.83 times](owner-renter-income-gap-54303.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/54303>
+- [The Owner–Renter Income Gap in ZIP Code 55104 (Saint Paul, MN): 2.72 times](owner-renter-income-gap-55104.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/55104>
+- [The Owner–Renter Income Gap in ZIP Code 55414 (Minneapolis, MN): 2.96 times](owner-renter-income-gap-55414.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/55414>
+- [The Owner–Renter Income Gap in ZIP Code 57006 (Brookings, SD): 2.27 times](owner-renter-income-gap-57006.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/57006>
+- [The Owner–Renter Income Gap in ZIP Code 57325 (Chamberlain, SD): 3.59 times](owner-renter-income-gap-57325.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/57325>
+- [The Owner–Renter Income Gap in ZIP Code 57770 (Pine Ridge, SD): 1.14 times](owner-renter-income-gap-57770.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/57770>
+- [The Owner–Renter Income Gap in ZIP Code 58401 (Jamestown, ND): 3.07 times](owner-renter-income-gap-58401.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/58401>
+- [The Owner–Renter Income Gap in ZIP Code 58854 (Watford City, ND): 1.66 times](owner-renter-income-gap-58854.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/58854>
+- [The Owner–Renter Income Gap in ZIP Code 59601 (Helena, MT): 2.00 times](owner-renter-income-gap-59601.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/59601>
+- [The Owner–Renter Income Gap in ZIP Code 59873 (Thompson Falls, MT): 2.33 times](owner-renter-income-gap-59873.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/59873>
+- [The Owner–Renter Income Gap in ZIP Code 60462 (Orland Park, IL): 2.02 times](owner-renter-income-gap-60462.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/60462>
+- [The Owner–Renter Income Gap in ZIP Code 60644 (Chicago, IL): 2.36 times](owner-renter-income-gap-60644.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/60644>
+- [The Owner–Renter Income Gap in ZIP Code 63128 (Saint Louis, MO): 2.17 times](owner-renter-income-gap-63128.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/63128>
+- [The Owner–Renter Income Gap in ZIP Code 64152 (Kansas City, MO): 2.03 times](owner-renter-income-gap-64152.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/64152>
+- [The Owner–Renter Income Gap in ZIP Code 66101 (Kansas City, KS): 1.72 times](owner-renter-income-gap-66101.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/66101>
+- [The Owner–Renter Income Gap in ZIP Code 67037 (Derby, KS): 1.76 times](owner-renter-income-gap-67037.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/67037>
+- [The Owner–Renter Income Gap in ZIP Code 68022 (Elkhorn, NE): 2.63 times](owner-renter-income-gap-68022.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/68022>
+- [The Owner–Renter Income Gap in ZIP Code 68154 (Omaha, NE): 2.62 times](owner-renter-income-gap-68154.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/68154>
+- [The Owner–Renter Income Gap in ZIP Code 69162 (Sidney, NE): 2.15 times](owner-renter-income-gap-69162.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/69162>
+- [The Owner–Renter Income Gap in ZIP Code 70458 (Slidell, LA): 1.57 times](owner-renter-income-gap-70458.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/70458>
+- [The Owner–Renter Income Gap in ZIP Code 71111 (Bossier City, LA): 2.52 times](owner-renter-income-gap-71111.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/71111>
+- [The Owner–Renter Income Gap in ZIP Code 72076 (Jacksonville, AR): 2.03 times](owner-renter-income-gap-72076.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/72076>
+- [The Owner–Renter Income Gap in ZIP Code 72712 (Bentonville, AR): 2.25 times](owner-renter-income-gap-72712.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/72712>
+- [The Owner–Renter Income Gap in ZIP Code 73107 (Oklahoma City, OK): 1.44 times](owner-renter-income-gap-73107.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/73107>
+- [The Owner–Renter Income Gap in ZIP Code 74055 (Owasso, OK): 1.73 times](owner-renter-income-gap-74055.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/74055>
+- [The Owner–Renter Income Gap in ZIP Code 75068 (Little Elm, TX): 1.41 times](owner-renter-income-gap-75068.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/75068>
+- [The Owner–Renter Income Gap in ZIP Code 77479 (Sugar Land, TX): 1.93 times](owner-renter-income-gap-77479.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/77479>
+- [The Owner–Renter Income Gap in ZIP Code 79938 (El Paso, TX): 1.41 times](owner-renter-income-gap-79938.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/79938>
+- [The Owner–Renter Income Gap in ZIP Code 80221 (Denver, CO): 1.61 times](owner-renter-income-gap-80221.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/80221>
+- [The Owner–Renter Income Gap in ZIP Code 80918 (Colorado Springs, CO)](owner-renter-income-gap-80918.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/80918>
+- [The Owner–Renter Income Gap in ZIP Code 82701 (Newcastle, WY): 1.00 times](owner-renter-income-gap-82701.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/82701>
+- [The Owner–Renter Income Gap in ZIP Code 83341 (Kimberly, ID): 2.24 times](owner-renter-income-gap-83341.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83341>
+- [The Owner–Renter Income Gap in ZIP Code 83676 (Wilder, ID): 2.09 times](owner-renter-income-gap-83676.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/83676>
+- [The Owner–Renter Income Gap in ZIP Code 84040 (Layton, UT): 1.77 times](owner-renter-income-gap-84040.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84040>
+- [The Owner–Renter Income Gap in ZIP Code 84115 (Salt Lake City, UT): 2.05 times](owner-renter-income-gap-84115.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/84115>
+- [The Owner–Renter Income Gap in ZIP Code 85015 (Phoenix, AZ): 1.85 times](owner-renter-income-gap-85015.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/85015>
+- [The Owner–Renter Income Gap in ZIP Code 85249 (Chandler, AZ): 1.39 times](owner-renter-income-gap-85249.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/85249>
+- [The Owner–Renter Income Gap in ZIP Code 85713 (Tucson, AZ): 1.51 times](owner-renter-income-gap-85713.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/85713>
+- [The Owner–Renter Income Gap in ZIP Code 87311 (Church Rock, NM): 0.66 times](owner-renter-income-gap-87311.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/87311>
+- [The Owner–Renter Income Gap in ZIP Code 88081 (Chaparral, NM): 1.50 times](owner-renter-income-gap-88081.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/88081>
+- [The Owner–Renter Income Gap in ZIP Code 89107 (Las Vegas, NV): 1.99 times](owner-renter-income-gap-89107.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/89107>
+- [The Owner–Renter Income Gap in ZIP Code 89406 (Fallon, NV): 1.27 times](owner-renter-income-gap-89406.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/89406>
+- [The Owner–Renter Income Gap in ZIP Code 91706 (Baldwin Park, CA): 1.39 times](owner-renter-income-gap-91706.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/91706>
+- [The Owner–Renter Income Gap in ZIP Code 93274 (Tulare, CA): 1.72 times](owner-renter-income-gap-93274.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/93274>
+- [The Owner–Renter Income Gap in ZIP Code 96708 (Haiku, HI): 1.30 times](owner-renter-income-gap-96708.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/96708>
+- [The Owner–Renter Income Gap in ZIP Code 96783 (Pepeekeo, HI): 3.94 times](owner-renter-income-gap-96783.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/96783>
+- [The Owner–Renter Income Gap in ZIP Code 97071 (Woodburn, OR): 1.24 times](owner-renter-income-gap-97071.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/97071>
+- [The Owner–Renter Income Gap in ZIP Code 97306 (Salem, OR): 1.88 times](owner-renter-income-gap-97306.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/97306>
+- [The Owner–Renter Income Gap in ZIP Code 98021 (Bothell, WA): 1.87 times](owner-renter-income-gap-98021.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/98021>
+- [The Owner–Renter Income Gap in ZIP Code 98258 (Lake Stevens, WA): 1.84 times](owner-renter-income-gap-98258.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/98258>
+- [The Owner–Renter Income Gap in ZIP Code 99352 (Richland, WA): 2.05 times](owner-renter-income-gap-99352.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/99352>
+- [The Owner–Renter Income Gap in ZIP Code 99705 (North Pole, AK): 1.39 times](owner-renter-income-gap-99705.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/99705>
+- [The Owner–Renter Income Gap in Adams County, MS: 2.04 times](owner-renter-income-gap-adams-county-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/adams-county-ms>
+- [The Owner–Renter Income Gap in Albany, OR: 1.96 times](owner-renter-income-gap-albany-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/albany-or>
+- [The Owner–Renter Income Gap in Allendale County, SC: 1.90 times](owner-renter-income-gap-allendale-county-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/allendale-county-sc>
+- [The Owner–Renter Income Gap in Anderson County, TX: 2.34 times](owner-renter-income-gap-anderson-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/anderson-county-tx>
+- [The Owner–Renter Income Gap in Archer County, TX: 1.83 times](owner-renter-income-gap-archer-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/archer-county-tx>
+- [The Owner–Renter Income Gap in Ashley County, AR: 2.25 times](owner-renter-income-gap-ashley-county-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ashley-county-ar>
+- [The Owner–Renter Income Gap in Augusta, ME: 1.81 times](owner-renter-income-gap-augusta-me.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/augusta-me>
+- [The Owner–Renter Income Gap in Ball Ground, GA: 1.13 times](owner-renter-income-gap-ball-ground-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ball-ground-ga>
+- [The Owner–Renter Income Gap in Barry County, MI: 2.14 times](owner-renter-income-gap-barry-county-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/barry-county-mi>
+- [The Owner–Renter Income Gap in Bayonne, NJ: 1.76 times](owner-renter-income-gap-bayonne-nj.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bayonne-nj>
+- [The Owner–Renter Income Gap in Bel Air South, MD: 1.81 times](owner-renter-income-gap-bel-air-south-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bel-air-south-md>
+- [The Owner–Renter Income Gap in Benton County, AR: 1.62 times](owner-renter-income-gap-benton-county-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/benton-county-ar>
+- [The Owner–Renter Income Gap in Bethany, OR: 2.03 times](owner-renter-income-gap-bethany-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bethany-or>
+- [The Owner–Renter Income Gap in Blacksburg, VA: 5.61 times](owner-renter-income-gap-blacksburg-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/blacksburg-va>
+- [The Owner–Renter Income Gap in Bolingbrook, IL: 2.21 times](owner-renter-income-gap-bolingbrook-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bolingbrook-il>
+- [The Owner–Renter Income Gap in Bourbon County, KY: 1.74 times](owner-renter-income-gap-bourbon-county-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bourbon-county-ky>
+- [The Owner–Renter Income Gap in Brent, AL: 4.24 times](owner-renter-income-gap-brent-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/brent-al>
+- [The Owner–Renter Income Gap in Brookhaven, GA: 2.88 times](owner-renter-income-gap-brookhaven-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/brookhaven-ga>
+- [The Owner–Renter Income Gap in Bryan County, GA: 1.82 times](owner-renter-income-gap-bryan-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/bryan-county-ga>
+- [The Owner–Renter Income Gap in Burke County, GA: 2.12 times](owner-renter-income-gap-burke-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/burke-county-ga>
+- [The Owner–Renter Income Gap in Cabell County, WV: 2.56 times](owner-renter-income-gap-cabell-county-wv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cabell-county-wv>
+- [The Owner–Renter Income Gap in Cambria County, PA: 2.34 times](owner-renter-income-gap-cambria-county-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cambria-county-pa>
+- [The Owner–Renter Income Gap in Canton, SD: 1.99 times](owner-renter-income-gap-canton-sd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/canton-sd>
+- [The Owner–Renter Income Gap in Carroll County, IN: 1.53 times](owner-renter-income-gap-carroll-county-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/carroll-county-in>
+- [The Owner–Renter Income Gap in Cass County, IA: 2.58 times](owner-renter-income-gap-cass-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cass-county-ia>
+- [The Owner–Renter Income Gap in Cedar Rapids, IA: 2.00 times](owner-renter-income-gap-cedar-rapids-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cedar-rapids-ia>
+- [The Owner–Renter Income Gap in Chappaqua, NY: 0.96 times](owner-renter-income-gap-chappaqua-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chappaqua-ny>
+- [The Owner–Renter Income Gap in Chelsea, MA: 2.21 times](owner-renter-income-gap-chelsea-ma.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chelsea-ma>
+- [The Owner–Renter Income Gap in Cheval, FL: 3.17 times](owner-renter-income-gap-cheval-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cheval-fl>
+- [The Owner–Renter Income Gap in Chula Vista, CA: 1.92 times](owner-renter-income-gap-chula-vista-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/chula-vista-ca>
+- [The Owner–Renter Income Gap in Clarke County, MS: 2.02 times](owner-renter-income-gap-clarke-county-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/clarke-county-ms>
+- [The Owner–Renter Income Gap in Clear Lake, IA: 2.19 times](owner-renter-income-gap-clear-lake-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/clear-lake-ia>
+- [The Owner–Renter Income Gap in Clinton, MD: 1.61 times](owner-renter-income-gap-clinton-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/clinton-md>
+- [The Owner–Renter Income Gap in Colfax County, NE: 1.45 times](owner-renter-income-gap-colfax-county-ne.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/colfax-county-ne>
+- [The Owner–Renter Income Gap in Columbus County, NC: 1.59 times](owner-renter-income-gap-columbus-county-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/columbus-county-nc>
+- [The Owner–Renter Income Gap in Cookeville, TN: 2.62 times](owner-renter-income-gap-cookeville-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cookeville-tn>
+- [The Owner–Renter Income Gap in Cottonwood County, MN: 2.06 times](owner-renter-income-gap-cottonwood-county-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cottonwood-county-mn>
+- [The Owner–Renter Income Gap in Cresco, IA: 1.49 times](owner-renter-income-gap-cresco-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cresco-ia>
+- [The Owner–Renter Income Gap in Cumberland County, NJ: 2.17 times](owner-renter-income-gap-cumberland-county-nj.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/cumberland-county-nj>
+- [The Owner–Renter Income Gap in Dallas County, AR: 2.33 times](owner-renter-income-gap-dallas-county-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/dallas-county-ar>
+- [The Owner–Renter Income Gap in Davis County, UT: 1.95 times](owner-renter-income-gap-davis-county-ut.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/davis-county-ut>
+- [The Owner–Renter Income Gap in DeKalb County, GA: 2.04 times](owner-renter-income-gap-dekalb-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/dekalb-county-ga>
+- [The Owner–Renter Income Gap in Denver County, CO: 1.84 times](owner-renter-income-gap-denver-county-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/denver-county-co>
+- [The Owner–Renter Income Gap in Dickson County, TN: 1.41 times](owner-renter-income-gap-dickson-county-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/dickson-county-tn>
+- [The Owner–Renter Income Gap in Douglas County, MN: 2.43 times](owner-renter-income-gap-douglas-county-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/douglas-county-mn>
+- [The Owner–Renter Income Gap in Dunklin County, MO: 2.14 times](owner-renter-income-gap-dunklin-county-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/dunklin-county-mo>
+- [The Owner–Renter Income Gap in East Dennis, MA: 4.82 times](owner-renter-income-gap-east-dennis-ma.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/east-dennis-ma>
+- [The Owner–Renter Income Gap in Edgefield County, SC: 4.29 times](owner-renter-income-gap-edgefield-county-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/edgefield-county-sc>
+- [The Owner–Renter Income Gap in Elizabethtown, KY: 1.84 times](owner-renter-income-gap-elizabethtown-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/elizabethtown-ky>
+- [The Owner–Renter Income Gap in Elsmere, KY: 1.29 times](owner-renter-income-gap-elsmere-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/elsmere-ky>
+- [The Owner–Renter Income Gap in Essex County, MA: 2.52 times](owner-renter-income-gap-essex-county-ma.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/essex-county-ma>
+- [The Owner–Renter Income Gap in Ewa Gentry, HI: 1.59 times](owner-renter-income-gap-ewa-gentry-hi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ewa-gentry-hi>
+- [The Owner–Renter Income Gap in Falls County, TX: 1.43 times](owner-renter-income-gap-falls-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/falls-county-tx>
