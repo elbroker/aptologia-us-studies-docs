@@ -12953,3 +12953,266 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Homeowner Cost Burden in Bothell, WA: 23.0% Spend 30% or More](homeowner-cost-burden-bothell-wa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/bothell-wa>
 - [Homeowner Cost Burden in Brantley County, GA: 15.2% Spend 30% or More](homeowner-cost-burden-brantley-county-ga.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/brantley-county-ga>
 - [Homeowner Cost Burden in Brooke County, WV: 12.6% Spend 30% or More](homeowner-cost-burden-brooke-county-wv.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/brooke-county-wv>
+- [Homeowner Cost Burden in Brunswick, OH: 14.0% Spend 30% or More](homeowner-cost-burden-brunswick-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/brunswick-oh>
+- [Homeowner Cost Burden in Bureau County, IL: 15.4% Spend 30% or More](homeowner-cost-burden-bureau-county-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/bureau-county-il>
+- [Homeowner Cost Burden in Cabarrus County, NC: 20.0% Spend 30% or More](homeowner-cost-burden-cabarrus-county-nc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/cabarrus-county-nc>
+- [Homeowner Cost Burden in Calumet Park, IL: 38.5% Spend 30% or More](homeowner-cost-burden-calumet-park-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/calumet-park-il>
+- [Homeowner Cost Burden in Cape Coral, FL: 32.5% Spend 30% or More](homeowner-cost-burden-cape-coral-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/cape-coral-fl>
+- [Homeowner Cost Burden in Carroll County, MD: 19.5% Spend 30% or More](homeowner-cost-burden-carroll-county-md.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/carroll-county-md>
+- [Homeowner Cost Burden in Cass County, NE: 19.2% Spend 30% or More](homeowner-cost-burden-cass-county-ne.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/cass-county-ne>
+- [Homeowner Cost Burden in Centerville, MN: 13.6% Spend 30% or More](homeowner-cost-burden-centerville-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/centerville-mn>
+- [Homeowner Cost Burden in Charleston County, SC: 24.6% Spend 30% or More](homeowner-cost-burden-charleston-county-sc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/charleston-county-sc>
+- [Homeowner Cost Burden in Cherokee County, KS: 17.9% Spend 30% or More](homeowner-cost-burden-cherokee-county-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/cherokee-county-ks>
+- [Homeowner Cost Burden in Chilton County, AL: 16.1% Spend 30% or More](homeowner-cost-burden-chilton-county-al.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/chilton-county-al>
+- [Homeowner Cost Burden in Claiborne Parish, LA: 19.1% Spend 30% or More](homeowner-cost-burden-claiborne-parish-la.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/claiborne-parish-la>
+- [Homeowner Cost Burden in Clay County, AR: 15.3% Spend 30% or More](homeowner-cost-burden-clay-county-ar.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/clay-county-ar>
+- [Homeowner Cost Burden in Cleveland County, AR: 17.3% Spend 30% or More](homeowner-cost-burden-cleveland-county-ar.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/cleveland-county-ar>
+- [Homeowner Cost Burden in Coal County, OK: 17.6% Spend 30% or More](homeowner-cost-burden-coal-county-ok.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/coal-county-ok>
+- [Homeowner Cost Burden in Colonial Beach, VA: 49.3% Spend 30% or More](homeowner-cost-burden-colonial-beach-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/colonial-beach-va>
+- [Homeowner Cost Burden in Commerce City, CO: 27.4% Spend 30% or More](homeowner-cost-burden-commerce-city-co.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/commerce-city-co>
+- [Homeowner Cost Burden in Coram, NY: 40.9% Spend 30% or More](homeowner-cost-burden-coram-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/coram-ny>
+- [Homeowner Cost Burden in Coweta, OK: 18.2% Spend 30% or More](homeowner-cost-burden-coweta-ok.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/coweta-ok>
+- [Homeowner Cost Burden in Crofton, MD: 20.0% Spend 30% or More](homeowner-cost-burden-crofton-md.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/crofton-md>
+- [Homeowner Cost Burden in Cumming, GA: 13.7% Spend 30% or More](homeowner-cost-burden-cumming-ga.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/cumming-ga>
+- [Homeowner Cost Burden in Daniels Farm, CT: 18.9% Spend 30% or More](homeowner-cost-burden-daniels-farm-ct.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/daniels-farm-ct>
+- [Homeowner Cost Burden in De Soto, KS: 9.1% Spend 30% or More](homeowner-cost-burden-de-soto-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/de-soto-ks>
+- [Homeowner Cost Burden in Delaware County, PA: 23.1% Spend 30% or More](homeowner-cost-burden-delaware-county-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/delaware-county-pa>
+- [Homeowner Cost Burden in Devils Lake, ND: 3.7% Spend 30% or More](homeowner-cost-burden-devils-lake-nd.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/devils-lake-nd>
+- [Homeowner Cost Burden in Doniphan County, KS: 17.1% Spend 30% or More](homeowner-cost-burden-doniphan-county-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/doniphan-county-ks>
+- [Homeowner Cost Burden in DuBois, PA: 8.6% Spend 30% or More](homeowner-cost-burden-dubois-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/dubois-pa>
+- [Homeowner Cost Burden in Eagle County, CO: 29.4% Spend 30% or More](homeowner-cost-burden-eagle-county-co.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/eagle-county-co>
+- [Homeowner Cost Burden in Eastpointe, MI: 23.0% Spend 30% or More](homeowner-cost-burden-eastpointe-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/eastpointe-mi>
+- [Homeowner Cost Burden in El Dorado, KS: 8.9% Spend 30% or More](homeowner-cost-burden-el-dorado-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/el-dorado-ks>
+- [Homeowner Cost Burden in Ellsworth County, KS: 16.0% Spend 30% or More](homeowner-cost-burden-ellsworth-county-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ellsworth-county-ks>
+- [Homeowner Cost Burden in Erie, PA: 20.6% Spend 30% or More](homeowner-cost-burden-erie-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/erie-pa>
+- [Homeowner Cost Burden in Ewa Villages, HI: 30.9% Spend 30% or More](homeowner-cost-burden-ewa-villages-hi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ewa-villages-hi>
+- [Homeowner Cost Burden in Fannin County, TX: 22.1% Spend 30% or More](homeowner-cost-burden-fannin-county-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/fannin-county-tx>
+- [Homeowner Cost Burden in Fentress County, TN: 18.8% Spend 30% or More](homeowner-cost-burden-fentress-county-tn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/fentress-county-tn>
+- [Homeowner Cost Burden in Flossmoor, IL: 33.8% Spend 30% or More](homeowner-cost-burden-flossmoor-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/flossmoor-il>
+- [Homeowner Cost Burden in Fort Dodge, IA: 16.9% Spend 30% or More](homeowner-cost-burden-fort-dodge-ia.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/fort-dodge-ia>
+- [Homeowner Cost Burden in Franklin County, AL: 14.6% Spend 30% or More](homeowner-cost-burden-franklin-county-al.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/franklin-county-al>
+- [Homeowner Cost Burden in Frederick County, VA: 18.0% Spend 30% or More](homeowner-cost-burden-frederick-county-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/frederick-county-va>
+- [Homeowner Cost Burden in Fulton, MD: 12.6% Spend 30% or More](homeowner-cost-burden-fulton-md.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/fulton-md>
+- [Homeowner Cost Burden in Germantown, MD: 20.7% Spend 30% or More](homeowner-cost-burden-germantown-md.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/germantown-md>
+- [Homeowner Cost Burden in Glendale, CA: 37.2% Spend 30% or More](homeowner-cost-burden-glendale-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/glendale-ca>
+- [Homeowner Cost Burden in Goodyear, AZ: 21.9% Spend 30% or More](homeowner-cost-burden-goodyear-az.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/goodyear-az>
+- [Homeowner Cost Burden in Grant County, IN: 20.0% Spend 30% or More](homeowner-cost-burden-grant-county-in.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/grant-county-in>
+- [Homeowner Cost Burden in Green County, WI: 18.1% Spend 30% or More](homeowner-cost-burden-green-county-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/green-county-wi>
+- [Homeowner Cost Burden in Greenville, SC: 17.5% Spend 30% or More](homeowner-cost-burden-greenville-sc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/greenville-sc>
+- [Homeowner Cost Burden in Gulf County, FL: 21.2% Spend 30% or More](homeowner-cost-burden-gulf-county-fl.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/gulf-county-fl>
+- [Homeowner Cost Burden in Hamilton County, OH: 19.9% Spend 30% or More](homeowner-cost-burden-hamilton-county-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/hamilton-county-oh>
+- [Homeowner Cost Burden in Hanover, PA: 25.0% Spend 30% or More](homeowner-cost-burden-hanover-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/hanover-pa>
+- [Homeowner Cost Burden in Harrison County, IA: 15.2% Spend 30% or More](homeowner-cost-burden-harrison-county-ia.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/harrison-county-ia>
+- [Homeowner Cost Burden in Hawaii County, HI: 27.5% Spend 30% or More](homeowner-cost-burden-hawaii-county-hi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/hawaii-county-hi>
+- [Homeowner Cost Burden in Helena-West Helena, AR: 12.4% Spend 30% or More](homeowner-cost-burden-helena-west-helena-ar.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/helena-west-helena-ar>
+- [Homeowner Cost Burden in Hershey, PA: 19.4% Spend 30% or More](homeowner-cost-burden-hershey-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/hershey-pa>
+- [Homeowner Cost Burden in Hiram, GA: 12.7% Spend 30% or More](homeowner-cost-burden-hiram-ga.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/hiram-ga>
+- [Homeowner Cost Burden in Honesdale, PA: 37.3% Spend 30% or More](homeowner-cost-burden-honesdale-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/honesdale-pa>
+- [Homeowner Cost Burden in Howard County, AR: 17.3% Spend 30% or More](homeowner-cost-burden-howard-county-ar.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/howard-county-ar>
+- [Homeowner Cost Burden in Huntsville, AL: 15.4% Spend 30% or More](homeowner-cost-burden-huntsville-al.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/huntsville-al>
+- [Homeowner Cost Burden in Ingham County, MI: 18.9% Spend 30% or More](homeowner-cost-burden-ingham-county-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ingham-county-mi>
+- [Homeowner Cost Burden in Issaquah, WA: 26.3% Spend 30% or More](homeowner-cost-burden-issaquah-wa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/issaquah-wa>
+- [Homeowner Cost Burden in Jackson, MS: 23.4% Spend 30% or More](homeowner-cost-burden-jackson-ms.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/jackson-ms>
+- [Homeowner Cost Burden in Jefferson County, IL: 16.7% Spend 30% or More](homeowner-cost-burden-jefferson-county-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/jefferson-county-il>
+- [Homeowner Cost Burden in Jewell County, KS: 13.9% Spend 30% or More](homeowner-cost-burden-jewell-county-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/jewell-county-ks>
+- [Homeowner Cost Burden in Juab County, UT: 18.5% Spend 30% or More](homeowner-cost-burden-juab-county-ut.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/juab-county-ut>
+- [Homeowner Cost Burden in Kaufman County, TX: 27.9% Spend 30% or More](homeowner-cost-burden-kaufman-county-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/kaufman-county-tx>
+- [Homeowner Cost Burden in Kentwood, MI: 18.3% Spend 30% or More](homeowner-cost-burden-kentwood-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/kentwood-mi>
+- [Homeowner Cost Burden in Kingman County, KS: 16.0% Spend 30% or More](homeowner-cost-burden-kingman-county-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/kingman-county-ks>
+- [Homeowner Cost Burden in Knox County, MO: 19.6% Spend 30% or More](homeowner-cost-burden-knox-county-mo.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/knox-county-mo>
+- [Homeowner Cost Burden in Lackawanna County, PA: 20.8% Spend 30% or More](homeowner-cost-burden-lackawanna-county-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/lackawanna-county-pa>
+- [Homeowner Cost Burden in Lake Havasu City, AZ: 24.8% Spend 30% or More](homeowner-cost-burden-lake-havasu-city-az.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/lake-havasu-city-az>
+- [Homeowner Cost Burden in Lancaster County, PA: 18.9% Spend 30% or More](homeowner-cost-burden-lancaster-county-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/lancaster-county-pa>
+- [Homeowner Cost Burden in Lassen County, CA: 27.2% Spend 30% or More](homeowner-cost-burden-lassen-county-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/lassen-county-ca>
+- [Homeowner Cost Burden in Lawrenceville, GA: 29.3% Spend 30% or More](homeowner-cost-burden-lawrenceville-ga.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/lawrenceville-ga>
+- [Homeowner Cost Burden in Leesburg, VA: 18.7% Spend 30% or More](homeowner-cost-burden-leesburg-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/leesburg-va>
+- [Homeowner Cost Burden in Lewis County, WV: 9.8% Spend 30% or More](homeowner-cost-burden-lewis-county-wv.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/lewis-county-wv>
+- [Homeowner Cost Burden in Lincoln County, ME: 25.3% Spend 30% or More](homeowner-cost-burden-lincoln-county-me.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/lincoln-county-me>
+- [Homeowner Cost Burden in Lisbon Falls, ME: 19.8% Spend 30% or More](homeowner-cost-burden-lisbon-falls-me.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/lisbon-falls-me>
+- [Homeowner Cost Burden in Lolo, MT: 25.7% Spend 30% or More](homeowner-cost-burden-lolo-mt.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/lolo-mt>
+- [Homeowner Cost Burden in Louisville/Jefferson County metro government (balance), KY](homeowner-cost-burden-louisville-jefferson-county-metro-government-balance-ky.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/louisville-jefferson-county-metro-government-balance-ky>
+- [Homeowner Cost Burden in Lynn, MA: 39.3% Spend 30% or More](homeowner-cost-burden-lynn-ma.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/lynn-ma>
+- [Homeowner Cost Burden in Madison County, NE: 20.4% Spend 30% or More](homeowner-cost-burden-madison-county-ne.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/madison-county-ne>
+- [Homeowner Cost Burden in Manchester, MO: 17.1% Spend 30% or More](homeowner-cost-burden-manchester-mo.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/manchester-mo>
+- [Homeowner Cost Burden in Marion County, MS: 20.9% Spend 30% or More](homeowner-cost-burden-marion-county-ms.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/marion-county-ms>
+- [Homeowner Cost Burden in Marshalltown, IA: 21.2% Spend 30% or More](homeowner-cost-burden-marshalltown-ia.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/marshalltown-ia>
+- [Homeowner Cost Burden in Maumelle, AR: 16.3% Spend 30% or More](homeowner-cost-burden-maumelle-ar.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/maumelle-ar>
+- [Homeowner Cost Burden in McKinney, TX: 21.9% Spend 30% or More](homeowner-cost-burden-mckinney-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/mckinney-tx>
+- [Homeowner Cost Burden in Meeker County, MN: 19.6% Spend 30% or More](homeowner-cost-burden-meeker-county-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/meeker-county-mn>
+- [Homeowner Cost Burden in Merrillville, IN: 25.1% Spend 30% or More](homeowner-cost-burden-merrillville-in.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/merrillville-in>
+- [Homeowner Cost Burden in Midland County, MI: 16.7% Spend 30% or More](homeowner-cost-burden-midland-county-mi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/midland-county-mi>
+- [Homeowner Cost Burden in Millville, DE: 22.1% Spend 30% or More](homeowner-cost-burden-millville-de.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/millville-de>
+- [Homeowner Cost Burden in Mitchell County, IA: 12.7% Spend 30% or More](homeowner-cost-burden-mitchell-county-ia.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/mitchell-county-ia>
+- [Homeowner Cost Burden in Monroe County, OH: 16.0% Spend 30% or More](homeowner-cost-burden-monroe-county-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/monroe-county-oh>
+- [Homeowner Cost Burden in Montgomery County, TX: 21.8% Spend 30% or More](homeowner-cost-burden-montgomery-county-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/montgomery-county-tx>
+- [Homeowner Cost Burden in Morgan County, OH: 18.9% Spend 30% or More](homeowner-cost-burden-morgan-county-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/morgan-county-oh>
+- [Homeowner Cost Burden in Mount Prospect, IL: 23.9% Spend 30% or More](homeowner-cost-burden-mount-prospect-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/mount-prospect-il>
+- [Homeowner Cost Burden in Muskogee County, OK: 18.5% Spend 30% or More](homeowner-cost-burden-muskogee-county-ok.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/muskogee-county-ok>
+- [Homeowner Cost Burden in Nelson County, ND: 13.9% Spend 30% or More](homeowner-cost-burden-nelson-county-nd.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/nelson-county-nd>
+- [Homeowner Cost Burden in New Kingman-Butler, AZ: 19.2% Spend 30% or More](homeowner-cost-burden-new-kingman-butler-az.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/new-kingman-butler-az>
+- [Homeowner Cost Burden in Newport, VT: 22.1% Spend 30% or More](homeowner-cost-burden-newport-vt.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/newport-vt>
+- [Homeowner Cost Burden in Norfolk, NE: 22.1% Spend 30% or More](homeowner-cost-burden-norfolk-ne.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/norfolk-ne>
+- [Homeowner Cost Burden in North Royalton, OH: 19.5% Spend 30% or More](homeowner-cost-burden-north-royalton-oh.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/north-royalton-oh>
+- [Homeowner Cost Burden in Noxubee County, MS: 27.3% Spend 30% or More](homeowner-cost-burden-noxubee-county-ms.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/noxubee-county-ms>
+- [Homeowner Cost Burden in Oceanside, NY: 33.6% Spend 30% or More](homeowner-cost-burden-oceanside-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/oceanside-ny>
+- [Homeowner Cost Burden in Old Jefferson, LA: 11.7% Spend 30% or More](homeowner-cost-burden-old-jefferson-la.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/old-jefferson-la>
+- [Homeowner Cost Burden in Orange County, NY: 32.2% Spend 30% or More](homeowner-cost-burden-orange-county-ny.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/orange-county-ny>
+- [Homeowner Cost Burden in Oshkosh, WI: 16.1% Spend 30% or More](homeowner-cost-burden-oshkosh-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/oshkosh-wi>
+- [Homeowner Cost Burden in Oxford County, ME: 21.7% Spend 30% or More](homeowner-cost-burden-oxford-county-me.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/oxford-county-me>
+- [Homeowner Cost Burden in Paris, KY: 25.5% Spend 30% or More](homeowner-cost-burden-paris-ky.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/paris-ky>
+- [Homeowner Cost Burden in Pawnee County, KS: 12.4% Spend 30% or More](homeowner-cost-burden-pawnee-county-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/pawnee-county-ks>
+- [Homeowner Cost Burden in Peoria, AZ: 20.2% Spend 30% or More](homeowner-cost-burden-peoria-az.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/peoria-az>
+- [Homeowner Cost Burden in Phelps County, NE: 18.6% Spend 30% or More](homeowner-cost-burden-phelps-county-ne.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/phelps-county-ne>
+- [Homeowner Cost Burden in Pike County, PA: 25.9% Spend 30% or More](homeowner-cost-burden-pike-county-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/pike-county-pa>
+- [Homeowner Cost Burden in Plainfield, NJ: 35.2% Spend 30% or More](homeowner-cost-burden-plainfield-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/plainfield-nj>
+- [Homeowner Cost Burden in Polk County, GA: 15.6% Spend 30% or More](homeowner-cost-burden-polk-county-ga.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/polk-county-ga>
+- [Homeowner Cost Burden in Portales, NM: 29.4% Spend 30% or More](homeowner-cost-burden-portales-nm.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/portales-nm>
+- [Homeowner Cost Burden in Prairieville, LA: 15.5% Spend 30% or More](homeowner-cost-burden-prairieville-la.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/prairieville-la>
+- [Homeowner Cost Burden in Pulaski County, GA: 17.9% Spend 30% or More](homeowner-cost-burden-pulaski-county-ga.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/pulaski-county-ga>
+- [Homeowner Cost Burden in Raleigh County, WV: 19.5% Spend 30% or More](homeowner-cost-burden-raleigh-county-wv.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/raleigh-county-wv>
+- [Homeowner Cost Burden in Raymore, MO: 12.4% Spend 30% or More](homeowner-cost-burden-raymore-mo.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/raymore-mo>
+- [Homeowner Cost Burden in Revere, MA: 35.7% Spend 30% or More](homeowner-cost-burden-revere-ma.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/revere-ma>
+- [Homeowner Cost Burden in Ridgewood, NJ: 29.3% Spend 30% or More](homeowner-cost-burden-ridgewood-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ridgewood-nj>
+- [Homeowner Cost Burden in Robertsville, NJ: 17.3% Spend 30% or More](homeowner-cost-burden-robertsville-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/robertsville-nj>
+- [Homeowner Cost Burden in Rogers, AR: 14.2% Spend 30% or More](homeowner-cost-burden-rogers-ar.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/rogers-ar>
+- [Homeowner Cost Burden in Ruidoso, NM: 28.7% Spend 30% or More](homeowner-cost-burden-ruidoso-nm.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ruidoso-nm>
+- [Homeowner Cost Burden in Salem County, NJ: 26.5% Spend 30% or More](homeowner-cost-burden-salem-county-nj.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/salem-county-nj>
+- [Homeowner Cost Burden in San Juan County, UT: 20.2% Spend 30% or More](homeowner-cost-burden-san-juan-county-ut.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/san-juan-county-ut>
+- [Homeowner Cost Burden in Santa Cruz County, AZ: 23.1% Spend 30% or More](homeowner-cost-burden-santa-cruz-county-az.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/santa-cruz-county-az>
+- [Homeowner Cost Burden in Schuyler County, IL: 16.9% Spend 30% or More](homeowner-cost-burden-schuyler-county-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/schuyler-county-il>
+- [Homeowner Cost Burden in Security-Widefield, CO: 27.6% Spend 30% or More](homeowner-cost-burden-security-widefield-co.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/security-widefield-co>
+- [Homeowner Cost Burden in Shannondale, WV: 34.3% Spend 30% or More](homeowner-cost-burden-shannondale-wv.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/shannondale-wv>
+- [Homeowner Cost Burden in Sheridan, WY: 27.5% Spend 30% or More](homeowner-cost-burden-sheridan-wy.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sheridan-wy>
+- [Homeowner Cost Burden in Silver Bow County, MT: 22.1% Spend 30% or More](homeowner-cost-burden-silver-bow-county-mt.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/silver-bow-county-mt>
+- [Homeowner Cost Burden in Smithfield, NC: 36.8% Spend 30% or More](homeowner-cost-burden-smithfield-nc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/smithfield-nc>
+- [Homeowner Cost Burden in South Fulton, GA: 28.5% Spend 30% or More](homeowner-cost-burden-south-fulton-ga.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/south-fulton-ga>
+- [Homeowner Cost Burden in Sparta, TN: 28.2% Spend 30% or More](homeowner-cost-burden-sparta-tn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/sparta-tn>
+- [Homeowner Cost Burden in St. Andrews, SC: 16.4% Spend 30% or More](homeowner-cost-burden-st-andrews-sc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/st-andrews-sc>
+- [Homeowner Cost Burden in St. Louis Park, MN: 19.9% Spend 30% or More](homeowner-cost-burden-st-louis-park-mn.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/st-louis-park-mn>
+- [Homeowner Cost Burden in Staunton, VA: 21.4% Spend 30% or More](homeowner-cost-burden-staunton-va.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/staunton-va>
+- [Homeowner Cost Burden in Stone County, AR: 18.9% Spend 30% or More](homeowner-cost-burden-stone-county-ar.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/stone-county-ar>
+- [Homeowner Cost Burden in Summerlin South, NV: 27.4% Spend 30% or More](homeowner-cost-burden-summerlin-south-nv.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/summerlin-south-nv>
+- [Homeowner Cost Burden in Susquehanna County, PA: 18.8% Spend 30% or More](homeowner-cost-burden-susquehanna-county-pa.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/susquehanna-county-pa>
+- [Homeowner Cost Burden in Tanaina, AK: 20.7% Spend 30% or More](homeowner-cost-burden-tanaina-ak.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/tanaina-ak>
+- [Homeowner Cost Burden in Temple Hills, MD: 33.6% Spend 30% or More](homeowner-cost-burden-temple-hills-md.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/temple-hills-md>
+- [Homeowner Cost Burden in Tiffin, IA: 21.5% Spend 30% or More](homeowner-cost-burden-tiffin-ia.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/tiffin-ia>
+- [Homeowner Cost Burden in Torrance County, NM: 19.4% Spend 30% or More](homeowner-cost-burden-torrance-county-nm.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/torrance-county-nm>
+- [Homeowner Cost Burden in Trussville, AL: 15.6% Spend 30% or More](homeowner-cost-burden-trussville-al.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/trussville-al>
+- [Homeowner Cost Burden in Ulysses, KS: 17.5% Spend 30% or More](homeowner-cost-burden-ulysses-ks.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/ulysses-ks>
+- [Homeowner Cost Burden in Upshur County, TX: 15.8% Spend 30% or More](homeowner-cost-burden-upshur-county-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/upshur-county-tx>
+- [Homeowner Cost Burden in Vance County, NC: 20.3% Spend 30% or More](homeowner-cost-burden-vance-county-nc.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/vance-county-nc>
+- [Homeowner Cost Burden in Visalia, CA: 27.6% Spend 30% or More](homeowner-cost-burden-visalia-ca.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/visalia-ca>
+- [Homeowner Cost Burden in Waldo County, ME: 19.3% Spend 30% or More](homeowner-cost-burden-waldo-county-me.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/waldo-county-me>
+- [Homeowner Cost Burden in Warren County, MS: 16.4% Spend 30% or More](homeowner-cost-burden-warren-county-ms.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/warren-county-ms>
+- [Homeowner Cost Burden in Washington County, NE: 19.9% Spend 30% or More](homeowner-cost-burden-washington-county-ne.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/washington-county-ne>
+- [Homeowner Cost Burden in Waukegan, IL: 20.3% Spend 30% or More](homeowner-cost-burden-waukegan-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/waukegan-il>
+- [Homeowner Cost Burden in Waynesville, MO: 25.4% Spend 30% or More](homeowner-cost-burden-waynesville-mo.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/waynesville-mo>
+- [Homeowner Cost Burden in West Bend, WI: 16.4% Spend 30% or More](homeowner-cost-burden-west-bend-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/west-bend-wi>
+- [Homeowner Cost Burden in West Valley City, UT: 21.4% Spend 30% or More](homeowner-cost-burden-west-valley-city-ut.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/west-valley-city-ut>
+- [Homeowner Cost Burden in Wheeling, IL: 29.0% Spend 30% or More](homeowner-cost-burden-wheeling-il.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/wheeling-il>
+- [Homeowner Cost Burden in Wilcox County, GA: 13.3% Spend 30% or More](homeowner-cost-burden-wilcox-county-ga.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/wilcox-county-ga>
+- [Homeowner Cost Burden in Wilson County, TX: 20.9% Spend 30% or More](homeowner-cost-burden-wilson-county-tx.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/wilson-county-tx>
+- [Homeowner Cost Burden in Wisconsin Rapids, WI: 15.0% Spend 30% or More](homeowner-cost-burden-wisconsin-rapids-wi.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/wisconsin-rapids-wi>
+- [Homeowner Cost Burden in Worcester, MA: 30.0% Spend 30% or More](homeowner-cost-burden-worcester-ma.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/worcester-ma>
+- [Homeowner Cost Burden in Yell County, AR: 14.8% Spend 30% or More](homeowner-cost-burden-yell-county-ar.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/yell-county-ar>
+- [Household Income Distribution in ZIP Code 01108 (Springfield, MA)](household-income-distribution-01108.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/01108>
+- [Household Income Distribution in ZIP Code 02062 (Norwood, MA)](household-income-distribution-02062.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/02062>
+- [Household Income Distribution in ZIP Code 02720 (Fall River, MA)](household-income-distribution-02720.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/02720>
+- [Household Income Distribution in ZIP Code 02878 (Tiverton, RI)](household-income-distribution-02878.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/02878>
+- [Household Income Distribution in ZIP Code 03045 (Goffstown, NH)](household-income-distribution-03045.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/03045>
+- [Household Income Distribution in ZIP Code 03281 (Weare, NH)](household-income-distribution-03281.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/03281>
+- [Household Income Distribution in ZIP Code 03885 (Stratham, NH)](household-income-distribution-03885.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/03885>
+- [Household Income Distribution in ZIP Code 04105 (Falmouth, ME)](household-income-distribution-04105.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/04105>
+- [Household Income Distribution in ZIP Code 04841 (Rockland, ME)](household-income-distribution-04841.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/04841>
+- [Household Income Distribution in ZIP Code 05408 (Burlington, VT)](household-income-distribution-05408.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/05408>
+- [Household Income Distribution in ZIP Code 05701 (Rutland, VT)](household-income-distribution-05701.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/05701>
+- [Household Income Distribution in ZIP Code 06107 (West Hartford, CT)](household-income-distribution-06107.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/06107>
+- [Household Income Distribution in ZIP Code 06610 (Bridgeport, CT)](household-income-distribution-06610.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/06610>
+- [Household Income Distribution in ZIP Code 07050 (Orange, NJ)](household-income-distribution-07050.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/07050>
+- [Household Income Distribution in ZIP Code 08053 (Marlton, NJ)](household-income-distribution-08053.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/08053>
+- [Household Income Distribution in ZIP Code 10009 (New York, NY)](household-income-distribution-10009.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/10009>
+- [Household Income Distribution in ZIP Code 11208 (Brooklyn, NY)](household-income-distribution-11208.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11208>
+- [Household Income Distribution in ZIP Code 11746 (Huntington Station, NY)](household-income-distribution-11746.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/11746>
+- [Household Income Distribution in ZIP Code 18042 (Easton, PA)](household-income-distribution-18042.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/18042>
+- [Household Income Distribution in ZIP Code 19152 (Philadelphia, PA)](household-income-distribution-19152.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/19152>
+- [Household Income Distribution in ZIP Code 19930 (Bethany Beach, DE)](household-income-distribution-19930.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/19930>
+- [Household Income Distribution in ZIP Code 20007 (Washington, DC)](household-income-distribution-20007.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/20007>
+- [Household Income Distribution in ZIP Code 20735 (Clinton, MD)](household-income-distribution-20735.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/20735>
+- [Household Income Distribution in ZIP Code 21093 (Lutherville Timonium, MD)](household-income-distribution-21093.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/21093>
+- [Household Income Distribution in ZIP Code 21784 (Sykesville, MD)](household-income-distribution-21784.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/21784>
+- [Household Income Distribution in ZIP Code 23224 (Richmond, VA)](household-income-distribution-23224.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/23224>
+- [Household Income Distribution in ZIP Code 25064 (Dunbar, WV)](household-income-distribution-25064.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/25064>
+- [Household Income Distribution in ZIP Code 25560 (Scott Depot, WV)](household-income-distribution-25560.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/25560>
+- [Household Income Distribution in ZIP Code 26651 (Summersville, WV)](household-income-distribution-26651.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/26651>
+- [Household Income Distribution in ZIP Code 27615 (Raleigh, NC)](household-income-distribution-27615.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/27615>
+- [Household Income Distribution in ZIP Code 28314 (Fayetteville, NC)](household-income-distribution-28314.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/28314>
+- [Household Income Distribution in ZIP Code 29414 (Charleston, SC)](household-income-distribution-29414.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/29414>
+- [Household Income Distribution in ZIP Code 29673 (Piedmont, SC)](household-income-distribution-29673.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/29673>
+- [Household Income Distribution in ZIP Code 30047 (Lilburn, GA)](household-income-distribution-30047.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/30047>
+- [Household Income Distribution in ZIP Code 30253 (Mcdonough, GA)](household-income-distribution-30253.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/30253>
+- [Household Income Distribution in ZIP Code 32244 (Jacksonville, FL)](household-income-distribution-32244.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/32244>
+- [Household Income Distribution in ZIP Code 33142 (Miami, FL)](household-income-distribution-33142.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/33142>
+- [Household Income Distribution in ZIP Code 35007 (Alabaster, AL)](household-income-distribution-35007.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/35007>
+- [Household Income Distribution in ZIP Code 35749 (Harvest, AL)](household-income-distribution-35749.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/35749>
+- [Household Income Distribution in ZIP Code 36695 (Mobile, AL)](household-income-distribution-36695.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/36695>
+- [Household Income Distribution in ZIP Code 37214 (Nashville, TN)](household-income-distribution-37214.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/37214>
+- [Household Income Distribution in ZIP Code 38018 (Cordova, TN)](household-income-distribution-38018.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/38018>
+- [Household Income Distribution in ZIP Code 38930 (Greenwood, MS)](household-income-distribution-38930.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/38930>
+- [Household Income Distribution in ZIP Code 39466 (Picayune, MS)](household-income-distribution-39466.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/39466>
+- [Household Income Distribution in ZIP Code 40214 (Louisville, KY)](household-income-distribution-40214.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/40214>
+- [Household Income Distribution in ZIP Code 40701 (Corbin, KY)](household-income-distribution-40701.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/40701>
+- [Household Income Distribution in ZIP Code 43035 (Lewis Center, OH)](household-income-distribution-43035.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/43035>
+- [Household Income Distribution in ZIP Code 44118 (Cleveland, OH)](household-income-distribution-44118.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/44118>
+- [Household Income Distribution in ZIP Code 45458 (Dayton, OH)](household-income-distribution-45458.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/45458>
+- [Household Income Distribution in ZIP Code 46239 (Indianapolis, IN)](household-income-distribution-46239.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/46239>
+- [Household Income Distribution in ZIP Code 47401 (Bloomington, IN)](household-income-distribution-47401.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/47401>
+- [Household Income Distribution in ZIP Code 48185 (Westland, MI)](household-income-distribution-48185.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/48185>
+- [Household Income Distribution in ZIP Code 49201 (Jackson, MI)](household-income-distribution-49201.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/49201>
+- [Household Income Distribution in ZIP Code 50219 (Pella, IA)](household-income-distribution-50219.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/50219>
+- [Household Income Distribution in ZIP Code 52001 (Dubuque, IA)](household-income-distribution-52001.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/52001>
+- [Household Income Distribution in ZIP Code 53142 (Kenosha, WI)](household-income-distribution-53142.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/53142>
+- [Household Income Distribution in ZIP Code 53593 (Verona, WI)](household-income-distribution-53593.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/53593>
+- [Household Income Distribution in ZIP Code 55014 (Circle Pines, MN)](household-income-distribution-55014.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/55014>
+- [Household Income Distribution in ZIP Code 55337 (Burnsville, MN)](household-income-distribution-55337.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/55337>
+- [Household Income Distribution in ZIP Code 56001 (Mankato, MN)](household-income-distribution-56001.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/56001>
+- [Household Income Distribution in ZIP Code 57108 (Sioux Falls, SD)](household-income-distribution-57108.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/57108>
+- [Household Income Distribution in ZIP Code 57706 (Ellsworth Afb, SD)](household-income-distribution-57706.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/57706>
+- [Household Income Distribution in ZIP Code 58220 (Cavalier, ND)](household-income-distribution-58220.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/58220>
+- [Household Income Distribution in ZIP Code 58577 (Washburn, ND)](household-income-distribution-58577.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/58577>
+- [Household Income Distribution in ZIP Code 59201 (Wolf Point, MT)](household-income-distribution-59201.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/59201>
+- [Household Income Distribution in ZIP Code 59752 (Three Forks, MT)](household-income-distribution-59752.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/59752>
+- [Household Income Distribution in ZIP Code 60056 (Mount Prospect, IL)](household-income-distribution-60056.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/60056>
+- [Household Income Distribution in ZIP Code 60615 (Chicago, IL)](household-income-distribution-60615.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/60615>
+- [Household Income Distribution in ZIP Code 62040 (Granite City, IL)](household-income-distribution-62040.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/62040>
+- [Household Income Distribution in ZIP Code 63701 (Cape Girardeau, MO)](household-income-distribution-63701.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/63701>
+- [Household Income Distribution in ZIP Code 65536 (Lebanon, MO)](household-income-distribution-65536.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/65536>
+- [Household Income Distribution in ZIP Code 66212 (Overland Park, KS)](household-income-distribution-66212.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/66212>
+- [Household Income Distribution in ZIP Code 67214 (Wichita, KS)](household-income-distribution-67214.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/67214>
+- [Household Income Distribution in ZIP Code 68114 (Omaha, NE)](household-income-distribution-68114.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/68114>
+- [Household Income Distribution in ZIP Code 68512 (Lincoln, NE)](household-income-distribution-68512.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/68512>
+- [Household Income Distribution in ZIP Code 70114 (New Orleans, LA)](household-income-distribution-70114.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/70114>
+- [Household Income Distribution in ZIP Code 70607 (Lake Charles, LA)](household-income-distribution-70607.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/70607>
+- [Household Income Distribution in ZIP Code 71603 (Pine Bluff, AR)](household-income-distribution-71603.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/71603>
+- [Household Income Distribution in ZIP Code 72210 (Little Rock, AR)](household-income-distribution-72210.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/72210>
+- [Household Income Distribution in ZIP Code 72903 (Fort Smith, AR)](household-income-distribution-72903.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/72903>
+- [Household Income Distribution in ZIP Code 73142 (Oklahoma City, OK)](household-income-distribution-73142.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/73142>
+- [Household Income Distribution in ZIP Code 74137 (Tulsa, OK)](household-income-distribution-74137.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/74137>
+- [Household Income Distribution in ZIP Code 76244 (Keller, TX)](household-income-distribution-76244.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/76244>
+- [Household Income Distribution in ZIP Code 78254 (San Antonio, TX)](household-income-distribution-78254.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/78254>
+- [Household Income Distribution in ZIP Code 80027 (Louisville, CO)](household-income-distribution-80027.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/80027>
+- [Household Income Distribution in ZIP Code 80504 (Longmont, CO)](household-income-distribution-80504.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/80504>
+- [Household Income Distribution in ZIP Code 82082 (Pine Bluffs, WY)](household-income-distribution-82082.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/82082>
+- [Household Income Distribution in ZIP Code 82901 (Rock Springs, WY)](household-income-distribution-82901.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/82901>
+- [Household Income Distribution in ZIP Code 83406 (Idaho Falls, ID)](household-income-distribution-83406.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/83406>
+- [Household Income Distribution in ZIP Code 83705 (Boise, ID)](household-income-distribution-83705.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/83705>
+- [Household Income Distribution in ZIP Code 84054 (North Salt Lake, UT)](household-income-distribution-84054.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/84054>
+- [Household Income Distribution in ZIP Code 84121 (Salt Lake City, UT)](household-income-distribution-84121.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/84121>
+- [Household Income Distribution in ZIP Code 85032 (Phoenix, AZ)](household-income-distribution-85032.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/85032>
+- [Household Income Distribution in ZIP Code 85282 (Tempe, AZ)](household-income-distribution-85282.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/85282>
+- [Household Income Distribution in ZIP Code 87002 (Belen, NM)](household-income-distribution-87002.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/87002>
+- [Household Income Distribution in ZIP Code 87410 (Aztec, NM)](household-income-distribution-87410.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/87410>
+- [Household Income Distribution in ZIP Code 88220 (Carlsbad, NM)](household-income-distribution-88220.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/88220>
+- [Household Income Distribution in ZIP Code 89118 (Las Vegas, NV)](household-income-distribution-89118.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/89118>
+- [Household Income Distribution in ZIP Code 89441 (Sparks, NV)](household-income-distribution-89441.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/89441>
+- [Household Income Distribution in ZIP Code 91910 (Chula Vista, CA)](household-income-distribution-91910.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/91910>
+- [Household Income Distribution in ZIP Code 93722 (Fresno, CA)](household-income-distribution-93722.md) — source: <https://www.aptologia.com/us/studies/household-income-distribution/93722>
