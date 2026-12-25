@@ -1,0 +1,116 @@
+---
+title: "Household Income Distribution in Cuyahoga County, OH"
+description: "In Cuyahoga County, OH, 9.4% of households earn $200,000 or more. That is 4.0 percentage points below the U.S. share (13.4%). It also stands out on “U"
+---
+
+# Household Income Distribution in Cuyahoga County, OH
+
+In Cuyahoga County, OH, 9.4% of households earn $200,000 or more. That is 4.0 percentage points below the U.S. share (13.4%). It also stands out on “Under…
+
+In Cuyahoga County, OH, 9.4% of households earn $200,000 or more. That is 4.0 percentage points below the U.S. share (13.4%).
+
+It also stands out on “Under $25,000”: 20.0%, against 14.6% nationwide.
+
+Cuyahoga County has the 16th highest share of 88 Ohio counties.
+
+## How it compares
+
+Cuyahoga County 9.4% Ohio 9.1% United States 13.4%
+
+## The full picture in Cuyahoga County
+
+The dark line marks the U.S. share.
+
+Under $25,000 20.0% $25,000–$49,999 19.6% $50,000–$74,999 16.8% $75,000–$99,999 12.2% $100,000–$149,999 14.4% $150,000–$199,999 7.5% $200,000 or more 9.4% Group Households Share Ohio U.S.
+
+Under $25,000 111,072 20.0% 16.3% 14.6%
+
+$25,000–$49,999 108,910 19.6% 19.1% 16.7%
+
+$50,000–$74,999 93,260 16.8% 16.9% 15.5%
+
+$75,000–$99,999 67,473 12.2% 13.1% 12.6%
+
+$100,000–$149,999 80,101 14.4% 17.1% 17.5%
+
+$150,000–$199,999 41,678 7.5% 8.3% 9.6%
+
+$200,000 or more 52,057 9.4% 9.1% 13.4%
+
+## Where Cuyahoga County falls among Ohio counties
+
+Each bar counts Ohio counties. The purple bar is where Cuyahoga County falls. The ends group the lowest and highest 1%.
+
+## Cuyahoga County breaks a Ohio pattern
+
+Across 88 Ohio counties with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.93). Cuyahoga County's median home value is $195,400. Going by that alone, you would expect its share of households earning $200,000 or more to be about 6.9%. It is 9.4%, much higher than expected.
+
+↑ Share of households earning $200,000 or more (1.4% to 28.6%) Median home value ($119,300 to $445,500) → Each dot is one of the Ohio counties. The purple dot is Cuyahoga County. Two things moving together does not mean one causes the other.
+
+## Cuyahoga County's statistical twins
+
+We compared Cuyahoga County with 87 other Ohio counties across up to 35 measures of housing, income, work and daily life. The closest match is Lucas County.
+
+County Residents Share of households earning $200,000 or more
+
+Cuyahoga County 1,245,873 9.4%
+
+Lucas County 428,018 7.0%
+
+Summit County 537,864 9.4%
+
+Hamilton County 830,774 11.5%
+
+Montgomery County 536,096 7.3%
+
+Wood County 132,064 9.8%
+
+## What else is unusual about Cuyahoga County
+
+Measure Cuyahoga County Against U.S. counties
+
+Share of one-person households 39.7% higher than about 98%
+
+Share of homes in buildings with 10 or more units 19.7% higher than about 98%
+
+Share of households without a car 12.2% higher than about 96%
+
+## Cities and towns in Cuyahoga County
+
+City or town Residents Share of households earning $200,000 or more
+
+Cleveland 366,097 3.3%
+
+Parma 79,870 4.6%
+
+Lakewood 50,007 10.1%
+
+Euclid 48,823 3.2%
+
+Strongsville 45,983 16.8%
+
+Cleveland Heights 44,497 10.7%
+
+Westlake 34,104 24.5%
+
+North Olmsted 31,924 8.6%
+
+North Royalton 30,972 12.1%
+
+Garfield Heights 29,269 1.1%
+
+Shaker Heights 28,922 24.4%
+
+Solon 23,943 29.8%
+
+Maple Heights 23,258 1.4%
+
+South Euclid 21,534 7.5%
+
+Rocky River 21,490 21.3%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/cuyahoga-county-oh](https://www.aptologia.com/us/studies/household-income-distribution/cuyahoga-county-oh)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
