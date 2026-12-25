@@ -1,0 +1,98 @@
+---
+title: "Houses and Apartment Buildings in Fairhope, AL: 5.1% In Large Buildings"
+description: "In Fairhope, AL, 5.1% of homes are in buildings with 10 or more units. That is less than half the U.S. share (14.6%). It also stands out on “Detached "
+---
+
+# Houses and Apartment Buildings in Fairhope, AL: 5.1% In Large Buildings
+
+In Fairhope, AL, 5.1% of homes are in buildings with 10 or more units. That is less than half the U.S. share (14.6%). It also stands out on “Detached house”…
+
+# Houses and Apartment Buildings in Fairhope, AL
+
+In Fairhope, AL, 5.1% of homes are in buildings with 10 or more units. That is less than half the U.S. share (14.6%).
+
+It also stands out on “Detached house”: 85.9%, against 61.3% nationwide.
+
+Fairhope has the 87th highest share of 310 Alabama cities and towns.
+
+## How it compares
+
+Fairhope 5.1% Baldwin County 15.8% Alabama 7.6% United States 14.6%
+
+## The full picture in Fairhope
+
+The dark line marks the U.S. share.
+
+Detached house 85.9% Attached house 2.4% 2–4 units 4.0% 5–9 units 0.6% 10–19 units 1.7% 20–49 units 1.2% 50 or more units 2.2% Mobile home 1.9% Boat, RV or van 0.0% Group Homes Share Alabama U.S.
+
+Detached house 9,221 85.9% 69.1% 61.3%
+
+Attached house 262 2.4% 1.9% 6.2%
+
+2–4 units 426 4.0% 4.8% 7.7%
+
+5–9 units 68 0.6% 4.1% 4.5%
+
+10–19 units 183 1.7% 3.2% 4.3%
+
+20–49 units 131 1.2% 1.8% 3.8%
+
+50 or more units 237 2.2% 2.5% 6.6%
+
+Mobile home 202 1.9% 12.3% 5.6%
+
+Boat, RV or van 0 0.0% 0.2% 0.1%
+
+## Where Fairhope falls among Alabama cities and towns
+
+Each bar counts Alabama cities and towns. The purple bar is where Fairhope falls. The ends group the lowest and highest 1%.
+
+## Fairhope's statistical twins
+
+We compared Fairhope with 319 other Alabama cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Magnolia Springs.
+
+City or town Residents Share of homes in buildings with 10 or more units
+
+Fairhope 24,190 5.1%
+
+Magnolia Springs 1,130 0.0%
+
+Helena 21,769 1.2%
+
+Hayden 1,389 0.0%
+
+Trussville 26,673 1.4%
+
+Westover 2,298 0.0%
+
+## Highest and lowest in Baldwin County
+
+City or town Share of homes in buildings with 10 or more units
+
+Orange Beach 66.1%
+
+Gulf Shores 39.6%
+
+Spanish Fort 20.2%
+
+Robertsdale 9.3%
+
+Bon Secour 8.6%
+
+Lillian 0.0%
+
+Loxley 0.0%
+
+Magnolia Springs 0.0%
+
+Stapleton 0.0%
+
+Summerdale 0.0%
+
+16 cities and towns in Baldwin County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/houses-and-apartment-buildings/fairhope-al](https://www.aptologia.com/us/studies/houses-and-apartment-buildings/fairhope-al)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
