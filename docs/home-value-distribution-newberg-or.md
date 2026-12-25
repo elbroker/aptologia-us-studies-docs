@@ -1,0 +1,96 @@
+---
+title: "Home Value Distribution in Newberg, OR: 0.4% Worth $1 Million or More"
+description: "In Newberg, OR, 0.4% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands out on…"
+---
+
+# Home Value Distribution in Newberg, OR: 0.4% Worth $1 Million or More
+
+In Newberg, OR, 0.4% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands out on…
+
+# Home Value Distribution in Newberg, OR
+
+In Newberg, OR, 0.4% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%).
+
+It also stands out on “$500,000–$749,999”: 38.3%, against 14.2% nationwide.
+
+Newberg has the 69th lowest share of 184 Oregon cities and towns.
+
+## How it compares
+
+Newberg 0.4% Yamhill County 7.5% Oregon 6.8% United States 7.1%
+
+## The full picture in Newberg
+
+The dark line marks the U.S. share.
+
+Under $100,000 9.5% $100,000–$199,999 5.2% $200,000–$299,999 4.6% $300,000–$399,999 14.4% $400,000–$499,999 22.7% $500,000–$749,999 38.3% $750,000–$999,999 4.9% $1 million or more 0.4% Group Owner-occupied homes Share Oregon U.S.
+
+Under $100,000 550 9.5% 6.4% 11.4%
+
+$100,000–$199,999 301 5.2% 4.5% 15.8%
+
+$200,000–$299,999 265 4.6% 8.8% 17.8%
+
+$300,000–$399,999 833 14.4% 15.0% 15.2%
+
+$400,000–$499,999 1,311 22.7% 19.8% 11.7%
+
+$500,000–$749,999 2,219 38.3% 27.4% 14.2%
+
+$750,000–$999,999 283 4.9% 11.4% 6.8%
+
+$1 million or more 26 0.4% 6.8% 7.1%
+
+## Where Newberg falls among Oregon cities and towns
+
+Each bar counts Oregon cities and towns. The purple bar is where Newberg falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 227 Oregon cities and towns with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of homes worth $1 million or more (correlation 0.71). Newberg's share of households earning $200,000 or more is 8.6%. Going by that alone, you would expect its share of homes worth $1 million or more to be about 3.0%. It is 0.4%, close to what you would expect.
+
+↑ Share of homes worth $1 million or more (0.0% to 42.8%) Share of households earning $200,000 or more (0.0% to 38.1%) → Each dot is one of the Oregon cities and towns. The purple dot is Newberg. Two things moving together does not mean one causes the other.
+
+## Newberg's statistical twins
+
+We compared Newberg with 226 other Oregon cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Salem.
+
+City or town Residents Share of homes worth $1 million or more
+
+Newberg 26,066 0.4%
+
+Salem 178,865 0.9%
+
+Oregon City 37,755 0.5%
+
+Redmond 36,092 0.0%
+
+Gresham 112,378 0.9%
+
+Troutdale 15,923 1.2%
+
+## Highest and lowest in Yamhill County
+
+City or town Share of homes worth $1 million or more
+
+Lafayette 1.2%
+
+McMinnville 0.5%
+
+Newberg 0.4%
+
+Dundee 0.4%
+
+Dayton 0.1%
+
+Carlton 0.0%
+
+Sheridan 0.0%
+
+7 cities and towns in Yamhill County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-value-distribution/newberg-or](https://www.aptologia.com/us/studies/home-value-distribution/newberg-or)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
