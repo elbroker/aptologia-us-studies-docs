@@ -1,0 +1,90 @@
+---
+title: "Languages Spoken at Home in Orange County, CA: 53.6% Speak Only English"
+description: "In Orange County, CA, 53.6% of residents speak only English at home. That is 24.1 percentage points below the U.S. share (77.7%). It also stands out o"
+---
+
+# Languages Spoken at Home in Orange County, CA: 53.6% Speak Only English
+
+In Orange County, CA, 53.6% of residents speak only English at home. That is 24.1 percentage points below the U.S. share (77.7%). It also stands out on…
+
+# Languages Spoken at Home in Orange County, CA
+
+In Orange County, CA, 53.6% of residents speak only English at home. That is 24.1 percentage points below the U.S. share (77.7%).
+
+It also stands out on “Vietnamese”: 6.4%, against 0.5% nationwide.
+
+## How it compares
+
+Orange County 53.6% California 55.6% United States 77.7%
+
+## The full picture in Orange County
+
+The dark line marks the U.S. share.
+
+English only 53.6% Spanish 24.3% French, Haitian or Cajun 0.3% German or West Germanic 0.4% Russian, Polish or Slavic 0.6% Other Indo-European 3.6% Korean 2.6% Chinese 3.2% Vietnamese 6.4% Tagalog 1.7% Other Asian and Pacific 1.9% Arabic 1.0% Other languages 0.4% Group Residents Share California U.S.
+
+English only 1,608,425 53.6% 55.6% 77.7%
+
+Spanish 729,433 24.3% 28.3% 13.6%
+
+French, Haitian or Cajun 9,888 0.3% 0.4% 0.7%
+
+German or West Germanic 11,969 0.4% 0.3% 0.5%
+
+Russian, Polish or Slavic 18,770 0.6% 0.7% 0.7%
+
+Other Indo-European 106,853 3.6% 3.5% 2.0%
+
+Korean 79,078 2.6% 1.0% 0.3%
+
+Chinese 97,230 3.2% 3.5% 1.1%
+
+Vietnamese 191,572 6.4% 1.5% 0.5%
+
+Tagalog 49,813 1.7% 2.1% 0.6%
+
+Other Asian and Pacific 55,805 1.9% 2.0% 1.1%
+
+Arabic 31,236 1.0% 0.6% 0.5%
+
+Other languages 10,558 0.4% 0.6% 0.8%
+
+## Cities and towns in Orange County
+
+City or town Residents Only English at home
+
+Anaheim 344,521 40.2%
+
+Santa Ana 312,534 22.4%
+
+Irvine 311,690 48.4%
+
+Huntington Beach 195,240 75.4%
+
+Garden Grove 170,964 31.7%
+
+Fullerton 140,968 52.9%
+
+Orange 138,266 61.2%
+
+Costa Mesa 110,330 63.5%
+
+Mission Viejo 92,151 70.2%
+
+Westminster 89,860 35.6%
+
+Lake Forest 86,281 63.4%
+
+Newport Beach 83,845 81.0%
+
+Buena Park 82,871 48.0%
+
+Tustin 78,981 46.5%
+
+Yorba Linda 67,170 69.7%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/languages-spoken-at-home/orange-county-ca](https://www.aptologia.com/us/studies/languages-spoken-at-home/orange-county-ca)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
