@@ -14555,3 +14555,182 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [How People Get to Work in Hartselle, AL: 6.5% Work From Home](how-people-get-to-work-hartselle-al.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/hartselle-al>
 - [How People Get to Work in Hayward, CA: 13.9% Work From Home](how-people-get-to-work-hayward-ca.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/hayward-ca>
 - [How People Get to Work in Heber-Overgaard, AZ: 1.2% Work From Home](how-people-get-to-work-heber-overgaard-az.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/heber-overgaard-az>
+- [Homeowner Cost Burden in Huntsville, AL: 15.4% Spend 30% or More](homeowner-cost-burden-huntsville-al.md) — source: <https://www.aptologia.com/us/studies/homeowner-cost-burden/huntsville-al>
+- [Household Size in ZIP Code 37027 (Brentwood, TN): 20.0% Live Alone](household-size-37027.md) — source: <https://www.aptologia.com/us/studies/household-size/37027>
+- [Household Size in ZIP Code 70127 (New Orleans, LA): 44.2% Live Alone](household-size-70127.md) — source: <https://www.aptologia.com/us/studies/household-size/70127>
+- [Household Size in ZIP Code 87059 (Tijeras, NM): 19.0% Live Alone](household-size-87059.md) — source: <https://www.aptologia.com/us/studies/household-size/87059>
+- [Household Size in Union County, SD: 24.9% Live Alone](household-size-union-county-sd.md) — source: <https://www.aptologia.com/us/studies/household-size/union-county-sd>
+- [Houses and Apartment Buildings in ZIP Code 03235 (Franklin, NH)](houses-and-apartment-buildings-03235.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/03235>
+- [Houses and Apartment Buildings in Westerly, RI: 9.3% In Large Buildings](houses-and-apartment-buildings-westerly-ri.md) — source: <https://www.aptologia.com/us/studies/houses-and-apartment-buildings/westerly-ri>
+- [How People Get to Work in ZIP Code 58051 (Kindred, ND): 12.2% Work From Home](how-people-get-to-work-58051.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/58051>
+- [How People Get to Work in ZIP Code 72058 (Greenbrier, AR): 6.6% Work From Home](how-people-get-to-work-72058.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/72058>
+- [How People Get to Work in ZIP Code 72204 (Little Rock, AR)](how-people-get-to-work-72204.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/72204>
+- [How People Get to Work in ZIP Code 82633 (Douglas, WY): 6.8% Work From Home](how-people-get-to-work-82633.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/82633>
+- [How People Get to Work in Garfield County, WA: 16.8% Work From Home](how-people-get-to-work-garfield-county-wa.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/garfield-county-wa>
+- [How People Get to Work in Harlan County, KY: 5.8% Work From Home](how-people-get-to-work-harlan-county-ky.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/harlan-county-ky>
+- [How People Get to Work in Hendersonville, TN: 20.0% Work From Home](how-people-get-to-work-hendersonville-tn.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/hendersonville-tn>
+- [How People Get to Work in Henry County, MO: 7.6% Work From Home](how-people-get-to-work-henry-county-mo.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/henry-county-mo>
+- [How People Get to Work in Hicksville, NY: 16.5% Work From Home](how-people-get-to-work-hicksville-ny.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/hicksville-ny>
+- [How People Get to Work in Highland Lakes, AL: 22.9% Work From Home](how-people-get-to-work-highland-lakes-al.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/highland-lakes-al>
+- [How People Get to Work in Hocking County, OH: 6.9% Work From Home](how-people-get-to-work-hocking-county-oh.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/hocking-county-oh>
+- [How People Get to Work in Holloman AFB, NM: 1.9% Work From Home](how-people-get-to-work-holloman-afb-nm.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/holloman-afb-nm>
+- [How People Get to Work in Hooksett, NH: 14.4% Work From Home](how-people-get-to-work-hooksett-nh.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/hooksett-nh>
+- [How People Get to Work in Horizon West, FL: 31.3% Work From Home](how-people-get-to-work-horizon-west-fl.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/horizon-west-fl>
+- [How People Get to Work in Howard County, TX: 3.0% Work From Home](how-people-get-to-work-howard-county-tx.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/howard-county-tx>
+- [How People Get to Work in Hughes County, SD: 4.7% Work From Home](how-people-get-to-work-hughes-county-sd.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/hughes-county-sd>
+- [How People Get to Work in Hurstbourne Acres, KY: 25.3% Work From Home](how-people-get-to-work-hurstbourne-acres-ky.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/hurstbourne-acres-ky>
+- [How People Get to Work in Ilchester, MD: 27.7% Work From Home](how-people-get-to-work-ilchester-md.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/ilchester-md>
+- [How People Get to Work in Inyo County, CA: 11.8% Work From Home](how-people-get-to-work-inyo-county-ca.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/inyo-county-ca>
+- [How People Get to Work in Iron County, UT: 11.4% Work From Home](how-people-get-to-work-iron-county-ut.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/iron-county-ut>
+- [How People Get to Work in Jack County, TX: 7.7% Work From Home](how-people-get-to-work-jack-county-tx.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/jack-county-tx>
+- [How People Get to Work in Jackson County, MI: 9.8% Work From Home](how-people-get-to-work-jackson-county-mi.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/jackson-county-mi>
+- [How People Get to Work in James City County, VA: 17.4% Work From Home](how-people-get-to-work-james-city-county-va.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/james-city-county-va>
+- [How People Get to Work in Jasper County, SC: 8.6% Work From Home](how-people-get-to-work-jasper-county-sc.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/jasper-county-sc>
+- [How People Get to Work in Jefferson County, NY: 7.7% Work From Home](how-people-get-to-work-jefferson-county-ny.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/jefferson-county-ny>
+- [How People Get to Work in Jefferson, LA: 13.6% Work From Home](how-people-get-to-work-jefferson-la.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/jefferson-la>
+- [How People Get to Work in Johnson County, IA: 13.7% Work From Home](how-people-get-to-work-johnson-county-ia.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/johnson-county-ia>
+- [How People Get to Work in Johnston County, OK: 5.8% Work From Home](how-people-get-to-work-johnston-county-ok.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/johnston-county-ok>
+- [How People Get to Work in Juniata County, PA: 9.5% Work From Home](how-people-get-to-work-juniata-county-pa.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/juniata-county-pa>
+- [How People Get to Work in Kalkaska County, MI: 7.4% Work From Home](how-people-get-to-work-kalkaska-county-mi.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/kalkaska-county-mi>
+- [How People Get to Work in Kearny County, KS: 8.9% Work From Home](how-people-get-to-work-kearny-county-ks.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/kearny-county-ks>
+- [How People Get to Work in Kendall County, IL: 14.7% Work From Home](how-people-get-to-work-kendall-county-il.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/kendall-county-il>
+- [How People Get to Work in Kentfield, CA: 46.5% Work From Home](how-people-get-to-work-kentfield-ca.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/kentfield-ca>
+- [How People Get to Work in Ketchikan Gateway Borough, AK: 6.0% Work From Home](how-people-get-to-work-ketchikan-gateway-borough-ak.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/ketchikan-gateway-borough-ak>
+- [How People Get to Work in Kingfisher County, OK: 6.5% Work From Home](how-people-get-to-work-kingfisher-county-ok.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/kingfisher-county-ok>
+- [How People Get to Work in Kingston, RI: 11.6% Work From Home](how-people-get-to-work-kingston-ri.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/kingston-ri>
+- [How People Get to Work in Knik-Fairview, AK: 9.9% Work From Home](how-people-get-to-work-knik-fairview-ak.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/knik-fairview-ak>
+- [How People Get to Work in Knoxville, TN: 13.2% Work From Home](how-people-get-to-work-knoxville-tn.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/knoxville-tn>
+- [How People Get to Work in La Salle County, TX: 4.3% Work From Home](how-people-get-to-work-la-salle-county-tx.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/la-salle-county-tx>
+- [How People Get to Work in Ladysmith, WI: 4.6% Work From Home](how-people-get-to-work-ladysmith-wi.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/ladysmith-wi>
+- [How People Get to Work in Lake Clarke Shores, FL: 35.3% Work From Home](how-people-get-to-work-lake-clarke-shores-fl.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/lake-clarke-shores-fl>
+- [How People Get to Work in Lake County, TN: 2.7% Work From Home](how-people-get-to-work-lake-county-tn.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/lake-county-tn>
+- [How People Get to Work in Lamar, CO: 4.9% Work From Home](how-people-get-to-work-lamar-co.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/lamar-co>
+- [How People Get to Work in Lancaster County, PA: 11.6% Work From Home](how-people-get-to-work-lancaster-county-pa.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/lancaster-county-pa>
+- [How People Get to Work in Laredo, TX: 5.9% Work From Home](how-people-get-to-work-laredo-tx.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/laredo-tx>
+- [How People Get to Work in Latah County, ID: 9.9% Work From Home](how-people-get-to-work-latah-county-id.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/latah-county-id>
+- [How People Get to Work in Lawrence County, IN: 7.0% Work From Home](how-people-get-to-work-lawrence-county-in.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/lawrence-county-in>
+- [How People Get to Work in Lawrenceburg, TN: 12.4% Work From Home](how-people-get-to-work-lawrenceburg-tn.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/lawrenceburg-tn>
+- [How People Get to Work in Lee Acres, NM: 20.5% Work From Home](how-people-get-to-work-lee-acres-nm.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/lee-acres-nm>
+- [How People Get to Work in Lee County, VA: 9.9% Work From Home](how-people-get-to-work-lee-county-va.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/lee-county-va>
+- [How People Get to Work in Levittown, NY: 11.0% Work From Home](how-people-get-to-work-levittown-ny.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/levittown-ny>
+- [How People Get to Work in Lewisburg, TN: 10.7% Work From Home](how-people-get-to-work-lewisburg-tn.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/lewisburg-tn>
+- [How People Get to Work in Limestone County, TX: 6.7% Work From Home](how-people-get-to-work-limestone-county-tx.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/limestone-county-tx>
+- [How People Get to Work in Lincoln County, MT: 15.5% Work From Home](how-people-get-to-work-lincoln-county-mt.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/lincoln-county-mt>
+- [How People Get to Work in Linn County, IA: 14.7% Work From Home](how-people-get-to-work-linn-county-ia.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/linn-county-ia>
+- [How People Get to Work in Little River, SC: 14.0% Work From Home](how-people-get-to-work-little-river-sc.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/little-river-sc>
+- [How People Get to Work in Logan County, ND: 14.4% Work From Home](how-people-get-to-work-logan-county-nd.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/logan-county-nd>
+- [How People Get to Work in Long Beach, CA: 16.2% Work From Home](how-people-get-to-work-long-beach-ca.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/long-beach-ca>
+- [How People Get to Work in Loudoun Valley Estates, VA: 40.3% Work From Home](how-people-get-to-work-loudoun-valley-estates-va.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/loudoun-valley-estates-va>
+- [How People Get to Work in Lowndes County, AL: 4.5% Work From Home](how-people-get-to-work-lowndes-county-al.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/lowndes-county-al>
+- [How People Get to Work in Lyon County, KY: 4.8% Work From Home](how-people-get-to-work-lyon-county-ky.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/lyon-county-ky>
+- [How People Get to Work in Macon County, IL: 8.3% Work From Home](how-people-get-to-work-macon-county-il.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/macon-county-il>
+- [How People Get to Work in Madison County, NY: 10.4% Work From Home](how-people-get-to-work-madison-county-ny.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/madison-county-ny>
+- [How People Get to Work in Madison, WI: 20.5% Work From Home](how-people-get-to-work-madison-wi.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/madison-wi>
+- [How People Get to Work in Manassas city, VA: 12.5% Work From Home](how-people-get-to-work-manassas-city-va.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/manassas-city-va>
+- [How People Get to Work in Manhattan, MT: 11.1% Work From Home](how-people-get-to-work-manhattan-mt.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/manhattan-mt>
+- [How People Get to Work in Marin County, CA: 31.5% Work From Home](how-people-get-to-work-marin-county-ca.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/marin-county-ca>
+- [How People Get to Work in Marion County, KS: 8.2% Work From Home](how-people-get-to-work-marion-county-ks.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/marion-county-ks>
+- [How People Get to Work in Marshall County, IN: 5.8% Work From Home](how-people-get-to-work-marshall-county-in.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/marshall-county-in>
+- [How People Get to Work in Martin County, IN: 8.6% Work From Home](how-people-get-to-work-martin-county-in.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/martin-county-in>
+- [How People Get to Work in Massillon, OH: 9.7% Work From Home](how-people-get-to-work-massillon-oh.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/massillon-oh>
+- [How People Get to Work in Mayes County, OK: 8.1% Work From Home](how-people-get-to-work-mayes-county-ok.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/mayes-county-ok>
+- [How People Get to Work in McDowell County, NC: 6.0% Work From Home](how-people-get-to-work-mcdowell-county-nc.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/mcdowell-county-nc>
+- [How People Get to Work in McKinney, TX: 24.5% Work From Home](how-people-get-to-work-mckinney-tx.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/mckinney-tx>
+- [How People Get to Work in Meadowbrook, AL: 23.7% Work From Home](how-people-get-to-work-meadowbrook-al.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/meadowbrook-al>
+- [How People Get to Work in Medina, MN: 41.5% Work From Home](how-people-get-to-work-medina-mn.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/medina-mn>
+- [How People Get to Work in Mercer County, IL: 10.1% Work From Home](how-people-get-to-work-mercer-county-il.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/mercer-county-il>
+- [How People Get to Work in Meridian, MS: 5.1% Work From Home](how-people-get-to-work-meridian-ms.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/meridian-ms>
+- [How People Get to Work in Miami Gardens, FL: 8.9% Work From Home](how-people-get-to-work-miami-gardens-fl.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/miami-gardens-fl>
+- [How People Get to Work in Middleton, WI: 20.3% Work From Home](how-people-get-to-work-middleton-wi.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/middleton-wi>
+- [How People Get to Work in Mililani Mauka, HI: 10.3% Work From Home](how-people-get-to-work-mililani-mauka-hi.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/mililani-mauka-hi>
+- [How People Get to Work in Millington, TN: 6.3% Work From Home](how-people-get-to-work-millington-tn.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/millington-tn>
+- [How People Get to Work in Minerva, OH: 0.5% Work From Home](how-people-get-to-work-minerva-oh.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/minerva-oh>
+- [How People Get to Work in Mirrormont, WA: 38.4% Work From Home](how-people-get-to-work-mirrormont-wa.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/mirrormont-wa>
+- [How People Get to Work in Mohave County, AZ: 9.1% Work From Home](how-people-get-to-work-mohave-county-az.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/mohave-county-az>
+- [How People Get to Work in Monroe County, AR: 4.2% Work From Home](how-people-get-to-work-monroe-county-ar.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/monroe-county-ar>
+- [How People Get to Work in Montague County, TX: 8.5% Work From Home](how-people-get-to-work-montague-county-tx.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/montague-county-tx>
+- [How People Get to Work in Montgomery County, IN: 7.4% Work From Home](how-people-get-to-work-montgomery-county-in.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/montgomery-county-in>
+- [How People Get to Work in Montrose-Ghent, OH: 33.8% Work From Home](how-people-get-to-work-montrose-ghent-oh.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/montrose-ghent-oh>
+- [How People Get to Work in Moorhead, MN: 12.6% Work From Home](how-people-get-to-work-moorhead-mn.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/moorhead-mn>
+- [How People Get to Work in Morris County, TX: 5.1% Work From Home](how-people-get-to-work-morris-county-tx.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/morris-county-tx>
+- [How People Get to Work in Moses Lake, WA: 7.1% Work From Home](how-people-get-to-work-moses-lake-wa.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/moses-lake-wa>
+- [How People Get to Work in Mountain Home, AR: 6.2% Work From Home](how-people-get-to-work-mountain-home-ar.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/mountain-home-ar>
+- [How People Get to Work in Munsey Park, NY: 39.7% Work From Home](how-people-get-to-work-munsey-park-ny.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/munsey-park-ny>
+- [How People Get to Work in Myrtle Beach, SC: 14.3% Work From Home](how-people-get-to-work-myrtle-beach-sc.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/myrtle-beach-sc>
+- [How People Get to Work in Narberth, PA: 43.9% Work From Home](how-people-get-to-work-narberth-pa.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/narberth-pa>
+- [How People Get to Work in Nelson County, VA: 19.1% Work From Home](how-people-get-to-work-nelson-county-va.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/nelson-county-va>
+- [How People Get to Work in New Albany, IN: 12.0% Work From Home](how-people-get-to-work-new-albany-in.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/new-albany-in>
+- [How People Get to Work in New Kent County, VA: 17.9% Work From Home](how-people-get-to-work-new-kent-county-va.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/new-kent-county-va>
+- [How People Get to Work in New Town, ND: 1.0% Work From Home](how-people-get-to-work-new-town-nd.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/new-town-nd>
+- [How People Get to Work in Newport, RI: 18.5% Work From Home](how-people-get-to-work-newport-ri.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/newport-ri>
+- [How People Get to Work in Newtown Grant, PA: 34.9% Work From Home](how-people-get-to-work-newtown-grant-pa.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/newtown-grant-pa>
+- [How People Get to Work in Nolan County, TX: 3.6% Work From Home](how-people-get-to-work-nolan-county-tx.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/nolan-county-tx>
+- [How People Get to Work in Noroton Heights, CT: 30.4% Work From Home](how-people-get-to-work-noroton-heights-ct.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/noroton-heights-ct>
+- [How People Get to Work in North Olmsted, OH: 18.2% Work From Home](how-people-get-to-work-north-olmsted-oh.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/north-olmsted-oh>
+- [How People Get to Work in North Shore, CA: 0.0% Work From Home](how-people-get-to-work-north-shore-ca.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/north-shore-ca>
+- [How People Get to Work in Northwest Arctic Borough, AK: 5.3% Work From Home](how-people-get-to-work-northwest-arctic-borough-ak.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/northwest-arctic-borough-ak>
+- [How People Get to Work in Nottoway County, VA: 8.7% Work From Home](how-people-get-to-work-nottoway-county-va.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/nottoway-county-va>
+- [How People Get to Work in Oakland, CA: 26.5% Work From Home](how-people-get-to-work-oakland-ca.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/oakland-ca>
+- [How People Get to Work in Ocean Springs, MS: 10.6% Work From Home](how-people-get-to-work-ocean-springs-ms.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/ocean-springs-ms>
+- [How People Get to Work in Ohio County, KY: 4.8% Work From Home](how-people-get-to-work-ohio-county-ky.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/ohio-county-ky>
+- [How People Get to Work in Olathe, KS: 20.9% Work From Home](how-people-get-to-work-olathe-ks.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/olathe-ks>
+- [How People Get to Work in Onslow County, NC: 12.8% Work From Home](how-people-get-to-work-onslow-county-nc.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/onslow-county-nc>
+- [How People Get to Work in Orange County, CA: 18.5% Work From Home](how-people-get-to-work-orange-county-ca.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/orange-county-ca>
+- [How People Get to Work in Orleans County, NY: 10.5% Work From Home](how-people-get-to-work-orleans-county-ny.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/orleans-county-ny>
+- [How People Get to Work in Osceola, AR: 4.3% Work From Home](how-people-get-to-work-osceola-ar.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/osceola-ar>
+- [How People Get to Work in Ottumwa, IA: 4.3% Work From Home](how-people-get-to-work-ottumwa-ia.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/ottumwa-ia>
+- [How People Get to Work in Owensboro, KY: 6.9% Work From Home](how-people-get-to-work-owensboro-ky.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/owensboro-ky>
+- [How People Get to Work in Palisades Park, NJ: 12.6% Work From Home](how-people-get-to-work-palisades-park-nj.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/palisades-park-nj>
+- [How People Get to Work in Pamlico County, NC: 11.1% Work From Home](how-people-get-to-work-pamlico-county-nc.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/pamlico-county-nc>
+- [How People Get to Work in Parker, TX: 36.5% Work From Home](how-people-get-to-work-parker-tx.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/parker-tx>
+- [How People Get to Work in Pascagoula, MS: 3.4% Work From Home](how-people-get-to-work-pascagoula-ms.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/pascagoula-ms>
+- [How People Get to Work in Peachtree City, GA: 25.4% Work From Home](how-people-get-to-work-peachtree-city-ga.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/peachtree-city-ga>
+- [How People Get to Work in Pell City, AL: 10.6% Work From Home](how-people-get-to-work-pell-city-al.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/pell-city-al>
+- [How People Get to Work in Perry County, AL: 4.5% Work From Home](how-people-get-to-work-perry-county-al.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/perry-county-al>
+- [How People Get to Work in Perry, IA: 7.9% Work From Home](how-people-get-to-work-perry-ia.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/perry-ia>
+- [How People Get to Work in Phillips County, KS: 7.9% Work From Home](how-people-get-to-work-phillips-county-ks.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/phillips-county-ks>
+- [How People Get to Work in Pickett County, TN: 8.4% Work From Home](how-people-get-to-work-pickett-county-tn.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/pickett-county-tn>
+- [How People Get to Work in Pimmit Hills, VA: 40.7% Work From Home](how-people-get-to-work-pimmit-hills-va.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/pimmit-hills-va>
+- [How People Get to Work in Pinellas County, FL: 20.0% Work From Home](how-people-get-to-work-pinellas-county-fl.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/pinellas-county-fl>
+- [How People Get to Work in Platte County, MO: 19.2% Work From Home](how-people-get-to-work-platte-county-mo.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/platte-county-mo>
+- [How People Get to Work in Plum, PA: 23.7% Work From Home](how-people-get-to-work-plum-pa.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/plum-pa>
+- [How People Get to Work in Polk County, NE: 11.7% Work From Home](how-people-get-to-work-polk-county-ne.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/polk-county-ne>
+- [How People Get to Work in Pontotoc County, OK: 4.2% Work From Home](how-people-get-to-work-pontotoc-county-ok.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/pontotoc-county-ok>
+- [How People Get to Work in Portland, TN: 7.1% Work From Home](how-people-get-to-work-portland-tn.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/portland-tn>
+- [How People Get to Work in Pottawattamie County, IA: 9.8% Work From Home](how-people-get-to-work-pottawattamie-county-ia.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/pottawattamie-county-ia>
+- [How People Get to Work in Pratt, KS: 5.3% Work From Home](how-people-get-to-work-pratt-ks.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/pratt-ks>
+- [How People Get to Work in Price County, WI: 7.9% Work From Home](how-people-get-to-work-price-county-wi.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/price-county-wi>
+- [How People Get to Work in Pueblo County, CO: 8.6% Work From Home](how-people-get-to-work-pueblo-county-co.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/pueblo-county-co>
+- [How People Get to Work in Pupukea, HI: 21.9% Work From Home](how-people-get-to-work-pupukea-hi.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/pupukea-hi>
+- [How People Get to Work in Quitman County, MS: 7.2% Work From Home](how-people-get-to-work-quitman-county-ms.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/quitman-county-ms>
+- [How People Get to Work in Ralston, NE: 10.0% Work From Home](how-people-get-to-work-ralston-ne.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/ralston-ne>
+- [How People Get to Work in Rapides Parish, LA: 5.5% Work From Home](how-people-get-to-work-rapides-parish-la.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/rapides-parish-la>
+- [How People Get to Work in Reading, PA: 6.4% Work From Home](how-people-get-to-work-reading-pa.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/reading-pa>
+- [How People Get to Work in Renville County, ND: 5.8% Work From Home](how-people-get-to-work-renville-county-nd.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/renville-county-nd>
+- [How People Get to Work in Rich County, UT: 18.9% Work From Home](how-people-get-to-work-rich-county-ut.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/rich-county-ut>
+- [How People Get to Work in Richmond, UT: 6.9% Work From Home](how-people-get-to-work-richmond-ut.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/richmond-ut>
+- [How People Get to Work in Rio Communities, NM: 15.1% Work From Home](how-people-get-to-work-rio-communities-nm.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/rio-communities-nm>
+- [How People Get to Work in Roanoke city, VA: 11.8% Work From Home](how-people-get-to-work-roanoke-city-va.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/roanoke-city-va>
+- [How People Get to Work in Rochester, MN: 14.7% Work From Home](how-people-get-to-work-rochester-mn.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/rochester-mn>
+- [How People Get to Work in Rocky Mount, NC: 8.6% Work From Home](how-people-get-to-work-rocky-mount-nc.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/rocky-mount-nc>
+- [How People Get to Work in Roosevelt County, MT: 3.9% Work From Home](how-people-get-to-work-roosevelt-county-mt.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/roosevelt-county-mt>
+- [How People Get to Work in Roy, UT: 15.8% Work From Home](how-people-get-to-work-roy-ut.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/roy-ut>
+- [How People Get to Work in Russell County, AL: 9.3% Work From Home](how-people-get-to-work-russell-county-al.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/russell-county-al>
+- [How People Get to Work in Salem city, VA: 10.8% Work From Home](how-people-get-to-work-salem-city-va.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/salem-city-va>
+- [How People Get to Work in Saline County, MO: 3.9% Work From Home](how-people-get-to-work-saline-county-mo.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/saline-county-mo>
+- [How People Get to Work in San Joaquin County, CA: 10.6% Work From Home](how-people-get-to-work-san-joaquin-county-ca.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/san-joaquin-county-ca>
+- [How People Get to Work in San Miguel County, NM: 11.2% Work From Home](how-people-get-to-work-san-miguel-county-nm.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/san-miguel-county-nm>
+- [How People Get to Work in Santa Barbara County, CA: 13.4% Work From Home](how-people-get-to-work-santa-barbara-county-ca.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/santa-barbara-county-ca>
+- [How People Get to Work in Santaquin, UT: 14.6% Work From Home](how-people-get-to-work-santaquin-ut.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/santaquin-ut>
+- [How People Get to Work in Schley County, GA: 11.5% Work From Home](how-people-get-to-work-schley-county-ga.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/schley-county-ga>
+- [How People Get to Work in Scott County, AR: 4.3% Work From Home](how-people-get-to-work-scott-county-ar.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/scott-county-ar>
+- [How People Get to Work in Sebastian County, AR: 7.6% Work From Home](how-people-get-to-work-sebastian-county-ar.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/sebastian-county-ar>
+- [How People Get to Work in Seminole Manor, FL: 0.0% Work From Home](how-people-get-to-work-seminole-manor-fl.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/seminole-manor-fl>
+- [How People Get to Work in Shady Spring, WV: 8.0% Work From Home](how-people-get-to-work-shady-spring-wv.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/shady-spring-wv>
+- [How People Get to Work in Shawnee, OK: 7.0% Work From Home](how-people-get-to-work-shawnee-ok.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/shawnee-ok>
+- [How People Get to Work in Shenandoah, PA: 2.0% Work From Home](how-people-get-to-work-shenandoah-pa.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/shenandoah-pa>
+- [How People Get to Work in Sherman County, OR: 10.0% Work From Home](how-people-get-to-work-sherman-county-or.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/sherman-county-or>
+- [How People Get to Work in Sierra Vista, AZ: 12.3% Work From Home](how-people-get-to-work-sierra-vista-az.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/sierra-vista-az>
+- [How People Get to Work in Simi Valley, CA: 19.1% Work From Home](how-people-get-to-work-simi-valley-ca.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/simi-valley-ca>
+- [How People Get to Work in Sleepy Hollow, CA: 44.2% Work From Home](how-people-get-to-work-sleepy-hollow-ca.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/sleepy-hollow-ca>
+- [How People Get to Work in Smyrna, GA: 29.6% Work From Home](how-people-get-to-work-smyrna-ga.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/smyrna-ga>
