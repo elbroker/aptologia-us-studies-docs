@@ -23953,3 +23953,303 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Veterans in Winchester, VA: 4.6% Are Veterans](veterans-winchester-va.md) — source: <https://www.aptologia.com/us/studies/veterans/winchester-va>
 - [Veterans in Winn Parish, LA: 6.5% Are Veterans](veterans-winn-parish-la.md) — source: <https://www.aptologia.com/us/studies/veterans/winn-parish-la>
 - [Veterans in Woburn, MA: 3.8% Are Veterans](veterans-woburn-ma.md) — source: <https://www.aptologia.com/us/studies/veterans/woburn-ma>
+- [Veterans in Woodbridge, VA: 9.8% Are Veterans](veterans-woodbridge-va.md) — source: <https://www.aptologia.com/us/studies/veterans/woodbridge-va>
+- [Veterans in Woonsocket, RI: 5.6% Are Veterans](veterans-woonsocket-ri.md) — source: <https://www.aptologia.com/us/studies/veterans/woonsocket-ri>
+- [Veterans in Wright County, MN: 5.7% Are Veterans](veterans-wright-county-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/wright-county-mn>
+- [Veterans in Yarmouth, ME: 7.4% Are Veterans](veterans-yarmouth-me.md) — source: <https://www.aptologia.com/us/studies/veterans/yarmouth-me>
+- [Veterans in Yolo County, CA: 3.8% Are Veterans](veterans-yolo-county-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/yolo-county-ca>
+- [Veterans in Zephyrhills West, FL: 20.5% Are Veterans](veterans-zephyrhills-west-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/zephyrhills-west-fl>
+- [When People Leave for Work in ZIP Code 01420 (Fitchburg, MA)](when-people-leave-for-work-01420.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/01420>
+- [When People Leave for Work in ZIP Code 01902 (Lynn, MA)](when-people-leave-for-work-01902.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/01902>
+- [When People Leave for Work in ZIP Code 02118 (Boston, MA)](when-people-leave-for-work-02118.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02118>
+- [When People Leave for Work in ZIP Code 02302 (Brockton, MA)](when-people-leave-for-work-02302.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02302>
+- [When People Leave for Work in ZIP Code 02780 (Taunton, MA)](when-people-leave-for-work-02780.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02780>
+- [When People Leave for Work in ZIP Code 02842 (Middletown, RI)](when-people-leave-for-work-02842.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02842>
+- [When People Leave for Work in ZIP Code 02879 (Wakefield, RI)](when-people-leave-for-work-02879.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02879>
+- [When People Leave for Work in ZIP Code 02915 (Riverside, RI)](when-people-leave-for-work-02915.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/02915>
+- [When People Leave for Work in ZIP Code 03042 (Epping, NH)](when-people-leave-for-work-03042.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03042>
+- [When People Leave for Work in ZIP Code 03220 (Belmont, NH)](when-people-leave-for-work-03220.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03220>
+- [When People Leave for Work in ZIP Code 03276 (Tilton, NH)](when-people-leave-for-work-03276.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03276>
+- [When People Leave for Work in ZIP Code 03833 (Exeter, NH)](when-people-leave-for-work-03833.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03833>
+- [When People Leave for Work in ZIP Code 03878 (Somersworth, NH)](when-people-leave-for-work-03878.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/03878>
+- [When People Leave for Work in ZIP Code 04072 (Saco, ME)](when-people-leave-for-work-04072.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/04072>
+- [When People Leave for Work in ZIP Code 04103 (Portland, ME)](when-people-leave-for-work-04103.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/04103>
+- [When People Leave for Work in ZIP Code 04444 (Hampden, ME)](when-people-leave-for-work-04444.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/04444>
+- [When People Leave for Work in ZIP Code 04769 (Presque Isle, ME)](when-people-leave-for-work-04769.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/04769>
+- [When People Leave for Work in ZIP Code 05201 (Bennington, VT)](when-people-leave-for-work-05201.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/05201>
+- [When People Leave for Work in ZIP Code 05404 (Winooski, VT)](when-people-leave-for-work-05404.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/05404>
+- [When People Leave for Work in ZIP Code 05602 (Montpelier, VT)](when-people-leave-for-work-05602.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/05602>
+- [When People Leave for Work in ZIP Code 05680 (Wolcott, VT)](when-people-leave-for-work-05680.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/05680>
+- [When People Leave for Work in ZIP Code 06037 (Berlin, CT)](when-people-leave-for-work-06037.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06037>
+- [When People Leave for Work in ZIP Code 06106 (Hartford, CT)](when-people-leave-for-work-06106.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06106>
+- [When People Leave for Work in ZIP Code 06488 (Southbury, CT)](when-people-leave-for-work-06488.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06488>
+- [When People Leave for Work in ZIP Code 06606 (Bridgeport, CT)](when-people-leave-for-work-06606.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06606>
+- [When People Leave for Work in ZIP Code 06897 (Wilton, CT)](when-people-leave-for-work-06897.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/06897>
+- [When People Leave for Work in ZIP Code 07047 (North Bergen, NJ)](when-people-leave-for-work-07047.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/07047>
+- [When People Leave for Work in ZIP Code 07601 (Hackensack, NJ)](when-people-leave-for-work-07601.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/07601>
+- [When People Leave for Work in ZIP Code 08021 (Clementon, NJ)](when-people-leave-for-work-08021.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/08021>
+- [When People Leave for Work in ZIP Code 08817 (Edison, NJ)](when-people-leave-for-work-08817.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/08817>
+- [When People Leave for Work in ZIP Code 10003 (New York, NY)](when-people-leave-for-work-10003.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/10003>
+- [When People Leave for Work in ZIP Code 10468 (Bronx, NY)](when-people-leave-for-work-10468.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/10468>
+- [When People Leave for Work in ZIP Code 11207 (Brooklyn, NY)](when-people-leave-for-work-11207.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/11207>
+- [When People Leave for Work in ZIP Code 11355 (Flushing, NY)](when-people-leave-for-work-11355.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/11355>
+- [When People Leave for Work in ZIP Code 11706 (Bay Shore, NY)](when-people-leave-for-work-11706.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/11706>
+- [When People Leave for Work in ZIP Code 17112 (Harrisburg, PA)](when-people-leave-for-work-17112.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/17112>
+- [When People Leave for Work in ZIP Code 18017 (Bethlehem, PA)](when-people-leave-for-work-18017.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/18017>
+- [When People Leave for Work in ZIP Code 19131 (Philadelphia, PA)](when-people-leave-for-work-19131.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19131>
+- [When People Leave for Work in ZIP Code 19149 (Philadelphia, PA)](when-people-leave-for-work-19149.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19149>
+- [When People Leave for Work in ZIP Code 19720 (New Castle, DE)](when-people-leave-for-work-19720.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19720>
+- [When People Leave for Work in ZIP Code 19901 (Dover, DE)](when-people-leave-for-work-19901.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19901>
+- [When People Leave for Work in ZIP Code 19966 (Millsboro, DE)](when-people-leave-for-work-19966.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/19966>
+- [When People Leave for Work in ZIP Code 20005 (Washington, DC)](when-people-leave-for-work-20005.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/20005>
+- [When People Leave for Work in ZIP Code 20147 (Ashburn, VA)](when-people-leave-for-work-20147.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/20147>
+- [When People Leave for Work in ZIP Code 20707 (Laurel, MD)](when-people-leave-for-work-20707.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/20707>
+- [When People Leave for Work in ZIP Code 20886 (Montgomery Village, MD)](when-people-leave-for-work-20886.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/20886>
+- [When People Leave for Work in ZIP Code 21060 (Glen Burnie, MD)](when-people-leave-for-work-21060.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/21060>
+- [When People Leave for Work in ZIP Code 21229 (Baltimore, MD)](when-people-leave-for-work-21229.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/21229>
+- [When People Leave for Work in ZIP Code 21740 (Hagerstown, MD)](when-people-leave-for-work-21740.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/21740>
+- [When People Leave for Work in ZIP Code 22554 (Stafford, VA)](when-people-leave-for-work-22554.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/22554>
+- [When People Leave for Work in ZIP Code 23188 (Williamsburg, VA)](when-people-leave-for-work-23188.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/23188>
+- [When People Leave for Work in ZIP Code 23608 (Newport News, VA)](when-people-leave-for-work-23608.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/23608>
+- [When People Leave for Work in ZIP Code 24739 (Princeton, WV)](when-people-leave-for-work-24739.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/24739>
+- [When People Leave for Work in ZIP Code 25413 (Bunker Hill, WV)](when-people-leave-for-work-25413.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/25413>
+- [When People Leave for Work in ZIP Code 25530 (Kenova, WV)](when-people-leave-for-work-25530.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/25530>
+- [When People Leave for Work in ZIP Code 26187 (Williamstown, WV)](when-people-leave-for-work-26187.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/26187>
+- [When People Leave for Work in ZIP Code 26508 (Morgantown, WV)](when-people-leave-for-work-26508.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/26508>
+- [When People Leave for Work in ZIP Code 27513 (Cary, NC)](when-people-leave-for-work-27513.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/27513>
+- [When People Leave for Work in ZIP Code 27610 (Raleigh, NC)](when-people-leave-for-work-27610.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/27610>
+- [When People Leave for Work in ZIP Code 28205 (Charlotte, NC)](when-people-leave-for-work-28205.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/28205>
+- [When People Leave for Work in ZIP Code 28273 (Charlotte, NC)](when-people-leave-for-work-28273.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/28273>
+- [When People Leave for Work in ZIP Code 29201 (Columbia, SC)](when-people-leave-for-work-29201.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/29201>
+- [When People Leave for Work in ZIP Code 29406 (Charleston, SC)](when-people-leave-for-work-29406.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/29406>
+- [When People Leave for Work in ZIP Code 29588 (Myrtle Beach, SC)](when-people-leave-for-work-29588.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/29588>
+- [When People Leave for Work in ZIP Code 29649 (Greenwood, SC)](when-people-leave-for-work-29649.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/29649>
+- [When People Leave for Work in ZIP Code 30005 (Alpharetta, GA)](when-people-leave-for-work-30005.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/30005>
+- [When People Leave for Work in ZIP Code 30044 (Lawrenceville, GA)](when-people-leave-for-work-30044.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/30044>
+- [When People Leave for Work in ZIP Code 30127 (Powder Springs, GA)](when-people-leave-for-work-30127.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/30127>
+- [When People Leave for Work in ZIP Code 30236 (Jonesboro, GA)](when-people-leave-for-work-30236.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/30236>
+- [When People Leave for Work in ZIP Code 30907 (Augusta, GA)](when-people-leave-for-work-30907.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/30907>
+- [When People Leave for Work in ZIP Code 32210 (Jacksonville, FL)](when-people-leave-for-work-32210.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/32210>
+- [When People Leave for Work in ZIP Code 32940 (Melbourne, FL)](when-people-leave-for-work-32940.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/32940>
+- [When People Leave for Work in ZIP Code 33065 (Pompano Beach, FL)](when-people-leave-for-work-33065.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/33065>
+- [When People Leave for Work in ZIP Code 33467 (Lake Worth, FL)](when-people-leave-for-work-33467.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/33467>
+- [When People Leave for Work in ZIP Code 34746 (Kissimmee, FL)](when-people-leave-for-work-34746.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/34746>
+- [When People Leave for Work in ZIP Code 35244 (Birmingham, AL)](when-people-leave-for-work-35244.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/35244>
+- [When People Leave for Work in ZIP Code 35640 (Hartselle, AL)](when-people-leave-for-work-35640.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/35640>
+- [When People Leave for Work in ZIP Code 36301 (Dothan, AL)](when-people-leave-for-work-36301.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/36301>
+- [When People Leave for Work in ZIP Code 36605 (Mobile, AL)](when-people-leave-for-work-36605.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/36605>
+- [When People Leave for Work in ZIP Code 37087 (Lebanon, TN)](when-people-leave-for-work-37087.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/37087>
+- [When People Leave for Work in ZIP Code 37207 (Nashville, TN)](when-people-leave-for-work-37207.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/37207>
+- [When People Leave for Work in ZIP Code 37814 (Morristown, TN)](when-people-leave-for-work-37814.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/37814>
+- [When People Leave for Work in ZIP Code 38002 (Arlington, TN)](when-people-leave-for-work-38002.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/38002>
+- [When People Leave for Work in ZIP Code 38637 (Horn Lake, MS)](when-people-leave-for-work-38637.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/38637>
+- [When People Leave for Work in ZIP Code 38834 (Corinth, MS)](when-people-leave-for-work-38834.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/38834>
+- [When People Leave for Work in ZIP Code 39272 (Byram, MS)](when-people-leave-for-work-39272.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/39272>
+- [When People Leave for Work in ZIP Code 39443 (Laurel, MS)](when-people-leave-for-work-39443.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/39443>
+- [When People Leave for Work in ZIP Code 39705 (Columbus, MS)](when-people-leave-for-work-39705.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/39705>
+- [When People Leave for Work in ZIP Code 40206 (Louisville, KY)](when-people-leave-for-work-40206.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/40206>
+- [When People Leave for Work in ZIP Code 40383 (Versailles, KY)](when-people-leave-for-work-40383.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/40383>
+- [When People Leave for Work in ZIP Code 40515 (Lexington, KY)](when-people-leave-for-work-40515.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/40515>
+- [When People Leave for Work in ZIP Code 42104 (Bowling Green, KY)](when-people-leave-for-work-42104.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/42104>
+- [When People Leave for Work in ZIP Code 43016 (Dublin, OH)](when-people-leave-for-work-43016.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/43016>
+- [When People Leave for Work in ZIP Code 43235 (Columbus, OH)](when-people-leave-for-work-43235.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/43235>
+- [When People Leave for Work in ZIP Code 44107 (Lakewood, OH)](when-people-leave-for-work-44107.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/44107>
+- [When People Leave for Work in ZIP Code 45036 (Lebanon, OH)](when-people-leave-for-work-45036.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/45036>
+- [When People Leave for Work in ZIP Code 45373 (Troy, OH)](when-people-leave-for-work-45373.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/45373>
+- [When People Leave for Work in ZIP Code 46201 (Indianapolis, IN)](when-people-leave-for-work-46201.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/46201>
+- [When People Leave for Work in ZIP Code 46234 (Indianapolis, IN)](when-people-leave-for-work-46234.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/46234>
+- [When People Leave for Work in ZIP Code 46804 (Fort Wayne, IN)](when-people-leave-for-work-46804.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/46804>
+- [When People Leave for Work in ZIP Code 47304 (Muncie, IN)](when-people-leave-for-work-47304.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/47304>
+- [When People Leave for Work in ZIP Code 48089 (Warren, MI)](when-people-leave-for-work-48089.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/48089>
+- [When People Leave for Work in ZIP Code 48178 (South Lyon, MI)](when-people-leave-for-work-48178.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/48178>
+- [When People Leave for Work in ZIP Code 48423 (Davison, MI)](when-people-leave-for-work-48423.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/48423>
+- [When People Leave for Work in ZIP Code 48917 (Lansing, MI)](when-people-leave-for-work-48917.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/48917>
+- [When People Leave for Work in ZIP Code 50009 (Altoona, IA)](when-people-leave-for-work-50009.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/50009>
+- [When People Leave for Work in ZIP Code 50158 (Marshalltown, IA)](when-people-leave-for-work-50158.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/50158>
+- [When People Leave for Work in ZIP Code 50613 (Cedar Falls, IA)](when-people-leave-for-work-50613.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/50613>
+- [When People Leave for Work in ZIP Code 51401 (Carroll, IA)](when-people-leave-for-work-51401.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/51401>
+- [When People Leave for Work in ZIP Code 52722 (Bettendorf, IA)](when-people-leave-for-work-52722.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/52722>
+- [When People Leave for Work in ZIP Code 53105 (Burlington, WI)](when-people-leave-for-work-53105.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/53105>
+- [When People Leave for Work in ZIP Code 53219 (Milwaukee, WI)](when-people-leave-for-work-53219.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/53219>
+- [When People Leave for Work in ZIP Code 53546 (Janesville, WI)](when-people-leave-for-work-53546.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/53546>
+- [When People Leave for Work in ZIP Code 54601 (La Crosse, WI)](when-people-leave-for-work-54601.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/54601>
+- [When People Leave for Work in ZIP Code 54935 (Fond Du Lac, WI)](when-people-leave-for-work-54935.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/54935>
+- [When People Leave for Work in ZIP Code 55118 (Saint Paul, MN)](when-people-leave-for-work-55118.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/55118>
+- [When People Leave for Work in ZIP Code 55313 (Buffalo, MN)](when-people-leave-for-work-55313.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/55313>
+- [When People Leave for Work in ZIP Code 55428 (Minneapolis, MN)](when-people-leave-for-work-55428.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/55428>
+- [When People Leave for Work in ZIP Code 55904 (Rochester, MN)](when-people-leave-for-work-55904.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/55904>
+- [When People Leave for Work in ZIP Code 57038 (Jefferson, SD)](when-people-leave-for-work-57038.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/57038>
+- [When People Leave for Work in ZIP Code 57105 (Sioux Falls, SD)](when-people-leave-for-work-57105.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/57105>
+- [When People Leave for Work in ZIP Code 57445 (Groton, SD)](when-people-leave-for-work-57445.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/57445>
+- [When People Leave for Work in ZIP Code 57701 (Rapid City, SD)](when-people-leave-for-work-57701.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/57701>
+- [When People Leave for Work in ZIP Code 58047 (Horace, ND)](when-people-leave-for-work-58047.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/58047>
+- [When People Leave for Work in ZIP Code 58105 (Fargo, ND)](when-people-leave-for-work-58105.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/58105>
+- [When People Leave for Work in ZIP Code 58369 (Saint John, ND)](when-people-leave-for-work-58369.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/58369>
+- [When People Leave for Work in ZIP Code 58538 (Fort Yates, ND)](when-people-leave-for-work-58538.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/58538>
+- [When People Leave for Work in ZIP Code 58801 (Williston, ND)](when-people-leave-for-work-58801.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/58801>
+- [When People Leave for Work in ZIP Code 59101 (Billings, MT)](when-people-leave-for-work-59101.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/59101>
+- [When People Leave for Work in ZIP Code 59538 (Malta, MT)](when-people-leave-for-work-59538.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/59538>
+- [When People Leave for Work in ZIP Code 59722 (Deer Lodge, MT)](when-people-leave-for-work-59722.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/59722>
+- [When People Leave for Work in ZIP Code 59872 (Superior, MT)](when-people-leave-for-work-59872.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/59872>
+- [When People Leave for Work in ZIP Code 60010 (Barrington, IL)](when-people-leave-for-work-60010.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/60010>
+- [When People Leave for Work in ZIP Code 60446 (Romeoville, IL)](when-people-leave-for-work-60446.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/60446>
+- [When People Leave for Work in ZIP Code 60608 (Chicago, IL)](when-people-leave-for-work-60608.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/60608>
+- [When People Leave for Work in ZIP Code 60641 (Chicago, IL)](when-people-leave-for-work-60641.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/60641>
+- [When People Leave for Work in ZIP Code 60804 (Cicero, IL)](when-people-leave-for-work-60804.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/60804>
+- [When People Leave for Work in ZIP Code 63123 (Saint Louis, MO)](when-people-leave-for-work-63123.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/63123>
+- [When People Leave for Work in ZIP Code 63368 (O Fallon, MO)](when-people-leave-for-work-63368.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/63368>
+- [When People Leave for Work in ZIP Code 64138 (Kansas City, MO)](when-people-leave-for-work-64138.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/64138>
+- [When People Leave for Work in ZIP Code 65202 (Columbia, MO)](when-people-leave-for-work-65202.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/65202>
+- [When People Leave for Work in ZIP Code 66067 (Ottawa, KS)](when-people-leave-for-work-66067.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/66067>
+- [When People Leave for Work in ZIP Code 66205 (Mission, KS)](when-people-leave-for-work-66205.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/66205>
+- [When People Leave for Work in ZIP Code 67005 (Arkansas City, KS)](when-people-leave-for-work-67005.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/67005>
+- [When People Leave for Work in ZIP Code 67208 (Wichita, KS)](when-people-leave-for-work-67208.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/67208>
+- [When People Leave for Work in ZIP Code 68007 (Bennington, NE)](when-people-leave-for-work-68007.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/68007>
+- [When People Leave for Work in ZIP Code 68107 (Omaha, NE)](when-people-leave-for-work-68107.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/68107>
+- [When People Leave for Work in ZIP Code 68147 (Bellevue, NE)](when-people-leave-for-work-68147.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/68147>
+- [When People Leave for Work in ZIP Code 68505 (Lincoln, NE)](when-people-leave-for-work-68505.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/68505>
+- [When People Leave for Work in ZIP Code 69001 (Mc Cook, NE)](when-people-leave-for-work-69001.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/69001>
+- [When People Leave for Work in ZIP Code 70058 (Harvey, LA)](when-people-leave-for-work-70058.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/70058>
+- [When People Leave for Work in ZIP Code 70448 (Mandeville, LA)](when-people-leave-for-work-70448.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/70448>
+- [When People Leave for Work in ZIP Code 70560 (New Iberia, LA)](when-people-leave-for-work-70560.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/70560>
+- [When People Leave for Work in ZIP Code 70820 (Baton Rouge, LA)](when-people-leave-for-work-70820.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/70820>
+- [When People Leave for Work in ZIP Code 71303 (Alexandria, LA)](when-people-leave-for-work-71303.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/71303>
+- [When People Leave for Work in ZIP Code 72034 (Conway, AR)](when-people-leave-for-work-72034.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/72034>
+- [When People Leave for Work in ZIP Code 72150 (Sheridan, AR)](when-people-leave-for-work-72150.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/72150>
+- [When People Leave for Work in ZIP Code 72703 (Fayetteville, AR)](when-people-leave-for-work-72703.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/72703>
+- [When People Leave for Work in ZIP Code 72764 (Springdale, AR)](when-people-leave-for-work-72764.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/72764>
+- [When People Leave for Work in ZIP Code 73071 (Norman, OK)](when-people-leave-for-work-73071.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/73071>
+- [When People Leave for Work in ZIP Code 73129 (Oklahoma City, OK)](when-people-leave-for-work-73129.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/73129>
+- [When People Leave for Work in ZIP Code 74019 (Claremore, OK)](when-people-leave-for-work-74019.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/74019>
+- [When People Leave for Work in ZIP Code 74129 (Tulsa, OK)](when-people-leave-for-work-74129.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/74129>
+- [When People Leave for Work in ZIP Code 75056 (The Colony, TX)](when-people-leave-for-work-75056.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/75056>
+- [When People Leave for Work in ZIP Code 76028 (Burleson, TX)](when-people-leave-for-work-76028.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/76028>
+- [When People Leave for Work in ZIP Code 77459 (Missouri City, TX)](when-people-leave-for-work-77459.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/77459>
+- [When People Leave for Work in ZIP Code 78130 (New Braunfels, TX)](when-people-leave-for-work-78130.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/78130>
+- [When People Leave for Work in ZIP Code 79928 (El Paso, TX)](when-people-leave-for-work-79928.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/79928>
+- [When People Leave for Work in ZIP Code 80017 (Aurora, CO)](when-people-leave-for-work-80017.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/80017>
+- [When People Leave for Work in ZIP Code 80219 (Denver, CO)](when-people-leave-for-work-80219.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/80219>
+- [When People Leave for Work in ZIP Code 80249 (Denver, CO)](when-people-leave-for-work-80249.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/80249>
+- [When People Leave for Work in ZIP Code 80916 (Colorado Springs, CO)](when-people-leave-for-work-80916.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/80916>
+- [When People Leave for Work in ZIP Code 82007 (Cheyenne, WY)](when-people-leave-for-work-82007.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/82007>
+- [When People Leave for Work in ZIP Code 82609 (Casper, WY)](when-people-leave-for-work-82609.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/82609>
+- [When People Leave for Work in ZIP Code 82732 (Wright, WY)](when-people-leave-for-work-82732.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/82732>
+- [When People Leave for Work in ZIP Code 83252 (Malad City, ID)](when-people-leave-for-work-83252.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/83252>
+- [When People Leave for Work in ZIP Code 83340 (Ketchum, ID)](when-people-leave-for-work-83340.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/83340>
+- [When People Leave for Work in ZIP Code 83634 (Kuna, ID)](when-people-leave-for-work-83634.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/83634>
+- [When People Leave for Work in ZIP Code 83672 (Weiser, ID)](when-people-leave-for-work-83672.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/83672>
+- [When People Leave for Work in ZIP Code 83861 (Saint Maries, ID)](when-people-leave-for-work-83861.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/83861>
+- [When People Leave for Work in ZIP Code 84037 (Kaysville, UT)](when-people-leave-for-work-84037.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/84037>
+- [When People Leave for Work in ZIP Code 84094 (Sandy, UT)](when-people-leave-for-work-84094.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/84094>
+- [When People Leave for Work in ZIP Code 84109 (Salt Lake City, UT)](when-people-leave-for-work-84109.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/84109>
+- [When People Leave for Work in ZIP Code 84606 (Provo, UT)](when-people-leave-for-work-84606.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/84606>
+- [When People Leave for Work in ZIP Code 85009 (Phoenix, AZ)](when-people-leave-for-work-85009.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/85009>
+- [When People Leave for Work in ZIP Code 85202 (Mesa, AZ)](when-people-leave-for-work-85202.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/85202>
+- [When People Leave for Work in ZIP Code 85234 (Gilbert, AZ)](when-people-leave-for-work-85234.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/85234>
+- [When People Leave for Work in ZIP Code 85364 (Yuma, AZ)](when-people-leave-for-work-85364.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/85364>
+- [When People Leave for Work in ZIP Code 85711 (Tucson, AZ)](when-people-leave-for-work-85711.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/85711>
+- [When People Leave for Work in ZIP Code 87109 (Albuquerque, NM)](when-people-leave-for-work-87109.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/87109>
+- [When People Leave for Work in ZIP Code 87301 (Gallup, NM)](when-people-leave-for-work-87301.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/87301>
+- [When People Leave for Work in ZIP Code 87740 (Raton, NM)](when-people-leave-for-work-87740.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/87740>
+- [When People Leave for Work in ZIP Code 88063 (Sunland Park, NM)](when-people-leave-for-work-88063.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/88063>
+- [When People Leave for Work in ZIP Code 89032 (North Las Vegas, NV)](when-people-leave-for-work-89032.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/89032>
+- [When People Leave for Work in ZIP Code 89106 (Las Vegas, NV)](when-people-leave-for-work-89106.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/89106>
+- [When People Leave for Work in ZIP Code 89144 (Las Vegas, NV)](when-people-leave-for-work-89144.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/89144>
+- [When People Leave for Work in ZIP Code 89403 (Dayton, NV)](when-people-leave-for-work-89403.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/89403>
+- [When People Leave for Work in ZIP Code 90011 (Los Angeles, CA)](when-people-leave-for-work-90011.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/90011>
+- [When People Leave for Work in ZIP Code 91342 (Sylmar, CA)](when-people-leave-for-work-91342.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/91342>
+- [When People Leave for Work in ZIP Code 92592 (Temecula, CA)](when-people-leave-for-work-92592.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/92592>
+- [When People Leave for Work in ZIP Code 93257 (Porterville, CA)](when-people-leave-for-work-93257.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/93257>
+- [When People Leave for Work in ZIP Code 95123 (San Jose, CA)](when-people-leave-for-work-95123.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/95123>
+- [When People Leave for Work in ZIP Code 96707 (Kapolei, HI)](when-people-leave-for-work-96707.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/96707>
+- [When People Leave for Work in ZIP Code 96748 (Kaunakakai, HI)](when-people-leave-for-work-96748.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/96748>
+- [When People Leave for Work in ZIP Code 96766 (Lihue, HI)](when-people-leave-for-work-96766.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/96766>
+- [When People Leave for Work in ZIP Code 96816 (Honolulu, HI)](when-people-leave-for-work-96816.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/96816>
+- [When People Leave for Work in ZIP Code 97005 (Beaverton, OR)](when-people-leave-for-work-97005.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/97005>
+- [When People Leave for Work in ZIP Code 97203 (Portland, OR)](when-people-leave-for-work-97203.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/97203>
+- [When People Leave for Work in ZIP Code 97224 (Portland, OR)](when-people-leave-for-work-97224.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/97224>
+- [When People Leave for Work in ZIP Code 97405 (Eugene, OR)](when-people-leave-for-work-97405.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/97405>
+- [When People Leave for Work in ZIP Code 97603 (Klamath Falls, OR)](when-people-leave-for-work-97603.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/97603>
+- [When People Leave for Work in ZIP Code 98052 (Redmond, WA)](when-people-leave-for-work-98052.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/98052>
+- [When People Leave for Work in ZIP Code 98122 (Seattle, WA)](when-people-leave-for-work-98122.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/98122>
+- [When People Leave for Work in ZIP Code 98445 (Tacoma, WA)](when-people-leave-for-work-98445.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/98445>
+- [When People Leave for Work in ZIP Code 98684 (Vancouver, WA)](when-people-leave-for-work-98684.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/98684>
+- [When People Leave for Work in ZIP Code 99516 (Anchorage, AK)](when-people-leave-for-work-99516.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/99516>
+- [When People Leave for Work in ZIP Code 99610 (Kasilof, AK)](when-people-leave-for-work-99610.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/99610>
+- [When People Leave for Work in ZIP Code 99723 (Barrow, AK)](when-people-leave-for-work-99723.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/99723>
+- [When People Leave for Work in ZIP Code 99840 (Skagway, AK)](when-people-leave-for-work-99840.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/99840>
+- [When People Leave for Work in Adams County, IL: 15.5% Leave Before 6 a.m.](when-people-leave-for-work-adams-county-il.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/adams-county-il>
+- [When People Leave for Work in Adrian, MI: 15.1% Leave Before 6 a.m.](when-people-leave-for-work-adrian-mi.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/adrian-mi>
+- [When People Leave for Work in Albany, OR: 15.9% Leave Before 6 a.m.](when-people-leave-for-work-albany-or.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/albany-or>
+- [When People Leave for Work in Alexander County, NC: 17.1% Leave Before 6 a.m.](when-people-leave-for-work-alexander-county-nc.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/alexander-county-nc>
+- [When People Leave for Work in Allentown, PA: 19.8% Leave Before 6 a.m.](when-people-leave-for-work-allentown-pa.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/allentown-pa>
+- [When People Leave for Work in Alva, OK: 6.0% Leave Before 6 a.m.](when-people-leave-for-work-alva-ok.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/alva-ok>
+- [When People Leave for Work in Andover, KS: 7.5% Leave Before 6 a.m.](when-people-leave-for-work-andover-ks.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/andover-ks>
+- [When People Leave for Work in Anniston, AL: 23.2% Leave Before 6 a.m.](when-people-leave-for-work-anniston-al.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/anniston-al>
+- [When People Leave for Work in Archer County, TX: 13.2% Leave Before 6 a.m.](when-people-leave-for-work-archer-county-tx.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/archer-county-tx>
+- [When People Leave for Work in Arlington County, VA: 6.0% Leave Before 6 a.m.](when-people-leave-for-work-arlington-county-va.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/arlington-county-va>
+- [When People Leave for Work in Ashland, KY: 14.2% Leave Before 6 a.m.](when-people-leave-for-work-ashland-ky.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/ashland-ky>
+- [When People Leave for Work in Atascosa County, TX: 25.4% Leave Before 6 a.m.](when-people-leave-for-work-atascosa-county-tx.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/atascosa-county-tx>
+- [When People Leave for Work in Audrain County, MO: 14.3% Leave Before 6 a.m.](when-people-leave-for-work-audrain-county-mo.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/audrain-county-mo>
+- [When People Leave for Work in Austin County, TX: 15.3% Leave Before 6 a.m.](when-people-leave-for-work-austin-county-tx.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/austin-county-tx>
+- [When People Leave for Work in Baker County, OR: 18.5% Leave Before 6 a.m.](when-people-leave-for-work-baker-county-or.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/baker-county-or>
+- [When People Leave for Work in Baltimore County, MD: 13.8% Leave Before 6 a.m.](when-people-leave-for-work-baltimore-county-md.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/baltimore-county-md>
+- [When People Leave for Work in Barry County, MI: 16.8% Leave Before 6 a.m.](when-people-leave-for-work-barry-county-mi.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/barry-county-mi>
+- [When People Leave for Work in Batesville, AR: 16.0% Leave Before 6 a.m.](when-people-leave-for-work-batesville-ar.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/batesville-ar>
+- [When People Leave for Work in Bayport, MN: 28.7% Leave Before 6 a.m.](when-people-leave-for-work-bayport-mn.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/bayport-mn>
+- [When People Leave for Work in Beaver County, PA: 16.0% Leave Before 6 a.m.](when-people-leave-for-work-beaver-county-pa.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/beaver-county-pa>
+- [When People Leave for Work in Belknap County, NH: 12.6% Leave Before 6 a.m.](when-people-leave-for-work-belknap-county-nh.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/belknap-county-nh>
+- [When People Leave for Work in Belmont County, OH: 15.5% Leave Before 6 a.m.](when-people-leave-for-work-belmont-county-oh.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/belmont-county-oh>
+- [When People Leave for Work in Benton County, MS: 23.3% Leave Before 6 a.m.](when-people-leave-for-work-benton-county-ms.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/benton-county-ms>
+- [When People Leave for Work in Berkeley, CA: 3.6% Leave Before 6 a.m.](when-people-leave-for-work-berkeley-ca.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/berkeley-ca>
+- [When People Leave for Work in Bethlehem, PA: 12.0% Leave Before 6 a.m.](when-people-leave-for-work-bethlehem-pa.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/bethlehem-pa>
+- [When People Leave for Work in Big Lake, AK: 18.0% Leave Before 6 a.m.](when-people-leave-for-work-big-lake-ak.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/big-lake-ak>
+- [When People Leave for Work in Blaine County, ID: 9.2% Leave Before 6 a.m.](when-people-leave-for-work-blaine-county-id.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/blaine-county-id>
+- [When People Leave for Work in Bledsoe County, TN: 18.7% Leave Before 6 a.m.](when-people-leave-for-work-bledsoe-county-tn.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/bledsoe-county-tn>
+- [When People Leave for Work in Boise City, ID: 9.1% Leave Before 6 a.m.](when-people-leave-for-work-boise-city-id.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/boise-city-id>
+- [When People Leave for Work in Bonners Ferry, ID: 25.0% Leave Before 6 a.m.](when-people-leave-for-work-bonners-ferry-id.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/bonners-ferry-id>
+- [When People Leave for Work in Boulder County, CO: 8.1% Leave Before 6 a.m.](when-people-leave-for-work-boulder-county-co.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/boulder-county-co>
+- [When People Leave for Work in Box Elder County, UT: 26.4% Leave Before 6 a.m.](when-people-leave-for-work-box-elder-county-ut.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/box-elder-county-ut>
+- [When People Leave for Work in Brazoria County, TX: 19.0% Leave Before 6 a.m.](when-people-leave-for-work-brazoria-county-tx.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/brazoria-county-tx>
+- [When People Leave for Work in Bridgeport, WV: 7.6% Leave Before 6 a.m.](when-people-leave-for-work-bridgeport-wv.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/bridgeport-wv>
+- [When People Leave for Work in Brookings County, SD: 13.1% Leave Before 6 a.m.](when-people-leave-for-work-brookings-county-sd.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/brookings-county-sd>
+- [When People Leave for Work in Broome County, NY: 11.1% Leave Before 6 a.m.](when-people-leave-for-work-broome-county-ny.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/broome-county-ny>
+- [When People Leave for Work in Bryan County, GA: 20.5% Leave Before 6 a.m.](when-people-leave-for-work-bryan-county-ga.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/bryan-county-ga>
+- [When People Leave for Work in Buckner, MO: 33.7% Leave Before 6 a.m.](when-people-leave-for-work-buckner-mo.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/buckner-mo>
+- [When People Leave for Work in Burleigh County, ND: 9.9% Leave Before 6 a.m.](when-people-leave-for-work-burleigh-county-nd.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/burleigh-county-nd>
+- [When People Leave for Work in Burt County, NE: 18.3% Leave Before 6 a.m.](when-people-leave-for-work-burt-county-ne.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/burt-county-ne>
+- [When People Leave for Work in Caddo Parish, LA: 19.2% Leave Before 6 a.m.](when-people-leave-for-work-caddo-parish-la.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/caddo-parish-la>
+- [When People Leave for Work in Caledonia, WI: 15.0% Leave Before 6 a.m.](when-people-leave-for-work-caledonia-wi.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/caledonia-wi>
+- [When People Leave for Work in Camas, WA: 13.5% Leave Before 6 a.m.](when-people-leave-for-work-camas-wa.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/camas-wa>
+- [When People Leave for Work in Cameron County, TX: 11.2% Leave Before 6 a.m.](when-people-leave-for-work-cameron-county-tx.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/cameron-county-tx>
+- [When People Leave for Work in Cape Girardeau County, MO](when-people-leave-for-work-cape-girardeau-county-mo.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/cape-girardeau-county-mo>
+- [When People Leave for Work in Caribou, ME: 17.5% Leave Before 6 a.m.](when-people-leave-for-work-caribou-me.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/caribou-me>
+- [When People Leave for Work in Carroll County, IN: 16.3% Leave Before 6 a.m.](when-people-leave-for-work-carroll-county-in.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/carroll-county-in>
+- [When People Leave for Work in Carrollton, TX: 9.8% Leave Before 6 a.m.](when-people-leave-for-work-carrollton-tx.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/carrollton-tx>
+- [When People Leave for Work in Cass County, IN: 19.9% Leave Before 6 a.m.](when-people-leave-for-work-cass-county-in.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/cass-county-in>
+- [When People Leave for Work in Castro County, TX: 20.7% Leave Before 6 a.m.](when-people-leave-for-work-castro-county-tx.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/castro-county-tx>
+- [When People Leave for Work in Cedar Park, TX: 8.1% Leave Before 6 a.m.](when-people-leave-for-work-cedar-park-tx.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/cedar-park-tx>
+- [When People Leave for Work in Central Falls, RI: 20.1% Leave Before 6 a.m.](when-people-leave-for-work-central-falls-ri.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/central-falls-ri>
+- [When People Leave for Work in Chantilly, VA: 8.8% Leave Before 6 a.m.](when-people-leave-for-work-chantilly-va.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/chantilly-va>
+- [When People Leave for Work in Charleston, WV: 7.3% Leave Before 6 a.m.](when-people-leave-for-work-charleston-wv.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/charleston-wv>
+- [When People Leave for Work in Chelan County, WA: 16.7% Leave Before 6 a.m.](when-people-leave-for-work-chelan-county-wa.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/chelan-county-wa>
+- [When People Leave for Work in Cherokee County, KS: 22.2% Leave Before 6 a.m.](when-people-leave-for-work-cherokee-county-ks.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/cherokee-county-ks>
+- [When People Leave for Work in Cheval, FL: 3.3% Leave Before 6 a.m.](when-people-leave-for-work-cheval-fl.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/cheval-fl>
+- [When People Leave for Work in Childersburg, AL: 31.5% Leave Before 6 a.m.](when-people-leave-for-work-childersburg-al.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/childersburg-al>
+- [When People Leave for Work in Chula Vista, CA: 18.4% Leave Before 6 a.m.](when-people-leave-for-work-chula-vista-ca.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/chula-vista-ca>
+- [When People Leave for Work in Claiborne, LA: 11.2% Leave Before 6 a.m.](when-people-leave-for-work-claiborne-la.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/claiborne-la>
+- [When People Leave for Work in Clarke County, MS: 16.6% Leave Before 6 a.m.](when-people-leave-for-work-clarke-county-ms.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/clarke-county-ms>
+- [When People Leave for Work in Clay County, GA: 19.6% Leave Before 6 a.m.](when-people-leave-for-work-clay-county-ga.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/clay-county-ga>
+- [When People Leave for Work in Clearfield, UT: 20.3% Leave Before 6 a.m.](when-people-leave-for-work-clearfield-ut.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/clearfield-ut>
+- [When People Leave for Work in Cleveland County, OK: 12.1% Leave Before 6 a.m.](when-people-leave-for-work-cleveland-county-ok.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/cleveland-county-ok>
+- [When People Leave for Work in Clinton, UT: 19.7% Leave Before 6 a.m.](when-people-leave-for-work-clinton-ut.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/clinton-ut>
+- [When People Leave for Work in Cochise County, AZ: 20.8% Leave Before 6 a.m.](when-people-leave-for-work-cochise-county-az.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/cochise-county-az>
+- [When People Leave for Work in College Park, MD: 5.5% Leave Before 6 a.m.](when-people-leave-for-work-college-park-md.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/college-park-md>
+- [When People Leave for Work in Colonial Heights city, VA](when-people-leave-for-work-colonial-heights-city-va.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/colonial-heights-city-va>
+- [When People Leave for Work in Columbus County, NC: 18.7% Leave Before 6 a.m.](when-people-leave-for-work-columbus-county-nc.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/columbus-county-nc>
+- [When People Leave for Work in Combine, TX: 35.4% Leave Before 6 a.m.](when-people-leave-for-work-combine-tx.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/combine-tx>
+- [When People Leave for Work in Cookeville, TN: 15.6% Leave Before 6 a.m.](when-people-leave-for-work-cookeville-tn.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/cookeville-tn>
+- [When People Leave for Work in Coral Springs, FL: 10.0% Leave Before 6 a.m.](when-people-leave-for-work-coral-springs-fl.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/coral-springs-fl>
+- [When People Leave for Work in Cottleville, MO: 4.1% Leave Before 6 a.m.](when-people-leave-for-work-cottleville-mo.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/cottleville-mo>
+- [When People Leave for Work in Covington, LA: 17.6% Leave Before 6 a.m.](when-people-leave-for-work-covington-la.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/covington-la>
+- [When People Leave for Work in Creek County, OK: 17.3% Leave Before 6 a.m.](when-people-leave-for-work-creek-county-ok.md) — source: <https://www.aptologia.com/us/studies/when-people-leave-for-work/creek-county-ok>
