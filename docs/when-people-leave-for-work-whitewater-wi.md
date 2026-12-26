@@ -1,0 +1,112 @@
+---
+title: "When People Leave for Work in Whitewater, WI: 17.9% Leave Before 6 a.m."
+description: "In Whitewater, WI, 17.9% of commuters leave home before 6 a.m.. That is 3.6 percentage points above the U.S. share (14.4%). It also stands out on “10…"
+---
+
+# When People Leave for Work in Whitewater, WI: 17.9% Leave Before 6 a.m.
+
+In Whitewater, WI, 17.9% of commuters leave home before 6 a.m.. That is 3.6 percentage points above the U.S. share (14.4%). It also stands out on “10…
+
+# When People Leave for Work in Whitewater, WI
+
+In Whitewater, WI, 17.9% of commuters leave home before 6 a.m.. That is 3.6 percentage points above the U.S. share (14.4%).
+
+It also stands out on “10 a.m.–3:59 p.m.”: 34.9%, against 11.4% nationwide.
+
+Whitewater has the 170th lowest share of 369 Wisconsin cities and towns.
+
+## How it compares
+
+Whitewater 17.9% Walworth County 17.5% Wisconsin 17.7% United States 14.4%
+
+## The full picture in Whitewater
+
+The dark line marks the U.S. share.
+
+Midnight–4:59 a.m. 12.5% 5:00–5:59 5.4% 6:00–6:59 8.6% 7:00–7:59 19.5% 8:00–8:59 8.6% 9:00–9:59 3.7% 10 a.m.–3:59 p.m. 34.9% 4 p.m.–midnight 6.8% Group Workers Share Wisconsin U.S.
+
+Midnight–4:59 a.m. 1,032 12.5% 6.9% 5.5%
+
+5:00–5:59 447 5.4% 10.8% 8.9%
+
+6:00–6:59 710 8.6% 18.9% 18.1%
+
+7:00–7:59 1,607 19.5% 27.4% 26.3%
+
+8:00–8:59 709 8.6% 13.0% 16.9%
+
+9:00–9:59 304 3.7% 4.7% 6.8%
+
+10 a.m.–3:59 p.m. 2,875 34.9% 11.8% 11.4%
+
+4 p.m.–midnight 564 6.8% 6.4% 6.2%
+
+## Where Whitewater falls among Wisconsin cities and towns
+
+Each bar counts Wisconsin cities and towns. The purple bar is where Whitewater falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 396 Wisconsin cities and towns with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a lower share of commuters who leave before 6 a.m. (correlation -0.68). Whitewater's share of adults with a bachelor's degree is 35.2%. Going by that alone, you would expect its share of commuters who leave before 6 a.m. to be about 18.1%. It is 17.9%, close to what you would expect.
+
+↑ Share of commuters who leave before 6 a.m. (3.4% to 41.1%) Share of adults with a bachelor's degree (8.2% to 78.9%) → Each dot is one of the Wisconsin cities and towns; 198 of 396 are drawn. The purple dot is Whitewater. Two things moving together does not mean one causes the other.
+
+## Whitewater's statistical twins
+
+We compared Whitewater with 395 other Wisconsin cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Platteville.
+
+City or town Residents Share of commuters who leave before 6 a.m.
+
+Whitewater 15,807 17.9%
+
+Platteville 11,499 9.4%
+
+Menomonie 16,539 14.9%
+
+La Crosse 51,356 13.8%
+
+Stevens Point 25,785 13.2%
+
+Eau Claire 70,322 14.3%
+
+## What else is unusual about Whitewater
+
+Measure Whitewater Against U.S. cities and towns
+
+Share of households that moved in since 2020 44.9% higher than about 99%
+
+Median age 22.1 years lower than about 99%
+
+Share of households that rent 68.2% higher than about 99%
+
+## Highest and lowest in Walworth County
+
+City or town Share of commuters who leave before 6 a.m.
+
+Bloomfield 28.5%
+
+Sharon 27.8%
+
+Lauderdale Lakes 25.5%
+
+Genoa City 23.7%
+
+Walworth 22.8%
+
+Delavan 13.1%
+
+Elkhorn 12.4%
+
+Como 12.0%
+
+Fontana-on-Geneva Lake 8.2%
+
+Williams Bay 3.4%
+
+16 cities and towns in Walworth County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/when-people-leave-for-work/whitewater-wi](https://www.aptologia.com/us/studies/when-people-leave-for-work/whitewater-wi)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
