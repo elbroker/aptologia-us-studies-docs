@@ -1,0 +1,70 @@
+---
+title: "When Residents Moved In in Sikeston, MO: 26.9% Moved In Since 2020"
+description: "In Sikeston, MO, 26.9% of households moved in since 2020. That is 2.0 percentage points above the U.S. share (24.8%). Sikeston has the 150th highest s"
+---
+
+# When Residents Moved In in Sikeston, MO: 26.9% Moved In Since 2020
+
+In Sikeston, MO, 26.9% of households moved in since 2020. That is 2.0 percentage points above the U.S. share (24.8%). Sikeston has the 150th highest share of…
+
+# When Residents Moved In in Sikeston, MO
+
+In Sikeston, MO, 26.9% of households moved in since 2020. That is 2.0 percentage points above the U.S. share (24.8%).
+
+Sikeston has the 150th highest share of 340 Missouri cities and towns.
+
+## How it compares
+
+Sikeston 26.9% Scott County 23.6% Missouri 24.7% United States 24.8%
+
+## The full picture in Sikeston
+
+The dark line marks the U.S. share.
+
+2023 or later 2.9% 2020–2022 24.0% 2010–2019 40.1% 2000–2009 16.5% 1990–1999 6.9% 1989 or earlier 9.7% Group Occupied homes Share Missouri U.S.
+
+2023 or later 197 2.9% 4.5% 4.6%
+
+2020–2022 1,653 24.0% 20.2% 20.2%
+
+2010–2019 2,757 40.1% 40.0% 39.6%
+
+2000–2009 1,133 16.5% 16.5% 16.4%
+
+1990–1999 474 6.9% 9.6% 9.6%
+
+1989 or earlier 669 9.7% 9.2% 9.5%
+
+## Where Sikeston falls among Missouri cities and towns
+
+Each bar counts Missouri cities and towns. The purple bar is where Sikeston falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 375 Missouri cities and towns with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households that moved in since 2020 (correlation 0.54). Sikeston's share of households that rent is 39.5%. Going by that alone, you would expect its share of households that moved in since 2020 to be about 27.2%. It is 26.9%, close to what you would expect.
+
+↑ Share of households that moved in since 2020 (9.8% to 46.9%) Share of households that rent (1.9% to 74.1%) → Each dot is one of the Missouri cities and towns; 188 of 375 are drawn. The purple dot is Sikeston. Two things moving together does not mean one causes the other.
+
+## Sikeston's statistical twins
+
+We compared Sikeston with 374 other Missouri cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Cape Girardeau.
+
+City or town Residents Share of households that moved in since 2020
+
+Sikeston 16,320 26.9%
+
+Cape Girardeau 40,344 32.0%
+
+Mexico 11,477 28.9%
+
+St. Joseph 71,236 28.4%
+
+Perryville 8,536 29.8%
+
+Jefferson City 42,488 28.8%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/when-residents-moved-in/sikeston-mo](https://www.aptologia.com/us/studies/when-residents-moved-in/sikeston-mo)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
