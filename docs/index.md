@@ -26309,3 +26309,301 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Year Homes Were Built in ZIP Code 68333 (Crete, NE): 5.3% Built Since 2010](year-homes-were-built-68333.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/68333>
 - [Year Homes Were Built in ZIP Code 68512 (Lincoln, NE): 18.2% Built Since 2010](year-homes-were-built-68512.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/68512>
 - [Year Homes Were Built in ZIP Code 69341 (Gering, NE): 5.4% Built Since 2010](year-homes-were-built-69341.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/69341>
+- [Year Homes Were Built in ZIP Code 70114 (New Orleans, LA)](year-homes-were-built-70114.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/70114>
+- [Year Homes Were Built in ZIP Code 70471 (Mandeville, LA)](year-homes-were-built-70471.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/70471>
+- [Year Homes Were Built in ZIP Code 70607 (Lake Charles, LA)](year-homes-were-built-70607.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/70607>
+- [Year Homes Were Built in ZIP Code 71118 (Shreveport, LA)](year-homes-were-built-71118.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/71118>
+- [Year Homes Were Built in ZIP Code 71603 (Pine Bluff, AR)](year-homes-were-built-71603.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/71603>
+- [Year Homes Were Built in ZIP Code 72104 (Malvern, AR): 8.4% Built Since 2010](year-homes-were-built-72104.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/72104>
+- [Year Homes Were Built in ZIP Code 72210 (Little Rock, AR)](year-homes-were-built-72210.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/72210>
+- [Year Homes Were Built in ZIP Code 72715 (Bella Vista, AR)](year-homes-were-built-72715.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/72715>
+- [Year Homes Were Built in ZIP Code 72903 (Fort Smith, AR)](year-homes-were-built-72903.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/72903>
+- [Year Homes Were Built in ZIP Code 73110 (Oklahoma City, OK)](year-homes-were-built-73110.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/73110>
+- [Year Homes Were Built in ZIP Code 73142 (Oklahoma City, OK)](year-homes-were-built-73142.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/73142>
+- [Year Homes Were Built in ZIP Code 74066 (Sapulpa, OK): 12.3% Built Since 2010](year-homes-were-built-74066.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/74066>
+- [Year Homes Were Built in ZIP Code 74137 (Tulsa, OK): 8.9% Built Since 2010](year-homes-were-built-74137.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/74137>
+- [Year Homes Were Built in ZIP Code 75098 (Wylie, TX): 35.9% Built Since 2010](year-homes-were-built-75098.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/75098>
+- [Year Homes Were Built in ZIP Code 76244 (Keller, TX): 28.4% Built Since 2010](year-homes-were-built-76244.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/76244>
+- [Year Homes Were Built in ZIP Code 77521 (Baytown, TX): 26.6% Built Since 2010](year-homes-were-built-77521.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/77521>
+- [Year Homes Were Built in ZIP Code 78254 (San Antonio, TX)](year-homes-were-built-78254.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/78254>
+- [Year Homes Were Built in ZIP Code 80010 (Aurora, CO): 7.2% Built Since 2010](year-homes-were-built-80010.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/80010>
+- [Year Homes Were Built in ZIP Code 80027 (Louisville, CO)](year-homes-were-built-80027.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/80027>
+- [Year Homes Were Built in ZIP Code 80228 (Denver, CO): 15.1% Built Since 2010](year-homes-were-built-80228.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/80228>
+- [Year Homes Were Built in ZIP Code 80504 (Longmont, CO): 26.1% Built Since 2010](year-homes-were-built-80504.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/80504>
+- [Year Homes Were Built in ZIP Code 80923 (Colorado Springs, CO)](year-homes-were-built-80923.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/80923>
+- [Year Homes Were Built in ZIP Code 82082 (Pine Bluffs, WY)](year-homes-were-built-82082.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/82082>
+- [Year Homes Were Built in ZIP Code 82633 (Douglas, WY): 11.3% Built Since 2010](year-homes-were-built-82633.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/82633>
+- [Year Homes Were Built in ZIP Code 82730 (Upton, WY): 7.5% Built Since 2010](year-homes-were-built-82730.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/82730>
+- [Year Homes Were Built in ZIP Code 83221 (Blackfoot, ID)](year-homes-were-built-83221.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/83221>
+- [Year Homes Were Built in ZIP Code 83338 (Jerome, ID): 16.4% Built Since 2010](year-homes-were-built-83338.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/83338>
+- [Year Homes Were Built in ZIP Code 83628 (Homedale, ID): 14.6% Built Since 2010](year-homes-were-built-83628.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/83628>
+- [Year Homes Were Built in ZIP Code 83669 (Star, ID): 48.9% Built Since 2010](year-homes-were-built-83669.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/83669>
+- [Year Homes Were Built in ZIP Code 83860 (Sagle, ID): 13.5% Built Since 2010](year-homes-were-built-83860.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/83860>
+- [Year Homes Were Built in ZIP Code 84032 (Heber City, UT)](year-homes-were-built-84032.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/84032>
+- [Year Homes Were Built in ZIP Code 84093 (Sandy, UT): 5.8% Built Since 2010](year-homes-were-built-84093.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/84093>
+- [Year Homes Were Built in ZIP Code 84108 (Salt Lake City, UT)](year-homes-were-built-84108.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/84108>
+- [Year Homes Were Built in ZIP Code 84604 (Provo, UT): 6.6% Built Since 2010](year-homes-were-built-84604.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/84604>
+- [Year Homes Were Built in ZIP Code 85008 (Phoenix, AZ): 7.7% Built Since 2010](year-homes-were-built-85008.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/85008>
+- [Year Homes Were Built in ZIP Code 85201 (Mesa, AZ): 5.5% Built Since 2010](year-homes-were-built-85201.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/85201>
+- [Year Homes Were Built in ZIP Code 85233 (Gilbert, AZ): 6.6% Built Since 2010](year-homes-were-built-85233.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/85233>
+- [Year Homes Were Built in ZIP Code 85353 (Tolleson, AZ): 26.1% Built Since 2010](year-homes-were-built-85353.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/85353>
+- [Year Homes Were Built in ZIP Code 85710 (Tucson, AZ): 3.2% Built Since 2010](year-homes-were-built-85710.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/85710>
+- [Year Homes Were Built in ZIP Code 87108 (Albuquerque, NM)](year-homes-were-built-87108.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/87108>
+- [Year Homes Were Built in ZIP Code 87144 (Rio Rancho, NM)](year-homes-were-built-87144.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/87144>
+- [Year Homes Were Built in ZIP Code 87701 (Las Vegas, NM): 3.9% Built Since 2010](year-homes-were-built-87701.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/87701>
+- [Year Homes Were Built in ZIP Code 88061 (Silver City, NM)](year-homes-were-built-88061.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/88061>
+- [Year Homes Were Built in ZIP Code 89031 (North Las Vegas, NV)](year-homes-were-built-89031.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/89031>
+- [Year Homes Were Built in ZIP Code 89104 (Las Vegas, NV): 4.4% Built Since 2010](year-homes-were-built-89104.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/89104>
+- [Year Homes Were Built in ZIP Code 89143 (Las Vegas, NV)](year-homes-were-built-89143.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/89143>
+- [Year Homes Were Built in ZIP Code 89183 (Las Vegas, NV)](year-homes-were-built-89183.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/89183>
+- [Year Homes Were Built in ZIP Code 90003 (Los Angeles, CA)](year-homes-were-built-90003.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/90003>
+- [Year Homes Were Built in ZIP Code 91335 (Reseda, CA): 5.4% Built Since 2010](year-homes-were-built-91335.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/91335>
+- [Year Homes Were Built in ZIP Code 92563 (Murrieta, CA): 25.0% Built Since 2010](year-homes-were-built-92563.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/92563>
+- [Year Homes Were Built in ZIP Code 93230 (Hanford, CA): 11.0% Built Since 2010](year-homes-were-built-93230.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/93230>
+- [Year Homes Were Built in ZIP Code 95076 (Watsonville, CA)](year-homes-were-built-95076.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/95076>
+- [Year Homes Were Built in ZIP Code 96706 (Ewa Beach, HI)](year-homes-were-built-96706.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/96706>
+- [Year Homes Were Built in ZIP Code 96748 (Kaunakakai, HI)](year-homes-were-built-96748.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/96748>
+- [Year Homes Were Built in ZIP Code 96766 (Lihue, HI): 10.2% Built Since 2010](year-homes-were-built-96766.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/96766>
+- [Year Homes Were Built in ZIP Code 96815 (Honolulu, HI): 4.9% Built Since 2010](year-homes-were-built-96815.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/96815>
+- [Year Homes Were Built in ZIP Code 97007 (Beaverton, OR)](year-homes-were-built-97007.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/97007>
+- [Year Homes Were Built in ZIP Code 97209 (Portland, OR): 33.4% Built Since 2010](year-homes-were-built-97209.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/97209>
+- [Year Homes Were Built in ZIP Code 97229 (Portland, OR): 22.9% Built Since 2010](year-homes-were-built-97229.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/97229>
+- [Year Homes Were Built in ZIP Code 97471 (Roseburg, OR): 7.6% Built Since 2010](year-homes-were-built-97471.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/97471>
+- [Year Homes Were Built in ZIP Code 97702 (Bend, OR): 21.8% Built Since 2010](year-homes-were-built-97702.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/97702>
+- [Year Homes Were Built in ZIP Code 98058 (Renton, WA): 6.4% Built Since 2010](year-homes-were-built-98058.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/98058>
+- [Year Homes Were Built in ZIP Code 98133 (Seattle, WA): 14.0% Built Since 2010](year-homes-were-built-98133.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/98133>
+- [Year Homes Were Built in ZIP Code 98502 (Olympia, WA): 17.7% Built Since 2010](year-homes-were-built-98502.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/98502>
+- [Year Homes Were Built in ZIP Code 98837 (Moses Lake, WA)](year-homes-were-built-98837.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/98837>
+- [Year Homes Were Built in ZIP Code 99518 (Anchorage, AK): 5.0% Built Since 2010](year-homes-were-built-99518.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/99518>
+- [Year Homes Were Built in ZIP Code 99611 (Kenai, AK): 14.3% Built Since 2010](year-homes-were-built-99611.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/99611>
+- [Year Homes Were Built in ZIP Code 99712 (Fairbanks, AK)](year-homes-were-built-99712.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/99712>
+- [Year Homes Were Built in ZIP Code 99833 (Petersburg, AK)](year-homes-were-built-99833.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/99833>
+- [Year Homes Were Built in Adair County, MO: 8.5% Built Since 2010](year-homes-were-built-adair-county-mo.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/adair-county-mo>
+- [Year Homes Were Built in Adams County, WA: 9.8% Built Since 2010](year-homes-were-built-adams-county-wa.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/adams-county-wa>
+- [Year Homes Were Built in Alamogordo, NM: 9.9% Built Since 2010](year-homes-were-built-alamogordo-nm.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/alamogordo-nm>
+- [Year Homes Were Built in Alcona County, MI: 6.1% Built Since 2010](year-homes-were-built-alcona-county-mi.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/alcona-county-mi>
+- [Year Homes Were Built in Allen County, OH: 4.3% Built Since 2010](year-homes-were-built-allen-county-oh.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/allen-county-oh>
+- [Year Homes Were Built in Alpena County, MI: 3.1% Built Since 2010](year-homes-were-built-alpena-county-mi.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/alpena-county-mi>
+- [Year Homes Were Built in Anderson County, KS: 5.5% Built Since 2010](year-homes-were-built-anderson-county-ks.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/anderson-county-ks>
+- [Year Homes Were Built in Angelina County, TX: 13.9% Built Since 2010](year-homes-were-built-angelina-county-tx.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/angelina-county-tx>
+- [Year Homes Were Built in Aransas County, TX: 27.7% Built Since 2010](year-homes-were-built-aransas-county-tx.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/aransas-county-tx>
+- [Year Homes Were Built in Arlington Heights, IL: 2.4% Built Since 2010](year-homes-were-built-arlington-heights-il.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/arlington-heights-il>
+- [Year Homes Were Built in Ashland, OR: 11.0% Built Since 2010](year-homes-were-built-ashland-or.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/ashland-or>
+- [Year Homes Were Built in Atchison, KS: 0.6% Built Since 2010](year-homes-were-built-atchison-ks.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/atchison-ks>
+- [Year Homes Were Built in Augusta County, VA: 10.4% Built Since 2010](year-homes-were-built-augusta-county-va.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/augusta-county-va>
+- [Year Homes Were Built in Austin, TX: 26.3% Built Since 2010](year-homes-were-built-austin-tx.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/austin-tx>
+- [Year Homes Were Built in Baldwin, NY: 1.2% Built Since 2010](year-homes-were-built-baldwin-ny.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/baldwin-ny>
+- [Year Homes Were Built in Bandera County, TX: 19.6% Built Since 2010](year-homes-were-built-bandera-county-tx.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/bandera-county-tx>
+- [Year Homes Were Built in Barry County, MI: 7.6% Built Since 2010](year-homes-were-built-barry-county-mi.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/barry-county-mi>
+- [Year Homes Were Built in Bastrop, LA: 1.5% Built Since 2010](year-homes-were-built-bastrop-la.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/bastrop-la>
+- [Year Homes Were Built in Beach Haven West, NJ: 23.0% Built Since 2010](year-homes-were-built-beach-haven-west-nj.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/beach-haven-west-nj>
+- [Year Homes Were Built in Beaver County, PA: 4.2% Built Since 2010](year-homes-were-built-beaver-county-pa.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/beaver-county-pa>
+- [Year Homes Were Built in Belle Chasse, LA: 15.4% Built Since 2010](year-homes-were-built-belle-chasse-la.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/belle-chasse-la>
+- [Year Homes Were Built in Beloit, WI: 3.8% Built Since 2010](year-homes-were-built-beloit-wi.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/beloit-wi>
+- [Year Homes Were Built in Benton, KY: 1.4% Built Since 2010](year-homes-were-built-benton-ky.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/benton-ky>
+- [Year Homes Were Built in Berkshire County, MA: 3.2% Built Since 2010](year-homes-were-built-berkshire-county-ma.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/berkshire-county-ma>
+- [Year Homes Were Built in Beulah, ND: 11.5% Built Since 2010](year-homes-were-built-beulah-nd.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/beulah-nd>
+- [Year Homes Were Built in Bigfork, MT: 19.7% Built Since 2010](year-homes-were-built-bigfork-mt.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/bigfork-mt>
+- [Year Homes Were Built in Blennerhassett, WV: 7.8% Built Since 2010](year-homes-were-built-blennerhassett-wv.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/blennerhassett-wv>
+- [Year Homes Were Built in Boise County, ID: 12.3% Built Since 2010](year-homes-were-built-boise-county-id.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/boise-county-id>
+- [Year Homes Were Built in Boone County, AR: 8.2% Built Since 2010](year-homes-were-built-boone-county-ar.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/boone-county-ar>
+- [Year Homes Were Built in Boulevard Park, WA: 1.2% Built Since 2010](year-homes-were-built-boulevard-park-wa.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/boulevard-park-wa>
+- [Year Homes Were Built in Box Elder County, UT: 17.4% Built Since 2010](year-homes-were-built-box-elder-county-ut.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/box-elder-county-ut>
+- [Year Homes Were Built in Brazoria County, TX: 24.1% Built Since 2010](year-homes-were-built-brazoria-county-tx.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/brazoria-county-tx>
+- [Year Homes Were Built in Brewster County, TX: 14.9% Built Since 2010](year-homes-were-built-brewster-county-tx.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/brewster-county-tx>
+- [Year Homes Were Built in Brockton, MA: 3.6% Built Since 2010](year-homes-were-built-brockton-ma.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/brockton-ma>
+- [Year Homes Were Built in Brookings, SD: 19.6% Built Since 2010](year-homes-were-built-brookings-sd.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/brookings-sd>
+- [Year Homes Were Built in Brownsville, TX: 19.0% Built Since 2010](year-homes-were-built-brownsville-tx.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/brownsville-tx>
+- [Year Homes Were Built in Buchanan County, MO: 6.3% Built Since 2010](year-homes-were-built-buchanan-county-mo.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/buchanan-county-mo>
+- [Year Homes Were Built in Bunkie, LA: 1.6% Built Since 2010](year-homes-were-built-bunkie-la.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/bunkie-la>
+- [Year Homes Were Built in Burlington, KY: 11.5% Built Since 2010](year-homes-were-built-burlington-ky.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/burlington-ky>
+- [Year Homes Were Built in Butte-Silver Bow (balance), MT: 6.9% Built Since 2010](year-homes-were-built-butte-silver-bow-balance-mt.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/butte-silver-bow-balance-mt>
+- [Year Homes Were Built in Calais, ME: 5.0% Built Since 2010](year-homes-were-built-calais-me.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/calais-me>
+- [Year Homes Were Built in Callahan County, TX: 12.0% Built Since 2010](year-homes-were-built-callahan-county-tx.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/callahan-county-tx>
+- [Year Homes Were Built in Camden County, MO: 5.9% Built Since 2010](year-homes-were-built-camden-county-mo.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/camden-county-mo>
+- [Year Homes Were Built in Cannon County, TN: 13.7% Built Since 2010](year-homes-were-built-cannon-county-tn.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/cannon-county-tn>
+- [Year Homes Were Built in Capitol Planning Region, CT: 4.9% Built Since 2010](year-homes-were-built-capitol-planning-region-ct.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/capitol-planning-region-ct>
+- [Year Homes Were Built in Caroline County, VA: 14.0% Built Since 2010](year-homes-were-built-caroline-county-va.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/caroline-county-va>
+- [Year Homes Were Built in Carroll County, MS: 7.5% Built Since 2010](year-homes-were-built-carroll-county-ms.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/carroll-county-ms>
+- [Year Homes Were Built in Cary, NC: 25.8% Built Since 2010](year-homes-were-built-cary-nc.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/cary-nc>
+- [Year Homes Were Built in Cass County, ND: 23.9% Built Since 2010](year-homes-were-built-cass-county-nd.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/cass-county-nd>
+- [Year Homes Were Built in Cedar City, UT: 25.2% Built Since 2010](year-homes-were-built-cedar-city-ut.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/cedar-city-ut>
+- [Year Homes Were Built in Centerton, AR: 45.9% Built Since 2010](year-homes-were-built-centerton-ar.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/centerton-ar>
+- [Year Homes Were Built in Chandler, AZ: 17.0% Built Since 2010](year-homes-were-built-chandler-az.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/chandler-az>
+- [Year Homes Were Built in Charleston County, SC: 21.3% Built Since 2010](year-homes-were-built-charleston-county-sc.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/charleston-county-sc>
+- [Year Homes Were Built in Chaves County, NM: 6.0% Built Since 2010](year-homes-were-built-chaves-county-nm.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/chaves-county-nm>
+- [Year Homes Were Built in Cherokee County, AL: 9.7% Built Since 2010](year-homes-were-built-cherokee-county-al.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/cherokee-county-al>
+- [Year Homes Were Built in Chesterfield, MO: 6.4% Built Since 2010](year-homes-were-built-chesterfield-mo.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/chesterfield-mo>
+- [Year Homes Were Built in Childress County, TX: 6.2% Built Since 2010](year-homes-were-built-childress-county-tx.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/childress-county-tx>
+- [Year Homes Were Built in Cibola County, NM: 4.4% Built Since 2010](year-homes-were-built-cibola-county-nm.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/cibola-county-nm>
+- [Year Homes Were Built in Claiborne Parish, LA: 8.0% Built Since 2010](year-homes-were-built-claiborne-parish-la.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/claiborne-parish-la>
+- [Year Homes Were Built in Clarke County, MS: 9.4% Built Since 2010](year-homes-were-built-clarke-county-ms.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/clarke-county-ms>
+- [Year Homes Were Built in Clay County, AL: 10.0% Built Since 2010](year-homes-were-built-clay-county-al.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/clay-county-al>
+- [Year Homes Were Built in Clayton, NM: 0.6% Built Since 2010](year-homes-were-built-clayton-nm.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/clayton-nm>
+- [Year Homes Were Built in Clermont County, OH: 10.9% Built Since 2010](year-homes-were-built-clermont-county-oh.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/clermont-county-oh>
+- [Year Homes Were Built in Clinton, IA: 4.9% Built Since 2010](year-homes-were-built-clinton-ia.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/clinton-ia>
+- [Year Homes Were Built in Coal County, OK: 6.0% Built Since 2010](year-homes-were-built-coal-county-ok.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/coal-county-ok>
+- [Year Homes Were Built in Colfax County, NM: 4.3% Built Since 2010](year-homes-were-built-colfax-county-nm.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/colfax-county-nm>
+- [Year Homes Were Built in Colonial Heights city, VA: 1.3% Built Since 2010](year-homes-were-built-colonial-heights-city-va.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/colonial-heights-city-va>
+- [Year Homes Were Built in Columbus County, NC: 8.7% Built Since 2010](year-homes-were-built-columbus-county-nc.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/columbus-county-nc>
+- [Year Homes Were Built in Commack, NY: 0.9% Built Since 2010](year-homes-were-built-commack-ny.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/commack-ny>
+- [Year Homes Were Built in Conway, NH: 14.1% Built Since 2010](year-homes-were-built-conway-nh.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/conway-nh>
+- [Year Homes Were Built in Coos County, OR: 6.5% Built Since 2010](year-homes-were-built-coos-county-or.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/coos-county-or>
+- [Year Homes Were Built in Coshocton County, OH: 5.2% Built Since 2010](year-homes-were-built-coshocton-county-oh.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/coshocton-county-oh>
+- [Year Homes Were Built in Covington city, VA: 0.8% Built Since 2010](year-homes-were-built-covington-city-va.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/covington-city-va>
+- [Year Homes Were Built in Crawford County, MO: 10.1% Built Since 2010](year-homes-were-built-crawford-county-mo.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/crawford-county-mo>
+- [Year Homes Were Built in Creve Coeur, MO: 10.9% Built Since 2010](year-homes-were-built-creve-coeur-mo.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/creve-coeur-mo>
+- [Year Homes Were Built in Cudahy, WI: 1.3% Built Since 2010](year-homes-were-built-cudahy-wi.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/cudahy-wi>
+- [Year Homes Were Built in Cumberland County, PA: 11.8% Built Since 2010](year-homes-were-built-cumberland-county-pa.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/cumberland-county-pa>
+- [Year Homes Were Built in Daingerfield, TX: 0.0% Built Since 2010](year-homes-were-built-daingerfield-tx.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/daingerfield-tx>
+- [Year Homes Were Built in Dallas County, TX: 14.3% Built Since 2010](year-homes-were-built-dallas-county-tx.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/dallas-county-tx>
+- [Year Homes Were Built in David City, NE: 7.1% Built Since 2010](year-homes-were-built-david-city-ne.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/david-city-ne>
+- [Year Homes Were Built in Dawes County, NE: 2.3% Built Since 2010](year-homes-were-built-dawes-county-ne.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/dawes-county-ne>
+- [Year Homes Were Built in Decatur County, IA: 5.2% Built Since 2010](year-homes-were-built-decatur-county-ia.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/decatur-county-ia>
+- [Year Homes Were Built in Defiance County, OH: 4.4% Built Since 2010](year-homes-were-built-defiance-county-oh.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/defiance-county-oh>
+- [Year Homes Were Built in Delta, UT: 7.1% Built Since 2010](year-homes-were-built-delta-ut.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/delta-ut>
+- [Year Homes Were Built in Denver County, CO: 20.0% Built Since 2010](year-homes-were-built-denver-county-co.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/denver-county-co>
+- [Year Homes Were Built in Diamondhead, MS: 10.5% Built Since 2010](year-homes-were-built-diamondhead-ms.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/diamondhead-ms>
+- [Year Homes Were Built in Dillon, CO: 0.0% Built Since 2010](year-homes-were-built-dillon-co.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/dillon-co>
+- [Year Homes Were Built in Dothan, AL: 10.8% Built Since 2010](year-homes-were-built-dothan-al.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/dothan-al>
+- [Year Homes Were Built in Douglas County, SD: 13.3% Built Since 2010](year-homes-were-built-douglas-county-sd.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/douglas-county-sd>
+- [Year Homes Were Built in Dubuque, IA: 7.4% Built Since 2010](year-homes-were-built-dubuque-ia.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/dubuque-ia>
+- [Year Homes Were Built in Dunklin County, MO: 4.1% Built Since 2010](year-homes-were-built-dunklin-county-mo.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/dunklin-county-mo>
+- [Year Homes Were Built in Eagan, MN: 9.8% Built Since 2010](year-homes-were-built-eagan-mn.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/eagan-mn>
+- [Year Homes Were Built in East Dundee, IL: 20.3% Built Since 2010](year-homes-were-built-east-dundee-il.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/east-dundee-il>
+- [Year Homes Were Built in Echols County, GA: 15.0% Built Since 2010](year-homes-were-built-echols-county-ga.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/echols-county-ga>
+- [Year Homes Were Built in Edgewater, CO: 0.1% Built Since 2010](year-homes-were-built-edgewater-co.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/edgewater-co>
+- [Year Homes Were Built in El Paso County, CO: 17.3% Built Since 2010](year-homes-were-built-el-paso-county-co.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/el-paso-county-co>
+- [Year Homes Were Built in Elizabeth City, NC: 9.4% Built Since 2010](year-homes-were-built-elizabeth-city-nc.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/elizabeth-city-nc>
+- [Year Homes Were Built in Ellis County, TX: 30.9% Built Since 2010](year-homes-were-built-ellis-county-tx.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/ellis-county-tx>
+- [Year Homes Were Built in Elsmere, KY: 12.6% Built Since 2010](year-homes-were-built-elsmere-ky.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/elsmere-ky>
+- [Year Homes Were Built in Erie County, OH: 4.6% Built Since 2010](year-homes-were-built-erie-county-oh.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/erie-county-oh>
+- [Year Homes Were Built in Essex County, NY: 4.8% Built Since 2010](year-homes-were-built-essex-county-ny.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/essex-county-ny>
+- [Year Homes Were Built in Evanston, WY: 6.3% Built Since 2010](year-homes-were-built-evanston-wy.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/evanston-wy>
+- [Year Homes Were Built in Exton, PA: 25.5% Built Since 2010](year-homes-were-built-exton-pa.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/exton-pa>
+- [Year Homes Were Built in Fairwood, MD: 42.6% Built Since 2010](year-homes-were-built-fairwood-md.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/fairwood-md>
+- [Year Homes Were Built in Faribault County, MN: 1.9% Built Since 2010](year-homes-were-built-faribault-county-mn.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/faribault-county-mn>
+- [Year Homes Were Built in Fayette County, OH: 4.6% Built Since 2010](year-homes-were-built-fayette-county-oh.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/fayette-county-oh>
+- [Year Homes Were Built in Fergus County, MT: 6.7% Built Since 2010](year-homes-were-built-fergus-county-mt.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/fergus-county-mt>
+- [Year Homes Were Built in Florence County, SC: 11.3% Built Since 2010](year-homes-were-built-florence-county-sc.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/florence-county-sc>
+- [Year Homes Were Built in Floyd County, IA: 4.4% Built Since 2010](year-homes-were-built-floyd-county-ia.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/floyd-county-ia>
+- [Year Homes Were Built in Forrest City, AR: 1.4% Built Since 2010](year-homes-were-built-forrest-city-ar.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/forrest-city-ar>
+- [Year Homes Were Built in Fort Kent, ME: 5.5% Built Since 2010](year-homes-were-built-fort-kent-me.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/fort-kent-me>
+- [Year Homes Were Built in Fountain Hills, AZ: 7.9% Built Since 2010](year-homes-were-built-fountain-hills-az.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/fountain-hills-az>
+- [Year Homes Were Built in Franklin Center, NJ: 28.8% Built Since 2010](year-homes-were-built-franklin-center-nj.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/franklin-center-nj>
+- [Year Homes Were Built in Franklin County, VT: 11.6% Built Since 2010](year-homes-were-built-franklin-county-vt.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/franklin-county-vt>
+- [Year Homes Were Built in Frazer, PA: 31.8% Built Since 2010](year-homes-were-built-frazer-pa.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/frazer-pa>
+- [Year Homes Were Built in Frio County, TX: 15.8% Built Since 2010](year-homes-were-built-frio-county-tx.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/frio-county-tx>
+- [Year Homes Were Built in Fulton County, IN: 3.4% Built Since 2010](year-homes-were-built-fulton-county-in.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/fulton-county-in>
+- [Year Homes Were Built in Gallia County, OH: 8.4% Built Since 2010](year-homes-were-built-gallia-county-oh.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/gallia-county-oh>
+- [Year Homes Were Built in Gardere, LA: 32.8% Built Since 2010](year-homes-were-built-gardere-la.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/gardere-la>
+- [Year Homes Were Built in Gastonia, NC: 12.8% Built Since 2010](year-homes-were-built-gastonia-nc.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/gastonia-nc>
+- [Year Homes Were Built in Geneva, NE: 5.1% Built Since 2010](year-homes-were-built-geneva-ne.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/geneva-ne>
+- [Year Homes Were Built in Gillespie County, TX: 19.2% Built Since 2010](year-homes-were-built-gillespie-county-tx.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/gillespie-county-tx>
+- [Year Homes Were Built in Glasgow, DE: 7.6% Built Since 2010](year-homes-were-built-glasgow-de.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/glasgow-de>
+- [Year Homes Were Built in Goffstown, NH: 1.5% Built Since 2010](year-homes-were-built-goffstown-nh.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/goffstown-nh>
+- [Year Homes Were Built in Goliad County, TX: 17.8% Built Since 2010](year-homes-were-built-goliad-county-tx.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/goliad-county-tx>
+- [Year Homes Were Built in Grafton County, NH: 7.4% Built Since 2010](year-homes-were-built-grafton-county-nh.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/grafton-county-nh>
+- [Year Homes Were Built in Grand Forks County, ND: 17.3% Built Since 2010](year-homes-were-built-grand-forks-county-nd.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/grand-forks-county-nd>
+- [Year Homes Were Built in Grant County, OR: 6.5% Built Since 2010](year-homes-were-built-grant-county-or.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/grant-county-or>
+- [Year Homes Were Built in Gray County, KS: 8.2% Built Since 2010](year-homes-were-built-gray-county-ks.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/gray-county-ks>
+- [Year Homes Were Built in Greenbrier County, WV: 6.7% Built Since 2010](year-homes-were-built-greenbrier-county-wv.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/greenbrier-county-wv>
+- [Year Homes Were Built in Greene County, PA: 5.5% Built Since 2010](year-homes-were-built-greene-county-pa.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/greene-county-pa>
+- [Year Homes Were Built in Greenwood, SC: 5.1% Built Since 2010](year-homes-were-built-greenwood-sc.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/greenwood-sc>
+- [Year Homes Were Built in Griffith, IN: 2.7% Built Since 2010](year-homes-were-built-griffith-in.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/griffith-in>
+- [Year Homes Were Built in Gwinnett County, GA: 15.9% Built Since 2010](year-homes-were-built-gwinnett-county-ga.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/gwinnett-county-ga>
+- [Year Homes Were Built in Haleiwa, HI: 6.4% Built Since 2010](year-homes-were-built-haleiwa-hi.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/haleiwa-hi>
+- [Year Homes Were Built in Hampden, ME: 7.7% Built Since 2010](year-homes-were-built-hampden-me.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/hampden-me>
+- [Year Homes Were Built in Hamtramck, MI: 1.3% Built Since 2010](year-homes-were-built-hamtramck-mi.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/hamtramck-mi>
+- [Year Homes Were Built in Hardee County, FL: 9.3% Built Since 2010](year-homes-were-built-hardee-county-fl.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/hardee-county-fl>
+- [Year Homes Were Built in Harding County, SD: 7.6% Built Since 2010](year-homes-were-built-harding-county-sd.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/harding-county-sd>
+- [Year Homes Were Built in Harrison County, KY: 6.2% Built Since 2010](year-homes-were-built-harrison-county-ky.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/harrison-county-ky>
+- [Year Homes Were Built in Hart County, KY: 12.6% Built Since 2010](year-homes-were-built-hart-county-ky.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/hart-county-ky>
+- [Year Homes Were Built in Hawthorn Woods, IL: 21.8% Built Since 2010](year-homes-were-built-hawthorn-woods-il.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/hawthorn-woods-il>
+- [Year Homes Were Built in Haywood County, NC: 8.6% Built Since 2010](year-homes-were-built-haywood-county-nc.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/haywood-county-nc>
+- [Year Homes Were Built in Hempstead County, AR: 8.8% Built Since 2010](year-homes-were-built-hempstead-county-ar.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/hempstead-county-ar>
+- [Year Homes Were Built in Hennepin County, MN: 10.9% Built Since 2010](year-homes-were-built-hennepin-county-mn.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/hennepin-county-mn>
+- [Year Homes Were Built in Hertford County, NC: 6.6% Built Since 2010](year-homes-were-built-hertford-county-nc.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/hertford-county-nc>
+- [Year Homes Were Built in Hidalgo County, NM: 5.6% Built Since 2010](year-homes-were-built-hidalgo-county-nm.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/hidalgo-county-nm>
+- [Year Homes Were Built in Hillview, KY: 11.2% Built Since 2010](year-homes-were-built-hillview-ky.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/hillview-ky>
+- [Year Homes Were Built in Hockessin, DE: 1.2% Built Since 2010](year-homes-were-built-hockessin-de.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/hockessin-de>
+- [Year Homes Were Built in Holt County, MO: 8.6% Built Since 2010](year-homes-were-built-holt-county-mo.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/holt-county-mo>
+- [Year Homes Were Built in Hood County, TX: 25.6% Built Since 2010](year-homes-were-built-hood-county-tx.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/hood-county-tx>
+- [Year Homes Were Built in Hot Spring County, AR: 12.7% Built Since 2010](year-homes-were-built-hot-spring-county-ar.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/hot-spring-county-ar>
+- [Year Homes Were Built in Houston County, MN: 6.4% Built Since 2010](year-homes-were-built-houston-county-mn.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/houston-county-mn>
+- [Year Homes Were Built in Humboldt County, CA: 6.2% Built Since 2010](year-homes-were-built-humboldt-county-ca.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/humboldt-county-ca>
+- [Year Homes Were Built in Huntington, IN: 6.5% Built Since 2010](year-homes-were-built-huntington-in.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/huntington-in>
+- [Year Homes Were Built in Incline Village, NV: 3.6% Built Since 2010](year-homes-were-built-incline-village-nv.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/incline-village-nv>
+- [Year Homes Were Built in Indianola, IA: 14.3% Built Since 2010](year-homes-were-built-indianola-ia.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/indianola-ia>
+- [Year Homes Were Built in Iron River, MI: 0.0% Built Since 2010](year-homes-were-built-iron-river-mi.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/iron-river-mi>
+- [Year Homes Were Built in Iselin, NJ: 4.0% Built Since 2010](year-homes-were-built-iselin-nj.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/iselin-nj>
+- [Year Homes Were Built in Jackson County, NC: 10.1% Built Since 2010](year-homes-were-built-jackson-county-nc.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/jackson-county-nc>
+- [Year Homes Were Built in Jackson Parish, LA: 10.7% Built Since 2010](year-homes-were-built-jackson-parish-la.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/jackson-parish-la>
+- [Year Homes Were Built in Jasper, IN: 11.8% Built Since 2010](year-homes-were-built-jasper-in.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/jasper-in>
+- [Year Homes Were Built in Jefferson County, IL: 5.9% Built Since 2010](year-homes-were-built-jefferson-county-il.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/jefferson-county-il>
+- [Year Homes Were Built in Jenkins County, GA: 6.5% Built Since 2010](year-homes-were-built-jenkins-county-ga.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/jenkins-county-ga>
+- [Year Homes Were Built in Jim Hogg County, TX: 12.4% Built Since 2010](year-homes-were-built-jim-hogg-county-tx.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/jim-hogg-county-tx>
+- [Year Homes Were Built in Johnstown, PA: 0.9% Built Since 2010](year-homes-were-built-johnstown-pa.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/johnstown-pa>
+- [Year Homes Were Built in Juab County, UT: 17.7% Built Since 2010](year-homes-were-built-juab-county-ut.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/juab-county-ut>
+- [Year Homes Were Built in Kandiyohi County, MN: 7.6% Built Since 2010](year-homes-were-built-kandiyohi-county-mn.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/kandiyohi-county-mn>
+- [Year Homes Were Built in Karns, TN: 30.0% Built Since 2010](year-homes-were-built-karns-tn.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/karns-tn>
+- [Year Homes Were Built in Kenai, AK: 13.5% Built Since 2010](year-homes-were-built-kenai-ak.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/kenai-ak>
+- [Year Homes Were Built in Kennewick, WA: 12.8% Built Since 2010](year-homes-were-built-kennewick-wa.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/kennewick-wa>
+- [Year Homes Were Built in Kewaunee County, WI: 5.7% Built Since 2010](year-homes-were-built-kewaunee-county-wi.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/kewaunee-county-wi>
+- [Year Homes Were Built in Kimberly, AL: 30.3% Built Since 2010](year-homes-were-built-kimberly-al.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/kimberly-al>
+- [Year Homes Were Built in Kiowa County, CO: 2.0% Built Since 2010](year-homes-were-built-kiowa-county-co.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/kiowa-county-co>
+- [Year Homes Were Built in Kittitas County, WA: 16.8% Built Since 2010](year-homes-were-built-kittitas-county-wa.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/kittitas-county-wa>
+- [Year Homes Were Built in Kootenai County, ID: 22.7% Built Since 2010](year-homes-were-built-kootenai-county-id.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/kootenai-county-id>
+- [Year Homes Were Built in La Follette, TN: 1.6% Built Since 2010](year-homes-were-built-la-follette-tn.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/la-follette-tn>
+- [Year Homes Were Built in Lafayette County, WI: 6.1% Built Since 2010](year-homes-were-built-lafayette-county-wi.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/lafayette-county-wi>
+- [Year Homes Were Built in Lake County, CA: 5.3% Built Since 2010](year-homes-were-built-lake-county-ca.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/lake-county-ca>
+- [Year Homes Were Built in Lakeland, TN: 21.7% Built Since 2010](year-homes-were-built-lakeland-tn.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/lakeland-tn>
+- [Year Homes Were Built in Lamar County, GA: 7.3% Built Since 2010](year-homes-were-built-lamar-county-ga.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/lamar-county-ga>
+- [Year Homes Were Built in Lansdale, PA: 8.9% Built Since 2010](year-homes-were-built-lansdale-pa.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/lansdale-pa>
+- [Year Homes Were Built in Larimer County, CO: 20.3% Built Since 2010](year-homes-were-built-larimer-county-co.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/larimer-county-co>
+- [Year Homes Were Built in Laurel, MS: 9.9% Built Since 2010](year-homes-were-built-laurel-ms.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/laurel-ms>
+- [Year Homes Were Built in Lawrence County, OH: 7.3% Built Since 2010](year-homes-were-built-lawrence-county-oh.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/lawrence-county-oh>
+- [Year Homes Were Built in Leavenworth, KS: 6.3% Built Since 2010](year-homes-were-built-leavenworth-ks.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/leavenworth-ks>
+- [Year Homes Were Built in Lee County, FL: 15.7% Built Since 2010](year-homes-were-built-lee-county-fl.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/lee-county-fl>
+- [Year Homes Were Built in Lemmon Valley, NV: 7.0% Built Since 2010](year-homes-were-built-lemmon-valley-nv.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/lemmon-valley-nv>
+- [Year Homes Were Built in Leslie County, KY: 5.2% Built Since 2010](year-homes-were-built-leslie-county-ky.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/leslie-county-ky>
+- [Year Homes Were Built in Lexington, NC: 4.7% Built Since 2010](year-homes-were-built-lexington-nc.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/lexington-nc>
+- [Year Homes Were Built in Licking County, OH: 8.3% Built Since 2010](year-homes-were-built-licking-county-oh.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/licking-county-oh>
+- [Year Homes Were Built in Lincoln County, TN: 11.2% Built Since 2010](year-homes-were-built-lincoln-county-tn.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/lincoln-county-tn>
+- [Year Homes Were Built in Lincoln Park, NY: 20.5% Built Since 2010](year-homes-were-built-lincoln-park-ny.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/lincoln-park-ny>
+- [Year Homes Were Built in Littleton, CO: 10.0% Built Since 2010](year-homes-were-built-littleton-co.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/littleton-co>
+- [Year Homes Were Built in Llano County, TX: 15.0% Built Since 2010](year-homes-were-built-llano-county-tx.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/llano-county-tx>
+- [Year Homes Were Built in Long Beach, MS: 12.6% Built Since 2010](year-homes-were-built-long-beach-ms.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/long-beach-ms>
+- [Year Homes Were Built in Loogootee, IN: 0.6% Built Since 2010](year-homes-were-built-loogootee-in.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/loogootee-in>
+- [Year Homes Were Built in Lowell, AR: 28.9% Built Since 2010](year-homes-were-built-lowell-ar.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/lowell-ar>
+- [Year Homes Were Built in Luling, LA: 14.4% Built Since 2010](year-homes-were-built-luling-la.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/luling-la>
+- [Year Homes Were Built in Macon-Bibb County, GA: 8.8% Built Since 2010](year-homes-were-built-macon-bibb-county-ga.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/macon-bibb-county-ga>
+- [Year Homes Were Built in Madison County, AR: 16.7% Built Since 2010](year-homes-were-built-madison-county-ar.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/madison-county-ar>
+- [Year Homes Were Built in Madison, SD: 7.2% Built Since 2010](year-homes-were-built-madison-sd.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/madison-sd>
+- [Year Homes Were Built in Maize, KS: 55.0% Built Since 2010](year-homes-were-built-maize-ks.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/maize-ks>
+- [Year Homes Were Built in Manhattan, IL: 30.7% Built Since 2010](year-homes-were-built-manhattan-il.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/manhattan-il>
+- [Year Homes Were Built in Mapleton, UT: 39.0% Built Since 2010](year-homes-were-built-mapleton-ut.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/mapleton-ut>
+- [Year Homes Were Built in Marion County, MO: 7.6% Built Since 2010](year-homes-were-built-marion-county-mo.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/marion-county-mo>
+- [Year Homes Were Built in Marked Tree, AR: 0.7% Built Since 2010](year-homes-were-built-marked-tree-ar.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/marked-tree-ar>
+- [Year Homes Were Built in Martin County, IN: 6.3% Built Since 2010](year-homes-were-built-martin-county-in.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/martin-county-in>
+- [Year Homes Were Built in Maryville, TN: 20.8% Built Since 2010](year-homes-were-built-maryville-tn.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/maryville-tn>
+- [Year Homes Were Built in Mayfield, KY: 3.5% Built Since 2010](year-homes-were-built-mayfield-ky.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/mayfield-ky>
+- [Year Homes Were Built in McCook, NE: 0.8% Built Since 2010](year-homes-were-built-mccook-ne.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/mccook-ne>
+- [Year Homes Were Built in McKinley County, NM: 8.3% Built Since 2010](year-homes-were-built-mckinley-county-nm.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/mckinley-county-nm>
+- [Year Homes Were Built in McNair, VA: 26.2% Built Since 2010](year-homes-were-built-mcnair-va.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/mcnair-va>
+- [Year Homes Were Built in Medina, MN: 32.1% Built Since 2010](year-homes-were-built-medina-mn.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/medina-mn>
+- [Year Homes Were Built in Mena, AR: 1.6% Built Since 2010](year-homes-were-built-mena-ar.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/mena-ar>
+- [Year Homes Were Built in Meredith, NH: 6.3% Built Since 2010](year-homes-were-built-meredith-nh.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/meredith-nh>
+- [Year Homes Were Built in Mesa County, CO: 11.4% Built Since 2010](year-homes-were-built-mesa-county-co.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/mesa-county-co>
+- [Year Homes Were Built in Middleton, ID: 47.4% Built Since 2010](year-homes-were-built-middleton-id.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/middleton-id>
+- [Year Homes Were Built in Midlothian, IL: 0.0% Built Since 2010](year-homes-were-built-midlothian-il.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/midlothian-il>
+- [Year Homes Were Built in Miller County, GA: 13.1% Built Since 2010](year-homes-were-built-miller-county-ga.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/miller-county-ga>
+- [Year Homes Were Built in Milton, DE: 26.6% Built Since 2010](year-homes-were-built-milton-de.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/milton-de>
+- [Year Homes Were Built in Minnetrista, MN: 28.2% Built Since 2010](year-homes-were-built-minnetrista-mn.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/minnetrista-mn>
+- [Year Homes Were Built in Missoula County, MT: 15.7% Built Since 2010](year-homes-were-built-missoula-county-mt.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/missoula-county-mt>
+- [Year Homes Were Built in Mono County, CA: 2.5% Built Since 2010](year-homes-were-built-mono-county-ca.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/mono-county-ca>
+- [Year Homes Were Built in Monroe County, MO: 7.2% Built Since 2010](year-homes-were-built-monroe-county-mo.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/monroe-county-mo>
+- [Year Homes Were Built in Montgomery County, AR: 9.2% Built Since 2010](year-homes-were-built-montgomery-county-ar.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/montgomery-county-ar>
+- [Year Homes Were Built in Montgomery County, OH: 3.7% Built Since 2010](year-homes-were-built-montgomery-county-oh.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/montgomery-county-oh>
+- [Year Homes Were Built in Mooresville, NC: 37.7% Built Since 2010](year-homes-were-built-mooresville-nc.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/mooresville-nc>
+- [Year Homes Were Built in Morgan County, KY: 16.3% Built Since 2010](year-homes-were-built-morgan-county-ky.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/morgan-county-ky>
