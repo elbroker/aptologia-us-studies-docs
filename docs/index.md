@@ -26752,3 +26752,19 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Year Homes Were Built in Yancey County, NC: 9.1% Built Since 2010](year-homes-were-built-yancey-county-nc.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/yancey-county-nc>
 - [Year Homes Were Built in York, PA: 1.7% Built Since 2010](year-homes-were-built-york-pa.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/york-pa>
 - [Year Homes Were Built in Zachary, LA: 33.9% Built Since 2010](year-homes-were-built-zachary-la.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/zachary-la>
+- [Where New Residents Come From in Sussex County, DE](where-new-residents-come-from-sussex-county-de.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/sussex-county-de>
+- [Where New Residents Come From in Taney County, MO](where-new-residents-come-from-taney-county-mo.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/taney-county-mo>
+- [Where New Residents Come From in Tiverton, RI: 3.8% Came From Another State](where-new-residents-come-from-tiverton-ri.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/tiverton-ri>
+- [Why Homes Sit Empty in ZIP Code 97306 (Salem, OR): 0.0% Are Seasonal](why-homes-sit-empty-97306.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/97306>
+- [Why Homes Sit Empty in Hertford County, NC: 9.3% Are Seasonal](why-homes-sit-empty-hertford-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hertford-county-nc>
+- [Why Homes Sit Empty in Hood River County, OR: 30.9% Are Seasonal](why-homes-sit-empty-hood-river-county-or.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hood-river-county-or>
+- [Why Homes Sit Empty in Lewis County, NY: 78.3% Are Seasonal](why-homes-sit-empty-lewis-county-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lewis-county-ny>
+- [Why Homes Sit Empty in Martin County, FL: 66.9% Are Seasonal](why-homes-sit-empty-martin-county-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/martin-county-fl>
+- [Why Homes Sit Empty in Montgomery County, AR: 53.9% Are Seasonal](why-homes-sit-empty-montgomery-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/montgomery-county-ar>
+- [Why Homes Sit Empty in Park County, CO: 91.2% Are Seasonal](why-homes-sit-empty-park-county-co.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/park-county-co>
+- [Why Homes Sit Empty in Tahoma, CA: 96.9% Are Seasonal](why-homes-sit-empty-tahoma-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tahoma-ca>
+- [Year Homes Were Built in ZIP Code 17404 (York, PA): 4.2% Built Since 2010](year-homes-were-built-17404.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/17404>
+- [Year Homes Were Built in ZIP Code 29223 (Columbia, SC): 10.9% Built Since 2010](year-homes-were-built-29223.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/29223>
+- [Year Homes Were Built in ZIP Code 53225 (Milwaukee, WI): 0.6% Built Since 2010](year-homes-were-built-53225.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/53225>
+- [Year Homes Were Built in ZIP Code 55443 (Minneapolis, MN)](year-homes-were-built-55443.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55443>
+- [Year Homes Were Built in Bastrop, LA: 1.5% Built Since 2010](year-homes-were-built-bastrop-la.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/bastrop-la>
