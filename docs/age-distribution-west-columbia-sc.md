@@ -1,0 +1,110 @@
+---
+title: "Age Distribution in West Columbia, SC: 21.9% Are 65 or Older"
+description: "In West Columbia, SC, 21.9% of residents are 65 or older. That is 4.7 percentage points above the U.S. share (17.2%). It also stands out on “Under 18”"
+---
+
+# Age Distribution in West Columbia, SC: 21.9% Are 65 or Older
+
+In West Columbia, SC, 21.9% of residents are 65 or older. That is 4.7 percentage points above the U.S. share (17.2%). It also stands out on “Under 18”…
+
+# Age Distribution in West Columbia, SC
+
+In West Columbia, SC, 21.9% of residents are 65 or older. That is 4.7 percentage points above the U.S. share (17.2%).
+
+It also stands out on “Under 18”: 17.1%, against 22.0% nationwide.
+
+West Columbia has the 101st highest share of 334 South Carolina cities and towns.
+
+## How it compares
+
+West Columbia 21.9% Lexington County 17.1% South Carolina 18.9% United States 17.2%
+
+## The full picture in West Columbia
+
+The dark line marks the U.S. share.
+
+Under 18 17.1% 18–24 10.8% 25–34 16.9% 35–44 12.7% 45–54 9.5% 55–64 11.3% 65–74 10.7% 75–84 6.0% 85 and older 5.2% Group Residents Share South Carolina U.S.
+
+Under 18 3,071 17.1% 21.4% 22.0%
+
+18–24 1,937 10.8% 9.1% 9.1%
+
+25–34 3,028 16.9% 12.8% 13.7%
+
+35–44 2,276 12.7% 12.5% 13.2%
+
+45–54 1,699 9.5% 12.0% 12.2%
+
+55–64 2,024 11.3% 13.2% 12.7%
+
+65–74 1,918 10.7% 11.4% 10.2%
+
+75–84 1,084 6.0% 5.7% 5.1%
+
+85 and older 926 5.2% 1.8% 1.9%
+
+## Where West Columbia falls among South Carolina cities and towns
+
+Each bar counts South Carolina cities and towns. The purple bar is where West Columbia falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 204 South Carolina cities and towns with 1,000 or more residents, those with a higher share of vacant homes kept for seasonal use tend to have a higher share of residents 65 or older (correlation 0.67). West Columbia's share of vacant homes kept for seasonal use is 3.6%. Going by that alone, you would expect its share of residents 65 or older to be about 15.9%. It is 21.9%.
+
+↑ Share of residents 65 or older (4.6% to 51.1%) Share of vacant homes kept for seasonal use (0.0% to 92.0%) → Each dot is one of the South Carolina cities and towns. The purple dot is West Columbia. Two things moving together does not mean one causes the other.
+
+## West Columbia's statistical twins
+
+We compared West Columbia with 267 other South Carolina cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Spartanburg.
+
+City or town Residents Share of residents 65 or older
+
+West Columbia 17,963 21.9%
+
+Spartanburg 38,910 17.3%
+
+Anderson 30,051 17.1%
+
+Florence 40,408 17.8%
+
+Rock Hill 75,259 14.5%
+
+Cayce 13,741 17.6%
+
+## What else is unusual about West Columbia
+
+Measure West Columbia Against U.S. cities and towns
+
+Share of one-person households 43.8% higher than about 94%
+
+## Highest and lowest in Lexington County
+
+City or town Share of residents 65 or older
+
+Pine Ridge 24.5%
+
+West Columbia 21.9%
+
+Chapin 21.8%
+
+Summit 20.6%
+
+Seven Oaks 20.3%
+
+Gilbert 12.6%
+
+Red Bank 12.6%
+
+Springdale 11.8%
+
+Pelion 7.9%
+
+White Knoll 6.5%
+
+18 cities and towns in Lexington County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/west-columbia-sc](https://www.aptologia.com/us/studies/age-distribution/west-columbia-sc)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
