@@ -1,0 +1,86 @@
+---
+title: "Median Age in Santa Rosa, CA: 41.2 years"
+description: "The median age in Santa Rosa, CA is 41.2 years. That is 2.3 years above the U.S. figure (38.9 years). Men and boys have a median age of 39.8; women an"
+---
+
+# Median Age in Santa Rosa, CA: 41.2 years
+
+The median age in Santa Rosa, CA is 41.2 years. That is 2.3 years above the U.S. figure (38.9 years). Men and boys have a median age of 39.8; women and…
+
+# Median Age in Santa Rosa, CA
+
+The median age in Santa Rosa, CA is 41.2 years. That is 2.3 years above the U.S. figure (38.9 years).
+
+Men and boys have a median age of 39.8; women and girls, 42.4.
+
+## How it compares
+
+Santa Rosa 41.2 years Sonoma County 42.9 years California 37.9 years United States 38.9 years
+
+## Men and women
+
+Group Santa Rosa California U.S.
+
+Men and boys 39.8 37.0 37.8
+
+Women and girls 42.4 38.8 40.0
+
+## Where Santa Rosa falls among California cities and towns
+
+Each bar counts California cities and towns. The purple bar is where Santa Rosa falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 772 California cities and towns with 1,000 or more residents, those with a higher share of vacant homes kept for seasonal use tend to have a higher median age (correlation 0.55). Santa Rosa's share of vacant homes kept for seasonal use is 12.5%. Going by that alone, you would expect its median age to be about 38.8 years. It is 41.2 years, close to what you would expect.
+
+↑ Median age (24.8 years to 66.9 years) Share of vacant homes kept for seasonal use (0.0% to 95.8%) → Each dot is one of the California cities and towns; 258 of 772 are drawn. The purple dot is Santa Rosa. Two things moving together does not mean one causes the other.
+
+## Santa Rosa's statistical twins
+
+We compared Santa Rosa with 1,061 other California cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Napa.
+
+City or town Residents Median age
+
+Santa Rosa 177,090 41.2 years
+
+Napa 78,239 41.5 years
+
+San Buenaventura (Ventura) 109,857 41.3 years
+
+Monrovia 37,571 38.3 years
+
+Rohnert Park 44,575 35.3 years
+
+El Paso de Robles (Paso Robles) 31,446 38.7 years
+
+## Highest and lowest in Sonoma County
+
+City or town Median age
+
+Temelec 74.6 years
+
+Sea Ranch 70.2 years
+
+Geyserville 63.4 years
+
+Monte Rio 62.9 years
+
+Glen Ellen 59.3 years
+
+Larkfield-Wikiup 39.2 years
+
+Cotati 38.5 years
+
+Rohnert Park 35.3 years
+
+Petaluma Center 25.1 years
+
+Sonoma State University 19.6 years
+
+28 cities and towns in Sonoma County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/median-age/santa-rosa-ca](https://www.aptologia.com/us/studies/median-age/santa-rosa-ca)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
