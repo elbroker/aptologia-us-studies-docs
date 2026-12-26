@@ -1,0 +1,86 @@
+---
+title: "Median Age in ZIP Code 03303 (Concord, NH): 42.7 years"
+description: "The median age in ZIP Code 03303 (Concord, NH) is 42.7 years. That is 3.8 years above the U.S. figure (38.9 years). Men and boys have a median age of "
+---
+
+# Median Age in ZIP Code 03303 (Concord, NH): 42.7 years
+
+The median age in ZIP Code 03303 (Concord, NH) is 42.7 years. That is 3.8 years above the U.S. figure (38.9 years). Men and boys have a median age of 40.5…
+
+# Median Age in ZIP Code 03303 (Concord, NH)
+
+The median age in ZIP Code 03303 (Concord, NH) is 42.7 years. That is 3.8 years above the U.S. figure (38.9 years).
+
+Men and boys have a median age of 40.5; women and girls, 44.4.
+
+## How it compares
+
+ZIP 03303 42.7 years Merrimack County 42.9 years New Hampshire 43.3 years United States 38.9 years
+
+## Men and women
+
+Group ZIP 03303 New Hampshire U.S.
+
+Men and boys 40.5 42.2 37.8
+
+Women and girls 44.4 44.5 40.0
+
+## Where ZIP 03303 falls among New Hampshire ZIP codes
+
+Each bar counts New Hampshire ZIP codes. The purple bar is where ZIP 03303 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 150 New Hampshire ZIP codes with 1,000 or more residents, those with a higher share of vacant homes kept for seasonal use tend to have a higher median age (correlation 0.48). ZIP 03303's share of vacant homes kept for seasonal use is 69.8%. Going by that alone, you would expect its median age to be about 47.2 years. It is 42.7 years.
+
+↑ Median age (23.5 years to 61.8 years) Share of vacant homes kept for seasonal use (0.0% to 100.0%) → Each dot is one of the New Hampshire ZIP codes. The purple dot is ZIP 03303. Two things moving together does not mean one causes the other.
+
+## ZIP 03303's statistical twins
+
+We compared ZIP 03303 with 198 other New Hampshire ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 03246.
+
+ZIP code Residents Median age
+
+ZIP 03303 16,571 42.7 years
+
+ZIP 03246 17,103 45.3 years
+
+ZIP 03867 22,732 44.0 years
+
+ZIP 03038 34,474 40.3 years
+
+ZIP 03276 9,015 45.8 years
+
+ZIP 03275 12,205 40.4 years
+
+## Highest and lowest in Merrimack County
+
+ZIP code Median age
+
+ZIP 03255 53.4 years
+
+ZIP 03287 53.0 years
+
+ZIP 03268 51.8 years
+
+ZIP 03257 50.9 years
+
+ZIP 03307 49.4 years
+
+ZIP 03304 41.5 years
+
+ZIP 03106 41.3 years
+
+ZIP 03275 40.4 years
+
+ZIP 03301 40.4 years
+
+ZIP 03242 31.1 years
+
+25 ZIP codes in Merrimack County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/median-age/03303](https://www.aptologia.com/us/studies/median-age/03303)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
