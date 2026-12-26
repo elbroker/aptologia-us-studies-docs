@@ -19482,3 +19482,303 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [What People Do for Work in ZIP Code 46205 (Indianapolis, IN)](occupations-46205.md) — source: <https://www.aptologia.com/us/studies/occupations/46205>
 - [What People Do for Work in ZIP Code 46237 (Indianapolis, IN)](occupations-46237.md) — source: <https://www.aptologia.com/us/studies/occupations/46237>
 - [What People Do for Work in ZIP Code 46825 (Fort Wayne, IN)](occupations-46825.md) — source: <https://www.aptologia.com/us/studies/occupations/46825>
+- [What People Do for Work in ZIP Code 47374 (Richmond, IN)](occupations-47374.md) — source: <https://www.aptologia.com/us/studies/occupations/47374>
+- [What People Do for Work in ZIP Code 48104 (Ann Arbor, MI)](occupations-48104.md) — source: <https://www.aptologia.com/us/studies/occupations/48104>
+- [What People Do for Work in ZIP Code 48183 (Trenton, MI)](occupations-48183.md) — source: <https://www.aptologia.com/us/studies/occupations/48183>
+- [What People Do for Work in ZIP Code 48439 (Grand Blanc, MI)](occupations-48439.md) — source: <https://www.aptologia.com/us/studies/occupations/48439>
+- [What People Do for Work in ZIP Code 49120 (Niles, MI)](occupations-49120.md) — source: <https://www.aptologia.com/us/studies/occupations/49120>
+- [What People Do for Work in ZIP Code 50014 (Ames, IA)](occupations-50014.md) — source: <https://www.aptologia.com/us/studies/occupations/50014>
+- [What People Do for Work in ZIP Code 50211 (Norwalk, IA)](occupations-50211.md) — source: <https://www.aptologia.com/us/studies/occupations/50211>
+- [What People Do for Work in ZIP Code 50701 (Waterloo, IA)](occupations-50701.md) — source: <https://www.aptologia.com/us/studies/occupations/50701>
+- [What People Do for Work in ZIP Code 51503 (Council Bluffs, IA)](occupations-51503.md) — source: <https://www.aptologia.com/us/studies/occupations/51503>
+- [What People Do for Work in ZIP Code 52761 (Muscatine, IA)](occupations-52761.md) — source: <https://www.aptologia.com/us/studies/occupations/52761>
+- [What People Do for Work in ZIP Code 53140 (Kenosha, WI)](occupations-53140.md) — source: <https://www.aptologia.com/us/studies/occupations/53140>
+- [What People Do for Work in ZIP Code 53221 (Milwaukee, WI)](occupations-53221.md) — source: <https://www.aptologia.com/us/studies/occupations/53221>
+- [What People Do for Work in ZIP Code 53590 (Sun Prairie, WI)](occupations-53590.md) — source: <https://www.aptologia.com/us/studies/occupations/53590>
+- [What People Do for Work in ZIP Code 54701 (Eau Claire, WI)](occupations-54701.md) — source: <https://www.aptologia.com/us/studies/occupations/54701>
+- [What People Do for Work in ZIP Code 54956 (Neenah, WI)](occupations-54956.md) — source: <https://www.aptologia.com/us/studies/occupations/54956>
+- [What People Do for Work in ZIP Code 55122 (Saint Paul, MN)](occupations-55122.md) — source: <https://www.aptologia.com/us/studies/occupations/55122>
+- [What People Do for Work in ZIP Code 55330 (Elk River, MN)](occupations-55330.md) — source: <https://www.aptologia.com/us/studies/occupations/55330>
+- [What People Do for Work in ZIP Code 55432 (Minneapolis, MN)](occupations-55432.md) — source: <https://www.aptologia.com/us/studies/occupations/55432>
+- [What People Do for Work in ZIP Code 55987 (Winona, MN)](occupations-55987.md) — source: <https://www.aptologia.com/us/studies/occupations/55987>
+- [What People Do for Work in ZIP Code 57042 (Madison, SD)](occupations-57042.md) — source: <https://www.aptologia.com/us/studies/occupations/57042>
+- [What People Do for Work in ZIP Code 57106 (Sioux Falls, SD)](occupations-57106.md) — source: <https://www.aptologia.com/us/studies/occupations/57106>
+- [What People Do for Work in ZIP Code 57451 (Ipswich, SD)](occupations-57451.md) — source: <https://www.aptologia.com/us/studies/occupations/57451>
+- [What People Do for Work in ZIP Code 57701 (Rapid City, SD)](occupations-57701.md) — source: <https://www.aptologia.com/us/studies/occupations/57701>
+- [What People Do for Work in ZIP Code 58053 (Lidgerwood, ND)](occupations-58053.md) — source: <https://www.aptologia.com/us/studies/occupations/58053>
+- [What People Do for Work in ZIP Code 58202 (Grand Forks, ND)](occupations-58202.md) — source: <https://www.aptologia.com/us/studies/occupations/58202>
+- [What People Do for Work in ZIP Code 58433 (Edgeley, ND)](occupations-58433.md) — source: <https://www.aptologia.com/us/studies/occupations/58433>
+- [What People Do for Work in ZIP Code 58554 (Mandan, ND)](occupations-58554.md) — source: <https://www.aptologia.com/us/studies/occupations/58554>
+- [What People Do for Work in ZIP Code 58854 (Watford City, ND)](occupations-58854.md) — source: <https://www.aptologia.com/us/studies/occupations/58854>
+- [What People Do for Work in ZIP Code 59102 (Billings, MT)](occupations-59102.md) — source: <https://www.aptologia.com/us/studies/occupations/59102>
+- [What People Do for Work in ZIP Code 59602 (Helena, MT)](occupations-59602.md) — source: <https://www.aptologia.com/us/studies/occupations/59602>
+- [What People Do for Work in ZIP Code 59729 (Ennis, MT)](occupations-59729.md) — source: <https://www.aptologia.com/us/studies/occupations/59729>
+- [What People Do for Work in ZIP Code 59875 (Victor, MT)](occupations-59875.md) — source: <https://www.aptologia.com/us/studies/occupations/59875>
+- [What People Do for Work in ZIP Code 60016 (Des Plaines, IL)](occupations-60016.md) — source: <https://www.aptologia.com/us/studies/occupations/60016>
+- [What People Do for Work in ZIP Code 60462 (Orland Park, IL)](occupations-60462.md) — source: <https://www.aptologia.com/us/studies/occupations/60462>
+- [What People Do for Work in ZIP Code 60610 (Chicago, IL)](occupations-60610.md) — source: <https://www.aptologia.com/us/studies/occupations/60610>
+- [What People Do for Work in ZIP Code 60644 (Chicago, IL)](occupations-60644.md) — source: <https://www.aptologia.com/us/studies/occupations/60644>
+- [What People Do for Work in ZIP Code 61554 (Pekin, IL)](occupations-61554.md) — source: <https://www.aptologia.com/us/studies/occupations/61554>
+- [What People Do for Work in ZIP Code 63128 (Saint Louis, MO)](occupations-63128.md) — source: <https://www.aptologia.com/us/studies/occupations/63128>
+- [What People Do for Work in ZIP Code 63379 (Troy, MO)](occupations-63379.md) — source: <https://www.aptologia.com/us/studies/occupations/63379>
+- [What People Do for Work in ZIP Code 64152 (Kansas City, MO)](occupations-64152.md) — source: <https://www.aptologia.com/us/studies/occupations/64152>
+- [What People Do for Work in ZIP Code 65251 (Fulton, MO)](occupations-65251.md) — source: <https://www.aptologia.com/us/studies/occupations/65251>
+- [What People Do for Work in ZIP Code 66101 (Kansas City, KS)](occupations-66101.md) — source: <https://www.aptologia.com/us/studies/occupations/66101>
+- [What People Do for Work in ZIP Code 66208 (Prairie Village, KS)](occupations-66208.md) — source: <https://www.aptologia.com/us/studies/occupations/66208>
+- [What People Do for Work in ZIP Code 67037 (Derby, KS)](occupations-67037.md) — source: <https://www.aptologia.com/us/studies/occupations/67037>
+- [What People Do for Work in ZIP Code 67211 (Wichita, KS)](occupations-67211.md) — source: <https://www.aptologia.com/us/studies/occupations/67211>
+- [What People Do for Work in ZIP Code 68022 (Elkhorn, NE)](occupations-68022.md) — source: <https://www.aptologia.com/us/studies/occupations/68022>
+- [What People Do for Work in ZIP Code 68110 (Omaha, NE)](occupations-68110.md) — source: <https://www.aptologia.com/us/studies/occupations/68110>
+- [What People Do for Work in ZIP Code 68154 (Omaha, NE)](occupations-68154.md) — source: <https://www.aptologia.com/us/studies/occupations/68154>
+- [What People Do for Work in ZIP Code 68507 (Lincoln, NE)](occupations-68507.md) — source: <https://www.aptologia.com/us/studies/occupations/68507>
+- [What People Do for Work in ZIP Code 69162 (Sidney, NE)](occupations-69162.md) — source: <https://www.aptologia.com/us/studies/occupations/69162>
+- [What People Do for Work in ZIP Code 70068 (La Place, LA)](occupations-70068.md) — source: <https://www.aptologia.com/us/studies/occupations/70068>
+- [What People Do for Work in ZIP Code 70458 (Slidell, LA)](occupations-70458.md) — source: <https://www.aptologia.com/us/studies/occupations/70458>
+- [What People Do for Work in ZIP Code 70592 (Youngsville, LA)](occupations-70592.md) — source: <https://www.aptologia.com/us/studies/occupations/70592>
+- [What People Do for Work in ZIP Code 71107 (Shreveport, LA)](occupations-71107.md) — source: <https://www.aptologia.com/us/studies/occupations/71107>
+- [What People Do for Work in ZIP Code 71457 (Natchitoches, LA)](occupations-71457.md) — source: <https://www.aptologia.com/us/studies/occupations/71457>
+- [What People Do for Work in ZIP Code 72076 (Jacksonville, AR)](occupations-72076.md) — source: <https://www.aptologia.com/us/studies/occupations/72076>
+- [What People Do for Work in ZIP Code 72205 (Little Rock, AR)](occupations-72205.md) — source: <https://www.aptologia.com/us/studies/occupations/72205>
+- [What People Do for Work in ZIP Code 72712 (Bentonville, AR)](occupations-72712.md) — source: <https://www.aptologia.com/us/studies/occupations/72712>
+- [What People Do for Work in ZIP Code 72802 (Russellville, AR)](occupations-72802.md) — source: <https://www.aptologia.com/us/studies/occupations/72802>
+- [What People Do for Work in ZIP Code 73099 (Yukon, OK)](occupations-73099.md) — source: <https://www.aptologia.com/us/studies/occupations/73099>
+- [What People Do for Work in ZIP Code 73132 (Oklahoma City, OK)](occupations-73132.md) — source: <https://www.aptologia.com/us/studies/occupations/73132>
+- [What People Do for Work in ZIP Code 74037 (Jenks, OK)](occupations-74037.md) — source: <https://www.aptologia.com/us/studies/occupations/74037>
+- [What People Do for Work in ZIP Code 74134 (Tulsa, OK)](occupations-74134.md) — source: <https://www.aptologia.com/us/studies/occupations/74134>
+- [What People Do for Work in ZIP Code 75068 (Little Elm, TX)](occupations-75068.md) — source: <https://www.aptologia.com/us/studies/occupations/75068>
+- [What People Do for Work in ZIP Code 76137 (Fort Worth, TX)](occupations-76137.md) — source: <https://www.aptologia.com/us/studies/occupations/76137>
+- [What People Do for Work in ZIP Code 77479 (Sugar Land, TX)](occupations-77479.md) — source: <https://www.aptologia.com/us/studies/occupations/77479>
+- [What People Do for Work in ZIP Code 78249 (San Antonio, TX)](occupations-78249.md) — source: <https://www.aptologia.com/us/studies/occupations/78249>
+- [What People Do for Work in ZIP Code 79938 (El Paso, TX)](occupations-79938.md) — source: <https://www.aptologia.com/us/studies/occupations/79938>
+- [What People Do for Work in ZIP Code 80021 (Broomfield, CO)](occupations-80021.md) — source: <https://www.aptologia.com/us/studies/occupations/80021>
+- [What People Do for Work in ZIP Code 80221 (Denver, CO)](occupations-80221.md) — source: <https://www.aptologia.com/us/studies/occupations/80221>
+- [What People Do for Work in ZIP Code 80401 (Golden, CO)](occupations-80401.md) — source: <https://www.aptologia.com/us/studies/occupations/80401>
+- [What People Do for Work in ZIP Code 80918 (Colorado Springs, CO)](occupations-80918.md) — source: <https://www.aptologia.com/us/studies/occupations/80918>
+- [What People Do for Work in ZIP Code 82053 (Burns, WY)](occupations-82053.md) — source: <https://www.aptologia.com/us/studies/occupations/82053>
+- [What People Do for Work in ZIP Code 82636 (Evansville, WY)](occupations-82636.md) — source: <https://www.aptologia.com/us/studies/occupations/82636>
+- [What People Do for Work in ZIP Code 82801 (Sheridan, WY)](occupations-82801.md) — source: <https://www.aptologia.com/us/studies/occupations/82801>
+- [What People Do for Work in ZIP Code 83204 (Pocatello, ID)](occupations-83204.md) — source: <https://www.aptologia.com/us/studies/occupations/83204>
+- [What People Do for Work in ZIP Code 83333 (Hailey, ID)](occupations-83333.md) — source: <https://www.aptologia.com/us/studies/occupations/83333>
+- [What People Do for Work in ZIP Code 83617 (Emmett, ID)](occupations-83617.md) — source: <https://www.aptologia.com/us/studies/occupations/83617>
+- [What People Do for Work in ZIP Code 83660 (Parma, ID)](occupations-83660.md) — source: <https://www.aptologia.com/us/studies/occupations/83660>
+- [What People Do for Work in ZIP Code 83856 (Priest River, ID)](occupations-83856.md) — source: <https://www.aptologia.com/us/studies/occupations/83856>
+- [What People Do for Work in ZIP Code 84020 (Draper, UT)](occupations-84020.md) — source: <https://www.aptologia.com/us/studies/occupations/84020>
+- [What People Do for Work in ZIP Code 84088 (West Jordan, UT)](occupations-84088.md) — source: <https://www.aptologia.com/us/studies/occupations/84088>
+- [What People Do for Work in ZIP Code 84106 (Salt Lake City, UT)](occupations-84106.md) — source: <https://www.aptologia.com/us/studies/occupations/84106>
+- [What People Do for Work in ZIP Code 84414 (Ogden, UT)](occupations-84414.md) — source: <https://www.aptologia.com/us/studies/occupations/84414>
+- [What People Do for Work in ZIP Code 84780 (Washington, UT)](occupations-84780.md) — source: <https://www.aptologia.com/us/studies/occupations/84780>
+- [What People Do for Work in ZIP Code 85142 (Queen Creek, AZ)](occupations-85142.md) — source: <https://www.aptologia.com/us/studies/occupations/85142>
+- [What People Do for Work in ZIP Code 85225 (Chandler, AZ)](occupations-85225.md) — source: <https://www.aptologia.com/us/studies/occupations/85225>
+- [What People Do for Work in ZIP Code 85340 (Litchfield Park, AZ)](occupations-85340.md) — source: <https://www.aptologia.com/us/studies/occupations/85340>
+- [What People Do for Work in ZIP Code 85705 (Tucson, AZ)](occupations-85705.md) — source: <https://www.aptologia.com/us/studies/occupations/85705>
+- [What People Do for Work in ZIP Code 87106 (Albuquerque, NM)](occupations-87106.md) — source: <https://www.aptologia.com/us/studies/occupations/87106>
+- [What People Do for Work in ZIP Code 87123 (Albuquerque, NM)](occupations-87123.md) — source: <https://www.aptologia.com/us/studies/occupations/87123>
+- [What People Do for Work in ZIP Code 87557 (Ranchos De Taos, NM)](occupations-87557.md) — source: <https://www.aptologia.com/us/studies/occupations/87557>
+- [What People Do for Work in ZIP Code 88021 (Anthony, NM)](occupations-88021.md) — source: <https://www.aptologia.com/us/studies/occupations/88021>
+- [What People Do for Work in ZIP Code 89027 (Mesquite, NV)](occupations-89027.md) — source: <https://www.aptologia.com/us/studies/occupations/89027>
+- [What People Do for Work in ZIP Code 89102 (Las Vegas, NV)](occupations-89102.md) — source: <https://www.aptologia.com/us/studies/occupations/89102>
+- [What People Do for Work in ZIP Code 89141 (Las Vegas, NV)](occupations-89141.md) — source: <https://www.aptologia.com/us/studies/occupations/89141>
+- [What People Do for Work in ZIP Code 89178 (Las Vegas, NV)](occupations-89178.md) — source: <https://www.aptologia.com/us/studies/occupations/89178>
+- [What People Do for Work in ZIP Code 89801 (Elko, NV)](occupations-89801.md) — source: <https://www.aptologia.com/us/studies/occupations/89801>
+- [What People Do for Work in ZIP Code 90805 (Long Beach, CA)](occupations-90805.md) — source: <https://www.aptologia.com/us/studies/occupations/90805>
+- [What People Do for Work in ZIP Code 92509 (Riverside, CA)](occupations-92509.md) — source: <https://www.aptologia.com/us/studies/occupations/92509>
+- [What People Do for Work in ZIP Code 93033 (Oxnard, CA)](occupations-93033.md) — source: <https://www.aptologia.com/us/studies/occupations/93033>
+- [What People Do for Work in ZIP Code 95020 (Gilroy, CA)](occupations-95020.md) — source: <https://www.aptologia.com/us/studies/occupations/95020>
+- [What People Do for Work in ZIP Code 96704 (Captain Cook, HI)](occupations-96704.md) — source: <https://www.aptologia.com/us/studies/occupations/96704>
+- [What People Do for Work in ZIP Code 96744 (Kaneohe, HI)](occupations-96744.md) — source: <https://www.aptologia.com/us/studies/occupations/96744>
+- [What People Do for Work in ZIP Code 96761 (Lahaina, HI)](occupations-96761.md) — source: <https://www.aptologia.com/us/studies/occupations/96761>
+- [What People Do for Work in ZIP Code 96813 (Honolulu, HI)](occupations-96813.md) — source: <https://www.aptologia.com/us/studies/occupations/96813>
+- [What People Do for Work in ZIP Code 97005 (Beaverton, OR)](occupations-97005.md) — source: <https://www.aptologia.com/us/studies/occupations/97005>
+- [What People Do for Work in ZIP Code 97203 (Portland, OR)](occupations-97203.md) — source: <https://www.aptologia.com/us/studies/occupations/97203>
+- [What People Do for Work in ZIP Code 97224 (Portland, OR)](occupations-97224.md) — source: <https://www.aptologia.com/us/studies/occupations/97224>
+- [What People Do for Work in ZIP Code 97405 (Eugene, OR)](occupations-97405.md) — source: <https://www.aptologia.com/us/studies/occupations/97405>
+- [What People Do for Work in ZIP Code 97603 (Klamath Falls, OR)](occupations-97603.md) — source: <https://www.aptologia.com/us/studies/occupations/97603>
+- [What People Do for Work in ZIP Code 98052 (Redmond, WA)](occupations-98052.md) — source: <https://www.aptologia.com/us/studies/occupations/98052>
+- [What People Do for Work in ZIP Code 98122 (Seattle, WA)](occupations-98122.md) — source: <https://www.aptologia.com/us/studies/occupations/98122>
+- [What People Do for Work in ZIP Code 98445 (Tacoma, WA)](occupations-98445.md) — source: <https://www.aptologia.com/us/studies/occupations/98445>
+- [What People Do for Work in ZIP Code 98684 (Vancouver, WA)](occupations-98684.md) — source: <https://www.aptologia.com/us/studies/occupations/98684>
+- [What People Do for Work in ZIP Code 99516 (Anchorage, AK)](occupations-99516.md) — source: <https://www.aptologia.com/us/studies/occupations/99516>
+- [What People Do for Work in ZIP Code 99603 (Homer, AK)](occupations-99603.md) — source: <https://www.aptologia.com/us/studies/occupations/99603>
+- [What People Do for Work in ZIP Code 99712 (Fairbanks, AK)](occupations-99712.md) — source: <https://www.aptologia.com/us/studies/occupations/99712>
+- [What People Do for Work in ZIP Code 99835 (Sitka, AK)](occupations-99835.md) — source: <https://www.aptologia.com/us/studies/occupations/99835>
+- [What People Do for Work in Adair County, OK: 29.6% In Management and Science](occupations-adair-county-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/adair-county-ok>
+- [What People Do for Work in Adams County, WI: 25.0% In Management and Science](occupations-adams-county-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/adams-county-wi>
+- [What People Do for Work in Albany, GA: 32.7% In Management and Science](occupations-albany-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/albany-ga>
+- [What People Do for Work in Aleutians West Census Area, AK](occupations-aleutians-west-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/occupations/aleutians-west-census-area-ak>
+- [What People Do for Work in Allen Park, MI: 42.0% In Management and Science](occupations-allen-park-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/allen-park-mi>
+- [What People Do for Work in Altamont, OR: 38.5% In Management and Science](occupations-altamont-or.md) — source: <https://www.aptologia.com/us/studies/occupations/altamont-or>
+- [What People Do for Work in Anderson County, SC](occupations-anderson-county-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/anderson-county-sc>
+- [What People Do for Work in Ankeny, IA: 52.6% In Management and Science](occupations-ankeny-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/ankeny-ia>
+- [What People Do for Work in Aransas County, TX: 41.2% In Management and Science](occupations-aransas-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/aransas-county-tx>
+- [What People Do for Work in Arlington County, VA](occupations-arlington-county-va.md) — source: <https://www.aptologia.com/us/studies/occupations/arlington-county-va>
+- [What People Do for Work in Asheville, NC: 49.5% In Management and Science](occupations-asheville-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/asheville-nc>
+- [What People Do for Work in Atascocita, TX: 50.3% In Management and Science](occupations-atascocita-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/atascocita-tx>
+- [What People Do for Work in Audrain County, MO: 31.1% In Management and Science](occupations-audrain-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/audrain-county-mo>
+- [What People Do for Work in Austin County, TX: 37.8% In Management and Science](occupations-austin-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/austin-county-tx>
+- [What People Do for Work in Baker County, FL: 35.2% In Management and Science](occupations-baker-county-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/baker-county-fl>
+- [What People Do for Work in Ballwin, MO: 59.3% In Management and Science](occupations-ballwin-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/ballwin-mo>
+- [What People Do for Work in Barren County, KY: 30.1% In Management and Science](occupations-barren-county-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/barren-county-ky>
+- [What People Do for Work in Barton Creek, TX: 76.0% In Management and Science](occupations-barton-creek-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/barton-creek-tx>
+- [What People Do for Work in Baylor County, TX: 43.0% In Management and Science](occupations-baylor-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/baylor-county-tx>
+- [What People Do for Work in Beaufort County, NC](occupations-beaufort-county-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/beaufort-county-nc>
+- [What People Do for Work in Bel Air South, MD: 55.6% In Management and Science](occupations-bel-air-south-md.md) — source: <https://www.aptologia.com/us/studies/occupations/bel-air-south-md>
+- [What People Do for Work in Belle Meade, TN: 73.1% In Management and Science](occupations-belle-meade-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/belle-meade-tn>
+- [What People Do for Work in Bensley, VA: 19.4% In Management and Science](occupations-bensley-va.md) — source: <https://www.aptologia.com/us/studies/occupations/bensley-va>
+- [What People Do for Work in Benton County, WA: 41.8% In Management and Science](occupations-benton-county-wa.md) — source: <https://www.aptologia.com/us/studies/occupations/benton-county-wa>
+- [What People Do for Work in Bertie County, NC: 33.6% In Management and Science](occupations-bertie-county-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/bertie-county-nc>
+- [What People Do for Work in Bethlehem, WV: 64.9% In Management and Science](occupations-bethlehem-wv.md) — source: <https://www.aptologia.com/us/studies/occupations/bethlehem-wv>
+- [What People Do for Work in Bixby, OK: 48.7% In Management and Science](occupations-bixby-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/bixby-ok>
+- [What People Do for Work in Blaine County, MT: 44.0% In Management and Science](occupations-blaine-county-mt.md) — source: <https://www.aptologia.com/us/studies/occupations/blaine-county-mt>
+- [What People Do for Work in Blytheville, AR: 26.8% In Management and Science](occupations-blytheville-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/blytheville-ar>
+- [What People Do for Work in Bon Homme County, SD](occupations-bon-homme-county-sd.md) — source: <https://www.aptologia.com/us/studies/occupations/bon-homme-county-sd>
+- [What People Do for Work in Bossier Parish, LA: 41.9% In Management and Science](occupations-bossier-parish-la.md) — source: <https://www.aptologia.com/us/studies/occupations/bossier-parish-la>
+- [What People Do for Work in Bourbon County, KS: 31.6% In Management and Science](occupations-bourbon-county-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/bourbon-county-ks>
+- [What People Do for Work in Branch County, MI: 27.3% In Management and Science](occupations-branch-county-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/branch-county-mi>
+- [What People Do for Work in Breckinridge County, KY](occupations-breckinridge-county-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/breckinridge-county-ky>
+- [What People Do for Work in Bristol, NH: 38.7% In Management and Science](occupations-bristol-nh.md) — source: <https://www.aptologia.com/us/studies/occupations/bristol-nh>
+- [What People Do for Work in Brookfield, WI: 63.2% In Management and Science](occupations-brookfield-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/brookfield-wi>
+- [What People Do for Work in Brown County, OH: 32.0% In Management and Science](occupations-brown-county-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/brown-county-oh>
+- [What People Do for Work in Brush, CO: 25.4% In Management and Science](occupations-brush-co.md) — source: <https://www.aptologia.com/us/studies/occupations/brush-co>
+- [What People Do for Work in Buhl, ID: 24.5% In Management and Science](occupations-buhl-id.md) — source: <https://www.aptologia.com/us/studies/occupations/buhl-id>
+- [What People Do for Work in Burke County, NC: 31.5% In Management and Science](occupations-burke-county-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/burke-county-nc>
+- [What People Do for Work in Butler County, PA: 45.3% In Management and Science](occupations-butler-county-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/butler-county-pa>
+- [What People Do for Work in Cache County, UT: 40.8% In Management and Science](occupations-cache-county-ut.md) — source: <https://www.aptologia.com/us/studies/occupations/cache-county-ut>
+- [What People Do for Work in Calhoun County, SC: 35.4% In Management and Science](occupations-calhoun-county-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/calhoun-county-sc>
+- [What People Do for Work in Cambridge, MA: 79.6% In Management and Science](occupations-cambridge-ma.md) — source: <https://www.aptologia.com/us/studies/occupations/cambridge-ma>
+- [What People Do for Work in Cannon County, TN: 37.7% In Management and Science](occupations-cannon-county-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/cannon-county-tn>
+- [What People Do for Work in Cape May County, NJ](occupations-cape-may-county-nj.md) — source: <https://www.aptologia.com/us/studies/occupations/cape-may-county-nj>
+- [What People Do for Work in Carrboro, NC: 69.2% In Management and Science](occupations-carrboro-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/carrboro-nc>
+- [What People Do for Work in Carroll County, OH: 34.5% In Management and Science](occupations-carroll-county-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/carroll-county-oh>
+- [What People Do for Work in Casas Adobes, AZ: 51.4% In Management and Science](occupations-casas-adobes-az.md) — source: <https://www.aptologia.com/us/studies/occupations/casas-adobes-az>
+- [What People Do for Work in Cass County, TX: 33.9% In Management and Science](occupations-cass-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/cass-county-tx>
+- [What People Do for Work in Cedar City, UT: 35.6% In Management and Science](occupations-cedar-city-ut.md) — source: <https://www.aptologia.com/us/studies/occupations/cedar-city-ut>
+- [What People Do for Work in Centerton, AR: 53.0% In Management and Science](occupations-centerton-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/centerton-ar>
+- [What People Do for Work in Chanhassen, MN: 57.7% In Management and Science](occupations-chanhassen-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/chanhassen-mn>
+- [What People Do for Work in Charles Town, WV: 42.3% In Management and Science](occupations-charles-town-wv.md) — source: <https://www.aptologia.com/us/studies/occupations/charles-town-wv>
+- [What People Do for Work in Cheatham County, TN](occupations-cheatham-county-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/cheatham-county-tn>
+- [What People Do for Work in Cherokee County, KS](occupations-cherokee-county-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/cherokee-county-ks>
+- [What People Do for Work in Cheswold, DE: 37.1% In Management and Science](occupations-cheswold-de.md) — source: <https://www.aptologia.com/us/studies/occupations/cheswold-de>
+- [What People Do for Work in Chicot County, AR: 30.5% In Management and Science](occupations-chicot-county-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/chicot-county-ar>
+- [What People Do for Work in Chugach Census Area, AK](occupations-chugach-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/occupations/chugach-census-area-ak>
+- [What People Do for Work in Claiborne County, TN](occupations-claiborne-county-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/claiborne-county-tn>
+- [What People Do for Work in Clarke County, MS: 28.0% In Management and Science](occupations-clarke-county-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/clarke-county-ms>
+- [What People Do for Work in Clay County, FL: 40.0% In Management and Science](occupations-clay-county-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/clay-county-fl>
+- [What People Do for Work in Clearfield County, PA](occupations-clearfield-county-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/clearfield-county-pa>
+- [What People Do for Work in Cleveland County, OK](occupations-cleveland-county-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/cleveland-county-ok>
+- [What People Do for Work in Clive, IA: 57.8% In Management and Science](occupations-clive-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/clive-ia>
+- [What People Do for Work in Cochran County, TX: 21.3% In Management and Science](occupations-cochran-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/cochran-county-tx>
+- [What People Do for Work in Collegedale, TN: 48.8% In Management and Science](occupations-collegedale-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/collegedale-tn>
+- [What People Do for Work in Colquitt County, GA](occupations-colquitt-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/colquitt-county-ga>
+- [What People Do for Work in Columbus, MT: 24.9% In Management and Science](occupations-columbus-mt.md) — source: <https://www.aptologia.com/us/studies/occupations/columbus-mt>
+- [What People Do for Work in Concord, CA: 42.7% In Management and Science](occupations-concord-ca.md) — source: <https://www.aptologia.com/us/studies/occupations/concord-ca>
+- [What People Do for Work in Coon Rapids, MN: 36.4% In Management and Science](occupations-coon-rapids-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/coon-rapids-mn>
+- [What People Do for Work in Corbin, KY: 40.4% In Management and Science](occupations-corbin-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/corbin-ky>
+- [What People Do for Work in Cottonwood County, MN](occupations-cottonwood-county-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/cottonwood-county-mn>
+- [What People Do for Work in Cowley County, KS: 34.1% In Management and Science](occupations-cowley-county-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/cowley-county-ks>
+- [What People Do for Work in Crete, NE: 29.6% In Management and Science](occupations-crete-ne.md) — source: <https://www.aptologia.com/us/studies/occupations/crete-ne>
+- [What People Do for Work in Cross County, AR: 29.5% In Management and Science](occupations-cross-county-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/cross-county-ar>
+- [What People Do for Work in Cumberland County, NC](occupations-cumberland-county-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/cumberland-county-nc>
+- [What People Do for Work in Custer County, CO: 42.7% In Management and Science](occupations-custer-county-co.md) — source: <https://www.aptologia.com/us/studies/occupations/custer-county-co>
+- [What People Do for Work in Dallas County, AL: 26.9% In Management and Science](occupations-dallas-county-al.md) — source: <https://www.aptologia.com/us/studies/occupations/dallas-county-al>
+- [What People Do for Work in Daniels County, MT: 34.2% In Management and Science](occupations-daniels-county-mt.md) — source: <https://www.aptologia.com/us/studies/occupations/daniels-county-mt>
+- [What People Do for Work in Daviess County, MO: 31.5% In Management and Science](occupations-daviess-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/daviess-county-mo>
+- [What People Do for Work in Dayton, OH: 34.8% In Management and Science](occupations-dayton-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/dayton-oh>
+- [What People Do for Work in Deer Lodge County, MT](occupations-deer-lodge-county-mt.md) — source: <https://www.aptologia.com/us/studies/occupations/deer-lodge-county-mt>
+- [What People Do for Work in DeKalb County, TN: 30.7% In Management and Science](occupations-dekalb-county-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/dekalb-county-tn>
+- [What People Do for Work in Dent County, MO: 30.7% In Management and Science](occupations-dent-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/dent-county-mo>
+- [What People Do for Work in Des Moines, IA: 37.7% In Management and Science](occupations-des-moines-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/des-moines-ia>
+- [What People Do for Work in Dickinson County, KS](occupations-dickinson-county-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/dickinson-county-ks>
+- [What People Do for Work in District of Columbia, DC](occupations-district-of-columbia-dc.md) — source: <https://www.aptologia.com/us/studies/occupations/district-of-columbia-dc>
+- [What People Do for Work in Douglas County, CO: 58.9% In Management and Science](occupations-douglas-county-co.md) — source: <https://www.aptologia.com/us/studies/occupations/douglas-county-co>
+- [What People Do for Work in Douglas, WY: 36.9% In Management and Science](occupations-douglas-wy.md) — source: <https://www.aptologia.com/us/studies/occupations/douglas-wy>
+- [What People Do for Work in Dulce, NM: 35.8% In Management and Science](occupations-dulce-nm.md) — source: <https://www.aptologia.com/us/studies/occupations/dulce-nm>
+- [What People Do for Work in Dunn County, WI: 31.6% In Management and Science](occupations-dunn-county-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/dunn-county-wi>
+- [What People Do for Work in Earlimart, CA: 8.7% In Management and Science](occupations-earlimart-ca.md) — source: <https://www.aptologia.com/us/studies/occupations/earlimart-ca>
+- [What People Do for Work in East End, AR: 38.9% In Management and Science](occupations-east-end-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/east-end-ar>
+- [What People Do for Work in Easton, PA: 32.6% In Management and Science](occupations-easton-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/easton-pa>
+- [What People Do for Work in Edgar County, IL: 32.4% In Management and Science](occupations-edgar-county-il.md) — source: <https://www.aptologia.com/us/studies/occupations/edgar-county-il>
+- [What People Do for Work in El Mirage, AZ: 28.4% In Management and Science](occupations-el-mirage-az.md) — source: <https://www.aptologia.com/us/studies/occupations/el-mirage-az>
+- [What People Do for Work in Elgin, IL: 31.4% In Management and Science](occupations-elgin-il.md) — source: <https://www.aptologia.com/us/studies/occupations/elgin-il>
+- [What People Do for Work in Ellis County, OK: 29.1% In Management and Science](occupations-ellis-county-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/ellis-county-ok>
+- [What People Do for Work in Eloy, AZ: 17.2% In Management and Science](occupations-eloy-az.md) — source: <https://www.aptologia.com/us/studies/occupations/eloy-az>
+- [What People Do for Work in Erie, CO: 63.9% In Management and Science](occupations-erie-co.md) — source: <https://www.aptologia.com/us/studies/occupations/erie-co>
+- [What People Do for Work in Essex County, NJ: 43.5% In Management and Science](occupations-essex-county-nj.md) — source: <https://www.aptologia.com/us/studies/occupations/essex-county-nj>
+- [What People Do for Work in Evanston, IL: 65.3% In Management and Science](occupations-evanston-il.md) — source: <https://www.aptologia.com/us/studies/occupations/evanston-il>
+- [What People Do for Work in Exton, PA: 73.5% In Management and Science](occupations-exton-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/exton-pa>
+- [What People Do for Work in Fairview, OR: 29.4% In Management and Science](occupations-fairview-or.md) — source: <https://www.aptologia.com/us/studies/occupations/fairview-or>
+- [What People Do for Work in Fargo, ND: 43.4% In Management and Science](occupations-fargo-nd.md) — source: <https://www.aptologia.com/us/studies/occupations/fargo-nd>
+- [What People Do for Work in Fayette County, KY: 47.4% In Management and Science](occupations-fayette-county-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/fayette-county-ky>
+- [What People Do for Work in Federal Way, WA: 33.3% In Management and Science](occupations-federal-way-wa.md) — source: <https://www.aptologia.com/us/studies/occupations/federal-way-wa>
+- [What People Do for Work in Flathead County, MT](occupations-flathead-county-mt.md) — source: <https://www.aptologia.com/us/studies/occupations/flathead-county-mt>
+- [What People Do for Work in Florissant, MO: 30.7% In Management and Science](occupations-florissant-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/florissant-mo>
+- [What People Do for Work in Forest Hills, MI: 64.5% In Management and Science](occupations-forest-hills-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/forest-hills-mi>
+- [What People Do for Work in Fort Dodge, IA: 28.8% In Management and Science](occupations-fort-dodge-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/fort-dodge-ia>
+- [What People Do for Work in Fortuna Foothills, AZ](occupations-fortuna-foothills-az.md) — source: <https://www.aptologia.com/us/studies/occupations/fortuna-foothills-az>
+- [What People Do for Work in Fox Farm-College, WY](occupations-fox-farm-college-wy.md) — source: <https://www.aptologia.com/us/studies/occupations/fox-farm-college-wy>
+- [What People Do for Work in Franklin County, OH](occupations-franklin-county-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/franklin-county-oh>
+- [What People Do for Work in Franklin Parish, LA](occupations-franklin-parish-la.md) — source: <https://www.aptologia.com/us/studies/occupations/franklin-parish-la>
+- [What People Do for Work in French Island, WI: 22.1% In Management and Science](occupations-french-island-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/french-island-wi>
+- [What People Do for Work in Fullerton, CA: 46.0% In Management and Science](occupations-fullerton-ca.md) — source: <https://www.aptologia.com/us/studies/occupations/fullerton-ca>
+- [What People Do for Work in Gallatin County, IL](occupations-gallatin-county-il.md) — source: <https://www.aptologia.com/us/studies/occupations/gallatin-county-il>
+- [What People Do for Work in Garden City, SC: 35.5% In Management and Science](occupations-garden-city-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/garden-city-sc>
+- [What People Do for Work in Garrett, IN: 19.1% In Management and Science](occupations-garrett-in.md) — source: <https://www.aptologia.com/us/studies/occupations/garrett-in>
+- [What People Do for Work in Geary County, KS: 32.8% In Management and Science](occupations-geary-county-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/geary-county-ks>
+- [What People Do for Work in Gilchrist County, FL](occupations-gilchrist-county-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/gilchrist-county-fl>
+- [What People Do for Work in Gladstone, MO: 39.3% In Management and Science](occupations-gladstone-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/gladstone-mo>
+- [What People Do for Work in Glenpool, OK: 41.2% In Management and Science](occupations-glenpool-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/glenpool-ok>
+- [What People Do for Work in Golden, CO: 60.2% In Management and Science](occupations-golden-co.md) — source: <https://www.aptologia.com/us/studies/occupations/golden-co>
+- [What People Do for Work in Gosper County, NE: 38.6% In Management and Science](occupations-gosper-county-ne.md) — source: <https://www.aptologia.com/us/studies/occupations/gosper-county-ne>
+- [What People Do for Work in Graham, NC: 33.3% In Management and Science](occupations-graham-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/graham-nc>
+- [What People Do for Work in Grant County, IN: 33.5% In Management and Science](occupations-grant-county-in.md) — source: <https://www.aptologia.com/us/studies/occupations/grant-county-in>
+- [What People Do for Work in Grant County, WV: 23.4% In Management and Science](occupations-grant-county-wv.md) — source: <https://www.aptologia.com/us/studies/occupations/grant-county-wv>
+- [What People Do for Work in Green Acres, CA: 5.6% In Management and Science](occupations-green-acres-ca.md) — source: <https://www.aptologia.com/us/studies/occupations/green-acres-ca>
+- [What People Do for Work in Greene County, AL: 20.8% In Management and Science](occupations-greene-county-al.md) — source: <https://www.aptologia.com/us/studies/occupations/greene-county-al>
+- [What People Do for Work in Greenville CDP (Westchester County), NY](occupations-greenville-cdp-westchester-county-ny.md) — source: <https://www.aptologia.com/us/studies/occupations/greenville-cdp-westchester-county-ny>
+- [What People Do for Work in Greenwood, MS: 37.4% In Management and Science](occupations-greenwood-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/greenwood-ms>
+- [What People Do for Work in Grundy County, IL: 33.9% In Management and Science](occupations-grundy-county-il.md) — source: <https://www.aptologia.com/us/studies/occupations/grundy-county-il>
+- [What People Do for Work in Gulfport, MS: 36.1% In Management and Science](occupations-gulfport-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/gulfport-ms>
+- [What People Do for Work in Hall County, TX: 37.2% In Management and Science](occupations-hall-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/hall-county-tx>
+- [What People Do for Work in Hamilton County, TX](occupations-hamilton-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/hamilton-county-tx>
+- [What People Do for Work in Hancock County, KY: 24.5% In Management and Science](occupations-hancock-county-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/hancock-county-ky>
+- [What People Do for Work in Hansford County, TX](occupations-hansford-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/hansford-county-tx>
+- [What People Do for Work in Harmon County, OK: 39.8% In Management and Science](occupations-harmon-county-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/harmon-county-ok>
+- [What People Do for Work in Harrison County, IA](occupations-harrison-county-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/harrison-county-ia>
+- [What People Do for Work in Haskell County, KS: 30.8% In Management and Science](occupations-haskell-county-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/haskell-county-ks>
+- [What People Do for Work in Hawaiian Acres, HI: 15.3% In Management and Science](occupations-hawaiian-acres-hi.md) — source: <https://www.aptologia.com/us/studies/occupations/hawaiian-acres-hi>
+- [What People Do for Work in Heard County, GA: 34.9% In Management and Science](occupations-heard-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/heard-county-ga>
+- [What People Do for Work in Helena Valley West Central, MT](occupations-helena-valley-west-central-mt.md) — source: <https://www.aptologia.com/us/studies/occupations/helena-valley-west-central-mt>
+- [What People Do for Work in Henry County, MO: 32.7% In Management and Science](occupations-henry-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/henry-county-mo>
+- [What People Do for Work in Hershey, PA: 43.7% In Management and Science](occupations-hershey-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/hershey-pa>
+- [What People Do for Work in Highlands Ranch, CO](occupations-highlands-ranch-co.md) — source: <https://www.aptologia.com/us/studies/occupations/highlands-ranch-co>
+- [What People Do for Work in Hillview, KY: 30.6% In Management and Science](occupations-hillview-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/hillview-ky>
+- [What People Do for Work in Holly Springs, NC: 65.8% In Management and Science](occupations-holly-springs-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/holly-springs-nc>
+- [What People Do for Work in Homedale, ID: 12.8% In Management and Science](occupations-homedale-id.md) — source: <https://www.aptologia.com/us/studies/occupations/homedale-id>
+- [What People Do for Work in Horry County, SC: 35.3% In Management and Science](occupations-horry-county-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/horry-county-sc>
+- [What People Do for Work in Houston County, GA: 41.1% In Management and Science](occupations-houston-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/houston-county-ga>
+- [What People Do for Work in Hughes County, SD: 48.2% In Management and Science](occupations-hughes-county-sd.md) — source: <https://www.aptologia.com/us/studies/occupations/hughes-county-sd>
+- [What People Do for Work in Huntersville, NC: 59.7% In Management and Science](occupations-huntersville-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/huntersville-nc>
+- [What People Do for Work in Hyde Park, UT: 57.5% In Management and Science](occupations-hyde-park-ut.md) — source: <https://www.aptologia.com/us/studies/occupations/hyde-park-ut>
+- [What People Do for Work in Independence, KS: 34.6% In Management and Science](occupations-independence-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/independence-ks>
+- [What People Do for Work in Ionia County, MI: 32.0% In Management and Science](occupations-ionia-county-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/ionia-county-mi>
+- [What People Do for Work in Irondale, AL: 51.0% In Management and Science](occupations-irondale-al.md) — source: <https://www.aptologia.com/us/studies/occupations/irondale-al>
+- [What People Do for Work in Jackson County, GA: 40.3% In Management and Science](occupations-jackson-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/jackson-county-ga>
+- [What People Do for Work in Jackson County, OK: 34.3% In Management and Science](occupations-jackson-county-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/jackson-county-ok>
+- [What People Do for Work in Jasper, AL: 37.1% In Management and Science](occupations-jasper-al.md) — source: <https://www.aptologia.com/us/studies/occupations/jasper-al>
+- [What People Do for Work in Jeff Davis County, TX](occupations-jeff-davis-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/jeff-davis-county-tx>
+- [What People Do for Work in Jefferson County, WA](occupations-jefferson-county-wa.md) — source: <https://www.aptologia.com/us/studies/occupations/jefferson-county-wa>
+- [What People Do for Work in Jennings, LA: 26.1% In Management and Science](occupations-jennings-la.md) — source: <https://www.aptologia.com/us/studies/occupations/jennings-la>
+- [What People Do for Work in Johnson County, TX: 34.0% In Management and Science](occupations-johnson-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/johnson-county-tx>
+- [What People Do for Work in Jones County, NC: 31.6% In Management and Science](occupations-jones-county-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/jones-county-nc>
+- [What People Do for Work in Kalamazoo County, MI](occupations-kalamazoo-county-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/kalamazoo-county-mi>
+- [What People Do for Work in Kaneohe, HI: 44.1% In Management and Science](occupations-kaneohe-hi.md) — source: <https://www.aptologia.com/us/studies/occupations/kaneohe-hi>
+- [What People Do for Work in Keizer, OR: 38.7% In Management and Science](occupations-keizer-or.md) — source: <https://www.aptologia.com/us/studies/occupations/keizer-or>
+- [What People Do for Work in Kennebunk, ME: 52.8% In Management and Science](occupations-kennebunk-me.md) — source: <https://www.aptologia.com/us/studies/occupations/kennebunk-me>
+- [What People Do for Work in Kerr County, TX: 36.5% In Management and Science](occupations-kerr-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/kerr-county-tx>
+- [What People Do for Work in Kidder County, ND: 43.9% In Management and Science](occupations-kidder-county-nd.md) — source: <https://www.aptologia.com/us/studies/occupations/kidder-county-nd>
+- [What People Do for Work in Kingston, PA: 41.9% In Management and Science](occupations-kingston-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/kingston-pa>
+- [What People Do for Work in Kiryas Joel, NY: 43.7% In Management and Science](occupations-kiryas-joel-ny.md) — source: <https://www.aptologia.com/us/studies/occupations/kiryas-joel-ny>
+- [What People Do for Work in Knoxville, IA: 35.4% In Management and Science](occupations-knoxville-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/knoxville-ia>
+- [What People Do for Work in Kula, HI: 46.1% In Management and Science](occupations-kula-hi.md) — source: <https://www.aptologia.com/us/studies/occupations/kula-hi>
+- [What People Do for Work in Lafayette, CO: 59.7% In Management and Science](occupations-lafayette-co.md) — source: <https://www.aptologia.com/us/studies/occupations/lafayette-co>
+- [What People Do for Work in LaGrange, GA: 32.3% In Management and Science](occupations-lagrange-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/lagrange-ga>
+- [What People Do for Work in Lake Murray of Richland, SC](occupations-lake-murray-of-richland-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/lake-murray-of-richland-sc>
