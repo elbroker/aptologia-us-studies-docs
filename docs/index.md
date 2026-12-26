@@ -26768,3 +26768,5 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Year Homes Were Built in ZIP Code 53225 (Milwaukee, WI): 0.6% Built Since 2010](year-homes-were-built-53225.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/53225>
 - [Year Homes Were Built in ZIP Code 55443 (Minneapolis, MN)](year-homes-were-built-55443.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55443>
 - [Year Homes Were Built in Bastrop, LA: 1.5% Built Since 2010](year-homes-were-built-bastrop-la.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/bastrop-la>
+- [Year Homes Were Built in Buchanan County, MO: 6.3% Built Since 2010](year-homes-were-built-buchanan-county-mo.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/buchanan-county-mo>
+- [Year Homes Were Built in Ray County, MO: 3.8% Built Since 2010](year-homes-were-built-ray-county-mo.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/ray-county-mo>
