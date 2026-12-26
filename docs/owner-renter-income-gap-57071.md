@@ -1,0 +1,86 @@
+---
+title: "The Owner–Renter Income Gap in ZIP Code 57071 (Volga, SD): 1.20 times"
+description: "In ZIP Code 57071 (Volga, SD), the typical homeowner earns 1.20 times what the typical renter earns. That is 37% below the U.S. figure (1.89 times). Z"
+---
+
+# The Owner–Renter Income Gap in ZIP Code 57071 (Volga, SD): 1.20 times
+
+In ZIP Code 57071 (Volga, SD), the typical homeowner earns 1.20 times what the typical renter earns. That is 37% below the U.S. figure (1.89 times). ZIP…
+
+# The Owner–Renter Income Gap in ZIP Code 57071 (Volga, SD)
+
+In ZIP Code 57071 (Volga, SD), the typical homeowner earns 1.20 times what the typical renter earns. That is 37% below the U.S. figure (1.89 times).
+
+ZIP 57071 has the 5th lowest income gap between owners and renters of 98 South Dakota ZIP codes.
+
+It is lower than in about 92% of U.S. ZIP codes.
+
+Homeowners there have a median household income of $77,500; renters, $64,792.
+
+## How it compares
+
+ZIP 57071 1.20 times Brookings County 2.06 times South Dakota 2.03 times United States 1.89 times
+
+## Owners and renters
+
+Group ZIP 57071 South Dakota U.S.
+
+Homeowners $77,500 $92,702 $100,009
+
+Renters $64,792 $45,599 $52,966
+
+## Where ZIP 57071 falls among South Dakota ZIP codes
+
+Each bar counts South Dakota ZIP codes. The purple bar is where ZIP 57071 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 85 South Dakota ZIP codes with 1,000 or more residents, those with a higher share of renters spending 30% or more on rent tend to have a higher income gap between owners and renters (correlation 0.61). ZIP 57071's share of renters spending 30% or more on rent is 20.5%. Going by that alone, you would expect its income gap between owners and renters to be about 1.45 times. It is 1.20 times, close to what you would expect.
+
+↑ Income gap between owners and renters (0.35 times to 4.91 times) Share of renters spending 30% or more on rent (7.0% to 72.0%) → Each dot is one of the South Dakota ZIP codes. The purple dot is ZIP 57071. Two things moving together does not mean one causes the other.
+
+## ZIP 57071's statistical twins
+
+We compared ZIP 57071 with 139 other South Dakota ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 57601.
+
+ZIP code Residents Income gap between owners and renters
+
+ZIP 57071 3,149 1.20 times
+
+ZIP 57601 3,422 2.14 times
+
+ZIP 57501 17,326 2.27 times
+
+ZIP 57532 2,929 2.32 times
+
+ZIP 57105 23,287 2.08 times
+
+ZIP 57004 3,834 1.52 times
+
+## What else is unusual about ZIP 57071
+
+Measure ZIP 57071 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 20.5% lower than about 99%
+
+Median age 30.3 years lower than about 96%
+
+## Highest and lowest in Brookings County
+
+ZIP code Income gap between owners and renters
+
+ZIP 57026 2.45 times
+
+ZIP 57002 2.42 times
+
+ZIP 57006 2.27 times
+
+ZIP 57071 1.20 times
+
+4 ZIP codes in Brookings County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/owner-renter-income-gap/57071](https://www.aptologia.com/us/studies/owner-renter-income-gap/57071)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
