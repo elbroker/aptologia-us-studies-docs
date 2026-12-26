@@ -14734,3 +14734,302 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [How People Get to Work in Simi Valley, CA: 19.1% Work From Home](how-people-get-to-work-simi-valley-ca.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/simi-valley-ca>
 - [How People Get to Work in Sleepy Hollow, CA: 44.2% Work From Home](how-people-get-to-work-sleepy-hollow-ca.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/sleepy-hollow-ca>
 - [How People Get to Work in Smyrna, GA: 29.6% Work From Home](how-people-get-to-work-smyrna-ga.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/smyrna-ga>
+- [How People Get to Work in Somerville, MA: 31.3% Work From Home](how-people-get-to-work-somerville-ma.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/somerville-ma>
+- [How People Get to Work in South Greeley, WY: 8.6% Work From Home](how-people-get-to-work-south-greeley-wy.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/south-greeley-wy>
+- [How People Get to Work in Southeastern Connecticut Planning Region, CT](how-people-get-to-work-southeastern-connecticut-planning-region-ct.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/southeastern-connecticut-planning-region-ct>
+- [How People Get to Work in Sparta, IL: 1.5% Work From Home](how-people-get-to-work-sparta-il.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/sparta-il>
+- [How People Get to Work in Springfield, OH: 7.2% Work From Home](how-people-get-to-work-springfield-oh.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/springfield-oh>
+- [How People Get to Work in St. Charles County, MO: 18.0% Work From Home](how-people-get-to-work-st-charles-county-mo.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/st-charles-county-mo>
+- [How People Get to Work in St. Johnsbury, VT: 17.6% Work From Home](how-people-get-to-work-st-johnsbury-vt.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/st-johnsbury-vt>
+- [How People Get to Work in St. Maries, ID: 6.5% Work From Home](how-people-get-to-work-st-maries-id.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/st-maries-id>
+- [How People Get to Work in Stapleton, AL: 1.3% Work From Home](how-people-get-to-work-stapleton-al.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/stapleton-al>
+- [How People Get to Work in Staunton city, VA: 8.8% Work From Home](how-people-get-to-work-staunton-city-va.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/staunton-city-va>
+- [How People Get to Work in Stevens County, WA: 11.1% Work From Home](how-people-get-to-work-stevens-county-wa.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/stevens-county-wa>
+- [How People Get to Work in Stone County, AR: 10.0% Work From Home](how-people-get-to-work-stone-county-ar.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/stone-county-ar>
+- [How People Get to Work in Sugar Land, TX: 23.7% Work From Home](how-people-get-to-work-sugar-land-tx.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/sugar-land-tx>
+- [How People Get to Work in Summers County, WV: 4.2% Work From Home](how-people-get-to-work-summers-county-wv.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/summers-county-wv>
+- [How People Get to Work in Sunland Park, NM: 4.9% Work From Home](how-people-get-to-work-sunland-park-nm.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/sunland-park-nm>
+- [How People Get to Work in Sussex County, DE: 13.4% Work From Home](how-people-get-to-work-sussex-county-de.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/sussex-county-de>
+- [How People Get to Work in Talladega County, AL: 4.0% Work From Home](how-people-get-to-work-talladega-county-al.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/talladega-county-al>
+- [How People Get to Work in Taos County, NM: 19.7% Work From Home](how-people-get-to-work-taos-county-nm.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/taos-county-nm>
+- [How People Get to Work in Telfair County, GA: 5.0% Work From Home](how-people-get-to-work-telfair-county-ga.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/telfair-county-ga>
+- [How People Get to Work in Thompsonville, CT: 9.9% Work From Home](how-people-get-to-work-thompsonville-ct.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/thompsonville-ct>
+- [How People Get to Work in Tillamook County, OR: 19.3% Work From Home](how-people-get-to-work-tillamook-county-or.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/tillamook-county-or>
+- [How People Get to Work in Tompkins County, NY: 20.0% Work From Home](how-people-get-to-work-tompkins-county-ny.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/tompkins-county-ny>
+- [How People Get to Work in Torrance, CA: 20.8% Work From Home](how-people-get-to-work-torrance-ca.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/torrance-ca>
+- [How People Get to Work in Trinity County, CA: 21.3% Work From Home](how-people-get-to-work-trinity-county-ca.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/trinity-county-ca>
+- [How People Get to Work in Trumbull County, OH: 6.6% Work From Home](how-people-get-to-work-trumbull-county-oh.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/trumbull-county-oh>
+- [How People Get to Work in Tuscola County, MI: 5.0% Work From Home](how-people-get-to-work-tuscola-county-mi.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/tuscola-county-mi>
+- [How People Get to Work in Uintah County, UT: 8.0% Work From Home](how-people-get-to-work-uintah-county-ut.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/uintah-county-ut>
+- [How People Get to Work in Union County, SD: 7.9% Work From Home](how-people-get-to-work-union-county-sd.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/union-county-sd>
+- [How People Get to Work in Upper Montclair, NJ: 43.2% Work From Home](how-people-get-to-work-upper-montclair-nj.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/upper-montclair-nj>
+- [How People Get to Work in Valley County, ID: 16.9% Work From Home](how-people-get-to-work-valley-county-id.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/valley-county-id>
+- [How People Get to Work in Van Wert County, OH: 4.5% Work From Home](how-people-get-to-work-van-wert-county-oh.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/van-wert-county-oh>
+- [How People Get to Work in Vestavia Hills, AL: 17.5% Work From Home](how-people-get-to-work-vestavia-hills-al.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/vestavia-hills-al>
+- [How People Get to Work in Vincennes, IN: 1.9% Work From Home](how-people-get-to-work-vincennes-in.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/vincennes-in>
+- [How People Get to Work in Wahoo, NE: 10.5% Work From Home](how-people-get-to-work-wahoo-ne.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/wahoo-ne>
+- [How People Get to Work in Waipahu, HI: 5.1% Work From Home](how-people-get-to-work-waipahu-hi.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/waipahu-hi>
+- [How People Get to Work in Waltham, MA: 24.2% Work From Home](how-people-get-to-work-waltham-ma.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/waltham-ma>
+- [How People Get to Work in Warner Robins, GA: 9.6% Work From Home](how-people-get-to-work-warner-robins-ga.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/warner-robins-ga>
+- [How People Get to Work in Warsaw, NC: 2.0% Work From Home](how-people-get-to-work-warsaw-nc.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/warsaw-nc>
+- [How People Get to Work in Washington County, GA: 5.6% Work From Home](how-people-get-to-work-washington-county-ga.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/washington-county-ga>
+- [How People Get to Work in Washington County, VT: 19.1% Work From Home](how-people-get-to-work-washington-county-vt.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/washington-county-vt>
+- [How People Get to Work in Wasilla, AK: 8.3% Work From Home](how-people-get-to-work-wasilla-ak.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/wasilla-ak>
+- [How People Get to Work in Waverly, MI: 19.1% Work From Home](how-people-get-to-work-waverly-mi.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/waverly-mi>
+- [How People Get to Work in Wayne County, NC: 5.4% Work From Home](how-people-get-to-work-wayne-county-nc.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/wayne-county-nc>
+- [How People Get to Work in Webster County, NE: 4.6% Work From Home](how-people-get-to-work-webster-county-ne.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/webster-county-ne>
+- [How People Get to Work in Weldon Spring, MO: 31.1% Work From Home](how-people-get-to-work-weldon-spring-mo.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/weldon-spring-mo>
+- [How People Get to Work in West Feliciana Parish, LA: 7.5% Work From Home](how-people-get-to-work-west-feliciana-parish-la.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/west-feliciana-parish-la>
+- [How People Get to Work in West Liberty, IA: 1.7% Work From Home](how-people-get-to-work-west-liberty-ia.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/west-liberty-ia>
+- [How People Get to Work in Westerly, RI: 10.4% Work From Home](how-people-get-to-work-westerly-ri.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/westerly-ri>
+- [How People Get to Work in Weston County, WY: 4.9% Work From Home](how-people-get-to-work-weston-county-wy.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/weston-county-wy>
+- [How People Get to Work in Wheeler County, OR: 19.9% Work From Home](how-people-get-to-work-wheeler-county-or.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/wheeler-county-or>
+- [How People Get to Work in White House, TN: 14.9% Work From Home](how-people-get-to-work-white-house-tn.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/white-house-tn>
+- [How People Get to Work in Wichita, KS: 7.7% Work From Home](how-people-get-to-work-wichita-ks.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/wichita-ks>
+- [How People Get to Work in Wilkinsburg, PA: 24.1% Work From Home](how-people-get-to-work-wilkinsburg-pa.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/wilkinsburg-pa>
+- [How People Get to Work in Wilmington Manor, DE: 12.0% Work From Home](how-people-get-to-work-wilmington-manor-de.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/wilmington-manor-de>
+- [How People Get to Work in Winchester, VA: 14.0% Work From Home](how-people-get-to-work-winchester-va.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/winchester-va>
+- [How People Get to Work in Winslow, ME: 9.6% Work From Home](how-people-get-to-work-winslow-me.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/winslow-me>
+- [How People Get to Work in Wolf Point, MT: 0.9% Work From Home](how-people-get-to-work-wolf-point-mt.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/wolf-point-mt>
+- [How People Get to Work in Woodstock, GA: 24.6% Work From Home](how-people-get-to-work-woodstock-ga.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/woodstock-ga>
+- [How People Get to Work in Worthington, MN: 3.8% Work From Home](how-people-get-to-work-worthington-mn.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/worthington-mn>
+- [How People Get to Work in Yarmouth, ME: 19.3% Work From Home](how-people-get-to-work-yarmouth-me.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/yarmouth-me>
+- [How People Get to Work in York County, ME: 16.8% Work From Home](how-people-get-to-work-york-county-me.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/york-county-me>
+- [How People Get to Work in Zionsville, IN: 27.5% Work From Home](how-people-get-to-work-zionsville-in.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/zionsville-in>
+- [Industries People Work In in ZIP Code 01604 (Worcester, MA)](industries-people-work-in-01604.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/01604>
+- [Industries People Work In in ZIP Code 01915 (Beverly, MA)](industries-people-work-in-01915.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/01915>
+- [Industries People Work In in ZIP Code 02124 (Dorchester Center, MA)](industries-people-work-in-02124.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/02124>
+- [Industries People Work In in ZIP Code 02446 (Brookline, MA)](industries-people-work-in-02446.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/02446>
+- [Industries People Work In in ZIP Code 02808 (Bradford, RI)](industries-people-work-in-02808.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/02808>
+- [Industries People Work In in ZIP Code 02859 (Pascoag, RI)](industries-people-work-in-02859.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/02859>
+- [Industries People Work In in ZIP Code 02885 (Warren, RI)](industries-people-work-in-02885.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/02885>
+- [Industries People Work In in ZIP Code 02917 (Smithfield, RI)](industries-people-work-in-02917.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/02917>
+- [Industries People Work In in ZIP Code 03049 (Hollis, NH)](industries-people-work-in-03049.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/03049>
+- [Industries People Work In in ZIP Code 03229 (Contoocook, NH)](industries-people-work-in-03229.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/03229>
+- [Industries People Work In in ZIP Code 03290 (Nottingham, NH)](industries-people-work-in-03290.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/03290>
+- [Industries People Work In in ZIP Code 03841 (Hampstead, NH)](industries-people-work-in-03841.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/03841>
+- [Industries People Work In in ZIP Code 03894 (Wolfeboro, NH)](industries-people-work-in-03894.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/03894>
+- [Industries People Work In in ZIP Code 04074 (Scarborough, ME)](industries-people-work-in-04074.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/04074>
+- [Industries People Work In in ZIP Code 04106 (South Portland, ME)](industries-people-work-in-04106.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/04106>
+- [Industries People Work In in ZIP Code 04468 (Old Town, ME)](industries-people-work-in-04468.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/04468>
+- [Industries People Work In in ZIP Code 04843 (Camden, ME)](industries-people-work-in-04843.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/04843>
+- [Industries People Work In in ZIP Code 05255 (Manchester Center, VT)](industries-people-work-in-05255.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/05255>
+- [Industries People Work In in ZIP Code 05408 (Burlington, VT)](industries-people-work-in-05408.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/05408>
+- [Industries People Work In in ZIP Code 05655 (Hyde Park, VT)](industries-people-work-in-05655.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/05655>
+- [Industries People Work In in ZIP Code 05733 (Brandon, VT)](industries-people-work-in-05733.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/05733>
+- [Industries People Work In in ZIP Code 06042 (Manchester, CT)](industries-people-work-in-06042.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/06042>
+- [Industries People Work In in ZIP Code 06108 (East Hartford, CT)](industries-people-work-in-06108.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/06108>
+- [Industries People Work In in ZIP Code 06492 (Wallingford, CT)](industries-people-work-in-06492.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/06492>
+- [Industries People Work In in ZIP Code 06611 (Trumbull, CT)](industries-people-work-in-06611.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/06611>
+- [Industries People Work In in ZIP Code 06905 (Stamford, CT)](industries-people-work-in-06905.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/06905>
+- [Industries People Work In in ZIP Code 07052 (West Orange, NJ)](industries-people-work-in-07052.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/07052>
+- [Industries People Work In in ZIP Code 07712 (Asbury Park, NJ)](industries-people-work-in-07712.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/07712>
+- [Industries People Work In in ZIP Code 08054 (Mount Laurel, NJ)](industries-people-work-in-08054.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/08054>
+- [Industries People Work In in ZIP Code 08822 (Flemington, NJ)](industries-people-work-in-08822.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/08822>
+- [Industries People Work In in ZIP Code 10023 (New York, NY)](industries-people-work-in-10023.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/10023>
+- [Industries People Work In in ZIP Code 10472 (Bronx, NY)](industries-people-work-in-10472.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/10472>
+- [Industries People Work In in ZIP Code 11209 (Brooklyn, NY)](industries-people-work-in-11209.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/11209>
+- [Industries People Work In in ZIP Code 11372 (Jackson Heights, NY)](industries-people-work-in-11372.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/11372>
+- [Industries People Work In in ZIP Code 11758 (Massapequa, NY)](industries-people-work-in-11758.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/11758>
+- [Industries People Work In in ZIP Code 17402 (York, PA)](industries-people-work-in-17402.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/17402>
+- [Industries People Work In in ZIP Code 18102 (Allentown, PA)](industries-people-work-in-18102.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/18102>
+- [Industries People Work In in ZIP Code 19135 (Philadelphia, PA)](industries-people-work-in-19135.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/19135>
+- [Industries People Work In in ZIP Code 19154 (Philadelphia, PA)](industries-people-work-in-19154.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/19154>
+- [Industries People Work In in ZIP Code 19801 (Wilmington, DE)](industries-people-work-in-19801.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/19801>
+- [Industries People Work In in ZIP Code 19930 (Bethany Beach, DE)](industries-people-work-in-19930.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/19930>
+- [Industries People Work In in ZIP Code 19968 (Milton, DE)](industries-people-work-in-19968.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/19968>
+- [Industries People Work In in ZIP Code 20007 (Washington, DC)](industries-people-work-in-20007.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/20007>
+- [Industries People Work In in ZIP Code 20147 (Ashburn, VA)](industries-people-work-in-20147.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/20147>
+- [Industries People Work In in ZIP Code 20707 (Laurel, MD)](industries-people-work-in-20707.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/20707>
+- [Industries People Work In in ZIP Code 20886 (Montgomery Village, MD)](industries-people-work-in-20886.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/20886>
+- [Industries People Work In in ZIP Code 21060 (Glen Burnie, MD)](industries-people-work-in-21060.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/21060>
+- [Industries People Work In in ZIP Code 21229 (Baltimore, MD)](industries-people-work-in-21229.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/21229>
+- [Industries People Work In in ZIP Code 21740 (Hagerstown, MD)](industries-people-work-in-21740.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/21740>
+- [Industries People Work In in ZIP Code 22554 (Stafford, VA)](industries-people-work-in-22554.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/22554>
+- [Industries People Work In in ZIP Code 23188 (Williamsburg, VA)](industries-people-work-in-23188.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/23188>
+- [Industries People Work In in ZIP Code 23608 (Newport News, VA)](industries-people-work-in-23608.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/23608>
+- [Industries People Work In in ZIP Code 24739 (Princeton, WV)](industries-people-work-in-24739.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/24739>
+- [Industries People Work In in ZIP Code 25413 (Bunker Hill, WV)](industries-people-work-in-25413.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/25413>
+- [Industries People Work In in ZIP Code 25530 (Kenova, WV)](industries-people-work-in-25530.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/25530>
+- [Industries People Work In in ZIP Code 26187 (Williamstown, WV)](industries-people-work-in-26187.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/26187>
+- [Industries People Work In in ZIP Code 26508 (Morgantown, WV)](industries-people-work-in-26508.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/26508>
+- [Industries People Work In in ZIP Code 27513 (Cary, NC)](industries-people-work-in-27513.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/27513>
+- [Industries People Work In in ZIP Code 27610 (Raleigh, NC)](industries-people-work-in-27610.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/27610>
+- [Industries People Work In in ZIP Code 28205 (Charlotte, NC)](industries-people-work-in-28205.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/28205>
+- [Industries People Work In in ZIP Code 28273 (Charlotte, NC)](industries-people-work-in-28273.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/28273>
+- [Industries People Work In in ZIP Code 29201 (Columbia, SC)](industries-people-work-in-29201.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/29201>
+- [Industries People Work In in ZIP Code 29406 (Charleston, SC)](industries-people-work-in-29406.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/29406>
+- [Industries People Work In in ZIP Code 29588 (Myrtle Beach, SC)](industries-people-work-in-29588.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/29588>
+- [Industries People Work In in ZIP Code 29649 (Greenwood, SC)](industries-people-work-in-29649.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/29649>
+- [Industries People Work In in ZIP Code 30005 (Alpharetta, GA)](industries-people-work-in-30005.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/30005>
+- [Industries People Work In in ZIP Code 30044 (Lawrenceville, GA)](industries-people-work-in-30044.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/30044>
+- [Industries People Work In in ZIP Code 30127 (Powder Springs, GA)](industries-people-work-in-30127.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/30127>
+- [Industries People Work In in ZIP Code 30236 (Jonesboro, GA)](industries-people-work-in-30236.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/30236>
+- [Industries People Work In in ZIP Code 30907 (Augusta, GA)](industries-people-work-in-30907.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/30907>
+- [Industries People Work In in ZIP Code 32210 (Jacksonville, FL)](industries-people-work-in-32210.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/32210>
+- [Industries People Work In in ZIP Code 32940 (Melbourne, FL)](industries-people-work-in-32940.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/32940>
+- [Industries People Work In in ZIP Code 33065 (Pompano Beach, FL)](industries-people-work-in-33065.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/33065>
+- [Industries People Work In in ZIP Code 33467 (Lake Worth, FL)](industries-people-work-in-33467.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/33467>
+- [Industries People Work In in ZIP Code 34746 (Kissimmee, FL)](industries-people-work-in-34746.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/34746>
+- [Industries People Work In in ZIP Code 35244 (Birmingham, AL)](industries-people-work-in-35244.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/35244>
+- [Industries People Work In in ZIP Code 35640 (Hartselle, AL)](industries-people-work-in-35640.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/35640>
+- [Industries People Work In in ZIP Code 36301 (Dothan, AL)](industries-people-work-in-36301.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/36301>
+- [Industries People Work In in ZIP Code 36605 (Mobile, AL)](industries-people-work-in-36605.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/36605>
+- [Industries People Work In in ZIP Code 37087 (Lebanon, TN)](industries-people-work-in-37087.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/37087>
+- [Industries People Work In in ZIP Code 37207 (Nashville, TN)](industries-people-work-in-37207.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/37207>
+- [Industries People Work In in ZIP Code 37814 (Morristown, TN)](industries-people-work-in-37814.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/37814>
+- [Industries People Work In in ZIP Code 38002 (Arlington, TN)](industries-people-work-in-38002.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/38002>
+- [Industries People Work In in ZIP Code 38637 (Horn Lake, MS)](industries-people-work-in-38637.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/38637>
+- [Industries People Work In in ZIP Code 38834 (Corinth, MS)](industries-people-work-in-38834.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/38834>
+- [Industries People Work In in ZIP Code 39272 (Byram, MS)](industries-people-work-in-39272.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/39272>
+- [Industries People Work In in ZIP Code 39443 (Laurel, MS)](industries-people-work-in-39443.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/39443>
+- [Industries People Work In in ZIP Code 39705 (Columbus, MS)](industries-people-work-in-39705.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/39705>
+- [Industries People Work In in ZIP Code 40206 (Louisville, KY)](industries-people-work-in-40206.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/40206>
+- [Industries People Work In in ZIP Code 40383 (Versailles, KY)](industries-people-work-in-40383.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/40383>
+- [Industries People Work In in ZIP Code 40515 (Lexington, KY)](industries-people-work-in-40515.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/40515>
+- [Industries People Work In in ZIP Code 42104 (Bowling Green, KY)](industries-people-work-in-42104.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/42104>
+- [Industries People Work In in ZIP Code 43016 (Dublin, OH)](industries-people-work-in-43016.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/43016>
+- [Industries People Work In in ZIP Code 43235 (Columbus, OH)](industries-people-work-in-43235.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/43235>
+- [Industries People Work In in ZIP Code 44107 (Lakewood, OH)](industries-people-work-in-44107.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/44107>
+- [Industries People Work In in ZIP Code 45036 (Lebanon, OH)](industries-people-work-in-45036.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/45036>
+- [Industries People Work In in ZIP Code 45373 (Troy, OH)](industries-people-work-in-45373.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/45373>
+- [Industries People Work In in ZIP Code 46201 (Indianapolis, IN)](industries-people-work-in-46201.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/46201>
+- [Industries People Work In in ZIP Code 46234 (Indianapolis, IN)](industries-people-work-in-46234.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/46234>
+- [Industries People Work In in ZIP Code 46804 (Fort Wayne, IN)](industries-people-work-in-46804.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/46804>
+- [Industries People Work In in ZIP Code 47304 (Muncie, IN)](industries-people-work-in-47304.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/47304>
+- [Industries People Work In in ZIP Code 48089 (Warren, MI)](industries-people-work-in-48089.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/48089>
+- [Industries People Work In in ZIP Code 48178 (South Lyon, MI)](industries-people-work-in-48178.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/48178>
+- [Industries People Work In in ZIP Code 48423 (Davison, MI)](industries-people-work-in-48423.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/48423>
+- [Industries People Work In in ZIP Code 48917 (Lansing, MI)](industries-people-work-in-48917.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/48917>
+- [Industries People Work In in ZIP Code 50009 (Altoona, IA)](industries-people-work-in-50009.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/50009>
+- [Industries People Work In in ZIP Code 50158 (Marshalltown, IA)](industries-people-work-in-50158.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/50158>
+- [Industries People Work In in ZIP Code 50613 (Cedar Falls, IA)](industries-people-work-in-50613.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/50613>
+- [Industries People Work In in ZIP Code 51401 (Carroll, IA)](industries-people-work-in-51401.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/51401>
+- [Industries People Work In in ZIP Code 52722 (Bettendorf, IA)](industries-people-work-in-52722.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/52722>
+- [Industries People Work In in ZIP Code 53105 (Burlington, WI)](industries-people-work-in-53105.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/53105>
+- [Industries People Work In in ZIP Code 53219 (Milwaukee, WI)](industries-people-work-in-53219.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/53219>
+- [Industries People Work In in ZIP Code 53546 (Janesville, WI)](industries-people-work-in-53546.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/53546>
+- [Industries People Work In in ZIP Code 54601 (La Crosse, WI)](industries-people-work-in-54601.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/54601>
+- [Industries People Work In in ZIP Code 54935 (Fond Du Lac, WI)](industries-people-work-in-54935.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/54935>
+- [Industries People Work In in ZIP Code 55118 (Saint Paul, MN)](industries-people-work-in-55118.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/55118>
+- [Industries People Work In in ZIP Code 55313 (Buffalo, MN)](industries-people-work-in-55313.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/55313>
+- [Industries People Work In in ZIP Code 55428 (Minneapolis, MN)](industries-people-work-in-55428.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/55428>
+- [Industries People Work In in ZIP Code 55904 (Rochester, MN)](industries-people-work-in-55904.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/55904>
+- [Industries People Work In in ZIP Code 57038 (Jefferson, SD)](industries-people-work-in-57038.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/57038>
+- [Industries People Work In in ZIP Code 57104 (Sioux Falls, SD)](industries-people-work-in-57104.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/57104>
+- [Industries People Work In in ZIP Code 57442 (Gettysburg, SD)](industries-people-work-in-57442.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/57442>
+- [Industries People Work In in ZIP Code 57638 (Lemmon, SD)](industries-people-work-in-57638.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/57638>
+- [Industries People Work In in ZIP Code 58047 (Horace, ND)](industries-people-work-in-58047.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/58047>
+- [Industries People Work In in ZIP Code 58105 (Fargo, ND)](industries-people-work-in-58105.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/58105>
+- [Industries People Work In in ZIP Code 58421 (Carrington, ND)](industries-people-work-in-58421.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/58421>
+- [Industries People Work In in ZIP Code 58545 (Hazen, ND)](industries-people-work-in-58545.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/58545>
+- [Industries People Work In in ZIP Code 58801 (Williston, ND)](industries-people-work-in-58801.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/58801>
+- [Industries People Work In in ZIP Code 59079 (Shepherd, MT)](industries-people-work-in-59079.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/59079>
+- [Industries People Work In in ZIP Code 59538 (Malta, MT)](industries-people-work-in-59538.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/59538>
+- [Industries People Work In in ZIP Code 59722 (Deer Lodge, MT)](industries-people-work-in-59722.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/59722>
+- [Industries People Work In in ZIP Code 59872 (Superior, MT)](industries-people-work-in-59872.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/59872>
+- [Industries People Work In in ZIP Code 60010 (Barrington, IL)](industries-people-work-in-60010.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/60010>
+- [Industries People Work In in ZIP Code 60446 (Romeoville, IL)](industries-people-work-in-60446.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/60446>
+- [Industries People Work In in ZIP Code 60608 (Chicago, IL)](industries-people-work-in-60608.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/60608>
+- [Industries People Work In in ZIP Code 60641 (Chicago, IL)](industries-people-work-in-60641.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/60641>
+- [Industries People Work In in ZIP Code 60804 (Cicero, IL)](industries-people-work-in-60804.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/60804>
+- [Industries People Work In in ZIP Code 63123 (Saint Louis, MO)](industries-people-work-in-63123.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/63123>
+- [Industries People Work In in ZIP Code 63368 (O Fallon, MO)](industries-people-work-in-63368.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/63368>
+- [Industries People Work In in ZIP Code 64138 (Kansas City, MO)](industries-people-work-in-64138.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/64138>
+- [Industries People Work In in ZIP Code 65202 (Columbia, MO)](industries-people-work-in-65202.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/65202>
+- [Industries People Work In in ZIP Code 66067 (Ottawa, KS)](industries-people-work-in-66067.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/66067>
+- [Industries People Work In in ZIP Code 66205 (Mission, KS)](industries-people-work-in-66205.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/66205>
+- [Industries People Work In in ZIP Code 67005 (Arkansas City, KS)](industries-people-work-in-67005.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/67005>
+- [Industries People Work In in ZIP Code 67208 (Wichita, KS)](industries-people-work-in-67208.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/67208>
+- [Industries People Work In in ZIP Code 68007 (Bennington, NE)](industries-people-work-in-68007.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/68007>
+- [Industries People Work In in ZIP Code 68107 (Omaha, NE)](industries-people-work-in-68107.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/68107>
+- [Industries People Work In in ZIP Code 68147 (Bellevue, NE)](industries-people-work-in-68147.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/68147>
+- [Industries People Work In in ZIP Code 68505 (Lincoln, NE)](industries-people-work-in-68505.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/68505>
+- [Industries People Work In in ZIP Code 69001 (Mc Cook, NE)](industries-people-work-in-69001.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/69001>
+- [Industries People Work In in ZIP Code 70058 (Harvey, LA)](industries-people-work-in-70058.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/70058>
+- [Industries People Work In in ZIP Code 70448 (Mandeville, LA)](industries-people-work-in-70448.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/70448>
+- [Industries People Work In in ZIP Code 70560 (New Iberia, LA)](industries-people-work-in-70560.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/70560>
+- [Industries People Work In in ZIP Code 70820 (Baton Rouge, LA)](industries-people-work-in-70820.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/70820>
+- [Industries People Work In in ZIP Code 71303 (Alexandria, LA)](industries-people-work-in-71303.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/71303>
+- [Industries People Work In in ZIP Code 72034 (Conway, AR)](industries-people-work-in-72034.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/72034>
+- [Industries People Work In in ZIP Code 72150 (Sheridan, AR)](industries-people-work-in-72150.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/72150>
+- [Industries People Work In in ZIP Code 72703 (Fayetteville, AR)](industries-people-work-in-72703.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/72703>
+- [Industries People Work In in ZIP Code 72764 (Springdale, AR)](industries-people-work-in-72764.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/72764>
+- [Industries People Work In in ZIP Code 73071 (Norman, OK)](industries-people-work-in-73071.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/73071>
+- [Industries People Work In in ZIP Code 73129 (Oklahoma City, OK)](industries-people-work-in-73129.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/73129>
+- [Industries People Work In in ZIP Code 74019 (Claremore, OK)](industries-people-work-in-74019.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/74019>
+- [Industries People Work In in ZIP Code 74129 (Tulsa, OK)](industries-people-work-in-74129.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/74129>
+- [Industries People Work In in ZIP Code 75056 (The Colony, TX)](industries-people-work-in-75056.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/75056>
+- [Industries People Work In in ZIP Code 76028 (Burleson, TX)](industries-people-work-in-76028.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/76028>
+- [Industries People Work In in ZIP Code 77459 (Missouri City, TX)](industries-people-work-in-77459.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/77459>
+- [Industries People Work In in ZIP Code 78130 (New Braunfels, TX)](industries-people-work-in-78130.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/78130>
+- [Industries People Work In in ZIP Code 79928 (El Paso, TX)](industries-people-work-in-79928.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/79928>
+- [Industries People Work In in ZIP Code 80017 (Aurora, CO)](industries-people-work-in-80017.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/80017>
+- [Industries People Work In in ZIP Code 80219 (Denver, CO)](industries-people-work-in-80219.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/80219>
+- [Industries People Work In in ZIP Code 80249 (Denver, CO)](industries-people-work-in-80249.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/80249>
+- [Industries People Work In in ZIP Code 80916 (Colorado Springs, CO)](industries-people-work-in-80916.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/80916>
+- [Industries People Work In in ZIP Code 82007 (Cheyenne, WY)](industries-people-work-in-82007.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/82007>
+- [Industries People Work In in ZIP Code 82609 (Casper, WY)](industries-people-work-in-82609.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/82609>
+- [Industries People Work In in ZIP Code 82730 (Upton, WY)](industries-people-work-in-82730.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/82730>
+- [Industries People Work In in ZIP Code 83201 (Pocatello, ID)](industries-people-work-in-83201.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/83201>
+- [Industries People Work In in ZIP Code 83328 (Filer, ID)](industries-people-work-in-83328.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/83328>
+- [Industries People Work In in ZIP Code 83607 (Caldwell, ID)](industries-people-work-in-83607.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/83607>
+- [Industries People Work In in ZIP Code 83651 (Nampa, ID)](industries-people-work-in-83651.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/83651>
+- [Industries People Work In in ZIP Code 83843 (Moscow, ID)](industries-people-work-in-83843.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/83843>
+- [Industries People Work In in ZIP Code 84014 (Centerville, UT)](industries-people-work-in-84014.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/84014>
+- [Industries People Work In in ZIP Code 84084 (West Jordan, UT)](industries-people-work-in-84084.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/84084>
+- [Industries People Work In in ZIP Code 84104 (Salt Lake City, UT)](industries-people-work-in-84104.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/84104>
+- [Industries People Work In in ZIP Code 84404 (Ogden, UT)](industries-people-work-in-84404.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/84404>
+- [Industries People Work In in ZIP Code 84737 (Hurricane, UT)](industries-people-work-in-84737.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/84737>
+- [Industries People Work In in ZIP Code 85138 (Maricopa, AZ)](industries-people-work-in-85138.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/85138>
+- [Industries People Work In in ZIP Code 85212 (Mesa, AZ)](industries-people-work-in-85212.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/85212>
+- [Industries People Work In in ZIP Code 85338 (Goodyear, AZ)](industries-people-work-in-85338.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/85338>
+- [Industries People Work In in ZIP Code 85395 (Goodyear, AZ)](industries-people-work-in-85395.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/85395>
+- [Industries People Work In in ZIP Code 87104 (Albuquerque, NM)](industries-people-work-in-87104.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/87104>
+- [Industries People Work In in ZIP Code 87121 (Albuquerque, NM)](industries-people-work-in-87121.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/87121>
+- [Industries People Work In in ZIP Code 87544 (Los Alamos, NM)](industries-people-work-in-87544.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/87544>
+- [Industries People Work In in ZIP Code 88011 (Las Cruces, NM)](industries-people-work-in-88011.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/88011>
+- [Industries People Work In in ZIP Code 89014 (Henderson, NV)](industries-people-work-in-89014.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/89014>
+- [Industries People Work In in ZIP Code 89084 (North Las Vegas, NV)](industries-people-work-in-89084.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/89084>
+- [Industries People Work In in ZIP Code 89138 (Las Vegas, NV)](industries-people-work-in-89138.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/89138>
+- [Industries People Work In in ZIP Code 89166 (Las Vegas, NV)](industries-people-work-in-89166.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/89166>
+- [Industries People Work In in ZIP Code 89701 (Carson City, NV)](industries-people-work-in-89701.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/89701>
+- [Industries People Work In in ZIP Code 90650 (Norwalk, CA)](industries-people-work-in-90650.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/90650>
+- [Industries People Work In in ZIP Code 92407 (San Bernardino, CA)](industries-people-work-in-92407.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/92407>
+- [Industries People Work In in ZIP Code 92880 (Corona, CA)](industries-people-work-in-92880.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/92880>
+- [Industries People Work In in ZIP Code 94568 (Dublin, CA)](industries-people-work-in-94568.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/94568>
+- [Industries People Work In in ZIP Code 96701 (Aiea, HI)](industries-people-work-in-96701.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/96701>
+- [Industries People Work In in ZIP Code 96741 (Kalaheo, HI)](industries-people-work-in-96741.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/96741>
+- [Industries People Work In in ZIP Code 96756 (Koloa, HI)](industries-people-work-in-96756.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/96756>
+- [Industries People Work In in ZIP Code 96796 (Waimea, HI)](industries-people-work-in-96796.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/96796>
+- [Industries People Work In in ZIP Code 96826 (Honolulu, HI)](industries-people-work-in-96826.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/96826>
+- [Industries People Work In in ZIP Code 97140 (Sherwood, OR)](industries-people-work-in-97140.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/97140>
+- [Industries People Work In in ZIP Code 97222 (Portland, OR)](industries-people-work-in-97222.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/97222>
+- [Industries People Work In in ZIP Code 97402 (Eugene, OR)](industries-people-work-in-97402.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/97402>
+- [Industries People Work In in ZIP Code 97527 (Grants Pass, OR)](industries-people-work-in-97527.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/97527>
+- [Industries People Work In in ZIP Code 98038 (Maple Valley, WA)](industries-people-work-in-98038.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/98038>
+- [Industries People Work In in ZIP Code 98117 (Seattle, WA)](industries-people-work-in-98117.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/98117>
+- [Industries People Work In in ZIP Code 98404 (Tacoma, WA)](industries-people-work-in-98404.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/98404>
+- [Industries People Work In in ZIP Code 98662 (Vancouver, WA)](industries-people-work-in-98662.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/98662>
+- [Industries People Work In in ZIP Code 99508 (Anchorage, AK)](industries-people-work-in-99508.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/99508>
+- [Industries People Work In in ZIP Code 99577 (Eagle River, AK)](industries-people-work-in-99577.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/99577>
+- [Industries People Work In in ZIP Code 99705 (North Pole, AK)](industries-people-work-in-99705.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/99705>
+- [Industries People Work In in ZIP Code 99827 (Haines, AK)](industries-people-work-in-99827.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/99827>
+- [Industries People Work In in Adair County, OK: 26.6% In Education and Health](industries-people-work-in-adair-county-ok.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/adair-county-ok>
+- [Industries People Work In in Adams County, WI: 15.6% In Education and Health](industries-people-work-in-adams-county-wi.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/adams-county-wi>
+- [Industries People Work In in Alamosa County, CO: 32.8% In Education and Health](industries-people-work-in-alamosa-county-co.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/alamosa-county-co>
+- [Industries People Work In in Alcona County, MI: 20.6% In Education and Health](industries-people-work-in-alcona-county-mi.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/alcona-county-mi>
+- [Industries People Work In in Allen County, KS: 27.5% In Education and Health](industries-people-work-in-allen-county-ks.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/allen-county-ks>
+- [Industries People Work In in Alpena County, MI: 25.1% In Education and Health](industries-people-work-in-alpena-county-mi.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/alpena-county-mi>
+- [Industries People Work In in Anchorage Municipality, AK](industries-people-work-in-anchorage-municipality-ak.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/anchorage-municipality-ak>
+- [Industries People Work In in Andrews County, TX: 17.4% In Education and Health](industries-people-work-in-andrews-county-tx.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/andrews-county-tx>
+- [Industries People Work In in Apple Valley, MN: 24.4% In Education and Health](industries-people-work-in-apple-valley-mn.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/apple-valley-mn>
+- [Industries People Work In in Archuleta County, CO](industries-people-work-in-archuleta-county-co.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/archuleta-county-co>
+- [Industries People Work In in Arvada, CO: 20.0% In Education and Health](industries-people-work-in-arvada-co.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/arvada-co>
+- [Industries People Work In in Ashland, MO: 44.9% In Education and Health](industries-people-work-in-ashland-mo.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/ashland-mo>
+- [Industries People Work In in Atoka County, OK: 21.7% In Education and Health](industries-people-work-in-atoka-county-ok.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/atoka-county-ok>
+- [Industries People Work In in Augusta County, VA: 22.5% In Education and Health](industries-people-work-in-augusta-county-va.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/augusta-county-va>
+- [Industries People Work In in Baca County, CO: 28.9% In Education and Health](industries-people-work-in-baca-county-co.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/baca-county-co>
+- [Industries People Work In in Baldwin County, AL: 19.5% In Education and Health](industries-people-work-in-baldwin-county-al.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/baldwin-county-al>
+- [Industries People Work In in Barbour County, WV: 26.9% In Education and Health](industries-people-work-in-barbour-county-wv.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/barbour-county-wv>
+- [Industries People Work In in Barron County, WI: 22.3% In Education and Health](industries-people-work-in-barron-county-wi.md) — source: <https://www.aptologia.com/us/studies/industries-people-work-in/barron-county-wi>
