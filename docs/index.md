@@ -22706,3 +22706,303 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Renters and Homeowners in Tempe, AZ: 57.7% Rent](renters-and-homeowners-tempe-az.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/tempe-az>
 - [Renters and Homeowners in Teton County, WY: 41.7% Rent](renters-and-homeowners-teton-county-wy.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/teton-county-wy>
 - [Renters and Homeowners in Three Lakes, WA: 3.8% Rent](renters-and-homeowners-three-lakes-wa.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/three-lakes-wa>
+- [Renters and Homeowners in Tillmans Corner, AL: 33.9% Rent](renters-and-homeowners-tillmans-corner-al.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/tillmans-corner-al>
+- [Renters and Homeowners in Tonawanda Town, NY: 26.9% Rent](renters-and-homeowners-tonawanda-town-ny.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/tonawanda-town-ny>
+- [Renters and Homeowners in Torrington, CT: 33.9% Rent](renters-and-homeowners-torrington-ct.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/torrington-ct>
+- [Renters and Homeowners in Tripp County, SD: 31.6% Rent](renters-and-homeowners-tripp-county-sd.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/tripp-county-sd>
+- [Renters and Homeowners in Truth or Consequences, NM: 41.8% Rent](renters-and-homeowners-truth-or-consequences-nm.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/truth-or-consequences-nm>
+- [Renters and Homeowners in Tuskegee, AL: 59.1% Rent](renters-and-homeowners-tuskegee-al.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/tuskegee-al>
+- [Renters and Homeowners in Uinta County, WY: 23.4% Rent](renters-and-homeowners-uinta-county-wy.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/uinta-county-wy>
+- [Renters and Homeowners in Union Grove, WI: 51.1% Rent](renters-and-homeowners-union-grove-wi.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/union-grove-wi>
+- [Renters and Homeowners in University of Virginia, VA: 84.1% Rent](renters-and-homeowners-university-of-virginia-va.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/university-of-virginia-va>
+- [Renters and Homeowners in Valley City, ND: 44.5% Rent](renters-and-homeowners-valley-city-nd.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/valley-city-nd>
+- [Renters and Homeowners in Van Buren County, MI: 19.4% Rent](renters-and-homeowners-van-buren-county-mi.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/van-buren-county-mi>
+- [Renters and Homeowners in Verona, WI: 32.6% Rent](renters-and-homeowners-verona-wi.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/verona-wi>
+- [Renters and Homeowners in Village of Grosse Pointe Shores, MI: 1.9% Rent](renters-and-homeowners-village-of-grosse-pointe-shores-mi.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/village-of-grosse-pointe-shores-mi>
+- [Renters and Homeowners in Wahkiakum County, WA: 16.8% Rent](renters-and-homeowners-wahkiakum-county-wa.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/wahkiakum-county-wa>
+- [Renters and Homeowners in Waimalu, HI: 36.2% Rent](renters-and-homeowners-waimalu-hi.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/waimalu-hi>
+- [Renters and Homeowners in Waller, TX: 65.6% Rent](renters-and-homeowners-waller-tx.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/waller-tx>
+- [Renters and Homeowners in Wappingers Falls, NY: 68.8% Rent](renters-and-homeowners-wappingers-falls-ny.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/wappingers-falls-ny>
+- [Renters and Homeowners in Warrensburg, MO: 53.8% Rent](renters-and-homeowners-warrensburg-mo.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/warrensburg-mo>
+- [Renters and Homeowners in Washington County, FL: 20.0% Rent](renters-and-homeowners-washington-county-fl.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/washington-county-fl>
+- [Renters and Homeowners in Washington County, VA: 24.2% Rent](renters-and-homeowners-washington-county-va.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/washington-county-va>
+- [Renters and Homeowners in Wasilla, AK: 51.8% Rent](renters-and-homeowners-wasilla-ak.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/wasilla-ak>
+- [Renters and Homeowners in Waverly, NE: 19.0% Rent](renters-and-homeowners-waverly-ne.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/waverly-ne>
+- [Renters and Homeowners in Wayne County, NY: 20.1% Rent](renters-and-homeowners-wayne-county-ny.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/wayne-county-ny>
+- [Renters and Homeowners in Webster, TX: 77.6% Rent](renters-and-homeowners-webster-tx.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/webster-tx>
+- [Renters and Homeowners in Wellsburg, WV: 20.0% Rent](renters-and-homeowners-wellsburg-wv.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/wellsburg-wv>
+- [Renters and Homeowners in West Haven, CT: 49.4% Rent](renters-and-homeowners-west-haven-ct.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/west-haven-ct>
+- [Renters and Homeowners in West Milwaukee, WI: 66.2% Rent](renters-and-homeowners-west-milwaukee-wi.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/west-milwaukee-wi>
+- [Renters and Homeowners in Westgate, FL: 63.5% Rent](renters-and-homeowners-westgate-fl.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/westgate-fl>
+- [Renters and Homeowners in Weston, WV: 47.2% Rent](renters-and-homeowners-weston-wv.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/weston-wv>
+- [Renters and Homeowners in White County, GA: 21.2% Rent](renters-and-homeowners-white-county-ga.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/white-county-ga>
+- [Renters and Homeowners in Whitehall, PA: 24.9% Rent](renters-and-homeowners-whitehall-pa.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/whitehall-pa>
+- [Renters and Homeowners in Wilkes County, NC: 26.5% Rent](renters-and-homeowners-wilkes-county-nc.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/wilkes-county-nc>
+- [Renters and Homeowners in Williamsburg County, SC: 23.6% Rent](renters-and-homeowners-williamsburg-county-sc.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/williamsburg-county-sc>
+- [Renters and Homeowners in Winchester city, VA: 56.4% Rent](renters-and-homeowners-winchester-city-va.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/winchester-city-va>
+- [Renters and Homeowners in Winfield, KS: 35.3% Rent](renters-and-homeowners-winfield-ks.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/winfield-ks>
+- [Renters and Homeowners in Wise County, TX: 18.6% Rent](renters-and-homeowners-wise-county-tx.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/wise-county-tx>
+- [Renters and Homeowners in Wood County, WV: 24.9% Rent](renters-and-homeowners-wood-county-wv.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/wood-county-wv>
+- [Renters and Homeowners in Wooster, OH: 34.8% Rent](renters-and-homeowners-wooster-oh.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/wooster-oh>
+- [Renters and Homeowners in Wyandot County, OH: 25.9% Rent](renters-and-homeowners-wyandot-county-oh.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/wyandot-county-oh>
+- [Renters and Homeowners in Yazoo County, MS: 44.7% Rent](renters-and-homeowners-yazoo-county-ms.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/yazoo-county-ms>
+- [Renters and Homeowners in York County, VA: 28.4% Rent](renters-and-homeowners-york-county-va.md) — source: <https://www.aptologia.com/us/studies/renters-and-homeowners/york-county-va>
+- [Rooms per Home in ZIP Code 01089 (West Springfield, MA)](rooms-per-home-01089.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/01089>
+- [Rooms per Home in ZIP Code 01752 (Marlborough, MA): 11.7% Have 9 or More Rooms](rooms-per-home-01752.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/01752>
+- [Rooms per Home in ZIP Code 02038 (Franklin, MA): 23.8% Have 9 or More Rooms](rooms-per-home-02038.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/02038>
+- [Rooms per Home in ZIP Code 02131 (Roslindale, MA): 7.9% Have 9 or More Rooms](rooms-per-home-02131.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/02131>
+- [Rooms per Home in ZIP Code 02703 (Attleboro, MA): 8.6% Have 9 or More Rooms](rooms-per-home-02703.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/02703>
+- [Rooms per Home in ZIP Code 02816 (Coventry, RI): 8.8% Have 9 or More Rooms](rooms-per-home-02816.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/02816>
+- [Rooms per Home in ZIP Code 02871 (Portsmouth, RI): 17.2% Have 9 or More Rooms](rooms-per-home-02871.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/02871>
+- [Rooms per Home in ZIP Code 02893 (West Warwick, RI): 7.2% Have 9 or More Rooms](rooms-per-home-02893.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/02893>
+- [Rooms per Home in ZIP Code 03038 (Derry, NH): 10.5% Have 9 or More Rooms](rooms-per-home-03038.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/03038>
+- [Rooms per Home in ZIP Code 03064 (Nashua, NH): 13.3% Have 9 or More Rooms](rooms-per-home-03064.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/03064>
+- [Rooms per Home in ZIP Code 03275 (Suncook, NH): 9.7% Have 9 or More Rooms](rooms-per-home-03275.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/03275>
+- [Rooms per Home in ZIP Code 03461 (Rindge, NH): 12.8% Have 9 or More Rooms](rooms-per-home-03461.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/03461>
+- [Rooms per Home in ZIP Code 03874 (Seabrook, NH): 7.5% Have 9 or More Rooms](rooms-per-home-03874.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/03874>
+- [Rooms per Home in ZIP Code 04009 (Bridgton, ME): 8.6% Have 9 or More Rooms](rooms-per-home-04009.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/04009>
+- [Rooms per Home in ZIP Code 04102 (Portland, ME): 8.8% Have 9 or More Rooms](rooms-per-home-04102.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/04102>
+- [Rooms per Home in ZIP Code 04274 (Poland, ME): 7.3% Have 9 or More Rooms](rooms-per-home-04274.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/04274>
+- [Rooms per Home in ZIP Code 04743 (Fort Kent, ME): 16.3% Have 9 or More Rooms](rooms-per-home-04743.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/04743>
+- [Rooms per Home in ZIP Code 05001 (White River Junction, VT)](rooms-per-home-05001.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/05001>
+- [Rooms per Home in ZIP Code 05403 (South Burlington, VT)](rooms-per-home-05403.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/05403>
+- [Rooms per Home in ZIP Code 05464 (Jeffersonville, VT)](rooms-per-home-05464.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/05464>
+- [Rooms per Home in ZIP Code 05679 (Williamstown, VT): 9.1% Have 9 or More Rooms](rooms-per-home-05679.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/05679>
+- [Rooms per Home in ZIP Code 05819 (Saint Johnsbury, VT)](rooms-per-home-05819.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/05819>
+- [Rooms per Home in ZIP Code 06105 (Hartford, CT): 6.1% Have 9 or More Rooms](rooms-per-home-06105.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/06105>
+- [Rooms per Home in ZIP Code 06360 (Norwich, CT): 8.1% Have 9 or More Rooms](rooms-per-home-06360.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/06360>
+- [Rooms per Home in ZIP Code 06605 (Bridgeport, CT): 4.4% Have 9 or More Rooms](rooms-per-home-06605.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/06605>
+- [Rooms per Home in ZIP Code 06804 (Brookfield, CT): 19.7% Have 9 or More Rooms](rooms-per-home-06804.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/06804>
+- [Rooms per Home in ZIP Code 07036 (Linden, NJ): 6.4% Have 9 or More Rooms](rooms-per-home-07036.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/07036>
+- [Rooms per Home in ZIP Code 07106 (Newark, NJ): 6.3% Have 9 or More Rooms](rooms-per-home-07106.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/07106>
+- [Rooms per Home in ZIP Code 08016 (Burlington, NJ): 18.1% Have 9 or More Rooms](rooms-per-home-08016.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/08016>
+- [Rooms per Home in ZIP Code 08401 (Atlantic City, NJ)](rooms-per-home-08401.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/08401>
+- [Rooms per Home in ZIP Code 10002 (New York, NY): 0.5% Have 9 or More Rooms](rooms-per-home-10002.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/10002>
+- [Rooms per Home in ZIP Code 10306 (Staten Island, NY)](rooms-per-home-10306.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/10306>
+- [Rooms per Home in ZIP Code 11206 (Brooklyn, NY): 1.8% Have 9 or More Rooms](rooms-per-home-11206.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/11206>
+- [Rooms per Home in ZIP Code 11219 (Brooklyn, NY): 3.8% Have 9 or More Rooms](rooms-per-home-11219.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/11219>
+- [Rooms per Home in ZIP Code 11691 (Far Rockaway, NY): 5.6% Have 9 or More Rooms](rooms-per-home-11691.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/11691>
+- [Rooms per Home in ZIP Code 15301 (Washington, PA): 12.8% Have 9 or More Rooms](rooms-per-home-15301.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/15301>
+- [Rooms per Home in ZIP Code 18015 (Bethlehem, PA): 17.5% Have 9 or More Rooms](rooms-per-home-18015.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/18015>
+- [Rooms per Home in ZIP Code 19047 (Langhorne, PA): 21.8% Have 9 or More Rooms](rooms-per-home-19047.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/19047>
+- [Rooms per Home in ZIP Code 19148 (Philadelphia, PA): 4.2% Have 9 or More Rooms](rooms-per-home-19148.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/19148>
+- [Rooms per Home in ZIP Code 19460 (Phoenixville, PA)](rooms-per-home-19460.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/19460>
+- [Rooms per Home in ZIP Code 19901 (Dover, DE): 14.6% Have 9 or More Rooms](rooms-per-home-19901.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/19901>
+- [Rooms per Home in ZIP Code 19946 (Frederica, DE): 14.9% Have 9 or More Rooms](rooms-per-home-19946.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/19946>
+- [Rooms per Home in ZIP Code 20004 (Washington, DC): 0.0% Have 9 or More Rooms](rooms-per-home-20004.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/20004>
+- [Rooms per Home in ZIP Code 20018 (Washington, DC): 11.8% Have 9 or More Rooms](rooms-per-home-20018.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/20018>
+- [Rooms per Home in ZIP Code 20707 (Laurel, MD): 10.9% Have 9 or More Rooms](rooms-per-home-20707.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/20707>
+- [Rooms per Home in ZIP Code 20783 (Hyattsville, MD): 10.6% Have 9 or More Rooms](rooms-per-home-20783.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/20783>
+- [Rooms per Home in ZIP Code 21060 (Glen Burnie, MD): 12.3% Have 9 or More Rooms](rooms-per-home-21060.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/21060>
+- [Rooms per Home in ZIP Code 21207 (Gwynn Oak, MD): 15.4% Have 9 or More Rooms](rooms-per-home-21207.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/21207>
+- [Rooms per Home in ZIP Code 21740 (Hagerstown, MD): 11.6% Have 9 or More Rooms](rooms-per-home-21740.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/21740>
+- [Rooms per Home in ZIP Code 22079 (Lorton, VA): 26.6% Have 9 or More Rooms](rooms-per-home-22079.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/22079>
+- [Rooms per Home in ZIP Code 23188 (Williamsburg, VA)](rooms-per-home-23188.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/23188>
+- [Rooms per Home in ZIP Code 23323 (Chesapeake, VA): 24.1% Have 9 or More Rooms](rooms-per-home-23323.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/23323>
+- [Rooms per Home in ZIP Code 24739 (Princeton, WV): 11.8% Have 9 or More Rooms](rooms-per-home-24739.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/24739>
+- [Rooms per Home in ZIP Code 25304 (Charleston, WV): 18.7% Have 9 or More Rooms](rooms-per-home-25304.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/25304>
+- [Rooms per Home in ZIP Code 25530 (Kenova, WV): 29.3% Have 9 or More Rooms](rooms-per-home-25530.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/25530>
+- [Rooms per Home in ZIP Code 25880 (Mount Hope, WV): 17.6% Have 9 or More Rooms](rooms-per-home-25880.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/25880>
+- [Rooms per Home in ZIP Code 26508 (Morgantown, WV): 22.4% Have 9 or More Rooms](rooms-per-home-26508.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/26508>
+- [Rooms per Home in ZIP Code 27217 (Burlington, NC): 5.0% Have 9 or More Rooms](rooms-per-home-27217.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/27217>
+- [Rooms per Home in ZIP Code 27610 (Raleigh, NC): 8.3% Have 9 or More Rooms](rooms-per-home-27610.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/27610>
+- [Rooms per Home in ZIP Code 27909 (Elizabeth City, NC)](rooms-per-home-27909.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/27909>
+- [Rooms per Home in ZIP Code 28273 (Charlotte, NC): 9.2% Have 9 or More Rooms](rooms-per-home-28273.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/28273>
+- [Rooms per Home in ZIP Code 28645 (Lenoir, NC): 10.2% Have 9 or More Rooms](rooms-per-home-28645.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/28645>
+- [Rooms per Home in ZIP Code 29406 (Charleston, SC): 3.8% Have 9 or More Rooms](rooms-per-home-29406.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/29406>
+- [Rooms per Home in ZIP Code 29466 (Mount Pleasant, SC)](rooms-per-home-29466.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/29466>
+- [Rooms per Home in ZIP Code 29649 (Greenwood, SC): 9.8% Have 9 or More Rooms](rooms-per-home-29649.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/29649>
+- [Rooms per Home in ZIP Code 29720 (Lancaster, SC): 12.2% Have 9 or More Rooms](rooms-per-home-29720.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/29720>
+- [Rooms per Home in ZIP Code 30044 (Lawrenceville, GA)](rooms-per-home-30044.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/30044>
+- [Rooms per Home in ZIP Code 30078 (Snellville, GA): 28.0% Have 9 or More Rooms](rooms-per-home-30078.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/30078>
+- [Rooms per Home in ZIP Code 30236 (Jonesboro, GA): 13.7% Have 9 or More Rooms](rooms-per-home-30236.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/30236>
+- [Rooms per Home in ZIP Code 30506 (Gainesville, GA): 26.1% Have 9 or More Rooms](rooms-per-home-30506.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/30506>
+- [Rooms per Home in ZIP Code 32210 (Jacksonville, FL): 9.1% Have 9 or More Rooms](rooms-per-home-32210.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/32210>
+- [Rooms per Home in ZIP Code 32725 (Deltona, FL): 6.7% Have 9 or More Rooms](rooms-per-home-32725.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/32725>
+- [Rooms per Home in ZIP Code 33065 (Pompano Beach, FL)](rooms-per-home-33065.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/33065>
+- [Rooms per Home in ZIP Code 33196 (Miami, FL): 5.9% Have 9 or More Rooms](rooms-per-home-33196.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/33196>
+- [Rooms per Home in ZIP Code 34746 (Kissimmee, FL): 7.2% Have 9 or More Rooms](rooms-per-home-34746.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/34746>
+- [Rooms per Home in ZIP Code 35124 (Pelham, AL): 22.9% Have 9 or More Rooms](rooms-per-home-35124.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/35124>
+- [Rooms per Home in ZIP Code 35640 (Hartselle, AL): 14.7% Have 9 or More Rooms](rooms-per-home-35640.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/35640>
+- [Rooms per Home in ZIP Code 35810 (Huntsville, AL): 14.7% Have 9 or More Rooms](rooms-per-home-35810.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/35810>
+- [Rooms per Home in ZIP Code 36605 (Mobile, AL): 8.4% Have 9 or More Rooms](rooms-per-home-36605.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/36605>
+- [Rooms per Home in ZIP Code 37027 (Brentwood, TN): 51.3% Have 9 or More Rooms](rooms-per-home-37027.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/37027>
+- [Rooms per Home in ZIP Code 37207 (Nashville, TN): 5.4% Have 9 or More Rooms](rooms-per-home-37207.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/37207>
+- [Rooms per Home in ZIP Code 37379 (Soddy Daisy, TN): 16.2% Have 9 or More Rooms](rooms-per-home-37379.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/37379>
+- [Rooms per Home in ZIP Code 38002 (Arlington, TN): 33.8% Have 9 or More Rooms](rooms-per-home-38002.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/38002>
+- [Rooms per Home in ZIP Code 38134 (Memphis, TN): 9.6% Have 9 or More Rooms](rooms-per-home-38134.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/38134>
+- [Rooms per Home in ZIP Code 38834 (Corinth, MS): 11.2% Have 9 or More Rooms](rooms-per-home-38834.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/38834>
+- [Rooms per Home in ZIP Code 39120 (Natchez, MS): 8.2% Have 9 or More Rooms](rooms-per-home-39120.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/39120>
+- [Rooms per Home in ZIP Code 39443 (Laurel, MS): 14.2% Have 9 or More Rooms](rooms-per-home-39443.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/39443>
+- [Rooms per Home in ZIP Code 39532 (Biloxi, MS): 11.5% Have 9 or More Rooms](rooms-per-home-39532.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/39532>
+- [Rooms per Home in ZIP Code 40206 (Louisville, KY): 11.1% Have 9 or More Rooms](rooms-per-home-40206.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/40206>
+- [Rooms per Home in ZIP Code 40241 (Louisville, KY): 25.0% Have 9 or More Rooms](rooms-per-home-40241.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/40241>
+- [Rooms per Home in ZIP Code 40515 (Lexington, KY): 22.3% Have 9 or More Rooms](rooms-per-home-40515.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/40515>
+- [Rooms per Home in ZIP Code 41051 (Independence, KY)](rooms-per-home-41051.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/41051>
+- [Rooms per Home in ZIP Code 43016 (Dublin, OH): 20.6% Have 9 or More Rooms](rooms-per-home-43016.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/43016>
+- [Rooms per Home in ZIP Code 43130 (Lancaster, OH): 12.8% Have 9 or More Rooms](rooms-per-home-43130.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/43130>
+- [Rooms per Home in ZIP Code 44107 (Lakewood, OH): 10.2% Have 9 or More Rooms](rooms-per-home-44107.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/44107>
+- [Rooms per Home in ZIP Code 44224 (Stow, OH): 20.3% Have 9 or More Rooms](rooms-per-home-44224.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/44224>
+- [Rooms per Home in ZIP Code 45373 (Troy, OH): 20.5% Have 9 or More Rooms](rooms-per-home-45373.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/45373>
+- [Rooms per Home in ZIP Code 46062 (Noblesville, IN): 32.2% Have 9 or More Rooms](rooms-per-home-46062.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/46062>
+- [Rooms per Home in ZIP Code 46234 (Indianapolis, IN)](rooms-per-home-46234.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/46234>
+- [Rooms per Home in ZIP Code 46368 (Portage, IN): 11.4% Have 9 or More Rooms](rooms-per-home-46368.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/46368>
+- [Rooms per Home in ZIP Code 47304 (Muncie, IN): 11.4% Have 9 or More Rooms](rooms-per-home-47304.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/47304>
+- [Rooms per Home in ZIP Code 47906 (West Lafayette, IN)](rooms-per-home-47906.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/47906>
+- [Rooms per Home in ZIP Code 48178 (South Lyon, MI): 28.7% Have 9 or More Rooms](rooms-per-home-48178.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/48178>
+- [Rooms per Home in ZIP Code 48221 (Detroit, MI): 19.4% Have 9 or More Rooms](rooms-per-home-48221.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/48221>
+- [Rooms per Home in ZIP Code 48917 (Lansing, MI): 12.6% Have 9 or More Rooms](rooms-per-home-48917.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/48917>
+- [Rooms per Home in ZIP Code 49441 (Muskegon, MI): 13.3% Have 9 or More Rooms](rooms-per-home-49441.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/49441>
+- [Rooms per Home in ZIP Code 50158 (Marshalltown, IA)](rooms-per-home-50158.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/50158>
+- [Rooms per Home in ZIP Code 50314 (Des Moines, IA): 8.1% Have 9 or More Rooms](rooms-per-home-50314.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/50314>
+- [Rooms per Home in ZIP Code 51401 (Carroll, IA): 25.2% Have 9 or More Rooms](rooms-per-home-51401.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/51401>
+- [Rooms per Home in ZIP Code 52317 (North Liberty, IA)](rooms-per-home-52317.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/52317>
+- [Rooms per Home in ZIP Code 53105 (Burlington, WI): 15.0% Have 9 or More Rooms](rooms-per-home-53105.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/53105>
+- [Rooms per Home in ZIP Code 53204 (Milwaukee, WI): 2.7% Have 9 or More Rooms](rooms-per-home-53204.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/53204>
+- [Rooms per Home in ZIP Code 53546 (Janesville, WI): 11.8% Have 9 or More Rooms](rooms-per-home-53546.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/53546>
+- [Rooms per Home in ZIP Code 54130 (Kaukauna, WI): 16.6% Have 9 or More Rooms](rooms-per-home-54130.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/54130>
+- [Rooms per Home in ZIP Code 54935 (Fond Du Lac, WI): 9.0% Have 9 or More Rooms](rooms-per-home-54935.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/54935>
+- [Rooms per Home in ZIP Code 55060 (Owatonna, MN): 24.9% Have 9 or More Rooms](rooms-per-home-55060.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/55060>
+- [Rooms per Home in ZIP Code 55313 (Buffalo, MN): 24.8% Have 9 or More Rooms](rooms-per-home-55313.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/55313>
+- [Rooms per Home in ZIP Code 55407 (Minneapolis, MN): 10.6% Have 9 or More Rooms](rooms-per-home-55407.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/55407>
+- [Rooms per Home in ZIP Code 55904 (Rochester, MN): 13.1% Have 9 or More Rooms](rooms-per-home-55904.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/55904>
+- [Rooms per Home in ZIP Code 57004 (Beresford, SD): 26.9% Have 9 or More Rooms](rooms-per-home-57004.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/57004>
+- [Rooms per Home in ZIP Code 57105 (Sioux Falls, SD): 25.4% Have 9 or More Rooms](rooms-per-home-57105.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/57105>
+- [Rooms per Home in ZIP Code 57301 (Mitchell, SD): 18.6% Have 9 or More Rooms](rooms-per-home-57301.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/57301>
+- [Rooms per Home in ZIP Code 57701 (Rapid City, SD): 11.7% Have 9 or More Rooms](rooms-per-home-57701.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/57701>
+- [Rooms per Home in ZIP Code 57754 (Lead, SD): 12.7% Have 9 or More Rooms](rooms-per-home-57754.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/57754>
+- [Rooms per Home in ZIP Code 58201 (Grand Forks, ND): 17.8% Have 9 or More Rooms](rooms-per-home-58201.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/58201>
+- [Rooms per Home in ZIP Code 58282 (Walhalla, ND): 9.7% Have 9 or More Rooms](rooms-per-home-58282.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/58282>
+- [Rooms per Home in ZIP Code 58545 (Hazen, ND): 20.8% Have 9 or More Rooms](rooms-per-home-58545.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/58545>
+- [Rooms per Home in ZIP Code 58652 (Richardton, ND): 35.2% Have 9 or More Rooms](rooms-per-home-58652.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/58652>
+- [Rooms per Home in ZIP Code 59079 (Shepherd, MT): 20.1% Have 9 or More Rooms](rooms-per-home-59079.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/59079>
+- [Rooms per Home in ZIP Code 59401 (Great Falls, MT): 15.7% Have 9 or More Rooms](rooms-per-home-59401.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/59401>
+- [Rooms per Home in ZIP Code 59722 (Deer Lodge, MT): 15.9% Have 9 or More Rooms](rooms-per-home-59722.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/59722>
+- [Rooms per Home in ZIP Code 59821 (Arlee, MT): 17.2% Have 9 or More Rooms](rooms-per-home-59821.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/59821>
+- [Rooms per Home in ZIP Code 60010 (Barrington, IL): 44.3% Have 9 or More Rooms](rooms-per-home-60010.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/60010>
+- [Rooms per Home in ZIP Code 60115 (Dekalb, IL): 8.1% Have 9 or More Rooms](rooms-per-home-60115.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/60115>
+- [Rooms per Home in ZIP Code 60608 (Chicago, IL): 4.0% Have 9 or More Rooms](rooms-per-home-60608.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/60608>
+- [Rooms per Home in ZIP Code 60623 (Chicago, IL): 6.6% Have 9 or More Rooms](rooms-per-home-60623.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/60623>
+- [Rooms per Home in ZIP Code 60804 (Cicero, IL): 7.3% Have 9 or More Rooms](rooms-per-home-60804.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/60804>
+- [Rooms per Home in ZIP Code 63028 (Festus, MO): 12.6% Have 9 or More Rooms](rooms-per-home-63028.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/63028>
+- [Rooms per Home in ZIP Code 63368 (O Fallon, MO): 26.0% Have 9 or More Rooms](rooms-per-home-63368.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/63368>
+- [Rooms per Home in ZIP Code 64052 (Independence, MO): 7.0% Have 9 or More Rooms](rooms-per-home-64052.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/64052>
+- [Rooms per Home in ZIP Code 65202 (Columbia, MO): 14.2% Have 9 or More Rooms](rooms-per-home-65202.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/65202>
+- [Rooms per Home in ZIP Code 65804 (Springfield, MO): 15.3% Have 9 or More Rooms](rooms-per-home-65804.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/65804>
+- [Rooms per Home in ZIP Code 66205 (Mission, KS): 18.0% Have 9 or More Rooms](rooms-per-home-66205.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/66205>
+- [Rooms per Home in ZIP Code 66224 (Overland Park, KS)](rooms-per-home-66224.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/66224>
+- [Rooms per Home in ZIP Code 67208 (Wichita, KS): 12.2% Have 9 or More Rooms](rooms-per-home-67208.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/67208>
+- [Rooms per Home in ZIP Code 67235 (Wichita, KS): 40.4% Have 9 or More Rooms](rooms-per-home-67235.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/67235>
+- [Rooms per Home in ZIP Code 68107 (Omaha, NE): 8.2% Have 9 or More Rooms](rooms-per-home-68107.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/68107>
+- [Rooms per Home in ZIP Code 68127 (Omaha, NE): 13.2% Have 9 or More Rooms](rooms-per-home-68127.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/68127>
+- [Rooms per Home in ZIP Code 68505 (Lincoln, NE): 15.5% Have 9 or More Rooms](rooms-per-home-68505.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/68505>
+- [Rooms per Home in ZIP Code 68601 (Columbus, NE): 20.6% Have 9 or More Rooms](rooms-per-home-68601.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/68601>
+- [Rooms per Home in ZIP Code 70058 (Harvey, LA): 11.1% Have 9 or More Rooms](rooms-per-home-70058.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/70058>
+- [Rooms per Home in ZIP Code 70124 (New Orleans, LA): 18.2% Have 9 or More Rooms](rooms-per-home-70124.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/70124>
+- [Rooms per Home in ZIP Code 70560 (New Iberia, LA): 5.7% Have 9 or More Rooms](rooms-per-home-70560.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/70560>
+- [Rooms per Home in ZIP Code 70769 (Prairieville, LA)](rooms-per-home-70769.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/70769>
+- [Rooms per Home in ZIP Code 71303 (Alexandria, LA): 6.4% Have 9 or More Rooms](rooms-per-home-71303.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/71303>
+- [Rooms per Home in ZIP Code 71901 (Hot Springs National Park, AR)](rooms-per-home-71901.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/71901>
+- [Rooms per Home in ZIP Code 72150 (Sheridan, AR): 6.8% Have 9 or More Rooms](rooms-per-home-72150.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/72150>
+- [Rooms per Home in ZIP Code 72364 (Marion, AR): 13.1% Have 9 or More Rooms](rooms-per-home-72364.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/72364>
+- [Rooms per Home in ZIP Code 72764 (Springdale, AR): 6.7% Have 9 or More Rooms](rooms-per-home-72764.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/72764>
+- [Rooms per Home in ZIP Code 73008 (Bethany, OK): 5.3% Have 9 or More Rooms](rooms-per-home-73008.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/73008>
+- [Rooms per Home in ZIP Code 73129 (Oklahoma City, OK)](rooms-per-home-73129.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/73129>
+- [Rooms per Home in ZIP Code 73505 (Lawton, OK): 5.2% Have 9 or More Rooms](rooms-per-home-73505.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/73505>
+- [Rooms per Home in ZIP Code 74129 (Tulsa, OK): 4.1% Have 9 or More Rooms](rooms-per-home-74129.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/74129>
+- [Rooms per Home in ZIP Code 74464 (Tahlequah, OK): 7.6% Have 9 or More Rooms](rooms-per-home-74464.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/74464>
+- [Rooms per Home in ZIP Code 76028 (Burleson, TX): 11.6% Have 9 or More Rooms](rooms-per-home-76028.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/76028>
+- [Rooms per Home in ZIP Code 77346 (Humble, TX): 27.5% Have 9 or More Rooms](rooms-per-home-77346.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/77346>
+- [Rooms per Home in ZIP Code 78130 (New Braunfels, TX)](rooms-per-home-78130.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/78130>
+- [Rooms per Home in ZIP Code 78574 (Mission, TX): 2.8% Have 9 or More Rooms](rooms-per-home-78574.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/78574>
+- [Rooms per Home in ZIP Code 80017 (Aurora, CO): 11.2% Have 9 or More Rooms](rooms-per-home-80017.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/80017>
+- [Rooms per Home in ZIP Code 80123 (Littleton, CO): 25.9% Have 9 or More Rooms](rooms-per-home-80123.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/80123>
+- [Rooms per Home in ZIP Code 80249 (Denver, CO): 10.2% Have 9 or More Rooms](rooms-per-home-80249.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/80249>
+- [Rooms per Home in ZIP Code 80538 (Loveland, CO): 21.3% Have 9 or More Rooms](rooms-per-home-80538.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/80538>
+- [Rooms per Home in ZIP Code 82007 (Cheyenne, WY): 9.3% Have 9 or More Rooms](rooms-per-home-82007.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/82007>
+- [Rooms per Home in ZIP Code 82327 (Hanna, WY): 16.0% Have 9 or More Rooms](rooms-per-home-82327.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/82327>
+- [Rooms per Home in ZIP Code 82716 (Gillette, WY): 12.2% Have 9 or More Rooms](rooms-per-home-82716.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/82716>
+- [Rooms per Home in ZIP Code 82901 (Rock Springs, WY)](rooms-per-home-82901.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/82901>
+- [Rooms per Home in ZIP Code 83318 (Burley, ID): 21.3% Have 9 or More Rooms](rooms-per-home-83318.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/83318>
+- [Rooms per Home in ZIP Code 83404 (Idaho Falls, ID): 35.5% Have 9 or More Rooms](rooms-per-home-83404.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/83404>
+- [Rooms per Home in ZIP Code 83647 (Mountain Home, ID)](rooms-per-home-83647.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/83647>
+- [Rooms per Home in ZIP Code 83704 (Boise, ID): 10.9% Have 9 or More Rooms](rooms-per-home-83704.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/83704>
+- [Rooms per Home in ZIP Code 84010 (Bountiful, UT): 35.9% Have 9 or More Rooms](rooms-per-home-84010.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/84010>
+- [Rooms per Home in ZIP Code 84047 (Midvale, UT): 10.4% Have 9 or More Rooms](rooms-per-home-84047.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/84047>
+- [Rooms per Home in ZIP Code 84103 (Salt Lake City, UT)](rooms-per-home-84103.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/84103>
+- [Rooms per Home in ZIP Code 84120 (West Valley City, UT)](rooms-per-home-84120.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/84120>
+- [Rooms per Home in ZIP Code 84721 (Cedar City, UT): 17.9% Have 9 or More Rooms](rooms-per-home-84721.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/84721>
+- [Rooms per Home in ZIP Code 85029 (Phoenix, AZ): 5.0% Have 9 or More Rooms](rooms-per-home-85029.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/85029>
+- [Rooms per Home in ZIP Code 85210 (Mesa, AZ): 5.1% Have 9 or More Rooms](rooms-per-home-85210.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/85210>
+- [Rooms per Home in ZIP Code 85281 (Tempe, AZ): 1.5% Have 9 or More Rooms](rooms-per-home-85281.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/85281>
+- [Rooms per Home in ZIP Code 85392 (Avondale, AZ): 7.3% Have 9 or More Rooms](rooms-per-home-85392.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/85392>
+- [Rooms per Home in ZIP Code 86314 (Prescott Valley, AZ)](rooms-per-home-86314.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/86314>
+- [Rooms per Home in ZIP Code 87120 (Albuquerque, NM): 9.4% Have 9 or More Rooms](rooms-per-home-87120.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/87120>
+- [Rooms per Home in ZIP Code 87402 (Farmington, NM): 11.5% Have 9 or More Rooms](rooms-per-home-87402.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/87402>
+- [Rooms per Home in ZIP Code 88008 (Santa Teresa, NM): 6.0% Have 9 or More Rooms](rooms-per-home-88008.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/88008>
+- [Rooms per Home in ZIP Code 88210 (Artesia, NM): 7.6% Have 9 or More Rooms](rooms-per-home-88210.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/88210>
+- [Rooms per Home in ZIP Code 89081 (North Las Vegas, NV)](rooms-per-home-89081.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/89081>
+- [Rooms per Home in ZIP Code 89117 (Las Vegas, NV): 10.6% Have 9 or More Rooms](rooms-per-home-89117.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/89117>
+- [Rooms per Home in ZIP Code 89156 (Las Vegas, NV): 5.8% Have 9 or More Rooms](rooms-per-home-89156.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/89156>
+- [Rooms per Home in ZIP Code 89436 (Sparks, NV): 11.4% Have 9 or More Rooms](rooms-per-home-89436.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/89436>
+- [Rooms per Home in ZIP Code 90631 (La Habra, CA): 6.7% Have 9 or More Rooms](rooms-per-home-90631.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/90631>
+- [Rooms per Home in ZIP Code 91766 (Pomona, CA): 3.1% Have 9 or More Rooms](rooms-per-home-91766.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/91766>
+- [Rooms per Home in ZIP Code 92805 (Anaheim, CA): 2.7% Have 9 or More Rooms](rooms-per-home-92805.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/92805>
+- [Rooms per Home in ZIP Code 93550 (Palmdale, CA): 5.9% Have 9 or More Rooms](rooms-per-home-93550.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/93550>
+- [Rooms per Home in ZIP Code 95823 (Sacramento, CA): 3.7% Have 9 or More Rooms](rooms-per-home-95823.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/95823>
+- [Rooms per Home in ZIP Code 96717 (Hauula, HI): 7.1% Have 9 or More Rooms](rooms-per-home-96717.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/96717>
+- [Rooms per Home in ZIP Code 96756 (Koloa, HI): 3.6% Have 9 or More Rooms](rooms-per-home-96756.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/96756>
+- [Rooms per Home in ZIP Code 96778 (Pahoa, HI): 2.2% Have 9 or More Rooms](rooms-per-home-96778.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/96778>
+- [Rooms per Home in ZIP Code 96825 (Honolulu, HI): 9.6% Have 9 or More Rooms](rooms-per-home-96825.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/96825>
+- [Rooms per Home in ZIP Code 97060 (Troutdale, OR): 12.1% Have 9 or More Rooms](rooms-per-home-97060.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/97060>
+- [Rooms per Home in ZIP Code 97220 (Portland, OR): 7.9% Have 9 or More Rooms](rooms-per-home-97220.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/97220>
+- [Rooms per Home in ZIP Code 97302 (Salem, OR): 11.5% Have 9 or More Rooms](rooms-per-home-97302.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/97302>
+- [Rooms per Home in ZIP Code 97526 (Grants Pass, OR): 8.1% Have 9 or More Rooms](rooms-per-home-97526.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/97526>
+- [Rooms per Home in ZIP Code 98003 (Federal Way, WA): 6.7% Have 9 or More Rooms](rooms-per-home-98003.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/98003>
+- [Rooms per Home in ZIP Code 98115 (Seattle, WA): 18.8% Have 9 or More Rooms](rooms-per-home-98115.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/98115>
+- [Rooms per Home in ZIP Code 98208 (Everett, WA): 10.4% Have 9 or More Rooms](rooms-per-home-98208.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/98208>
+- [Rooms per Home in ZIP Code 98661 (Vancouver, WA): 6.7% Have 9 or More Rooms](rooms-per-home-98661.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/98661>
+- [Rooms per Home in ZIP Code 99208 (Spokane, WA): 28.0% Have 9 or More Rooms](rooms-per-home-99208.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/99208>
+- [Rooms per Home in ZIP Code 99577 (Eagle River, AK): 16.0% Have 9 or More Rooms](rooms-per-home-99577.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/99577>
+- [Rooms per Home in ZIP Code 99661 (Sand Point, AK): 1.2% Have 9 or More Rooms](rooms-per-home-99661.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/99661>
+- [Rooms per Home in ZIP Code 99762 (Nome, AK): 2.4% Have 9 or More Rooms](rooms-per-home-99762.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/99762>
+- [Rooms per Home in Abbeville County, SC: 10.5% Have 9 or More Rooms](rooms-per-home-abbeville-county-sc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/abbeville-county-sc>
+- [Rooms per Home in Adams County, OH: 11.7% Have 9 or More Rooms](rooms-per-home-adams-county-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/adams-county-oh>
+- [Rooms per Home in Ahuimanu, HI: 11.1% Have 9 or More Rooms](rooms-per-home-ahuimanu-hi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ahuimanu-hi>
+- [Rooms per Home in Albertville, AL: 10.6% Have 9 or More Rooms](rooms-per-home-albertville-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/albertville-al>
+- [Rooms per Home in Alexandria, KY: 22.4% Have 9 or More Rooms](rooms-per-home-alexandria-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/alexandria-ky>
+- [Rooms per Home in Aloha, OR: 8.7% Have 9 or More Rooms](rooms-per-home-aloha-or.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/aloha-or>
+- [Rooms per Home in Amelia County, VA: 13.0% Have 9 or More Rooms](rooms-per-home-amelia-county-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/amelia-county-va>
+- [Rooms per Home in Andrews County, TX: 7.7% Have 9 or More Rooms](rooms-per-home-andrews-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/andrews-county-tx>
+- [Rooms per Home in Antelope County, NE: 23.8% Have 9 or More Rooms](rooms-per-home-antelope-county-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/antelope-county-ne>
+- [Rooms per Home in Arenac County, MI: 10.9% Have 9 or More Rooms](rooms-per-home-arenac-county-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/arenac-county-mi>
+- [Rooms per Home in Armstrong County, PA: 13.0% Have 9 or More Rooms](rooms-per-home-armstrong-county-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/armstrong-county-pa>
+- [Rooms per Home in Ashwaubenon, WI: 12.7% Have 9 or More Rooms](rooms-per-home-ashwaubenon-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ashwaubenon-wi>
+- [Rooms per Home in Athens, TN: 9.8% Have 9 or More Rooms](rooms-per-home-athens-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/athens-tn>
+- [Rooms per Home in Aurora County, SD: 20.4% Have 9 or More Rooms](rooms-per-home-aurora-county-sd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/aurora-county-sd>
+- [Rooms per Home in Avon, CO: 2.5% Have 9 or More Rooms](rooms-per-home-avon-co.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/avon-co>
+- [Rooms per Home in Ballenger Creek, MD: 14.2% Have 9 or More Rooms](rooms-per-home-ballenger-creek-md.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ballenger-creek-md>
+- [Rooms per Home in Bar Nunn, WY: 11.1% Have 9 or More Rooms](rooms-per-home-bar-nunn-wy.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/bar-nunn-wy>
+- [Rooms per Home in Bartlett, TN: 27.9% Have 9 or More Rooms](rooms-per-home-bartlett-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/bartlett-tn>
+- [Rooms per Home in Baton Rouge, LA: 8.7% Have 9 or More Rooms](rooms-per-home-baton-rouge-la.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/baton-rouge-la>
+- [Rooms per Home in Beaufort County, SC: 12.8% Have 9 or More Rooms](rooms-per-home-beaufort-county-sc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/beaufort-county-sc>
+- [Rooms per Home in Beaverhead County, MT: 15.2% Have 9 or More Rooms](rooms-per-home-beaverhead-county-mt.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/beaverhead-county-mt>
+- [Rooms per Home in Belleville, IL: 10.4% Have 9 or More Rooms](rooms-per-home-belleville-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/belleville-il>
+- [Rooms per Home in Bend, OR: 8.6% Have 9 or More Rooms](rooms-per-home-bend-or.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/bend-or>
+- [Rooms per Home in Bergen County, NJ: 16.2% Have 9 or More Rooms](rooms-per-home-bergen-county-nj.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/bergen-county-nj>
+- [Rooms per Home in Berry Hill, TN: 2.3% Have 9 or More Rooms](rooms-per-home-berry-hill-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/berry-hill-tn>
+- [Rooms per Home in Biddeford, ME: 7.6% Have 9 or More Rooms](rooms-per-home-biddeford-me.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/biddeford-me>
+- [Rooms per Home in Binghamton, NY: 10.0% Have 9 or More Rooms](rooms-per-home-binghamton-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/binghamton-ny>
+- [Rooms per Home in Blanco County, TX: 12.1% Have 9 or More Rooms](rooms-per-home-blanco-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/blanco-county-tx>
+- [Rooms per Home in Blue Earth County, MN: 18.2% Have 9 or More Rooms](rooms-per-home-blue-earth-county-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/blue-earth-county-mn>
+- [Rooms per Home in Bono, AR: 0.0% Have 9 or More Rooms](rooms-per-home-bono-ar.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/bono-ar>
+- [Rooms per Home in Boonville, IN: 4.9% Have 9 or More Rooms](rooms-per-home-boonville-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/boonville-in>
+- [Rooms per Home in Box Elder County, UT: 27.3% Have 9 or More Rooms](rooms-per-home-box-elder-county-ut.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/box-elder-county-ut>
+- [Rooms per Home in Bradley County, TN: 12.6% Have 9 or More Rooms](rooms-per-home-bradley-county-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/bradley-county-tn>
+- [Rooms per Home in Brewster County, TX: 5.0% Have 9 or More Rooms](rooms-per-home-brewster-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/brewster-county-tx>
+- [Rooms per Home in Brighton, CO: 17.5% Have 9 or More Rooms](rooms-per-home-brighton-co.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/brighton-co>
+- [Rooms per Home in Brookhaven, WV: 17.6% Have 9 or More Rooms](rooms-per-home-brookhaven-wv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/brookhaven-wv>
+- [Rooms per Home in Broomfield, CO: 21.3% Have 9 or More Rooms](rooms-per-home-broomfield-co.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/broomfield-co>
+- [Rooms per Home in Bryan, TX: 6.7% Have 9 or More Rooms](rooms-per-home-bryan-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/bryan-tx>
+- [Rooms per Home in Bucksport, ME: 11.6% Have 9 or More Rooms](rooms-per-home-bucksport-me.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/bucksport-me>
+- [Rooms per Home in Burien, WA: 11.9% Have 9 or More Rooms](rooms-per-home-burien-wa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/burien-wa>
