@@ -1,0 +1,98 @@
+---
+title: "Rent Price Distribution in Streator, IL: 0.4% Pay $2,000 or More"
+description: "In Streator, IL, 0.4% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%). It also stands out on “$500–$999”: 55.2%, "
+---
+
+# Rent Price Distribution in Streator, IL: 0.4% Pay $2,000 or More
+
+In Streator, IL, 0.4% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%). It also stands out on “$500–$999”: 55.2%, against…
+
+# Rent Price Distribution in Streator, IL
+
+In Streator, IL, 0.4% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%).
+
+It also stands out on “$500–$999”: 55.2%, against 20.2% nationwide.
+
+Streator has the 31st lowest share of 311 Illinois cities and towns.
+
+## How it compares
+
+Streator 0.4% LaSalle County 3.9% Illinois 18.1% United States 24.3%
+
+## The full picture in Streator
+
+The dark line marks the U.S. share.
+
+Under $500 16.0% $500–$999 55.2% $1,000–$1,499 25.8% $1,500–$1,999 2.7% $2,000–$2,499 0.4% $2,500–$2,999 0.0% $3,000 or more 0.0% Group Renter homes Share Illinois U.S.
+
+Under $500 319 16.0% 7.0% 6.3%
+
+$500–$999 1,104 55.2% 23.5% 20.2%
+
+$1,000–$1,499 515 25.8% 32.6% 28.1%
+
+$1,500–$1,999 53 2.7% 18.7% 21.1%
+
+$2,000–$2,499 8 0.4% 9.6% 12.0%
+
+$2,500–$2,999 0 0.0% 4.1% 5.5%
+
+$3,000 or more 0 0.0% 4.4% 6.8%
+
+## Where Streator falls among Illinois cities and towns
+
+Each bar counts Illinois cities and towns. The purple bar is where Streator falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 571 Illinois cities and towns with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of renters paying $2,000 or more (correlation 0.76). Streator's share of households earning $200,000 or more is 4.2%. Going by that alone, you would expect its share of renters paying $2,000 or more to be about 4.5%. It is 0.4%, close to what you would expect.
+
+↑ Share of renters paying $2,000 or more (0.0% to 80.5%) Share of households earning $200,000 or more (0.0% to 51.4%) → Each dot is one of the Illinois cities and towns; 191 of 571 are drawn. The purple dot is Streator. Two things moving together does not mean one causes the other.
+
+## Streator's statistical twins
+
+We compared Streator with 696 other Illinois cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Momence.
+
+City or town Residents Share of renters paying $2,000 or more
+
+Streator 12,330 0.4%
+
+Momence 3,291 1.0%
+
+Atwood 1,144 0.0%
+
+Mendota 6,994 0.0%
+
+Lawrenceville 3,941 1.8%
+
+LaSalle 9,498 4.5%
+
+## What else is unusual about Streator
+
+Measure Streator Against U.S. cities and towns
+
+Median home value $94,700 lower than about 96%
+
+## Highest and lowest in LaSalle County
+
+City or town Share of renters paying $2,000 or more
+
+Peru 6.6%
+
+LaSalle 4.5%
+
+Ottawa 2.4%
+
+Streator 0.4%
+
+Marseilles 0.0%
+
+Mendota 0.0%
+
+6 cities and towns in LaSalle County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-price-distribution/streator-il](https://www.aptologia.com/us/studies/rent-price-distribution/streator-il)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

@@ -1,0 +1,102 @@
+---
+title: "Renters and Homeowners in ZIP Code 98391 (Bonney Lake, WA): 14.3% Rent"
+description: "In ZIP Code 98391 (Bonney Lake, WA), 14.3% of households rent their home. That is less than half the U.S. share (34.8%). It also stands out on “Own”: "
+---
+
+# Renters and Homeowners in ZIP Code 98391 (Bonney Lake, WA): 14.3% Rent
+
+In ZIP Code 98391 (Bonney Lake, WA), 14.3% of households rent their home. That is less than half the U.S. share (34.8%). It also stands out on “Own”: 85.7%…
+
+# Renters and Homeowners in ZIP Code 98391 (Bonney Lake, WA)
+
+In ZIP Code 98391 (Bonney Lake, WA), 14.3% of households rent their home. That is less than half the U.S. share (34.8%).
+
+It also stands out on “Own”: 85.7%, against 65.2% nationwide.
+
+ZIP 98391 has the 60th lowest share of 401 Washington ZIP codes.
+
+## How it compares
+
+ZIP 98391 14.3% Pierce County 35.3% Washington 36.2% United States 34.8%
+
+## The full picture in ZIP 98391
+
+The dark line marks the U.S. share.
+
+Own 85.7% Rent 14.3% Group Occupied homes Share Washington U.S.
+
+Own 17,574 85.7% 63.8% 65.2%
+
+Rent 2,926 14.3% 36.2% 34.8%
+
+## Where ZIP 98391 falls among Washington ZIP codes
+
+Each bar counts Washington ZIP codes. The purple bar is where ZIP 98391 falls. The ends group the lowest and highest 1%.
+
+## ZIP 98391 breaks a Washington pattern
+
+Across 420 Washington ZIP codes with 1,000 or more residents, those with a higher share of households that moved in since 2020 tend to have a higher share of households that rent (correlation 0.76). ZIP 98391's share of households that moved in since 2020 is 29.0%. Going by that alone, you would expect its share of households that rent to be about 37.5%. It is 14.3%, much lower than expected.
+
+↑ Share of households that rent (6.1% to 91.8%) Share of households that moved in since 2020 (8.6% to 55.5%) → Each dot is one of the Washington ZIP codes; 210 of 420 are drawn. The purple dot is ZIP 98391. Two things moving together does not mean one causes the other.
+
+## ZIP 98391's statistical twins
+
+We compared ZIP 98391 with 422 other Washington ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 98258.
+
+ZIP code Residents Share of households that rent
+
+ZIP 98391 59,240 14.3%
+
+ZIP 98258 52,752 21.5%
+
+ZIP 98272 31,436 19.3%
+
+ZIP 98374 49,007 29.5%
+
+ZIP 98092 50,224 25.7%
+
+ZIP 98042 50,216 17.7%
+
+## What else is unusual about ZIP 98391
+
+Measure ZIP 98391 Against U.S. ZIP codes
+
+Share of homeowners with no mortgage 23.0% lower than about 98%
+
+Share of homes built since 2010 26.9% higher than about 95%
+
+Median household income $135,037 higher than about 94%
+
+Share of households without internet 1.5% lower than about 94%
+
+## Highest and lowest in Pierce County
+
+ZIP code Share of households that rent
+
+ZIP 98433 99.1%
+
+ZIP 98439 90.8%
+
+ZIP 98402 82.2%
+
+ZIP 98499 62.1%
+
+ZIP 98403 60.3%
+
+ZIP 98329 10.8%
+
+ZIP 98321 9.3%
+
+ZIP 98333 7.3%
+
+ZIP 98351 6.8%
+
+ZIP 98303 3.4%
+
+45 ZIP codes in Pierce County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/renters-and-homeowners/98391](https://www.aptologia.com/us/studies/renters-and-homeowners/98391)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
