@@ -1,0 +1,72 @@
+---
+title: "The Age of Remote Workers in ZIP Code 42503 (Somerset, KY): 51.3% Are 25 to 44"
+description: "In ZIP Code 42503 (Somerset, KY), 51.3% of people who work from home are 25 to 44. That is 4.0 percentage points above the U.S. share (47.3%). It also"
+---
+
+# The Age of Remote Workers in ZIP Code 42503 (Somerset, KY): 51.3% Are 25 to 44
+
+In ZIP Code 42503 (Somerset, KY), 51.3% of people who work from home are 25 to 44. That is 4.0 percentage points above the U.S. share (47.3%). It also stands…
+
+# The Age of Remote Workers in ZIP Code 42503 (Somerset, KY)
+
+In ZIP Code 42503 (Somerset, KY), 51.3% of people who work from home are 25 to 44. That is 4.0 percentage points above the U.S. share (47.3%).
+
+It also stands out on “60–64”: 3.7%, against 7.8% nationwide.
+
+ZIP 42503 has the 36th highest share of 109 Kentucky ZIP codes.
+
+## How it compares
+
+ZIP 42503 51.3% Pulaski County 50.9% Kentucky 46.7% United States 47.3%
+
+## The full picture in ZIP 42503
+
+The dark line marks the U.S. share.
+
+16–24 7.6% 25–44 51.3% 45–54 24.1% 55–59 6.7% 60–64 3.7% 65 and older 6.6% Group People Share Kentucky U.S.
+
+16–24 64 7.6% 6.4% 6.4%
+
+25–44 430 51.3% 46.7% 47.3%
+
+45–54 202 24.1% 22.3% 21.5%
+
+55–59 56 6.7% 9.8% 9.5%
+
+60–64 31 3.7% 7.2% 7.8%
+
+65 and older 55 6.6% 7.6% 7.6%
+
+## Where ZIP 42503 falls among Kentucky ZIP codes
+
+Each bar counts Kentucky ZIP codes. The purple bar is where ZIP 42503 falls. The ends group the lowest and highest 1%.
+
+## ZIP 42503's statistical twins
+
+We compared ZIP 42503 with 444 other Kentucky ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 40330.
+
+ZIP code Residents Share of remote workers aged 25 to 44
+
+ZIP 42503 25,321 51.3%
+
+ZIP 40330 21,250 59.8%
+
+ZIP 40741 23,397 42.8%
+
+ZIP 40403 27,607 47.4%
+
+ZIP 42728 16,412 40.7%
+
+ZIP 42748 9,365 51.0%
+
+## What else is unusual about ZIP 42503
+
+Measure ZIP 42503 Against U.S. ZIP codes
+
+Share of homes heated with electricity 89.7% higher than about 96%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-of-remote-workers/42503](https://www.aptologia.com/us/studies/age-of-remote-workers/42503)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
