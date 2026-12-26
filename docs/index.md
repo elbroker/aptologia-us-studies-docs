@@ -26033,3 +26033,279 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Why Homes Sit Empty in Holland, MI: 25.1% Are Seasonal](why-homes-sit-empty-holland-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/holland-mi>
 - [Why Homes Sit Empty in Hood River County, OR: 30.9% Are Seasonal](why-homes-sit-empty-hood-river-county-or.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hood-river-county-or>
 - [Why Homes Sit Empty in Houston County, TX: 42.1% Are Seasonal](why-homes-sit-empty-houston-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/houston-county-tx>
+- [Why Homes Sit Empty in Hyde County, NC: 52.8% Are Seasonal](why-homes-sit-empty-hyde-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hyde-county-nc>
+- [Why Homes Sit Empty in Indian River County, FL: 65.0% Are Seasonal](why-homes-sit-empty-indian-river-county-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/indian-river-county-fl>
+- [Why Homes Sit Empty in Irving, TX: 2.2% Are Seasonal](why-homes-sit-empty-irving-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/irving-tx>
+- [Why Homes Sit Empty in Jackson County, AL: 14.8% Are Seasonal](why-homes-sit-empty-jackson-county-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jackson-county-al>
+- [Why Homes Sit Empty in Jackson, MS: 1.9% Are Seasonal](why-homes-sit-empty-jackson-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jackson-ms>
+- [Why Homes Sit Empty in Jefferson County, NE: 6.8% Are Seasonal](why-homes-sit-empty-jefferson-county-ne.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jefferson-county-ne>
+- [Why Homes Sit Empty in Jefferson Davis Parish, LA: 15.3% Are Seasonal](why-homes-sit-empty-jefferson-davis-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jefferson-davis-parish-la>
+- [Why Homes Sit Empty in Johnson County, KY: 11.2% Are Seasonal](why-homes-sit-empty-johnson-county-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/johnson-county-ky>
+- [Why Homes Sit Empty in Jones County, MS: 4.7% Are Seasonal](why-homes-sit-empty-jones-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jones-county-ms>
+- [Why Homes Sit Empty in Kane County, IL: 9.6% Are Seasonal](why-homes-sit-empty-kane-county-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/kane-county-il>
+- [Why Homes Sit Empty in Kerr County, TX: 35.5% Are Seasonal](why-homes-sit-empty-kerr-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/kerr-county-tx>
+- [Why Homes Sit Empty in Kill Devil Hills, NC: 68.1% Are Seasonal](why-homes-sit-empty-kill-devil-hills-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/kill-devil-hills-nc>
+- [Why Homes Sit Empty in Kirksville, MO: 7.5% Are Seasonal](why-homes-sit-empty-kirksville-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/kirksville-mo>
+- [Why Homes Sit Empty in Knox County, IN: 5.9% Are Seasonal](why-homes-sit-empty-knox-county-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/knox-county-in>
+- [Why Homes Sit Empty in Lac qui Parle County, MN: 24.4% Are Seasonal](why-homes-sit-empty-lac-qui-parle-county-mn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lac-qui-parle-county-mn>
+- [Why Homes Sit Empty in Lafayette Parish, LA: 14.1% Are Seasonal](why-homes-sit-empty-lafayette-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lafayette-parish-la>
+- [Why Homes Sit Empty in Lake Oswego, OR: 15.7% Are Seasonal](why-homes-sit-empty-lake-oswego-or.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lake-oswego-or>
+- [Why Homes Sit Empty in Lampasas County, TX: 42.7% Are Seasonal](why-homes-sit-empty-lampasas-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lampasas-county-tx>
+- [Why Homes Sit Empty in Las Vegas, NM: 16.6% Are Seasonal](why-homes-sit-empty-las-vegas-nm.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/las-vegas-nm>
+- [Why Homes Sit Empty in Laughlin, NV: 75.0% Are Seasonal](why-homes-sit-empty-laughlin-nv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/laughlin-nv>
+- [Why Homes Sit Empty in League City, TX: 5.8% Are Seasonal](why-homes-sit-empty-league-city-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/league-city-tx>
+- [Why Homes Sit Empty in Lee County, MS: 0.6% Are Seasonal](why-homes-sit-empty-lee-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lee-county-ms>
+- [Why Homes Sit Empty in Lincoln County, OR: 76.7% Are Seasonal](why-homes-sit-empty-lincoln-county-or.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lincoln-county-or>
+- [Why Homes Sit Empty in Linn County, OR: 12.3% Are Seasonal](why-homes-sit-empty-linn-county-or.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/linn-county-or>
+- [Why Homes Sit Empty in Logan County, OK: 8.4% Are Seasonal](why-homes-sit-empty-logan-county-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/logan-county-ok>
+- [Why Homes Sit Empty in Longview, WA: 14.3% Are Seasonal](why-homes-sit-empty-longview-wa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/longview-wa>
+- [Why Homes Sit Empty in Lumberton, NC: 4.6% Are Seasonal](why-homes-sit-empty-lumberton-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lumberton-nc>
+- [Why Homes Sit Empty in Lyon County, KS: 0.4% Are Seasonal](why-homes-sit-empty-lyon-county-ks.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lyon-county-ks>
+- [Why Homes Sit Empty in Madison County, KY: 4.8% Are Seasonal](why-homes-sit-empty-madison-county-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/madison-county-ky>
+- [Why Homes Sit Empty in Madison Parish, LA: 15.4% Are Seasonal](why-homes-sit-empty-madison-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/madison-parish-la>
+- [Why Homes Sit Empty in Marathon County, WI: 24.4% Are Seasonal](why-homes-sit-empty-marathon-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/marathon-county-wi>
+- [Why Homes Sit Empty in Marion County, FL: 37.1% Are Seasonal](why-homes-sit-empty-marion-county-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/marion-county-fl>
+- [Why Homes Sit Empty in Marshall County, IA: 7.8% Are Seasonal](why-homes-sit-empty-marshall-county-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/marshall-county-ia>
+- [Why Homes Sit Empty in Maury County, TN: 4.5% Are Seasonal](why-homes-sit-empty-maury-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/maury-county-tn>
+- [Why Homes Sit Empty in McCulloch County, TX: 46.4% Are Seasonal](why-homes-sit-empty-mcculloch-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mcculloch-county-tx>
+- [Why Homes Sit Empty in McNairy County, TN: 17.2% Are Seasonal](why-homes-sit-empty-mcnairy-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mcnairy-county-tn>
+- [Why Homes Sit Empty in Medford, OR: 10.0% Are Seasonal](why-homes-sit-empty-medford-or.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/medford-or>
+- [Why Homes Sit Empty in Mercer County, WV: 10.3% Are Seasonal](why-homes-sit-empty-mercer-county-wv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mercer-county-wv>
+- [Why Homes Sit Empty in Metcalfe County, KY: 11.3% Are Seasonal](why-homes-sit-empty-metcalfe-county-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/metcalfe-county-ky>
+- [Why Homes Sit Empty in Milledgeville, GA: 9.0% Are Seasonal](why-homes-sit-empty-milledgeville-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/milledgeville-ga>
+- [Why Homes Sit Empty in Modesto, CA: 0.9% Are Seasonal](why-homes-sit-empty-modesto-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/modesto-ca>
+- [Why Homes Sit Empty in Monroe County, FL: 72.2% Are Seasonal](why-homes-sit-empty-monroe-county-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/monroe-county-fl>
+- [Why Homes Sit Empty in Montgomery County, OH: 5.1% Are Seasonal](why-homes-sit-empty-montgomery-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/montgomery-county-oh>
+- [Why Homes Sit Empty in Morgan County, KY: 23.5% Are Seasonal](why-homes-sit-empty-morgan-county-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/morgan-county-ky>
+- [Why Homes Sit Empty in Morristown, TN: 5.1% Are Seasonal](why-homes-sit-empty-morristown-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/morristown-tn>
+- [Why Homes Sit Empty in Murrells Inlet, SC: 89.0% Are Seasonal](why-homes-sit-empty-murrells-inlet-sc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/murrells-inlet-sc>
+- [Why Homes Sit Empty in Mystic Island, NJ: 66.2% Are Seasonal](why-homes-sit-empty-mystic-island-nj.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mystic-island-nj>
+- [Why Homes Sit Empty in New Braunfels, TX: 28.6% Are Seasonal](why-homes-sit-empty-new-braunfels-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/new-braunfels-tx>
+- [Why Homes Sit Empty in Newport News, VA: 0.6% Are Seasonal](why-homes-sit-empty-newport-news-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/newport-news-va>
+- [Why Homes Sit Empty in Niagara Falls, NY: 2.7% Are Seasonal](why-homes-sit-empty-niagara-falls-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/niagara-falls-ny>
+- [Why Homes Sit Empty in North Cape May, NJ: 84.9% Are Seasonal](why-homes-sit-empty-north-cape-may-nj.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/north-cape-may-nj>
+- [Why Homes Sit Empty in North Sea, NY: 93.7% Are Seasonal](why-homes-sit-empty-north-sea-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/north-sea-ny>
+- [Why Homes Sit Empty in Noxubee County, MS: 37.0% Are Seasonal](why-homes-sit-empty-noxubee-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/noxubee-county-ms>
+- [Why Homes Sit Empty in Obion County, TN: 21.9% Are Seasonal](why-homes-sit-empty-obion-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/obion-county-tn>
+- [Why Homes Sit Empty in Ohio County, WV: 13.6% Are Seasonal](why-homes-sit-empty-ohio-county-wv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/ohio-county-wv>
+- [Why Homes Sit Empty in Orange County, VA: 38.8% Are Seasonal](why-homes-sit-empty-orange-county-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/orange-county-va>
+- [Why Homes Sit Empty in Osage Beach, MO: 99.6% Are Seasonal](why-homes-sit-empty-osage-beach-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/osage-beach-mo>
+- [Why Homes Sit Empty in Ouachita Parish, LA: 6.2% Are Seasonal](why-homes-sit-empty-ouachita-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/ouachita-parish-la>
+- [Why Homes Sit Empty in Oxford, MS: 53.3% Are Seasonal](why-homes-sit-empty-oxford-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/oxford-ms>
+- [Why Homes Sit Empty in Pasco County, FL: 53.0% Are Seasonal](why-homes-sit-empty-pasco-county-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pasco-county-fl>
+- [Why Homes Sit Empty in Pemiscot County, MO: 2.4% Are Seasonal](why-homes-sit-empty-pemiscot-county-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pemiscot-county-mo>
+- [Why Homes Sit Empty in Philadelphia County, PA: 3.8% Are Seasonal](why-homes-sit-empty-philadelphia-county-pa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/philadelphia-county-pa>
+- [Why Homes Sit Empty in Pickens County, SC: 23.5% Are Seasonal](why-homes-sit-empty-pickens-county-sc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pickens-county-sc>
+- [Why Homes Sit Empty in Pine Knoll Shores, NC: 95.2% Are Seasonal](why-homes-sit-empty-pine-knoll-shores-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pine-knoll-shores-nc>
+- [Why Homes Sit Empty in Pittsburg, KS: 0.9% Are Seasonal](why-homes-sit-empty-pittsburg-ks.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pittsburg-ks>
+- [Why Homes Sit Empty in Poinsett County, AR: 7.9% Are Seasonal](why-homes-sit-empty-poinsett-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/poinsett-county-ar>
+- [Why Homes Sit Empty in Polk County, OR: 3.0% Are Seasonal](why-homes-sit-empty-polk-county-or.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/polk-county-or>
+- [Why Homes Sit Empty in Portland, ME: 52.5% Are Seasonal](why-homes-sit-empty-portland-me.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/portland-me>
+- [Why Homes Sit Empty in Providence County, RI: 6.1% Are Seasonal](why-homes-sit-empty-providence-county-ri.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/providence-county-ri>
+- [Why Homes Sit Empty in Pulaski County, MO: 23.9% Are Seasonal](why-homes-sit-empty-pulaski-county-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pulaski-county-mo>
+- [Why Homes Sit Empty in Racine County, WI: 21.8% Are Seasonal](why-homes-sit-empty-racine-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/racine-county-wi>
+- [Why Homes Sit Empty in Randolph County, AR: 24.0% Are Seasonal](why-homes-sit-empty-randolph-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/randolph-county-ar>
+- [Why Homes Sit Empty in Redwood County, MN: 7.1% Are Seasonal](why-homes-sit-empty-redwood-county-mn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/redwood-county-mn>
+- [Why Homes Sit Empty in Revere, MA: 3.4% Are Seasonal](why-homes-sit-empty-revere-ma.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/revere-ma>
+- [Why Homes Sit Empty in Richmond, KY: 1.4% Are Seasonal](why-homes-sit-empty-richmond-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/richmond-ky>
+- [Why Homes Sit Empty in Riverside, CA: 11.8% Are Seasonal](why-homes-sit-empty-riverside-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/riverside-ca>
+- [Why Homes Sit Empty in Rockbridge County, VA: 19.3% Are Seasonal](why-homes-sit-empty-rockbridge-county-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/rockbridge-county-va>
+- [Why Homes Sit Empty in Runnels County, TX: 21.0% Are Seasonal](why-homes-sit-empty-runnels-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/runnels-county-tx>
+- [Why Homes Sit Empty in Rutland County, VT: 68.3% Are Seasonal](why-homes-sit-empty-rutland-county-vt.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/rutland-county-vt>
+- [Why Homes Sit Empty in Salisbury, NC: 1.6% Are Seasonal](why-homes-sit-empty-salisbury-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/salisbury-nc>
+- [Why Homes Sit Empty in San Diego County, CA: 31.1% Are Seasonal](why-homes-sit-empty-san-diego-county-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/san-diego-county-ca>
+- [Why Homes Sit Empty in Sandy Springs, GA: 9.3% Are Seasonal](why-homes-sit-empty-sandy-springs-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sandy-springs-ga>
+- [Why Homes Sit Empty in Santa Cruz County, AZ: 36.0% Are Seasonal](why-homes-sit-empty-santa-cruz-county-az.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/santa-cruz-county-az>
+- [Why Homes Sit Empty in Schuyler County, MO: 17.4% Are Seasonal](why-homes-sit-empty-schuyler-county-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/schuyler-county-mo>
+- [Why Homes Sit Empty in Scott County, MO: 3.1% Are Seasonal](why-homes-sit-empty-scott-county-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/scott-county-mo>
+- [Why Homes Sit Empty in Seminole County, GA: 40.4% Are Seasonal](why-homes-sit-empty-seminole-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/seminole-county-ga>
+- [Why Homes Sit Empty in Shenandoah County, VA: 61.5% Are Seasonal](why-homes-sit-empty-shenandoah-county-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/shenandoah-county-va>
+- [Why Homes Sit Empty in Ship Bottom, NJ: 98.0% Are Seasonal](why-homes-sit-empty-ship-bottom-nj.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/ship-bottom-nj>
+- [Why Homes Sit Empty in Skidway Lake, MI: 89.1% Are Seasonal](why-homes-sit-empty-skidway-lake-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/skidway-lake-mi>
+- [Why Homes Sit Empty in Socorro County, NM: 25.5% Are Seasonal](why-homes-sit-empty-socorro-county-nm.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/socorro-county-nm>
+- [Why Homes Sit Empty in Southern Shores, NC: 76.8% Are Seasonal](why-homes-sit-empty-southern-shores-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/southern-shores-nc>
+- [Why Homes Sit Empty in Spokane Valley, WA: 11.9% Are Seasonal](why-homes-sit-empty-spokane-valley-wa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/spokane-valley-wa>
+- [Why Homes Sit Empty in St. Croix County, WI: 34.8% Are Seasonal](why-homes-sit-empty-st-croix-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/st-croix-county-wi>
+- [Why Homes Sit Empty in St. Landry Parish, LA: 16.3% Are Seasonal](why-homes-sit-empty-st-landry-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/st-landry-parish-la>
+- [Why Homes Sit Empty in Stark County, ND: 16.1% Are Seasonal](why-homes-sit-empty-stark-county-nd.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/stark-county-nd>
+- [Why Homes Sit Empty in Stearns County, MN: 45.6% Are Seasonal](why-homes-sit-empty-stearns-county-mn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/stearns-county-mn>
+- [Why Homes Sit Empty in Stone County, MO: 86.6% Are Seasonal](why-homes-sit-empty-stone-county-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/stone-county-mo>
+- [Why Homes Sit Empty in Suffolk city, VA: 6.4% Are Seasonal](why-homes-sit-empty-suffolk-city-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/suffolk-city-va>
+- [Why Homes Sit Empty in Sumter County, GA: 24.8% Are Seasonal](why-homes-sit-empty-sumter-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sumter-county-ga>
+- [Why Homes Sit Empty in Sunriver, OR: 96.1% Are Seasonal](why-homes-sit-empty-sunriver-or.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sunriver-or>
+- [Why Homes Sit Empty in Taney County, MO: 76.2% Are Seasonal](why-homes-sit-empty-taney-county-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/taney-county-mo>
+- [Why Homes Sit Empty in Terre Haute, IN: 5.2% Are Seasonal](why-homes-sit-empty-terre-haute-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/terre-haute-in>
+- [Why Homes Sit Empty in Titus County, TX: 22.5% Are Seasonal](why-homes-sit-empty-titus-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/titus-county-tx>
+- [Why Homes Sit Empty in Topeka, KS: 1.2% Are Seasonal](why-homes-sit-empty-topeka-ks.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/topeka-ks>
+- [Why Homes Sit Empty in Tripp County, SD: 32.5% Are Seasonal](why-homes-sit-empty-tripp-county-sd.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tripp-county-sd>
+- [Why Homes Sit Empty in Tucker, GA: 0.0% Are Seasonal](why-homes-sit-empty-tucker-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tucker-ga>
+- [Why Homes Sit Empty in Uinta County, WY: 28.0% Are Seasonal](why-homes-sit-empty-uinta-county-wy.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/uinta-county-wy>
+- [Why Homes Sit Empty in Union County, KY: 9.0% Are Seasonal](why-homes-sit-empty-union-county-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/union-county-ky>
+- [Why Homes Sit Empty in Vail, CO: 80.5% Are Seasonal](why-homes-sit-empty-vail-co.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/vail-co>
+- [Why Homes Sit Empty in Van Wert County, OH: 8.0% Are Seasonal](why-homes-sit-empty-van-wert-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/van-wert-county-oh>
+- [Why Homes Sit Empty in Vineland, NJ: 7.0% Are Seasonal](why-homes-sit-empty-vineland-nj.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/vineland-nj>
+- [Why Homes Sit Empty in Wagoner County, OK: 16.8% Are Seasonal](why-homes-sit-empty-wagoner-county-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wagoner-county-ok>
+- [Why Homes Sit Empty in Wapello County, IA: 10.2% Are Seasonal](why-homes-sit-empty-wapello-county-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wapello-county-ia>
+- [Why Homes Sit Empty in Warren County, NC: 60.5% Are Seasonal](why-homes-sit-empty-warren-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/warren-county-nc>
+- [Why Homes Sit Empty in Washington County, IN: 14.0% Are Seasonal](why-homes-sit-empty-washington-county-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/washington-county-in>
+- [Why Homes Sit Empty in Washington County, OK: 2.5% Are Seasonal](why-homes-sit-empty-washington-county-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/washington-county-ok>
+- [Why Homes Sit Empty in Waupaca County, WI: 58.2% Are Seasonal](why-homes-sit-empty-waupaca-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/waupaca-county-wi>
+- [Why Homes Sit Empty in Wayne County, MS: 11.9% Are Seasonal](why-homes-sit-empty-wayne-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wayne-county-ms>
+- [Why Homes Sit Empty in West Jordan, UT: 2.2% Are Seasonal](why-homes-sit-empty-west-jordan-ut.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/west-jordan-ut>
+- [Why Homes Sit Empty in Wharton County, TX: 7.5% Are Seasonal](why-homes-sit-empty-wharton-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wharton-county-tx>
+- [Why Homes Sit Empty in White County, TN: 30.4% Are Seasonal](why-homes-sit-empty-white-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/white-county-tn>
+- [Why Homes Sit Empty in Wilkinsburg, PA: 0.0% Are Seasonal](why-homes-sit-empty-wilkinsburg-pa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wilkinsburg-pa>
+- [Why Homes Sit Empty in Williamsport, PA: 11.0% Are Seasonal](why-homes-sit-empty-williamsport-pa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/williamsport-pa>
+- [Why Homes Sit Empty in Winston-Salem, NC: 7.1% Are Seasonal](why-homes-sit-empty-winston-salem-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/winston-salem-nc>
+- [Why Homes Sit Empty in Woodfin, NC: 7.2% Are Seasonal](why-homes-sit-empty-woodfin-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/woodfin-nc>
+- [Why Homes Sit Empty in Wyoming County, PA: 58.3% Are Seasonal](why-homes-sit-empty-wyoming-county-pa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wyoming-county-pa>
+- [Why Homes Sit Empty in Yankton County, SD: 21.1% Are Seasonal](why-homes-sit-empty-yankton-county-sd.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/yankton-county-sd>
+- [Why Homes Sit Empty in Zapata County, TX: 45.7% Are Seasonal](why-homes-sit-empty-zapata-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/zapata-county-tx>
+- [Year Homes Were Built in ZIP Code 01453 (Leominster, MA)](year-homes-were-built-01453.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/01453>
+- [Year Homes Were Built in ZIP Code 01905 (Lynn, MA): 4.0% Built Since 2010](year-homes-were-built-01905.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/01905>
+- [Year Homes Were Built in ZIP Code 02119 (Roxbury, MA): 13.1% Built Since 2010](year-homes-were-built-02119.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02119>
+- [Year Homes Were Built in ZIP Code 02360 (Plymouth, MA): 16.0% Built Since 2010](year-homes-were-built-02360.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02360>
+- [Year Homes Were Built in ZIP Code 02804 (Ashaway, RI): 3.4% Built Since 2010](year-homes-were-built-02804.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02804>
+- [Year Homes Were Built in ZIP Code 02857 (North Scituate, RI)](year-homes-were-built-02857.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02857>
+- [Year Homes Were Built in ZIP Code 02882 (Narragansett, RI)](year-homes-were-built-02882.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02882>
+- [Year Homes Were Built in ZIP Code 02919 (Johnston, RI): 4.3% Built Since 2010](year-homes-were-built-02919.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02919>
+- [Year Homes Were Built in ZIP Code 03052 (Litchfield, NH)](year-homes-were-built-03052.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/03052>
+- [Year Homes Were Built in ZIP Code 03242 (Henniker, NH): 3.3% Built Since 2010](year-homes-were-built-03242.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/03242>
+- [Year Homes Were Built in ZIP Code 03303 (Concord, NH): 8.9% Built Since 2010](year-homes-were-built-03303.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/03303>
+- [Year Homes Were Built in ZIP Code 03848 (Kingston, NH): 5.2% Built Since 2010](year-homes-were-built-03848.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/03848>
+- [Year Homes Were Built in ZIP Code 03903 (Eliot, ME): 17.2% Built Since 2010](year-homes-were-built-03903.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/03903>
+- [Year Homes Were Built in ZIP Code 04084 (Standish, ME): 9.9% Built Since 2010](year-homes-were-built-04084.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04084>
+- [Year Homes Were Built in ZIP Code 04210 (Auburn, ME): 4.7% Built Since 2010](year-homes-were-built-04210.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04210>
+- [Year Homes Were Built in ZIP Code 04530 (Bath, ME): 6.1% Built Since 2010](year-homes-were-built-04530.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04530>
+- [Year Homes Were Built in ZIP Code 04901 (Waterville, ME)](year-homes-were-built-04901.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04901>
+- [Year Homes Were Built in ZIP Code 05261 (Pownal, VT): 0.0% Built Since 2010](year-homes-were-built-05261.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05261>
+- [Year Homes Were Built in ZIP Code 05446 (Colchester, VT)](year-homes-were-built-05446.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05446>
+- [Year Homes Were Built in ZIP Code 05661 (Morrisville, VT)](year-homes-were-built-05661.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05661>
+- [Year Homes Were Built in ZIP Code 05743 (Fair Haven, VT)](year-homes-were-built-05743.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05743>
+- [Year Homes Were Built in ZIP Code 06053 (New Britain, CT)](year-homes-were-built-06053.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/06053>
+- [Year Homes Were Built in ZIP Code 06111 (Newington, CT): 2.5% Built Since 2010](year-homes-were-built-06111.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/06111>
+- [Year Homes Were Built in ZIP Code 06512 (New Haven, CT): 1.2% Built Since 2010](year-homes-were-built-06512.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/06512>
+- [Year Homes Were Built in ZIP Code 06704 (Waterbury, CT): 1.6% Built Since 2010](year-homes-were-built-06704.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/06704>
+- [Year Homes Were Built in ZIP Code 07003 (Bloomfield, NJ)](year-homes-were-built-07003.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/07003>
+- [Year Homes Were Built in ZIP Code 07060 (Plainfield, NJ)](year-homes-were-built-07060.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/07060>
+- [Year Homes Were Built in ZIP Code 07728 (Freehold, NJ): 4.2% Built Since 2010](year-homes-were-built-07728.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/07728>
+- [Year Homes Were Built in ZIP Code 08081 (Sicklerville, NJ)](year-homes-were-built-08081.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/08081>
+- [Year Homes Were Built in ZIP Code 08844 (Hillsborough, NJ)](year-homes-were-built-08844.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/08844>
+- [Year Homes Were Built in ZIP Code 10025 (New York, NY): 2.4% Built Since 2010](year-homes-were-built-10025.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/10025>
+- [Year Homes Were Built in ZIP Code 10701 (Yonkers, NY): 12.1% Built Since 2010](year-homes-were-built-10701.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/10701>
+- [Year Homes Were Built in ZIP Code 11211 (Brooklyn, NY): 21.5% Built Since 2010](year-homes-were-built-11211.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/11211>
+- [Year Homes Were Built in ZIP Code 11375 (Forest Hills, NY)](year-homes-were-built-11375.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/11375>
+- [Year Homes Were Built in ZIP Code 14221 (Buffalo, NY): 5.6% Built Since 2010](year-homes-were-built-14221.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/14221>
+- [Year Homes Were Built in ZIP Code 17404 (York, PA): 4.2% Built Since 2010](year-homes-were-built-17404.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/17404>
+- [Year Homes Were Built in ZIP Code 18104 (Allentown, PA)](year-homes-were-built-18104.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/18104>
+- [Year Homes Were Built in ZIP Code 19139 (Philadelphia, PA)](year-homes-were-built-19139.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19139>
+- [Year Homes Were Built in ZIP Code 19335 (Downingtown, PA)](year-homes-were-built-19335.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19335>
+- [Year Homes Were Built in ZIP Code 19804 (Wilmington, DE)](year-homes-were-built-19804.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19804>
+- [Year Homes Were Built in ZIP Code 19938 (Clayton, DE): 20.6% Built Since 2010](year-homes-were-built-19938.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19938>
+- [Year Homes Were Built in ZIP Code 19971 (Rehoboth Beach, DE)](year-homes-were-built-19971.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19971>
+- [Year Homes Were Built in ZIP Code 20009 (Washington, DC)](year-homes-were-built-20009.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/20009>
+- [Year Homes Were Built in ZIP Code 20165 (Sterling, VA): 5.4% Built Since 2010](year-homes-were-built-20165.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/20165>
+- [Year Homes Were Built in ZIP Code 20743 (Capitol Heights, MD)](year-homes-were-built-20743.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/20743>
+- [Year Homes Were Built in ZIP Code 20910 (Silver Spring, MD)](year-homes-were-built-20910.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/20910>
+- [Year Homes Were Built in ZIP Code 21117 (Owings Mills, MD)](year-homes-were-built-21117.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/21117>
+- [Year Homes Were Built in ZIP Code 21244 (Windsor Mill, MD)](year-homes-were-built-21244.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/21244>
+- [Year Homes Were Built in ZIP Code 21921 (Elkton, MD): 11.5% Built Since 2010](year-homes-were-built-21921.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/21921>
+- [Year Homes Were Built in ZIP Code 22903 (Charlottesville, VA)](year-homes-were-built-22903.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/22903>
+- [Year Homes Were Built in ZIP Code 23228 (Henrico, VA): 6.6% Built Since 2010](year-homes-were-built-23228.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/23228>
+- [Year Homes Were Built in ZIP Code 23832 (Chesterfield, VA)](year-homes-were-built-23832.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/23832>
+- [Year Homes Were Built in ZIP Code 25143 (Nitro, WV): 1.3% Built Since 2010](year-homes-were-built-25143.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/25143>
+- [Year Homes Were Built in ZIP Code 25428 (Inwood, WV): 24.2% Built Since 2010](year-homes-were-built-25428.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/25428>
+- [Year Homes Were Built in ZIP Code 25701 (Huntington, WV)](year-homes-were-built-25701.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/25701>
+- [Year Homes Were Built in ZIP Code 26354 (Grafton, WV): 6.9% Built Since 2010](year-homes-were-built-26354.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/26354>
+- [Year Homes Were Built in ZIP Code 26753 (Ridgeley, WV): 14.2% Built Since 2010](year-homes-were-built-26753.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/26753>
+- [Year Homes Were Built in ZIP Code 27529 (Garner, NC): 28.8% Built Since 2010](year-homes-were-built-27529.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/27529>
+- [Year Homes Were Built in ZIP Code 27703 (Durham, NC): 38.6% Built Since 2010](year-homes-were-built-27703.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/27703>
+- [Year Homes Were Built in ZIP Code 28214 (Charlotte, NC)](year-homes-were-built-28214.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/28214>
+- [Year Homes Were Built in ZIP Code 28403 (Wilmington, NC)](year-homes-were-built-28403.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/28403>
+- [Year Homes Were Built in ZIP Code 29223 (Columbia, SC): 10.9% Built Since 2010](year-homes-were-built-29223.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/29223>
+- [Year Homes Were Built in ZIP Code 29420 (North Charleston, SC)](year-homes-were-built-29420.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/29420>
+- [Year Homes Were Built in ZIP Code 29615 (Greenville, SC)](year-homes-were-built-29615.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/29615>
+- [Year Homes Were Built in ZIP Code 29681 (Simpsonville, SC)](year-homes-were-built-29681.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/29681>
+- [Year Homes Were Built in ZIP Code 30032 (Decatur, GA): 4.9% Built Since 2010](year-homes-were-built-30032.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30032>
+- [Year Homes Were Built in ZIP Code 30058 (Lithonia, GA): 11.4% Built Since 2010](year-homes-were-built-30058.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30058>
+- [Year Homes Were Built in ZIP Code 30152 (Kennesaw, GA): 12.9% Built Since 2010](year-homes-were-built-30152.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30152>
+- [Year Homes Were Built in ZIP Code 30281 (Stockbridge, GA)](year-homes-were-built-30281.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30281>
+- [Year Homes Were Built in ZIP Code 31419 (Savannah, GA): 17.3% Built Since 2010](year-homes-were-built-31419.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/31419>
+- [Year Homes Were Built in ZIP Code 32256 (Jacksonville, FL)](year-homes-were-built-32256.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/32256>
+- [Year Homes Were Built in ZIP Code 33024 (Hollywood, FL): 8.1% Built Since 2010](year-homes-were-built-33024.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/33024>
+- [Year Homes Were Built in ZIP Code 33157 (Miami, FL): 6.7% Built Since 2010](year-homes-were-built-33157.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/33157>
+- [Year Homes Were Built in ZIP Code 33844 (Haines City, FL)](year-homes-were-built-33844.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/33844>
+- [Year Homes Were Built in ZIP Code 35020 (Bessemer, AL): 2.7% Built Since 2010](year-homes-were-built-35020.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/35020>
+- [Year Homes Were Built in ZIP Code 35475 (Northport, AL)](year-homes-were-built-35475.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/35475>
+- [Year Homes Were Built in ZIP Code 35758 (Madison, AL): 18.5% Built Since 2010](year-homes-were-built-35758.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/35758>
+- [Year Homes Were Built in ZIP Code 36526 (Daphne, AL): 24.4% Built Since 2010](year-homes-were-built-36526.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/36526>
+- [Year Homes Were Built in ZIP Code 36801 (Opelika, AL): 21.1% Built Since 2010](year-homes-were-built-36801.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/36801>
+- [Year Homes Were Built in ZIP Code 37129 (Murfreesboro, TN)](year-homes-were-built-37129.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/37129>
+- [Year Homes Were Built in ZIP Code 37221 (Nashville, TN)](year-homes-were-built-37221.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/37221>
+- [Year Homes Were Built in ZIP Code 37919 (Knoxville, TN)](year-homes-were-built-37919.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/37919>
+- [Year Homes Were Built in ZIP Code 38111 (Memphis, TN): 5.5% Built Since 2010](year-homes-were-built-38111.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/38111>
+- [Year Homes Were Built in ZIP Code 38671 (Southaven, MS)](year-homes-were-built-38671.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/38671>
+- [Year Homes Were Built in ZIP Code 39046 (Canton, MS): 19.0% Built Since 2010](year-homes-were-built-39046.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/39046>
+- [Year Homes Were Built in ZIP Code 39350 (Philadelphia, MS)](year-homes-were-built-39350.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/39350>
+- [Year Homes Were Built in ZIP Code 39475 (Purvis, MS): 22.2% Built Since 2010](year-homes-were-built-39475.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/39475>
+- [Year Homes Were Built in ZIP Code 40031 (La Grange, KY)](year-homes-were-built-40031.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/40031>
+- [Year Homes Were Built in ZIP Code 40216 (Louisville, KY)](year-homes-were-built-40216.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/40216>
+- [Year Homes Were Built in ZIP Code 40502 (Lexington, KY): 3.1% Built Since 2010](year-homes-were-built-40502.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/40502>
+- [Year Homes Were Built in ZIP Code 40744 (London, KY): 12.8% Built Since 2010](year-homes-were-built-40744.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/40744>
+- [Year Homes Were Built in ZIP Code 42303 (Owensboro, KY)](year-homes-were-built-42303.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/42303>
+- [Year Homes Were Built in ZIP Code 43055 (Newark, OH): 3.1% Built Since 2010](year-homes-were-built-43055.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/43055>
+- [Year Homes Were Built in ZIP Code 43701 (Zanesville, OH)](year-homes-were-built-43701.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/43701>
+- [Year Homes Were Built in ZIP Code 44122 (Beachwood, OH): 8.1% Built Since 2010](year-homes-were-built-44122.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/44122>
+- [Year Homes Were Built in ZIP Code 45140 (Loveland, OH): 12.8% Built Since 2010](year-homes-were-built-45140.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/45140>
+- [Year Homes Were Built in ZIP Code 45701 (Athens, OH): 8.4% Built Since 2010](year-homes-were-built-45701.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/45701>
+- [Year Homes Were Built in ZIP Code 46219 (Indianapolis, IN)](year-homes-were-built-46219.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/46219>
+- [Year Homes Were Built in ZIP Code 46254 (Indianapolis, IN)](year-homes-were-built-46254.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/46254>
+- [Year Homes Were Built in ZIP Code 46901 (Kokomo, IN): 7.5% Built Since 2010](year-homes-were-built-46901.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/46901>
+- [Year Homes Were Built in ZIP Code 47421 (Bedford, IN): 6.4% Built Since 2010](year-homes-were-built-47421.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/47421>
+- [Year Homes Were Built in ZIP Code 48124 (Dearborn, MI): 0.8% Built Since 2010](year-homes-were-built-48124.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/48124>
+- [Year Homes Were Built in ZIP Code 48187 (Canton, MI): 8.7% Built Since 2010](year-homes-were-built-48187.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/48187>
+- [Year Homes Were Built in ZIP Code 48642 (Midland, MI): 11.3% Built Since 2010](year-homes-were-built-48642.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/48642>
+- [Year Homes Were Built in ZIP Code 49221 (Adrian, MI): 2.4% Built Since 2010](year-homes-were-built-49221.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/49221>
+- [Year Homes Were Built in ZIP Code 50035 (Bondurant, IA)](year-homes-were-built-50035.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/50035>
+- [Year Homes Were Built in ZIP Code 50265 (West Des Moines, IA)](year-homes-were-built-50265.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/50265>
+- [Year Homes Were Built in ZIP Code 51031 (Le Mars, IA): 9.3% Built Since 2010](year-homes-were-built-51031.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/51031>
+- [Year Homes Were Built in ZIP Code 52003 (Dubuque, IA): 12.7% Built Since 2010](year-homes-were-built-52003.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/52003>
+- [Year Homes Were Built in ZIP Code 52806 (Davenport, IA): 6.8% Built Since 2010](year-homes-were-built-52806.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/52806>
+- [Year Homes Were Built in ZIP Code 53150 (Muskego, WI): 10.2% Built Since 2010](year-homes-were-built-53150.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/53150>
+- [Year Homes Were Built in ZIP Code 53704 (Madison, WI): 8.2% Built Since 2010](year-homes-were-built-53704.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/53704>
+- [Year Homes Were Built in ZIP Code 54751 (Menomonie, WI): 9.5% Built Since 2010](year-homes-were-built-54751.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/54751>
+- [Year Homes Were Built in ZIP Code 55021 (Faribault, MN): 7.4% Built Since 2010](year-homes-were-built-55021.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55021>
+- [Year Homes Were Built in ZIP Code 55125 (Saint Paul, MN)](year-homes-were-built-55125.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55125>
+- [Year Homes Were Built in ZIP Code 55347 (Eden Prairie, MN)](year-homes-were-built-55347.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55347>
+- [Year Homes Were Built in ZIP Code 56301 (Saint Cloud, MN)](year-homes-were-built-56301.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/56301>
+- [Year Homes Were Built in ZIP Code 57062 (Springfield, SD)](year-homes-were-built-57062.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/57062>
+- [Year Homes Were Built in ZIP Code 57201 (Watertown, SD)](year-homes-were-built-57201.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/57201>
+- [Year Homes Were Built in ZIP Code 57555 (Mission, SD): 7.0% Built Since 2010](year-homes-were-built-57555.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/57555>
+- [Year Homes Were Built in ZIP Code 57718 (Black Hawk, SD)](year-homes-were-built-57718.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/57718>
+- [Year Homes Were Built in ZIP Code 58060 (Milnor, ND): 10.5% Built Since 2010](year-homes-were-built-58060.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58060>
+- [Year Homes Were Built in ZIP Code 58249 (Langdon, ND): 5.0% Built Since 2010](year-homes-were-built-58249.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58249>
+- [Year Homes Were Built in ZIP Code 58501 (Bismarck, ND): 7.2% Built Since 2010](year-homes-were-built-58501.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58501>
+- [Year Homes Were Built in ZIP Code 58601 (Dickinson, ND)](year-homes-were-built-58601.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58601>
+- [Year Homes Were Built in ZIP Code 59034 (Hardin, MT): 3.4% Built Since 2010](year-homes-were-built-59034.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59034>
+- [Year Homes Were Built in ZIP Code 59201 (Wolf Point, MT)](year-homes-were-built-59201.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59201>
+- [Year Homes Were Built in ZIP Code 59635 (East Helena, MT)](year-homes-were-built-59635.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59635>
+- [Year Homes Were Built in ZIP Code 59752 (Three Forks, MT)](year-homes-were-built-59752.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59752>
+- [Year Homes Were Built in ZIP Code 59912 (Columbia Falls, MT)](year-homes-were-built-59912.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59912>
+- [Year Homes Were Built in ZIP Code 60056 (Mount Prospect, IL)](year-homes-were-built-60056.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/60056>
+- [Year Homes Were Built in ZIP Code 60506 (Aurora, IL): 2.1% Built Since 2010](year-homes-were-built-60506.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/60506>
+- [Year Homes Were Built in ZIP Code 60615 (Chicago, IL): 4.8% Built Since 2010](year-homes-were-built-60615.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/60615>
+- [Year Homes Were Built in ZIP Code 60649 (Chicago, IL): 0.4% Built Since 2010](year-homes-were-built-60649.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/60649>
+- [Year Homes Were Built in ZIP Code 62040 (Granite City, IL)](year-homes-were-built-62040.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/62040>
+- [Year Homes Were Built in ZIP Code 63136 (Saint Louis, MO)](year-homes-were-built-63136.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/63136>
+- [Year Homes Were Built in ZIP Code 63701 (Cape Girardeau, MO)](year-homes-were-built-63701.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/63701>
+- [Year Homes Were Built in ZIP Code 64801 (Joplin, MO): 12.6% Built Since 2010](year-homes-were-built-64801.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/64801>
+- [Year Homes Were Built in ZIP Code 65536 (Lebanon, MO): 8.6% Built Since 2010](year-homes-were-built-65536.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/65536>
+- [Year Homes Were Built in ZIP Code 66104 (Kansas City, KS)](year-homes-were-built-66104.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/66104>
+- [Year Homes Were Built in ZIP Code 66212 (Overland Park, KS)](year-homes-were-built-66212.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/66212>
+- [Year Homes Were Built in ZIP Code 67114 (Newton, KS): 4.8% Built Since 2010](year-homes-were-built-67114.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/67114>
+- [Year Homes Were Built in ZIP Code 67214 (Wichita, KS): 3.8% Built Since 2010](year-homes-were-built-67214.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/67214>
+- [Year Homes Were Built in ZIP Code 68046 (Papillion, NE)](year-homes-were-built-68046.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/68046>
+- [Year Homes Were Built in ZIP Code 68114 (Omaha, NE): 1.6% Built Since 2010](year-homes-were-built-68114.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/68114>
+- [Year Homes Were Built in ZIP Code 68333 (Crete, NE): 5.3% Built Since 2010](year-homes-were-built-68333.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/68333>
+- [Year Homes Were Built in ZIP Code 68512 (Lincoln, NE): 18.2% Built Since 2010](year-homes-were-built-68512.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/68512>
+- [Year Homes Were Built in ZIP Code 69341 (Gering, NE): 5.4% Built Since 2010](year-homes-were-built-69341.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/69341>
