@@ -23305,3 +23305,53 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Rooms per Home in Tooele, UT: 16.9% Have 9 or More Rooms](rooms-per-home-tooele-ut.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/tooele-ut>
 - [Rooms per Home in Towns County, GA: 14.5% Have 9 or More Rooms](rooms-per-home-towns-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/towns-county-ga>
 - [Rooms per Home in Trousdale County, TN: 11.5% Have 9 or More Rooms](rooms-per-home-trousdale-county-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/trousdale-county-tn>
+- [Rooms per Home in Calumet County, WI: 17.8% Have 9 or More Rooms](rooms-per-home-calumet-county-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/calumet-county-wi>
+- [Rooms per Home in Cherokee County, SC: 8.4% Have 9 or More Rooms](rooms-per-home-cherokee-county-sc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/cherokee-county-sc>
+- [Rooms per Home in Hartford, SD: 24.7% Have 9 or More Rooms](rooms-per-home-hartford-sd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hartford-sd>
+- [Rooms per Home in Morgan County, IN: 13.1% Have 9 or More Rooms](rooms-per-home-morgan-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/morgan-county-in>
+- [Rooms per Home in Tuba City, AZ: 1.0% Have 9 or More Rooms](rooms-per-home-tuba-city-az.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/tuba-city-az>
+- [Rooms per Home in Tuttle, OK: 12.6% Have 9 or More Rooms](rooms-per-home-tuttle-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/tuttle-ok>
+- [Rooms per Home in Ulster County, NY: 10.6% Have 9 or More Rooms](rooms-per-home-ulster-county-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ulster-county-ny>
+- [Rooms per Home in Union Gap, WA: 1.5% Have 9 or More Rooms](rooms-per-home-union-gap-wa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/union-gap-wa>
+- [Rooms per Home in University Place, WA: 13.3% Have 9 or More Rooms](rooms-per-home-university-place-wa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/university-place-wa>
+- [Rooms per Home in Valley City, ND: 16.7% Have 9 or More Rooms](rooms-per-home-valley-city-nd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/valley-city-nd>
+- [Rooms per Home in Van Buren County, TN: 12.1% Have 9 or More Rooms](rooms-per-home-van-buren-county-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/van-buren-county-tn>
+- [Rooms per Home in Victoria County, TX: 7.9% Have 9 or More Rooms](rooms-per-home-victoria-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/victoria-county-tx>
+- [Rooms per Home in Vincennes, IN: 4.8% Have 9 or More Rooms](rooms-per-home-vincennes-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/vincennes-in>
+- [Rooms per Home in Wahoo, NE: 16.2% Have 9 or More Rooms](rooms-per-home-wahoo-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wahoo-ne>
+- [Rooms per Home in Waimanalo Beach, HI: 11.9% Have 9 or More Rooms](rooms-per-home-waimanalo-beach-hi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/waimanalo-beach-hi>
+- [Rooms per Home in Wallingford Center, CT: 5.8% Have 9 or More Rooms](rooms-per-home-wallingford-center-ct.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wallingford-center-ct>
+- [Rooms per Home in Ward, AR: 5.8% Have 9 or More Rooms](rooms-per-home-ward-ar.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ward-ar>
+- [Rooms per Home in Warsaw, IN: 7.6% Have 9 or More Rooms](rooms-per-home-warsaw-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/warsaw-in>
+- [Rooms per Home in Washington County, IA: 19.5% Have 9 or More Rooms](rooms-per-home-washington-county-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/washington-county-ia>
+- [Rooms per Home in Washington County, WI: 15.8% Have 9 or More Rooms](rooms-per-home-washington-county-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/washington-county-wi>
+- [Rooms per Home in Watauga County, NC: 12.5% Have 9 or More Rooms](rooms-per-home-watauga-county-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/watauga-county-nc>
+- [Rooms per Home in Waxhaw, NC: 39.4% Have 9 or More Rooms](rooms-per-home-waxhaw-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/waxhaw-nc>
+- [Rooms per Home in Wayne County, OH: 18.9% Have 9 or More Rooms](rooms-per-home-wayne-county-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wayne-county-oh>
+- [Rooms per Home in Webster, MA: 4.6% Have 9 or More Rooms](rooms-per-home-webster-ma.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/webster-ma>
+- [Rooms per Home in Wells County, ND: 19.7% Have 9 or More Rooms](rooms-per-home-wells-county-nd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wells-county-nd>
+- [Rooms per Home in West Hattiesburg, MS: 7.9% Have 9 or More Rooms](rooms-per-home-west-hattiesburg-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/west-hattiesburg-ms>
+- [Rooms per Home in West Milwaukee, WI: 2.5% Have 9 or More Rooms](rooms-per-home-west-milwaukee-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/west-milwaukee-wi>
+- [Rooms per Home in Westfield, MA: 9.0% Have 9 or More Rooms](rooms-per-home-westfield-ma.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/westfield-ma>
+- [Rooms per Home in Weston, WV: 16.5% Have 9 or More Rooms](rooms-per-home-weston-wv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/weston-wv>
+- [Rooms per Home in White Bear Lake, MN: 16.6% Have 9 or More Rooms](rooms-per-home-white-bear-lake-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/white-bear-lake-mn>
+- [Rooms per Home in White Rock, NM: 22.8% Have 9 or More Rooms](rooms-per-home-white-rock-nm.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/white-rock-nm>
+- [Rooms per Home in Wilcox County, GA: 12.7% Have 9 or More Rooms](rooms-per-home-wilcox-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wilcox-county-ga>
+- [Rooms per Home in Willacy County, TX: 6.0% Have 9 or More Rooms](rooms-per-home-willacy-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/willacy-county-tx>
+- [Rooms per Home in Wilson County, TN: 18.6% Have 9 or More Rooms](rooms-per-home-wilson-county-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wilson-county-tn>
+- [Rooms per Home in Windham County, VT: 11.7% Have 9 or More Rooms](rooms-per-home-windham-county-vt.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/windham-county-vt>
+- [Rooms per Home in Winston County, MS: 10.9% Have 9 or More Rooms](rooms-per-home-winston-county-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/winston-county-ms>
+- [Rooms per Home in Wolf Trap, VA: 78.8% Have 9 or More Rooms](rooms-per-home-wolf-trap-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/wolf-trap-va>
+- [Rooms per Home in Woods County, OK: 8.5% Have 9 or More Rooms](rooms-per-home-woods-county-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/woods-county-ok>
+- [Rooms per Home in Worland, WY: 14.6% Have 9 or More Rooms](rooms-per-home-worland-wy.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/worland-wy>
+- [Rooms per Home in Yakima, WA: 8.6% Have 9 or More Rooms](rooms-per-home-yakima-wa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/yakima-wa>
+- [Rooms per Home in Yell County, AR: 7.1% Have 9 or More Rooms](rooms-per-home-yell-county-ar.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/yell-county-ar>
+- [Rooms per Home in Yuma County, CO: 17.3% Have 9 or More Rooms](rooms-per-home-yuma-county-co.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/yuma-county-co>
+- [Veterans in ZIP Code 01109 (Springfield, MA): 2.7% Are Veterans](veterans-01109.md) — source: <https://www.aptologia.com/us/studies/veterans/01109>
+- [Veterans in ZIP Code 01876 (Tewksbury, MA): 5.8% Are Veterans](veterans-01876.md) — source: <https://www.aptologia.com/us/studies/veterans/01876>
+- [Veterans in ZIP Code 02072 (Stoughton, MA): 4.1% Are Veterans](veterans-02072.md) — source: <https://www.aptologia.com/us/studies/veterans/02072>
+- [Veterans in ZIP Code 02186 (Milton, MA): 4.1% Are Veterans](veterans-02186.md) — source: <https://www.aptologia.com/us/studies/veterans/02186>
+- [Veterans in ZIP Code 02740 (New Bedford, MA): 3.7% Are Veterans](veterans-02740.md) — source: <https://www.aptologia.com/us/studies/veterans/02740>
+- [Veterans in ZIP Code 02837 (Little Compton, RI): 7.5% Are Veterans](veterans-02837.md) — source: <https://www.aptologia.com/us/studies/veterans/02837>
+- [Veterans in ZIP Code 02865 (Lincoln, RI): 5.7% Are Veterans](veterans-02865.md) — source: <https://www.aptologia.com/us/studies/veterans/02865>
+- [Veterans in ZIP Code 02909 (Providence, RI): 1.8% Are Veterans](veterans-02909.md) — source: <https://www.aptologia.com/us/studies/veterans/02909>
