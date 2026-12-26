@@ -1,0 +1,98 @@
+---
+title: "Where New Residents Come From in ZIP Code 98312 (Bremerton, WA)"
+description: "In ZIP Code 98312 (Bremerton, WA), 2.7% of residents moved from another state in the past year. That is about the same as the U.S. share (2.3%). ZIP 9"
+---
+
+# Where New Residents Come From in ZIP Code 98312 (Bremerton, WA)
+
+In ZIP Code 98312 (Bremerton, WA), 2.7% of residents moved from another state in the past year. That is about the same as the U.S. share (2.3%). ZIP 98312…
+
+In ZIP Code 98312 (Bremerton, WA), 2.7% of residents moved from another state in the past year. That is about the same as the U.S. share (2.3%).
+
+ZIP 98312 has the 172nd highest share of 483 Washington ZIP codes.
+
+## How it compares
+
+ZIP 98312 2.7% Kitsap County 4.1% Washington 2.9% United States 2.3%
+
+## The full picture in ZIP 98312
+
+The dark line marks the U.S. share.
+
+Same home a year ago 85.6% Moved within the county 7.1% From elsewhere in the state 4.0% From another state 2.7% From abroad 0.7% Group Residents Share Washington U.S.
+
+Same home a year ago 30,808 85.6% 85.5% 87.7%
+
+Moved within the county 2,543 7.1% 8.0% 6.3%
+
+From elsewhere in the state 1,422 4.0% 2.8% 3.1%
+
+From another state 961 2.7% 2.9% 2.3%
+
+From abroad 251 0.7% 0.8% 0.6%
+
+## Where ZIP 98312 falls among Washington ZIP codes
+
+Each bar counts Washington ZIP codes. The purple bar is where ZIP 98312 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 420 Washington ZIP codes with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of residents who came from another state (correlation 0.53). ZIP 98312's share of households that rent is 36.5%. Going by that alone, you would expect its share of residents who came from another state to be about 3.2%. It is 2.7%, close to what you would expect.
+
+↑ Share of residents who came from another state (0.0% to 13.5%) Share of households that rent (6.1% to 91.8%) → Each dot is one of the Washington ZIP codes; 210 of 420 are drawn. The purple dot is ZIP 98312. Two things moving together does not mean one causes the other.
+
+## ZIP 98312's statistical twins
+
+We compared ZIP 98312 with 422 other Washington ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 98366.
+
+ZIP code Residents Share of residents who came from another state
+
+ZIP 98312 36,307 2.7%
+
+ZIP 98366 36,965 2.6%
+
+ZIP 98503 41,656 3.4%
+
+ZIP 98498 29,209 3.0%
+
+ZIP 98277 40,917 4.5%
+
+ZIP 98445 33,684 0.8%
+
+## What else is unusual about ZIP 98312
+
+Measure ZIP 98312 Against U.S. ZIP codes
+
+Share of adults who are veterans 16.9% higher than about 99%
+
+## Highest and lowest in Kitsap County
+
+ZIP code Share of residents who came from another state
+
+ZIP 98314 30.3%
+
+ZIP 98315 24.6%
+
+ZIP 98337 8.8%
+
+ZIP 98310 4.9%
+
+ZIP 98370 4.8%
+
+ZIP 98366 2.6%
+
+ZIP 98340 1.7%
+
+ZIP 98346 0.7%
+
+ZIP 98359 0.5%
+
+ZIP 98380 0.5%
+
+17 ZIP codes in Kitsap County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/where-new-residents-come-from/98312](https://www.aptologia.com/us/studies/where-new-residents-come-from/98312)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

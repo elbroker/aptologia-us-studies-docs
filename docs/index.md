@@ -25146,3 +25146,302 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Where New Residents Come From in ZIP Code 03743 (Claremont, NH)](where-new-residents-come-from-03743.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03743>
 - [Where New Residents Come From in ZIP Code 03901 (Berwick, ME)](where-new-residents-come-from-03901.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03901>
 - [Where New Residents Come From in ZIP Code 04032 (Freeport, ME)](where-new-residents-come-from-04032.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/04032>
+- [Where New Residents Come From in ZIP Code 04107 (Cape Elizabeth, ME)](where-new-residents-come-from-04107.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/04107>
+- [Where New Residents Come From in ZIP Code 04282 (Turner, ME)](where-new-residents-come-from-04282.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/04282>
+- [Where New Residents Come From in ZIP Code 04864 (Warren, ME)](where-new-residents-come-from-04864.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/04864>
+- [Where New Residents Come From in ZIP Code 05055 (Norwich, VT)](where-new-residents-come-from-05055.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05055>
+- [Where New Residents Come From in ZIP Code 05443 (Bristol, VT)](where-new-residents-come-from-05443.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05443>
+- [Where New Residents Come From in ZIP Code 05472 (New Haven, VT)](where-new-residents-come-from-05472.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05472>
+- [Where New Residents Come From in ZIP Code 05735 (Castleton, VT)](where-new-residents-come-from-05735.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05735>
+- [Where New Residents Come From in ZIP Code 05851 (Lyndonville, VT)](where-new-residents-come-from-05851.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05851>
+- [Where New Residents Come From in ZIP Code 06109 (Wethersfield, CT)](where-new-residents-come-from-06109.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/06109>
+- [Where New Residents Come From in ZIP Code 06437 (Guilford, CT)](where-new-residents-come-from-06437.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/06437>
+- [Where New Residents Come From in ZIP Code 06614 (Stratford, CT)](where-new-residents-come-from-06614.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/06614>
+- [Where New Residents Come From in ZIP Code 06824 (Fairfield, CT)](where-new-residents-come-from-06824.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/06824>
+- [Where New Residents Come From in ZIP Code 07055 (Passaic, NJ)](where-new-residents-come-from-07055.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/07055>
+- [Where New Residents Come From in ZIP Code 07202 (Elizabeth, NJ)](where-new-residents-come-from-07202.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/07202>
+- [Where New Residents Come From in ZIP Code 08080 (Sewell, NJ)](where-new-residents-come-from-08080.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/08080>
+- [Where New Residents Come From in ZIP Code 08618 (Trenton, NJ)](where-new-residents-come-from-08618.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/08618>
+- [Where New Residents Come From in ZIP Code 10024 (New York, NY)](where-new-residents-come-from-10024.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/10024>
+- [Where New Residents Come From in ZIP Code 10453 (Bronx, NY)](where-new-residents-come-from-10453.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/10453>
+- [Where New Residents Come From in ZIP Code 11210 (Brooklyn, NY)](where-new-residents-come-from-11210.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/11210>
+- [Where New Residents Come From in ZIP Code 11225 (Brooklyn, NY)](where-new-residents-come-from-11225.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/11225>
+- [Where New Residents Come From in ZIP Code 12550 (Newburgh, NY)](where-new-residents-come-from-12550.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/12550>
+- [Where New Residents Come From in ZIP Code 16001 (Butler, PA)](where-new-residents-come-from-16001.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/16001>
+- [Where New Residents Come From in ZIP Code 18103 (Allentown, PA)](where-new-residents-come-from-18103.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/18103>
+- [Where New Residents Come From in ZIP Code 19083 (Havertown, PA)](where-new-residents-come-from-19083.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/19083>
+- [Where New Residents Come From in ZIP Code 19320 (Coatesville, PA)](where-new-residents-come-from-19320.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/19320>
+- [Where New Residents Come From in ZIP Code 19701 (Bear, DE)](where-new-residents-come-from-19701.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/19701>
+- [Where New Residents Come From in ZIP Code 19930 (Bethany Beach, DE)](where-new-residents-come-from-19930.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/19930>
+- [Where New Residents Come From in ZIP Code 19950 (Greenwood, DE)](where-new-residents-come-from-19950.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/19950>
+- [Where New Residents Come From in ZIP Code 20005 (Washington, DC)](where-new-residents-come-from-20005.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/20005>
+- [Where New Residents Come From in ZIP Code 20019 (Washington, DC)](where-new-residents-come-from-20019.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/20019>
+- [Where New Residents Come From in ZIP Code 20176 (Leesburg, VA)](where-new-residents-come-from-20176.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/20176>
+- [Where New Residents Come From in ZIP Code 20772 (Upper Marlboro, MD)](where-new-residents-come-from-20772.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/20772>
+- [Where New Residents Come From in ZIP Code 21043 (Ellicott City, MD)](where-new-residents-come-from-21043.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/21043>
+- [Where New Residents Come From in ZIP Code 21144 (Severn, MD)](where-new-residents-come-from-21144.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/21144>
+- [Where New Residents Come From in ZIP Code 21701 (Frederick, MD)](where-new-residents-come-from-21701.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/21701>
+- [Where New Residents Come From in ZIP Code 22031 (Fairfax, VA)](where-new-residents-come-from-22031.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/22031>
+- [Where New Residents Come From in ZIP Code 23112 (Midlothian, VA)](where-new-residents-come-from-23112.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/23112>
+- [Where New Residents Come From in ZIP Code 23320 (Chesapeake, VA)](where-new-residents-come-from-23320.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/23320>
+- [Where New Residents Come From in ZIP Code 24401 (Staunton, VA)](where-new-residents-come-from-24401.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/24401>
+- [Where New Residents Come From in ZIP Code 25276 (Spencer, WV)](where-new-residents-come-from-25276.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/25276>
+- [Where New Residents Come From in ZIP Code 25504 (Barboursville, WV)](where-new-residents-come-from-25504.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/25504>
+- [Where New Residents Come From in ZIP Code 25801 (Beckley, WV)](where-new-residents-come-from-25801.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/25801>
+- [Where New Residents Come From in ZIP Code 26452 (Weston, WV)](where-new-residents-come-from-26452.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/26452>
+- [Where New Residents Come From in ZIP Code 27107 (Winston-Salem, NC)](where-new-residents-come-from-27107.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/27107>
+- [Where New Residents Come From in ZIP Code 27603 (Raleigh, NC)](where-new-residents-come-from-27603.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/27603>
+- [Where New Residents Come From in ZIP Code 27713 (Durham, NC)](where-new-residents-come-from-27713.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/27713>
+- [Where New Residents Come From in ZIP Code 28227 (Charlotte, NC)](where-new-residents-come-from-28227.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/28227>
+- [Where New Residents Come From in ZIP Code 28546 (Jacksonville, NC)](where-new-residents-come-from-28546.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/28546>
+- [Where New Residents Come From in ZIP Code 29316 (Boiling Springs, SC)](where-new-residents-come-from-29316.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/29316>
+- [Where New Residents Come From in ZIP Code 29456 (Ladson, SC)](where-new-residents-come-from-29456.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/29456>
+- [Where New Residents Come From in ZIP Code 29640 (Easley, SC)](where-new-residents-come-from-29640.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/29640>
+- [Where New Residents Come From in ZIP Code 29708 (Fort Mill, SC)](where-new-residents-come-from-29708.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/29708>
+- [Where New Residents Come From in ZIP Code 30040 (Cumming, GA)](where-new-residents-come-from-30040.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30040>
+- [Where New Residents Come From in ZIP Code 30067 (Marietta, GA)](where-new-residents-come-from-30067.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30067>
+- [Where New Residents Come From in ZIP Code 30188 (Woodstock, GA)](where-new-residents-come-from-30188.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30188>
+- [Where New Residents Come From in ZIP Code 30331 (Atlanta, GA)](where-new-residents-come-from-30331.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30331>
+- [Where New Residents Come From in ZIP Code 32162 (The Villages, FL)](where-new-residents-come-from-32162.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/32162>
+- [Where New Residents Come From in ZIP Code 32608 (Gainesville, FL)](where-new-residents-come-from-32608.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/32608>
+- [Where New Residents Come From in ZIP Code 33033 (Homestead, FL)](where-new-residents-come-from-33033.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/33033>
+- [Where New Residents Come From in ZIP Code 33178 (Miami, FL)](where-new-residents-come-from-33178.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/33178>
+- [Where New Residents Come From in ZIP Code 34711 (Clermont, FL)](where-new-residents-come-from-34711.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/34711>
+- [Where New Residents Come From in ZIP Code 35055 (Cullman, AL)](where-new-residents-come-from-35055.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/35055>
+- [Where New Residents Come From in ZIP Code 35613 (Athens, AL)](where-new-residents-come-from-35613.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/35613>
+- [Where New Residents Come From in ZIP Code 35803 (Huntsville, AL)](where-new-residents-come-from-35803.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/35803>
+- [Where New Residents Come From in ZIP Code 36542 (Gulf Shores, AL)](where-new-residents-come-from-36542.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/36542>
+- [Where New Residents Come From in ZIP Code 36867 (Phenix City, AL)](where-new-residents-come-from-36867.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/36867>
+- [Where New Residents Come From in ZIP Code 37172 (Springfield, TN)](where-new-residents-come-from-37172.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/37172>
+- [Where New Residents Come From in ZIP Code 37343 (Hixson, TN)](where-new-residents-come-from-37343.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/37343>
+- [Where New Residents Come From in ZIP Code 37923 (Knoxville, TN)](where-new-residents-come-from-37923.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/37923>
+- [Where New Residents Come From in ZIP Code 38125 (Memphis, TN)](where-new-residents-come-from-38125.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/38125>
+- [Where New Residents Come From in ZIP Code 38801 (Tupelo, MS)](where-new-residents-come-from-38801.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/38801>
+- [Where New Residents Come From in ZIP Code 39073 (Florence, MS)](where-new-residents-come-from-39073.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/39073>
+- [Where New Residents Come From in ZIP Code 39426 (Carriere, MS)](where-new-residents-come-from-39426.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/39426>
+- [Where New Residents Come From in ZIP Code 39507 (Gulfport, MS)](where-new-residents-come-from-39507.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/39507>
+- [Where New Residents Come From in ZIP Code 40160 (Radcliff, KY)](where-new-residents-come-from-40160.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/40160>
+- [Where New Residents Come From in ZIP Code 40222 (Louisville, KY)](where-new-residents-come-from-40222.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/40222>
+- [Where New Residents Come From in ZIP Code 40508 (Lexington, KY)](where-new-residents-come-from-40508.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/40508>
+- [Where New Residents Come From in ZIP Code 41017 (Ft Mitchell, KY)](where-new-residents-come-from-41017.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/41017>
+- [Where New Residents Come From in ZIP Code 42701 (Elizabethtown, KY)](where-new-residents-come-from-42701.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/42701>
+- [Where New Residents Come From in ZIP Code 43082 (Westerville, OH)](where-new-residents-come-from-43082.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/43082>
+- [Where New Residents Come From in ZIP Code 44077 (Painesville, OH)](where-new-residents-come-from-44077.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/44077>
+- [Where New Residents Come From in ZIP Code 44145 (Westlake, OH)](where-new-residents-come-from-44145.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/44145>
+- [Where New Residents Come From in ZIP Code 45238 (Cincinnati, OH)](where-new-residents-come-from-45238.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/45238>
+- [Where New Residents Come From in ZIP Code 46037 (Fishers, IN)](where-new-residents-come-from-46037.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/46037>
+- [Where New Residents Come From in ZIP Code 46226 (Indianapolis, IN)](where-new-residents-come-from-46226.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/46226>
+- [Where New Residents Come From in ZIP Code 46342 (Hobart, IN)](where-new-residents-come-from-46342.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/46342>
+- [Where New Residents Come From in ZIP Code 47150 (New Albany, IN)](where-new-residents-come-from-47150.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/47150>
+- [Where New Residents Come From in ZIP Code 47715 (Evansville, IN)](where-new-residents-come-from-47715.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/47715>
+- [Where New Residents Come From in ZIP Code 48154 (Livonia, MI)](where-new-residents-come-from-48154.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/48154>
+- [Where New Residents Come From in ZIP Code 48205 (Detroit, MI)](where-new-residents-come-from-48205.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/48205>
+- [Where New Residents Come From in ZIP Code 48858 (Mount Pleasant, MI)](where-new-residents-come-from-48858.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/48858>
+- [Where New Residents Come From in ZIP Code 49423 (Holland, MI)](where-new-residents-come-from-49423.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/49423>
+- [Where New Residents Come From in ZIP Code 50125 (Indianola, IA)](where-new-residents-come-from-50125.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/50125>
+- [Where New Residents Come From in ZIP Code 50311 (Des Moines, IA)](where-new-residents-come-from-50311.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/50311>
+- [Where New Residents Come From in ZIP Code 51106 (Sioux City, IA)](where-new-residents-come-from-51106.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/51106>
+- [Where New Residents Come From in ZIP Code 52245 (Iowa City, IA)](where-new-residents-come-from-52245.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/52245>
+- [Where New Residents Come From in ZIP Code 53072 (Pewaukee, WI)](where-new-residents-come-from-53072.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/53072>
+- [Where New Residents Come From in ZIP Code 53188 (Waukesha, WI)](where-new-residents-come-from-53188.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/53188>
+- [Where New Residents Come From in ZIP Code 53406 (Racine, WI)](where-new-residents-come-from-53406.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/53406>
+- [Where New Residents Come From in ZIP Code 54016 (Hudson, WI)](where-new-residents-come-from-54016.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/54016>
+- [Where New Residents Come From in ZIP Code 54913 (Appleton, WI)](where-new-residents-come-from-54913.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/54913>
+- [Where New Residents Come From in ZIP Code 55038 (Hugo, MN)](where-new-residents-come-from-55038.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/55038>
+- [Where New Residents Come From in ZIP Code 55303 (Anoka, MN)](where-new-residents-come-from-55303.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/55303>
+- [Where New Residents Come From in ZIP Code 55379 (Shakopee, MN)](where-new-residents-come-from-55379.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/55379>
+- [Where New Residents Come From in ZIP Code 55811 (Duluth, MN)](where-new-residents-come-from-55811.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/55811>
+- [Where New Residents Come From in ZIP Code 56560 (Moorhead, MN)](where-new-residents-come-from-56560.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/56560>
+- [Where New Residents Come From in ZIP Code 57071 (Volga, SD)](where-new-residents-come-from-57071.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/57071>
+- [Where New Residents Come From in ZIP Code 57226 (Clear Lake, SD)](where-new-residents-come-from-57226.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/57226>
+- [Where New Residents Come From in ZIP Code 57601 (Mobridge, SD)](where-new-residents-come-from-57601.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/57601>
+- [Where New Residents Come From in ZIP Code 57744 (Hermosa, SD)](where-new-residents-come-from-57744.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/57744>
+- [Where New Residents Come From in ZIP Code 58103 (Fargo, ND)](where-new-residents-come-from-58103.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/58103>
+- [Where New Residents Come From in ZIP Code 58261 (Minto, ND)](where-new-residents-come-from-58261.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/58261>
+- [Where New Residents Come From in ZIP Code 58523 (Beulah, ND)](where-new-residents-come-from-58523.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/58523>
+- [Where New Residents Come From in ZIP Code 58639 (Hettinger, ND)](where-new-residents-come-from-58639.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/58639>
+- [Where New Residents Come From in ZIP Code 59047 (Livingston, MT)](where-new-residents-come-from-59047.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/59047>
+- [Where New Residents Come From in ZIP Code 59301 (Miles City, MT)](where-new-residents-come-from-59301.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/59301>
+- [Where New Residents Come From in ZIP Code 59714 (Belgrade, MT)](where-new-residents-come-from-59714.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/59714>
+- [Where New Residents Come From in ZIP Code 59803 (Missoula, MT)](where-new-residents-come-from-59803.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/59803>
+- [Where New Residents Come From in ZIP Code 59935 (Troy, MT)](where-new-residents-come-from-59935.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/59935>
+- [Where New Residents Come From in ZIP Code 60089 (Buffalo Grove, IL)](where-new-residents-come-from-60089.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/60089>
+- [Where New Residents Come From in ZIP Code 60564 (Naperville, IL)](where-new-residents-come-from-60564.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/60564>
+- [Where New Residents Come From in ZIP Code 60619 (Chicago, IL)](where-new-residents-come-from-60619.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/60619>
+- [Where New Residents Come From in ZIP Code 60659 (Chicago, IL)](where-new-residents-come-from-60659.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/60659>
+- [Where New Residents Come From in ZIP Code 63017 (Chesterfield, MO)](where-new-residents-come-from-63017.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/63017>
+- [Where New Residents Come From in ZIP Code 63304 (Saint Charles, MO)](where-new-residents-come-from-63304.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/63304>
+- [Where New Residents Come From in ZIP Code 64014 (Blue Springs, MO)](where-new-residents-come-from-64014.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/64014>
+- [Where New Residents Come From in ZIP Code 65101 (Jefferson City, MO)](where-new-residents-come-from-65101.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/65101>
+- [Where New Residents Come From in ZIP Code 65775 (West Plains, MO)](where-new-residents-come-from-65775.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/65775>
+- [Where New Residents Come From in ZIP Code 66202 (Mission, KS)](where-new-residents-come-from-66202.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/66202>
+- [Where New Residents Come From in ZIP Code 66219 (Lenexa, KS)](where-new-residents-come-from-66219.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/66219>
+- [Where New Residents Come From in ZIP Code 67205 (Wichita, KS)](where-new-residents-come-from-67205.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/67205>
+- [Where New Residents Come From in ZIP Code 67219 (Wichita, KS)](where-new-residents-come-from-67219.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/67219>
+- [Where New Residents Come From in ZIP Code 68104 (Omaha, NE)](where-new-residents-come-from-68104.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/68104>
+- [Where New Residents Come From in ZIP Code 68122 (Omaha, NE)](where-new-residents-come-from-68122.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/68122>
+- [Where New Residents Come From in ZIP Code 68502 (Lincoln, NE)](where-new-residents-come-from-68502.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/68502>
+- [Where New Residents Come From in ZIP Code 68524 (Lincoln, NE)](where-new-residents-come-from-68524.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/68524>
+- [Where New Residents Come From in ZIP Code 70005 (Metairie, LA)](where-new-residents-come-from-70005.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/70005>
+- [Where New Residents Come From in ZIP Code 70119 (New Orleans, LA)](where-new-residents-come-from-70119.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/70119>
+- [Where New Residents Come From in ZIP Code 70508 (Lafayette, LA)](where-new-residents-come-from-70508.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/70508>
+- [Where New Residents Come From in ZIP Code 70706 (Denham Springs, LA)](where-new-residents-come-from-70706.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/70706>
+- [Where New Residents Come From in ZIP Code 71270 (Ruston, LA)](where-new-residents-come-from-71270.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/71270>
+- [Where New Residents Come From in ZIP Code 71753 (Magnolia, AR)](where-new-residents-come-from-71753.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/71753>
+- [Where New Residents Come From in ZIP Code 72118 (North Little Rock, AR)](where-new-residents-come-from-72118.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/72118>
+- [Where New Residents Come From in ZIP Code 72301 (West Memphis, AR)](where-new-residents-come-from-72301.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/72301>
+- [Where New Residents Come From in ZIP Code 72758 (Rogers, AR)](where-new-residents-come-from-72758.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/72758>
+- [Where New Residents Come From in ZIP Code 72936 (Greenwood, AR)](where-new-residents-come-from-72936.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/72936>
+- [Where New Residents Come From in ZIP Code 73119 (Oklahoma City, OK)](where-new-residents-come-from-73119.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/73119>
+- [Where New Residents Come From in ZIP Code 73170 (Oklahoma City, OK)](where-new-residents-come-from-73170.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/73170>
+- [Where New Residents Come From in ZIP Code 74107 (Tulsa, OK)](where-new-residents-come-from-74107.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/74107>
+- [Where New Residents Come From in ZIP Code 74361 (Pryor, OK)](where-new-residents-come-from-74361.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/74361>
+- [Where New Residents Come From in ZIP Code 75217 (Dallas, TX)](where-new-residents-come-from-75217.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/75217>
+- [Where New Residents Come From in ZIP Code 77083 (Houston, TX)](where-new-residents-come-from-77083.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/77083>
+- [Where New Residents Come From in ZIP Code 78045 (Laredo, TX)](where-new-residents-come-from-78045.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/78045>
+- [Where New Residents Come From in ZIP Code 78526 (Brownsville, TX)](where-new-residents-come-from-78526.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/78526>
+- [Where New Residents Come From in ZIP Code 80014 (Aurora, CO)](where-new-residents-come-from-80014.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/80014>
+- [Where New Residents Come From in ZIP Code 80111 (Englewood, CO)](where-new-residents-come-from-80111.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/80111>
+- [Where New Residents Come From in ZIP Code 80238 (Denver, CO)](where-new-residents-come-from-80238.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/80238>
+- [Where New Residents Come From in ZIP Code 80525 (Fort Collins, CO)](where-new-residents-come-from-80525.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/80525>
+- [Where New Residents Come From in ZIP Code 81212 (Canon City, CO)](where-new-residents-come-from-81212.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/81212>
+- [Where New Residents Come From in ZIP Code 82213 (Glendo, WY)](where-new-residents-come-from-82213.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/82213>
+- [Where New Residents Come From in ZIP Code 82514 (Fort Washakie, WY)](where-new-residents-come-from-82514.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/82514>
+- [Where New Residents Come From in ZIP Code 82701 (Newcastle, WY)](where-new-residents-come-from-82701.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/82701>
+- [Where New Residents Come From in ZIP Code 83025 (Teton Village, WY)](where-new-residents-come-from-83025.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/83025>
+- [Where New Residents Come From in ZIP Code 83204 (Pocatello, ID)](where-new-residents-come-from-83204.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/83204>
+- [Where New Residents Come From in ZIP Code 83440 (Rexburg, ID)](where-new-residents-come-from-83440.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/83440>
+- [Where New Residents Come From in ZIP Code 83617 (Emmett, ID)](where-new-residents-come-from-83617.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/83617>
+- [Where New Residents Come From in ZIP Code 83709 (Boise, ID)](where-new-residents-come-from-83709.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/83709>
+- [Where New Residents Come From in ZIP Code 83856 (Priest River, ID)](where-new-residents-come-from-83856.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/83856>
+- [Where New Residents Come From in ZIP Code 84058 (Orem, UT)](where-new-residents-come-from-84058.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/84058>
+- [Where New Residents Come From in ZIP Code 84088 (West Jordan, UT)](where-new-residents-come-from-84088.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/84088>
+- [Where New Residents Come From in ZIP Code 84124 (Salt Lake City, UT)](where-new-residents-come-from-84124.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/84124>
+- [Where New Residents Come From in ZIP Code 84414 (Ogden, UT)](where-new-residents-come-from-84414.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/84414>
+- [Where New Residents Come From in ZIP Code 85035 (Phoenix, AZ)](where-new-residents-come-from-85035.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/85035>
+- [Where New Residents Come From in ZIP Code 85142 (Queen Creek, AZ)](where-new-residents-come-from-85142.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/85142>
+- [Where New Residents Come From in ZIP Code 85286 (Chandler, AZ)](where-new-residents-come-from-85286.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/85286>
+- [Where New Residents Come From in ZIP Code 85340 (Litchfield Park, AZ)](where-new-residents-come-from-85340.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/85340>
+- [Where New Residents Come From in ZIP Code 87013 (Cuba, NM)](where-new-residents-come-from-87013.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/87013>
+- [Where New Residents Come From in ZIP Code 87106 (Albuquerque, NM)](where-new-residents-come-from-87106.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/87106>
+- [Where New Residents Come From in ZIP Code 87416 (Fruitland, NM)](where-new-residents-come-from-87416.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/87416>
+- [Where New Residents Come From in ZIP Code 87557 (Ranchos De Taos, NM)](where-new-residents-come-from-87557.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/87557>
+- [Where New Residents Come From in ZIP Code 88242 (Hobbs, NM)](where-new-residents-come-from-88242.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/88242>
+- [Where New Residents Come From in ZIP Code 89027 (Mesquite, NV)](where-new-residents-come-from-89027.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/89027>
+- [Where New Residents Come From in ZIP Code 89120 (Las Vegas, NV)](where-new-residents-come-from-89120.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/89120>
+- [Where New Residents Come From in ZIP Code 89141 (Las Vegas, NV)](where-new-residents-come-from-89141.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/89141>
+- [Where New Residents Come From in ZIP Code 89460 (Gardnerville, NV)](where-new-residents-come-from-89460.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/89460>
+- [Where New Residents Come From in ZIP Code 89801 (Elko, NV)](where-new-residents-come-from-89801.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/89801>
+- [Where New Residents Come From in ZIP Code 92021 (El Cajon, CA)](where-new-residents-come-from-92021.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/92021>
+- [Where New Residents Come From in ZIP Code 92509 (Riverside, CA)](where-new-residents-come-from-92509.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/92509>
+- [Where New Residents Come From in ZIP Code 94110 (San Francisco, CA)](where-new-residents-come-from-94110.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/94110>
+- [Where New Residents Come From in ZIP Code 95020 (Gilroy, CA)](where-new-residents-come-from-95020.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/95020>
+- [Where New Residents Come From in ZIP Code 96722 (Princeville, HI)](where-new-residents-come-from-96722.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/96722>
+- [Where New Residents Come From in ZIP Code 96743 (Kamuela, HI)](where-new-residents-come-from-96743.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/96743>
+- [Where New Residents Come From in ZIP Code 96778 (Pahoa, HI)](where-new-residents-come-from-96778.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/96778>
+- [Where New Residents Come From in ZIP Code 96795 (Waimanalo, HI)](where-new-residents-come-from-96795.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/96795>
+- [Where New Residents Come From in ZIP Code 97015 (Clackamas, OR)](where-new-residents-come-from-97015.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/97015>
+- [Where New Residents Come From in ZIP Code 97116 (Forest Grove, OR)](where-new-residents-come-from-97116.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/97116>
+- [Where New Residents Come From in ZIP Code 97236 (Portland, OR)](where-new-residents-come-from-97236.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/97236>
+- [Where New Residents Come From in ZIP Code 97330 (Corvallis, OR)](where-new-residents-come-from-97330.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/97330>
+- [Where New Residents Come From in ZIP Code 97756 (Redmond, OR)](where-new-residents-come-from-97756.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/97756>
+- [Where New Residents Come From in ZIP Code 98031 (Kent, WA)](where-new-residents-come-from-98031.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/98031>
+- [Where New Residents Come From in ZIP Code 98168 (Seattle, WA)](where-new-residents-come-from-98168.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/98168>
+- [Where New Residents Come From in ZIP Code 98312 (Bremerton, WA)](where-new-residents-come-from-98312.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/98312>
+- [Where New Residents Come From in ZIP Code 98926 (Ellensburg, WA)](where-new-residents-come-from-98926.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/98926>
+- [Where New Residents Come From in ZIP Code 99503 (Anchorage, AK)](where-new-residents-come-from-99503.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/99503>
+- [Where New Residents Come From in ZIP Code 99610 (Kasilof, AK)](where-new-residents-come-from-99610.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/99610>
+- [Where New Residents Come From in ZIP Code 99654 (Wasilla, AK)](where-new-residents-come-from-99654.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/99654>
+- [Where New Residents Come From in ZIP Code 99752 (Kotzebue, AK)](where-new-residents-come-from-99752.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/99752>
+- [Where New Residents Come From in ZIP Code 99840 (Skagway, AK)](where-new-residents-come-from-99840.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/99840>
+- [Where New Residents Come From in Adams County, CO](where-new-residents-come-from-adams-county-co.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/adams-county-co>
+- [Where New Residents Come From in Addison County, VT](where-new-residents-come-from-addison-county-vt.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/addison-county-vt>
+- [Where New Residents Come From in Albany, NY: 2.6% Came From Another State](where-new-residents-come-from-albany-ny.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/albany-ny>
+- [Where New Residents Come From in Alexander County, IL](where-new-residents-come-from-alexander-county-il.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/alexander-county-il>
+- [Where New Residents Come From in Allentown, PA: 1.6% Came From Another State](where-new-residents-come-from-allentown-pa.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/allentown-pa>
+- [Where New Residents Come From in Altus, OK: 6.8% Came From Another State](where-new-residents-come-from-altus-ok.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/altus-ok>
+- [Where New Residents Come From in Anderson, SC: 5.3% Came From Another State](where-new-residents-come-from-anderson-sc.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/anderson-sc>
+- [Where New Residents Come From in Annapolis, MD: 3.7% Came From Another State](where-new-residents-come-from-annapolis-md.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/annapolis-md>
+- [Where New Residents Come From in Arapahoe, WY: 1.3% Came From Another State](where-new-residents-come-from-arapahoe-wy.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/arapahoe-wy>
+- [Where New Residents Come From in Arlington, MA: 1.9% Came From Another State](where-new-residents-come-from-arlington-ma.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/arlington-ma>
+- [Where New Residents Come From in Ashland, KY: 3.9% Came From Another State](where-new-residents-come-from-ashland-ky.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/ashland-ky>
+- [Where New Residents Come From in Atascosa County, TX](where-new-residents-come-from-atascosa-county-tx.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/atascosa-county-tx>
+- [Where New Residents Come From in Audubon County, IA](where-new-residents-come-from-audubon-county-ia.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/audubon-county-ia>
+- [Where New Residents Come From in Austin, MN: 2.4% Came From Another State](where-new-residents-come-from-austin-mn.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/austin-mn>
+- [Where New Residents Come From in Bald Knob, AR: 0.0% Came From Another State](where-new-residents-come-from-bald-knob-ar.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/bald-knob-ar>
+- [Where New Residents Come From in Bamberg County, SC](where-new-residents-come-from-bamberg-county-sc.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/bamberg-county-sc>
+- [Where New Residents Come From in Barre, VT: 3.2% Came From Another State](where-new-residents-come-from-barre-vt.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/barre-vt>
+- [Where New Residents Come From in Bartow County, GA](where-new-residents-come-from-bartow-county-ga.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/bartow-county-ga>
+- [Where New Residents Come From in Bayou Blue, LA: 0.3% Came From Another State](where-new-residents-come-from-bayou-blue-la.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/bayou-blue-la>
+- [Where New Residents Come From in Beaumont, TX: 1.2% Came From Another State](where-new-residents-come-from-beaumont-tx.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/beaumont-tx>
+- [Where New Residents Come From in Belen, NM: 2.7% Came From Another State](where-new-residents-come-from-belen-nm.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/belen-nm>
+- [Where New Residents Come From in Bellevue, NE: 3.5% Came From Another State](where-new-residents-come-from-bellevue-ne.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/bellevue-ne>
+- [Where New Residents Come From in Benton County, AR](where-new-residents-come-from-benton-county-ar.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/benton-county-ar>
+- [Where New Residents Come From in Berea, SC: 1.8% Came From Another State](where-new-residents-come-from-berea-sc.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/berea-sc>
+- [Where New Residents Come From in Bethany, OR: 3.8% Came From Another State](where-new-residents-come-from-bethany-or.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/bethany-or>
+- [Where New Residents Come From in Beverly, MA: 3.3% Came From Another State](where-new-residents-come-from-beverly-ma.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/beverly-ma>
+- [Where New Residents Come From in Blackford County, IN](where-new-residents-come-from-blackford-county-in.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/blackford-county-in>
+- [Where New Residents Come From in Blair, NE: 1.2% Came From Another State](where-new-residents-come-from-blair-ne.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/blair-ne>
+- [Where New Residents Come From in Boise County, ID](where-new-residents-come-from-boise-county-id.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/boise-county-id>
+- [Where New Residents Come From in Boone County, IA](where-new-residents-come-from-boone-county-ia.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/boone-county-ia>
+- [Where New Residents Come From in Boulder County, CO](where-new-residents-come-from-boulder-county-co.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/boulder-county-co>
+- [Where New Residents Come From in Box Elder County, UT](where-new-residents-come-from-box-elder-county-ut.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/box-elder-county-ut>
+- [Where New Residents Come From in Brattleboro, VT: 4.4% Came From Another State](where-new-residents-come-from-brattleboro-vt.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/brattleboro-vt>
+- [Where New Residents Come From in Brevard County, FL](where-new-residents-come-from-brevard-county-fl.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/brevard-county-fl>
+- [Where New Residents Come From in Broadwater County, MT](where-new-residents-come-from-broadwater-county-mt.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/broadwater-county-mt>
+- [Where New Residents Come From in Brookings County, SD](where-new-residents-come-from-brookings-county-sd.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/brookings-county-sd>
+- [Where New Residents Come From in Brownsburg, IN: 2.3% Came From Another State](where-new-residents-come-from-brownsburg-in.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/brownsburg-in>
+- [Where New Residents Come From in Bryant, AR: 1.5% Came From Another State](where-new-residents-come-from-bryant-ar.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/bryant-ar>
+- [Where New Residents Come From in Bulloch County, GA](where-new-residents-come-from-bulloch-county-ga.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/bulloch-county-ga>
+- [Where New Residents Come From in Burlingame, KS: 0.0% Came From Another State](where-new-residents-come-from-burlingame-ks.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/burlingame-ks>
+- [Where New Residents Come From in Butte-Silver Bow (balance), MT](where-new-residents-come-from-butte-silver-bow-balance-mt.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/butte-silver-bow-balance-mt>
+- [Where New Residents Come From in Cade, LA: 4.6% Came From Another State](where-new-residents-come-from-cade-la.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/cade-la>
+- [Where New Residents Come From in Calhoun County, TX](where-new-residents-come-from-calhoun-county-tx.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/calhoun-county-tx>
+- [Where New Residents Come From in Cambria County, PA](where-new-residents-come-from-cambria-county-pa.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/cambria-county-pa>
+- [Where New Residents Come From in Campbellsville, KY](where-new-residents-come-from-campbellsville-ky.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/campbellsville-ky>
+- [Where New Residents Come From in Canton, OH: 1.2% Came From Another State](where-new-residents-come-from-canton-oh.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/canton-oh>
+- [Where New Residents Come From in Carlisle, PA: 3.5% Came From Another State](where-new-residents-come-from-carlisle-pa.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/carlisle-pa>
+- [Where New Residents Come From in Carpentersville, IL](where-new-residents-come-from-carpentersville-il.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/carpentersville-il>
+- [Where New Residents Come From in Carter County, MO](where-new-residents-come-from-carter-county-mo.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/carter-county-mo>
+- [Where New Residents Come From in Casas Adobes, AZ](where-new-residents-come-from-casas-adobes-az.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/casas-adobes-az>
+- [Where New Residents Come From in Catawba County, NC](where-new-residents-come-from-catawba-county-nc.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/catawba-county-nc>
+- [Where New Residents Come From in Cedar Bluff, AL: 9.0% Came From Another State](where-new-residents-come-from-cedar-bluff-al.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/cedar-bluff-al>
+- [Where New Residents Come From in Centre, AL: 9.8% Came From Another State](where-new-residents-come-from-centre-al.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/centre-al>
+- [Where New Residents Come From in Chamblee, GA: 2.1% Came From Another State](where-new-residents-come-from-chamblee-ga.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/chamblee-ga>
+- [Where New Residents Come From in Charlotte County, VA](where-new-residents-come-from-charlotte-county-va.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/charlotte-county-va>
+- [Where New Residents Come From in Chattahoochee County, GA](where-new-residents-come-from-chattahoochee-county-ga.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/chattahoochee-county-ga>
+- [Where New Residents Come From in Cherokee County, OK](where-new-residents-come-from-cherokee-county-ok.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/cherokee-county-ok>
+- [Where New Residents Come From in Chester, PA: 1.8% Came From Another State](where-new-residents-come-from-chester-pa.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/chester-pa>
+- [Where New Residents Come From in Chippewa County, WI](where-new-residents-come-from-chippewa-county-wi.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/chippewa-county-wi>
+- [Where New Residents Come From in Christiansburg, VA](where-new-residents-come-from-christiansburg-va.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/christiansburg-va>
+- [Where New Residents Come From in Clarendon County, SC](where-new-residents-come-from-clarendon-county-sc.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/clarendon-county-sc>
+- [Where New Residents Come From in Clark County, WA](where-new-residents-come-from-clark-county-wa.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/clark-county-wa>
+- [Where New Residents Come From in Clay County, IL: 0.3% Came From Another State](where-new-residents-come-from-clay-county-il.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/clay-county-il>
+- [Where New Residents Come From in Clay County, WV: 2.2% Came From Another State](where-new-residents-come-from-clay-county-wv.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/clay-county-wv>
+- [Where New Residents Come From in Cleveland County, OK](where-new-residents-come-from-cleveland-county-ok.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/cleveland-county-ok>
+- [Where New Residents Come From in Clinton County, KY](where-new-residents-come-from-clinton-county-ky.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/clinton-county-ky>
+- [Where New Residents Come From in Coconino County, AZ](where-new-residents-come-from-coconino-county-az.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/coconino-county-az>
+- [Where New Residents Come From in Cold Springs, NV](where-new-residents-come-from-cold-springs-nv.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/cold-springs-nv>
+- [Where New Residents Come From in Colorado County, TX](where-new-residents-come-from-colorado-county-tx.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/colorado-county-tx>
+- [Where New Residents Come From in Columbia Falls, MT](where-new-residents-come-from-columbia-falls-mt.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/columbia-falls-mt>
+- [Where New Residents Come From in Como, WI: 7.6% Came From Another State](where-new-residents-come-from-como-wi.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/como-wi>
+- [Where New Residents Come From in Conroe, TX: 3.1% Came From Another State](where-new-residents-come-from-conroe-tx.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/conroe-tx>
+- [Where New Residents Come From in Coral Springs, FL](where-new-residents-come-from-coral-springs-fl.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/coral-springs-fl>
+- [Where New Residents Come From in Corson County, SD](where-new-residents-come-from-corson-county-sd.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/corson-county-sd>
+- [Where New Residents Come From in Cowlitz County, WA](where-new-residents-come-from-cowlitz-county-wa.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/cowlitz-county-wa>
+- [Where New Residents Come From in Crawford County, IN](where-new-residents-come-from-crawford-county-in.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/crawford-county-in>
+- [Where New Residents Come From in Crosby, ND: 0.0% Came From Another State](where-new-residents-come-from-crosby-nd.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/crosby-nd>
+- [Where New Residents Come From in Crystal, MN: 0.8% Came From Another State](where-new-residents-come-from-crystal-mn.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/crystal-mn>
+- [Where New Residents Come From in Custer County, CO](where-new-residents-come-from-custer-county-co.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/custer-county-co>
+- [Where New Residents Come From in Daggett County, UT](where-new-residents-come-from-daggett-county-ut.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/daggett-county-ut>
+- [Where New Residents Come From in Daniels, WV: 9.4% Came From Another State](where-new-residents-come-from-daniels-wv.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/daniels-wv>
+- [Where New Residents Come From in Davidson County, NC](where-new-residents-come-from-davidson-county-nc.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/davidson-county-nc>
+- [Where New Residents Come From in De Soto Parish, LA](where-new-residents-come-from-de-soto-parish-la.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/de-soto-parish-la>
+- [Where New Residents Come From in Decatur, GA: 3.3% Came From Another State](where-new-residents-come-from-decatur-ga.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/decatur-ga>
+- [Where New Residents Come From in Delaware County, NY](where-new-residents-come-from-delaware-county-ny.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/delaware-county-ny>
+- [Where New Residents Come From in Deltona, FL: 1.5% Came From Another State](where-new-residents-come-from-deltona-fl.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/deltona-fl>
+- [Where New Residents Come From in DeSoto County, FL](where-new-residents-come-from-desoto-county-fl.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/desoto-county-fl>
+- [Where New Residents Come From in Dibble, OK: 0.0% Came From Another State](where-new-residents-come-from-dibble-ok.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/dibble-ok>
+- [Where New Residents Come From in Dodge County, GA](where-new-residents-come-from-dodge-county-ga.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/dodge-county-ga>
+- [Where New Residents Come From in Dorchester County, SC](where-new-residents-come-from-dorchester-county-sc.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/dorchester-county-sc>
+- [Where New Residents Come From in Downs, IL: 6.8% Came From Another State](where-new-residents-come-from-downs-il.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/downs-il>
