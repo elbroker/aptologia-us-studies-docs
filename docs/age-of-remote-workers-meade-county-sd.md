@@ -1,0 +1,78 @@
+---
+title: "The Age of Remote Workers in Meade County, SD: 35.4% Are 25 to 44"
+description: "In Meade County, SD, 35.4% of people who work from home are 25 to 44. That is 12.0 percentage points below the U.S. share (47.3%). Meade County has th"
+---
+
+# The Age of Remote Workers in Meade County, SD: 35.4% Are 25 to 44
+
+In Meade County, SD, 35.4% of people who work from home are 25 to 44. That is 12.0 percentage points below the U.S. share (47.3%). Meade County has the 3rd…
+
+# The Age of Remote Workers in Meade County, SD
+
+In Meade County, SD, 35.4% of people who work from home are 25 to 44. That is 12.0 percentage points below the U.S. share (47.3%).
+
+Meade County has the 3rd lowest share of 14 South Dakota counties.
+
+It also stands out on “16–24”: 12.7%, against 6.4% nationwide.
+
+## How it compares
+
+Meade County 35.4% South Dakota 42.5% United States 47.3%
+
+## The full picture in Meade County
+
+The dark line marks the U.S. share.
+
+16–24 12.7% 25–44 35.4% 45–54 27.2% 55–59 8.0% 60–64 11.2% 65 and older 5.5% Group People Share South Dakota U.S.
+
+16–24 170 12.7% 6.4% 6.4%
+
+25–44 474 35.4% 42.5% 47.3%
+
+45–54 365 27.2% 20.3% 21.5%
+
+55–59 107 8.0% 9.7% 9.5%
+
+60–64 150 11.2% 9.8% 7.8%
+
+65 and older 74 5.5% 11.3% 7.6%
+
+## The pattern behind it
+
+Across 60 South Dakota counties with 1,000 or more residents, those with a higher share of homeowners with no mortgage tend to have a lower share of remote workers aged 25 to 44 (correlation -0.49). Meade County's share of homeowners with no mortgage is 45.2%. Going by that alone, you would expect its share of remote workers aged 25 to 44 to be about 41.8%. It is 35.4%.
+
+↑ Share of remote workers aged 25 to 44 (0.0% to 65.6%) Share of homeowners with no mortgage (32.6% to 88.1%) → Each dot is one of the South Dakota counties. The purple dot is Meade County. Two things moving together does not mean one causes the other.
+
+## Meade County's statistical twins
+
+We compared Meade County with 65 other South Dakota counties across up to 35 measures of housing, income, work and daily life. The closest match is Pennington County.
+
+County Residents Share of remote workers aged 25 to 44
+
+Meade County 30,546 35.4%
+
+Pennington County 113,512 43.5%
+
+Lake County 10,972 33.0%
+
+Beadle County 19,309 47.6%
+
+Lawrence County 27,233 35.8%
+
+McCook County 5,751 36.8%
+
+## What else is unusual about Meade County
+
+Measure Meade County Against U.S. counties
+
+Share of residents who came from another state 7.3% higher than about 99%
+
+Share of adults who are veterans 12.7% higher than about 97%
+
+Share of commuters traveling an hour or more 2.9% lower than about 95%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-of-remote-workers/meade-county-sd](https://www.aptologia.com/us/studies/age-of-remote-workers/meade-county-sd)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
