@@ -25741,3 +25741,295 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Where New Residents Come From in Winfield, TN: 0.0% Came From Another State](where-new-residents-come-from-winfield-tn.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/winfield-tn>
 - [Where New Residents Come From in Winnie, TX: 0.0% Came From Another State](where-new-residents-come-from-winnie-tx.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/winnie-tx>
 - [Where New Residents Come From in Wolfe City, TX: 0.0% Came From Another State](where-new-residents-come-from-wolfe-city-tx.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/wolfe-city-tx>
+- [Where New Residents Come From in Woodbridge, NJ: 1.9% Came From Another State](where-new-residents-come-from-woodbridge-nj.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/woodbridge-nj>
+- [Where New Residents Come From in Woodstock, GA: 5.4% Came From Another State](where-new-residents-come-from-woodstock-ga.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/woodstock-ga>
+- [Where New Residents Come From in Worcester, MA: 3.1% Came From Another State](where-new-residents-come-from-worcester-ma.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/worcester-ma>
+- [Where New Residents Come From in Wyoming, DE: 3.6% Came From Another State](where-new-residents-come-from-wyoming-de.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/wyoming-de>
+- [Where New Residents Come From in Yamhill County, OR](where-new-residents-come-from-yamhill-county-or.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/yamhill-county-or>
+- [Where New Residents Come From in York Harbor, ME: 1.7% Came From Another State](where-new-residents-come-from-york-harbor-me.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/york-harbor-me>
+- [Where New Residents Come From in Yuba County, CA: 1.7% Came From Another State](where-new-residents-come-from-yuba-county-ca.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/yuba-county-ca>
+- [Why Homes Sit Empty in ZIP Code 01201 (Pittsfield, MA): 31.2% Are Seasonal](why-homes-sit-empty-01201.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/01201>
+- [Why Homes Sit Empty in ZIP Code 01801 (Woburn, MA): 1.6% Are Seasonal](why-homes-sit-empty-01801.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/01801>
+- [Why Homes Sit Empty in ZIP Code 02124 (Dorchester Center, MA)](why-homes-sit-empty-02124.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/02124>
+- [Why Homes Sit Empty in ZIP Code 02143 (Somerville, MA): 2.0% Are Seasonal](why-homes-sit-empty-02143.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/02143>
+- [Why Homes Sit Empty in ZIP Code 02813 (Charlestown, RI): 91.8% Are Seasonal](why-homes-sit-empty-02813.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/02813>
+- [Why Homes Sit Empty in ZIP Code 02878 (Tiverton, RI): 42.7% Are Seasonal](why-homes-sit-empty-02878.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/02878>
+- [Why Homes Sit Empty in ZIP Code 03223 (Campton, NH): 93.2% Are Seasonal](why-homes-sit-empty-03223.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/03223>
+- [Why Homes Sit Empty in ZIP Code 03262 (North Woodstock, NH)](why-homes-sit-empty-03262.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/03262>
+- [Why Homes Sit Empty in ZIP Code 03833 (Exeter, NH): 9.5% Are Seasonal](why-homes-sit-empty-03833.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/03833>
+- [Why Homes Sit Empty in ZIP Code 03872 (Sanbornville, NH): 92.6% Are Seasonal](why-homes-sit-empty-03872.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/03872>
+- [Why Homes Sit Empty in ZIP Code 04076 (Shapleigh, ME): 96.3% Are Seasonal](why-homes-sit-empty-04076.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/04076>
+- [Why Homes Sit Empty in ZIP Code 04240 (Lewiston, ME): 9.8% Are Seasonal](why-homes-sit-empty-04240.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/04240>
+- [Why Homes Sit Empty in ZIP Code 04609 (Bar Harbor, ME): 78.1% Are Seasonal](why-homes-sit-empty-04609.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/04609>
+- [Why Homes Sit Empty in ZIP Code 04856 (Rockport, ME): 100.0% Are Seasonal](why-homes-sit-empty-04856.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/04856>
+- [Why Homes Sit Empty in ZIP Code 05343 (Jamaica, VT): 92.9% Are Seasonal](why-homes-sit-empty-05343.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/05343>
+- [Why Homes Sit Empty in ZIP Code 05701 (Rutland, VT): 23.5% Are Seasonal](why-homes-sit-empty-05701.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/05701>
+- [Why Homes Sit Empty in ZIP Code 06112 (Hartford, CT): 4.8% Are Seasonal](why-homes-sit-empty-06112.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/06112>
+- [Why Homes Sit Empty in ZIP Code 06385 (Waterford, CT): 42.3% Are Seasonal](why-homes-sit-empty-06385.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/06385>
+- [Why Homes Sit Empty in ZIP Code 06604 (Bridgeport, CT): 4.1% Are Seasonal](why-homes-sit-empty-06604.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/06604>
+- [Why Homes Sit Empty in ZIP Code 06770 (Naugatuck, CT): 2.2% Are Seasonal](why-homes-sit-empty-06770.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/06770>
+- [Why Homes Sit Empty in ZIP Code 07047 (North Bergen, NJ): 6.0% Are Seasonal](why-homes-sit-empty-07047.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/07047>
+- [Why Homes Sit Empty in ZIP Code 07106 (Newark, NJ): 0.0% Are Seasonal](why-homes-sit-empty-07106.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/07106>
+- [Why Homes Sit Empty in ZIP Code 08016 (Burlington, NJ): 4.4% Are Seasonal](why-homes-sit-empty-08016.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/08016>
+- [Why Homes Sit Empty in ZIP Code 08332 (Millville, NJ): 0.2% Are Seasonal](why-homes-sit-empty-08332.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/08332>
+- [Why Homes Sit Empty in ZIP Code 10003 (New York, NY): 24.5% Are Seasonal](why-homes-sit-empty-10003.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/10003>
+- [Why Homes Sit Empty in ZIP Code 10306 (Staten Island, NY): 6.9% Are Seasonal](why-homes-sit-empty-10306.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/10306>
+- [Why Homes Sit Empty in ZIP Code 11208 (Brooklyn, NY): 35.1% Are Seasonal](why-homes-sit-empty-11208.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/11208>
+- [Why Homes Sit Empty in ZIP Code 11221 (Brooklyn, NY): 4.9% Are Seasonal](why-homes-sit-empty-11221.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/11221>
+- [Why Homes Sit Empty in ZIP Code 11706 (Bay Shore, NY): 64.4% Are Seasonal](why-homes-sit-empty-11706.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/11706>
+- [Why Homes Sit Empty in ZIP Code 15237 (Pittsburgh, PA): 7.4% Are Seasonal](why-homes-sit-empty-15237.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/15237>
+- [Why Homes Sit Empty in ZIP Code 18042 (Easton, PA): 11.8% Are Seasonal](why-homes-sit-empty-18042.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/18042>
+- [Why Homes Sit Empty in ZIP Code 19026 (Drexel Hill, PA): 3.3% Are Seasonal](why-homes-sit-empty-19026.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/19026>
+- [Why Homes Sit Empty in ZIP Code 19147 (Philadelphia, PA): 10.0% Are Seasonal](why-homes-sit-empty-19147.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/19147>
+- [Why Homes Sit Empty in ZIP Code 19464 (Pottstown, PA): 3.4% Are Seasonal](why-homes-sit-empty-19464.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/19464>
+- [Why Homes Sit Empty in ZIP Code 19971 (Rehoboth Beach, DE): 94.0% Are Seasonal](why-homes-sit-empty-19971.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/19971>
+- [Why Homes Sit Empty in ZIP Code 20011 (Washington, DC): 0.2% Are Seasonal](why-homes-sit-empty-20011.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/20011>
+- [Why Homes Sit Empty in ZIP Code 20743 (Capitol Heights, MD): 1.7% Are Seasonal](why-homes-sit-empty-20743.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/20743>
+- [Why Homes Sit Empty in ZIP Code 20814 (Bethesda, MD): 29.5% Are Seasonal](why-homes-sit-empty-20814.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/20814>
+- [Why Homes Sit Empty in ZIP Code 21207 (Gwynn Oak, MD): 1.5% Are Seasonal](why-homes-sit-empty-21207.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/21207>
+- [Why Homes Sit Empty in ZIP Code 21225 (Brooklyn, MD): 0.0% Are Seasonal](why-homes-sit-empty-21225.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/21225>
+- [Why Homes Sit Empty in ZIP Code 21921 (Elkton, MD): 19.6% Are Seasonal](why-homes-sit-empty-21921.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/21921>
+- [Why Homes Sit Empty in ZIP Code 22304 (Alexandria, VA): 0.4% Are Seasonal](why-homes-sit-empty-22304.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/22304>
+- [Why Homes Sit Empty in ZIP Code 23228 (Henrico, VA): 1.0% Are Seasonal](why-homes-sit-empty-23228.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/23228>
+- [Why Homes Sit Empty in ZIP Code 23455 (Virginia Beach, VA): 17.9% Are Seasonal](why-homes-sit-empty-23455.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/23455>
+- [Why Homes Sit Empty in ZIP Code 24502 (Lynchburg, VA): 10.0% Are Seasonal](why-homes-sit-empty-24502.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/24502>
+- [Why Homes Sit Empty in ZIP Code 25177 (Saint Albans, WV): 5.7% Are Seasonal](why-homes-sit-empty-25177.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/25177>
+- [Why Homes Sit Empty in ZIP Code 25704 (Huntington, WV): 2.1% Are Seasonal](why-homes-sit-empty-25704.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/25704>
+- [Why Homes Sit Empty in ZIP Code 26201 (Buckhannon, WV): 25.3% Are Seasonal](why-homes-sit-empty-26201.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/26201>
+- [Why Homes Sit Empty in ZIP Code 27107 (Winston-Salem, NC): 2.6% Are Seasonal](why-homes-sit-empty-27107.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/27107>
+- [Why Homes Sit Empty in ZIP Code 27407 (Greensboro, NC): 13.4% Are Seasonal](why-homes-sit-empty-27407.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/27407>
+- [Why Homes Sit Empty in ZIP Code 27713 (Durham, NC): 6.7% Are Seasonal](why-homes-sit-empty-27713.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/27713>
+- [Why Homes Sit Empty in ZIP Code 28115 (Mooresville, NC): 23.2% Are Seasonal](why-homes-sit-empty-28115.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/28115>
+- [Why Homes Sit Empty in ZIP Code 28546 (Jacksonville, NC): 24.4% Are Seasonal](why-homes-sit-empty-28546.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/28546>
+- [Why Homes Sit Empty in ZIP Code 29073 (Lexington, SC): 4.7% Are Seasonal](why-homes-sit-empty-29073.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/29073>
+- [Why Homes Sit Empty in ZIP Code 29461 (Moncks Corner, SC): 9.7% Are Seasonal](why-homes-sit-empty-29461.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/29461>
+- [Why Homes Sit Empty in ZIP Code 29566 (Little River, SC): 74.8% Are Seasonal](why-homes-sit-empty-29566.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/29566>
+- [Why Homes Sit Empty in ZIP Code 29690 (Travelers Rest, SC): 11.9% Are Seasonal](why-homes-sit-empty-29690.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/29690>
+- [Why Homes Sit Empty in ZIP Code 29910 (Bluffton, SC): 68.3% Are Seasonal](why-homes-sit-empty-29910.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/29910>
+- [Why Homes Sit Empty in ZIP Code 30078 (Snellville, GA): 6.9% Are Seasonal](why-homes-sit-empty-30078.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/30078>
+- [Why Homes Sit Empty in ZIP Code 30127 (Powder Springs, GA): 2.1% Are Seasonal](why-homes-sit-empty-30127.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/30127>
+- [Why Homes Sit Empty in ZIP Code 30458 (Statesboro, GA): 5.1% Are Seasonal](why-homes-sit-empty-30458.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/30458>
+- [Why Homes Sit Empty in ZIP Code 30815 (Hephzibah, GA): 0.0% Are Seasonal](why-homes-sit-empty-30815.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/30815>
+- [Why Homes Sit Empty in ZIP Code 32608 (Gainesville, FL): 1.2% Are Seasonal](why-homes-sit-empty-32608.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/32608>
+- [Why Homes Sit Empty in ZIP Code 32825 (Orlando, FL): 15.7% Are Seasonal](why-homes-sit-empty-32825.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/32825>
+- [Why Homes Sit Empty in ZIP Code 33196 (Miami, FL): 9.7% Are Seasonal](why-homes-sit-empty-33196.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/33196>
+- [Why Homes Sit Empty in ZIP Code 33463 (Lake Worth, FL): 53.6% Are Seasonal](why-homes-sit-empty-33463.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/33463>
+- [Why Homes Sit Empty in ZIP Code 35126 (Pinson, AL): 7.9% Are Seasonal](why-homes-sit-empty-35126.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/35126>
+- [Why Homes Sit Empty in ZIP Code 35242 (Birmingham, AL): 7.6% Are Seasonal](why-homes-sit-empty-35242.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/35242>
+- [Why Homes Sit Empty in ZIP Code 35901 (Gadsden, AL): 4.2% Are Seasonal](why-homes-sit-empty-35901.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/35901>
+- [Why Homes Sit Empty in ZIP Code 36301 (Dothan, AL): 6.7% Are Seasonal](why-homes-sit-empty-36301.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/36301>
+- [Why Homes Sit Empty in ZIP Code 36867 (Phenix City, AL): 9.0% Are Seasonal](why-homes-sit-empty-36867.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/36867>
+- [Why Homes Sit Empty in ZIP Code 37075 (Hendersonville, TN): 16.7% Are Seasonal](why-homes-sit-empty-37075.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/37075>
+- [Why Homes Sit Empty in ZIP Code 37323 (Cleveland, TN): 6.7% Are Seasonal](why-homes-sit-empty-37323.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/37323>
+- [Why Homes Sit Empty in ZIP Code 37660 (Kingsport, TN): 22.5% Are Seasonal](why-homes-sit-empty-37660.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/37660>
+- [Why Homes Sit Empty in ZIP Code 38118 (Memphis, TN): 1.9% Are Seasonal](why-homes-sit-empty-38118.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/38118>
+- [Why Homes Sit Empty in ZIP Code 38614 (Clarksdale, MS): 6.3% Are Seasonal](why-homes-sit-empty-38614.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/38614>
+- [Why Homes Sit Empty in ZIP Code 39056 (Clinton, MS): 0.0% Are Seasonal](why-homes-sit-empty-39056.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/39056>
+- [Why Homes Sit Empty in ZIP Code 39206 (Jackson, MS): 0.0% Are Seasonal](why-homes-sit-empty-39206.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/39206>
+- [Why Homes Sit Empty in ZIP Code 39503 (Gulfport, MS): 4.3% Are Seasonal](why-homes-sit-empty-39503.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/39503>
+- [Why Homes Sit Empty in ZIP Code 39648 (Mccomb, MS): 11.0% Are Seasonal](why-homes-sit-empty-39648.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/39648>
+- [Why Homes Sit Empty in ZIP Code 40229 (Louisville, KY): 5.3% Are Seasonal](why-homes-sit-empty-40229.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/40229>
+- [Why Homes Sit Empty in ZIP Code 40391 (Winchester, KY): 3.0% Are Seasonal](why-homes-sit-empty-40391.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/40391>
+- [Why Homes Sit Empty in ZIP Code 41071 (Newport, KY): 7.0% Are Seasonal](why-homes-sit-empty-41071.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/41071>
+- [Why Homes Sit Empty in ZIP Code 42104 (Bowling Green, KY): 5.4% Are Seasonal](why-homes-sit-empty-42104.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/42104>
+- [Why Homes Sit Empty in ZIP Code 43123 (Grove City, OH): 12.8% Are Seasonal](why-homes-sit-empty-43123.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/43123>
+- [Why Homes Sit Empty in ZIP Code 43232 (Columbus, OH): 7.4% Are Seasonal](why-homes-sit-empty-43232.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/43232>
+- [Why Homes Sit Empty in ZIP Code 44203 (Barberton, OH): 2.7% Are Seasonal](why-homes-sit-empty-44203.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/44203>
+- [Why Homes Sit Empty in ZIP Code 44870 (Sandusky, OH): 26.6% Are Seasonal](why-homes-sit-empty-44870.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/44870>
+- [Why Homes Sit Empty in ZIP Code 46037 (Fishers, IN): 3.7% Are Seasonal](why-homes-sit-empty-46037.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/46037>
+- [Why Homes Sit Empty in ZIP Code 46176 (Shelbyville, IN): 2.0% Are Seasonal](why-homes-sit-empty-46176.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/46176>
+- [Why Homes Sit Empty in ZIP Code 46360 (Michigan City, IN): 45.2% Are Seasonal](why-homes-sit-empty-46360.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/46360>
+- [Why Homes Sit Empty in ZIP Code 46628 (South Bend, IN): 1.2% Are Seasonal](why-homes-sit-empty-46628.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/46628>
+- [Why Homes Sit Empty in ZIP Code 47715 (Evansville, IN): 2.3% Are Seasonal](why-homes-sit-empty-47715.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/47715>
+- [Why Homes Sit Empty in ZIP Code 48073 (Royal Oak, MI): 5.8% Are Seasonal](why-homes-sit-empty-48073.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/48073>
+- [Why Homes Sit Empty in ZIP Code 48212 (Hamtramck, MI): 0.6% Are Seasonal](why-homes-sit-empty-48212.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/48212>
+- [Why Homes Sit Empty in ZIP Code 48310 (Sterling Heights, MI)](why-homes-sit-empty-48310.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/48310>
+- [Why Homes Sit Empty in ZIP Code 49221 (Adrian, MI): 10.9% Are Seasonal](why-homes-sit-empty-49221.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/49221>
+- [Why Homes Sit Empty in ZIP Code 49548 (Grand Rapids, MI): 13.6% Are Seasonal](why-homes-sit-empty-49548.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/49548>
+- [Why Homes Sit Empty in ZIP Code 50428 (Clear Lake, IA): 91.7% Are Seasonal](why-homes-sit-empty-50428.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/50428>
+- [Why Homes Sit Empty in ZIP Code 51355 (Okoboji, IA): 90.8% Are Seasonal](why-homes-sit-empty-51355.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/51355>
+- [Why Homes Sit Empty in ZIP Code 52641 (Mount Pleasant, IA): 5.0% Are Seasonal](why-homes-sit-empty-52641.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/52641>
+- [Why Homes Sit Empty in ZIP Code 53081 (Sheboygan, WI): 22.7% Are Seasonal](why-homes-sit-empty-53081.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/53081>
+- [Why Homes Sit Empty in ZIP Code 53218 (Milwaukee, WI): 1.3% Are Seasonal](why-homes-sit-empty-53218.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/53218>
+- [Why Homes Sit Empty in ZIP Code 53546 (Janesville, WI): 27.0% Are Seasonal](why-homes-sit-empty-53546.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/53546>
+- [Why Homes Sit Empty in ZIP Code 54452 (Merrill, WI): 60.9% Are Seasonal](why-homes-sit-empty-54452.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/54452>
+- [Why Homes Sit Empty in ZIP Code 54902 (Oshkosh, WI): 16.1% Are Seasonal](why-homes-sit-empty-54902.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/54902>
+- [Why Homes Sit Empty in ZIP Code 55119 (Saint Paul, MN): 18.0% Are Seasonal](why-homes-sit-empty-55119.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/55119>
+- [Why Homes Sit Empty in ZIP Code 55404 (Minneapolis, MN): 7.0% Are Seasonal](why-homes-sit-empty-55404.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/55404>
+- [Why Homes Sit Empty in ZIP Code 55803 (Duluth, MN): 76.1% Are Seasonal](why-homes-sit-empty-55803.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/55803>
+- [Why Homes Sit Empty in ZIP Code 56301 (Saint Cloud, MN): 10.0% Are Seasonal](why-homes-sit-empty-56301.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/56301>
+- [Why Homes Sit Empty in ZIP Code 57701 (Rapid City, SD): 9.4% Are Seasonal](why-homes-sit-empty-57701.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/57701>
+- [Why Homes Sit Empty in ZIP Code 58318 (Bottineau, ND): 87.4% Are Seasonal](why-homes-sit-empty-58318.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/58318>
+- [Why Homes Sit Empty in ZIP Code 59421 (Cascade, MT): 82.0% Are Seasonal](why-homes-sit-empty-59421.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/59421>
+- [Why Homes Sit Empty in ZIP Code 59802 (Missoula, MT): 20.1% Are Seasonal](why-homes-sit-empty-59802.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/59802>
+- [Why Homes Sit Empty in ZIP Code 60115 (Dekalb, IL): 0.6% Are Seasonal](why-homes-sit-empty-60115.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/60115>
+- [Why Homes Sit Empty in ZIP Code 60462 (Orland Park, IL): 2.5% Are Seasonal](why-homes-sit-empty-60462.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/60462>
+- [Why Homes Sit Empty in ZIP Code 60628 (Chicago, IL): 0.3% Are Seasonal](why-homes-sit-empty-60628.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/60628>
+- [Why Homes Sit Empty in ZIP Code 60645 (Chicago, IL): 7.5% Are Seasonal](why-homes-sit-empty-60645.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/60645>
+- [Why Homes Sit Empty in ZIP Code 63028 (Festus, MO): 0.0% Are Seasonal](why-homes-sit-empty-63028.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/63028>
+- [Why Homes Sit Empty in ZIP Code 63119 (Saint Louis, MO): 5.2% Are Seasonal](why-homes-sit-empty-63119.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/63119>
+- [Why Homes Sit Empty in ZIP Code 64015 (Blue Springs, MO): 21.8% Are Seasonal](why-homes-sit-empty-64015.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/64015>
+- [Why Homes Sit Empty in ZIP Code 64131 (Kansas City, MO): 0.0% Are Seasonal](why-homes-sit-empty-64131.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/64131>
+- [Why Homes Sit Empty in ZIP Code 65803 (Springfield, MO): 6.9% Are Seasonal](why-homes-sit-empty-65803.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/65803>
+- [Why Homes Sit Empty in ZIP Code 66102 (Kansas City, KS): 0.0% Are Seasonal](why-homes-sit-empty-66102.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/66102>
+- [Why Homes Sit Empty in ZIP Code 67114 (Newton, KS): 0.0% Are Seasonal](why-homes-sit-empty-67114.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/67114>
+- [Why Homes Sit Empty in ZIP Code 67213 (Wichita, KS): 3.2% Are Seasonal](why-homes-sit-empty-67213.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/67213>
+- [Why Homes Sit Empty in ZIP Code 68105 (Omaha, NE): 7.7% Are Seasonal](why-homes-sit-empty-68105.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/68105>
+- [Why Homes Sit Empty in ZIP Code 68508 (Lincoln, NE): 21.7% Are Seasonal](why-homes-sit-empty-68508.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/68508>
+- [Why Homes Sit Empty in ZIP Code 70115 (New Orleans, LA): 26.0% Are Seasonal](why-homes-sit-empty-70115.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/70115>
+- [Why Homes Sit Empty in ZIP Code 70360 (Houma, LA): 0.5% Are Seasonal](why-homes-sit-empty-70360.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/70360>
+- [Why Homes Sit Empty in ZIP Code 70634 (Deridder, LA): 20.9% Are Seasonal](why-homes-sit-empty-70634.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/70634>
+- [Why Homes Sit Empty in ZIP Code 70809 (Baton Rouge, LA): 16.1% Are Seasonal](why-homes-sit-empty-70809.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/70809>
+- [Why Homes Sit Empty in ZIP Code 71635 (Crossett, AR): 72.8% Are Seasonal](why-homes-sit-empty-71635.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/71635>
+- [Why Homes Sit Empty in ZIP Code 71953 (Mena, AR): 11.2% Are Seasonal](why-homes-sit-empty-71953.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/71953>
+- [Why Homes Sit Empty in ZIP Code 72209 (Little Rock, AR): 3.9% Are Seasonal](why-homes-sit-empty-72209.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/72209>
+- [Why Homes Sit Empty in ZIP Code 72450 (Paragould, AR): 14.2% Are Seasonal](why-homes-sit-empty-72450.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/72450>
+- [Why Homes Sit Empty in ZIP Code 72901 (Fort Smith, AR): 5.6% Are Seasonal](why-homes-sit-empty-72901.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/72901>
+- [Why Homes Sit Empty in ZIP Code 73064 (Mustang, OK): 0.0% Are Seasonal](why-homes-sit-empty-73064.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/73064>
+- [Why Homes Sit Empty in ZIP Code 73401 (Ardmore, OK): 12.2% Are Seasonal](why-homes-sit-empty-73401.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/73401>
+- [Why Homes Sit Empty in ZIP Code 74012 (Broken Arrow, OK): 12.6% Are Seasonal](why-homes-sit-empty-74012.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/74012>
+- [Why Homes Sit Empty in ZIP Code 74344 (Grove, OK): 64.2% Are Seasonal](why-homes-sit-empty-74344.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/74344>
+- [Why Homes Sit Empty in ZIP Code 74820 (Ada, OK): 2.2% Are Seasonal](why-homes-sit-empty-74820.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/74820>
+- [Why Homes Sit Empty in ZIP Code 77036 (Houston, TX): 0.0% Are Seasonal](why-homes-sit-empty-77036.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/77036>
+- [Why Homes Sit Empty in ZIP Code 77406 (Richmond, TX): 0.0% Are Seasonal](why-homes-sit-empty-77406.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/77406>
+- [Why Homes Sit Empty in ZIP Code 78504 (Mcallen, TX): 32.8% Are Seasonal](why-homes-sit-empty-78504.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/78504>
+- [Why Homes Sit Empty in ZIP Code 78664 (Round Rock, TX): 28.5% Are Seasonal](why-homes-sit-empty-78664.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/78664>
+- [Why Homes Sit Empty in ZIP Code 80033 (Wheat Ridge, CO): 7.8% Are Seasonal](why-homes-sit-empty-80033.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/80033>
+- [Why Homes Sit Empty in ZIP Code 80209 (Denver, CO): 20.7% Are Seasonal](why-homes-sit-empty-80209.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/80209>
+- [Why Homes Sit Empty in ZIP Code 80401 (Golden, CO): 11.5% Are Seasonal](why-homes-sit-empty-80401.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/80401>
+- [Why Homes Sit Empty in ZIP Code 80631 (Greeley, CO): 5.8% Are Seasonal](why-homes-sit-empty-80631.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/80631>
+- [Why Homes Sit Empty in ZIP Code 82414 (Cody, WY): 66.5% Are Seasonal](why-homes-sit-empty-82414.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/82414>
+- [Why Homes Sit Empty in ZIP Code 82901 (Rock Springs, WY): 5.7% Are Seasonal](why-homes-sit-empty-82901.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/82901>
+- [Why Homes Sit Empty in ZIP Code 83615 (Donnelly, ID): 90.6% Are Seasonal](why-homes-sit-empty-83615.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/83615>
+- [Why Homes Sit Empty in ZIP Code 83705 (Boise, ID): 13.0% Are Seasonal](why-homes-sit-empty-83705.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/83705>
+- [Why Homes Sit Empty in ZIP Code 84036 (Kamas, UT): 87.9% Are Seasonal](why-homes-sit-empty-84036.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/84036>
+- [Why Homes Sit Empty in ZIP Code 84067 (Roy, UT): 11.6% Are Seasonal](why-homes-sit-empty-84067.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/84067>
+- [Why Homes Sit Empty in ZIP Code 84321 (Logan, UT): 18.9% Are Seasonal](why-homes-sit-empty-84321.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/84321>
+- [Why Homes Sit Empty in ZIP Code 84720 (Cedar City, UT): 33.9% Are Seasonal](why-homes-sit-empty-84720.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/84720>
+- [Why Homes Sit Empty in ZIP Code 85044 (Phoenix, AZ): 25.3% Are Seasonal](why-homes-sit-empty-85044.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/85044>
+- [Why Homes Sit Empty in ZIP Code 85204 (Mesa, AZ): 25.7% Are Seasonal](why-homes-sit-empty-85204.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/85204>
+- [Why Homes Sit Empty in ZIP Code 85301 (Glendale, AZ): 7.2% Are Seasonal](why-homes-sit-empty-85301.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/85301>
+- [Why Homes Sit Empty in ZIP Code 85382 (Peoria, AZ): 32.9% Are Seasonal](why-homes-sit-empty-85382.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/85382>
+- [Why Homes Sit Empty in ZIP Code 87105 (Albuquerque, NM): 12.3% Are Seasonal](why-homes-sit-empty-87105.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/87105>
+- [Why Homes Sit Empty in ZIP Code 87124 (Rio Rancho, NM): 7.8% Are Seasonal](why-homes-sit-empty-87124.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/87124>
+- [Why Homes Sit Empty in ZIP Code 87935 (Elephant Butte, NM): 72.4% Are Seasonal](why-homes-sit-empty-87935.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/87935>
+- [Why Homes Sit Empty in ZIP Code 88203 (Roswell, NM): 3.2% Are Seasonal](why-homes-sit-empty-88203.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/88203>
+- [Why Homes Sit Empty in ZIP Code 89048 (Pahrump, NV): 33.8% Are Seasonal](why-homes-sit-empty-89048.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/89048>
+- [Why Homes Sit Empty in ZIP Code 89107 (Las Vegas, NV): 15.6% Are Seasonal](why-homes-sit-empty-89107.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/89107>
+- [Why Homes Sit Empty in ZIP Code 89145 (Las Vegas, NV): 57.9% Are Seasonal](why-homes-sit-empty-89145.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/89145>
+- [Why Homes Sit Empty in ZIP Code 89434 (Sparks, NV): 9.9% Are Seasonal](why-homes-sit-empty-89434.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/89434>
+- [Why Homes Sit Empty in ZIP Code 90255 (Huntington Park, CA): 2.8% Are Seasonal](why-homes-sit-empty-90255.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/90255>
+- [Why Homes Sit Empty in ZIP Code 91766 (Pomona, CA): 15.2% Are Seasonal](why-homes-sit-empty-91766.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/91766>
+- [Why Homes Sit Empty in ZIP Code 92804 (Anaheim, CA): 15.7% Are Seasonal](why-homes-sit-empty-92804.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/92804>
+- [Why Homes Sit Empty in ZIP Code 93536 (Lancaster, CA): 16.4% Are Seasonal](why-homes-sit-empty-93536.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/93536>
+- [Why Homes Sit Empty in ZIP Code 95758 (Elk Grove, CA): 15.5% Are Seasonal](why-homes-sit-empty-95758.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/95758>
+- [Why Homes Sit Empty in ZIP Code 96740 (Kailua Kona, HI): 46.1% Are Seasonal](why-homes-sit-empty-96740.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/96740>
+- [Why Homes Sit Empty in ZIP Code 96825 (Honolulu, HI): 33.8% Are Seasonal](why-homes-sit-empty-96825.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/96825>
+- [Why Homes Sit Empty in ZIP Code 97068 (West Linn, OR): 39.4% Are Seasonal](why-homes-sit-empty-97068.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/97068>
+- [Why Homes Sit Empty in ZIP Code 97229 (Portland, OR): 4.0% Are Seasonal](why-homes-sit-empty-97229.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/97229>
+- [Why Homes Sit Empty in ZIP Code 97702 (Bend, OR): 61.1% Are Seasonal](why-homes-sit-empty-97702.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/97702>
+- [Why Homes Sit Empty in ZIP Code 98004 (Bellevue, WA): 4.1% Are Seasonal](why-homes-sit-empty-98004.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/98004>
+- [Why Homes Sit Empty in ZIP Code 98144 (Seattle, WA): 7.0% Are Seasonal](why-homes-sit-empty-98144.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/98144>
+- [Why Homes Sit Empty in ZIP Code 98258 (Lake Stevens, WA): 3.6% Are Seasonal](why-homes-sit-empty-98258.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/98258>
+- [Why Homes Sit Empty in ZIP Code 98682 (Vancouver, WA): 9.1% Are Seasonal](why-homes-sit-empty-98682.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/98682>
+- [Why Homes Sit Empty in ZIP Code 99208 (Spokane, WA): 2.9% Are Seasonal](why-homes-sit-empty-99208.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/99208>
+- [Why Homes Sit Empty in ZIP Code 99645 (Palmer, AK): 27.2% Are Seasonal](why-homes-sit-empty-99645.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/99645>
+- [Why Homes Sit Empty in ZIP Code 99709 (Fairbanks, AK): 22.0% Are Seasonal](why-homes-sit-empty-99709.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/99709>
+- [Why Homes Sit Empty in Adams County, IL: 8.6% Are Seasonal](why-homes-sit-empty-adams-county-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/adams-county-il>
+- [Why Homes Sit Empty in Aiken, SC: 21.0% Are Seasonal](why-homes-sit-empty-aiken-sc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/aiken-sc>
+- [Why Homes Sit Empty in Alexandria city, VA: 7.7% Are Seasonal](why-homes-sit-empty-alexandria-city-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/alexandria-city-va>
+- [Why Homes Sit Empty in Allegheny County, PA: 2.6% Are Seasonal](why-homes-sit-empty-allegheny-county-pa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/allegheny-county-pa>
+- [Why Homes Sit Empty in Amsterdam, NY: 0.2% Are Seasonal](why-homes-sit-empty-amsterdam-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/amsterdam-ny>
+- [Why Homes Sit Empty in Andrew County, MO: 10.9% Are Seasonal](why-homes-sit-empty-andrew-county-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/andrew-county-mo>
+- [Why Homes Sit Empty in Arapahoe County, CO: 7.9% Are Seasonal](why-homes-sit-empty-arapahoe-county-co.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/arapahoe-county-co>
+- [Why Homes Sit Empty in Athens County, OH: 15.2% Are Seasonal](why-homes-sit-empty-athens-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/athens-county-oh>
+- [Why Homes Sit Empty in Audrain County, MO: 13.3% Are Seasonal](why-homes-sit-empty-audrain-county-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/audrain-county-mo>
+- [Why Homes Sit Empty in Baker County, OR: 61.5% Are Seasonal](why-homes-sit-empty-baker-county-or.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/baker-county-or>
+- [Why Homes Sit Empty in Banks County, GA: 12.8% Are Seasonal](why-homes-sit-empty-banks-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/banks-county-ga>
+- [Why Homes Sit Empty in Bath County, KY: 14.6% Are Seasonal](why-homes-sit-empty-bath-county-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/bath-county-ky>
+- [Why Homes Sit Empty in Bayou Cane, LA: 4.2% Are Seasonal](why-homes-sit-empty-bayou-cane-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/bayou-cane-la>
+- [Why Homes Sit Empty in Belknap County, NH: 88.5% Are Seasonal](why-homes-sit-empty-belknap-county-nh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/belknap-county-nh>
+- [Why Homes Sit Empty in Bend, OR: 59.5% Are Seasonal](why-homes-sit-empty-bend-or.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/bend-or>
+- [Why Homes Sit Empty in Berrien County, GA: 14.9% Are Seasonal](why-homes-sit-empty-berrien-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/berrien-county-ga>
+- [Why Homes Sit Empty in Biddeford, ME: 55.1% Are Seasonal](why-homes-sit-empty-biddeford-me.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/biddeford-me>
+- [Why Homes Sit Empty in Blaine County, ID: 86.0% Are Seasonal](why-homes-sit-empty-blaine-county-id.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/blaine-county-id>
+- [Why Homes Sit Empty in Blount County, AL: 12.7% Are Seasonal](why-homes-sit-empty-blount-county-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/blount-county-al>
+- [Why Homes Sit Empty in Boone County, WV: 9.7% Are Seasonal](why-homes-sit-empty-boone-county-wv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/boone-county-wv>
+- [Why Homes Sit Empty in Boulder County, CO: 24.8% Are Seasonal](why-homes-sit-empty-boulder-county-co.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/boulder-county-co>
+- [Why Homes Sit Empty in Brantley County, GA: 9.7% Are Seasonal](why-homes-sit-empty-brantley-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/brantley-county-ga>
+- [Why Homes Sit Empty in Brian Head, UT: 79.3% Are Seasonal](why-homes-sit-empty-brian-head-ut.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/brian-head-ut>
+- [Why Homes Sit Empty in Broome County, NY: 13.9% Are Seasonal](why-homes-sit-empty-broome-county-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/broome-county-ny>
+- [Why Homes Sit Empty in Brown County, WI: 17.1% Are Seasonal](why-homes-sit-empty-brown-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/brown-county-wi>
+- [Why Homes Sit Empty in Buncombe County, NC: 16.2% Are Seasonal](why-homes-sit-empty-buncombe-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/buncombe-county-nc>
+- [Why Homes Sit Empty in Burnett County, WI: 96.1% Are Seasonal](why-homes-sit-empty-burnett-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/burnett-county-wi>
+- [Why Homes Sit Empty in Calcasieu Parish, LA: 6.9% Are Seasonal](why-homes-sit-empty-calcasieu-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/calcasieu-parish-la>
+- [Why Homes Sit Empty in Calhoun County, IL: 56.0% Are Seasonal](why-homes-sit-empty-calhoun-county-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/calhoun-county-il>
+- [Why Homes Sit Empty in Cameron County, TX: 46.1% Are Seasonal](why-homes-sit-empty-cameron-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cameron-county-tx>
+- [Why Homes Sit Empty in Cannon County, TN: 18.6% Are Seasonal](why-homes-sit-empty-cannon-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cannon-county-tn>
+- [Why Homes Sit Empty in Carolina Forest, SC: 33.6% Are Seasonal](why-homes-sit-empty-carolina-forest-sc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/carolina-forest-sc>
+- [Why Homes Sit Empty in Carroll County, NH: 91.7% Are Seasonal](why-homes-sit-empty-carroll-county-nh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/carroll-county-nh>
+- [Why Homes Sit Empty in Cass County, MI: 68.4% Are Seasonal](why-homes-sit-empty-cass-county-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cass-county-mi>
+- [Why Homes Sit Empty in Catoosa County, GA: 4.1% Are Seasonal](why-homes-sit-empty-catoosa-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/catoosa-county-ga>
+- [Why Homes Sit Empty in Chapel Hill, NC: 8.7% Are Seasonal](why-homes-sit-empty-chapel-hill-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/chapel-hill-nc>
+- [Why Homes Sit Empty in Charlottesville city, VA: 9.4% Are Seasonal](why-homes-sit-empty-charlottesville-city-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/charlottesville-city-va>
+- [Why Homes Sit Empty in Cherokee County, IA: 7.8% Are Seasonal](why-homes-sit-empty-cherokee-county-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cherokee-county-ia>
+- [Why Homes Sit Empty in Chester County, TN: 33.5% Are Seasonal](why-homes-sit-empty-chester-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/chester-county-tn>
+- [Why Homes Sit Empty in Choctaw County, MS: 28.1% Are Seasonal](why-homes-sit-empty-choctaw-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/choctaw-county-ms>
+- [Why Homes Sit Empty in Cicero, IL: 0.0% Are Seasonal](why-homes-sit-empty-cicero-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cicero-il>
+- [Why Homes Sit Empty in Clark County, WI: 49.7% Are Seasonal](why-homes-sit-empty-clark-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/clark-county-wi>
+- [Why Homes Sit Empty in Clay County, FL: 15.3% Are Seasonal](why-homes-sit-empty-clay-county-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/clay-county-fl>
+- [Why Homes Sit Empty in Cleburne County, AR: 65.6% Are Seasonal](why-homes-sit-empty-cleburne-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cleburne-county-ar>
+- [Why Homes Sit Empty in Clinton County, IN: 9.5% Are Seasonal](why-homes-sit-empty-clinton-county-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/clinton-county-in>
+- [Why Homes Sit Empty in Cohoes, NY: 1.3% Are Seasonal](why-homes-sit-empty-cohoes-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cohoes-ny>
+- [Why Homes Sit Empty in Collier County, FL: 80.9% Are Seasonal](why-homes-sit-empty-collier-county-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/collier-county-fl>
+- [Why Homes Sit Empty in Columbus, OH: 10.8% Are Seasonal](why-homes-sit-empty-columbus-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/columbus-oh>
+- [Why Homes Sit Empty in Conejos County, CO: 67.1% Are Seasonal](why-homes-sit-empty-conejos-county-co.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/conejos-county-co>
+- [Why Homes Sit Empty in Corpus Christi, TX: 18.9% Are Seasonal](why-homes-sit-empty-corpus-christi-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/corpus-christi-tx>
+- [Why Homes Sit Empty in Creek County, OK: 7.7% Are Seasonal](why-homes-sit-empty-creek-county-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/creek-county-ok>
+- [Why Homes Sit Empty in Cross County, AR: 2.8% Are Seasonal](why-homes-sit-empty-cross-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cross-county-ar>
+- [Why Homes Sit Empty in Custer County, OK: 8.2% Are Seasonal](why-homes-sit-empty-custer-county-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/custer-county-ok>
+- [Why Homes Sit Empty in Dallas County, AR: 71.2% Are Seasonal](why-homes-sit-empty-dallas-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/dallas-county-ar>
+- [Why Homes Sit Empty in Daviess County, MO: 38.4% Are Seasonal](why-homes-sit-empty-daviess-county-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/daviess-county-mo>
+- [Why Homes Sit Empty in DeKalb, IL: 0.7% Are Seasonal](why-homes-sit-empty-dekalb-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/dekalb-il>
+- [Why Homes Sit Empty in Delta County, MI: 70.6% Are Seasonal](why-homes-sit-empty-delta-county-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/delta-county-mi>
+- [Why Homes Sit Empty in Dewey County, OK: 4.9% Are Seasonal](why-homes-sit-empty-dewey-county-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/dewey-county-ok>
+- [Why Homes Sit Empty in Dillon County, SC: 8.2% Are Seasonal](why-homes-sit-empty-dillon-county-sc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/dillon-county-sc>
+- [Why Homes Sit Empty in Dothan, AL: 5.9% Are Seasonal](why-homes-sit-empty-dothan-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/dothan-al>
+- [Why Homes Sit Empty in Douglas County, WA: 57.1% Are Seasonal](why-homes-sit-empty-douglas-county-wa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/douglas-county-wa>
+- [Why Homes Sit Empty in Durham, NC: 9.2% Are Seasonal](why-homes-sit-empty-durham-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/durham-nc>
+- [Why Homes Sit Empty in East Feliciana Parish, LA: 19.6% Are Seasonal](why-homes-sit-empty-east-feliciana-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/east-feliciana-parish-la>
+- [Why Homes Sit Empty in Edina, MN: 12.9% Are Seasonal](why-homes-sit-empty-edina-mn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/edina-mn>
+- [Why Homes Sit Empty in Egypt Lake-Leto, FL: 7.8% Are Seasonal](why-homes-sit-empty-egypt-lake-leto-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/egypt-lake-leto-fl>
+- [Why Homes Sit Empty in Ellsworth, ME: 67.1% Are Seasonal](why-homes-sit-empty-ellsworth-me.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/ellsworth-me>
+- [Why Homes Sit Empty in Emporia, KS: 0.0% Are Seasonal](why-homes-sit-empty-emporia-ks.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/emporia-ks>
+- [Why Homes Sit Empty in Euclid, OH: 0.7% Are Seasonal](why-homes-sit-empty-euclid-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/euclid-oh>
+- [Why Homes Sit Empty in Fairborn, OH: 3.0% Are Seasonal](why-homes-sit-empty-fairborn-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fairborn-oh>
+- [Why Homes Sit Empty in Fayette County, GA: 12.9% Are Seasonal](why-homes-sit-empty-fayette-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fayette-county-ga>
+- [Why Homes Sit Empty in Federal Way, WA: 3.5% Are Seasonal](why-homes-sit-empty-federal-way-wa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/federal-way-wa>
+- [Why Homes Sit Empty in Florissant, MO: 3.8% Are Seasonal](why-homes-sit-empty-florissant-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/florissant-mo>
+- [Why Homes Sit Empty in Fond du Lac, WI: 3.5% Are Seasonal](why-homes-sit-empty-fond-du-lac-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fond-du-lac-wi>
+- [Why Homes Sit Empty in Fountainebleau, FL: 8.7% Are Seasonal](why-homes-sit-empty-fountainebleau-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fountainebleau-fl>
+- [Why Homes Sit Empty in Franklin County, KS: 7.7% Are Seasonal](why-homes-sit-empty-franklin-county-ks.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/franklin-county-ks>
+- [Why Homes Sit Empty in Freeport, IL: 4.1% Are Seasonal](why-homes-sit-empty-freeport-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/freeport-il>
+- [Why Homes Sit Empty in Frisco, TX: 5.9% Are Seasonal](why-homes-sit-empty-frisco-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/frisco-tx>
+- [Why Homes Sit Empty in Gallatin, TN: 2.1% Are Seasonal](why-homes-sit-empty-gallatin-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/gallatin-tn>
+- [Why Homes Sit Empty in Georgetown, TX: 18.2% Are Seasonal](why-homes-sit-empty-georgetown-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/georgetown-tx>
+- [Why Homes Sit Empty in Gilmer County, WV: 37.9% Are Seasonal](why-homes-sit-empty-gilmer-county-wv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/gilmer-county-wv>
+- [Why Homes Sit Empty in Goodyear, AZ: 26.0% Are Seasonal](why-homes-sit-empty-goodyear-az.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/goodyear-az>
+- [Why Homes Sit Empty in Grainger County, TN: 43.8% Are Seasonal](why-homes-sit-empty-grainger-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/grainger-county-tn>
+- [Why Homes Sit Empty in Grant County, WA: 54.9% Are Seasonal](why-homes-sit-empty-grant-county-wa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/grant-county-wa>
+- [Why Homes Sit Empty in Grayson County, TX: 21.3% Are Seasonal](why-homes-sit-empty-grayson-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/grayson-county-tx>
+- [Why Homes Sit Empty in Greene County, OH: 9.8% Are Seasonal](why-homes-sit-empty-greene-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/greene-county-oh>
+- [Why Homes Sit Empty in Greenville, TX: 0.0% Are Seasonal](why-homes-sit-empty-greenville-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/greenville-tx>
+- [Why Homes Sit Empty in Gulf County, FL: 53.3% Are Seasonal](why-homes-sit-empty-gulf-county-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/gulf-county-fl>
+- [Why Homes Sit Empty in Hale County, TX: 9.4% Are Seasonal](why-homes-sit-empty-hale-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hale-county-tx>
+- [Why Homes Sit Empty in Hampton Bays, NY: 93.0% Are Seasonal](why-homes-sit-empty-hampton-bays-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hampton-bays-ny>
+- [Why Homes Sit Empty in Hancock County, MS: 45.8% Are Seasonal](why-homes-sit-empty-hancock-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hancock-county-ms>
+- [Why Homes Sit Empty in Harlingen, TX: 35.5% Are Seasonal](why-homes-sit-empty-harlingen-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/harlingen-tx>
+- [Why Homes Sit Empty in Harrison County, MO: 16.4% Are Seasonal](why-homes-sit-empty-harrison-county-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/harrison-county-mo>
+- [Why Homes Sit Empty in Haywood County, NC: 60.3% Are Seasonal](why-homes-sit-empty-haywood-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/haywood-county-nc>
+- [Why Homes Sit Empty in Henderson County, NC: 47.9% Are Seasonal](why-homes-sit-empty-henderson-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/henderson-county-nc>
+- [Why Homes Sit Empty in Highland Park, MI: 0.0% Are Seasonal](why-homes-sit-empty-highland-park-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/highland-park-mi>
+- [Why Homes Sit Empty in Holland, MI: 25.1% Are Seasonal](why-homes-sit-empty-holland-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/holland-mi>
+- [Why Homes Sit Empty in Hood River County, OR: 30.9% Are Seasonal](why-homes-sit-empty-hood-river-county-or.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hood-river-county-or>
+- [Why Homes Sit Empty in Houston County, TX: 42.1% Are Seasonal](why-homes-sit-empty-houston-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/houston-county-tx>
