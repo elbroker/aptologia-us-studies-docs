@@ -1,0 +1,98 @@
+---
+title: "Cars per Household in ZIP Code 05257 (North Bennington, VT): 5.2% Have No Car"
+description: "In ZIP Code 05257 (North Bennington, VT), 5.2% of households have no car. That is 3.1 percentage points below the U.S. share (8.4%). It also stands ou"
+---
+
+# Cars per Household in ZIP Code 05257 (North Bennington, VT): 5.2% Have No Car
+
+In ZIP Code 05257 (North Bennington, VT), 5.2% of households have no car. That is 3.1 percentage points below the U.S. share (8.4%). It also stands out on “4…
+
+# Cars per Household in ZIP Code 05257 (North Bennington, VT)
+
+In ZIP Code 05257 (North Bennington, VT), 5.2% of households have no car. That is 3.1 percentage points below the U.S. share (8.4%).
+
+It also stands out on “4 or more”: 2.5%, against 7.4% nationwide.
+
+ZIP 05257 has the 46th highest share of 119 Vermont ZIP codes.
+
+## How it compares
+
+ZIP 05257 5.2% Bennington County 7.5% Vermont 6.2% United States 8.4%
+
+## The full picture in ZIP 05257
+
+The dark line marks the U.S. share.
+
+No car 5.2% 1 car 39.9% 2 cars 38.3% 3 cars 14.0% 4 or more 2.5% Group Households Share Vermont U.S.
+
+No car 45 5.2% 6.2% 8.4%
+
+1 car 345 39.9% 35.3% 33.1%
+
+2 cars 331 38.3% 41.1% 36.6%
+
+3 cars 121 14.0% 12.5% 14.5%
+
+4 or more 22 2.5% 4.9% 7.4%
+
+## Where ZIP 05257 falls among Vermont ZIP codes
+
+Each bar counts Vermont ZIP codes. The purple bar is where ZIP 05257 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 134 Vermont ZIP codes with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households without a car (correlation 0.69). ZIP 05257's share of households that rent is 25.3%. Going by that alone, you would expect its share of households without a car to be about 5.7%. It is 5.2%, close to what you would expect.
+
+↑ Share of households without a car (0.0% to 14.7%) Share of households that rent (4.5% to 64.8%) → Each dot is one of the Vermont ZIP codes. The purple dot is ZIP 05257. Two things moving together does not mean one causes the other.
+
+## ZIP 05257's statistical twins
+
+We compared ZIP 05257 with 135 other Vermont ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 05443.
+
+ZIP code Residents Share of households without a car
+
+ZIP 05257 2,807 5.2%
+
+ZIP 05443 6,549 4.5%
+
+ZIP 05491 5,767 4.6%
+
+ZIP 05478 15,580 9.5%
+
+ZIP 05446 16,452 6.3%
+
+ZIP 05753 11,094 8.6%
+
+## What else is unusual about ZIP 05257
+
+Measure ZIP 05257 Against U.S. ZIP codes
+
+Income gap between owners and renters 3.49 times higher than about 97%
+
+Share of workers in education and health care 35.2% higher than about 96%
+
+## Highest and lowest in Bennington County
+
+ZIP code Share of households without a car
+
+ZIP 05201 12.8%
+
+ZIP 05262 6.1%
+
+ZIP 05257 5.2%
+
+ZIP 05255 4.7%
+
+ZIP 05250 3.1%
+
+ZIP 05261 1.2%
+
+ZIP 05251 0.0%
+
+7 ZIP codes in Bennington County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/05257](https://www.aptologia.com/us/studies/cars-per-household/05257)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

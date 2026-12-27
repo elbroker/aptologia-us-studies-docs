@@ -91742,3 +91742,1002 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Bedrooms per Home in Wailua Homesteads, HI: 20.4% Have 4 or More Bedrooms](bedrooms-per-home-wailua-homesteads-hi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wailua-homesteads-hi>
 - [Bedrooms per Home in Wailuku, HI: 17.3% Have 4 or More Bedrooms](bedrooms-per-home-wailuku-hi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wailuku-hi>
 - [Bedrooms per Home in Waimalu, HI: 10.4% Have 4 or More Bedrooms](bedrooms-per-home-waimalu-hi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waimalu-hi>
+- [Bedrooms per Home in Waimanalo Beach, HI: 43.4% Have 4 or More Bedrooms](bedrooms-per-home-waimanalo-beach-hi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waimanalo-beach-hi>
+- [Bedrooms per Home in Waimanalo, HI: 46.4% Have 4 or More Bedrooms](bedrooms-per-home-waimanalo-hi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waimanalo-hi>
+- [Bedrooms per Home in Waimea CDP (Hawaii County), HI](bedrooms-per-home-waimea-cdp-hawaii-county-hi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waimea-cdp-hawaii-county-hi>
+- [Bedrooms per Home in Waipio Acres, HI: 15.7% Have 4 or More Bedrooms](bedrooms-per-home-waipio-acres-hi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waipio-acres-hi>
+- [Bedrooms per Home in Wake County, NC: 31.2% Have 4 or More Bedrooms](bedrooms-per-home-wake-county-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wake-county-nc>
+- [Bedrooms per Home in Wake Forest, NC: 44.4% Have 4 or More Bedrooms](bedrooms-per-home-wake-forest-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wake-forest-nc>
+- [Bedrooms per Home in Wakefield, MA: 22.8% Have 4 or More Bedrooms](bedrooms-per-home-wakefield-ma.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wakefield-ma>
+- [Bedrooms per Home in Wakefield-Peace Dale, RI: 18.5% Have 4 or More Bedrooms](bedrooms-per-home-wakefield-peace-dale-ri.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wakefield-peace-dale-ri>
+- [Bedrooms per Home in Wakefield, VA: 85.1% Have 4 or More Bedrooms](bedrooms-per-home-wakefield-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wakefield-va>
+- [Bedrooms per Home in Wakulla County, FL: 21.0% Have 4 or More Bedrooms](bedrooms-per-home-wakulla-county-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wakulla-county-fl>
+- [Bedrooms per Home in Waldo County, ME: 16.8% Have 4 or More Bedrooms](bedrooms-per-home-waldo-county-me.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waldo-county-me>
+- [Bedrooms per Home in Waldorf, MD: 39.9% Have 4 or More Bedrooms](bedrooms-per-home-waldorf-md.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waldorf-md>
+- [Bedrooms per Home in Waldport, OR: 3.1% Have 4 or More Bedrooms](bedrooms-per-home-waldport-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waldport-or>
+- [Bedrooms per Home in Walker County, AL: 17.0% Have 4 or More Bedrooms](bedrooms-per-home-walker-county-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/walker-county-al>
+- [Bedrooms per Home in Walker County, GA: 17.1% Have 4 or More Bedrooms](bedrooms-per-home-walker-county-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/walker-county-ga>
+- [Bedrooms per Home in Walker County, TX: 16.2% Have 4 or More Bedrooms](bedrooms-per-home-walker-county-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/walker-county-tx>
+- [Bedrooms per Home in Walker, MI: 24.3% Have 4 or More Bedrooms](bedrooms-per-home-walker-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/walker-mi>
+- [Bedrooms per Home in Walla Walla County, WA: 24.2% Have 4 or More Bedrooms](bedrooms-per-home-walla-walla-county-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/walla-walla-county-wa>
+- [Bedrooms per Home in Walla Walla, WA: 23.5% Have 4 or More Bedrooms](bedrooms-per-home-walla-walla-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/walla-walla-wa>
+- [Bedrooms per Home in Wallace County, KS: 38.6% Have 4 or More Bedrooms](bedrooms-per-home-wallace-county-ks.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wallace-county-ks>
+- [Bedrooms per Home in Wallingford Center, CT: 16.0% Have 4 or More Bedrooms](bedrooms-per-home-wallingford-center-ct.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wallingford-center-ct>
+- [Bedrooms per Home in Wallowa County, OR: 15.4% Have 4 or More Bedrooms](bedrooms-per-home-wallowa-county-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wallowa-county-or>
+- [Bedrooms per Home in Walsh County, ND: 24.0% Have 4 or More Bedrooms](bedrooms-per-home-walsh-county-nd.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/walsh-county-nd>
+- [Bedrooms per Home in Waltham, MA: 14.8% Have 4 or More Bedrooms](bedrooms-per-home-waltham-ma.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waltham-ma>
+- [Bedrooms per Home in Walton County, FL: 24.5% Have 4 or More Bedrooms](bedrooms-per-home-walton-county-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/walton-county-fl>
+- [Bedrooms per Home in Walton County, GA: 36.1% Have 4 or More Bedrooms](bedrooms-per-home-walton-county-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/walton-county-ga>
+- [Bedrooms per Home in Walton, KY: 38.2% Have 4 or More Bedrooms](bedrooms-per-home-walton-ky.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/walton-ky>
+- [Bedrooms per Home in Walworth County, SD: 26.7% Have 4 or More Bedrooms](bedrooms-per-home-walworth-county-sd.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/walworth-county-sd>
+- [Bedrooms per Home in Walworth County, WI: 23.1% Have 4 or More Bedrooms](bedrooms-per-home-walworth-county-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/walworth-county-wi>
+- [Bedrooms per Home in Wapello County, IA: 14.5% Have 4 or More Bedrooms](bedrooms-per-home-wapello-county-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wapello-county-ia>
+- [Bedrooms per Home in Ward, AR: 12.1% Have 4 or More Bedrooms](bedrooms-per-home-ward-ar.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/ward-ar>
+- [Bedrooms per Home in Ward County, ND: 28.2% Have 4 or More Bedrooms](bedrooms-per-home-ward-county-nd.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/ward-county-nd>
+- [Bedrooms per Home in Ward County, TX: 17.1% Have 4 or More Bedrooms](bedrooms-per-home-ward-county-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/ward-county-tx>
+- [Bedrooms per Home in Ware County, GA: 12.0% Have 4 or More Bedrooms](bedrooms-per-home-ware-county-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/ware-county-ga>
+- [Bedrooms per Home in Warm Mineral Springs, FL: 0.4% Have 4 or More Bedrooms](bedrooms-per-home-warm-mineral-springs-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/warm-mineral-springs-fl>
+- [Bedrooms per Home in Warr Acres, OK: 14.4% Have 4 or More Bedrooms](bedrooms-per-home-warr-acres-ok.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/warr-acres-ok>
+- [Bedrooms per Home in Warren County, GA: 12.5% Have 4 or More Bedrooms](bedrooms-per-home-warren-county-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/warren-county-ga>
+- [Bedrooms per Home in Warren County, IA: 32.0% Have 4 or More Bedrooms](bedrooms-per-home-warren-county-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/warren-county-ia>
+- [Bedrooms per Home in Warren County, IL: 22.5% Have 4 or More Bedrooms](bedrooms-per-home-warren-county-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/warren-county-il>
+- [Bedrooms per Home in Warren County, IN: 24.3% Have 4 or More Bedrooms](bedrooms-per-home-warren-county-in.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/warren-county-in>
+- [Bedrooms per Home in Warren County, KY: 19.8% Have 4 or More Bedrooms](bedrooms-per-home-warren-county-ky.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/warren-county-ky>
+- [Bedrooms per Home in Warren County, MO: 18.3% Have 4 or More Bedrooms](bedrooms-per-home-warren-county-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/warren-county-mo>
+- [Bedrooms per Home in Warren County, MS: 17.0% Have 4 or More Bedrooms](bedrooms-per-home-warren-county-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/warren-county-ms>
+- [Bedrooms per Home in Warren County, NC: 21.9% Have 4 or More Bedrooms](bedrooms-per-home-warren-county-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/warren-county-nc>
+- [Bedrooms per Home in Warren County, NY: 22.2% Have 4 or More Bedrooms](bedrooms-per-home-warren-county-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/warren-county-ny>
+- [Bedrooms per Home in Warren County, OH: 35.1% Have 4 or More Bedrooms](bedrooms-per-home-warren-county-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/warren-county-oh>
+- [Bedrooms per Home in Warren County, PA: 15.4% Have 4 or More Bedrooms](bedrooms-per-home-warren-county-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/warren-county-pa>
+- [Bedrooms per Home in Warren County, TN: 16.3% Have 4 or More Bedrooms](bedrooms-per-home-warren-county-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/warren-county-tn>
+- [Bedrooms per Home in Warren County, VA: 20.9% Have 4 or More Bedrooms](bedrooms-per-home-warren-county-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/warren-county-va>
+- [Bedrooms per Home in Warren, MI: 12.6% Have 4 or More Bedrooms](bedrooms-per-home-warren-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/warren-mi>
+- [Bedrooms per Home in Warren, OH: 13.3% Have 4 or More Bedrooms](bedrooms-per-home-warren-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/warren-oh>
+- [Bedrooms per Home in Warrensville Heights, OH: 5.0% Have 4 or More Bedrooms](bedrooms-per-home-warrensville-heights-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/warrensville-heights-oh>
+- [Bedrooms per Home in Warrick County, IN: 25.8% Have 4 or More Bedrooms](bedrooms-per-home-warrick-county-in.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/warrick-county-in>
+- [Bedrooms per Home in Warrior, AL: 5.6% Have 4 or More Bedrooms](bedrooms-per-home-warrior-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/warrior-al>
+- [Bedrooms per Home in Warwick, RI: 13.7% Have 4 or More Bedrooms](bedrooms-per-home-warwick-ri.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/warwick-ri>
+- [Bedrooms per Home in Wasatch County, UT: 50.5% Have 4 or More Bedrooms](bedrooms-per-home-wasatch-county-ut.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wasatch-county-ut>
+- [Bedrooms per Home in Wasco County, OR: 19.1% Have 4 or More Bedrooms](bedrooms-per-home-wasco-county-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wasco-county-or>
+- [Bedrooms per Home in Waseca County, MN: 27.5% Have 4 or More Bedrooms](bedrooms-per-home-waseca-county-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waseca-county-mn>
+- [Bedrooms per Home in Washakie County, WY: 30.6% Have 4 or More Bedrooms](bedrooms-per-home-washakie-county-wy.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washakie-county-wy>
+- [Bedrooms per Home in Washburn County, WI: 17.1% Have 4 or More Bedrooms](bedrooms-per-home-washburn-county-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washburn-county-wi>
+- [Bedrooms per Home in Washington County, AL: 24.4% Have 4 or More Bedrooms](bedrooms-per-home-washington-county-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-county-al>
+- [Bedrooms per Home in Washington County, AR: 20.1% Have 4 or More Bedrooms](bedrooms-per-home-washington-county-ar.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-county-ar>
+- [Bedrooms per Home in Washington County, CO: 28.0% Have 4 or More Bedrooms](bedrooms-per-home-washington-county-co.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-county-co>
+- [Bedrooms per Home in Washington County, FL: 15.8% Have 4 or More Bedrooms](bedrooms-per-home-washington-county-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-county-fl>
+- [Bedrooms per Home in Washington County, GA: 21.0% Have 4 or More Bedrooms](bedrooms-per-home-washington-county-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-county-ga>
+- [Bedrooms per Home in Washington County, ID: 17.8% Have 4 or More Bedrooms](bedrooms-per-home-washington-county-id.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-county-id>
+- [Bedrooms per Home in Washington County, IN: 18.4% Have 4 or More Bedrooms](bedrooms-per-home-washington-county-in.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-county-in>
+- [Bedrooms per Home in Washington County, KS: 27.3% Have 4 or More Bedrooms](bedrooms-per-home-washington-county-ks.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-county-ks>
+- [Bedrooms per Home in Washington County, KY: 21.9% Have 4 or More Bedrooms](bedrooms-per-home-washington-county-ky.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-county-ky>
+- [Bedrooms per Home in Washington County, MD: 22.2% Have 4 or More Bedrooms](bedrooms-per-home-washington-county-md.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-county-md>
+- [Bedrooms per Home in Washington County, ME: 17.1% Have 4 or More Bedrooms](bedrooms-per-home-washington-county-me.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-county-me>
+- [Bedrooms per Home in Washington County, MN: 38.3% Have 4 or More Bedrooms](bedrooms-per-home-washington-county-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-county-mn>
+- [Bedrooms per Home in Washington County, MO: 13.2% Have 4 or More Bedrooms](bedrooms-per-home-washington-county-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-county-mo>
+- [Bedrooms per Home in Washington County, MS: 16.1% Have 4 or More Bedrooms](bedrooms-per-home-washington-county-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-county-ms>
+- [Bedrooms per Home in Washington County, NC: 15.6% Have 4 or More Bedrooms](bedrooms-per-home-washington-county-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-county-nc>
+- [Bedrooms per Home in Washington County, NY: 17.1% Have 4 or More Bedrooms](bedrooms-per-home-washington-county-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-county-ny>
+- [Bedrooms per Home in Washington County, OH: 18.6% Have 4 or More Bedrooms](bedrooms-per-home-washington-county-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-county-oh>
+- [Bedrooms per Home in Washington County, OK: 21.4% Have 4 or More Bedrooms](bedrooms-per-home-washington-county-ok.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-county-ok>
+- [Bedrooms per Home in Washington County, OR: 25.2% Have 4 or More Bedrooms](bedrooms-per-home-washington-county-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-county-or>
+- [Bedrooms per Home in Washington County, PA: 21.3% Have 4 or More Bedrooms](bedrooms-per-home-washington-county-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-county-pa>
+- [Bedrooms per Home in Washington County, RI: 21.5% Have 4 or More Bedrooms](bedrooms-per-home-washington-county-ri.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-county-ri>
+- [Bedrooms per Home in Washington County, TN: 18.4% Have 4 or More Bedrooms](bedrooms-per-home-washington-county-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-county-tn>
+- [Bedrooms per Home in Washington County, UT: 36.2% Have 4 or More Bedrooms](bedrooms-per-home-washington-county-ut.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-county-ut>
+- [Bedrooms per Home in Washington County, VA: 18.4% Have 4 or More Bedrooms](bedrooms-per-home-washington-county-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-county-va>
+- [Bedrooms per Home in Washington County, VT: 18.1% Have 4 or More Bedrooms](bedrooms-per-home-washington-county-vt.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-county-vt>
+- [Bedrooms per Home in Washington, DC: 11.9% Have 4 or More Bedrooms](bedrooms-per-home-washington-dc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-dc>
+- [Bedrooms per Home in Washington, IA: 17.0% Have 4 or More Bedrooms](bedrooms-per-home-washington-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-ia>
+- [Bedrooms per Home in Washington, PA: 8.1% Have 4 or More Bedrooms](bedrooms-per-home-washington-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-pa>
+- [Bedrooms per Home in Washington Parish, LA: 14.5% Have 4 or More Bedrooms](bedrooms-per-home-washington-parish-la.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-parish-la>
+- [Bedrooms per Home in Washington Park, IL: 5.0% Have 4 or More Bedrooms](bedrooms-per-home-washington-park-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-park-il>
+- [Bedrooms per Home in Washington, UT: 45.4% Have 4 or More Bedrooms](bedrooms-per-home-washington-ut.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-ut>
+- [Bedrooms per Home in Washita County, OK: 18.4% Have 4 or More Bedrooms](bedrooms-per-home-washita-county-ok.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washita-county-ok>
+- [Bedrooms per Home in Washoe County, NV: 24.0% Have 4 or More Bedrooms](bedrooms-per-home-washoe-county-nv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washoe-county-nv>
+- [Bedrooms per Home in Washoe Valley, NV: 30.5% Have 4 or More Bedrooms](bedrooms-per-home-washoe-valley-nv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washoe-valley-nv>
+- [Bedrooms per Home in Washtenaw County, MI: 25.4% Have 4 or More Bedrooms](bedrooms-per-home-washtenaw-county-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washtenaw-county-mi>
+- [Bedrooms per Home in Wasilla, AK: 17.8% Have 4 or More Bedrooms](bedrooms-per-home-wasilla-ak.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wasilla-ak>
+- [Bedrooms per Home in Water Valley, MS: 10.4% Have 4 or More Bedrooms](bedrooms-per-home-water-valley-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/water-valley-ms>
+- [Bedrooms per Home in Waterbury, VT: 12.9% Have 4 or More Bedrooms](bedrooms-per-home-waterbury-vt.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waterbury-vt>
+- [Bedrooms per Home in Waterloo, IA: 13.8% Have 4 or More Bedrooms](bedrooms-per-home-waterloo-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waterloo-ia>
+- [Bedrooms per Home in Watertown, MA: 12.7% Have 4 or More Bedrooms](bedrooms-per-home-watertown-ma.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/watertown-ma>
+- [Bedrooms per Home in Watertown, SD: 24.7% Have 4 or More Bedrooms](bedrooms-per-home-watertown-sd.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/watertown-sd>
+- [Bedrooms per Home in Watertown, WI: 16.3% Have 4 or More Bedrooms](bedrooms-per-home-watertown-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/watertown-wi>
+- [Bedrooms per Home in Waterville, ME: 14.3% Have 4 or More Bedrooms](bedrooms-per-home-waterville-me.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waterville-me>
+- [Bedrooms per Home in Watford City, ND: 20.6% Have 4 or More Bedrooms](bedrooms-per-home-watford-city-nd.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/watford-city-nd>
+- [Bedrooms per Home in Watonwan County, MN: 27.8% Have 4 or More Bedrooms](bedrooms-per-home-watonwan-county-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/watonwan-county-mn>
+- [Bedrooms per Home in Waukee, IA: 35.6% Have 4 or More Bedrooms](bedrooms-per-home-waukee-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waukee-ia>
+- [Bedrooms per Home in Waukesha County, WI: 27.2% Have 4 or More Bedrooms](bedrooms-per-home-waukesha-county-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waukesha-county-wi>
+- [Bedrooms per Home in Waukesha, WI: 16.1% Have 4 or More Bedrooms](bedrooms-per-home-waukesha-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waukesha-wi>
+- [Bedrooms per Home in Waukesha, WI: 36.8% Have 4 or More Bedrooms](bedrooms-per-home-waukesha-wi-5584275.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waukesha-wi-5584275>
+- [Bedrooms per Home in Waunakee, WI: 43.1% Have 4 or More Bedrooms](bedrooms-per-home-waunakee-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waunakee-wi>
+- [Bedrooms per Home in Waupaca County, WI: 20.0% Have 4 or More Bedrooms](bedrooms-per-home-waupaca-county-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waupaca-county-wi>
+- [Bedrooms per Home in Wausau, WI: 19.0% Have 4 or More Bedrooms](bedrooms-per-home-wausau-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wausau-wi>
+- [Bedrooms per Home in Waushara County, WI: 19.2% Have 4 or More Bedrooms](bedrooms-per-home-waushara-county-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waushara-county-wi>
+- [Bedrooms per Home in Waveland, MS: 12.5% Have 4 or More Bedrooms](bedrooms-per-home-waveland-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waveland-ms>
+- [Bedrooms per Home in Waverly, IA: 28.0% Have 4 or More Bedrooms](bedrooms-per-home-waverly-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waverly-ia>
+- [Bedrooms per Home in Waverly, MI: 17.5% Have 4 or More Bedrooms](bedrooms-per-home-waverly-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waverly-mi>
+- [Bedrooms per Home in Waverly, TN: 4.0% Have 4 or More Bedrooms](bedrooms-per-home-waverly-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waverly-tn>
+- [Bedrooms per Home in Waxhaw, NC: 58.5% Have 4 or More Bedrooms](bedrooms-per-home-waxhaw-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waxhaw-nc>
+- [Bedrooms per Home in Wayne County, GA: 17.7% Have 4 or More Bedrooms](bedrooms-per-home-wayne-county-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wayne-county-ga>
+- [Bedrooms per Home in Wayne County, IA: 19.6% Have 4 or More Bedrooms](bedrooms-per-home-wayne-county-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wayne-county-ia>
+- [Bedrooms per Home in Wayne County, IL: 17.4% Have 4 or More Bedrooms](bedrooms-per-home-wayne-county-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wayne-county-il>
+- [Bedrooms per Home in Wayne County, IN: 17.8% Have 4 or More Bedrooms](bedrooms-per-home-wayne-county-in.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wayne-county-in>
+- [Bedrooms per Home in Wayne County, KY: 15.1% Have 4 or More Bedrooms](bedrooms-per-home-wayne-county-ky.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wayne-county-ky>
+- [Bedrooms per Home in Wayne County, MI: 17.7% Have 4 or More Bedrooms](bedrooms-per-home-wayne-county-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wayne-county-mi>
+- [Bedrooms per Home in Wayne County, MO: 11.4% Have 4 or More Bedrooms](bedrooms-per-home-wayne-county-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wayne-county-mo>
+- [Bedrooms per Home in Wayne County, MS: 12.9% Have 4 or More Bedrooms](bedrooms-per-home-wayne-county-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wayne-county-ms>
+- [Bedrooms per Home in Wayne County, NC: 17.5% Have 4 or More Bedrooms](bedrooms-per-home-wayne-county-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wayne-county-nc>
+- [Bedrooms per Home in Wayne County, NY: 21.5% Have 4 or More Bedrooms](bedrooms-per-home-wayne-county-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wayne-county-ny>
+- [Bedrooms per Home in Wayne County, PA: 24.0% Have 4 or More Bedrooms](bedrooms-per-home-wayne-county-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wayne-county-pa>
+- [Bedrooms per Home in Wayne County, TN: 18.6% Have 4 or More Bedrooms](bedrooms-per-home-wayne-county-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wayne-county-tn>
+- [Bedrooms per Home in Wayne County, UT: 28.4% Have 4 or More Bedrooms](bedrooms-per-home-wayne-county-ut.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wayne-county-ut>
+- [Bedrooms per Home in Wayne County, WV: 20.7% Have 4 or More Bedrooms](bedrooms-per-home-wayne-county-wv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wayne-county-wv>
+- [Bedrooms per Home in Wayne, NE: 23.1% Have 4 or More Bedrooms](bedrooms-per-home-wayne-ne.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wayne-ne>
+- [Bedrooms per Home in Waynesboro city, VA: 23.5% Have 4 or More Bedrooms](bedrooms-per-home-waynesboro-city-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waynesboro-city-va>
+- [Bedrooms per Home in Waynesboro, MS: 7.4% Have 4 or More Bedrooms](bedrooms-per-home-waynesboro-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waynesboro-ms>
+- [Bedrooms per Home in Waynesboro, VA: 23.5% Have 4 or More Bedrooms](bedrooms-per-home-waynesboro-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waynesboro-va>
+- [Bedrooms per Home in Weakley County, TN: 16.0% Have 4 or More Bedrooms](bedrooms-per-home-weakley-county-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/weakley-county-tn>
+- [Bedrooms per Home in Weatherford, OK: 12.4% Have 4 or More Bedrooms](bedrooms-per-home-weatherford-ok.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/weatherford-ok>
+- [Bedrooms per Home in Weatogue, CT: 43.0% Have 4 or More Bedrooms](bedrooms-per-home-weatogue-ct.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/weatogue-ct>
+- [Bedrooms per Home in Webb County, TX: 21.4% Have 4 or More Bedrooms](bedrooms-per-home-webb-county-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/webb-county-tx>
+- [Bedrooms per Home in Weber County, UT: 40.9% Have 4 or More Bedrooms](bedrooms-per-home-weber-county-ut.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/weber-county-ut>
+- [Bedrooms per Home in Webster City, IA: 19.2% Have 4 or More Bedrooms](bedrooms-per-home-webster-city-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/webster-city-ia>
+- [Bedrooms per Home in Webster County, GA: 23.3% Have 4 or More Bedrooms](bedrooms-per-home-webster-county-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/webster-county-ga>
+- [Bedrooms per Home in Webster County, IA: 22.3% Have 4 or More Bedrooms](bedrooms-per-home-webster-county-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/webster-county-ia>
+- [Bedrooms per Home in Webster County, MO: 19.4% Have 4 or More Bedrooms](bedrooms-per-home-webster-county-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/webster-county-mo>
+- [Bedrooms per Home in Webster County, MS: 17.1% Have 4 or More Bedrooms](bedrooms-per-home-webster-county-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/webster-county-ms>
+- [Bedrooms per Home in Webster County, NE: 26.9% Have 4 or More Bedrooms](bedrooms-per-home-webster-county-ne.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/webster-county-ne>
+- [Bedrooms per Home in Webster Groves, MO: 27.1% Have 4 or More Bedrooms](bedrooms-per-home-webster-groves-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/webster-groves-mo>
+- [Bedrooms per Home in Webster, MA: 8.9% Have 4 or More Bedrooms](bedrooms-per-home-webster-ma.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/webster-ma>
+- [Bedrooms per Home in Webster Parish, LA: 13.5% Have 4 or More Bedrooms](bedrooms-per-home-webster-parish-la.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/webster-parish-la>
+- [Bedrooms per Home in Weddington, NC: 73.5% Have 4 or More Bedrooms](bedrooms-per-home-weddington-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/weddington-nc>
+- [Bedrooms per Home in Weigelstown, PA: 23.6% Have 4 or More Bedrooms](bedrooms-per-home-weigelstown-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/weigelstown-pa>
+- [Bedrooms per Home in Weirton, WV: 14.8% Have 4 or More Bedrooms](bedrooms-per-home-weirton-wv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/weirton-wv>
+- [Bedrooms per Home in Weiser, ID: 13.2% Have 4 or More Bedrooms](bedrooms-per-home-weiser-id.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/weiser-id>
+- [Bedrooms per Home in Welby, CO: 21.3% Have 4 or More Bedrooms](bedrooms-per-home-welby-co.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/welby-co>
+- [Bedrooms per Home in Weld County, CO: 36.2% Have 4 or More Bedrooms](bedrooms-per-home-weld-county-co.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/weld-county-co>
+- [Bedrooms per Home in Weldon Spring, MO: 51.0% Have 4 or More Bedrooms](bedrooms-per-home-weldon-spring-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/weldon-spring-mo>
+- [Bedrooms per Home in Wellesley, MA: 58.2% Have 4 or More Bedrooms](bedrooms-per-home-wellesley-ma.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wellesley-ma>
+- [Bedrooms per Home in Wells County, IN: 18.3% Have 4 or More Bedrooms](bedrooms-per-home-wells-county-in.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wells-county-in>
+- [Bedrooms per Home in Wellton, AZ: 1.4% Have 4 or More Bedrooms](bedrooms-per-home-wellton-az.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wellton-az>
+- [Bedrooms per Home in Wenatchee, WA: 20.9% Have 4 or More Bedrooms](bedrooms-per-home-wenatchee-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wenatchee-wa>
+- [Bedrooms per Home in Wendell, ID: 15.1% Have 4 or More Bedrooms](bedrooms-per-home-wendell-id.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wendell-id>
+- [Bedrooms per Home in Wentzville, MO: 36.1% Have 4 or More Bedrooms](bedrooms-per-home-wentzville-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wentzville-mo>
+- [Bedrooms per Home in Wescosville, PA: 65.4% Have 4 or More Bedrooms](bedrooms-per-home-wescosville-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wescosville-pa>
+- [Bedrooms per Home in Wesley Chapel, FL: 44.3% Have 4 or More Bedrooms](bedrooms-per-home-wesley-chapel-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wesley-chapel-fl>
+- [Bedrooms per Home in Wesley Chapel, NC: 60.0% Have 4 or More Bedrooms](bedrooms-per-home-wesley-chapel-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wesley-chapel-nc>
+- [Bedrooms per Home in Wesley Hills, NY: 79.2% Have 4 or More Bedrooms](bedrooms-per-home-wesley-hills-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wesley-hills-ny>
+- [Bedrooms per Home in West Allis, WI: 12.0% Have 4 or More Bedrooms](bedrooms-per-home-west-allis-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-allis-wi>
+- [Bedrooms per Home in West Baton Rouge Parish, LA](bedrooms-per-home-west-baton-rouge-parish-la.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-baton-rouge-parish-la>
+- [Bedrooms per Home in West Bend, WI: 15.3% Have 4 or More Bedrooms](bedrooms-per-home-west-bend-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-bend-wi>
+- [Bedrooms per Home in West Bountiful, UT: 71.5% Have 4 or More Bedrooms](bedrooms-per-home-west-bountiful-ut.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-bountiful-ut>
+- [Bedrooms per Home in West Brattleboro, VT: 11.3% Have 4 or More Bedrooms](bedrooms-per-home-west-brattleboro-vt.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-brattleboro-vt>
+- [Bedrooms per Home in West Burlington, IA: 8.3% Have 4 or More Bedrooms](bedrooms-per-home-west-burlington-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-burlington-ia>
+- [Bedrooms per Home in West Carroll Parish, LA: 15.8% Have 4 or More Bedrooms](bedrooms-per-home-west-carroll-parish-la.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-carroll-parish-la>
+- [Bedrooms per Home in West Chester, PA: 18.3% Have 4 or More Bedrooms](bedrooms-per-home-west-chester-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-chester-pa>
+- [Bedrooms per Home in West Des Moines, IA: 24.6% Have 4 or More Bedrooms](bedrooms-per-home-west-des-moines-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-des-moines-ia>
+- [Bedrooms per Home in West Falls Church, VA: 35.5% Have 4 or More Bedrooms](bedrooms-per-home-west-falls-church-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-falls-church-va>
+- [Bedrooms per Home in West Falmouth, MA: 61.4% Have 4 or More Bedrooms](bedrooms-per-home-west-falmouth-ma.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-falmouth-ma>
+- [Bedrooms per Home in West Feliciana Parish, LA: 28.4% Have 4 or More Bedrooms](bedrooms-per-home-west-feliciana-parish-la.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-feliciana-parish-la>
+- [Bedrooms per Home in West Hartford, CT: 24.8% Have 4 or More Bedrooms](bedrooms-per-home-west-hartford-ct.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-hartford-ct>
+- [Bedrooms per Home in West Hattiesburg, MS: 11.3% Have 4 or More Bedrooms](bedrooms-per-home-west-hattiesburg-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-hattiesburg-ms>
+- [Bedrooms per Home in West Haven, CT: 11.1% Have 4 or More Bedrooms](bedrooms-per-home-west-haven-ct.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-haven-ct>
+- [Bedrooms per Home in West Haven, UT: 39.2% Have 4 or More Bedrooms](bedrooms-per-home-west-haven-ut.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-haven-ut>
+- [Bedrooms per Home in West Hill, OH: 0.5% Have 4 or More Bedrooms](bedrooms-per-home-west-hill-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-hill-oh>
+- [Bedrooms per Home in West Hollywood, CA: 1.3% Have 4 or More Bedrooms](bedrooms-per-home-west-hollywood-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-hollywood-ca>
+- [Bedrooms per Home in West Islip, NY: 47.6% Have 4 or More Bedrooms](bedrooms-per-home-west-islip-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-islip-ny>
+- [Bedrooms per Home in West Jordan, UT: 53.2% Have 4 or More Bedrooms](bedrooms-per-home-west-jordan-ut.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-jordan-ut>
+- [Bedrooms per Home in West Lafayette, IN: 24.1% Have 4 or More Bedrooms](bedrooms-per-home-west-lafayette-in.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-lafayette-in>
+- [Bedrooms per Home in West Linn, OR: 46.5% Have 4 or More Bedrooms](bedrooms-per-home-west-linn-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-linn-or>
+- [Bedrooms per Home in West Memphis, AR: 12.6% Have 4 or More Bedrooms](bedrooms-per-home-west-memphis-ar.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-memphis-ar>
+- [Bedrooms per Home in West Milwaukee, WI: 7.5% Have 4 or More Bedrooms](bedrooms-per-home-west-milwaukee-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-milwaukee-wi>
+- [Bedrooms per Home in West Monroe, LA: 8.0% Have 4 or More Bedrooms](bedrooms-per-home-west-monroe-la.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-monroe-la>
+- [Bedrooms per Home in West Monroe, MI: 5.9% Have 4 or More Bedrooms](bedrooms-per-home-west-monroe-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-monroe-mi>
+- [Bedrooms per Home in West New York, NJ: 4.0% Have 4 or More Bedrooms](bedrooms-per-home-west-new-york-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-new-york-nj>
+- [Bedrooms per Home in West Palm Beach, FL: 7.7% Have 4 or More Bedrooms](bedrooms-per-home-west-palm-beach-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-palm-beach-fl>
+- [Bedrooms per Home in West Point, MS: 14.9% Have 4 or More Bedrooms](bedrooms-per-home-west-point-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-point-ms>
+- [Bedrooms per Home in West Point, NE: 28.8% Have 4 or More Bedrooms](bedrooms-per-home-west-point-ne.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-point-ne>
+- [Bedrooms per Home in West Point, UT: 66.1% Have 4 or More Bedrooms](bedrooms-per-home-west-point-ut.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-point-ut>
+- [Bedrooms per Home in West Rutland, VT: 25.0% Have 4 or More Bedrooms](bedrooms-per-home-west-rutland-vt.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-rutland-vt>
+- [Bedrooms per Home in West Springfield Town, MA: 15.2% Have 4 or More Bedrooms](bedrooms-per-home-west-springfield-town-ma.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-springfield-town-ma>
+- [Bedrooms per Home in West Springfield, VA: 47.0% Have 4 or More Bedrooms](bedrooms-per-home-west-springfield-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-springfield-va>
+- [Bedrooms per Home in West St. Paul, MN: 17.4% Have 4 or More Bedrooms](bedrooms-per-home-west-st-paul-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-st-paul-mn>
+- [Bedrooms per Home in West Valley City, UT: 43.2% Have 4 or More Bedrooms](bedrooms-per-home-west-valley-city-ut.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-valley-city-ut>
+- [Bedrooms per Home in West Wareham, MA: 6.6% Have 4 or More Bedrooms](bedrooms-per-home-west-wareham-ma.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-wareham-ma>
+- [Bedrooms per Home in West Wendover, NV: 21.5% Have 4 or More Bedrooms](bedrooms-per-home-west-wendover-nv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-wendover-nv>
+- [Bedrooms per Home in Westbrook, ME: 12.9% Have 4 or More Bedrooms](bedrooms-per-home-westbrook-me.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/westbrook-me>
+- [Bedrooms per Home in Westerly, RI: 18.7% Have 4 or More Bedrooms](bedrooms-per-home-westerly-ri.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/westerly-ri>
+- [Bedrooms per Home in Western Connecticut Planning Region, CT](bedrooms-per-home-western-connecticut-planning-region-ct.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/western-connecticut-planning-region-ct>
+- [Bedrooms per Home in Westerville, OH: 39.9% Have 4 or More Bedrooms](bedrooms-per-home-westerville-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/westerville-oh>
+- [Bedrooms per Home in Westfield, MA: 20.6% Have 4 or More Bedrooms](bedrooms-per-home-westfield-ma.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/westfield-ma>
+- [Bedrooms per Home in Westfield, NJ: 55.1% Have 4 or More Bedrooms](bedrooms-per-home-westfield-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/westfield-nj>
+- [Bedrooms per Home in Westlake, OH: 37.3% Have 4 or More Bedrooms](bedrooms-per-home-westlake-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/westlake-oh>
+- [Bedrooms per Home in Westland, MI: 10.3% Have 4 or More Bedrooms](bedrooms-per-home-westland-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/westland-mi>
+- [Bedrooms per Home in Westminster, CO: 26.2% Have 4 or More Bedrooms](bedrooms-per-home-westminster-co.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/westminster-co>
+- [Bedrooms per Home in Westmoreland County, PA: 21.2% Have 4 or More Bedrooms](bedrooms-per-home-westmoreland-county-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/westmoreland-county-pa>
+- [Bedrooms per Home in Westmoreland County, VA: 16.2% Have 4 or More Bedrooms](bedrooms-per-home-westmoreland-county-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/westmoreland-county-va>
+- [Bedrooms per Home in Weston County, WY: 24.2% Have 4 or More Bedrooms](bedrooms-per-home-weston-county-wy.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/weston-county-wy>
+- [Bedrooms per Home in Weston, FL: 47.6% Have 4 or More Bedrooms](bedrooms-per-home-weston-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/weston-fl>
+- [Bedrooms per Home in Weston, WI: 19.1% Have 4 or More Bedrooms](bedrooms-per-home-weston-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/weston-wi>
+- [Bedrooms per Home in Weston, WV: 15.5% Have 4 or More Bedrooms](bedrooms-per-home-weston-wv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/weston-wv>
+- [Bedrooms per Home in Westport, NC: 54.2% Have 4 or More Bedrooms](bedrooms-per-home-westport-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/westport-nc>
+- [Bedrooms per Home in Westport, WA: 6.3% Have 4 or More Bedrooms](bedrooms-per-home-westport-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/westport-wa>
+- [Bedrooms per Home in Westville, IL: 7.1% Have 4 or More Bedrooms](bedrooms-per-home-westville-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/westville-il>
+- [Bedrooms per Home in Westwood, KY: 32.9% Have 4 or More Bedrooms](bedrooms-per-home-westwood-ky.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/westwood-ky>
+- [Bedrooms per Home in Wethersfield, CT: 20.8% Have 4 or More Bedrooms](bedrooms-per-home-wethersfield-ct.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wethersfield-ct>
+- [Bedrooms per Home in Wetzel County, WV: 20.9% Have 4 or More Bedrooms](bedrooms-per-home-wetzel-county-wv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wetzel-county-wv>
+- [Bedrooms per Home in Wexford County, MI: 20.1% Have 4 or More Bedrooms](bedrooms-per-home-wexford-county-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wexford-county-mi>
+- [Bedrooms per Home in Weymouth Town, MA: 17.6% Have 4 or More Bedrooms](bedrooms-per-home-weymouth-town-ma.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/weymouth-town-ma>
+- [Bedrooms per Home in Wharton County, TX: 12.8% Have 4 or More Bedrooms](bedrooms-per-home-wharton-county-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wharton-county-tx>
+- [Bedrooms per Home in Whatcom County, WA: 18.6% Have 4 or More Bedrooms](bedrooms-per-home-whatcom-county-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/whatcom-county-wa>
+- [Bedrooms per Home in Wheatland County, MT: 28.6% Have 4 or More Bedrooms](bedrooms-per-home-wheatland-county-mt.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wheatland-county-mt>
+- [Bedrooms per Home in Wheatland, WY: 22.5% Have 4 or More Bedrooms](bedrooms-per-home-wheatland-wy.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wheatland-wy>
+- [Bedrooms per Home in Wheaton, IL: 34.4% Have 4 or More Bedrooms](bedrooms-per-home-wheaton-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wheaton-il>
+- [Bedrooms per Home in Wheaton, MD: 35.6% Have 4 or More Bedrooms](bedrooms-per-home-wheaton-md.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wheaton-md>
+- [Bedrooms per Home in Wheeler County, GA: 6.3% Have 4 or More Bedrooms](bedrooms-per-home-wheeler-county-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wheeler-county-ga>
+- [Bedrooms per Home in Wheeler County, NE: 20.6% Have 4 or More Bedrooms](bedrooms-per-home-wheeler-county-ne.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wheeler-county-ne>
+- [Bedrooms per Home in Wheeler County, OR: 16.5% Have 4 or More Bedrooms](bedrooms-per-home-wheeler-county-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wheeler-county-or>
+- [Bedrooms per Home in Wheeling, IL: 11.5% Have 4 or More Bedrooms](bedrooms-per-home-wheeling-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wheeling-il>
+- [Bedrooms per Home in Wheeling, WV: 17.6% Have 4 or More Bedrooms](bedrooms-per-home-wheeling-wv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wheeling-wv>
+- [Bedrooms per Home in White Bear Lake, MN: 18.3% Have 4 or More Bedrooms](bedrooms-per-home-white-bear-lake-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/white-bear-lake-mn>
+- [Bedrooms per Home in White County, AR: 13.8% Have 4 or More Bedrooms](bedrooms-per-home-white-county-ar.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/white-county-ar>
+- [Bedrooms per Home in White County, GA: 19.6% Have 4 or More Bedrooms](bedrooms-per-home-white-county-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/white-county-ga>
+- [Bedrooms per Home in White County, IL: 10.8% Have 4 or More Bedrooms](bedrooms-per-home-white-county-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/white-county-il>
+- [Bedrooms per Home in White County, IN: 21.2% Have 4 or More Bedrooms](bedrooms-per-home-white-county-in.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/white-county-in>
+- [Bedrooms per Home in White County, TN: 15.3% Have 4 or More Bedrooms](bedrooms-per-home-white-county-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/white-county-tn>
+- [Bedrooms per Home in White House, TN: 18.1% Have 4 or More Bedrooms](bedrooms-per-home-white-house-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/white-house-tn>
+- [Bedrooms per Home in White Knoll, SC: 50.6% Have 4 or More Bedrooms](bedrooms-per-home-white-knoll-sc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/white-knoll-sc>
+- [Bedrooms per Home in White Mountain Lake, AZ: 2.6% Have 4 or More Bedrooms](bedrooms-per-home-white-mountain-lake-az.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/white-mountain-lake-az>
+- [Bedrooms per Home in White Pine County, NV: 13.4% Have 4 or More Bedrooms](bedrooms-per-home-white-pine-county-nv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/white-pine-county-nv>
+- [Bedrooms per Home in White Plains, NY: 14.3% Have 4 or More Bedrooms](bedrooms-per-home-white-plains-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/white-plains-ny>
+- [Bedrooms per Home in White River Junction, VT: 6.5% Have 4 or More Bedrooms](bedrooms-per-home-white-river-junction-vt.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/white-river-junction-vt>
+- [Bedrooms per Home in Whitefish Bay, WI: 36.9% Have 4 or More Bedrooms](bedrooms-per-home-whitefish-bay-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/whitefish-bay-wi>
+- [Bedrooms per Home in Whitehall, PA: 15.2% Have 4 or More Bedrooms](bedrooms-per-home-whitehall-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/whitehall-pa>
+- [Bedrooms per Home in Whiteside County, IL: 19.0% Have 4 or More Bedrooms](bedrooms-per-home-whiteside-county-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/whiteside-county-il>
+- [Bedrooms per Home in Whitestown, IN: 39.2% Have 4 or More Bedrooms](bedrooms-per-home-whitestown-in.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/whitestown-in>
+- [Bedrooms per Home in Whitewater, WI: 14.8% Have 4 or More Bedrooms](bedrooms-per-home-whitewater-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/whitewater-wi>
+- [Bedrooms per Home in Whitfield County, GA: 19.3% Have 4 or More Bedrooms](bedrooms-per-home-whitfield-county-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/whitfield-county-ga>
+- [Bedrooms per Home in Whitfield, PA: 63.8% Have 4 or More Bedrooms](bedrooms-per-home-whitfield-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/whitfield-pa>
+- [Bedrooms per Home in Whitley County, IN: 20.1% Have 4 or More Bedrooms](bedrooms-per-home-whitley-county-in.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/whitley-county-in>
+- [Bedrooms per Home in Whitley County, KY: 19.5% Have 4 or More Bedrooms](bedrooms-per-home-whitley-county-ky.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/whitley-county-ky>
+- [Bedrooms per Home in Whitman County, WA: 22.4% Have 4 or More Bedrooms](bedrooms-per-home-whitman-county-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/whitman-county-wa>
+- [Bedrooms per Home in Whitney, NV: 16.1% Have 4 or More Bedrooms](bedrooms-per-home-whitney-nv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/whitney-nv>
+- [Bedrooms per Home in Whittingham, NJ: 2.5% Have 4 or More Bedrooms](bedrooms-per-home-whittingham-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/whittingham-nj>
+- [Bedrooms per Home in Whitwell, TN: 4.9% Have 4 or More Bedrooms](bedrooms-per-home-whitwell-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/whitwell-tn>
+- [Bedrooms per Home in Wibaux County, MT: 33.6% Have 4 or More Bedrooms](bedrooms-per-home-wibaux-county-mt.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wibaux-county-mt>
+- [Bedrooms per Home in Wichita County, KS: 37.5% Have 4 or More Bedrooms](bedrooms-per-home-wichita-county-ks.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wichita-county-ks>
+- [Bedrooms per Home in Wichita County, TX: 13.8% Have 4 or More Bedrooms](bedrooms-per-home-wichita-county-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wichita-county-tx>
+- [Bedrooms per Home in Wichita Falls, TX: 14.1% Have 4 or More Bedrooms](bedrooms-per-home-wichita-falls-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wichita-falls-tx>
+- [Bedrooms per Home in Wicomico County, MD: 21.7% Have 4 or More Bedrooms](bedrooms-per-home-wicomico-county-md.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wicomico-county-md>
+- [Bedrooms per Home in Wilbarger County, TX: 6.0% Have 4 or More Bedrooms](bedrooms-per-home-wilbarger-county-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wilbarger-county-tx>
+- [Bedrooms per Home in Wilcox County, AL: 21.5% Have 4 or More Bedrooms](bedrooms-per-home-wilcox-county-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wilcox-county-al>
+- [Bedrooms per Home in Wilder, VT: 6.6% Have 4 or More Bedrooms](bedrooms-per-home-wilder-vt.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wilder-vt>
+- [Bedrooms per Home in Wildwood Lake, TN: 7.8% Have 4 or More Bedrooms](bedrooms-per-home-wildwood-lake-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wildwood-lake-tn>
+- [Bedrooms per Home in Wildwood, MO: 64.0% Have 4 or More Bedrooms](bedrooms-per-home-wildwood-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wildwood-mo>
+- [Bedrooms per Home in Wilkes-Barre, PA: 14.5% Have 4 or More Bedrooms](bedrooms-per-home-wilkes-barre-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wilkes-barre-pa>
+- [Bedrooms per Home in Wilkes County, GA: 12.2% Have 4 or More Bedrooms](bedrooms-per-home-wilkes-county-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wilkes-county-ga>
+- [Bedrooms per Home in Wilkes County, NC: 14.3% Have 4 or More Bedrooms](bedrooms-per-home-wilkes-county-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wilkes-county-nc>
+- [Bedrooms per Home in Wilkin County, MN: 34.7% Have 4 or More Bedrooms](bedrooms-per-home-wilkin-county-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wilkin-county-mn>
+- [Bedrooms per Home in Wilkinsburg, PA: 9.6% Have 4 or More Bedrooms](bedrooms-per-home-wilkinsburg-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wilkinsburg-pa>
+- [Bedrooms per Home in Wilkinson County, GA: 14.6% Have 4 or More Bedrooms](bedrooms-per-home-wilkinson-county-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wilkinson-county-ga>
+- [Bedrooms per Home in Wilkinson County, MS: 16.6% Have 4 or More Bedrooms](bedrooms-per-home-wilkinson-county-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wilkinson-county-ms>
+- [Bedrooms per Home in Will County, IL: 35.2% Have 4 or More Bedrooms](bedrooms-per-home-will-county-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/will-county-il>
+- [Bedrooms per Home in Williams County, ND: 19.8% Have 4 or More Bedrooms](bedrooms-per-home-williams-county-nd.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/williams-county-nd>
+- [Bedrooms per Home in Williamsburg city, VA: 23.0% Have 4 or More Bedrooms](bedrooms-per-home-williamsburg-city-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/williamsburg-city-va>
+- [Bedrooms per Home in Williamsburg County, SC: 20.0% Have 4 or More Bedrooms](bedrooms-per-home-williamsburg-county-sc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/williamsburg-county-sc>
+- [Bedrooms per Home in Williamson County, IL: 16.6% Have 4 or More Bedrooms](bedrooms-per-home-williamson-county-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/williamson-county-il>
+- [Bedrooms per Home in Williamson County, TN: 49.7% Have 4 or More Bedrooms](bedrooms-per-home-williamson-county-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/williamson-county-tn>
+- [Bedrooms per Home in Williamson County, TX: 33.5% Have 4 or More Bedrooms](bedrooms-per-home-williamson-county-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/williamson-county-tx>
+- [Bedrooms per Home in Williamson, WV: 20.8% Have 4 or More Bedrooms](bedrooms-per-home-williamson-wv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/williamson-wv>
+- [Bedrooms per Home in Williamsport, MD: 6.9% Have 4 or More Bedrooms](bedrooms-per-home-williamsport-md.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/williamsport-md>
+- [Bedrooms per Home in Williamsport, PA: 13.9% Have 4 or More Bedrooms](bedrooms-per-home-williamsport-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/williamsport-pa>
+- [Bedrooms per Home in Williamstown, WV: 22.6% Have 4 or More Bedrooms](bedrooms-per-home-williamstown-wv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/williamstown-wv>
+- [Bedrooms per Home in Williston, ND: 16.1% Have 4 or More Bedrooms](bedrooms-per-home-williston-nd.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/williston-nd>
+- [Bedrooms per Home in Willmar, MN: 23.2% Have 4 or More Bedrooms](bedrooms-per-home-willmar-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/willmar-mn>
+- [Bedrooms per Home in Willow, AK: 7.4% Have 4 or More Bedrooms](bedrooms-per-home-willow-ak.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/willow-ak>
+- [Bedrooms per Home in Willow Creek, CA: 2.1% Have 4 or More Bedrooms](bedrooms-per-home-willow-creek-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/willow-creek-ca>
+- [Bedrooms per Home in Willow Grove, PA: 15.5% Have 4 or More Bedrooms](bedrooms-per-home-willow-grove-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/willow-grove-pa>
+- [Bedrooms per Home in Wilmington, DE: 12.9% Have 4 or More Bedrooms](bedrooms-per-home-wilmington-de.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wilmington-de>
+- [Bedrooms per Home in Wilmington Manor, DE: 21.9% Have 4 or More Bedrooms](bedrooms-per-home-wilmington-manor-de.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wilmington-manor-de>
+- [Bedrooms per Home in Wilson County, KS: 18.8% Have 4 or More Bedrooms](bedrooms-per-home-wilson-county-ks.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wilson-county-ks>
+- [Bedrooms per Home in Wilson County, NC: 14.5% Have 4 or More Bedrooms](bedrooms-per-home-wilson-county-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wilson-county-nc>
+- [Bedrooms per Home in Wilson County, TN: 27.4% Have 4 or More Bedrooms](bedrooms-per-home-wilson-county-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wilson-county-tn>
+- [Bedrooms per Home in Wilson, NC: 13.5% Have 4 or More Bedrooms](bedrooms-per-home-wilson-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wilson-nc>
+- [Bedrooms per Home in Wilsonville, OR: 19.9% Have 4 or More Bedrooms](bedrooms-per-home-wilsonville-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wilsonville-or>
+- [Bedrooms per Home in Wilton, IA: 7.9% Have 4 or More Bedrooms](bedrooms-per-home-wilton-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wilton-ia>
+- [Bedrooms per Home in Winchester city, VA: 17.7% Have 4 or More Bedrooms](bedrooms-per-home-winchester-city-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/winchester-city-va>
+- [Bedrooms per Home in Winchester, KY: 17.5% Have 4 or More Bedrooms](bedrooms-per-home-winchester-ky.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/winchester-ky>
+- [Bedrooms per Home in Winchester, MA: 46.1% Have 4 or More Bedrooms](bedrooms-per-home-winchester-ma.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/winchester-ma>
+- [Bedrooms per Home in Winchester, NV: 5.6% Have 4 or More Bedrooms](bedrooms-per-home-winchester-nv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/winchester-nv>
+- [Bedrooms per Home in Winchester, VA: 17.7% Have 4 or More Bedrooms](bedrooms-per-home-winchester-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/winchester-va>
+- [Bedrooms per Home in Wind Gap, PA: 2.4% Have 4 or More Bedrooms](bedrooms-per-home-wind-gap-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wind-gap-pa>
+- [Bedrooms per Home in Winder, GA: 27.0% Have 4 or More Bedrooms](bedrooms-per-home-winder-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/winder-ga>
+- [Bedrooms per Home in Windermere, FL: 66.5% Have 4 or More Bedrooms](bedrooms-per-home-windermere-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/windermere-fl>
+- [Bedrooms per Home in Windsor, CO: 47.4% Have 4 or More Bedrooms](bedrooms-per-home-windsor-co.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/windsor-co>
+- [Bedrooms per Home in Windsor Locks, CT: 16.2% Have 4 or More Bedrooms](bedrooms-per-home-windsor-locks-ct.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/windsor-locks-ct>
+- [Bedrooms per Home in Windsor, VT: 8.1% Have 4 or More Bedrooms](bedrooms-per-home-windsor-vt.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/windsor-vt>
+- [Bedrooms per Home in Winfield, KS: 18.7% Have 4 or More Bedrooms](bedrooms-per-home-winfield-ks.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/winfield-ks>
+- [Bedrooms per Home in Winfield, WV: 34.2% Have 4 or More Bedrooms](bedrooms-per-home-winfield-wv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/winfield-wv>
+- [Bedrooms per Home in Winkler County, TX: 18.2% Have 4 or More Bedrooms](bedrooms-per-home-winkler-county-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/winkler-county-tx>
+- [Bedrooms per Home in Winn Parish, LA: 11.3% Have 4 or More Bedrooms](bedrooms-per-home-winn-parish-la.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/winn-parish-la>
+- [Bedrooms per Home in Winnebago County, IA: 22.5% Have 4 or More Bedrooms](bedrooms-per-home-winnebago-county-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/winnebago-county-ia>
+- [Bedrooms per Home in Winnebago County, IL: 19.2% Have 4 or More Bedrooms](bedrooms-per-home-winnebago-county-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/winnebago-county-il>
+- [Bedrooms per Home in Winnebago County, WI: 19.9% Have 4 or More Bedrooms](bedrooms-per-home-winnebago-county-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/winnebago-county-wi>
+- [Bedrooms per Home in Winner, SD: 25.9% Have 4 or More Bedrooms](bedrooms-per-home-winner-sd.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/winner-sd>
+- [Bedrooms per Home in Winneshiek County, IA: 30.9% Have 4 or More Bedrooms](bedrooms-per-home-winneshiek-county-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/winneshiek-county-ia>
+- [Bedrooms per Home in Winnetka, IL: 76.1% Have 4 or More Bedrooms](bedrooms-per-home-winnetka-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/winnetka-il>
+- [Bedrooms per Home in Winona County, MN: 25.6% Have 4 or More Bedrooms](bedrooms-per-home-winona-county-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/winona-county-mn>
+- [Bedrooms per Home in Winona, MN: 18.6% Have 4 or More Bedrooms](bedrooms-per-home-winona-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/winona-mn>
+- [Bedrooms per Home in Winona, MS: 9.3% Have 4 or More Bedrooms](bedrooms-per-home-winona-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/winona-ms>
+- [Bedrooms per Home in Winooski, VT: 7.3% Have 4 or More Bedrooms](bedrooms-per-home-winooski-vt.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/winooski-vt>
+- [Bedrooms per Home in Winsted, CT: 11.9% Have 4 or More Bedrooms](bedrooms-per-home-winsted-ct.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/winsted-ct>
+- [Bedrooms per Home in Winston County, AL: 19.7% Have 4 or More Bedrooms](bedrooms-per-home-winston-county-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/winston-county-al>
+- [Bedrooms per Home in Winston County, MS: 19.7% Have 4 or More Bedrooms](bedrooms-per-home-winston-county-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/winston-county-ms>
+- [Bedrooms per Home in Winston-Salem, NC: 16.2% Have 4 or More Bedrooms](bedrooms-per-home-winston-salem-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/winston-salem-nc>
+- [Bedrooms per Home in Winterset, IA: 10.3% Have 4 or More Bedrooms](bedrooms-per-home-winterset-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/winterset-ia>
+- [Bedrooms per Home in Winthrop, ME: 26.9% Have 4 or More Bedrooms](bedrooms-per-home-winthrop-me.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/winthrop-me>
+- [Bedrooms per Home in Wirt County, WV: 11.0% Have 4 or More Bedrooms](bedrooms-per-home-wirt-county-wv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wirt-county-wv>
+- [Bedrooms per Home in Wisconsin Dells, WI: 8.5% Have 4 or More Bedrooms](bedrooms-per-home-wisconsin-dells-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wisconsin-dells-wi>
+- [Bedrooms per Home in Wisconsin Rapids, WI: 14.6% Have 4 or More Bedrooms](bedrooms-per-home-wisconsin-rapids-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wisconsin-rapids-wi>
+- [Bedrooms per Home in Wise County, TX: 24.7% Have 4 or More Bedrooms](bedrooms-per-home-wise-county-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wise-county-tx>
+- [Bedrooms per Home in Wise County, VA: 15.5% Have 4 or More Bedrooms](bedrooms-per-home-wise-county-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wise-county-va>
+- [Bedrooms per Home in Woburn, MA: 17.1% Have 4 or More Bedrooms](bedrooms-per-home-woburn-ma.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/woburn-ma>
+- [Bedrooms per Home in Wofford Heights, CA: 1.1% Have 4 or More Bedrooms](bedrooms-per-home-wofford-heights-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wofford-heights-ca>
+- [Bedrooms per Home in Wolf Point, MT: 17.1% Have 4 or More Bedrooms](bedrooms-per-home-wolf-point-mt.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wolf-point-mt>
+- [Bedrooms per Home in Wolfe County, KY: 10.6% Have 4 or More Bedrooms](bedrooms-per-home-wolfe-county-ky.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wolfe-county-ky>
+- [Bedrooms per Home in Wood County, OH: 24.7% Have 4 or More Bedrooms](bedrooms-per-home-wood-county-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wood-county-oh>
+- [Bedrooms per Home in Wood County, TX: 12.6% Have 4 or More Bedrooms](bedrooms-per-home-wood-county-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wood-county-tx>
+- [Bedrooms per Home in Wood County, WI: 19.6% Have 4 or More Bedrooms](bedrooms-per-home-wood-county-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wood-county-wi>
+- [Bedrooms per Home in Wood County, WV: 18.7% Have 4 or More Bedrooms](bedrooms-per-home-wood-county-wv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wood-county-wv>
+- [Bedrooms per Home in Woodbourne, PA: 55.4% Have 4 or More Bedrooms](bedrooms-per-home-woodbourne-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/woodbourne-pa>
+- [Bedrooms per Home in Woodbridge, NJ: 13.4% Have 4 or More Bedrooms](bedrooms-per-home-woodbridge-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/woodbridge-nj>
+- [Bedrooms per Home in Woodbridge, VA: 26.4% Have 4 or More Bedrooms](bedrooms-per-home-woodbridge-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/woodbridge-va>
+- [Bedrooms per Home in Woodburn, OR: 13.4% Have 4 or More Bedrooms](bedrooms-per-home-woodburn-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/woodburn-or>
+- [Bedrooms per Home in Woodbury County, IA: 21.1% Have 4 or More Bedrooms](bedrooms-per-home-woodbury-county-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/woodbury-county-ia>
+- [Bedrooms per Home in Woodbury, TN: 8.0% Have 4 or More Bedrooms](bedrooms-per-home-woodbury-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/woodbury-tn>
+- [Bedrooms per Home in Woodford County, IL: 30.1% Have 4 or More Bedrooms](bedrooms-per-home-woodford-county-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/woodford-county-il>
+- [Bedrooms per Home in Woodford County, KY: 26.6% Have 4 or More Bedrooms](bedrooms-per-home-woodford-county-ky.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/woodford-county-ky>
+- [Bedrooms per Home in Woodlands, CA: 1.2% Have 4 or More Bedrooms](bedrooms-per-home-woodlands-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/woodlands-ca>
+- [Bedrooms per Home in Woodlawn Beach, FL: 61.7% Have 4 or More Bedrooms](bedrooms-per-home-woodlawn-beach-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/woodlawn-beach-fl>
+- [Bedrooms per Home in Woodlawn CDP (Baltimore County), MD](bedrooms-per-home-woodlawn-cdp-baltimore-county-md.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/woodlawn-cdp-baltimore-county-md>
+- [Bedrooms per Home in Woodlawn CDP (Fairfax County), VA](bedrooms-per-home-woodlawn-cdp-fairfax-county-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/woodlawn-cdp-fairfax-county-va>
+- [Bedrooms per Home in Woodmere, NY: 72.0% Have 4 or More Bedrooms](bedrooms-per-home-woodmere-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/woodmere-ny>
+- [Bedrooms per Home in Woodmoor, CO: 75.4% Have 4 or More Bedrooms](bedrooms-per-home-woodmoor-co.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/woodmoor-co>
+- [Bedrooms per Home in Woodridge, IL: 26.9% Have 4 or More Bedrooms](bedrooms-per-home-woodridge-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/woodridge-il>
+- [Bedrooms per Home in Woods County, OK: 12.0% Have 4 or More Bedrooms](bedrooms-per-home-woods-county-ok.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/woods-county-ok>
+- [Bedrooms per Home in Woods Cross, UT: 57.5% Have 4 or More Bedrooms](bedrooms-per-home-woods-cross-ut.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/woods-cross-ut>
+- [Bedrooms per Home in Woodside East, DE: 36.6% Have 4 or More Bedrooms](bedrooms-per-home-woodside-east-de.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/woodside-east-de>
+- [Bedrooms per Home in Woodson County, KS: 13.8% Have 4 or More Bedrooms](bedrooms-per-home-woodson-county-ks.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/woodson-county-ks>
+- [Bedrooms per Home in Woodson Terrace, MO: 6.7% Have 4 or More Bedrooms](bedrooms-per-home-woodson-terrace-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/woodson-terrace-mo>
+- [Bedrooms per Home in Woodstock, GA: 31.6% Have 4 or More Bedrooms](bedrooms-per-home-woodstock-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/woodstock-ga>
+- [Bedrooms per Home in Woodward County, OK: 13.3% Have 4 or More Bedrooms](bedrooms-per-home-woodward-county-ok.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/woodward-county-ok>
+- [Bedrooms per Home in Woodward, OK: 8.3% Have 4 or More Bedrooms](bedrooms-per-home-woodward-ok.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/woodward-ok>
+- [Bedrooms per Home in Woonsocket, RI: 10.8% Have 4 or More Bedrooms](bedrooms-per-home-woonsocket-ri.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/woonsocket-ri>
+- [Bedrooms per Home in Wooster, OH: 17.0% Have 4 or More Bedrooms](bedrooms-per-home-wooster-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wooster-oh>
+- [Bedrooms per Home in Worcester County, MA: 21.1% Have 4 or More Bedrooms](bedrooms-per-home-worcester-county-ma.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/worcester-county-ma>
+- [Bedrooms per Home in Worcester, MA: 13.2% Have 4 or More Bedrooms](bedrooms-per-home-worcester-ma.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/worcester-ma>
+- [Bedrooms per Home in Worth County, GA: 13.1% Have 4 or More Bedrooms](bedrooms-per-home-worth-county-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/worth-county-ga>
+- [Bedrooms per Home in Worth County, IA: 26.7% Have 4 or More Bedrooms](bedrooms-per-home-worth-county-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/worth-county-ia>
+- [Bedrooms per Home in Worth County, MO: 15.7% Have 4 or More Bedrooms](bedrooms-per-home-worth-county-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/worth-county-mo>
+- [Bedrooms per Home in Wrangell, AK: 12.0% Have 4 or More Bedrooms](bedrooms-per-home-wrangell-ak.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wrangell-ak>
+- [Bedrooms per Home in Wrangell City and Borough, AK](bedrooms-per-home-wrangell-city-and-borough-ak.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wrangell-city-and-borough-ak>
+- [Bedrooms per Home in Wright County, IA: 21.0% Have 4 or More Bedrooms](bedrooms-per-home-wright-county-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wright-county-ia>
+- [Bedrooms per Home in Wright County, MN: 38.8% Have 4 or More Bedrooms](bedrooms-per-home-wright-county-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wright-county-mn>
+- [Bedrooms per Home in Wright County, MO: 14.1% Have 4 or More Bedrooms](bedrooms-per-home-wright-county-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wright-county-mo>
+- [Bedrooms per Home in Wyandot County, OH: 23.2% Have 4 or More Bedrooms](bedrooms-per-home-wyandot-county-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wyandot-county-oh>
+- [Bedrooms per Home in Wyandotte, MI: 12.8% Have 4 or More Bedrooms](bedrooms-per-home-wyandotte-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wyandotte-mi>
+- [Bedrooms per Home in Wyncote, PA: 52.6% Have 4 or More Bedrooms](bedrooms-per-home-wyncote-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wyncote-pa>
+- [Bedrooms per Home in Wyndham, VA: 81.0% Have 4 or More Bedrooms](bedrooms-per-home-wyndham-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wyndham-va>
+- [Bedrooms per Home in Wynne, AR: 19.1% Have 4 or More Bedrooms](bedrooms-per-home-wynne-ar.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wynne-ar>
+- [Bedrooms per Home in Wyoming County, NY: 21.0% Have 4 or More Bedrooms](bedrooms-per-home-wyoming-county-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wyoming-county-ny>
+- [Bedrooms per Home in Wyoming County, PA: 19.4% Have 4 or More Bedrooms](bedrooms-per-home-wyoming-county-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wyoming-county-pa>
+- [Bedrooms per Home in Wyoming County, WV: 16.3% Have 4 or More Bedrooms](bedrooms-per-home-wyoming-county-wv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wyoming-county-wv>
+- [Bedrooms per Home in Wythe County, VA: 16.8% Have 4 or More Bedrooms](bedrooms-per-home-wythe-county-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wythe-county-va>
+- [Bedrooms per Home in Xenia, OH: 14.6% Have 4 or More Bedrooms](bedrooms-per-home-xenia-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/xenia-oh>
+- [Bedrooms per Home in Yadkin County, NC: 10.3% Have 4 or More Bedrooms](bedrooms-per-home-yadkin-county-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/yadkin-county-nc>
+- [Bedrooms per Home in Yakima, WA: 15.4% Have 4 or More Bedrooms](bedrooms-per-home-yakima-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/yakima-wa>
+- [Bedrooms per Home in Yalobusha County, MS: 15.2% Have 4 or More Bedrooms](bedrooms-per-home-yalobusha-county-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/yalobusha-county-ms>
+- [Bedrooms per Home in Yamhill County, OR: 22.5% Have 4 or More Bedrooms](bedrooms-per-home-yamhill-county-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/yamhill-county-or>
+- [Bedrooms per Home in Yancey County, NC: 11.3% Have 4 or More Bedrooms](bedrooms-per-home-yancey-county-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/yancey-county-nc>
+- [Bedrooms per Home in Yankton County, SD: 26.3% Have 4 or More Bedrooms](bedrooms-per-home-yankton-county-sd.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/yankton-county-sd>
+- [Bedrooms per Home in Yankton, SD: 23.0% Have 4 or More Bedrooms](bedrooms-per-home-yankton-sd.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/yankton-sd>
+- [Bedrooms per Home in Yarmouth, ME: 26.5% Have 4 or More Bedrooms](bedrooms-per-home-yarmouth-me.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/yarmouth-me>
+- [Bedrooms per Home in Yates County, NY: 24.3% Have 4 or More Bedrooms](bedrooms-per-home-yates-county-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/yates-county-ny>
+- [Bedrooms per Home in Yavapai County, AZ: 13.0% Have 4 or More Bedrooms](bedrooms-per-home-yavapai-county-az.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/yavapai-county-az>
+- [Bedrooms per Home in Yazoo City, MS: 12.2% Have 4 or More Bedrooms](bedrooms-per-home-yazoo-city-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/yazoo-city-ms>
+- [Bedrooms per Home in Yell County, AR: 12.6% Have 4 or More Bedrooms](bedrooms-per-home-yell-county-ar.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/yell-county-ar>
+- [Bedrooms per Home in Yellowstone County, MT: 32.9% Have 4 or More Bedrooms](bedrooms-per-home-yellowstone-county-mt.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/yellowstone-county-mt>
+- [Bedrooms per Home in Yerington, NV: 18.4% Have 4 or More Bedrooms](bedrooms-per-home-yerington-nv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/yerington-nv>
+- [Bedrooms per Home in Yoakum County, TX: 19.2% Have 4 or More Bedrooms](bedrooms-per-home-yoakum-county-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/yoakum-county-tx>
+- [Bedrooms per Home in Yolo County, CA: 23.4% Have 4 or More Bedrooms](bedrooms-per-home-yolo-county-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/yolo-county-ca>
+- [Bedrooms per Home in Yonkers, NY: 13.1% Have 4 or More Bedrooms](bedrooms-per-home-yonkers-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/yonkers-ny>
+- [Bedrooms per Home in York County, ME: 18.7% Have 4 or More Bedrooms](bedrooms-per-home-york-county-me.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/york-county-me>
+- [Bedrooms per Home in York County, NE: 24.8% Have 4 or More Bedrooms](bedrooms-per-home-york-county-ne.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/york-county-ne>
+- [Bedrooms per Home in York County, PA: 26.5% Have 4 or More Bedrooms](bedrooms-per-home-york-county-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/york-county-pa>
+- [Bedrooms per Home in York County, SC: 29.8% Have 4 or More Bedrooms](bedrooms-per-home-york-county-sc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/york-county-sc>
+- [Bedrooms per Home in York Harbor, ME: 36.9% Have 4 or More Bedrooms](bedrooms-per-home-york-harbor-me.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/york-harbor-me>
+- [Bedrooms per Home in York, NE: 18.5% Have 4 or More Bedrooms](bedrooms-per-home-york-ne.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/york-ne>
+- [Bedrooms per Home in York, PA: 23.8% Have 4 or More Bedrooms](bedrooms-per-home-york-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/york-pa>
+- [Bedrooms per Home in Young County, TX: 15.5% Have 4 or More Bedrooms](bedrooms-per-home-young-county-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/young-county-tx>
+- [Bedrooms per Home in Youngstown, OH: 16.9% Have 4 or More Bedrooms](bedrooms-per-home-youngstown-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/youngstown-oh>
+- [Bedrooms per Home in Youngsville, LA: 27.3% Have 4 or More Bedrooms](bedrooms-per-home-youngsville-la.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/youngsville-la>
+- [Bedrooms per Home in Ypsilanti, MI: 10.2% Have 4 or More Bedrooms](bedrooms-per-home-ypsilanti-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/ypsilanti-mi>
+- [Bedrooms per Home in Yukon-Koyukuk Census Area, AK](bedrooms-per-home-yukon-koyukuk-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/yukon-koyukuk-census-area-ak>
+- [Bedrooms per Home in Yukon, OK: 21.8% Have 4 or More Bedrooms](bedrooms-per-home-yukon-ok.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/yukon-ok>
+- [Bedrooms per Home in Yuma, AZ: 19.7% Have 4 or More Bedrooms](bedrooms-per-home-yuma-az.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/yuma-az>
+- [Bedrooms per Home in Yuma County, CO: 26.5% Have 4 or More Bedrooms](bedrooms-per-home-yuma-county-co.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/yuma-county-co>
+- [Bedrooms per Home in Zachary, LA: 30.9% Have 4 or More Bedrooms](bedrooms-per-home-zachary-la.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/zachary-la>
+- [Bedrooms per Home in Zapata County, TX: 11.7% Have 4 or More Bedrooms](bedrooms-per-home-zapata-county-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/zapata-county-tx>
+- [Bedrooms per Home in Zavala County, TX: 15.8% Have 4 or More Bedrooms](bedrooms-per-home-zavala-county-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/zavala-county-tx>
+- [Bedrooms per Home in Ziebach County, SD: 27.0% Have 4 or More Bedrooms](bedrooms-per-home-ziebach-county-sd.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/ziebach-county-sd>
+- [Bedrooms per Home in Zionsville, IN: 58.3% Have 4 or More Bedrooms](bedrooms-per-home-zionsville-in.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/zionsville-in>
+- [Bedrooms per Home in Zuni Pueblo, NM: 35.7% Have 4 or More Bedrooms](bedrooms-per-home-zuni-pueblo-nm.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/zuni-pueblo-nm>
+- [Cars per Household in ZIP Code 01020 (Chicopee, MA): 9.0% Have No Car](cars-per-household-01020.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01020>
+- [Cars per Household in ZIP Code 01040 (Holyoke, MA): 19.4% Have No Car](cars-per-household-01040.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01040>
+- [Cars per Household in ZIP Code 01085 (Westfield, MA): 8.5% Have No Car](cars-per-household-01085.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01085>
+- [Cars per Household in ZIP Code 01089 (West Springfield, MA): 10.9% Have No Car](cars-per-household-01089.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01089>
+- [Cars per Household in ZIP Code 01109 (Springfield, MA): 17.6% Have No Car](cars-per-household-01109.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01109>
+- [Cars per Household in ZIP Code 01420 (Fitchburg, MA): 11.1% Have No Car](cars-per-household-01420.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01420>
+- [Cars per Household in ZIP Code 01453 (Leominster, MA): 8.0% Have No Car](cars-per-household-01453.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01453>
+- [Cars per Household in ZIP Code 01545 (Shrewsbury, MA): 4.6% Have No Car](cars-per-household-01545.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01545>
+- [Cars per Household in ZIP Code 01604 (Worcester, MA): 12.3% Have No Car](cars-per-household-01604.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01604>
+- [Cars per Household in ZIP Code 01605 (Worcester, MA): 16.3% Have No Car](cars-per-household-01605.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01605>
+- [Cars per Household in ZIP Code 01610 (Worcester, MA): 24.2% Have No Car](cars-per-household-01610.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01610>
+- [Cars per Household in ZIP Code 01701 (Framingham, MA): 3.1% Have No Car](cars-per-household-01701.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01701>
+- [Cars per Household in ZIP Code 01702 (Framingham, MA): 13.5% Have No Car](cars-per-household-01702.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01702>
+- [Cars per Household in ZIP Code 01752 (Marlborough, MA): 8.1% Have No Car](cars-per-household-01752.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01752>
+- [Cars per Household in ZIP Code 01760 (Natick, MA): 7.0% Have No Car](cars-per-household-01760.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01760>
+- [Cars per Household in ZIP Code 01801 (Woburn, MA): 5.5% Have No Car](cars-per-household-01801.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01801>
+- [Cars per Household in ZIP Code 01810 (Andover, MA): 3.3% Have No Car](cars-per-household-01810.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01810>
+- [Cars per Household in ZIP Code 01821 (Billerica, MA): 4.0% Have No Car](cars-per-household-01821.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01821>
+- [Cars per Household in ZIP Code 01826 (Dracut, MA): 5.3% Have No Car](cars-per-household-01826.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01826>
+- [Cars per Household in ZIP Code 01841 (Lawrence, MA): 21.5% Have No Car](cars-per-household-01841.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01841>
+- [Cars per Household in ZIP Code 01843 (Lawrence, MA): 14.0% Have No Car](cars-per-household-01843.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01843>
+- [Cars per Household in ZIP Code 01845 (North Andover, MA): 4.8% Have No Car](cars-per-household-01845.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01845>
+- [Cars per Household in ZIP Code 01851 (Lowell, MA): 11.1% Have No Car](cars-per-household-01851.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01851>
+- [Cars per Household in ZIP Code 01852 (Lowell, MA): 12.8% Have No Car](cars-per-household-01852.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01852>
+- [Cars per Household in ZIP Code 01876 (Tewksbury, MA): 2.5% Have No Car](cars-per-household-01876.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01876>
+- [Cars per Household in ZIP Code 01880 (Wakefield, MA): 3.9% Have No Car](cars-per-household-01880.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01880>
+- [Cars per Household in ZIP Code 01902 (Lynn, MA): 20.3% Have No Car](cars-per-household-01902.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01902>
+- [Cars per Household in ZIP Code 01905 (Lynn, MA): 14.8% Have No Car](cars-per-household-01905.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01905>
+- [Cars per Household in ZIP Code 01906 (Saugus, MA): 5.3% Have No Car](cars-per-household-01906.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01906>
+- [Cars per Household in ZIP Code 01915 (Beverly, MA): 10.9% Have No Car](cars-per-household-01915.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01915>
+- [Cars per Household in ZIP Code 01923 (Danvers, MA): 5.7% Have No Car](cars-per-household-01923.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01923>
+- [Cars per Household in ZIP Code 01930 (Gloucester, MA): 7.5% Have No Car](cars-per-household-01930.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01930>
+- [Cars per Household in ZIP Code 01960 (Peabody, MA): 8.6% Have No Car](cars-per-household-01960.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01960>
+- [Cars per Household in ZIP Code 01970 (Salem, MA): 14.7% Have No Car](cars-per-household-01970.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01970>
+- [Cars per Household in ZIP Code 02038 (Franklin, MA): 3.3% Have No Car](cars-per-household-02038.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02038>
+- [Cars per Household in ZIP Code 02072 (Stoughton, MA): 6.4% Have No Car](cars-per-household-02072.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02072>
+- [Cars per Household in ZIP Code 02118 (Boston, MA): 37.8% Have No Car](cars-per-household-02118.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02118>
+- [Cars per Household in ZIP Code 02119 (Roxbury, MA): 41.9% Have No Car](cars-per-household-02119.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02119>
+- [Cars per Household in ZIP Code 02121 (Dorchester, MA): 35.1% Have No Car](cars-per-household-02121.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02121>
+- [Cars per Household in ZIP Code 02124 (Dorchester Center, MA)](cars-per-household-02124.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02124>
+- [Cars per Household in ZIP Code 02125 (Dorchester, MA): 30.1% Have No Car](cars-per-household-02125.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02125>
+- [Cars per Household in ZIP Code 02127 (Boston, MA): 27.4% Have No Car](cars-per-household-02127.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02127>
+- [Cars per Household in ZIP Code 02128 (Boston, MA): 32.0% Have No Car](cars-per-household-02128.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02128>
+- [Cars per Household in ZIP Code 02130 (Jamaica Plain, MA): 24.2% Have No Car](cars-per-household-02130.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02130>
+- [Cars per Household in ZIP Code 02131 (Roslindale, MA): 14.4% Have No Car](cars-per-household-02131.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02131>
+- [Cars per Household in ZIP Code 02136 (Hyde Park, MA): 16.3% Have No Car](cars-per-household-02136.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02136>
+- [Cars per Household in ZIP Code 02138 (Cambridge, MA): 28.8% Have No Car](cars-per-household-02138.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02138>
+- [Cars per Household in ZIP Code 02139 (Cambridge, MA): 40.5% Have No Car](cars-per-household-02139.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02139>
+- [Cars per Household in ZIP Code 02145 (Somerville, MA): 18.6% Have No Car](cars-per-household-02145.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02145>
+- [Cars per Household in ZIP Code 02148 (Malden, MA): 17.5% Have No Car](cars-per-household-02148.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02148>
+- [Cars per Household in ZIP Code 02149 (Everett, MA): 19.0% Have No Car](cars-per-household-02149.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02149>
+- [Cars per Household in ZIP Code 02150 (Chelsea, MA): 28.4% Have No Car](cars-per-household-02150.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02150>
+- [Cars per Household in ZIP Code 02155 (Medford, MA): 11.6% Have No Car](cars-per-household-02155.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02155>
+- [Cars per Household in ZIP Code 02169 (Quincy, MA): 14.8% Have No Car](cars-per-household-02169.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02169>
+- [Cars per Household in ZIP Code 02176 (Melrose, MA): 10.3% Have No Car](cars-per-household-02176.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02176>
+- [Cars per Household in ZIP Code 02186 (Milton, MA): 5.5% Have No Car](cars-per-household-02186.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02186>
+- [Cars per Household in ZIP Code 02301 (Brockton, MA): 19.4% Have No Car](cars-per-household-02301.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02301>
+- [Cars per Household in ZIP Code 02302 (Brockton, MA): 10.3% Have No Car](cars-per-household-02302.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02302>
+- [Cars per Household in ZIP Code 02360 (Plymouth, MA): 5.3% Have No Car](cars-per-household-02360.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02360>
+- [Cars per Household in ZIP Code 02368 (Randolph, MA): 10.8% Have No Car](cars-per-household-02368.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02368>
+- [Cars per Household in ZIP Code 02446 (Brookline, MA): 34.5% Have No Car](cars-per-household-02446.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02446>
+- [Cars per Household in ZIP Code 02453 (Waltham, MA): 9.0% Have No Car](cars-per-household-02453.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02453>
+- [Cars per Household in ZIP Code 02472 (Watertown, MA): 8.9% Have No Car](cars-per-household-02472.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02472>
+- [Cars per Household in ZIP Code 02474 (Arlington, MA): 7.4% Have No Car](cars-per-household-02474.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02474>
+- [Cars per Household in ZIP Code 02478 (Belmont, MA): 7.1% Have No Car](cars-per-household-02478.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02478>
+- [Cars per Household in ZIP Code 02703 (Attleboro, MA): 8.0% Have No Car](cars-per-household-02703.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02703>
+- [Cars per Household in ZIP Code 02740 (New Bedford, MA): 19.3% Have No Car](cars-per-household-02740.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02740>
+- [Cars per Household in ZIP Code 02780 (Taunton, MA): 10.5% Have No Car](cars-per-household-02780.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02780>
+- [Cars per Household in ZIP Code 02804 (Ashaway, RI): 0.8% Have No Car](cars-per-household-02804.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02804>
+- [Cars per Household in ZIP Code 02806 (Barrington, RI): 2.2% Have No Car](cars-per-household-02806.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02806>
+- [Cars per Household in ZIP Code 02808 (Bradford, RI): 12.4% Have No Car](cars-per-household-02808.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02808>
+- [Cars per Household in ZIP Code 02809 (Bristol, RI): 4.8% Have No Car](cars-per-household-02809.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02809>
+- [Cars per Household in ZIP Code 02813 (Charlestown, RI): 3.2% Have No Car](cars-per-household-02813.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02813>
+- [Cars per Household in ZIP Code 02814 (Chepachet, RI): 2.9% Have No Car](cars-per-household-02814.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02814>
+- [Cars per Household in ZIP Code 02816 (Coventry, RI): 3.5% Have No Car](cars-per-household-02816.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02816>
+- [Cars per Household in ZIP Code 02817 (West Greenwich, RI): 5.6% Have No Car](cars-per-household-02817.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02817>
+- [Cars per Household in ZIP Code 02822 (Exeter, RI): 3.1% Have No Car](cars-per-household-02822.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02822>
+- [Cars per Household in ZIP Code 02825 (Foster, RI): 2.1% Have No Car](cars-per-household-02825.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02825>
+- [Cars per Household in ZIP Code 02827 (Greene, RI): 1.3% Have No Car](cars-per-household-02827.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02827>
+- [Cars per Household in ZIP Code 02828 (Greenville, RI): 10.6% Have No Car](cars-per-household-02828.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02828>
+- [Cars per Household in ZIP Code 02830 (Harrisville, RI): 7.3% Have No Car](cars-per-household-02830.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02830>
+- [Cars per Household in ZIP Code 02831 (Hope, RI): 2.7% Have No Car](cars-per-household-02831.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02831>
+- [Cars per Household in ZIP Code 02832 (Hope Valley, RI): 3.8% Have No Car](cars-per-household-02832.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02832>
+- [Cars per Household in ZIP Code 02837 (Little Compton, RI): 3.2% Have No Car](cars-per-household-02837.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02837>
+- [Cars per Household in ZIP Code 02838 (Manville, RI): 8.2% Have No Car](cars-per-household-02838.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02838>
+- [Cars per Household in ZIP Code 02839 (Mapleville, RI): 0.0% Have No Car](cars-per-household-02839.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02839>
+- [Cars per Household in ZIP Code 02842 (Middletown, RI): 6.2% Have No Car](cars-per-household-02842.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02842>
+- [Cars per Household in ZIP Code 02852 (North Kingstown, RI): 4.5% Have No Car](cars-per-household-02852.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02852>
+- [Cars per Household in ZIP Code 02857 (North Scituate, RI): 2.8% Have No Car](cars-per-household-02857.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02857>
+- [Cars per Household in ZIP Code 02859 (Pascoag, RI): 7.9% Have No Car](cars-per-household-02859.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02859>
+- [Cars per Household in ZIP Code 02860 (Pawtucket, RI): 16.3% Have No Car](cars-per-household-02860.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02860>
+- [Cars per Household in ZIP Code 02861 (Pawtucket, RI): 6.1% Have No Car](cars-per-household-02861.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02861>
+- [Cars per Household in ZIP Code 02863 (Central Falls, RI): 29.7% Have No Car](cars-per-household-02863.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02863>
+- [Cars per Household in ZIP Code 02864 (Cumberland, RI): 3.1% Have No Car](cars-per-household-02864.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02864>
+- [Cars per Household in ZIP Code 02865 (Lincoln, RI): 5.9% Have No Car](cars-per-household-02865.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02865>
+- [Cars per Household in ZIP Code 02871 (Portsmouth, RI): 3.3% Have No Car](cars-per-household-02871.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02871>
+- [Cars per Household in ZIP Code 02874 (Saunderstown, RI): 1.5% Have No Car](cars-per-household-02874.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02874>
+- [Cars per Household in ZIP Code 02879 (Wakefield, RI): 5.5% Have No Car](cars-per-household-02879.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02879>
+- [Cars per Household in ZIP Code 02882 (Narragansett, RI): 3.2% Have No Car](cars-per-household-02882.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02882>
+- [Cars per Household in ZIP Code 02885 (Warren, RI): 11.6% Have No Car](cars-per-household-02885.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02885>
+- [Cars per Household in ZIP Code 02886 (Warwick, RI): 7.7% Have No Car](cars-per-household-02886.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02886>
+- [Cars per Household in ZIP Code 02888 (Warwick, RI): 4.4% Have No Car](cars-per-household-02888.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02888>
+- [Cars per Household in ZIP Code 02889 (Warwick, RI): 3.7% Have No Car](cars-per-household-02889.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02889>
+- [Cars per Household in ZIP Code 02891 (Westerly, RI): 6.3% Have No Car](cars-per-household-02891.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02891>
+- [Cars per Household in ZIP Code 02892 (West Kingston, RI): 1.4% Have No Car](cars-per-household-02892.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02892>
+- [Cars per Household in ZIP Code 02893 (West Warwick, RI): 10.3% Have No Car](cars-per-household-02893.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02893>
+- [Cars per Household in ZIP Code 02895 (Woonsocket, RI): 16.7% Have No Car](cars-per-household-02895.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02895>
+- [Cars per Household in ZIP Code 02898 (Wyoming, RI): 0.0% Have No Car](cars-per-household-02898.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02898>
+- [Cars per Household in ZIP Code 02903 (Providence, RI): 36.7% Have No Car](cars-per-household-02903.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02903>
+- [Cars per Household in ZIP Code 02904 (Providence, RI): 15.6% Have No Car](cars-per-household-02904.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02904>
+- [Cars per Household in ZIP Code 02905 (Providence, RI): 16.2% Have No Car](cars-per-household-02905.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02905>
+- [Cars per Household in ZIP Code 02906 (Providence, RI): 9.1% Have No Car](cars-per-household-02906.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02906>
+- [Cars per Household in ZIP Code 02907 (Providence, RI): 19.8% Have No Car](cars-per-household-02907.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02907>
+- [Cars per Household in ZIP Code 02908 (Providence, RI): 12.9% Have No Car](cars-per-household-02908.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02908>
+- [Cars per Household in ZIP Code 02910 (Cranston, RI): 4.6% Have No Car](cars-per-household-02910.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02910>
+- [Cars per Household in ZIP Code 02911 (North Providence, RI): 6.0% Have No Car](cars-per-household-02911.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02911>
+- [Cars per Household in ZIP Code 02914 (East Providence, RI): 14.5% Have No Car](cars-per-household-02914.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02914>
+- [Cars per Household in ZIP Code 02916 (Rumford, RI): 5.8% Have No Car](cars-per-household-02916.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02916>
+- [Cars per Household in ZIP Code 02917 (Smithfield, RI): 5.0% Have No Car](cars-per-household-02917.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02917>
+- [Cars per Household in ZIP Code 02919 (Johnston, RI): 5.4% Have No Car](cars-per-household-02919.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02919>
+- [Cars per Household in ZIP Code 02920 (Cranston, RI): 8.5% Have No Car](cars-per-household-02920.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02920>
+- [Cars per Household in ZIP Code 02921 (Cranston, RI): 3.4% Have No Car](cars-per-household-02921.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02921>
+- [Cars per Household in ZIP Code 03031 (Amherst, NH): 2.5% Have No Car](cars-per-household-03031.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03031>
+- [Cars per Household in ZIP Code 03032 (Auburn, NH): 1.0% Have No Car](cars-per-household-03032.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03032>
+- [Cars per Household in ZIP Code 03033 (Brookline, NH): 2.0% Have No Car](cars-per-household-03033.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03033>
+- [Cars per Household in ZIP Code 03036 (Chester, NH): 1.1% Have No Car](cars-per-household-03036.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03036>
+- [Cars per Household in ZIP Code 03038 (Derry, NH): 3.5% Have No Car](cars-per-household-03038.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03038>
+- [Cars per Household in ZIP Code 03042 (Epping, NH): 2.8% Have No Car](cars-per-household-03042.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03042>
+- [Cars per Household in ZIP Code 03049 (Hollis, NH): 0.9% Have No Car](cars-per-household-03049.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03049>
+- [Cars per Household in ZIP Code 03052 (Litchfield, NH): 1.7% Have No Car](cars-per-household-03052.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03052>
+- [Cars per Household in ZIP Code 03053 (Londonderry, NH): 1.5% Have No Car](cars-per-household-03053.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03053>
+- [Cars per Household in ZIP Code 03054 (Merrimack, NH): 2.4% Have No Car](cars-per-household-03054.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03054>
+- [Cars per Household in ZIP Code 03055 (Milford, NH): 3.7% Have No Car](cars-per-household-03055.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03055>
+- [Cars per Household in ZIP Code 03060 (Nashua, NH): 12.8% Have No Car](cars-per-household-03060.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03060>
+- [Cars per Household in ZIP Code 03062 (Nashua, NH): 5.9% Have No Car](cars-per-household-03062.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03062>
+- [Cars per Household in ZIP Code 03063 (Nashua, NH): 4.0% Have No Car](cars-per-household-03063.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03063>
+- [Cars per Household in ZIP Code 03064 (Nashua, NH): 5.9% Have No Car](cars-per-household-03064.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03064>
+- [Cars per Household in ZIP Code 03070 (New Boston, NH): 2.1% Have No Car](cars-per-household-03070.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03070>
+- [Cars per Household in ZIP Code 03076 (Pelham, NH): 0.6% Have No Car](cars-per-household-03076.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03076>
+- [Cars per Household in ZIP Code 03077 (Raymond, NH): 3.3% Have No Car](cars-per-household-03077.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03077>
+- [Cars per Household in ZIP Code 03079 (Salem, NH): 5.1% Have No Car](cars-per-household-03079.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03079>
+- [Cars per Household in ZIP Code 03087 (Windham, NH): 0.6% Have No Car](cars-per-household-03087.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03087>
+- [Cars per Household in ZIP Code 03102 (Manchester, NH): 8.4% Have No Car](cars-per-household-03102.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03102>
+- [Cars per Household in ZIP Code 03103 (Manchester, NH): 7.4% Have No Car](cars-per-household-03103.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03103>
+- [Cars per Household in ZIP Code 03104 (Manchester, NH): 5.0% Have No Car](cars-per-household-03104.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03104>
+- [Cars per Household in ZIP Code 03109 (Manchester, NH): 4.2% Have No Car](cars-per-household-03109.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03109>
+- [Cars per Household in ZIP Code 03110 (Bedford, NH): 3.2% Have No Car](cars-per-household-03110.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03110>
+- [Cars per Household in ZIP Code 03220 (Belmont, NH): 3.7% Have No Car](cars-per-household-03220.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03220>
+- [Cars per Household in ZIP Code 03229 (Contoocook, NH): 1.0% Have No Car](cars-per-household-03229.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03229>
+- [Cars per Household in ZIP Code 03235 (Franklin, NH): 6.1% Have No Car](cars-per-household-03235.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03235>
+- [Cars per Household in ZIP Code 03242 (Henniker, NH): 2.1% Have No Car](cars-per-household-03242.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03242>
+- [Cars per Household in ZIP Code 03244 (Hillsborough, NH): 2.2% Have No Car](cars-per-household-03244.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03244>
+- [Cars per Household in ZIP Code 03246 (Laconia, NH): 6.6% Have No Car](cars-per-household-03246.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03246>
+- [Cars per Household in ZIP Code 03249 (Gilford, NH): 2.9% Have No Car](cars-per-household-03249.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03249>
+- [Cars per Household in ZIP Code 03253 (Meredith, NH): 7.5% Have No Car](cars-per-household-03253.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03253>
+- [Cars per Household in ZIP Code 03254 (Moultonborough, NH): 2.2% Have No Car](cars-per-household-03254.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03254>
+- [Cars per Household in ZIP Code 03264 (Plymouth, NH): 13.9% Have No Car](cars-per-household-03264.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03264>
+- [Cars per Household in ZIP Code 03275 (Suncook, NH): 3.5% Have No Car](cars-per-household-03275.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03275>
+- [Cars per Household in ZIP Code 03276 (Tilton, NH): 2.9% Have No Car](cars-per-household-03276.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03276>
+- [Cars per Household in ZIP Code 03290 (Nottingham, NH): 0.7% Have No Car](cars-per-household-03290.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03290>
+- [Cars per Household in ZIP Code 03303 (Concord, NH): 5.6% Have No Car](cars-per-household-03303.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03303>
+- [Cars per Household in ZIP Code 03304 (Bow, NH): 5.0% Have No Car](cars-per-household-03304.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03304>
+- [Cars per Household in ZIP Code 03307 (Loudon, NH): 0.0% Have No Car](cars-per-household-03307.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03307>
+- [Cars per Household in ZIP Code 03431 (Keene, NH): 7.2% Have No Car](cars-per-household-03431.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03431>
+- [Cars per Household in ZIP Code 03446 (Swanzey, NH): 4.0% Have No Car](cars-per-household-03446.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03446>
+- [Cars per Household in ZIP Code 03452 (Jaffrey, NH): 4.2% Have No Car](cars-per-household-03452.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03452>
+- [Cars per Household in ZIP Code 03458 (Peterborough, NH): 2.7% Have No Car](cars-per-household-03458.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03458>
+- [Cars per Household in ZIP Code 03461 (Rindge, NH): 2.4% Have No Car](cars-per-household-03461.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03461>
+- [Cars per Household in ZIP Code 03561 (Littleton, NH): 11.3% Have No Car](cars-per-household-03561.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03561>
+- [Cars per Household in ZIP Code 03603 (Charlestown, NH): 2.9% Have No Car](cars-per-household-03603.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03603>
+- [Cars per Household in ZIP Code 03743 (Claremont, NH): 9.7% Have No Car](cars-per-household-03743.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03743>
+- [Cars per Household in ZIP Code 03755 (Hanover, NH): 10.8% Have No Car](cars-per-household-03755.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03755>
+- [Cars per Household in ZIP Code 03766 (Lebanon, NH): 6.6% Have No Car](cars-per-household-03766.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03766>
+- [Cars per Household in ZIP Code 03773 (Newport, NH): 5.9% Have No Car](cars-per-household-03773.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03773>
+- [Cars per Household in ZIP Code 03801 (Portsmouth, NH): 4.8% Have No Car](cars-per-household-03801.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03801>
+- [Cars per Household in ZIP Code 03811 (Atkinson, NH): 0.6% Have No Car](cars-per-household-03811.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03811>
+- [Cars per Household in ZIP Code 03824 (Durham, NH): 8.1% Have No Car](cars-per-household-03824.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03824>
+- [Cars per Household in ZIP Code 03825 (Barrington, NH): 3.6% Have No Car](cars-per-household-03825.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03825>
+- [Cars per Household in ZIP Code 03833 (Exeter, NH): 5.3% Have No Car](cars-per-household-03833.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03833>
+- [Cars per Household in ZIP Code 03841 (Hampstead, NH): 5.6% Have No Car](cars-per-household-03841.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03841>
+- [Cars per Household in ZIP Code 03842 (Hampton, NH): 4.4% Have No Car](cars-per-household-03842.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03842>
+- [Cars per Household in ZIP Code 03848 (Kingston, NH): 4.0% Have No Car](cars-per-household-03848.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03848>
+- [Cars per Household in ZIP Code 03857 (Newmarket, NH): 1.6% Have No Car](cars-per-household-03857.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03857>
+- [Cars per Household in ZIP Code 03865 (Plaistow, NH): 0.3% Have No Car](cars-per-household-03865.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03865>
+- [Cars per Household in ZIP Code 03867 (Rochester, NH): 5.8% Have No Car](cars-per-household-03867.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03867>
+- [Cars per Household in ZIP Code 03868 (Rochester, NH): 4.0% Have No Car](cars-per-household-03868.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03868>
+- [Cars per Household in ZIP Code 03870 (Rye, NH): 4.5% Have No Car](cars-per-household-03870.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03870>
+- [Cars per Household in ZIP Code 03873 (Sandown, NH): 1.4% Have No Car](cars-per-household-03873.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03873>
+- [Cars per Household in ZIP Code 03874 (Seabrook, NH): 6.2% Have No Car](cars-per-household-03874.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03874>
+- [Cars per Household in ZIP Code 03878 (Somersworth, NH): 6.4% Have No Car](cars-per-household-03878.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03878>
+- [Cars per Household in ZIP Code 03894 (Wolfeboro, NH): 1.2% Have No Car](cars-per-household-03894.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03894>
+- [Cars per Household in ZIP Code 03903 (Eliot, ME): 1.8% Have No Car](cars-per-household-03903.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03903>
+- [Cars per Household in ZIP Code 03904 (Kittery, ME): 14.8% Have No Car](cars-per-household-03904.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03904>
+- [Cars per Household in ZIP Code 03906 (North Berwick, ME): 4.8% Have No Car](cars-per-household-03906.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03906>
+- [Cars per Household in ZIP Code 03908 (South Berwick, ME): 1.4% Have No Car](cars-per-household-03908.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03908>
+- [Cars per Household in ZIP Code 03909 (York, ME): 2.5% Have No Car](cars-per-household-03909.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03909>
+- [Cars per Household in ZIP Code 04002 (Alfred, ME): 3.1% Have No Car](cars-per-household-04002.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04002>
+- [Cars per Household in ZIP Code 04005 (Biddeford, ME): 7.6% Have No Car](cars-per-household-04005.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04005>
+- [Cars per Household in ZIP Code 04009 (Bridgton, ME): 6.2% Have No Car](cars-per-household-04009.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04009>
+- [Cars per Household in ZIP Code 04011 (Brunswick, ME): 6.8% Have No Car](cars-per-household-04011.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04011>
+- [Cars per Household in ZIP Code 04027 (Lebanon, ME): 2.2% Have No Car](cars-per-household-04027.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04027>
+- [Cars per Household in ZIP Code 04032 (Freeport, ME): 1.9% Have No Car](cars-per-household-04032.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04032>
+- [Cars per Household in ZIP Code 04038 (Gorham, ME): 4.1% Have No Car](cars-per-household-04038.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04038>
+- [Cars per Household in ZIP Code 04039 (Gray, ME): 3.1% Have No Car](cars-per-household-04039.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04039>
+- [Cars per Household in ZIP Code 04042 (Hollis Center, ME): 0.5% Have No Car](cars-per-household-04042.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04042>
+- [Cars per Household in ZIP Code 04043 (Kennebunk, ME): 4.8% Have No Car](cars-per-household-04043.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04043>
+- [Cars per Household in ZIP Code 04046 (Kennebunkport, ME): 4.0% Have No Car](cars-per-household-04046.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04046>
+- [Cars per Household in ZIP Code 04064 (Old Orchard Beach, ME): 3.5% Have No Car](cars-per-household-04064.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04064>
+- [Cars per Household in ZIP Code 04071 (Raymond, ME): 2.4% Have No Car](cars-per-household-04071.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04071>
+- [Cars per Household in ZIP Code 04072 (Saco, ME): 5.4% Have No Car](cars-per-household-04072.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04072>
+- [Cars per Household in ZIP Code 04074 (Scarborough, ME): 1.6% Have No Car](cars-per-household-04074.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04074>
+- [Cars per Household in ZIP Code 04083 (Springvale, ME): 4.7% Have No Car](cars-per-household-04083.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04083>
+- [Cars per Household in ZIP Code 04084 (Standish, ME): 2.9% Have No Car](cars-per-household-04084.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04084>
+- [Cars per Household in ZIP Code 04086 (Topsham, ME): 4.8% Have No Car](cars-per-household-04086.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04086>
+- [Cars per Household in ZIP Code 04090 (Wells, ME): 1.2% Have No Car](cars-per-household-04090.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04090>
+- [Cars per Household in ZIP Code 04092 (Westbrook, ME): 6.0% Have No Car](cars-per-household-04092.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04092>
+- [Cars per Household in ZIP Code 04093 (Buxton, ME): 7.9% Have No Car](cars-per-household-04093.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04093>
+- [Cars per Household in ZIP Code 04096 (Yarmouth, ME): 2.3% Have No Car](cars-per-household-04096.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04096>
+- [Cars per Household in ZIP Code 04101 (Portland, ME): 26.2% Have No Car](cars-per-household-04101.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04101>
+- [Cars per Household in ZIP Code 04102 (Portland, ME): 11.4% Have No Car](cars-per-household-04102.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04102>
+- [Cars per Household in ZIP Code 04103 (Portland, ME): 8.9% Have No Car](cars-per-household-04103.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04103>
+- [Cars per Household in ZIP Code 04106 (South Portland, ME): 7.9% Have No Car](cars-per-household-04106.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04106>
+- [Cars per Household in ZIP Code 04210 (Auburn, ME): 10.5% Have No Car](cars-per-household-04210.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04210>
+- [Cars per Household in ZIP Code 04240 (Lewiston, ME): 17.2% Have No Car](cars-per-household-04240.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04240>
+- [Cars per Household in ZIP Code 04250 (Lisbon, ME): 4.6% Have No Car](cars-per-household-04250.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04250>
+- [Cars per Household in ZIP Code 04252 (Lisbon Falls, ME): 3.8% Have No Car](cars-per-household-04252.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04252>
+- [Cars per Household in ZIP Code 04260 (New Gloucester, ME): 0.0% Have No Car](cars-per-household-04260.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04260>
+- [Cars per Household in ZIP Code 04268 (Norway, ME): 7.7% Have No Car](cars-per-household-04268.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04268>
+- [Cars per Household in ZIP Code 04270 (Oxford, ME): 9.3% Have No Car](cars-per-household-04270.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04270>
+- [Cars per Household in ZIP Code 04274 (Poland, ME): 1.1% Have No Car](cars-per-household-04274.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04274>
+- [Cars per Household in ZIP Code 04276 (Rumford, ME): 13.6% Have No Car](cars-per-household-04276.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04276>
+- [Cars per Household in ZIP Code 04281 (South Paris, ME): 12.2% Have No Car](cars-per-household-04281.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04281>
+- [Cars per Household in ZIP Code 04282 (Turner, ME): 0.0% Have No Car](cars-per-household-04282.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04282>
+- [Cars per Household in ZIP Code 04330 (Augusta, ME): 10.5% Have No Car](cars-per-household-04330.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04330>
+- [Cars per Household in ZIP Code 04345 (Gardiner, ME): 7.1% Have No Car](cars-per-household-04345.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04345>
+- [Cars per Household in ZIP Code 04364 (Winthrop, ME): 3.9% Have No Car](cars-per-household-04364.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04364>
+- [Cars per Household in ZIP Code 04401 (Bangor, ME): 11.8% Have No Car](cars-per-household-04401.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04401>
+- [Cars per Household in ZIP Code 04412 (Brewer, ME): 10.7% Have No Car](cars-per-household-04412.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04412>
+- [Cars per Household in ZIP Code 04426 (Dover Foxcroft, ME): 5.5% Have No Car](cars-per-household-04426.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04426>
+- [Cars per Household in ZIP Code 04429 (Holden, ME): 4.7% Have No Car](cars-per-household-04429.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04429>
+- [Cars per Household in ZIP Code 04444 (Hampden, ME): 3.1% Have No Car](cars-per-household-04444.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04444>
+- [Cars per Household in ZIP Code 04468 (Old Town, ME): 8.7% Have No Car](cars-per-household-04468.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04468>
+- [Cars per Household in ZIP Code 04473 (Orono, ME): 7.2% Have No Car](cars-per-household-04473.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04473>
+- [Cars per Household in ZIP Code 04530 (Bath, ME): 6.5% Have No Car](cars-per-household-04530.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04530>
+- [Cars per Household in ZIP Code 04572 (Waldoboro, ME): 10.6% Have No Car](cars-per-household-04572.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04572>
+- [Cars per Household in ZIP Code 04578 (Wiscasset, ME): 2.4% Have No Car](cars-per-household-04578.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04578>
+- [Cars per Household in ZIP Code 04605 (Ellsworth, ME): 8.5% Have No Car](cars-per-household-04605.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04605>
+- [Cars per Household in ZIP Code 04609 (Bar Harbor, ME): 7.9% Have No Car](cars-per-household-04609.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04609>
+- [Cars per Household in ZIP Code 04730 (Houlton, ME): 7.5% Have No Car](cars-per-household-04730.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04730>
+- [Cars per Household in ZIP Code 04736 (Caribou, ME): 10.1% Have No Car](cars-per-household-04736.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04736>
+- [Cars per Household in ZIP Code 04743 (Fort Kent, ME): 6.5% Have No Car](cars-per-household-04743.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04743>
+- [Cars per Household in ZIP Code 04769 (Presque Isle, ME): 9.9% Have No Car](cars-per-household-04769.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04769>
+- [Cars per Household in ZIP Code 04843 (Camden, ME): 6.4% Have No Car](cars-per-household-04843.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04843>
+- [Cars per Household in ZIP Code 04901 (Waterville, ME): 12.6% Have No Car](cars-per-household-04901.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04901>
+- [Cars per Household in ZIP Code 04915 (Belfast, ME): 13.3% Have No Car](cars-per-household-04915.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04915>
+- [Cars per Household in ZIP Code 04937 (Fairfield, ME): 2.7% Have No Car](cars-per-household-04937.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04937>
+- [Cars per Household in ZIP Code 04938 (Farmington, ME): 15.2% Have No Car](cars-per-household-04938.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04938>
+- [Cars per Household in ZIP Code 04950 (Madison, ME): 4.5% Have No Car](cars-per-household-04950.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04950>
+- [Cars per Household in ZIP Code 04963 (Oakland, ME): 4.7% Have No Car](cars-per-household-04963.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04963>
+- [Cars per Household in ZIP Code 04976 (Skowhegan, ME): 11.7% Have No Car](cars-per-household-04976.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04976>
+- [Cars per Household in ZIP Code 05001 (White River Junction, VT)](cars-per-household-05001.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05001>
+- [Cars per Household in ZIP Code 05032 (Bethel, VT): 2.8% Have No Car](cars-per-household-05032.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05032>
+- [Cars per Household in ZIP Code 05048 (Hartland, VT): 1.3% Have No Car](cars-per-household-05048.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05048>
+- [Cars per Household in ZIP Code 05055 (Norwich, VT): 0.7% Have No Car](cars-per-household-05055.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05055>
+- [Cars per Household in ZIP Code 05060 (Randolph, VT): 6.0% Have No Car](cars-per-household-05060.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05060>
+- [Cars per Household in ZIP Code 05068 (South Royalton, VT): 5.7% Have No Car](cars-per-household-05068.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05068>
+- [Cars per Household in ZIP Code 05089 (Windsor, VT): 10.3% Have No Car](cars-per-household-05089.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05089>
+- [Cars per Household in ZIP Code 05091 (Woodstock, VT): 6.1% Have No Car](cars-per-household-05091.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05091>
+- [Cars per Household in ZIP Code 05101 (Bellows Falls, VT): 16.0% Have No Car](cars-per-household-05101.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05101>
+- [Cars per Household in ZIP Code 05149 (Ludlow, VT): 6.1% Have No Car](cars-per-household-05149.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05149>
+- [Cars per Household in ZIP Code 05156 (Springfield, VT): 13.7% Have No Car](cars-per-household-05156.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05156>
+- [Cars per Household in ZIP Code 05201 (Bennington, VT): 12.8% Have No Car](cars-per-household-05201.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05201>
+- [Cars per Household in ZIP Code 05255 (Manchester Center, VT): 4.7% Have No Car](cars-per-household-05255.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05255>
+- [Cars per Household in ZIP Code 05257 (North Bennington, VT): 5.2% Have No Car](cars-per-household-05257.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05257>
+- [Cars per Household in ZIP Code 05261 (Pownal, VT): 1.2% Have No Car](cars-per-household-05261.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05261>
+- [Cars per Household in ZIP Code 05262 (Shaftsbury, VT): 6.1% Have No Car](cars-per-household-05262.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05262>
+- [Cars per Household in ZIP Code 05301 (Brattleboro, VT): 7.8% Have No Car](cars-per-household-05301.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05301>
+- [Cars per Household in ZIP Code 05346 (Putney, VT): 1.5% Have No Car](cars-per-household-05346.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05346>
+- [Cars per Household in ZIP Code 05354 (Vernon, VT): 5.1% Have No Car](cars-per-household-05354.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05354>
+- [Cars per Household in ZIP Code 05363 (Wilmington, VT): 2.4% Have No Car](cars-per-household-05363.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05363>
+- [Cars per Household in ZIP Code 05401 (Burlington, VT): 14.7% Have No Car](cars-per-household-05401.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05401>
+- [Cars per Household in ZIP Code 05403 (South Burlington, VT): 5.0% Have No Car](cars-per-household-05403.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05403>
+- [Cars per Household in ZIP Code 05404 (Winooski, VT): 13.4% Have No Car](cars-per-household-05404.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05404>
+- [Cars per Household in ZIP Code 05443 (Bristol, VT): 4.5% Have No Car](cars-per-household-05443.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05443>
+- [Cars per Household in ZIP Code 05446 (Colchester, VT): 6.3% Have No Car](cars-per-household-05446.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05446>
+- [Cars per Household in ZIP Code 05450 (Enosburg Falls, VT): 4.9% Have No Car](cars-per-household-05450.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05450>
+- [Cars per Household in ZIP Code 05452 (Essex Junction, VT): 5.9% Have No Car](cars-per-household-05452.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05452>
+- [Cars per Household in ZIP Code 05454 (Fairfax, VT): 3.4% Have No Car](cars-per-household-05454.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05454>
+- [Cars per Household in ZIP Code 05458 (Grand Isle, VT): 0.7% Have No Car](cars-per-household-05458.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05458>
+- [Cars per Household in ZIP Code 05459 (Highgate Center, VT): 4.3% Have No Car](cars-per-household-05459.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05459>
+- [Cars per Household in ZIP Code 05461 (Hinesburg, VT): 2.4% Have No Car](cars-per-household-05461.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05461>
+- [Cars per Household in ZIP Code 05464 (Jeffersonville, VT): 7.1% Have No Car](cars-per-household-05464.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05464>
+- [Cars per Household in ZIP Code 05465 (Jericho, VT): 2.7% Have No Car](cars-per-household-05465.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05465>
+- [Cars per Household in ZIP Code 05472 (New Haven, VT): 1.7% Have No Car](cars-per-household-05472.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05472>
+- [Cars per Household in ZIP Code 05476 (Richford, VT): 6.9% Have No Car](cars-per-household-05476.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05476>
+- [Cars per Household in ZIP Code 05477 (Richmond, VT): 1.0% Have No Car](cars-per-household-05477.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05477>
+- [Cars per Household in ZIP Code 05478 (Saint Albans, VT): 9.5% Have No Car](cars-per-household-05478.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05478>
+- [Cars per Household in ZIP Code 05482 (Shelburne, VT): 4.5% Have No Car](cars-per-household-05482.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05482>
+- [Cars per Household in ZIP Code 05488 (Swanton, VT): 5.2% Have No Car](cars-per-household-05488.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05488>
+- [Cars per Household in ZIP Code 05489 (Underhill, VT): 0.0% Have No Car](cars-per-household-05489.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05489>
+- [Cars per Household in ZIP Code 05495 (Williston, VT): 4.3% Have No Car](cars-per-household-05495.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05495>
+- [Cars per Household in ZIP Code 05602 (Montpelier, VT): 8.6% Have No Car](cars-per-household-05602.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05602>
+- [Cars per Household in ZIP Code 05641 (Barre, VT): 8.8% Have No Car](cars-per-household-05641.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05641>
+- [Cars per Household in ZIP Code 05656 (Johnson, VT): 6.0% Have No Car](cars-per-household-05656.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05656>
+- [Cars per Household in ZIP Code 05660 (Moretown, VT): 1.5% Have No Car](cars-per-household-05660.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05660>
+- [Cars per Household in ZIP Code 05661 (Morrisville, VT): 3.1% Have No Car](cars-per-household-05661.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05661>
+- [Cars per Household in ZIP Code 05663 (Northfield, VT): 2.2% Have No Car](cars-per-household-05663.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05663>
+- [Cars per Household in ZIP Code 05667 (Plainfield, VT): 1.7% Have No Car](cars-per-household-05667.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05667>
+- [Cars per Household in ZIP Code 05672 (Stowe, VT): 6.6% Have No Car](cars-per-household-05672.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05672>
+- [Cars per Household in ZIP Code 05673 (Waitsfield, VT): 6.5% Have No Car](cars-per-household-05673.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05673>
+- [Cars per Household in ZIP Code 05676 (Waterbury, VT): 9.0% Have No Car](cars-per-household-05676.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05676>
+- [Cars per Household in ZIP Code 05677 (Waterbury Center, VT): 0.0% Have No Car](cars-per-household-05677.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05677>
+- [Cars per Household in ZIP Code 05679 (Williamstown, VT): 7.9% Have No Car](cars-per-household-05679.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05679>
+- [Cars per Household in ZIP Code 05680 (Wolcott, VT): 8.4% Have No Car](cars-per-household-05680.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05680>
+- [Cars per Household in ZIP Code 05733 (Brandon, VT): 2.9% Have No Car](cars-per-household-05733.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05733>
+- [Cars per Household in ZIP Code 05743 (Fair Haven, VT): 1.2% Have No Car](cars-per-household-05743.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05743>
+- [Cars per Household in ZIP Code 05753 (Middlebury, VT): 8.6% Have No Car](cars-per-household-05753.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05753>
+- [Cars per Household in ZIP Code 05759 (North Clarendon, VT): 9.5% Have No Car](cars-per-household-05759.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05759>
+- [Cars per Household in ZIP Code 05763 (Pittsford, VT): 1.7% Have No Car](cars-per-household-05763.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05763>
+- [Cars per Household in ZIP Code 05764 (Poultney, VT): 4.1% Have No Car](cars-per-household-05764.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05764>
+- [Cars per Household in ZIP Code 05773 (Wallingford, VT): 0.0% Have No Car](cars-per-household-05773.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05773>
+- [Cars per Household in ZIP Code 05777 (West Rutland, VT): 4.6% Have No Car](cars-per-household-05777.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05777>
+- [Cars per Household in ZIP Code 05819 (Saint Johnsbury, VT): 10.9% Have No Car](cars-per-household-05819.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05819>
+- [Cars per Household in ZIP Code 05822 (Barton, VT): 5.4% Have No Car](cars-per-household-05822.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05822>
+- [Cars per Household in ZIP Code 05843 (Hardwick, VT): 6.3% Have No Car](cars-per-household-05843.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05843>
+- [Cars per Household in ZIP Code 05851 (Lyndonville, VT): 6.0% Have No Car](cars-per-household-05851.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05851>
+- [Cars per Household in ZIP Code 05855 (Newport, VT): 11.1% Have No Car](cars-per-household-05855.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05855>
+- [Cars per Household in ZIP Code 05859 (North Troy, VT): 3.0% Have No Car](cars-per-household-05859.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05859>
+- [Cars per Household in ZIP Code 05860 (Orleans, VT): 7.8% Have No Car](cars-per-household-05860.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05860>
+- [Cars per Household in ZIP Code 06001 (Avon, CT): 3.9% Have No Car](cars-per-household-06001.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06001>
+- [Cars per Household in ZIP Code 06002 (Bloomfield, CT): 9.1% Have No Car](cars-per-household-06002.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06002>
+- [Cars per Household in ZIP Code 06032 (Farmington, CT): 5.6% Have No Car](cars-per-household-06032.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06032>
+- [Cars per Household in ZIP Code 06033 (Glastonbury, CT): 3.5% Have No Car](cars-per-household-06033.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06033>
+- [Cars per Household in ZIP Code 06037 (Berlin, CT): 3.6% Have No Car](cars-per-household-06037.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06037>
+- [Cars per Household in ZIP Code 06042 (Manchester, CT): 5.6% Have No Car](cars-per-household-06042.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06042>
+- [Cars per Household in ZIP Code 06051 (New Britain, CT): 20.7% Have No Car](cars-per-household-06051.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06051>
+- [Cars per Household in ZIP Code 06053 (New Britain, CT): 11.0% Have No Car](cars-per-household-06053.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06053>
+- [Cars per Household in ZIP Code 06062 (Plainville, CT): 5.6% Have No Car](cars-per-household-06062.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06062>
+- [Cars per Household in ZIP Code 06066 (Vernon Rockville, CT): 7.6% Have No Car](cars-per-household-06066.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06066>
+- [Cars per Household in ZIP Code 06067 (Rocky Hill, CT): 8.0% Have No Car](cars-per-household-06067.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06067>
+- [Cars per Household in ZIP Code 06074 (South Windsor, CT): 3.7% Have No Car](cars-per-household-06074.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06074>
+- [Cars per Household in ZIP Code 06082 (Enfield, CT): 6.0% Have No Car](cars-per-household-06082.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06082>
+- [Cars per Household in ZIP Code 06095 (Windsor, CT): 4.5% Have No Car](cars-per-household-06095.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06095>
+- [Cars per Household in ZIP Code 06105 (Hartford, CT): 36.6% Have No Car](cars-per-household-06105.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06105>
+- [Cars per Household in ZIP Code 06106 (Hartford, CT): 28.6% Have No Car](cars-per-household-06106.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06106>
+- [Cars per Household in ZIP Code 06108 (East Hartford, CT): 17.3% Have No Car](cars-per-household-06108.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06108>
+- [Cars per Household in ZIP Code 06111 (Newington, CT): 6.6% Have No Car](cars-per-household-06111.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06111>
+- [Cars per Household in ZIP Code 06112 (Hartford, CT): 30.4% Have No Car](cars-per-household-06112.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06112>
+- [Cars per Household in ZIP Code 06114 (Hartford, CT): 22.7% Have No Car](cars-per-household-06114.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06114>
+- [Cars per Household in ZIP Code 06118 (East Hartford, CT): 7.8% Have No Car](cars-per-household-06118.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06118>
+- [Cars per Household in ZIP Code 06226 (Willimantic, CT): 15.8% Have No Car](cars-per-household-06226.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06226>
+- [Cars per Household in ZIP Code 06320 (New London, CT): 15.3% Have No Car](cars-per-household-06320.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06320>
+- [Cars per Household in ZIP Code 06340 (Groton, CT): 8.2% Have No Car](cars-per-household-06340.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06340>
+- [Cars per Household in ZIP Code 06360 (Norwich, CT): 11.5% Have No Car](cars-per-household-06360.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06360>
+- [Cars per Household in ZIP Code 06401 (Ansonia, CT): 6.7% Have No Car](cars-per-household-06401.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06401>
+- [Cars per Household in ZIP Code 06410 (Cheshire, CT): 4.2% Have No Car](cars-per-household-06410.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06410>
+- [Cars per Household in ZIP Code 06437 (Guilford, CT): 3.0% Have No Car](cars-per-household-06437.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06437>
+- [Cars per Household in ZIP Code 06443 (Madison, CT): 2.1% Have No Car](cars-per-household-06443.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06443>
+- [Cars per Household in ZIP Code 06450 (Meriden, CT): 8.2% Have No Car](cars-per-household-06450.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06450>
+- [Cars per Household in ZIP Code 06451 (Meriden, CT): 12.9% Have No Car](cars-per-household-06451.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06451>
+- [Cars per Household in ZIP Code 06457 (Middletown, CT): 10.7% Have No Car](cars-per-household-06457.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06457>
+- [Cars per Household in ZIP Code 06460 (Milford, CT): 5.2% Have No Car](cars-per-household-06460.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06460>
+- [Cars per Household in ZIP Code 06473 (North Haven, CT): 3.8% Have No Car](cars-per-household-06473.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06473>
+- [Cars per Household in ZIP Code 06484 (Shelton, CT): 5.7% Have No Car](cars-per-household-06484.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06484>
+- [Cars per Household in ZIP Code 06488 (Southbury, CT): 6.1% Have No Car](cars-per-household-06488.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06488>
+- [Cars per Household in ZIP Code 06492 (Wallingford, CT): 5.3% Have No Car](cars-per-household-06492.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06492>
+- [Cars per Household in ZIP Code 06511 (New Haven, CT): 27.8% Have No Car](cars-per-household-06511.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06511>
+- [Cars per Household in ZIP Code 06512 (New Haven, CT): 8.0% Have No Car](cars-per-household-06512.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06512>
+- [Cars per Household in ZIP Code 06513 (New Haven, CT): 26.3% Have No Car](cars-per-household-06513.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06513>
+- [Cars per Household in ZIP Code 06514 (Hamden, CT): 7.1% Have No Car](cars-per-household-06514.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06514>
+- [Cars per Household in ZIP Code 06515 (New Haven, CT): 17.5% Have No Car](cars-per-household-06515.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06515>
+- [Cars per Household in ZIP Code 06516 (West Haven, CT): 10.9% Have No Car](cars-per-household-06516.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06516>
+- [Cars per Household in ZIP Code 06518 (Hamden, CT): 6.5% Have No Car](cars-per-household-06518.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06518>
+- [Cars per Household in ZIP Code 06604 (Bridgeport, CT): 23.5% Have No Car](cars-per-household-06604.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06604>
+- [Cars per Household in ZIP Code 06605 (Bridgeport, CT): 18.4% Have No Car](cars-per-household-06605.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06605>
+- [Cars per Household in ZIP Code 06606 (Bridgeport, CT): 13.7% Have No Car](cars-per-household-06606.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06606>
+- [Cars per Household in ZIP Code 06704 (Waterbury, CT): 17.8% Have No Car](cars-per-household-06704.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06704>
+- [Cars per Household in ZIP Code 06705 (Waterbury, CT): 11.6% Have No Car](cars-per-household-06705.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06705>
+- [Cars per Household in ZIP Code 06708 (Waterbury, CT): 8.6% Have No Car](cars-per-household-06708.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06708>
+- [Cars per Household in ZIP Code 06770 (Naugatuck, CT): 8.0% Have No Car](cars-per-household-06770.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06770>
+- [Cars per Household in ZIP Code 06776 (New Milford, CT): 4.3% Have No Car](cars-per-household-06776.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06776>
+- [Cars per Household in ZIP Code 06790 (Torrington, CT): 8.0% Have No Car](cars-per-household-06790.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06790>
+- [Cars per Household in ZIP Code 06801 (Bethel, CT): 5.5% Have No Car](cars-per-household-06801.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06801>
+- [Cars per Household in ZIP Code 06804 (Brookfield, CT): 2.7% Have No Car](cars-per-household-06804.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06804>
+- [Cars per Household in ZIP Code 06810 (Danbury, CT): 11.8% Have No Car](cars-per-household-06810.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06810>
+- [Cars per Household in ZIP Code 06824 (Fairfield, CT): 3.1% Have No Car](cars-per-household-06824.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06824>
+- [Cars per Household in ZIP Code 06825 (Fairfield, CT): 2.2% Have No Car](cars-per-household-06825.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06825>
+- [Cars per Household in ZIP Code 06830 (Greenwich, CT): 5.6% Have No Car](cars-per-household-06830.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06830>
+- [Cars per Household in ZIP Code 06840 (New Canaan, CT): 3.1% Have No Car](cars-per-household-06840.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06840>
+- [Cars per Household in ZIP Code 06850 (Norwalk, CT): 7.1% Have No Car](cars-per-household-06850.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06850>
+- [Cars per Household in ZIP Code 06851 (Norwalk, CT): 6.1% Have No Car](cars-per-household-06851.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06851>
+- [Cars per Household in ZIP Code 06877 (Ridgefield, CT): 4.3% Have No Car](cars-per-household-06877.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06877>
+- [Cars per Household in ZIP Code 06880 (Westport, CT): 1.7% Have No Car](cars-per-household-06880.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06880>
+- [Cars per Household in ZIP Code 06897 (Wilton, CT): 3.0% Have No Car](cars-per-household-06897.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06897>
+- [Cars per Household in ZIP Code 07002 (Bayonne, NJ): 23.2% Have No Car](cars-per-household-07002.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07002>
+- [Cars per Household in ZIP Code 07003 (Bloomfield, NJ): 9.9% Have No Car](cars-per-household-07003.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07003>
+- [Cars per Household in ZIP Code 07011 (Clifton, NJ): 11.6% Have No Car](cars-per-household-07011.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07011>
+- [Cars per Household in ZIP Code 07017 (East Orange, NJ): 30.7% Have No Car](cars-per-household-07017.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07017>
+- [Cars per Household in ZIP Code 07024 (Fort Lee, NJ): 12.6% Have No Car](cars-per-household-07024.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07024>
+- [Cars per Household in ZIP Code 07026 (Garfield, NJ): 10.0% Have No Car](cars-per-household-07026.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07026>
+- [Cars per Household in ZIP Code 07030 (Hoboken, NJ): 33.9% Have No Car](cars-per-household-07030.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07030>
+- [Cars per Household in ZIP Code 07032 (Kearny, NJ): 14.6% Have No Car](cars-per-household-07032.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07032>
+- [Cars per Household in ZIP Code 07036 (Linden, NJ): 10.8% Have No Car](cars-per-household-07036.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07036>
+- [Cars per Household in ZIP Code 07047 (North Bergen, NJ): 20.7% Have No Car](cars-per-household-07047.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07047>
+- [Cars per Household in ZIP Code 07060 (Plainfield, NJ): 11.2% Have No Car](cars-per-household-07060.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07060>
+- [Cars per Household in ZIP Code 07083 (Union, NJ): 5.6% Have No Car](cars-per-household-07083.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07083>
+- [Cars per Household in ZIP Code 07087 (Union City, NJ): 41.3% Have No Car](cars-per-household-07087.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07087>
+- [Cars per Household in ZIP Code 07093 (West New York, NJ): 39.0% Have No Car](cars-per-household-07093.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07093>
+- [Cars per Household in ZIP Code 07103 (Newark, NJ): 27.8% Have No Car](cars-per-household-07103.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07103>
+- [Cars per Household in ZIP Code 07104 (Newark, NJ): 33.5% Have No Car](cars-per-household-07104.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07104>
+- [Cars per Household in ZIP Code 07105 (Newark, NJ): 33.9% Have No Car](cars-per-household-07105.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07105>
+- [Cars per Household in ZIP Code 07106 (Newark, NJ): 33.4% Have No Car](cars-per-household-07106.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07106>
+- [Cars per Household in ZIP Code 07107 (Newark, NJ): 33.0% Have No Car](cars-per-household-07107.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07107>
+- [Cars per Household in ZIP Code 07202 (Elizabeth, NJ): 19.7% Have No Car](cars-per-household-07202.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07202>
+- [Cars per Household in ZIP Code 07302 (Jersey City, NJ): 45.1% Have No Car](cars-per-household-07302.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07302>
+- [Cars per Household in ZIP Code 07304 (Jersey City, NJ): 41.9% Have No Car](cars-per-household-07304.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07304>
+- [Cars per Household in ZIP Code 07305 (Jersey City, NJ): 26.7% Have No Car](cars-per-household-07305.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07305>
+- [Cars per Household in ZIP Code 07306 (Jersey City, NJ): 47.1% Have No Car](cars-per-household-07306.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07306>
+- [Cars per Household in ZIP Code 07307 (Jersey City, NJ): 33.5% Have No Car](cars-per-household-07307.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07307>
+- [Cars per Household in ZIP Code 07470 (Wayne, NJ): 4.0% Have No Car](cars-per-household-07470.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07470>
+- [Cars per Household in ZIP Code 07501 (Paterson, NJ): 38.3% Have No Car](cars-per-household-07501.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07501>
+- [Cars per Household in ZIP Code 07601 (Hackensack, NJ): 13.6% Have No Car](cars-per-household-07601.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07601>
+- [Cars per Household in ZIP Code 07726 (Englishtown, NJ): 4.4% Have No Car](cars-per-household-07726.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07726>
+- [Cars per Household in ZIP Code 07728 (Freehold, NJ): 9.5% Have No Car](cars-per-household-07728.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07728>
+- [Cars per Household in ZIP Code 07731 (Howell, NJ): 3.0% Have No Car](cars-per-household-07731.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07731>
+- [Cars per Household in ZIP Code 07740 (Long Branch, NJ): 10.9% Have No Car](cars-per-household-07740.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07740>
+- [Cars per Household in ZIP Code 07747 (Matawan, NJ): 4.4% Have No Car](cars-per-household-07747.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07747>
+- [Cars per Household in ZIP Code 07753 (Neptune, NJ): 10.5% Have No Car](cars-per-household-07753.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07753>
+- [Cars per Household in ZIP Code 07960 (Morristown, NJ): 6.0% Have No Car](cars-per-household-07960.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07960>
+- [Cars per Household in ZIP Code 08012 (Blackwood, NJ): 6.8% Have No Car](cars-per-household-08012.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08012>
+- [Cars per Household in ZIP Code 08016 (Burlington, NJ): 8.5% Have No Car](cars-per-household-08016.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08016>
+- [Cars per Household in ZIP Code 08021 (Clementon, NJ): 10.6% Have No Car](cars-per-household-08021.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08021>
+- [Cars per Household in ZIP Code 08081 (Sicklerville, NJ): 6.3% Have No Car](cars-per-household-08081.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08081>
+- [Cars per Household in ZIP Code 08094 (Williamstown, NJ): 3.5% Have No Car](cars-per-household-08094.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08094>
+- [Cars per Household in ZIP Code 08096 (Deptford, NJ): 7.7% Have No Car](cars-per-household-08096.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08096>
+- [Cars per Household in ZIP Code 08234 (Egg Harbor Township, NJ)](cars-per-household-08234.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08234>
+- [Cars per Household in ZIP Code 08302 (Bridgeton, NJ): 9.8% Have No Car](cars-per-household-08302.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08302>
+- [Cars per Household in ZIP Code 08332 (Millville, NJ): 14.1% Have No Car](cars-per-household-08332.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08332>
+- [Cars per Household in ZIP Code 08360 (Vineland, NJ): 9.6% Have No Car](cars-per-household-08360.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08360>
+- [Cars per Household in ZIP Code 08401 (Atlantic City, NJ): 38.5% Have No Car](cars-per-household-08401.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08401>
+- [Cars per Household in ZIP Code 08527 (Jackson, NJ): 5.8% Have No Car](cars-per-household-08527.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08527>
+- [Cars per Household in ZIP Code 08618 (Trenton, NJ): 21.9% Have No Car](cars-per-household-08618.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08618>
+- [Cars per Household in ZIP Code 08701 (Lakewood, NJ): 8.7% Have No Car](cars-per-household-08701.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08701>
+- [Cars per Household in ZIP Code 08723 (Brick, NJ): 4.6% Have No Car](cars-per-household-08723.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08723>
+- [Cars per Household in ZIP Code 08724 (Brick, NJ): 3.9% Have No Car](cars-per-household-08724.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08724>
+- [Cars per Household in ZIP Code 08753 (Toms River, NJ): 4.6% Have No Car](cars-per-household-08753.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08753>
+- [Cars per Household in ZIP Code 08757 (Toms River, NJ): 8.9% Have No Car](cars-per-household-08757.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08757>
+- [Cars per Household in ZIP Code 08807 (Bridgewater, NJ): 3.4% Have No Car](cars-per-household-08807.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08807>
+- [Cars per Household in ZIP Code 08816 (East Brunswick, NJ): 4.4% Have No Car](cars-per-household-08816.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08816>
+- [Cars per Household in ZIP Code 08817 (Edison, NJ): 6.2% Have No Car](cars-per-household-08817.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08817>
+- [Cars per Household in ZIP Code 08831 (Monroe Township, NJ): 6.1% Have No Car](cars-per-household-08831.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08831>
+- [Cars per Household in ZIP Code 08844 (Hillsborough, NJ): 3.1% Have No Car](cars-per-household-08844.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08844>
+- [Cars per Household in ZIP Code 08854 (Piscataway, NJ): 5.6% Have No Car](cars-per-household-08854.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08854>
+- [Cars per Household in ZIP Code 08857 (Old Bridge, NJ): 7.5% Have No Car](cars-per-household-08857.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08857>
+- [Cars per Household in ZIP Code 08861 (Perth Amboy, NJ): 19.8% Have No Car](cars-per-household-08861.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08861>
+- [Cars per Household in ZIP Code 08873 (Somerset, NJ): 4.4% Have No Car](cars-per-household-08873.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08873>
+- [Cars per Household in ZIP Code 08901 (New Brunswick, NJ): 26.4% Have No Car](cars-per-household-08901.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08901>
+- [Cars per Household in ZIP Code 08902 (North Brunswick, NJ): 7.2% Have No Car](cars-per-household-08902.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08902>
+- [Cars per Household in ZIP Code 10002 (New York, NY): 80.7% Have No Car](cars-per-household-10002.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/10002>
+- [Cars per Household in ZIP Code 10003 (New York, NY): 80.5% Have No Car](cars-per-household-10003.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/10003>
+- [Cars per Household in ZIP Code 10025 (New York, NY): 75.4% Have No Car](cars-per-household-10025.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/10025>
+- [Cars per Household in ZIP Code 10027 (New York, NY): 76.3% Have No Car](cars-per-household-10027.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/10027>
+- [Cars per Household in ZIP Code 10029 (New York, NY): 85.1% Have No Car](cars-per-household-10029.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/10029>
+- [Cars per Household in ZIP Code 10031 (New York, NY): 75.4% Have No Car](cars-per-household-10031.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/10031>
+- [Cars per Household in ZIP Code 10032 (New York, NY): 84.0% Have No Car](cars-per-household-10032.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/10032>
+- [Cars per Household in ZIP Code 10033 (New York, NY): 75.8% Have No Car](cars-per-household-10033.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/10033>
+- [Cars per Household in ZIP Code 10128 (New York, NY): 75.2% Have No Car](cars-per-household-10128.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/10128>
+- [Cars per Household in ZIP Code 10306 (Staten Island, NY): 14.2% Have No Car](cars-per-household-10306.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/10306>
+- [Cars per Household in ZIP Code 10312 (Staten Island, NY): 6.5% Have No Car](cars-per-household-10312.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/10312>
+- [Cars per Household in ZIP Code 10453 (Bronx, NY): 76.4% Have No Car](cars-per-household-10453.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/10453>
+- [Cars per Household in ZIP Code 10456 (Bronx, NY): 74.3% Have No Car](cars-per-household-10456.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/10456>
+- [Cars per Household in ZIP Code 10457 (Bronx, NY): 73.5% Have No Car](cars-per-household-10457.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/10457>
+- [Cars per Household in ZIP Code 10458 (Bronx, NY): 72.2% Have No Car](cars-per-household-10458.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/10458>
+- [Cars per Household in ZIP Code 10460 (Bronx, NY): 71.2% Have No Car](cars-per-household-10460.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/10460>
+- [Cars per Household in ZIP Code 10462 (Bronx, NY): 58.4% Have No Car](cars-per-household-10462.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/10462>
+- [Cars per Household in ZIP Code 10466 (Bronx, NY): 42.1% Have No Car](cars-per-household-10466.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/10466>
+- [Cars per Household in ZIP Code 10467 (Bronx, NY): 64.0% Have No Car](cars-per-household-10467.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/10467>
+- [Cars per Household in ZIP Code 10468 (Bronx, NY): 70.7% Have No Car](cars-per-household-10468.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/10468>
+- [Cars per Household in ZIP Code 10473 (Bronx, NY): 44.9% Have No Car](cars-per-household-10473.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/10473>
+- [Cars per Household in ZIP Code 10701 (Yonkers, NY): 33.0% Have No Car](cars-per-household-10701.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/10701>
+- [Cars per Household in ZIP Code 10940 (Middletown, NY): 12.2% Have No Car](cars-per-household-10940.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/10940>
+- [Cars per Household in ZIP Code 10950 (Monroe, NY): 20.6% Have No Car](cars-per-household-10950.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/10950>
+- [Cars per Household in ZIP Code 10977 (Spring Valley, NY): 19.6% Have No Car](cars-per-household-10977.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/10977>
+- [Cars per Household in ZIP Code 11201 (Brooklyn, NY): 68.0% Have No Car](cars-per-household-11201.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11201>
+- [Cars per Household in ZIP Code 11203 (Brooklyn, NY): 52.3% Have No Car](cars-per-household-11203.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11203>
+- [Cars per Household in ZIP Code 11204 (Brooklyn, NY): 44.5% Have No Car](cars-per-household-11204.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11204>
+- [Cars per Household in ZIP Code 11206 (Brooklyn, NY): 71.2% Have No Car](cars-per-household-11206.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11206>
+- [Cars per Household in ZIP Code 11207 (Brooklyn, NY): 60.6% Have No Car](cars-per-household-11207.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11207>
+- [Cars per Household in ZIP Code 11211 (Brooklyn, NY): 67.4% Have No Car](cars-per-household-11211.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11211>
+- [Cars per Household in ZIP Code 11212 (Brooklyn, NY): 71.5% Have No Car](cars-per-household-11212.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11212>
+- [Cars per Household in ZIP Code 11213 (Brooklyn, NY): 68.2% Have No Car](cars-per-household-11213.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11213>
+- [Cars per Household in ZIP Code 11214 (Brooklyn, NY): 44.1% Have No Car](cars-per-household-11214.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11214>
+- [Cars per Household in ZIP Code 11215 (Brooklyn, NY): 49.2% Have No Car](cars-per-household-11215.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11215>
+- [Cars per Household in ZIP Code 11216 (Brooklyn, NY): 67.5% Have No Car](cars-per-household-11216.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11216>
+- [Cars per Household in ZIP Code 11218 (Brooklyn, NY): 49.7% Have No Car](cars-per-household-11218.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11218>
+- [Cars per Household in ZIP Code 11219 (Brooklyn, NY): 53.4% Have No Car](cars-per-household-11219.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11219>
+- [Cars per Household in ZIP Code 11220 (Brooklyn, NY): 62.0% Have No Car](cars-per-household-11220.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11220>
+- [Cars per Household in ZIP Code 11225 (Brooklyn, NY): 65.0% Have No Car](cars-per-household-11225.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11225>
+- [Cars per Household in ZIP Code 11226 (Brooklyn, NY): 67.2% Have No Car](cars-per-household-11226.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11226>
+- [Cars per Household in ZIP Code 11229 (Brooklyn, NY): 42.5% Have No Car](cars-per-household-11229.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11229>
+- [Cars per Household in ZIP Code 11230 (Brooklyn, NY): 47.5% Have No Car](cars-per-household-11230.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11230>
+- [Cars per Household in ZIP Code 11233 (Brooklyn, NY): 60.3% Have No Car](cars-per-household-11233.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11233>
+- [Cars per Household in ZIP Code 11234 (Brooklyn, NY): 26.1% Have No Car](cars-per-household-11234.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11234>
+- [Cars per Household in ZIP Code 11236 (Brooklyn, NY): 36.4% Have No Car](cars-per-household-11236.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11236>
+- [Cars per Household in ZIP Code 11238 (Brooklyn, NY): 64.3% Have No Car](cars-per-household-11238.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11238>
+- [Cars per Household in ZIP Code 11355 (Flushing, NY): 49.7% Have No Car](cars-per-household-11355.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11355>
+- [Cars per Household in ZIP Code 11373 (Elmhurst, NY): 59.2% Have No Car](cars-per-household-11373.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11373>
+- [Cars per Household in ZIP Code 11375 (Forest Hills, NY): 42.7% Have No Car](cars-per-household-11375.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11375>
+- [Cars per Household in ZIP Code 11377 (Woodside, NY): 53.1% Have No Car](cars-per-household-11377.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11377>
+- [Cars per Household in ZIP Code 11385 (Ridgewood, NY): 44.2% Have No Car](cars-per-household-11385.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11385>
+- [Cars per Household in ZIP Code 11432 (Jamaica, NY): 43.4% Have No Car](cars-per-household-11432.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11432>
+- [Cars per Household in ZIP Code 11434 (Jamaica, NY): 27.6% Have No Car](cars-per-household-11434.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11434>
+- [Cars per Household in ZIP Code 11435 (Jamaica, NY): 40.0% Have No Car](cars-per-household-11435.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11435>
+- [Cars per Household in ZIP Code 11550 (Hempstead, NY): 22.8% Have No Car](cars-per-household-11550.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11550>
+- [Cars per Household in ZIP Code 11691 (Far Rockaway, NY): 46.3% Have No Car](cars-per-household-11691.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11691>
+- [Cars per Household in ZIP Code 11706 (Bay Shore, NY): 7.5% Have No Car](cars-per-household-11706.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/11706>
+- [Cars per Household in ZIP Code 14221 (Buffalo, NY): 7.7% Have No Car](cars-per-household-14221.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/14221>
+- [Cars per Household in ZIP Code 14580 (Webster, NY): 5.5% Have No Car](cars-per-household-14580.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/14580>
+- [Cars per Household in ZIP Code 14850 (Ithaca, NY): 17.8% Have No Car](cars-per-household-14850.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/14850>
+- [Cars per Household in ZIP Code 15068 (New Kensington, PA): 11.1% Have No Car](cars-per-household-15068.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/15068>
+- [Cars per Household in ZIP Code 15108 (Coraopolis, PA): 5.0% Have No Car](cars-per-household-15108.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/15108>
+- [Cars per Household in ZIP Code 15235 (Pittsburgh, PA): 9.3% Have No Car](cars-per-household-15235.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/15235>
+- [Cars per Household in ZIP Code 15237 (Pittsburgh, PA): 3.9% Have No Car](cars-per-household-15237.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/15237>
+- [Cars per Household in ZIP Code 15301 (Washington, PA): 11.0% Have No Car](cars-per-household-15301.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/15301>
+- [Cars per Household in ZIP Code 15317 (Canonsburg, PA): 3.5% Have No Car](cars-per-household-15317.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/15317>
+- [Cars per Household in ZIP Code 16001 (Butler, PA): 11.7% Have No Car](cars-per-household-16001.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/16001>
+- [Cars per Household in ZIP Code 16066 (Cranberry Township, PA)](cars-per-household-16066.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/16066>
+- [Cars per Household in ZIP Code 16801 (State College, PA): 17.1% Have No Car](cars-per-household-16801.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/16801>
+- [Cars per Household in ZIP Code 17011 (Camp Hill, PA): 5.6% Have No Car](cars-per-household-17011.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/17011>
+- [Cars per Household in ZIP Code 17013 (Carlisle, PA): 7.0% Have No Car](cars-per-household-17013.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/17013>
+- [Cars per Household in ZIP Code 17042 (Lebanon, PA): 5.8% Have No Car](cars-per-household-17042.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/17042>
+- [Cars per Household in ZIP Code 17055 (Mechanicsburg, PA): 4.8% Have No Car](cars-per-household-17055.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/17055>
+- [Cars per Household in ZIP Code 17111 (Harrisburg, PA): 6.9% Have No Car](cars-per-household-17111.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/17111>
+- [Cars per Household in ZIP Code 17112 (Harrisburg, PA): 3.3% Have No Car](cars-per-household-17112.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/17112>
+- [Cars per Household in ZIP Code 17403 (York, PA): 9.6% Have No Car](cars-per-household-17403.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/17403>
+- [Cars per Household in ZIP Code 17404 (York, PA): 6.1% Have No Car](cars-per-household-17404.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/17404>
+- [Cars per Household in ZIP Code 17522 (Ephrata, PA): 6.5% Have No Car](cars-per-household-17522.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/17522>
+- [Cars per Household in ZIP Code 17543 (Lititz, PA): 5.9% Have No Car](cars-per-household-17543.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/17543>
+- [Cars per Household in ZIP Code 17601 (Lancaster, PA): 3.3% Have No Car](cars-per-household-17601.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/17601>
+- [Cars per Household in ZIP Code 17602 (Lancaster, PA): 10.4% Have No Car](cars-per-household-17602.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/17602>
+- [Cars per Household in ZIP Code 17603 (Lancaster, PA): 8.6% Have No Car](cars-per-household-17603.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/17603>
+- [Cars per Household in ZIP Code 17701 (Williamsport, PA): 16.1% Have No Car](cars-per-household-17701.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/17701>
+- [Cars per Household in ZIP Code 18015 (Bethlehem, PA): 14.4% Have No Car](cars-per-household-18015.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/18015>
+- [Cars per Household in ZIP Code 18017 (Bethlehem, PA): 7.5% Have No Car](cars-per-household-18017.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/18017>
+- [Cars per Household in ZIP Code 18104 (Allentown, PA): 6.8% Have No Car](cars-per-household-18104.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/18104>
+- [Cars per Household in ZIP Code 18702 (Wilkes Barre, PA): 14.6% Have No Car](cars-per-household-18702.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/18702>
+- [Cars per Household in ZIP Code 18951 (Quakertown, PA): 4.3% Have No Car](cars-per-household-18951.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/18951>
+- [Cars per Household in ZIP Code 18966 (Southampton, PA): 3.6% Have No Car](cars-per-household-18966.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/18966>
+- [Cars per Household in ZIP Code 18974 (Warminster, PA): 6.5% Have No Car](cars-per-household-18974.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/18974>
+- [Cars per Household in ZIP Code 19013 (Chester, PA): 29.2% Have No Car](cars-per-household-19013.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/19013>
+- [Cars per Household in ZIP Code 19020 (Bensalem, PA): 7.5% Have No Car](cars-per-household-19020.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/19020>
+- [Cars per Household in ZIP Code 19047 (Langhorne, PA): 5.9% Have No Car](cars-per-household-19047.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/19047>
+- [Cars per Household in ZIP Code 19063 (Media, PA): 5.0% Have No Car](cars-per-household-19063.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/19063>
+- [Cars per Household in ZIP Code 19083 (Havertown, PA): 3.5% Have No Car](cars-per-household-19083.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/19083>
+- [Cars per Household in ZIP Code 19104 (Philadelphia, PA): 50.2% Have No Car](cars-per-household-19104.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/19104>
+- [Cars per Household in ZIP Code 19111 (Philadelphia, PA): 15.3% Have No Car](cars-per-household-19111.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/19111>
+- [Cars per Household in ZIP Code 19115 (Philadelphia, PA): 13.4% Have No Car](cars-per-household-19115.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/19115>
+- [Cars per Household in ZIP Code 19116 (Philadelphia, PA): 10.9% Have No Car](cars-per-household-19116.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/19116>
+- [Cars per Household in ZIP Code 19120 (Philadelphia, PA): 20.5% Have No Car](cars-per-household-19120.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/19120>
+- [Cars per Household in ZIP Code 19124 (Philadelphia, PA): 28.0% Have No Car](cars-per-household-19124.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/19124>
+- [Cars per Household in ZIP Code 19128 (Philadelphia, PA): 8.9% Have No Car](cars-per-household-19128.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/19128>
+- [Cars per Household in ZIP Code 19131 (Philadelphia, PA): 31.2% Have No Car](cars-per-household-19131.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/19131>
+- [Cars per Household in ZIP Code 19136 (Philadelphia, PA): 15.2% Have No Car](cars-per-household-19136.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/19136>
+- [Cars per Household in ZIP Code 19139 (Philadelphia, PA): 40.5% Have No Car](cars-per-household-19139.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/19139>
+- [Cars per Household in ZIP Code 19140 (Philadelphia, PA): 44.4% Have No Car](cars-per-household-19140.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/19140>
+- [Cars per Household in ZIP Code 19143 (Philadelphia, PA): 32.3% Have No Car](cars-per-household-19143.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/19143>
+- [Cars per Household in ZIP Code 19144 (Philadelphia, PA): 30.5% Have No Car](cars-per-household-19144.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/19144>
