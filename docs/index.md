@@ -122755,3 +122755,23 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [The Age of Remote Workers in Tooele County, UT: 54.5% Are 25 to 44](age-of-remote-workers-tooele-county-ut.md) — source: <https://www.aptologia.com/us/studies/age-of-remote-workers/tooele-county-ut>
 - [The Age of Remote Workers in Torrington, CT: 46.4% Are 25 to 44](age-of-remote-workers-torrington-ct.md) — source: <https://www.aptologia.com/us/studies/age-of-remote-workers/torrington-ct>
 - [The Age of Remote Workers in Travilah, MD: 23.6% Are 25 to 44](age-of-remote-workers-travilah-md.md) — source: <https://www.aptologia.com/us/studies/age-of-remote-workers/travilah-md>
+- [Age Distribution in ZIP Code 01001 (Agawam, MA): 26.1% Are 65 or Older](age-distribution-01001.md) — source: <https://www.aptologia.com/us/studies/age-distribution/01001>
+- [Age Distribution in ZIP Code 01002 (Amherst, MA): 16.5% Are 65 or Older](age-distribution-01002.md) — source: <https://www.aptologia.com/us/studies/age-distribution/01002>
+- [Age Distribution in ZIP Code 01003 (Amherst, MA): under 0.1% Are 65 or Older](age-distribution-01003.md) — source: <https://www.aptologia.com/us/studies/age-distribution/01003>
+- [Age Distribution in ZIP Code 01005 (Barre, MA): 19.0% Are 65 or Older](age-distribution-01005.md) — source: <https://www.aptologia.com/us/studies/age-distribution/01005>
+- [Age Distribution in ZIP Code 01007 (Belchertown, MA): 21.0% Are 65 or Older](age-distribution-01007.md) — source: <https://www.aptologia.com/us/studies/age-distribution/01007>
+- [Age Distribution in ZIP Code 01008 (Blandford, MA): 28.9% Are 65 or Older](age-distribution-01008.md) — source: <https://www.aptologia.com/us/studies/age-distribution/01008>
+- [Age Distribution in ZIP Code 01009 (Bondsville, MA): 15.5% Are 65 or Older](age-distribution-01009.md) — source: <https://www.aptologia.com/us/studies/age-distribution/01009>
+- [Age Distribution in ZIP Code 01010 (Brimfield, MA): 22.3% Are 65 or Older](age-distribution-01010.md) — source: <https://www.aptologia.com/us/studies/age-distribution/01010>
+- [Age Distribution in ZIP Code 01011 (Chester, MA): 16.7% Are 65 or Older](age-distribution-01011.md) — source: <https://www.aptologia.com/us/studies/age-distribution/01011>
+- [Age Distribution in ZIP Code 01013 (Chicopee, MA): 15.6% Are 65 or Older](age-distribution-01013.md) — source: <https://www.aptologia.com/us/studies/age-distribution/01013>
+- [Age Distribution in ZIP Code 01022 (Chicopee, MA): 31.4% Are 65 or Older](age-distribution-01022.md) — source: <https://www.aptologia.com/us/studies/age-distribution/01022>
+- [Age Distribution in ZIP Code 01026 (Cummington, MA): 32.5% Are 65 or Older](age-distribution-01026.md) — source: <https://www.aptologia.com/us/studies/age-distribution/01026>
+- [Age Distribution in ZIP Code 01027 (Easthampton, MA): 24.4% Are 65 or Older](age-distribution-01027.md) — source: <https://www.aptologia.com/us/studies/age-distribution/01027>
+- [Age Distribution in ZIP Code 01028 (East Longmeadow, MA)](age-distribution-01028.md) — source: <https://www.aptologia.com/us/studies/age-distribution/01028>
+- [Age Distribution in ZIP Code 01029 (East Otis, MA): 32.3% Are 65 or Older](age-distribution-01029.md) — source: <https://www.aptologia.com/us/studies/age-distribution/01029>
+- [Age Distribution in ZIP Code 01030 (Feeding Hills, MA): 21.6% Are 65 or Older](age-distribution-01030.md) — source: <https://www.aptologia.com/us/studies/age-distribution/01030>
+- [Age Distribution in ZIP Code 01031 (Gilbertville, MA): 13.4% Are 65 or Older](age-distribution-01031.md) — source: <https://www.aptologia.com/us/studies/age-distribution/01031>
+- [Age Distribution in ZIP Code 01032 (Goshen, MA): 29.5% Are 65 or Older](age-distribution-01032.md) — source: <https://www.aptologia.com/us/studies/age-distribution/01032>
+- [Age Distribution in ZIP Code 01033 (Granby, MA): 20.5% Are 65 or Older](age-distribution-01033.md) — source: <https://www.aptologia.com/us/studies/age-distribution/01033>
+- [Age Distribution in ZIP Code 01034 (Granville, MA): 23.9% Are 65 or Older](age-distribution-01034.md) — source: <https://www.aptologia.com/us/studies/age-distribution/01034>
