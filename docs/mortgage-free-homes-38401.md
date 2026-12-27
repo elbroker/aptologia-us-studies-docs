@@ -1,0 +1,84 @@
+---
+title: "Mortgage-Free Homes in ZIP Code 38401 (Columbia, TN): 37.3% Have No Mortgage"
+description: "In ZIP Code 38401 (Columbia, TN), 37.3% of owner-occupied homes have no mortgage. That is 2.1 percentage points below the U.S. share (39.4%). It also "
+---
+
+# Mortgage-Free Homes in ZIP Code 38401 (Columbia, TN): 37.3% Have No Mortgage
+
+In ZIP Code 38401 (Columbia, TN), 37.3% of owner-occupied homes have no mortgage. That is 2.1 percentage points below the U.S. share (39.4%). It also stands…
+
+# Mortgage-Free Homes in ZIP Code 38401 (Columbia, TN)
+
+In ZIP Code 38401 (Columbia, TN), 37.3% of owner-occupied homes have no mortgage. That is 2.1 percentage points below the U.S. share (39.4%).
+
+It also stands out on “One mortgage only”: 56.8%, against 52.8% nationwide.
+
+ZIP 38401 has the 103rd lowest share of 470 Tennessee ZIP codes.
+
+## How it compares
+
+ZIP 38401 37.3% Maury County 37.1% Tennessee 42.1% United States 39.4%
+
+## The full picture in ZIP 38401
+
+The dark line marks the U.S. share.
+
+No mortgage 37.3% One mortgage only 56.8% Mortgage plus second loan 4.9% Home equity loan only 1.0% Group Owner-occupied homes Share Tennessee U.S.
+
+No mortgage 6,932 37.3% 42.1% 39.4%
+
+One mortgage only 10,563 56.8% 51.3% 52.8%
+
+Mortgage plus second loan 904 4.9% 5.2% 6.1%
+
+Home equity loan only 183 1.0% 1.4% 1.7%
+
+## Where ZIP 38401 falls among Tennessee ZIP codes
+
+Each bar counts Tennessee ZIP codes. The purple bar is where ZIP 38401 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 459 Tennessee ZIP codes with 1,000 or more residents, those with a higher median rent tend to have a lower share of homeowners with no mortgage (correlation -0.60). ZIP 38401's median rent is $1,187. Going by that alone, you would expect its share of homeowners with no mortgage to be about 44.5%. It is 37.3%.
+
+↑ Share of homeowners with no mortgage (21.5% to 74.1%) Median rent ($510 to $2,208) → Each dot is one of the Tennessee ZIP codes; 230 of 459 are drawn. The purple dot is ZIP 38401. Two things moving together does not mean one causes the other.
+
+## ZIP 38401's statistical twins
+
+We compared ZIP 38401 with 536 other Tennessee ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 37087.
+
+ZIP code Residents Share of homeowners with no mortgage
+
+ZIP 38401 67,482 37.3%
+
+ZIP 37087 56,655 34.1%
+
+ZIP 37072 32,208 35.2%
+
+ZIP 37918 45,971 41.1%
+
+ZIP 37015 18,988 35.9%
+
+ZIP 37091 24,747 43.9%
+
+## Highest and lowest in Maury County
+
+ZIP code Share of homeowners with no mortgage
+
+ZIP 38451 47.4%
+
+ZIP 38474 45.3%
+
+ZIP 38401 37.3%
+
+ZIP 38482 34.7%
+
+ZIP 37174 22.6%
+
+5 ZIP codes in Maury County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/mortgage-free-homes/38401](https://www.aptologia.com/us/studies/mortgage-free-homes/38401)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

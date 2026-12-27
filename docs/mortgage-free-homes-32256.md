@@ -1,0 +1,108 @@
+---
+title: "Mortgage-Free Homes in ZIP Code 32256 (Jacksonville, FL)"
+description: "In ZIP Code 32256 (Jacksonville, FL), 35.3% of owner-occupied homes have no mortgage. That is 4.1 percentage points below the U.S. share (39.4%). It a"
+---
+
+# Mortgage-Free Homes in ZIP Code 32256 (Jacksonville, FL)
+
+In ZIP Code 32256 (Jacksonville, FL), 35.3% of owner-occupied homes have no mortgage. That is 4.1 percentage points below the U.S. share (39.4%). It also…
+
+In ZIP Code 32256 (Jacksonville, FL), 35.3% of owner-occupied homes have no mortgage. That is 4.1 percentage points below the U.S. share (39.4%).
+
+It also stands out on “One mortgage only”: 61.1%, against 52.8% nationwide.
+
+ZIP 32256 has the 178th lowest share of 880 Florida ZIP codes.
+
+## How it compares
+
+ZIP 32256 35.3% Duval County 35.7% Florida 43.7% United States 39.4%
+
+## The full picture in ZIP 32256
+
+The dark line marks the U.S. share.
+
+No mortgage 35.3% One mortgage only 61.1% Mortgage plus second loan 2.9% Home equity loan only 0.7% Group Owner-occupied homes Share Florida U.S.
+
+No mortgage 3,804 35.3% 43.7% 39.4%
+
+One mortgage only 6,595 61.1% 50.0% 52.8%
+
+Mortgage plus second loan 317 2.9% 4.8% 6.1%
+
+Home equity loan only 74 0.7% 1.4% 1.7%
+
+## Where ZIP 32256 falls among Florida ZIP codes
+
+Each bar counts Florida ZIP codes. The purple bar is where ZIP 32256 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 897 Florida ZIP codes with 1,000 or more residents, those with a higher share of residents 65 or older tend to have a higher share of homeowners with no mortgage (correlation 0.56). ZIP 32256's share of residents 65 or older is 15.5%. Going by that alone, you would expect its share of homeowners with no mortgage to be about 41.6%. It is 35.3%.
+
+↑ Share of homeowners with no mortgage (21.5% to 77.8%) Share of residents 65 or older (6.7% to 60.1%) → Each dot is one of the Florida ZIP codes; 225 of 897 are drawn. The purple dot is ZIP 32256. Two things moving together does not mean one causes the other.
+
+## ZIP 32256's statistical twins
+
+We compared ZIP 32256 with 914 other Florida ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 33616.
+
+ZIP code Residents Share of homeowners with no mortgage
+
+ZIP 32256 58,192 35.3%
+
+ZIP 33616 15,830 36.5%
+
+ZIP 32246 62,562 26.9%
+
+ZIP 32311 21,905 31.8%
+
+ZIP 33611 36,810 34.0%
+
+ZIP 33607 25,291 43.0%
+
+## What else is unusual about ZIP 32256
+
+Measure ZIP 32256 Against U.S. ZIP codes
+
+Share of households that moved in since 2020 53.8% higher than about 99%
+
+Share of homes heated with electricity 93.1% higher than about 98%
+
+Share of homes in buildings with 10 or more units 45.8% higher than about 98%
+
+Share of homes built since 2010 31.7% higher than about 97%
+
+Share of households without internet 1.4% lower than about 95%
+
+Share of commuters traveling an hour or more 1.7% lower than about 95%
+
+## Highest and lowest in Duval County
+
+ZIP code Share of homeowners with no mortgage
+
+ZIP 32254 55.8%
+
+ZIP 32209 55.1%
+
+ZIP 32204 53.7%
+
+ZIP 32208 48.2%
+
+ZIP 32219 44.4%
+
+ZIP 32258 30.4%
+
+ZIP 32225 30.2%
+
+ZIP 32218 29.7%
+
+ZIP 32246 26.9%
+
+ZIP 32222 23.7%
+
+30 ZIP codes in Duval County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/mortgage-free-homes/32256](https://www.aptologia.com/us/studies/mortgage-free-homes/32256)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

@@ -1,0 +1,80 @@
+---
+title: "Mortgage-Free Homes in ZIP Code 39470 (Poplarville, MS)"
+description: "In ZIP Code 39470 (Poplarville, MS), 60.5% of owner-occupied homes have no mortgage. That is 21.2 percentage points above the U.S. share (39.4%). It i"
+---
+
+# Mortgage-Free Homes in ZIP Code 39470 (Poplarville, MS)
+
+In ZIP Code 39470 (Poplarville, MS), 60.5% of owner-occupied homes have no mortgage. That is 21.2 percentage points above the U.S. share (39.4%). It is…
+
+In ZIP Code 39470 (Poplarville, MS), 60.5% of owner-occupied homes have no mortgage. That is 21.2 percentage points above the U.S. share (39.4%).
+
+It is higher than in about 90% of U.S. ZIP codes.
+
+It also stands out on “Mortgage plus second loan”: 1.0%, against 6.1% nationwide.
+
+ZIP 39470 has the 106th highest share of 268 Mississippi ZIP codes.
+
+## How it compares
+
+ZIP 39470 60.5% Pearl River County 56.4% Mississippi 50.6% United States 39.4%
+
+## The full picture in ZIP 39470
+
+The dark line marks the U.S. share.
+
+No mortgage 60.5% One mortgage only 37.8% Mortgage plus second loan 1.0% Home equity loan only 0.7% Group Owner-occupied homes Share Mississippi U.S.
+
+No mortgage 2,345 60.5% 50.6% 39.4%
+
+One mortgage only 1,466 37.8% 44.6% 52.8%
+
+Mortgage plus second loan 37 1.0% 3.6% 6.1%
+
+Home equity loan only 26 0.7% 1.1% 1.7%
+
+## Where ZIP 39470 falls among Mississippi ZIP codes
+
+Each bar counts Mississippi ZIP codes. The purple bar is where ZIP 39470 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 316 Mississippi ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a lower share of homeowners with no mortgage (correlation -0.71). ZIP 39470's median home value is $170,800. Going by that alone, you would expect its share of homeowners with no mortgage to be about 52.3%. It is 60.5%.
+
+↑ Share of homeowners with no mortgage (26.3% to 87.5%) Median home value ($53,000 to $328,000) → Each dot is one of the Mississippi ZIP codes; 158 of 316 are drawn. The purple dot is ZIP 39470. Two things moving together does not mean one causes the other.
+
+## ZIP 39470's statistical twins
+
+We compared ZIP 39470 with 324 other Mississippi ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 39452.
+
+ZIP code Residents Share of homeowners with no mortgage
+
+ZIP 39470 13,926 60.5%
+
+ZIP 39452 29,181 51.3%
+
+ZIP 39466 28,025 55.5%
+
+ZIP 39429 16,320 61.1%
+
+ZIP 39556 6,041 57.7%
+
+ZIP 39667 10,530 59.0%
+
+## What else is unusual about ZIP 39470
+
+Measure ZIP 39470 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 22.6% lower than about 99%
+
+Share of homes heated with electricity 87.7% higher than about 95%
+
+Share of commuters who leave before 6 a.m. 29.2% higher than about 95%
+
+Share of households with only a smartphone 22.9% higher than about 94%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/mortgage-free-homes/39470](https://www.aptologia.com/us/studies/mortgage-free-homes/39470)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
