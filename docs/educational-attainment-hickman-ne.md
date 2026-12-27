@@ -1,0 +1,100 @@
+---
+title: "Educational Attainment in Hickman, NE: 43.2% Hold a Bachelor's"
+description: "In Hickman, NE, 43.2% of adults hold a bachelor's degree or higher. That is 7.5 percentage points above the U.S. share (35.7%). Hickman has the 6th hi"
+---
+
+# Educational Attainment in Hickman, NE: 43.2% Hold a Bachelor's
+
+In Hickman, NE, 43.2% of adults hold a bachelor's degree or higher. That is 7.5 percentage points above the U.S. share (35.7%). Hickman has the 6th highest…
+
+# Educational Attainment in Hickman, NE
+
+In Hickman, NE, 43.2% of adults hold a bachelor's degree or higher. That is 7.5 percentage points above the U.S. share (35.7%).
+
+Hickman has the 6th highest share of 163 Nebraska cities and towns.
+
+It also stands out on “No high school diploma”: 2.1%, against 10.4% nationwide.
+
+## How it compares
+
+Hickman 43.2% Lancaster County 41.9% Nebraska 34.6% United States 35.7%
+
+## The full picture in Hickman
+
+The dark line marks the U.S. share.
+
+No high school diploma 2.1% High school or GED 15.8% Some college, no degree 24.2% Associate's 14.7% Bachelor's 25.8% Master's 13.9% Professional or doctorate 3.5% Group Adults Share Nebraska U.S.
+
+No high school diploma 37 2.1% 7.8% 10.4%
+
+High school or GED 283 15.8% 25.0% 26.0%
+
+Some college, no degree 433 24.2% 21.6% 19.1%
+
+Associate's 262 14.7% 11.0% 8.8%
+
+Bachelor's 460 25.8% 22.3% 21.6%
+
+Master's 248 13.9% 8.7% 10.1%
+
+Professional or doctorate 63 3.5% 3.6% 4.0%
+
+## Where Hickman falls among Nebraska cities and towns
+
+Each bar counts Nebraska cities and towns. The purple bar is where Hickman falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 119 Nebraska cities and towns with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a higher share of adults with a bachelor's degree (correlation 0.72). Hickman's share of workers in management, science and arts is 49.7%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 37.6%. It is 43.2%.
+
+↑ Share of adults with a bachelor's degree (9.0% to 50.4%) Share of workers in management, science and arts (15.8% to 53.2%) → Each dot is one of the Nebraska cities and towns. The purple dot is Hickman. Two things moving together does not mean one causes the other.
+
+## Hickman's statistical twins
+
+We compared Hickman with 118 other Nebraska cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Gretna.
+
+City or town Residents Share of adults with a bachelor's degree
+
+Hickman 3,004 43.2%
+
+Gretna 9,193 50.4%
+
+Bennet 1,218 47.3%
+
+Waverly 4,440 40.9%
+
+Bennington 2,366 39.0%
+
+Aurora 4,664 33.8%
+
+## What else is unusual about Hickman
+
+Measure Hickman Against U.S. cities and towns
+
+Share of homeowners with no mortgage 18.8% lower than about 98%
+
+Share of homes built since 2010 34.7% higher than about 97%
+
+Share of homes with four or more bedrooms 47.7% higher than about 94%
+
+## Highest and lowest in Lancaster County
+
+City or town Share of adults with a bachelor's degree
+
+Bennet 47.3%
+
+Hickman 43.2%
+
+Lincoln 41.8%
+
+Waverly 40.9%
+
+Walton 24.6%
+
+5 cities and towns in Lancaster County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/hickman-ne](https://www.aptologia.com/us/studies/educational-attainment/hickman-ne)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
