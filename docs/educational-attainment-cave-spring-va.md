@@ -1,0 +1,94 @@
+---
+title: "Educational Attainment in Cave Spring, VA: 48.8% Hold a Bachelor's"
+description: "In Cave Spring, VA, 48.8% of adults hold a bachelor's degree or higher. That is 13.1 percentage points above the U.S. share (35.7%). It also stands ou"
+---
+
+# Educational Attainment in Cave Spring, VA: 48.8% Hold a Bachelor's
+
+In Cave Spring, VA, 48.8% of adults hold a bachelor's degree or higher. That is 13.1 percentage points above the U.S. share (35.7%). It also stands out on…
+
+# Educational Attainment in Cave Spring, VA
+
+In Cave Spring, VA, 48.8% of adults hold a bachelor's degree or higher. That is 13.1 percentage points above the U.S. share (35.7%).
+
+It also stands out on “No high school diploma”: 4.0%, against 10.4% nationwide.
+
+Cave Spring has the 131st highest share of 427 Virginia cities and towns.
+
+## How it compares
+
+Cave Spring 48.8% Roanoke County 37.1% Virginia 42.2% United States 35.7%
+
+## The full picture in Cave Spring
+
+The dark line marks the U.S. share.
+
+No high school diploma 4.0% High school or GED 21.4% Some college, no degree 15.5% Associate's 10.3% Bachelor's 30.4% Master's 11.8% Professional or doctorate 6.5% Group Adults Share Virginia U.S.
+
+No high school diploma 755 4.0% 8.4% 10.4%
+
+High school or GED 3,987 21.4% 23.9% 26.0%
+
+Some college, no degree 2,894 15.5% 17.7% 19.1%
+
+Associate's 1,919 10.3% 7.8% 8.8%
+
+Bachelor's 5,674 30.4% 23.7% 21.6%
+
+Master's 2,209 11.8% 13.7% 10.1%
+
+Professional or doctorate 1,222 6.5% 4.8% 4.0%
+
+## Where Cave Spring falls among Virginia cities and towns
+
+Each bar counts Virginia cities and towns. The purple bar is where Cave Spring falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 379 Virginia cities and towns with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a higher share of adults with a bachelor's degree (correlation 0.91). Cave Spring's share of workers in management, science and arts is 50.4%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 45.7%. It is 48.8%, close to what you would expect.
+
+↑ Share of adults with a bachelor's degree (6.2% to 85.3%) Share of workers in management, science and arts (16.2% to 81.1%) → Each dot is one of the Virginia cities and towns; 190 of 379 are drawn. The purple dot is Cave Spring. Two things moving together does not mean one causes the other.
+
+## Cave Spring's statistical twins
+
+We compared Cave Spring with 378 other Virginia cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Tuckahoe.
+
+City or town Residents Share of adults with a bachelor's degree
+
+Cave Spring 25,742 48.8%
+
+Tuckahoe 49,183 56.6%
+
+Salem 25,618 33.0%
+
+Glen Allen 17,551 45.8%
+
+Hollins 17,097 26.1%
+
+Bon Air 16,904 55.2%
+
+## What else is unusual about Cave Spring
+
+Measure Cave Spring Against U.S. cities and towns
+
+Share of commuters who leave before 6 a.m. 4.7% lower than about 95%
+
+## Highest and lowest in Roanoke County
+
+City or town Share of adults with a bachelor's degree
+
+Cave Spring 48.8%
+
+Hollins 26.1%
+
+Vinton 18.4%
+
+Glenvar 16.4%
+
+4 cities and towns in Roanoke County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/cave-spring-va](https://www.aptologia.com/us/studies/educational-attainment/cave-spring-va)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
