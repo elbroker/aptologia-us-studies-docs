@@ -1,0 +1,92 @@
+---
+title: "The Age of Remote Workers in ZIP Code 19713 (Newark, DE): 50.1% Are 25 to 44"
+description: "In ZIP Code 19713 (Newark, DE), 50.1% of people who work from home are 25 to 44. That is 2.7 percentage points above the U.S. share (47.3%). ZIP 19713"
+---
+
+# The Age of Remote Workers in ZIP Code 19713 (Newark, DE): 50.1% Are 25 to 44
+
+In ZIP Code 19713 (Newark, DE), 50.1% of people who work from home are 25 to 44. That is 2.7 percentage points above the U.S. share (47.3%). ZIP 19713 has…
+
+# The Age of Remote Workers in ZIP Code 19713 (Newark, DE)
+
+In ZIP Code 19713 (Newark, DE), 50.1% of people who work from home are 25 to 44. That is 2.7 percentage points above the U.S. share (47.3%).
+
+ZIP 19713 has the 9th highest share of 34 Delaware ZIP codes.
+
+## How it compares
+
+ZIP 19713 50.1% New Castle County 46.1% Delaware 42.1% United States 47.3%
+
+## The full picture in ZIP 19713
+
+The dark line marks the U.S. share.
+
+16–24 4.3% 25–44 50.1% 45–54 21.4% 55–59 12.7% 60–64 6.3% 65 and older 5.2% Group People Share Delaware U.S.
+
+16–24 108 4.3% 5.1% 6.4%
+
+25–44 1,260 50.1% 42.1% 47.3%
+
+45–54 538 21.4% 21.1% 21.5%
+
+55–59 319 12.7% 11.7% 9.5%
+
+60–64 159 6.3% 10.0% 7.8%
+
+65 and older 132 5.2% 10.0% 7.6%
+
+## The pattern behind it
+
+Across 49 Delaware ZIP codes with 1,000 or more residents, those with a higher share of homeowners with no mortgage tend to have a lower share of remote workers aged 25 to 44 (correlation -0.54). ZIP 19713's share of homeowners with no mortgage is 37.7%. Going by that alone, you would expect its share of remote workers aged 25 to 44 to be about 37.5%. It is 50.1%.
+
+↑ Share of remote workers aged 25 to 44 (0.3% to 65.4%) Share of homeowners with no mortgage (19.4% to 53.1%) → Each dot is one of the Delaware ZIP codes. The purple dot is ZIP 19713. Two things moving together does not mean one causes the other.
+
+## ZIP 19713's statistical twins
+
+We compared ZIP 19713 with 52 other Delaware ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 19702.
+
+ZIP code Residents Share of remote workers aged 25 to 44
+
+ZIP 19713 30,747 50.1%
+
+ZIP 19702 55,683 52.3%
+
+ZIP 19720 62,392 43.7%
+
+ZIP 19703 15,460 47.6%
+
+ZIP 19808 39,082 45.0%
+
+ZIP 19809 14,311 53.4%
+
+## Highest and lowest in New Castle County
+
+ZIP code Share of remote workers aged 25 to 44
+
+ZIP 19801 65.4%
+
+ZIP 19806 57.9%
+
+ZIP 19805 56.6%
+
+ZIP 19809 53.4%
+
+ZIP 19702 52.3%
+
+ZIP 19709 42.6%
+
+ZIP 19707 38.0%
+
+ZIP 19803 36.5%
+
+ZIP 19807 34.7%
+
+ZIP 19734 32.5%
+
+19 ZIP codes in New Castle County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-of-remote-workers/19713](https://www.aptologia.com/us/studies/age-of-remote-workers/19713)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
