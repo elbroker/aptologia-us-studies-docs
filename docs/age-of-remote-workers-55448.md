@@ -1,0 +1,94 @@
+---
+title: "The Age of Remote Workers in ZIP Code 55448 (Minneapolis, MN)"
+description: "In ZIP Code 55448 (Minneapolis, MN), 51.5% of people who work from home are 25 to 44. That is 4.1 percentage points above the U.S. share (47.3%). ZIP "
+---
+
+# The Age of Remote Workers in ZIP Code 55448 (Minneapolis, MN)
+
+In ZIP Code 55448 (Minneapolis, MN), 51.5% of people who work from home are 25 to 44. That is 4.1 percentage points above the U.S. share (47.3%). ZIP 55448…
+
+In ZIP Code 55448 (Minneapolis, MN), 51.5% of people who work from home are 25 to 44. That is 4.1 percentage points above the U.S. share (47.3%).
+
+ZIP 55448 has the 59th highest share of 196 Minnesota ZIP codes.
+
+## How it compares
+
+ZIP 55448 51.5% Anoka County 44.1% Minnesota 47.0% United States 47.3%
+
+## The full picture in ZIP 55448
+
+The dark line marks the U.S. share.
+
+16–24 4.9% 25–44 51.5% 45–54 17.5% 55–59 11.8% 60–64 9.5% 65 and older 4.8% Group People Share Minnesota U.S.
+
+16–24 118 4.9% 6.3% 6.4%
+
+25–44 1,229 51.5% 47.0% 47.3%
+
+45–54 418 17.5% 21.7% 21.5%
+
+55–59 282 11.8% 10.1% 9.5%
+
+60–64 227 9.5% 8.3% 7.8%
+
+65 and older 114 4.8% 6.7% 7.6%
+
+## Where ZIP 55448 falls among Minnesota ZIP codes
+
+Each bar counts Minnesota ZIP codes. The purple bar is where ZIP 55448 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 417 Minnesota ZIP codes with 1,000 or more residents, those with a higher share of homes in buildings with 10 or more units tend to have a higher share of remote workers aged 25 to 44 (correlation 0.47). ZIP 55448's share of homes in buildings with 10 or more units is 6.1%. Going by that alone, you would expect its share of remote workers aged 25 to 44 to be about 39.7%. It is 51.5%.
+
+↑ Share of remote workers aged 25 to 44 (13.2% to 71.4%) Share of homes in buildings with 10 or more units (0.0% to 85.2%) → Each dot is one of the Minnesota ZIP codes; 209 of 417 are drawn. The purple dot is ZIP 55448. Two things moving together does not mean one causes the other.
+
+## ZIP 55448's statistical twins
+
+We compared ZIP 55448 with 564 other Minnesota ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 55434.
+
+ZIP code Residents Share of remote workers aged 25 to 44
+
+ZIP 55448 29,005 51.5%
+
+ZIP 55434 33,029 49.3%
+
+ZIP 55014 29,047 38.5%
+
+ZIP 55303 52,614 42.1%
+
+ZIP 55128 29,384 45.5%
+
+ZIP 55076 21,374 44.0%
+
+## Highest and lowest in Anoka County
+
+ZIP code Share of remote workers aged 25 to 44
+
+ZIP 55421 57.9%
+
+ZIP 55070 57.9%
+
+ZIP 55448 51.5%
+
+ZIP 55434 49.3%
+
+ZIP 55433 47.2%
+
+ZIP 55304 40.2%
+
+ZIP 55025 38.5%
+
+ZIP 55014 38.5%
+
+ZIP 55011 30.4%
+
+ZIP 55092 22.4%
+
+13 ZIP codes in Anoka County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-of-remote-workers/55448](https://www.aptologia.com/us/studies/age-of-remote-workers/55448)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
