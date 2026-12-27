@@ -1,0 +1,90 @@
+---
+title: "Commute Time in Brewster County, TX: 4.4% Travel an Hour or More"
+description: "In Brewster County, TX, 4.4% of commuters travel an hour or more each way. That is 4.1 percentage points below the U.S. share (8.6%). It also stands o"
+---
+
+# Commute Time in Brewster County, TX: 4.4% Travel an Hour or More
+
+In Brewster County, TX, 4.4% of commuters travel an hour or more each way. That is 4.1 percentage points below the U.S. share (8.6%). It also stands out on…
+
+# Commute Time in Brewster County, TX
+
+In Brewster County, TX, 4.4% of commuters travel an hour or more each way. That is 4.1 percentage points below the U.S. share (8.6%).
+
+It also stands out on “Under 10 minutes”: 54.8%, against 12.7% nationwide.
+
+Brewster County has the 30th lowest share of 242 Texas counties.
+
+## How it compares
+
+Brewster County 4.4% Texas 8.2% United States 8.6%
+
+## The full picture in Brewster County
+
+The dark line marks the U.S. share.
+
+Under 10 minutes 54.8% 10–19 17.4% 20–29 11.8% 30–44 11.3% 45–59 0.3% 60–89 3.5% 90 or more 1.0% Group Workers Share Texas U.S.
+
+Under 10 minutes 2,356 54.8% 11.8% 12.7%
+
+10–19 749 17.4% 28.3% 28.7%
+
+20–29 506 11.8% 20.8% 21.3%
+
+30–44 486 11.3% 22.3% 20.8%
+
+45–59 11 0.3% 8.7% 8.0%
+
+60–89 149 3.5% 5.8% 5.8%
+
+90 or more 41 1.0% 2.4% 2.7%
+
+## Where Brewster County falls among Texas counties
+
+Each bar counts Texas counties. The purple bar is where Brewster County falls. The ends group the lowest and highest 1%.
+
+## Brewster County's statistical twins
+
+We compared Brewster County with 244 other Texas counties across up to 35 measures of housing, income, work and daily life. The closest match is Bowie County.
+
+County Residents Share of commuters traveling an hour or more
+
+Brewster County 9,503 4.4%
+
+Bowie County 92,115 4.0%
+
+Tom Green County 119,577 6.9%
+
+Kerr County 53,489 6.6%
+
+Brown County 38,347 5.0%
+
+Lamar County 50,669 5.6%
+
+## What else is unusual about Brewster County
+
+Measure Brewster County Against U.S. counties
+
+Share of homes with four or more bedrooms 7.3% lower than about 99%
+
+Share of one-person households 40.5% higher than about 99%
+
+Share of remote workers aged 25 to 44 24.2% lower than about 98%
+
+Share of households that moved in since 2020 31.1% higher than about 96%
+
+Share of adults with a bachelor's degree 45.5% higher than about 95%
+
+## Cities and towns in Brewster County
+
+City or town Residents Share of commuters traveling an hour or more
+
+Alpine 6,014 3.4%
+
+Marathon 283 28.8%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/commute-time/brewster-county-tx](https://www.aptologia.com/us/studies/commute-time/brewster-county-tx)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
