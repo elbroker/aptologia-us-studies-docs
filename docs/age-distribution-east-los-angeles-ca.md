@@ -1,0 +1,112 @@
+---
+title: "Age Distribution in East Los Angeles, CA: 11.7% Are 65 or Older"
+description: "In East Los Angeles, CA, 11.7% of residents are 65 or older. That is 5.5 percentage points below the U.S. share (17.2%). East Los Angeles has the 254t"
+---
+
+# Age Distribution in East Los Angeles, CA: 11.7% Are 65 or Older
+
+In East Los Angeles, CA, 11.7% of residents are 65 or older. That is 5.5 percentage points below the U.S. share (17.2%). East Los Angeles has the 254th…
+
+# Age Distribution in East Los Angeles, CA
+
+In East Los Angeles, CA, 11.7% of residents are 65 or older. That is 5.5 percentage points below the U.S. share (17.2%).
+
+East Los Angeles has the 254th lowest share of 1,212 California cities and towns.
+
+## How it compares
+
+East Los Angeles 11.7% Los Angeles County 15.2% California 15.7% United States 17.2%
+
+## The full picture in East Los Angeles
+
+The dark line marks the U.S. share.
+
+Under 18 24.1% 18–24 10.9% 25–34 15.2% 35–44 14.1% 45–54 13.1% 55–64 10.9% 65–74 6.5% 75–84 3.5% 85 and older 1.6% Group Residents Share California U.S.
+
+Under 18 26,947 24.1% 22.0% 22.0%
+
+18–24 12,196 10.9% 9.1% 9.1%
+
+25–34 17,005 15.2% 14.8% 13.7%
+
+35–44 15,774 14.1% 13.9% 13.2%
+
+45–54 14,589 13.1% 12.5% 12.2%
+
+55–64 12,115 10.9% 12.1% 12.7%
+
+65–74 7,243 6.5% 9.2% 10.2%
+
+75–84 3,962 3.5% 4.6% 5.1%
+
+85 and older 1,816 1.6% 1.9% 1.9%
+
+## Where East Los Angeles falls among California cities and towns
+
+Each bar counts California cities and towns. The purple bar is where East Los Angeles falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 772 California cities and towns with 1,000 or more residents, those with a higher share of vacant homes kept for seasonal use tend to have a higher share of residents 65 or older (correlation 0.54). East Los Angeles's share of vacant homes kept for seasonal use is 6.7%. Going by that alone, you would expect its share of residents 65 or older to be about 15.5%. It is 11.7%, close to what you would expect.
+
+↑ Share of residents 65 or older (5.1% to 52.5%) Share of vacant homes kept for seasonal use (0.0% to 95.8%) → Each dot is one of the California cities and towns; 258 of 772 are drawn. The purple dot is East Los Angeles. Two things moving together does not mean one causes the other.
+
+## East Los Angeles's statistical twins
+
+We compared East Los Angeles with 1,061 other California cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Florence-Graham.
+
+City or town Residents Share of residents 65 or older
+
+East Los Angeles 111,647 11.7%
+
+Florence-Graham 60,690 8.6%
+
+South Gate 91,483 12.4%
+
+Bell 32,476 11.4%
+
+El Monte 106,109 15.4%
+
+Bell Gardens 38,229 9.6%
+
+## What else is unusual about East Los Angeles
+
+Measure East Los Angeles Against U.S. cities and towns
+
+Share of households that rent 66.5% higher than about 99%
+
+Share of adults who are veterans 1.2% lower than about 97%
+
+Share of homes with nine or more rooms 1.8% lower than about 95%
+
+## Highest and lowest in Los Angeles County
+
+City or town Share of residents 65 or older
+
+Rolling Hills 34.3%
+
+Malibu 31.8%
+
+Westlake Village 27.9%
+
+Mayflower Village 27.3%
+
+Palos Verdes Estates 27.2%
+
+Val Verde 8.6%
+
+Cudahy 8.6%
+
+Marina del Rey 6.7%
+
+Littlerock 6.5%
+
+Pepperdine University 3.2%
+
+139 cities and towns in Los Angeles County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/east-los-angeles-ca](https://www.aptologia.com/us/studies/age-distribution/east-los-angeles-ca)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

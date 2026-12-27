@@ -1,0 +1,76 @@
+---
+title: "Age Distribution in Copper River Census Area, AK: 25.9% Are 65 or Older"
+description: "In Copper River Census Area, AK, 25.9% of residents are 65 or older. That is 8.6 percentage points above the U.S. share (17.2%). Copper River Census A"
+---
+
+# Age Distribution in Copper River Census Area, AK: 25.9% Are 65 or Older
+
+In Copper River Census Area, AK, 25.9% of residents are 65 or older. That is 8.6 percentage points above the U.S. share (17.2%). Copper River Census Area has…
+
+# Age Distribution in Copper River Census Area, AK
+
+In Copper River Census Area, AK, 25.9% of residents are 65 or older. That is 8.6 percentage points above the U.S. share (17.2%).
+
+Copper River Census Area has the 4th highest share of 30 Alaska counties.
+
+It also stands out on “65–74”: 18.0%, against 10.2% nationwide.
+
+## How it compares
+
+Copper River Census Area 25.9% Alaska 13.8% United States 17.2%
+
+## The full picture in Copper River Census Area
+
+The dark line marks the U.S. share.
+
+Under 18 26.3% 18–24 3.8% 25–34 5.7% 35–44 8.9% 45–54 11.8% 55–64 17.6% 65–74 18.0% 75–84 6.2% 85 and older 1.7% Group Residents Share Alaska U.S.
+
+Under 18 690 26.3% 24.1% 22.0%
+
+18–24 101 3.8% 9.2% 9.1%
+
+25–34 150 5.7% 15.4% 13.7%
+
+35–44 234 8.9% 14.2% 13.2%
+
+45–54 310 11.8% 11.3% 12.2%
+
+55–64 462 17.6% 11.9% 12.7%
+
+65–74 472 18.0% 9.2% 10.2%
+
+75–84 163 6.2% 3.7% 5.1%
+
+85 and older 44 1.7% 0.9% 1.9%
+
+## What else is unusual about Copper River Census Area
+
+Measure Copper River Census Area Against U.S. counties
+
+Share of renters spending 30% or more on rent 25.4% lower than about 99%
+
+Share of homes heated with electricity 4.3% lower than about 99%
+
+Share of adults who are veterans 15.0% higher than about 99%
+
+Share of homes with nine or more rooms 3.4% lower than about 97%
+
+## Cities and towns in Copper River Census Area
+
+City or town Residents Share of residents 65 or older
+
+Glennallen 450 10.2%
+
+Tazlina 365 24.4%
+
+Copper Center 346 18.5%
+
+Kenny Lake 289 19.7%
+
+Gakona 181 23.8%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/copper-river-census-area-ak](https://www.aptologia.com/us/studies/age-distribution/copper-river-census-area-ak)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
