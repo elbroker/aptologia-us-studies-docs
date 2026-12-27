@@ -53662,3 +53662,498 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Household Size in Marion County, TN: 24.9% Live Alone](household-size-marion-county-tn.md) — source: <https://www.aptologia.com/us/studies/household-size/marion-county-tn>
 - [Household Size in Marion, IA: 28.0% Live Alone](household-size-marion-ia.md) — source: <https://www.aptologia.com/us/studies/household-size/marion-ia>
 - [Household Size in Marion, IN: 39.8% Live Alone](household-size-marion-in.md) — source: <https://www.aptologia.com/us/studies/household-size/marion-in>
+- [Household Size in Marlin, TX: 50.6% Live Alone](household-size-marlin-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/marlin-tx>
+- [Household Size in Marquette, MI: 37.9% Live Alone](household-size-marquette-mi.md) — source: <https://www.aptologia.com/us/studies/household-size/marquette-mi>
+- [Household Size in Marrero, LA: 35.9% Live Alone](household-size-marrero-la.md) — source: <https://www.aptologia.com/us/studies/household-size/marrero-la>
+- [Household Size in Marshall County, MS: 27.6% Live Alone](household-size-marshall-county-ms.md) — source: <https://www.aptologia.com/us/studies/household-size/marshall-county-ms>
+- [Household Size in Marshall County, TN: 26.2% Live Alone](household-size-marshall-county-tn.md) — source: <https://www.aptologia.com/us/studies/household-size/marshall-county-tn>
+- [Household Size in Marshall County, WV: 26.5% Live Alone](household-size-marshall-county-wv.md) — source: <https://www.aptologia.com/us/studies/household-size/marshall-county-wv>
+- [Household Size in Martin County, TX: 16.3% Live Alone](household-size-martin-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/martin-county-tx>
+- [Household Size in Martinsville city, VA: 41.2% Live Alone](household-size-martinsville-city-va.md) — source: <https://www.aptologia.com/us/studies/household-size/martinsville-city-va>
+- [Household Size in Marvin, NC: 2.5% Live Alone](household-size-marvin-nc.md) — source: <https://www.aptologia.com/us/studies/household-size/marvin-nc>
+- [Household Size in Mason County, KY: 34.2% Live Alone](household-size-mason-county-ky.md) — source: <https://www.aptologia.com/us/studies/household-size/mason-county-ky>
+- [Household Size in Mason County, WA: 24.3% Live Alone](household-size-mason-county-wa.md) — source: <https://www.aptologia.com/us/studies/household-size/mason-county-wa>
+- [Household Size in Mason County, WV: 29.7% Live Alone](household-size-mason-county-wv.md) — source: <https://www.aptologia.com/us/studies/household-size/mason-county-wv>
+- [Household Size in Mathews County, VA: 36.3% Live Alone](household-size-mathews-county-va.md) — source: <https://www.aptologia.com/us/studies/household-size/mathews-county-va>
+- [Household Size in Mauldin, SC: 28.1% Live Alone](household-size-mauldin-sc.md) — source: <https://www.aptologia.com/us/studies/household-size/mauldin-sc>
+- [Household Size in Maumelle, AR: 24.2% Live Alone](household-size-maumelle-ar.md) — source: <https://www.aptologia.com/us/studies/household-size/maumelle-ar>
+- [Household Size in McAllen, TX: 22.3% Live Alone](household-size-mcallen-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/mcallen-tx>
+- [Household Size in McClain County, OK: 22.6% Live Alone](household-size-mcclain-county-ok.md) — source: <https://www.aptologia.com/us/studies/household-size/mcclain-county-ok>
+- [Household Size in McComb, MS: 44.9% Live Alone](household-size-mccomb-ms.md) — source: <https://www.aptologia.com/us/studies/household-size/mccomb-ms>
+- [Household Size in McCurtain County, OK: 29.3% Live Alone](household-size-mccurtain-county-ok.md) — source: <https://www.aptologia.com/us/studies/household-size/mccurtain-county-ok>
+- [Household Size in McDonough, GA: 29.1% Live Alone](household-size-mcdonough-ga.md) — source: <https://www.aptologia.com/us/studies/household-size/mcdonough-ga>
+- [Household Size in McDowell County, NC: 26.8% Live Alone](household-size-mcdowell-county-nc.md) — source: <https://www.aptologia.com/us/studies/household-size/mcdowell-county-nc>
+- [Household Size in McKean County, PA: 31.2% Live Alone](household-size-mckean-county-pa.md) — source: <https://www.aptologia.com/us/studies/household-size/mckean-county-pa>
+- [Household Size in McKinley County, NM: 24.3% Live Alone](household-size-mckinley-county-nm.md) — source: <https://www.aptologia.com/us/studies/household-size/mckinley-county-nm>
+- [Household Size in McKinney, TX: 20.6% Live Alone](household-size-mckinney-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/mckinney-tx>
+- [Household Size in McMinn County, TN: 25.8% Live Alone](household-size-mcminn-county-tn.md) — source: <https://www.aptologia.com/us/studies/household-size/mcminn-county-tn>
+- [Household Size in McNair, VA: 30.4% Live Alone](household-size-mcnair-va.md) — source: <https://www.aptologia.com/us/studies/household-size/mcnair-va>
+- [Household Size in Meade County, SD: 23.9% Live Alone](household-size-meade-county-sd.md) — source: <https://www.aptologia.com/us/studies/household-size/meade-county-sd>
+- [Household Size in Meadowdale, WA: 9.8% Live Alone](household-size-meadowdale-wa.md) — source: <https://www.aptologia.com/us/studies/household-size/meadowdale-wa>
+- [Household Size in Meagher County, MT: 27.5% Live Alone](household-size-meagher-county-mt.md) — source: <https://www.aptologia.com/us/studies/household-size/meagher-county-mt>
+- [Household Size in Medford, WI: 43.7% Live Alone](household-size-medford-wi.md) — source: <https://www.aptologia.com/us/studies/household-size/medford-wi>
+- [Household Size in Medina, OH: 30.7% Live Alone](household-size-medina-oh.md) — source: <https://www.aptologia.com/us/studies/household-size/medina-oh>
+- [Household Size in Medina, TN: 15.1% Live Alone](household-size-medina-tn.md) — source: <https://www.aptologia.com/us/studies/household-size/medina-tn>
+- [Household Size in Melrose, MA: 30.1% Live Alone](household-size-melrose-ma.md) — source: <https://www.aptologia.com/us/studies/household-size/melrose-ma>
+- [Household Size in Mena, AR: 44.0% Live Alone](household-size-mena-ar.md) — source: <https://www.aptologia.com/us/studies/household-size/mena-ar>
+- [Household Size in Menard County, IL: 27.8% Live Alone](household-size-menard-county-il.md) — source: <https://www.aptologia.com/us/studies/household-size/menard-county-il>
+- [Household Size in Menomonie, WI: 39.7% Live Alone](household-size-menomonie-wi.md) — source: <https://www.aptologia.com/us/studies/household-size/menomonie-wi>
+- [Household Size in Meraux, LA: 19.3% Live Alone](household-size-meraux-la.md) — source: <https://www.aptologia.com/us/studies/household-size/meraux-la>
+- [Household Size in Merced County, CA: 22.7% Live Alone](household-size-merced-county-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/merced-county-ca>
+- [Household Size in Mercer County, WV: 31.9% Live Alone](household-size-mercer-county-wv.md) — source: <https://www.aptologia.com/us/studies/household-size/mercer-county-wv>
+- [Household Size in Meriden, CT: 30.7% Live Alone](household-size-meriden-ct.md) — source: <https://www.aptologia.com/us/studies/household-size/meriden-ct>
+- [Household Size in Meridian, CO: 47.6% Live Alone](household-size-meridian-co.md) — source: <https://www.aptologia.com/us/studies/household-size/meridian-co>
+- [Household Size in Merrimack County, NH: 25.8% Live Alone](household-size-merrimack-county-nh.md) — source: <https://www.aptologia.com/us/studies/household-size/merrimack-county-nh>
+- [Household Size in Mesa, AZ: 27.4% Live Alone](household-size-mesa-az.md) — source: <https://www.aptologia.com/us/studies/household-size/mesa-az>
+- [Household Size in Mesa County, CO: 30.7% Live Alone](household-size-mesa-county-co.md) — source: <https://www.aptologia.com/us/studies/household-size/mesa-county-co>
+- [Household Size in Miami County, IN: 29.2% Live Alone](household-size-miami-county-in.md) — source: <https://www.aptologia.com/us/studies/household-size/miami-county-in>
+- [Household Size in Miami-Dade County, FL: 25.6% Live Alone](household-size-miami-dade-county-fl.md) — source: <https://www.aptologia.com/us/studies/household-size/miami-dade-county-fl>
+- [Household Size in Miami, FL: 37.0% Live Alone](household-size-miami-fl.md) — source: <https://www.aptologia.com/us/studies/household-size/miami-fl>
+- [Household Size in Middlesborough, KY: 39.3% Live Alone](household-size-middlesborough-ky.md) — source: <https://www.aptologia.com/us/studies/household-size/middlesborough-ky>
+- [Household Size in Middlesex County, VA: 29.0% Live Alone](household-size-middlesex-county-va.md) — source: <https://www.aptologia.com/us/studies/household-size/middlesex-county-va>
+- [Household Size in Middleton, ID: 23.2% Live Alone](household-size-middleton-id.md) — source: <https://www.aptologia.com/us/studies/household-size/middleton-id>
+- [Household Size in Midland County, TX: 28.0% Live Alone](household-size-midland-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/midland-county-tx>
+- [Household Size in Midvale, UT: 35.5% Live Alone](household-size-midvale-ut.md) — source: <https://www.aptologia.com/us/studies/household-size/midvale-ut>
+- [Household Size in Midwest City, OK: 34.8% Live Alone](household-size-midwest-city-ok.md) — source: <https://www.aptologia.com/us/studies/household-size/midwest-city-ok>
+- [Household Size in Milford, MA: 23.8% Live Alone](household-size-milford-ma.md) — source: <https://www.aptologia.com/us/studies/household-size/milford-ma>
+- [Household Size in Mililani Mauka, HI: 16.2% Live Alone](household-size-mililani-mauka-hi.md) — source: <https://www.aptologia.com/us/studies/household-size/mililani-mauka-hi>
+- [Household Size in Mililani Town, HI: 16.7% Live Alone](household-size-mililani-town-hi.md) — source: <https://www.aptologia.com/us/studies/household-size/mililani-town-hi>
+- [Household Size in Miller County, GA: 30.2% Live Alone](household-size-miller-county-ga.md) — source: <https://www.aptologia.com/us/studies/household-size/miller-county-ga>
+- [Household Size in Milliken, CO: 9.3% Live Alone](household-size-milliken-co.md) — source: <https://www.aptologia.com/us/studies/household-size/milliken-co>
+- [Household Size in Millington, TN: 28.7% Live Alone](household-size-millington-tn.md) — source: <https://www.aptologia.com/us/studies/household-size/millington-tn>
+- [Household Size in Milton, DE: 30.7% Live Alone](household-size-milton-de.md) — source: <https://www.aptologia.com/us/studies/household-size/milton-de>
+- [Household Size in Milton, VT: 29.1% Live Alone](household-size-milton-vt.md) — source: <https://www.aptologia.com/us/studies/household-size/milton-vt>
+- [Household Size in Milton, WV: 28.0% Live Alone](household-size-milton-wv.md) — source: <https://www.aptologia.com/us/studies/household-size/milton-wv>
+- [Household Size in Miner County, SD: 31.0% Live Alone](household-size-miner-county-sd.md) — source: <https://www.aptologia.com/us/studies/household-size/miner-county-sd>
+- [Household Size in Mineral County, NV: 34.2% Live Alone](household-size-mineral-county-nv.md) — source: <https://www.aptologia.com/us/studies/household-size/mineral-county-nv>
+- [Household Size in Mineral County, WV: 27.3% Live Alone](household-size-mineral-county-wv.md) — source: <https://www.aptologia.com/us/studies/household-size/mineral-county-wv>
+- [Household Size in Minooka, IL: 13.1% Live Alone](household-size-minooka-il.md) — source: <https://www.aptologia.com/us/studies/household-size/minooka-il>
+- [Household Size in Mint Hill, NC: 18.5% Live Alone](household-size-mint-hill-nc.md) — source: <https://www.aptologia.com/us/studies/household-size/mint-hill-nc>
+- [Household Size in Miramar, FL: 17.7% Live Alone](household-size-miramar-fl.md) — source: <https://www.aptologia.com/us/studies/household-size/miramar-fl>
+- [Household Size in Missoula County, MT: 32.3% Live Alone](household-size-missoula-county-mt.md) — source: <https://www.aptologia.com/us/studies/household-size/missoula-county-mt>
+- [Household Size in Mitchell County, GA: 30.1% Live Alone](household-size-mitchell-county-ga.md) — source: <https://www.aptologia.com/us/studies/household-size/mitchell-county-ga>
+- [Household Size in Mitchell County, IA: 31.7% Live Alone](household-size-mitchell-county-ia.md) — source: <https://www.aptologia.com/us/studies/household-size/mitchell-county-ia>
+- [Household Size in Mobile County, AL: 32.7% Live Alone](household-size-mobile-county-al.md) — source: <https://www.aptologia.com/us/studies/household-size/mobile-county-al>
+- [Household Size in Modoc County, CA: 34.6% Live Alone](household-size-modoc-county-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/modoc-county-ca>
+- [Household Size in Moffat County, CO: 27.4% Live Alone](household-size-moffat-county-co.md) — source: <https://www.aptologia.com/us/studies/household-size/moffat-county-co>
+- [Household Size in Monona County, IA: 33.0% Live Alone](household-size-monona-county-ia.md) — source: <https://www.aptologia.com/us/studies/household-size/monona-county-ia>
+- [Household Size in Monroe County, AR: 44.2% Live Alone](household-size-monroe-county-ar.md) — source: <https://www.aptologia.com/us/studies/household-size/monroe-county-ar>
+- [Household Size in Monroe County, FL: 27.6% Live Alone](household-size-monroe-county-fl.md) — source: <https://www.aptologia.com/us/studies/household-size/monroe-county-fl>
+- [Household Size in Monroe County, MS: 27.5% Live Alone](household-size-monroe-county-ms.md) — source: <https://www.aptologia.com/us/studies/household-size/monroe-county-ms>
+- [Household Size in Monroe County, PA: 24.0% Live Alone](household-size-monroe-county-pa.md) — source: <https://www.aptologia.com/us/studies/household-size/monroe-county-pa>
+- [Household Size in Monroe County, TN: 27.5% Live Alone](household-size-monroe-county-tn.md) — source: <https://www.aptologia.com/us/studies/household-size/monroe-county-tn>
+- [Household Size in Monroeville, AL: 48.1% Live Alone](household-size-monroeville-al.md) — source: <https://www.aptologia.com/us/studies/household-size/monroeville-al>
+- [Household Size in Monsey, NY: 2.9% Live Alone](household-size-monsey-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/monsey-ny>
+- [Household Size in Montague County, TX: 26.8% Live Alone](household-size-montague-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/montague-county-tx>
+- [Household Size in Montgomery County, AL: 35.0% Live Alone](household-size-montgomery-county-al.md) — source: <https://www.aptologia.com/us/studies/household-size/montgomery-county-al>
+- [Household Size in Montgomery County, IA: 31.4% Live Alone](household-size-montgomery-county-ia.md) — source: <https://www.aptologia.com/us/studies/household-size/montgomery-county-ia>
+- [Household Size in Montgomery County, IL: 35.4% Live Alone](household-size-montgomery-county-il.md) — source: <https://www.aptologia.com/us/studies/household-size/montgomery-county-il>
+- [Household Size in Montgomery County, NY: 32.5% Live Alone](household-size-montgomery-county-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/montgomery-county-ny>
+- [Household Size in Montgomery County, TN: 24.0% Live Alone](household-size-montgomery-county-tn.md) — source: <https://www.aptologia.com/us/studies/household-size/montgomery-county-tn>
+- [Household Size in Montgomery County, TX: 21.1% Live Alone](household-size-montgomery-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/montgomery-county-tx>
+- [Household Size in Montpelier, ID: 35.6% Live Alone](household-size-montpelier-id.md) — source: <https://www.aptologia.com/us/studies/household-size/montpelier-id>
+- [Household Size in Montrose County, CO: 28.4% Live Alone](household-size-montrose-county-co.md) — source: <https://www.aptologia.com/us/studies/household-size/montrose-county-co>
+- [Household Size in Montrose-Ghent, OH: 8.7% Live Alone](household-size-montrose-ghent-oh.md) — source: <https://www.aptologia.com/us/studies/household-size/montrose-ghent-oh>
+- [Household Size in Moorhead, MN: 33.0% Live Alone](household-size-moorhead-mn.md) — source: <https://www.aptologia.com/us/studies/household-size/moorhead-mn>
+- [Household Size in Morehouse Parish, LA: 34.4% Live Alone](household-size-morehouse-parish-la.md) — source: <https://www.aptologia.com/us/studies/household-size/morehouse-parish-la>
+- [Household Size in Moreno Valley, CA: 11.4% Live Alone](household-size-moreno-valley-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/moreno-valley-ca>
+- [Household Size in Morgan County, MO: 31.3% Live Alone](household-size-morgan-county-mo.md) — source: <https://www.aptologia.com/us/studies/household-size/morgan-county-mo>
+- [Household Size in Morgan County, UT: 8.7% Live Alone](household-size-morgan-county-ut.md) — source: <https://www.aptologia.com/us/studies/household-size/morgan-county-ut>
+- [Household Size in Morgan County, WV: 28.2% Live Alone](household-size-morgan-county-wv.md) — source: <https://www.aptologia.com/us/studies/household-size/morgan-county-wv>
+- [Household Size in Morristown, NJ: 38.1% Live Alone](household-size-morristown-nj.md) — source: <https://www.aptologia.com/us/studies/household-size/morristown-nj>
+- [Household Size in Morrisville, VT: 28.6% Live Alone](household-size-morrisville-vt.md) — source: <https://www.aptologia.com/us/studies/household-size/morrisville-vt>
+- [Household Size in Morrow County, OH: 22.3% Live Alone](household-size-morrow-county-oh.md) — source: <https://www.aptologia.com/us/studies/household-size/morrow-county-oh>
+- [Household Size in Moundsville, WV: 33.5% Live Alone](household-size-moundsville-wv.md) — source: <https://www.aptologia.com/us/studies/household-size/moundsville-wv>
+- [Household Size in Mount Airy, NC: 43.4% Live Alone](household-size-mount-airy-nc.md) — source: <https://www.aptologia.com/us/studies/household-size/mount-airy-nc>
+- [Household Size in Mount Pleasant, WI: 33.0% Live Alone](household-size-mount-pleasant-wi.md) — source: <https://www.aptologia.com/us/studies/household-size/mount-pleasant-wi>
+- [Household Size in Mount Vernon, NY: 34.9% Live Alone](household-size-mount-vernon-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/mount-vernon-ny>
+- [Household Size in Mount Vernon, WA: 27.7% Live Alone](household-size-mount-vernon-wa.md) — source: <https://www.aptologia.com/us/studies/household-size/mount-vernon-wa>
+- [Household Size in Mountain View, AR: 45.7% Live Alone](household-size-mountain-view-ar.md) — source: <https://www.aptologia.com/us/studies/household-size/mountain-view-ar>
+- [Household Size in Mountlake Terrace, WA: 30.3% Live Alone](household-size-mountlake-terrace-wa.md) — source: <https://www.aptologia.com/us/studies/household-size/mountlake-terrace-wa>
+- [Household Size in Mountrail County, ND: 31.6% Live Alone](household-size-mountrail-county-nd.md) — source: <https://www.aptologia.com/us/studies/household-size/mountrail-county-nd>
+- [Household Size in Munster, IN: 28.3% Live Alone](household-size-munster-in.md) — source: <https://www.aptologia.com/us/studies/household-size/munster-in>
+- [Household Size in Murphysboro, IL: 48.7% Live Alone](household-size-murphysboro-il.md) — source: <https://www.aptologia.com/us/studies/household-size/murphysboro-il>
+- [Household Size in Murray County, GA: 18.9% Live Alone](household-size-murray-county-ga.md) — source: <https://www.aptologia.com/us/studies/household-size/murray-county-ga>
+- [Household Size in Muscatine, IA: 29.6% Live Alone](household-size-muscatine-ia.md) — source: <https://www.aptologia.com/us/studies/household-size/muscatine-ia>
+- [Household Size in Muscoy, CA: 5.5% Live Alone](household-size-muscoy-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/muscoy-ca>
+- [Household Size in Muskego, WI: 25.4% Live Alone](household-size-muskego-wi.md) — source: <https://www.aptologia.com/us/studies/household-size/muskego-wi>
+- [Household Size in Myrtle Beach, SC: 34.9% Live Alone](household-size-myrtle-beach-sc.md) — source: <https://www.aptologia.com/us/studies/household-size/myrtle-beach-sc>
+- [Household Size in Nampa, ID: 19.3% Live Alone](household-size-nampa-id.md) — source: <https://www.aptologia.com/us/studies/household-size/nampa-id>
+- [Household Size in Nanakuli, HI: 10.2% Live Alone](household-size-nanakuli-hi.md) — source: <https://www.aptologia.com/us/studies/household-size/nanakuli-hi>
+- [Household Size in Nash County, NC: 31.9% Live Alone](household-size-nash-county-nc.md) — source: <https://www.aptologia.com/us/studies/household-size/nash-county-nc>
+- [Household Size in Nassau Bay, TX: 43.8% Live Alone](household-size-nassau-bay-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/nassau-bay-tx>
+- [Household Size in Nassau County, FL: 23.2% Live Alone](household-size-nassau-county-fl.md) — source: <https://www.aptologia.com/us/studies/household-size/nassau-county-fl>
+- [Household Size in Naugatuck Valley Planning Region, CT: 29.0% Live Alone](household-size-naugatuck-valley-planning-region-ct.md) — source: <https://www.aptologia.com/us/studies/household-size/naugatuck-valley-planning-region-ct>
+- [Household Size in Navy, VA: 7.8% Live Alone](household-size-navy-va.md) — source: <https://www.aptologia.com/us/studies/household-size/navy-va>
+- [Household Size in Navy Yard City, WA: 46.1% Live Alone](household-size-navy-yard-city-wa.md) — source: <https://www.aptologia.com/us/studies/household-size/navy-yard-city-wa>
+- [Household Size in Nemaha County, KS: 31.9% Live Alone](household-size-nemaha-county-ks.md) — source: <https://www.aptologia.com/us/studies/household-size/nemaha-county-ks>
+- [Household Size in Neshoba County, MS: 24.6% Live Alone](household-size-neshoba-county-ms.md) — source: <https://www.aptologia.com/us/studies/household-size/neshoba-county-ms>
+- [Household Size in Ness County, KS: 27.1% Live Alone](household-size-ness-county-ks.md) — source: <https://www.aptologia.com/us/studies/household-size/ness-county-ks>
+- [Household Size in New Berlin, WI: 26.4% Live Alone](household-size-new-berlin-wi.md) — source: <https://www.aptologia.com/us/studies/household-size/new-berlin-wi>
+- [Household Size in New Brighton, MN: 31.4% Live Alone](household-size-new-brighton-mn.md) — source: <https://www.aptologia.com/us/studies/household-size/new-brighton-mn>
+- [Household Size in New Britain, CT: 34.4% Live Alone](household-size-new-britain-ct.md) — source: <https://www.aptologia.com/us/studies/household-size/new-britain-ct>
+- [Household Size in New Hanover County, NC: 33.8% Live Alone](household-size-new-hanover-county-nc.md) — source: <https://www.aptologia.com/us/studies/household-size/new-hanover-county-nc>
+- [Household Size in New Haven, MO: 16.7% Live Alone](household-size-new-haven-mo.md) — source: <https://www.aptologia.com/us/studies/household-size/new-haven-mo>
+- [Household Size in New Hempstead, NY: 9.6% Live Alone](household-size-new-hempstead-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/new-hempstead-ny>
+- [Household Size in New Martinsville, WV: 33.1% Live Alone](household-size-new-martinsville-wv.md) — source: <https://www.aptologia.com/us/studies/household-size/new-martinsville-wv>
+- [Household Size in New River, AZ: 19.6% Live Alone](household-size-new-river-az.md) — source: <https://www.aptologia.com/us/studies/household-size/new-river-az>
+- [Household Size in New Rochelle, NY: 32.3% Live Alone](household-size-new-rochelle-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/new-rochelle-ny>
+- [Household Size in Newaygo County, MI: 24.7% Live Alone](household-size-newaygo-county-mi.md) — source: <https://www.aptologia.com/us/studies/household-size/newaygo-county-mi>
+- [Household Size in Newberry, SC: 33.8% Live Alone](household-size-newberry-sc.md) — source: <https://www.aptologia.com/us/studies/household-size/newberry-sc>
+- [Household Size in Newburgh, NY: 31.9% Live Alone](household-size-newburgh-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/newburgh-ny>
+- [Household Size in Newport News, VA: 35.8% Live Alone](household-size-newport-news-va.md) — source: <https://www.aptologia.com/us/studies/household-size/newport-news-va>
+- [Household Size in Newport, NH: 30.9% Live Alone](household-size-newport-nh.md) — source: <https://www.aptologia.com/us/studies/household-size/newport-nh>
+- [Household Size in Newton County, TX: 30.9% Live Alone](household-size-newton-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/newton-county-tx>
+- [Household Size in Newton, MS: 41.2% Live Alone](household-size-newton-ms.md) — source: <https://www.aptologia.com/us/studies/household-size/newton-ms>
+- [Household Size in Nichols Hills, OK: 21.4% Live Alone](household-size-nichols-hills-ok.md) — source: <https://www.aptologia.com/us/studies/household-size/nichols-hills-ok>
+- [Household Size in Nikiski, AK: 27.6% Live Alone](household-size-nikiski-ak.md) — source: <https://www.aptologia.com/us/studies/household-size/nikiski-ak>
+- [Household Size in Niobrara County, WY: 43.8% Live Alone](household-size-niobrara-county-wy.md) — source: <https://www.aptologia.com/us/studies/household-size/niobrara-county-wy>
+- [Household Size in Noblesville, IN: 21.2% Live Alone](household-size-noblesville-in.md) — source: <https://www.aptologia.com/us/studies/household-size/noblesville-in>
+- [Household Size in Nolan County, TX: 31.9% Live Alone](household-size-nolan-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/nolan-county-tx>
+- [Household Size in Nolensville, TN: 6.2% Live Alone](household-size-nolensville-tn.md) — source: <https://www.aptologia.com/us/studies/household-size/nolensville-tn>
+- [Household Size in Norman County, MN: 30.9% Live Alone](household-size-norman-county-mn.md) — source: <https://www.aptologia.com/us/studies/household-size/norman-county-mn>
+- [Household Size in Noroton, CT: 19.7% Live Alone](household-size-noroton-ct.md) — source: <https://www.aptologia.com/us/studies/household-size/noroton-ct>
+- [Household Size in Noroton Heights, CT: 19.6% Live Alone](household-size-noroton-heights-ct.md) — source: <https://www.aptologia.com/us/studies/household-size/noroton-heights-ct>
+- [Household Size in North Caldwell, NJ: 8.7% Live Alone](household-size-north-caldwell-nj.md) — source: <https://www.aptologia.com/us/studies/household-size/north-caldwell-nj>
+- [Household Size in North Fort Lewis, WA: 3.8% Live Alone](household-size-north-fort-lewis-wa.md) — source: <https://www.aptologia.com/us/studies/household-size/north-fort-lewis-wa>
+- [Household Size in North Haven, CT: 19.9% Live Alone](household-size-north-haven-ct.md) — source: <https://www.aptologia.com/us/studies/household-size/north-haven-ct>
+- [Household Size in North Lynnwood, WA: 31.9% Live Alone](household-size-north-lynnwood-wa.md) — source: <https://www.aptologia.com/us/studies/household-size/north-lynnwood-wa>
+- [Household Size in North Ogden, UT: 15.5% Live Alone](household-size-north-ogden-ut.md) — source: <https://www.aptologia.com/us/studies/household-size/north-ogden-ut>
+- [Household Size in North Olmsted, OH: 32.5% Live Alone](household-size-north-olmsted-oh.md) — source: <https://www.aptologia.com/us/studies/household-size/north-olmsted-oh>
+- [Household Size in North Royalton, OH: 30.0% Live Alone](household-size-north-royalton-oh.md) — source: <https://www.aptologia.com/us/studies/household-size/north-royalton-oh>
+- [Household Size in North Sioux City, SD: 35.7% Live Alone](household-size-north-sioux-city-sd.md) — source: <https://www.aptologia.com/us/studies/household-size/north-sioux-city-sd>
+- [Household Size in North Slope Borough, AK: 19.7% Live Alone](household-size-north-slope-borough-ak.md) — source: <https://www.aptologia.com/us/studies/household-size/north-slope-borough-ak>
+- [Household Size in Northampton County, VA: 29.4% Live Alone](household-size-northampton-county-va.md) — source: <https://www.aptologia.com/us/studies/household-size/northampton-county-va>
+- [Household Size in Northeastern Connecticut Planning Region, CT](household-size-northeastern-connecticut-planning-region-ct.md) — source: <https://www.aptologia.com/us/studies/household-size/northeastern-connecticut-planning-region-ct>
+- [Household Size in Northfield, MN: 31.9% Live Alone](household-size-northfield-mn.md) — source: <https://www.aptologia.com/us/studies/household-size/northfield-mn>
+- [Household Size in Northwest Hills Planning Region, CT: 28.8% Live Alone](household-size-northwest-hills-planning-region-ct.md) — source: <https://www.aptologia.com/us/studies/household-size/northwest-hills-planning-region-ct>
+- [Household Size in Norton County, KS: 34.1% Live Alone](household-size-norton-county-ks.md) — source: <https://www.aptologia.com/us/studies/household-size/norton-county-ks>
+- [Household Size in Norton Shores, MI: 22.3% Live Alone](household-size-norton-shores-mi.md) — source: <https://www.aptologia.com/us/studies/household-size/norton-shores-mi>
+- [Household Size in Nowata County, OK: 25.2% Live Alone](household-size-nowata-county-ok.md) — source: <https://www.aptologia.com/us/studies/household-size/nowata-county-ok>
+- [Household Size in Nueces County, TX: 25.7% Live Alone](household-size-nueces-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/nueces-county-tx>
+- [Household Size in Nye County, NV: 28.1% Live Alone](household-size-nye-county-nv.md) — source: <https://www.aptologia.com/us/studies/household-size/nye-county-nv>
+- [Household Size in Oak Hill, TN: 13.6% Live Alone](household-size-oak-hill-tn.md) — source: <https://www.aptologia.com/us/studies/household-size/oak-hill-tn>
+- [Household Size in Oak Lawn, IL: 30.9% Live Alone](household-size-oak-lawn-il.md) — source: <https://www.aptologia.com/us/studies/household-size/oak-lawn-il>
+- [Household Size in Oak Park Heights, MN: 46.8% Live Alone](household-size-oak-park-heights-mn.md) — source: <https://www.aptologia.com/us/studies/household-size/oak-park-heights-mn>
+- [Household Size in Oakdale, MN: 29.4% Live Alone](household-size-oakdale-mn.md) — source: <https://www.aptologia.com/us/studies/household-size/oakdale-mn>
+- [Household Size in Oakland, MD: 52.1% Live Alone](household-size-oakland-md.md) — source: <https://www.aptologia.com/us/studies/household-size/oakland-md>
+- [Household Size in Oakland, ME: 25.8% Live Alone](household-size-oakland-me.md) — source: <https://www.aptologia.com/us/studies/household-size/oakland-me>
+- [Household Size in Ocean County, NJ: 28.0% Live Alone](household-size-ocean-county-nj.md) — source: <https://www.aptologia.com/us/studies/household-size/ocean-county-nj>
+- [Household Size in Ocean Springs, MS: 31.9% Live Alone](household-size-ocean-springs-ms.md) — source: <https://www.aptologia.com/us/studies/household-size/ocean-springs-ms>
+- [Household Size in Ocean View, DE: 20.3% Live Alone](household-size-ocean-view-de.md) — source: <https://www.aptologia.com/us/studies/household-size/ocean-view-de>
+- [Household Size in Oconto County, WI: 25.1% Live Alone](household-size-oconto-county-wi.md) — source: <https://www.aptologia.com/us/studies/household-size/oconto-county-wi>
+- [Household Size in Oelwein, IA: 41.7% Live Alone](household-size-oelwein-ia.md) — source: <https://www.aptologia.com/us/studies/household-size/oelwein-ia>
+- [Household Size in O'Fallon, IL: 24.8% Live Alone](household-size-ofallon-il.md) — source: <https://www.aptologia.com/us/studies/household-size/ofallon-il>
+- [Household Size in Oglethorpe County, GA: 25.6% Live Alone](household-size-oglethorpe-county-ga.md) — source: <https://www.aptologia.com/us/studies/household-size/oglethorpe-county-ga>
+- [Household Size in Ohio County, WV: 38.1% Live Alone](household-size-ohio-county-wv.md) — source: <https://www.aptologia.com/us/studies/household-size/ohio-county-wv>
+- [Household Size in Okaloosa County, FL: 26.7% Live Alone](household-size-okaloosa-county-fl.md) — source: <https://www.aptologia.com/us/studies/household-size/okaloosa-county-fl>
+- [Household Size in Okmulgee County, OK: 30.7% Live Alone](household-size-okmulgee-county-ok.md) — source: <https://www.aptologia.com/us/studies/household-size/okmulgee-county-ok>
+- [Household Size in Oktibbeha County, MS: 31.4% Live Alone](household-size-oktibbeha-county-ms.md) — source: <https://www.aptologia.com/us/studies/household-size/oktibbeha-county-ms>
+- [Household Size in Olathe, KS: 20.4% Live Alone](household-size-olathe-ks.md) — source: <https://www.aptologia.com/us/studies/household-size/olathe-ks>
+- [Household Size in Oldham County, KY: 15.9% Live Alone](household-size-oldham-county-ky.md) — source: <https://www.aptologia.com/us/studies/household-size/oldham-county-ky>
+- [Household Size in Oliver County, ND: 21.7% Live Alone](household-size-oliver-county-nd.md) — source: <https://www.aptologia.com/us/studies/household-size/oliver-county-nd>
+- [Household Size in Oliver, PA: 58.8% Live Alone](household-size-oliver-pa.md) — source: <https://www.aptologia.com/us/studies/household-size/oliver-pa>
+- [Household Size in Oneida County, WI: 32.3% Live Alone](household-size-oneida-county-wi.md) — source: <https://www.aptologia.com/us/studies/household-size/oneida-county-wi>
+- [Household Size in Onondaga County, NY: 33.9% Live Alone](household-size-onondaga-county-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/onondaga-county-ny>
+- [Household Size in Onslow County, NC: 23.9% Live Alone](household-size-onslow-county-nc.md) — source: <https://www.aptologia.com/us/studies/household-size/onslow-county-nc>
+- [Household Size in Oradell, NJ: 10.3% Live Alone](household-size-oradell-nj.md) — source: <https://www.aptologia.com/us/studies/household-size/oradell-nj>
+- [Household Size in Orange County, FL: 24.6% Live Alone](household-size-orange-county-fl.md) — source: <https://www.aptologia.com/us/studies/household-size/orange-county-fl>
+- [Household Size in Orange County, IN: 28.8% Live Alone](household-size-orange-county-in.md) — source: <https://www.aptologia.com/us/studies/household-size/orange-county-in>
+- [Household Size in Orangeburg, SC: 47.7% Live Alone](household-size-orangeburg-sc.md) — source: <https://www.aptologia.com/us/studies/household-size/orangeburg-sc>
+- [Household Size in Orchidlands Estates, HI: 35.5% Live Alone](household-size-orchidlands-estates-hi.md) — source: <https://www.aptologia.com/us/studies/household-size/orchidlands-estates-hi>
+- [Household Size in Oregon City, OR: 23.5% Live Alone](household-size-oregon-city-or.md) — source: <https://www.aptologia.com/us/studies/household-size/oregon-city-or>
+- [Household Size in Oro Valley, AZ: 27.9% Live Alone](household-size-oro-valley-az.md) — source: <https://www.aptologia.com/us/studies/household-size/oro-valley-az>
+- [Household Size in Oronoque, CT: 47.3% Live Alone](household-size-oronoque-ct.md) — source: <https://www.aptologia.com/us/studies/household-size/oronoque-ct>
+- [Household Size in Orosi, CA: 5.4% Live Alone](household-size-orosi-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/orosi-ca>
+- [Household Size in Osceola County, IA: 32.4% Live Alone](household-size-osceola-county-ia.md) — source: <https://www.aptologia.com/us/studies/household-size/osceola-county-ia>
+- [Household Size in Oshkosh, WI: 37.9% Live Alone](household-size-oshkosh-wi.md) — source: <https://www.aptologia.com/us/studies/household-size/oshkosh-wi>
+- [Household Size in Oskaloosa, IA: 33.5% Live Alone](household-size-oskaloosa-ia.md) — source: <https://www.aptologia.com/us/studies/household-size/oskaloosa-ia>
+- [Household Size in Otsego County, MI: 26.3% Live Alone](household-size-otsego-county-mi.md) — source: <https://www.aptologia.com/us/studies/household-size/otsego-county-mi>
+- [Household Size in Ottawa County, KS: 24.9% Live Alone](household-size-ottawa-county-ks.md) — source: <https://www.aptologia.com/us/studies/household-size/ottawa-county-ks>
+- [Household Size in Ottawa County, MI: 22.2% Live Alone](household-size-ottawa-county-mi.md) — source: <https://www.aptologia.com/us/studies/household-size/ottawa-county-mi>
+- [Household Size in Ouray County, CO: 31.1% Live Alone](household-size-ouray-county-co.md) — source: <https://www.aptologia.com/us/studies/household-size/ouray-county-co>
+- [Household Size in Overland Park, KS: 31.5% Live Alone](household-size-overland-park-ks.md) — source: <https://www.aptologia.com/us/studies/household-size/overland-park-ks>
+- [Household Size in Overton County, TN: 31.3% Live Alone](household-size-overton-county-tn.md) — source: <https://www.aptologia.com/us/studies/household-size/overton-county-tn>
+- [Household Size in Owyhee County, ID: 25.1% Live Alone](household-size-owyhee-county-id.md) — source: <https://www.aptologia.com/us/studies/household-size/owyhee-county-id>
+- [Household Size in Oxford, MS: 36.8% Live Alone](household-size-oxford-ms.md) — source: <https://www.aptologia.com/us/studies/household-size/oxford-ms>
+- [Household Size in Oxnard, CA: 15.0% Live Alone](household-size-oxnard-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/oxnard-ca>
+- [Household Size in Paducah, KY: 41.7% Live Alone](household-size-paducah-ky.md) — source: <https://www.aptologia.com/us/studies/household-size/paducah-ky>
+- [Household Size in Pagedale, MO: 51.6% Live Alone](household-size-pagedale-mo.md) — source: <https://www.aptologia.com/us/studies/household-size/pagedale-mo>
+- [Household Size in Pahrump, NV: 25.7% Live Alone](household-size-pahrump-nv.md) — source: <https://www.aptologia.com/us/studies/household-size/pahrump-nv>
+- [Household Size in Palmdale, CA: 15.1% Live Alone](household-size-palmdale-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/palmdale-ca>
+- [Household Size in Palo Pinto County, TX: 25.5% Live Alone](household-size-palo-pinto-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/palo-pinto-county-tx>
+- [Household Size in Pamlico County, NC: 32.7% Live Alone](household-size-pamlico-county-nc.md) — source: <https://www.aptologia.com/us/studies/household-size/pamlico-county-nc>
+- [Household Size in Paragould, AR: 27.4% Live Alone](household-size-paragould-ar.md) — source: <https://www.aptologia.com/us/studies/household-size/paragould-ar>
+- [Household Size in Paris, KY: 35.0% Live Alone](household-size-paris-ky.md) — source: <https://www.aptologia.com/us/studies/household-size/paris-ky>
+- [Household Size in Paris, TN: 41.9% Live Alone](household-size-paris-tn.md) — source: <https://www.aptologia.com/us/studies/household-size/paris-tn>
+- [Household Size in Park Ridge, IL: 26.1% Live Alone](household-size-park-ridge-il.md) — source: <https://www.aptologia.com/us/studies/household-size/park-ridge-il>
+- [Household Size in Parker County, TX: 19.6% Live Alone](household-size-parker-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/parker-county-tx>
+- [Household Size in Parker, SC: 30.8% Live Alone](household-size-parker-sc.md) — source: <https://www.aptologia.com/us/studies/household-size/parker-sc>
+- [Household Size in Parmer County, TX: 14.7% Live Alone](household-size-parmer-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/parmer-county-tx>
+- [Household Size in Parsippany, NJ: 31.3% Live Alone](household-size-parsippany-nj.md) — source: <https://www.aptologia.com/us/studies/household-size/parsippany-nj>
+- [Household Size in Parsons, KS: 39.5% Live Alone](household-size-parsons-ks.md) — source: <https://www.aptologia.com/us/studies/household-size/parsons-ks>
+- [Household Size in Pasquotank County, NC: 27.3% Live Alone](household-size-pasquotank-county-nc.md) — source: <https://www.aptologia.com/us/studies/household-size/pasquotank-county-nc>
+- [Household Size in Paterson, NJ: 22.1% Live Alone](household-size-paterson-nj.md) — source: <https://www.aptologia.com/us/studies/household-size/paterson-nj>
+- [Household Size in Patrick County, VA: 30.9% Live Alone](household-size-patrick-county-va.md) — source: <https://www.aptologia.com/us/studies/household-size/patrick-county-va>
+- [Household Size in Pawtucket, RI: 32.0% Live Alone](household-size-pawtucket-ri.md) — source: <https://www.aptologia.com/us/studies/household-size/pawtucket-ri>
+- [Household Size in Payne County, OK: 36.9% Live Alone](household-size-payne-county-ok.md) — source: <https://www.aptologia.com/us/studies/household-size/payne-county-ok>
+- [Household Size in Payson, AZ: 35.6% Live Alone](household-size-payson-az.md) — source: <https://www.aptologia.com/us/studies/household-size/payson-az>
+- [Household Size in Pearl City, HI: 23.3% Live Alone](household-size-pearl-city-hi.md) — source: <https://www.aptologia.com/us/studies/household-size/pearl-city-hi>
+- [Household Size in Pearland, TX: 21.0% Live Alone](household-size-pearland-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/pearland-tx>
+- [Household Size in Pecos County, TX: 29.6% Live Alone](household-size-pecos-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/pecos-county-tx>
+- [Household Size in Pend Oreille County, WA: 24.3% Live Alone](household-size-pend-oreille-county-wa.md) — source: <https://www.aptologia.com/us/studies/household-size/pend-oreille-county-wa>
+- [Household Size in Pendleton County, WV: 24.6% Live Alone](household-size-pendleton-county-wv.md) — source: <https://www.aptologia.com/us/studies/household-size/pendleton-county-wv>
+- [Household Size in Pendleton, OR: 31.6% Live Alone](household-size-pendleton-or.md) — source: <https://www.aptologia.com/us/studies/household-size/pendleton-or>
+- [Household Size in Pepin County, WI: 25.9% Live Alone](household-size-pepin-county-wi.md) — source: <https://www.aptologia.com/us/studies/household-size/pepin-county-wi>
+- [Household Size in Perkins County, SD: 30.3% Live Alone](household-size-perkins-county-sd.md) — source: <https://www.aptologia.com/us/studies/household-size/perkins-county-sd>
+- [Household Size in Perkins, OK: 45.5% Live Alone](household-size-perkins-ok.md) — source: <https://www.aptologia.com/us/studies/household-size/perkins-ok>
+- [Household Size in Perry County, MS: 33.7% Live Alone](household-size-perry-county-ms.md) — source: <https://www.aptologia.com/us/studies/household-size/perry-county-ms>
+- [Household Size in Perry County, TN: 22.1% Live Alone](household-size-perry-county-tn.md) — source: <https://www.aptologia.com/us/studies/household-size/perry-county-tn>
+- [Household Size in Perry, GA: 32.1% Live Alone](household-size-perry-ga.md) — source: <https://www.aptologia.com/us/studies/household-size/perry-ga>
+- [Household Size in Peterborough, NH: 52.7% Live Alone](household-size-peterborough-nh.md) — source: <https://www.aptologia.com/us/studies/household-size/peterborough-nh>
+- [Household Size in Petersburg city, VA: 50.4% Live Alone](household-size-petersburg-city-va.md) — source: <https://www.aptologia.com/us/studies/household-size/petersburg-city-va>
+- [Household Size in Petersburg, VA: 50.4% Live Alone](household-size-petersburg-va.md) — source: <https://www.aptologia.com/us/studies/household-size/petersburg-va>
+- [Household Size in Phelps County, NE: 34.0% Live Alone](household-size-phelps-county-ne.md) — source: <https://www.aptologia.com/us/studies/household-size/phelps-county-ne>
+- [Household Size in Philadelphia, MS: 39.6% Live Alone](household-size-philadelphia-ms.md) — source: <https://www.aptologia.com/us/studies/household-size/philadelphia-ms>
+- [Household Size in Philadelphia, PA: 38.7% Live Alone](household-size-philadelphia-pa.md) — source: <https://www.aptologia.com/us/studies/household-size/philadelphia-pa>
+- [Household Size in Phoenixville, PA: 35.7% Live Alone](household-size-phoenixville-pa.md) — source: <https://www.aptologia.com/us/studies/household-size/phoenixville-pa>
+- [Household Size in Pickaway County, OH: 27.7% Live Alone](household-size-pickaway-county-oh.md) — source: <https://www.aptologia.com/us/studies/household-size/pickaway-county-oh>
+- [Household Size in Pickens County, AL: 35.5% Live Alone](household-size-pickens-county-al.md) — source: <https://www.aptologia.com/us/studies/household-size/pickens-county-al>
+- [Household Size in Pierce County, WA: 24.6% Live Alone](household-size-pierce-county-wa.md) — source: <https://www.aptologia.com/us/studies/household-size/pierce-county-wa>
+- [Household Size in Pike County, AL: 33.7% Live Alone](household-size-pike-county-al.md) — source: <https://www.aptologia.com/us/studies/household-size/pike-county-al>
+- [Household Size in Pike County, AR: 31.8% Live Alone](household-size-pike-county-ar.md) — source: <https://www.aptologia.com/us/studies/household-size/pike-county-ar>
+- [Household Size in Pike County, PA: 25.3% Live Alone](household-size-pike-county-pa.md) — source: <https://www.aptologia.com/us/studies/household-size/pike-county-pa>
+- [Household Size in Pike Road, AL: 12.5% Live Alone](household-size-pike-road-al.md) — source: <https://www.aptologia.com/us/studies/household-size/pike-road-al>
+- [Household Size in Pikesville, MD: 36.9% Live Alone](household-size-pikesville-md.md) — source: <https://www.aptologia.com/us/studies/household-size/pikesville-md>
+- [Household Size in Pine Hills, FL: 17.3% Live Alone](household-size-pine-hills-fl.md) — source: <https://www.aptologia.com/us/studies/household-size/pine-hills-fl>
+- [Household Size in Pinellas County, FL: 36.8% Live Alone](household-size-pinellas-county-fl.md) — source: <https://www.aptologia.com/us/studies/household-size/pinellas-county-fl>
+- [Household Size in Pineville, LA: 38.4% Live Alone](household-size-pineville-la.md) — source: <https://www.aptologia.com/us/studies/household-size/pineville-la>
+- [Household Size in Pittsburg, KS: 36.2% Live Alone](household-size-pittsburg-ks.md) — source: <https://www.aptologia.com/us/studies/household-size/pittsburg-ks>
+- [Household Size in Pittsfield, ME: 29.5% Live Alone](household-size-pittsfield-me.md) — source: <https://www.aptologia.com/us/studies/household-size/pittsfield-me>
+- [Household Size in Pittsylvania County, VA: 30.6% Live Alone](household-size-pittsylvania-county-va.md) — source: <https://www.aptologia.com/us/studies/household-size/pittsylvania-county-va>
+- [Household Size in Plainsboro Center, NJ: 52.2% Live Alone](household-size-plainsboro-center-nj.md) — source: <https://www.aptologia.com/us/studies/household-size/plainsboro-center-nj>
+- [Household Size in Plaquemines Parish, LA: 23.1% Live Alone](household-size-plaquemines-parish-la.md) — source: <https://www.aptologia.com/us/studies/household-size/plaquemines-parish-la>
+- [Household Size in Platte County, MO: 26.1% Live Alone](household-size-platte-county-mo.md) — source: <https://www.aptologia.com/us/studies/household-size/platte-county-mo>
+- [Household Size in Pleasant View, TN: 17.2% Live Alone](household-size-pleasant-view-tn.md) — source: <https://www.aptologia.com/us/studies/household-size/pleasant-view-tn>
+- [Household Size in Plum, PA: 25.7% Live Alone](household-size-plum-pa.md) — source: <https://www.aptologia.com/us/studies/household-size/plum-pa>
+- [Household Size in Plumas County, CA: 29.3% Live Alone](household-size-plumas-county-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/plumas-county-ca>
+- [Household Size in Pocahontas County, WV: 37.4% Live Alone](household-size-pocahontas-county-wv.md) — source: <https://www.aptologia.com/us/studies/household-size/pocahontas-county-wv>
+- [Household Size in Poinciana, FL: 16.9% Live Alone](household-size-poinciana-fl.md) — source: <https://www.aptologia.com/us/studies/household-size/poinciana-fl>
+- [Household Size in Poinsett County, AR: 33.5% Live Alone](household-size-poinsett-county-ar.md) — source: <https://www.aptologia.com/us/studies/household-size/poinsett-county-ar>
+- [Household Size in Polk County, IA: 31.2% Live Alone](household-size-polk-county-ia.md) — source: <https://www.aptologia.com/us/studies/household-size/polk-county-ia>
+- [Household Size in Polk County, NE: 29.1% Live Alone](household-size-polk-county-ne.md) — source: <https://www.aptologia.com/us/studies/household-size/polk-county-ne>
+- [Household Size in Ponca City, OK: 32.1% Live Alone](household-size-ponca-city-ok.md) — source: <https://www.aptologia.com/us/studies/household-size/ponca-city-ok>
+- [Household Size in Pontiac, MI: 41.0% Live Alone](household-size-pontiac-mi.md) — source: <https://www.aptologia.com/us/studies/household-size/pontiac-mi>
+- [Household Size in Pontotoc County, MS: 28.4% Live Alone](household-size-pontotoc-county-ms.md) — source: <https://www.aptologia.com/us/studies/household-size/pontotoc-county-ms>
+- [Household Size in Port Angeles, WA: 38.6% Live Alone](household-size-port-angeles-wa.md) — source: <https://www.aptologia.com/us/studies/household-size/port-angeles-wa>
+- [Household Size in Port Huron, MI: 34.6% Live Alone](household-size-port-huron-mi.md) — source: <https://www.aptologia.com/us/studies/household-size/port-huron-mi>
+- [Household Size in Port Orange, FL: 27.6% Live Alone](household-size-port-orange-fl.md) — source: <https://www.aptologia.com/us/studies/household-size/port-orange-fl>
+- [Household Size in Portales, NM: 38.4% Live Alone](household-size-portales-nm.md) — source: <https://www.aptologia.com/us/studies/household-size/portales-nm>
+- [Household Size in Portland, OR: 37.3% Live Alone](household-size-portland-or.md) — source: <https://www.aptologia.com/us/studies/household-size/portland-or>
+- [Household Size in Portland, TN: 22.9% Live Alone](household-size-portland-tn.md) — source: <https://www.aptologia.com/us/studies/household-size/portland-tn>
+- [Household Size in Potosi, TX: 6.1% Live Alone](household-size-potosi-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/potosi-tx>
+- [Household Size in Pottawatomie County, OK: 27.7% Live Alone](household-size-pottawatomie-county-ok.md) — source: <https://www.aptologia.com/us/studies/household-size/pottawatomie-county-ok>
+- [Household Size in Pottawattamie County, IA: 30.1% Live Alone](household-size-pottawattamie-county-ia.md) — source: <https://www.aptologia.com/us/studies/household-size/pottawattamie-county-ia>
+- [Household Size in Powder River County, MT: 26.6% Live Alone](household-size-powder-river-county-mt.md) — source: <https://www.aptologia.com/us/studies/household-size/powder-river-county-mt>
+- [Household Size in Powell, OH: 13.4% Live Alone](household-size-powell-oh.md) — source: <https://www.aptologia.com/us/studies/household-size/powell-oh>
+- [Household Size in Powell, TN: 29.7% Live Alone](household-size-powell-tn.md) — source: <https://www.aptologia.com/us/studies/household-size/powell-tn>
+- [Household Size in Prairie Heights, WA: 9.7% Live Alone](household-size-prairie-heights-wa.md) — source: <https://www.aptologia.com/us/studies/household-size/prairie-heights-wa>
+- [Household Size in Prairieville, LA: 18.3% Live Alone](household-size-prairieville-la.md) — source: <https://www.aptologia.com/us/studies/household-size/prairieville-la>
+- [Household Size in Pratt County, KS: 35.8% Live Alone](household-size-pratt-county-ks.md) — source: <https://www.aptologia.com/us/studies/household-size/pratt-county-ks>
+- [Household Size in Presidio County, TX: 39.0% Live Alone](household-size-presidio-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/presidio-county-tx>
+- [Household Size in Preston County, WV: 26.6% Live Alone](household-size-preston-county-wv.md) — source: <https://www.aptologia.com/us/studies/household-size/preston-county-wv>
+- [Household Size in Preston, ID: 22.1% Live Alone](household-size-preston-id.md) — source: <https://www.aptologia.com/us/studies/household-size/preston-id>
+- [Household Size in Prince of Wales-Hyder Census Area, AK: 34.0% Live Alone](household-size-prince-of-wales-hyder-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/household-size/prince-of-wales-hyder-census-area-ak>
+- [Household Size in Princeton, WV: 42.3% Live Alone](household-size-princeton-wv.md) — source: <https://www.aptologia.com/us/studies/household-size/princeton-wv>
+- [Household Size in Prineville, OR: 26.4% Live Alone](household-size-prineville-or.md) — source: <https://www.aptologia.com/us/studies/household-size/prineville-or>
+- [Household Size in Prowers County, CO: 27.9% Live Alone](household-size-prowers-county-co.md) — source: <https://www.aptologia.com/us/studies/household-size/prowers-county-co>
+- [Household Size in Pueblo County, CO: 32.7% Live Alone](household-size-pueblo-county-co.md) — source: <https://www.aptologia.com/us/studies/household-size/pueblo-county-co>
+- [Household Size in Pueblo West, CO: 17.1% Live Alone](household-size-pueblo-west-co.md) — source: <https://www.aptologia.com/us/studies/household-size/pueblo-west-co>
+- [Household Size in Pulaski County, MO: 27.9% Live Alone](household-size-pulaski-county-mo.md) — source: <https://www.aptologia.com/us/studies/household-size/pulaski-county-mo>
+- [Household Size in Pulaski, WI: 44.4% Live Alone](household-size-pulaski-wi.md) — source: <https://www.aptologia.com/us/studies/household-size/pulaski-wi>
+- [Household Size in Pullman, WA: 35.2% Live Alone](household-size-pullman-wa.md) — source: <https://www.aptologia.com/us/studies/household-size/pullman-wa>
+- [Household Size in Putnam County, NY: 21.6% Live Alone](household-size-putnam-county-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/putnam-county-ny>
+- [Household Size in Putnam County, WV: 25.8% Live Alone](household-size-putnam-county-wv.md) — source: <https://www.aptologia.com/us/studies/household-size/putnam-county-wv>
+- [Household Size in Putnam, CT: 36.7% Live Alone](household-size-putnam-ct.md) — source: <https://www.aptologia.com/us/studies/household-size/putnam-ct>
+- [Household Size in Quincy, IL: 41.5% Live Alone](household-size-quincy-il.md) — source: <https://www.aptologia.com/us/studies/household-size/quincy-il>
+- [Household Size in Quitman County, MS: 38.8% Live Alone](household-size-quitman-county-ms.md) — source: <https://www.aptologia.com/us/studies/household-size/quitman-county-ms>
+- [Household Size in Quitman, GA: 51.1% Live Alone](household-size-quitman-ga.md) — source: <https://www.aptologia.com/us/studies/household-size/quitman-ga>
+- [Household Size in Rains County, TX: 21.8% Live Alone](household-size-rains-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/rains-county-tx>
+- [Household Size in Ralls County, MO: 23.6% Live Alone](household-size-ralls-county-mo.md) — source: <https://www.aptologia.com/us/studies/household-size/ralls-county-mo>
+- [Household Size in Ralston, NE: 38.0% Live Alone](household-size-ralston-ne.md) — source: <https://www.aptologia.com/us/studies/household-size/ralston-ne>
+- [Household Size in Randolph County, AL: 29.2% Live Alone](household-size-randolph-county-al.md) — source: <https://www.aptologia.com/us/studies/household-size/randolph-county-al>
+- [Household Size in Randolph County, IL: 30.6% Live Alone](household-size-randolph-county-il.md) — source: <https://www.aptologia.com/us/studies/household-size/randolph-county-il>
+- [Household Size in Randolph County, IN: 28.9% Live Alone](household-size-randolph-county-in.md) — source: <https://www.aptologia.com/us/studies/household-size/randolph-county-in>
+- [Household Size in Ranson, WV: 22.5% Live Alone](household-size-ranson-wv.md) — source: <https://www.aptologia.com/us/studies/household-size/ranson-wv>
+- [Household Size in Rapides Parish, LA: 31.1% Live Alone](household-size-rapides-parish-la.md) — source: <https://www.aptologia.com/us/studies/household-size/rapides-parish-la>
+- [Household Size in Rappahannock County, VA: 25.8% Live Alone](household-size-rappahannock-county-va.md) — source: <https://www.aptologia.com/us/studies/household-size/rappahannock-county-va>
+- [Household Size in Raymond, NH: 25.8% Live Alone](household-size-raymond-nh.md) — source: <https://www.aptologia.com/us/studies/household-size/raymond-nh>
+- [Household Size in Raynham Center, MA: 18.4% Live Alone](household-size-raynham-center-ma.md) — source: <https://www.aptologia.com/us/studies/household-size/raynham-center-ma>
+- [Household Size in Raytown, MO: 33.4% Live Alone](household-size-raytown-mo.md) — source: <https://www.aptologia.com/us/studies/household-size/raytown-mo>
+- [Household Size in Red Lodge, MT: 52.8% Live Alone](household-size-red-lodge-mt.md) — source: <https://www.aptologia.com/us/studies/household-size/red-lodge-mt>
+- [Household Size in Red Rock CDP (Pinal County), AZ: 11.7% Live Alone](household-size-red-rock-cdp-pinal-county-az.md) — source: <https://www.aptologia.com/us/studies/household-size/red-rock-cdp-pinal-county-az>
+- [Household Size in Red Willow County, NE: 33.6% Live Alone](household-size-red-willow-county-ne.md) — source: <https://www.aptologia.com/us/studies/household-size/red-willow-county-ne>
+- [Household Size in Reiffton, PA: 10.8% Live Alone](household-size-reiffton-pa.md) — source: <https://www.aptologia.com/us/studies/household-size/reiffton-pa>
+- [Household Size in Reno, NV: 32.5% Live Alone](household-size-reno-nv.md) — source: <https://www.aptologia.com/us/studies/household-size/reno-nv>
+- [Household Size in Rensselaer County, NY: 32.9% Live Alone](household-size-rensselaer-county-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/rensselaer-county-ny>
+- [Household Size in Rexburg, ID: 11.1% Live Alone](household-size-rexburg-id.md) — source: <https://www.aptologia.com/us/studies/household-size/rexburg-id>
+- [Household Size in Rhea County, TN: 25.6% Live Alone](household-size-rhea-county-tn.md) — source: <https://www.aptologia.com/us/studies/household-size/rhea-county-tn>
+- [Household Size in Rhinebeck, NY: 53.6% Live Alone](household-size-rhinebeck-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/rhinebeck-ny>
+- [Household Size in Richfield, WI: 12.0% Live Alone](household-size-richfield-wi.md) — source: <https://www.aptologia.com/us/studies/household-size/richfield-wi>
+- [Household Size in Richland County, MT: 32.2% Live Alone](household-size-richland-county-mt.md) — source: <https://www.aptologia.com/us/studies/household-size/richland-county-mt>
+- [Household Size in Richland County, ND: 31.5% Live Alone](household-size-richland-county-nd.md) — source: <https://www.aptologia.com/us/studies/household-size/richland-county-nd>
+- [Household Size in Richmond city, VA: 43.1% Live Alone](household-size-richmond-city-va.md) — source: <https://www.aptologia.com/us/studies/household-size/richmond-city-va>
+- [Household Size in Richmond County, NY: 23.4% Live Alone](household-size-richmond-county-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/richmond-county-ny>
+- [Household Size in Richmond County, VA: 31.0% Live Alone](household-size-richmond-county-va.md) — source: <https://www.aptologia.com/us/studies/household-size/richmond-county-va>
+- [Household Size in Rigby, ID: 30.1% Live Alone](household-size-rigby-id.md) — source: <https://www.aptologia.com/us/studies/household-size/rigby-id>
+- [Household Size in Ringgold County, IA: 28.5% Live Alone](household-size-ringgold-county-ia.md) — source: <https://www.aptologia.com/us/studies/household-size/ringgold-county-ia>
+- [Household Size in Rio Arriba County, NM: 31.4% Live Alone](household-size-rio-arriba-county-nm.md) — source: <https://www.aptologia.com/us/studies/household-size/rio-arriba-county-nm>
+- [Household Size in Ripley, WV: 41.1% Live Alone](household-size-ripley-wv.md) — source: <https://www.aptologia.com/us/studies/household-size/ripley-wv>
+- [Household Size in Riva, MD: 7.3% Live Alone](household-size-riva-md.md) — source: <https://www.aptologia.com/us/studies/household-size/riva-md>
+- [Household Size in River Falls, WI: 31.1% Live Alone](household-size-river-falls-wi.md) — source: <https://www.aptologia.com/us/studies/household-size/river-falls-wi>
+- [Household Size in Riverview, FL: 20.1% Live Alone](household-size-riverview-fl.md) — source: <https://www.aptologia.com/us/studies/household-size/riverview-fl>
+- [Household Size in Roane County, WV: 36.0% Live Alone](household-size-roane-county-wv.md) — source: <https://www.aptologia.com/us/studies/household-size/roane-county-wv>
+- [Household Size in Roanoke city, VA: 39.4% Live Alone](household-size-roanoke-city-va.md) — source: <https://www.aptologia.com/us/studies/household-size/roanoke-city-va>
+- [Household Size in Robeson County, NC: 31.0% Live Alone](household-size-robeson-county-nc.md) — source: <https://www.aptologia.com/us/studies/household-size/robeson-county-nc>
+- [Household Size in Rochester, MN: 32.8% Live Alone](household-size-rochester-mn.md) — source: <https://www.aptologia.com/us/studies/household-size/rochester-mn>
+- [Household Size in Rochester, NH: 30.3% Live Alone](household-size-rochester-nh.md) — source: <https://www.aptologia.com/us/studies/household-size/rochester-nh>
+- [Household Size in Rock Island, IL: 40.0% Live Alone](household-size-rock-island-il.md) — source: <https://www.aptologia.com/us/studies/household-size/rock-island-il>
+- [Household Size in Rockcastle County, KY: 30.2% Live Alone](household-size-rockcastle-county-ky.md) — source: <https://www.aptologia.com/us/studies/household-size/rockcastle-county-ky>
+- [Household Size in Rockdale County, GA: 26.1% Live Alone](household-size-rockdale-county-ga.md) — source: <https://www.aptologia.com/us/studies/household-size/rockdale-county-ga>
+- [Household Size in Rockville, MD: 28.8% Live Alone](household-size-rockville-md.md) — source: <https://www.aptologia.com/us/studies/household-size/rockville-md>
+- [Household Size in Roeland Park, KS: 44.7% Live Alone](household-size-roeland-park-ks.md) — source: <https://www.aptologia.com/us/studies/household-size/roeland-park-ks>
+- [Household Size in Roger Mills County, OK: 24.6% Live Alone](household-size-roger-mills-county-ok.md) — source: <https://www.aptologia.com/us/studies/household-size/roger-mills-county-ok>
+- [Household Size in Rome, NY: 37.4% Live Alone](household-size-rome-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/rome-ny>
+- [Household Size in Rooks County, KS: 33.9% Live Alone](household-size-rooks-county-ks.md) — source: <https://www.aptologia.com/us/studies/household-size/rooks-county-ks>
+- [Household Size in Roosevelt County, MT: 37.0% Live Alone](household-size-roosevelt-county-mt.md) — source: <https://www.aptologia.com/us/studies/household-size/roosevelt-county-mt>
+- [Household Size in Roselle, NJ: 31.4% Live Alone](household-size-roselle-nj.md) — source: <https://www.aptologia.com/us/studies/household-size/roselle-nj>
+- [Household Size in Roseville, MI: 35.9% Live Alone](household-size-roseville-mi.md) — source: <https://www.aptologia.com/us/studies/household-size/roseville-mi>
+- [Household Size in Roseville, MN: 39.0% Live Alone](household-size-roseville-mn.md) — source: <https://www.aptologia.com/us/studies/household-size/roseville-mn>
+- [Household Size in Rowan County, KY: 33.3% Live Alone](household-size-rowan-county-ky.md) — source: <https://www.aptologia.com/us/studies/household-size/rowan-county-ky>
+- [Household Size in Roy, UT: 18.8% Live Alone](household-size-roy-ut.md) — source: <https://www.aptologia.com/us/studies/household-size/roy-ut>
+- [Household Size in Royal Kunia, HI: 10.1% Live Alone](household-size-royal-kunia-hi.md) — source: <https://www.aptologia.com/us/studies/household-size/royal-kunia-hi>
+- [Household Size in Rush County, IN: 27.2% Live Alone](household-size-rush-county-in.md) — source: <https://www.aptologia.com/us/studies/household-size/rush-county-in>
+- [Household Size in Rusk County, WI: 33.5% Live Alone](household-size-rusk-county-wi.md) — source: <https://www.aptologia.com/us/studies/household-size/rusk-county-wi>
+- [Household Size in Russell County, AL: 35.3% Live Alone](household-size-russell-county-al.md) — source: <https://www.aptologia.com/us/studies/household-size/russell-county-al>
+- [Household Size in Rutherford County, TN: 23.6% Live Alone](household-size-rutherford-county-tn.md) — source: <https://www.aptologia.com/us/studies/household-size/rutherford-county-tn>
+- [Household Size in Sabetha, KS: 44.7% Live Alone](household-size-sabetha-ks.md) — source: <https://www.aptologia.com/us/studies/household-size/sabetha-ks>
+- [Household Size in Sabine County, TX: 26.8% Live Alone](household-size-sabine-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/sabine-county-tx>
+- [Household Size in Saginaw County, MI: 32.5% Live Alone](household-size-saginaw-county-mi.md) — source: <https://www.aptologia.com/us/studies/household-size/saginaw-county-mi>
+- [Household Size in Sahuarita, AZ: 20.0% Live Alone](household-size-sahuarita-az.md) — source: <https://www.aptologia.com/us/studies/household-size/sahuarita-az>
+- [Household Size in Salem city, VA: 30.9% Live Alone](household-size-salem-city-va.md) — source: <https://www.aptologia.com/us/studies/household-size/salem-city-va>
+- [Household Size in Salinas, CA: 15.1% Live Alone](household-size-salinas-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/salinas-ca>
+- [Household Size in Saline County, KS: 34.4% Live Alone](household-size-saline-county-ks.md) — source: <https://www.aptologia.com/us/studies/household-size/saline-county-ks>
+- [Household Size in Saline County, MO: 31.9% Live Alone](household-size-saline-county-mo.md) — source: <https://www.aptologia.com/us/studies/household-size/saline-county-mo>
+- [Household Size in Salt Lake County, UT: 25.2% Live Alone](household-size-salt-lake-county-ut.md) — source: <https://www.aptologia.com/us/studies/household-size/salt-lake-county-ut>
+- [Household Size in Sammamish, WA: 9.6% Live Alone](household-size-sammamish-wa.md) — source: <https://www.aptologia.com/us/studies/household-size/sammamish-wa>
+- [Household Size in Sampson County, NC: 28.8% Live Alone](household-size-sampson-county-nc.md) — source: <https://www.aptologia.com/us/studies/household-size/sampson-county-nc>
+- [Household Size in San Diego, CA: 29.0% Live Alone](household-size-san-diego-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/san-diego-ca>
+- [Household Size in San Francisco County, CA: 38.8% Live Alone](household-size-san-francisco-county-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/san-francisco-county-ca>
+- [Household Size in San Jacinto County, TX: 21.0% Live Alone](household-size-san-jacinto-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/san-jacinto-county-tx>
+- [Household Size in San Luis Obispo County, CA: 26.1% Live Alone](household-size-san-luis-obispo-county-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/san-luis-obispo-county-ca>
+- [Household Size in San Miguel County, CO: 39.4% Live Alone](household-size-san-miguel-county-co.md) — source: <https://www.aptologia.com/us/studies/household-size/san-miguel-county-co>
+- [Household Size in San Miguel County, NM: 38.6% Live Alone](household-size-san-miguel-county-nm.md) — source: <https://www.aptologia.com/us/studies/household-size/san-miguel-county-nm>
+- [Household Size in Sandia Heights, NM: 24.9% Live Alone](household-size-sandia-heights-nm.md) — source: <https://www.aptologia.com/us/studies/household-size/sandia-heights-nm>
+- [Household Size in Sandusky County, OH: 31.2% Live Alone](household-size-sandusky-county-oh.md) — source: <https://www.aptologia.com/us/studies/household-size/sandusky-county-oh>
+- [Household Size in Sandy Hook, CT: 18.1% Live Alone](household-size-sandy-hook-ct.md) — source: <https://www.aptologia.com/us/studies/household-size/sandy-hook-ct>
+- [Household Size in Sanilac County, MI: 31.0% Live Alone](household-size-sanilac-county-mi.md) — source: <https://www.aptologia.com/us/studies/household-size/sanilac-county-mi>
+- [Household Size in Santa Ana, CA: 14.3% Live Alone](household-size-santa-ana-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/santa-ana-ca>
+- [Household Size in Santa Barbara County, CA: 24.7% Live Alone](household-size-santa-barbara-county-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/santa-barbara-county-ca>
+- [Household Size in Santa Fe, NM: 40.8% Live Alone](household-size-santa-fe-nm.md) — source: <https://www.aptologia.com/us/studies/household-size/santa-fe-nm>
+- [Household Size in Santa Rosa County, FL: 21.7% Live Alone](household-size-santa-rosa-county-fl.md) — source: <https://www.aptologia.com/us/studies/household-size/santa-rosa-county-fl>
+- [Household Size in Santa Teresa, NM: 25.4% Live Alone](household-size-santa-teresa-nm.md) — source: <https://www.aptologia.com/us/studies/household-size/santa-teresa-nm>
+- [Household Size in Saratoga Springs, NY: 36.9% Live Alone](household-size-saratoga-springs-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/saratoga-springs-ny>
+- [Household Size in Sarpy County, NE: 23.4% Live Alone](household-size-sarpy-county-ne.md) — source: <https://www.aptologia.com/us/studies/household-size/sarpy-county-ne>
+- [Household Size in Saugerties, NY: 51.2% Live Alone](household-size-saugerties-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/saugerties-ny>
+- [Household Size in Saylorville, IA: 17.4% Live Alone](household-size-saylorville-ia.md) — source: <https://www.aptologia.com/us/studies/household-size/saylorville-ia>
+- [Household Size in Scarsdale, NY: 7.4% Live Alone](household-size-scarsdale-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/scarsdale-ny>
+- [Household Size in Schaumburg, IL: 31.1% Live Alone](household-size-schaumburg-il.md) — source: <https://www.aptologia.com/us/studies/household-size/schaumburg-il>
+- [Household Size in Schoolcraft County, MI: 30.4% Live Alone](household-size-schoolcraft-county-mi.md) — source: <https://www.aptologia.com/us/studies/household-size/schoolcraft-county-mi>
+- [Household Size in Schuyler County, NY: 32.2% Live Alone](household-size-schuyler-county-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/schuyler-county-ny>
+- [Household Size in Schuyler, NE: 9.2% Live Alone](household-size-schuyler-ne.md) — source: <https://www.aptologia.com/us/studies/household-size/schuyler-ne>
+- [Household Size in Scott County, AR: 34.6% Live Alone](household-size-scott-county-ar.md) — source: <https://www.aptologia.com/us/studies/household-size/scott-county-ar>
+- [Household Size in Scott County, IN: 33.9% Live Alone](household-size-scott-county-in.md) — source: <https://www.aptologia.com/us/studies/household-size/scott-county-in>
+- [Household Size in Scott County, KS: 37.4% Live Alone](household-size-scott-county-ks.md) — source: <https://www.aptologia.com/us/studies/household-size/scott-county-ks>
+- [Household Size in Scottsbluff, NE: 42.5% Live Alone](household-size-scottsbluff-ne.md) — source: <https://www.aptologia.com/us/studies/household-size/scottsbluff-ne>
+- [Household Size in Scottsdale, AZ: 35.5% Live Alone](household-size-scottsdale-az.md) — source: <https://www.aptologia.com/us/studies/household-size/scottsdale-az>
+- [Household Size in Scranton, PA: 37.6% Live Alone](household-size-scranton-pa.md) — source: <https://www.aptologia.com/us/studies/household-size/scranton-pa>
+- [Household Size in Seaside, OR: 51.4% Live Alone](household-size-seaside-or.md) — source: <https://www.aptologia.com/us/studies/household-size/seaside-or>
+- [Household Size in Sebastian County, AR: 29.3% Live Alone](household-size-sebastian-county-ar.md) — source: <https://www.aptologia.com/us/studies/household-size/sebastian-county-ar>
+- [Household Size in Secaucus, NJ: 27.4% Live Alone](household-size-secaucus-nj.md) — source: <https://www.aptologia.com/us/studies/household-size/secaucus-nj>
+- [Household Size in Seminole County, GA: 29.5% Live Alone](household-size-seminole-county-ga.md) — source: <https://www.aptologia.com/us/studies/household-size/seminole-county-ga>
+- [Household Size in Senatobia, MS: 27.9% Live Alone](household-size-senatobia-ms.md) — source: <https://www.aptologia.com/us/studies/household-size/senatobia-ms>
+- [Household Size in Seneca County, NY: 35.6% Live Alone](household-size-seneca-county-ny.md) — source: <https://www.aptologia.com/us/studies/household-size/seneca-county-ny>
+- [Household Size in Seven Oaks, SC: 32.4% Live Alone](household-size-seven-oaks-sc.md) — source: <https://www.aptologia.com/us/studies/household-size/seven-oaks-sc>
+- [Household Size in Severna Park, MD: 16.9% Live Alone](household-size-severna-park-md.md) — source: <https://www.aptologia.com/us/studies/household-size/severna-park-md>
+- [Household Size in Sevier County, AR: 29.6% Live Alone](household-size-sevier-county-ar.md) — source: <https://www.aptologia.com/us/studies/household-size/sevier-county-ar>
+- [Household Size in Seymour, TN: 22.0% Live Alone](household-size-seymour-tn.md) — source: <https://www.aptologia.com/us/studies/household-size/seymour-tn>
+- [Household Size in Shady Spring, WV: 21.7% Live Alone](household-size-shady-spring-wv.md) — source: <https://www.aptologia.com/us/studies/household-size/shady-spring-wv>
+- [Household Size in Shaker Heights, OH: 37.2% Live Alone](household-size-shaker-heights-oh.md) — source: <https://www.aptologia.com/us/studies/household-size/shaker-heights-oh>
+- [Household Size in Shawano County, WI: 29.1% Live Alone](household-size-shawano-county-wi.md) — source: <https://www.aptologia.com/us/studies/household-size/shawano-county-wi>
+- [Household Size in Shawnee, OK: 31.7% Live Alone](household-size-shawnee-ok.md) — source: <https://www.aptologia.com/us/studies/household-size/shawnee-ok>
+- [Household Size in Sheboygan County, WI: 31.9% Live Alone](household-size-sheboygan-county-wi.md) — source: <https://www.aptologia.com/us/studies/household-size/sheboygan-county-wi>
+- [Household Size in Shelby County, KY: 23.1% Live Alone](household-size-shelby-county-ky.md) — source: <https://www.aptologia.com/us/studies/household-size/shelby-county-ky>
+- [Household Size in Shelby County, TN: 34.3% Live Alone](household-size-shelby-county-tn.md) — source: <https://www.aptologia.com/us/studies/household-size/shelby-county-tn>
+- [Household Size in Shelby County, TX: 23.0% Live Alone](household-size-shelby-county-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/shelby-county-tx>
+- [Household Size in Shenandoah County, VA: 29.2% Live Alone](household-size-shenandoah-county-va.md) — source: <https://www.aptologia.com/us/studies/household-size/shenandoah-county-va>
+- [Household Size in Shepherdsville, KY: 23.9% Live Alone](household-size-shepherdsville-ky.md) — source: <https://www.aptologia.com/us/studies/household-size/shepherdsville-ky>
+- [Household Size in Sherburne County, MN: 20.5% Live Alone](household-size-sherburne-county-mn.md) — source: <https://www.aptologia.com/us/studies/household-size/sherburne-county-mn>
+- [Household Size in Sherman County, NE: 34.3% Live Alone](household-size-sherman-county-ne.md) — source: <https://www.aptologia.com/us/studies/household-size/sherman-county-ne>
+- [Household Size in Sherrelwood, CO: 23.9% Live Alone](household-size-sherrelwood-co.md) — source: <https://www.aptologia.com/us/studies/household-size/sherrelwood-co>
+- [Household Size in Sherwood, AR: 30.0% Live Alone](household-size-sherwood-ar.md) — source: <https://www.aptologia.com/us/studies/household-size/sherwood-ar>
+- [Household Size in Shively, KY: 38.8% Live Alone](household-size-shively-ky.md) — source: <https://www.aptologia.com/us/studies/household-size/shively-ky>
+- [Household Size in Shorewood Forest, IN: 7.6% Live Alone](household-size-shorewood-forest-in.md) — source: <https://www.aptologia.com/us/studies/household-size/shorewood-forest-in>
+- [Household Size in Short Hills, NJ: 9.6% Live Alone](household-size-short-hills-nj.md) — source: <https://www.aptologia.com/us/studies/household-size/short-hills-nj>
+- [Household Size in Sienna, TX: 6.3% Live Alone](household-size-sienna-tx.md) — source: <https://www.aptologia.com/us/studies/household-size/sienna-tx>
+- [Household Size in Sierra Vista, AZ: 32.5% Live Alone](household-size-sierra-vista-az.md) — source: <https://www.aptologia.com/us/studies/household-size/sierra-vista-az>
+- [Household Size in Sierra Vista Southeast, AZ: 32.9% Live Alone](household-size-sierra-vista-southeast-az.md) — source: <https://www.aptologia.com/us/studies/household-size/sierra-vista-southeast-az>
+- [Household Size in Silver Springs, NV: 38.7% Live Alone](household-size-silver-springs-nv.md) — source: <https://www.aptologia.com/us/studies/household-size/silver-springs-nv>
+- [Household Size in Simpson County, KY: 31.7% Live Alone](household-size-simpson-county-ky.md) — source: <https://www.aptologia.com/us/studies/household-size/simpson-county-ky>
+- [Household Size in Simpson County, MS: 25.0% Live Alone](household-size-simpson-county-ms.md) — source: <https://www.aptologia.com/us/studies/household-size/simpson-county-ms>
+- [Household Size in Sioux Falls, SD: 35.0% Live Alone](household-size-sioux-falls-sd.md) — source: <https://www.aptologia.com/us/studies/household-size/sioux-falls-sd>
+- [Household Size in Sitka, AK: 27.6% Live Alone](household-size-sitka-ak.md) — source: <https://www.aptologia.com/us/studies/household-size/sitka-ak>
+- [Household Size in Sitka City and Borough, AK: 27.6% Live Alone](household-size-sitka-city-and-borough-ak.md) — source: <https://www.aptologia.com/us/studies/household-size/sitka-city-and-borough-ak>
+- [Household Size in Sleepy Hollow, CA: 5.9% Live Alone](household-size-sleepy-hollow-ca.md) — source: <https://www.aptologia.com/us/studies/household-size/sleepy-hollow-ca>
+- [Household Size in Smith County, KS: 37.1% Live Alone](household-size-smith-county-ks.md) — source: <https://www.aptologia.com/us/studies/household-size/smith-county-ks>
+- [Household Size in Smith County, MS: 30.8% Live Alone](household-size-smith-county-ms.md) — source: <https://www.aptologia.com/us/studies/household-size/smith-county-ms>
+- [Household Size in Snellville, GA: 21.0% Live Alone](household-size-snellville-ga.md) — source: <https://www.aptologia.com/us/studies/household-size/snellville-ga>
+- [Household Size in Snowmass Village, CO: 43.3% Live Alone](household-size-snowmass-village-co.md) — source: <https://www.aptologia.com/us/studies/household-size/snowmass-village-co>
+- [Household Size in Snyder County, PA: 25.7% Live Alone](household-size-snyder-county-pa.md) — source: <https://www.aptologia.com/us/studies/household-size/snyder-county-pa>
+- [Household Size in Soldotna, AK: 32.5% Live Alone](household-size-soldotna-ak.md) — source: <https://www.aptologia.com/us/studies/household-size/soldotna-ak>
+- [Household Size in Somerset County, NJ: 23.3% Live Alone](household-size-somerset-county-nj.md) — source: <https://www.aptologia.com/us/studies/household-size/somerset-county-nj>
+- [Household Size in Somerset County, PA: 29.6% Live Alone](household-size-somerset-county-pa.md) — source: <https://www.aptologia.com/us/studies/household-size/somerset-county-pa>
+- [Household Size in South Barrington, IL: 8.4% Live Alone](household-size-south-barrington-il.md) — source: <https://www.aptologia.com/us/studies/household-size/south-barrington-il>
+- [Household Size in South Boston, VA: 42.2% Live Alone](household-size-south-boston-va.md) — source: <https://www.aptologia.com/us/studies/household-size/south-boston-va>
+- [Household Size in South Burlington, VT: 34.3% Live Alone](household-size-south-burlington-vt.md) — source: <https://www.aptologia.com/us/studies/household-size/south-burlington-vt>
+- [Household Size in South Hooksett, NH: 17.3% Live Alone](household-size-south-hooksett-nh.md) — source: <https://www.aptologia.com/us/studies/household-size/south-hooksett-nh>
+- [Household Size in South Laurel, MD: 30.5% Live Alone](household-size-south-laurel-md.md) — source: <https://www.aptologia.com/us/studies/household-size/south-laurel-md>
+- [Household Size in South Milwaukee, WI: 32.0% Live Alone](household-size-south-milwaukee-wi.md) — source: <https://www.aptologia.com/us/studies/household-size/south-milwaukee-wi>
+- [Household Size in South Riding, VA: 9.3% Live Alone](household-size-south-riding-va.md) — source: <https://www.aptologia.com/us/studies/household-size/south-riding-va>
+- [Household Size in South Salt Lake, UT: 38.2% Live Alone](household-size-south-salt-lake-ut.md) — source: <https://www.aptologia.com/us/studies/household-size/south-salt-lake-ut>
+- [Household Size in South Sioux City, NE: 23.2% Live Alone](household-size-south-sioux-city-ne.md) — source: <https://www.aptologia.com/us/studies/household-size/south-sioux-city-ne>
+- [Household Size in Southfield, MI: 44.7% Live Alone](household-size-southfield-mi.md) — source: <https://www.aptologia.com/us/studies/household-size/southfield-mi>
+- [Household Size in Southside, AL: 14.9% Live Alone](household-size-southside-al.md) — source: <https://www.aptologia.com/us/studies/household-size/southside-al>
+- [Household Size in Southwest Ranches, FL: 9.9% Live Alone](household-size-southwest-ranches-fl.md) — source: <https://www.aptologia.com/us/studies/household-size/southwest-ranches-fl>
+- [Household Size in Spartanburg County, SC: 26.1% Live Alone](household-size-spartanburg-county-sc.md) — source: <https://www.aptologia.com/us/studies/household-size/spartanburg-county-sc>
+- [Household Size in Spencer County, IN: 25.8% Live Alone](household-size-spencer-county-in.md) — source: <https://www.aptologia.com/us/studies/household-size/spencer-county-in>
+- [Household Size in Spencer County, KY: 16.1% Live Alone](household-size-spencer-county-ky.md) — source: <https://www.aptologia.com/us/studies/household-size/spencer-county-ky>
+- [Household Size in Spokane, WA: 35.4% Live Alone](household-size-spokane-wa.md) — source: <https://www.aptologia.com/us/studies/household-size/spokane-wa>
+- [Household Size in Spring Grove, IL: 9.1% Live Alone](household-size-spring-grove-il.md) — source: <https://www.aptologia.com/us/studies/household-size/spring-grove-il>
+- [Household Size in Spring Hill, FL: 24.2% Live Alone](household-size-spring-hill-fl.md) — source: <https://www.aptologia.com/us/studies/household-size/spring-hill-fl>
+- [Household Size in Springfield, IL: 41.9% Live Alone](household-size-springfield-il.md) — source: <https://www.aptologia.com/us/studies/household-size/springfield-il>
+- [Household Size in Springfield, OH: 37.5% Live Alone](household-size-springfield-oh.md) — source: <https://www.aptologia.com/us/studies/household-size/springfield-oh>
+- [Household Size in Springfield, OR: 27.6% Live Alone](household-size-springfield-or.md) — source: <https://www.aptologia.com/us/studies/household-size/springfield-or>
+- [Household Size in St. Andrews, SC: 49.0% Live Alone](household-size-st-andrews-sc.md) — source: <https://www.aptologia.com/us/studies/household-size/st-andrews-sc>
+- [Household Size in St. Charles County, MO: 24.6% Live Alone](household-size-st-charles-county-mo.md) — source: <https://www.aptologia.com/us/studies/household-size/st-charles-county-mo>
+- [Household Size in St. Charles, IL: 24.7% Live Alone](household-size-st-charles-il.md) — source: <https://www.aptologia.com/us/studies/household-size/st-charles-il>
+- [Household Size in St. Cloud, FL: 20.0% Live Alone](household-size-st-cloud-fl.md) — source: <https://www.aptologia.com/us/studies/household-size/st-cloud-fl>
+- [Household Size in St. Francis County, AR: 37.8% Live Alone](household-size-st-francis-county-ar.md) — source: <https://www.aptologia.com/us/studies/household-size/st-francis-county-ar>
+- [Household Size in St. Francis, WI: 55.5% Live Alone](household-size-st-francis-wi.md) — source: <https://www.aptologia.com/us/studies/household-size/st-francis-wi>
+- [Household Size in St. John the Baptist Parish, LA: 26.2% Live Alone](household-size-st-john-the-baptist-parish-la.md) — source: <https://www.aptologia.com/us/studies/household-size/st-john-the-baptist-parish-la>
+- [Household Size in St. Joseph County, IN: 33.8% Live Alone](household-size-st-joseph-county-in.md) — source: <https://www.aptologia.com/us/studies/household-size/st-joseph-county-in>
+- [Household Size in St. Joseph County, MI: 28.1% Live Alone](household-size-st-joseph-county-mi.md) — source: <https://www.aptologia.com/us/studies/household-size/st-joseph-county-mi>
+- [Household Size in St. Louis, MO: 48.0% Live Alone](household-size-st-louis-mo.md) — source: <https://www.aptologia.com/us/studies/household-size/st-louis-mo>
+- [Household Size in St. Maries, ID: 37.3% Live Alone](household-size-st-maries-id.md) — source: <https://www.aptologia.com/us/studies/household-size/st-maries-id>
+- [Household Size in St. Martin, MS: 35.4% Live Alone](household-size-st-martin-ms.md) — source: <https://www.aptologia.com/us/studies/household-size/st-martin-ms>
+- [Household Size in St. Peters, MO: 30.8% Live Alone](household-size-st-peters-mo.md) — source: <https://www.aptologia.com/us/studies/household-size/st-peters-mo>
+- [Household Size in Stafford County, KS: 28.6% Live Alone](household-size-stafford-county-ks.md) — source: <https://www.aptologia.com/us/studies/household-size/stafford-county-ks>
