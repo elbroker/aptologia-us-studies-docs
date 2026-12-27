@@ -1,0 +1,104 @@
+---
+title: "How People Get to Work in Yakima County, WA: 7.3% Work From Home"
+description: "In Yakima County, WA, 7.3% of workers work from home. That is less than half the U.S. share (15.1%). Yakima County has the 2nd lowest share of 39 Wash"
+---
+
+# How People Get to Work in Yakima County, WA: 7.3% Work From Home
+
+In Yakima County, WA, 7.3% of workers work from home. That is less than half the U.S. share (15.1%). Yakima County has the 2nd lowest share of 39 Washington…
+
+# How People Get to Work in Yakima County, WA
+
+In Yakima County, WA, 7.3% of workers work from home. That is less than half the U.S. share (15.1%).
+
+Yakima County has the 2nd lowest share of 39 Washington counties.
+
+It also stands out on “Drive alone”: 78.8%, against 68.8% nationwide.
+
+## How it compares
+
+Yakima County 7.3% Washington 19.8% United States 15.1%
+
+## The full picture in Yakima County
+
+The dark line marks the U.S. share.
+
+Drive alone 78.8% Carpool 11.4% Public transit 0.3% Walk 1.2% Bicycle 0.2% Taxi, motorcycle or other 0.8% Work from home 7.3% Group Workers Share Washington U.S.
+
+Drive alone 84,217 78.8% 63.4% 68.8%
+
+Carpool 12,197 11.4% 8.5% 8.5%
+
+Public transit 283 0.3% 3.4% 3.2%
+
+Walk 1,302 1.2% 3.0% 2.4%
+
+Bicycle 221 0.2% 0.6% 0.4%
+
+Taxi, motorcycle or other 870 0.8% 1.2% 1.5%
+
+Work from home 7,831 7.3% 19.8% 15.1%
+
+## Yakima County's statistical twins
+
+We compared Yakima County with 38 other Washington counties across up to 35 measures of housing, income, work and daily life. The closest match is Grant County.
+
+County Residents Share of workers who work from home
+
+Yakima County 257,152 7.3%
+
+Grant County 101,799 9.7%
+
+Adams County 20,800 6.0%
+
+Cowlitz County 112,360 8.2%
+
+Douglas County 44,366 8.5%
+
+Okanogan County 43,425 16.2%
+
+## What else is unusual about Yakima County
+
+Measure Yakima County Against U.S. counties
+
+Median age 33.3 years lower than about 96%
+
+## Cities and towns in Yakima County
+
+City or town Residents Share of workers who work from home
+
+Yakima 96,961 7.6%
+
+Sunnyside 16,277 3.2%
+
+Grandview 11,187 2.2%
+
+Terrace Heights 10,041 10.4%
+
+Toppenish 8,723 4.1%
+
+Selah 8,437 5.6%
+
+Union Gap 6,584 7.4%
+
+Moxee 4,625 16.1%
+
+Wapato 4,538 1.6%
+
+Ahtanum 3,777 6.4%
+
+Granger 3,705 0.0%
+
+Zillah 3,140 4.0%
+
+Gleed 2,844 9.6%
+
+Mabton 2,536 2.4%
+
+Summitview 2,321 8.1%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/how-people-get-to-work/yakima-county-wa](https://www.aptologia.com/us/studies/how-people-get-to-work/yakima-county-wa)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
