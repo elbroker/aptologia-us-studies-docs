@@ -1,0 +1,112 @@
+---
+title: "How People Get to Work in Crystal Lawns, IL: 0.7% Work From Home"
+description: "In Crystal Lawns, IL, 0.7% of workers work from home. That is less than half the U.S. share (15.1%). Crystal Lawns has the 3rd lowest share of 674 Ill"
+---
+
+# How People Get to Work in Crystal Lawns, IL: 0.7% Work From Home
+
+In Crystal Lawns, IL, 0.7% of workers work from home. That is less than half the U.S. share (15.1%). Crystal Lawns has the 3rd lowest share of 674 Illinois…
+
+# How People Get to Work in Crystal Lawns, IL
+
+In Crystal Lawns, IL, 0.7% of workers work from home. That is less than half the U.S. share (15.1%).
+
+Crystal Lawns has the 3rd lowest share of 674 Illinois cities and towns.
+
+It is the lowest of the 30 cities and towns measured in Will County.
+
+It also stands out on “Drive alone”: 88.5%, against 68.8% nationwide.
+
+It is lower than in about 97% of U.S. cities and towns.
+
+## How it compares
+
+Crystal Lawns 0.7% Will County 14.7% Illinois 15.9% United States 15.1%
+
+## The full picture in Crystal Lawns
+
+The dark line marks the U.S. share.
+
+Drive alone 88.5% Carpool 5.6% Public transit 5.1% Walk 0.0% Bicycle 0.0% Taxi, motorcycle or other 0.0% Work from home 0.7% Group Workers Share Illinois U.S.
+
+Drive alone 949 88.5% 65.9% 68.8%
+
+Carpool 60 5.6% 7.8% 8.5%
+
+Public transit 55 5.1% 5.8% 3.2%
+
+Walk 0 0.0% 2.8% 2.4%
+
+Bicycle 0 0.0% 0.5% 0.4%
+
+Taxi, motorcycle or other 0 0.0% 1.4% 1.5%
+
+Work from home 8 0.7% 15.9% 15.1%
+
+## Where Crystal Lawns falls among Illinois cities and towns
+
+Each bar counts Illinois cities and towns. The purple bar is where Crystal Lawns falls. The ends group the lowest and highest 1%.
+
+## Crystal Lawns breaks a Illinois pattern
+
+Across 697 Illinois cities and towns with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a higher share of workers who work from home (correlation 0.81). Crystal Lawns's share of adults with a bachelor's degree is 25.7%. Going by that alone, you would expect its share of workers who work from home to be about 10.3%. It is 0.7%, much lower than expected.
+
+↑ Share of workers who work from home (0.7% to 35.4%) Share of adults with a bachelor's degree (5.4% to 82.1%) → Each dot is one of the Illinois cities and towns; 233 of 697 are drawn. The purple dot is Crystal Lawns. Two things moving together does not mean one causes the other.
+
+## Crystal Lawns's statistical twins
+
+We compared Crystal Lawns with 696 other Illinois cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is New Milford.
+
+City or town Residents Share of workers who work from home
+
+Crystal Lawns 1,766 0.7%
+
+New Milford 1,194 2.0%
+
+Peotone 4,587 12.6%
+
+Minier 1,102 12.7%
+
+Streamwood 39,001 11.8%
+
+Winnebago 2,981 10.2%
+
+## What else is unusual about Crystal Lawns
+
+Measure Crystal Lawns Against U.S. cities and towns
+
+Share of homes heated with electricity 2.6% lower than about 99%
+
+Share of workers in management, science and arts 15.5% lower than about 98%
+
+## Highest and lowest in Will County
+
+City or town Share of workers who work from home
+
+Frankfort 23.6%
+
+Plainfield 23.3%
+
+Bolingbrook 17.4%
+
+Mokena 16.9%
+
+New Lenox 15.3%
+
+Ridgewood 5.3%
+
+Lockport Heights 4.6%
+
+Braidwood 3.8%
+
+Fairmont 3.7%
+
+Crystal Lawns 0.7%
+
+30 cities and towns in Will County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/how-people-get-to-work/crystal-lawns-il](https://www.aptologia.com/us/studies/how-people-get-to-work/crystal-lawns-il)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
