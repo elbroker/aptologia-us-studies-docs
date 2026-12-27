@@ -1,0 +1,108 @@
+---
+title: "Age Distribution in ZIP Code 23455 (Virginia Beach, VA): 17.6% Are 65 or Older"
+description: "In ZIP Code 23455 (Virginia Beach, VA), 17.6% of residents are 65 or older. That is about the same as the U.S. share (17.2%). ZIP 23455 has the 283rd "
+---
+
+# Age Distribution in ZIP Code 23455 (Virginia Beach, VA): 17.6% Are 65 or Older
+
+In ZIP Code 23455 (Virginia Beach, VA), 17.6% of residents are 65 or older. That is about the same as the U.S. share (17.2%). ZIP 23455 has the 283rd lowest…
+
+# Age Distribution in ZIP Code 23455 (Virginia Beach, VA)
+
+In ZIP Code 23455 (Virginia Beach, VA), 17.6% of residents are 65 or older. That is about the same as the U.S. share (17.2%).
+
+ZIP 23455 has the 283rd lowest share of 743 Virginia ZIP codes.
+
+## How it compares
+
+ZIP 23455 17.6% Virginia Beach city 15.9% Virginia 16.7% United States 17.2%
+
+## The full picture in ZIP 23455
+
+The dark line marks the U.S. share.
+
+Under 18 21.1% 18–24 7.8% 25–34 15.2% 35–44 14.7% 45–54 11.8% 55–64 11.9% 65–74 10.3% 75–84 4.9% 85 and older 2.4% Group Residents Share Virginia U.S.
+
+Under 18 10,538 21.1% 21.7% 22.0%
+
+18–24 3,885 7.8% 9.3% 9.1%
+
+25–34 7,611 15.2% 13.5% 13.7%
+
+35–44 7,322 14.7% 13.6% 13.2%
+
+45–54 5,894 11.8% 12.5% 12.2%
+
+55–64 5,935 11.9% 12.8% 12.7%
+
+65–74 5,148 10.3% 9.9% 10.2%
+
+75–84 2,443 4.9% 5.1% 5.1%
+
+85 and older 1,201 2.4% 1.7% 1.9%
+
+## Where ZIP 23455 falls among Virginia ZIP codes
+
+Each bar counts Virginia ZIP codes. The purple bar is where ZIP 23455 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 629 Virginia ZIP codes with 1,000 or more residents, those with a higher share of homeowners with no mortgage tend to have a higher share of residents 65 or older (correlation 0.54). ZIP 23455's share of homeowners with no mortgage is 30.9%. Going by that alone, you would expect its share of residents 65 or older to be about 18.0%. It is 17.6%, close to what you would expect.
+
+↑ Share of residents 65 or older (8.3% to 40.6%) Share of homeowners with no mortgage (14.4% to 79.9%) → Each dot is one of the Virginia ZIP codes; 210 of 629 are drawn. The purple dot is ZIP 23455. Two things moving together does not mean one causes the other.
+
+## ZIP 23455's statistical twins
+
+We compared ZIP 23455 with 648 other Virginia ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 23454.
+
+ZIP code Residents Share of residents 65 or older
+
+ZIP 23455 49,977 17.6%
+
+ZIP 23454 58,178 16.1%
+
+ZIP 23320 59,108 16.3%
+
+ZIP 23518 29,746 16.9%
+
+ZIP 23464 75,061 15.5%
+
+ZIP 23452 58,455 16.2%
+
+## What else is unusual about ZIP 23455
+
+Measure ZIP 23455 Against U.S. ZIP codes
+
+Share of adults who are veterans 15.7% higher than about 98%
+
+## Highest and lowest in Virginia Beach city
+
+ZIP code Share of residents 65 or older
+
+ZIP 23451 21.0%
+
+ZIP 23457 17.6%
+
+ZIP 23455 17.6%
+
+ZIP 23452 16.2%
+
+ZIP 23454 16.1%
+
+ZIP 23462 14.2%
+
+ZIP 23453 12.2%
+
+ZIP 23459 0.0%
+
+ZIP 23460 0.0%
+
+ZIP 23461 0.0%
+
+12 ZIP codes in Virginia Beach city have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/23455](https://www.aptologia.com/us/studies/age-distribution/23455)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
