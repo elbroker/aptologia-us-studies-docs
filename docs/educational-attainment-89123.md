@@ -1,0 +1,96 @@
+---
+title: "Educational Attainment in ZIP Code 89123 (Las Vegas, NV)"
+description: "In ZIP Code 89123 (Las Vegas, NV), 31.6% of adults hold a bachelor's degree or higher. That is 4.1 percentage points below the U.S. share (35.7%). ZIP"
+---
+
+# Educational Attainment in ZIP Code 89123 (Las Vegas, NV)
+
+In ZIP Code 89123 (Las Vegas, NV), 31.6% of adults hold a bachelor's degree or higher. That is 4.1 percentage points below the U.S. share (35.7%). ZIP 89123…
+
+In ZIP Code 89123 (Las Vegas, NV), 31.6% of adults hold a bachelor's degree or higher. That is 4.1 percentage points below the U.S. share (35.7%).
+
+ZIP 89123 has the 45th highest share of 132 Nevada ZIP codes.
+
+## How it compares
+
+ZIP 89123 31.6% Clark County 27.8% Nevada 27.9% United States 35.7%
+
+## The full picture in ZIP 89123
+
+The dark line marks the U.S. share.
+
+No high school diploma 9.7% High school or GED 28.4% Some college, no degree 22.3% Associate's 7.9% Bachelor's 21.9% Master's 7.2% Professional or doctorate 2.6% Group Adults Share Nevada U.S.
+
+No high school diploma 4,200 9.7% 12.5% 10.4%
+
+High school or GED 12,350 28.4% 27.6% 26.0%
+
+Some college, no degree 9,709 22.3% 23.3% 19.1%
+
+Associate's 3,441 7.9% 8.8% 8.8%
+
+Bachelor's 9,509 21.9% 18.1% 21.6%
+
+Master's 3,125 7.2% 6.8% 10.1%
+
+Professional or doctorate 1,108 2.6% 2.9% 4.0%
+
+## Where ZIP 89123 falls among Nevada ZIP codes
+
+Each bar counts Nevada ZIP codes. The purple bar is where ZIP 89123 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 123 Nevada ZIP codes with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of adults with a bachelor's degree (correlation 0.84). ZIP 89123's share of households earning $200,000 or more is 11.2%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 27.4%. It is 31.6%.
+
+↑ Share of adults with a bachelor's degree (5.3% to 59.5%) Share of households earning $200,000 or more (0.0% to 35.7%) → Each dot is one of the Nevada ZIP codes. The purple dot is ZIP 89123. Two things moving together does not mean one causes the other.
+
+## ZIP 89123's statistical twins
+
+We compared ZIP 89123 with 123 other Nevada ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 89074.
+
+ZIP code Residents Share of adults with a bachelor's degree
+
+ZIP 89123 58,205 31.6%
+
+ZIP 89074 52,388 36.9%
+
+ZIP 89117 58,082 32.8%
+
+ZIP 89014 42,439 28.8%
+
+ZIP 89130 36,603 25.0%
+
+ZIP 89120 23,389 26.7%
+
+## Highest and lowest in Clark County
+
+ZIP code Share of adults with a bachelor's degree
+
+ZIP 89138 59.5%
+
+ZIP 89135 52.8%
+
+ZIP 89044 50.7%
+
+ZIP 89052 47.0%
+
+ZIP 89144 46.6%
+
+ZIP 89110 10.8%
+
+ZIP 89025 9.4%
+
+ZIP 89115 8.5%
+
+ZIP 89030 5.3%
+
+ZIP 89070 2.9%
+
+67 ZIP codes in Clark County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/89123](https://www.aptologia.com/us/studies/educational-attainment/89123)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

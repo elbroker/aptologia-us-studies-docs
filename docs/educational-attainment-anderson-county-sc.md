@@ -1,0 +1,108 @@
+---
+title: "Educational Attainment in Anderson County, SC: 26.5% Hold a Bachelor's"
+description: "In Anderson County, SC, 26.5% of adults hold a bachelor's degree or higher. That is 9.2 percentage points below the U.S. share (35.7%). It also stands"
+---
+
+# Educational Attainment in Anderson County, SC: 26.5% Hold a Bachelor's
+
+In Anderson County, SC, 26.5% of adults hold a bachelor's degree or higher. That is 9.2 percentage points below the U.S. share (35.7%). It also stands out on…
+
+# Educational Attainment in Anderson County, SC
+
+In Anderson County, SC, 26.5% of adults hold a bachelor's degree or higher. That is 9.2 percentage points below the U.S. share (35.7%).
+
+It also stands out on “Bachelor's”: 16.8%, against 21.6% nationwide.
+
+Anderson County has the 15th highest share of 46 South Carolina counties.
+
+## How it compares
+
+Anderson County 26.5% South Carolina 32.1% United States 35.7%
+
+## The full picture in Anderson County
+
+The dark line marks the U.S. share.
+
+No high school diploma 11.9% High school or GED 30.1% Some college, no degree 20.3% Associate's 11.2% Bachelor's 16.8% Master's 6.8% Professional or doctorate 2.9% Group Adults Share South Carolina U.S.
+
+No high school diploma 17,297 11.9% 9.9% 10.4%
+
+High school or GED 43,763 30.1% 28.2% 26.0%
+
+Some college, no degree 29,437 20.3% 19.8% 19.1%
+
+Associate's 16,215 11.2% 10.0% 8.8%
+
+Bachelor's 24,407 16.8% 19.8% 21.6%
+
+Master's 9,888 6.8% 9.1% 10.1%
+
+Professional or doctorate 4,149 2.9% 3.2% 4.0%
+
+## Where Anderson County falls among South Carolina counties
+
+Each bar counts South Carolina counties. The purple bar is where Anderson County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 46 South Carolina counties with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of adults with a bachelor's degree (correlation 0.93). Anderson County's share of households earning $200,000 or more is 6.8%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 26.1%. It is 26.5%, close to what you would expect.
+
+↑ Share of adults with a bachelor's degree (9.0% to 50.3%) Share of households earning $200,000 or more (0.8% to 17.2%) → Each dot is one of the South Carolina counties. The purple dot is Anderson County. Two things moving together does not mean one causes the other.
+
+## Anderson County's statistical twins
+
+We compared Anderson County with 45 other South Carolina counties across up to 35 measures of housing, income, work and daily life. The closest match is Spartanburg County.
+
+County Residents Share of adults with a bachelor's degree
+
+Anderson County 210,478 26.5%
+
+Spartanburg County 347,852 25.1%
+
+Aiken County 174,160 31.9%
+
+Lexington County 304,887 34.1%
+
+Pickens County 134,629 28.5%
+
+Laurens County 68,666 17.6%
+
+## Cities and towns in Anderson County
+
+City or town Residents Share of adults with a bachelor's degree
+
+Anderson 30,051 28.3%
+
+Powdersville 10,771 36.5%
+
+Centerville 7,049 22.3%
+
+Homeland Park 6,632 9.2%
+
+Belton 4,458 10.9%
+
+Northlake 4,390 34.8%
+
+Williamston 4,170 15.4%
+
+Honea Path 3,739 12.0%
+
+Pendleton 3,594 50.0%
+
+Pelzer 1,722 24.1%
+
+West Pelzer 1,320 20.1%
+
+Sandy Springs 1,105 22.8%
+
+Iva 972 12.2%
+
+La France 678 34.6%
+
+Starr 258 29.4%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/anderson-county-sc](https://www.aptologia.com/us/studies/educational-attainment/anderson-county-sc)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

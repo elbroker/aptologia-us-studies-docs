@@ -1,0 +1,80 @@
+---
+title: "Educational Attainment in ZIP Code 99835 (Sitka, AK): 34.3% Hold a Bachelor's"
+description: "In ZIP Code 99835 (Sitka, AK), 34.3% of adults hold a bachelor's degree or higher. That is about the same as the U.S. share (35.7%). It also stands ou"
+---
+
+# Educational Attainment in ZIP Code 99835 (Sitka, AK): 34.3% Hold a Bachelor's
+
+In ZIP Code 99835 (Sitka, AK), 34.3% of adults hold a bachelor's degree or higher. That is about the same as the U.S. share (35.7%). It also stands out on…
+
+# Educational Attainment in ZIP Code 99835 (Sitka, AK)
+
+In ZIP Code 99835 (Sitka, AK), 34.3% of adults hold a bachelor's degree or higher. That is about the same as the U.S. share (35.7%).
+
+It also stands out on “Some college, no degree”: 27.1%, against 19.1% nationwide.
+
+ZIP 99835 has the 19th highest share of 76 Alaska ZIP codes.
+
+## How it compares
+
+ZIP 99835 34.3% Sitka City and Borough 34.3% Alaska 31.7% United States 35.7%
+
+## The full picture in ZIP 99835
+
+The dark line marks the U.S. share.
+
+No high school diploma 5.2% High school or GED 24.6% Some college, no degree 27.1% Associate's 8.8% Bachelor's 21.2% Master's 9.5% Professional or doctorate 3.6% Group Adults Share Alaska U.S.
+
+No high school diploma 317 5.2% 6.4% 10.4%
+
+High school or GED 1,508 24.6% 28.9% 26.0%
+
+Some college, no degree 1,660 27.1% 24.0% 19.1%
+
+Associate's 541 8.8% 9.1% 8.8%
+
+Bachelor's 1,297 21.2% 19.8% 21.6%
+
+Master's 584 9.5% 8.5% 10.1%
+
+Professional or doctorate 218 3.6% 3.3% 4.0%
+
+## Where ZIP 99835 falls among Alaska ZIP codes
+
+Each bar counts Alaska ZIP codes. The purple bar is where ZIP 99835 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 59 Alaska ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of adults with a bachelor's degree (correlation 0.77). ZIP 99835's median home value is $450,300. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 38.5%. It is 34.3%.
+
+↑ Share of adults with a bachelor's degree (3.1% to 58.3%) Median home value ($94,400 to $630,200) → Each dot is one of the Alaska ZIP codes. The purple dot is ZIP 99835. Two things moving together does not mean one causes the other.
+
+## ZIP 99835's statistical twins
+
+We compared ZIP 99835 with 64 other Alaska ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 99901.
+
+ZIP code Residents Share of adults with a bachelor's degree
+
+ZIP 99835 8,368 34.3%
+
+ZIP 99901 13,768 27.4%
+
+ZIP 99801 29,588 40.9%
+
+ZIP 99517 16,486 42.9%
+
+ZIP 99574 2,551 31.0%
+
+ZIP 99603 11,693 39.5%
+
+## What else is unusual about ZIP 99835
+
+Measure ZIP 99835 Against U.S. ZIP codes
+
+Share of residents who came from another state 6.5% higher than about 95%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/99835](https://www.aptologia.com/us/studies/educational-attainment/99835)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
