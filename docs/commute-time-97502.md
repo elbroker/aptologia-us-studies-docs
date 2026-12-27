@@ -1,0 +1,94 @@
+---
+title: "Commute Time in ZIP Code 97502 (Central Point, OR)"
+description: "In ZIP Code 97502 (Central Point, OR), 1.7% of commuters travel an hour or more each way. That is less than half the U.S. share (8.6%). It also stands"
+---
+
+# Commute Time in ZIP Code 97502 (Central Point, OR)
+
+In ZIP Code 97502 (Central Point, OR), 1.7% of commuters travel an hour or more each way. That is less than half the U.S. share (8.6%). It also stands out on…
+
+In ZIP Code 97502 (Central Point, OR), 1.7% of commuters travel an hour or more each way. That is less than half the U.S. share (8.6%).
+
+It also stands out on “10–19”: 47.6%, against 28.7% nationwide.
+
+It is lower than in about 94% of U.S. ZIP codes.
+
+ZIP 97502 has the 18th lowest share of 250 Oregon ZIP codes.
+
+## How it compares
+
+ZIP 97502 1.7% Jackson County 3.2% Oregon 5.7% United States 8.6%
+
+## The full picture in ZIP 97502
+
+The dark line marks the U.S. share.
+
+Under 10 minutes 19.2% 10–19 47.6% 20–29 24.7% 30–44 6.6% 45–59 0.1% 60–89 1.1% 90 or more 0.6% Group Workers Share Oregon U.S.
+
+Under 10 minutes 2,184 19.2% 16.8% 12.7%
+
+10–19 5,426 47.6% 32.7% 28.7%
+
+20–29 2,819 24.7% 20.9% 21.3%
+
+30–44 758 6.6% 18.0% 20.8%
+
+45–59 16 0.1% 5.9% 8.0%
+
+60–89 125 1.1% 3.8% 5.8%
+
+90 or more 72 0.6% 1.9% 2.7%
+
+## Where ZIP 97502 falls among Oregon ZIP codes
+
+Each bar counts Oregon ZIP codes. The purple bar is where ZIP 97502 falls. The ends group the lowest and highest 1%.
+
+## ZIP 97502's statistical twins
+
+We compared ZIP 97502 with 276 other Oregon ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 97103.
+
+ZIP code Residents Share of commuters traveling an hour or more
+
+ZIP 97502 29,067 1.7%
+
+ZIP 97103 17,993 7.7%
+
+ZIP 97404 34,244 5.1%
+
+ZIP 97526 36,036 2.9%
+
+ZIP 97504 51,089 1.2%
+
+ZIP 97603 33,222 1.8%
+
+## Highest and lowest in Jackson County
+
+ZIP code Share of commuters traveling an hour or more
+
+ZIP 97537 17.1%
+
+ZIP 97525 4.7%
+
+ZIP 97524 4.1%
+
+ZIP 97520 4.0%
+
+ZIP 97501 3.9%
+
+ZIP 97530 3.0%
+
+ZIP 97502 1.7%
+
+ZIP 97504 1.2%
+
+ZIP 97503 1.0%
+
+ZIP 97539 0.0%
+
+12 ZIP codes in Jackson County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/commute-time/97502](https://www.aptologia.com/us/studies/commute-time/97502)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

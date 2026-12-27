@@ -1,0 +1,102 @@
+---
+title: "Commute Time in ZIP Code 96792 (Waianae, HI): 28.5% Travel an Hour or More"
+description: "In ZIP Code 96792 (Waianae, HI), 28.5% of commuters travel an hour or more each way. That is 3.3 times the U.S. share (8.6%). ZIP 96792 has the 5th hi"
+---
+
+# Commute Time in ZIP Code 96792 (Waianae, HI): 28.5% Travel an Hour or More
+
+In ZIP Code 96792 (Waianae, HI), 28.5% of commuters travel an hour or more each way. That is 3.3 times the U.S. share (8.6%). ZIP 96792 has the 5th highest…
+
+# Commute Time in ZIP Code 96792 (Waianae, HI)
+
+In ZIP Code 96792 (Waianae, HI), 28.5% of commuters travel an hour or more each way. That is 3.3 times the U.S. share (8.6%).
+
+ZIP 96792 has the 5th highest share of 76 Hawaii ZIP codes.
+
+It also stands out on “60–89”: 20.1%, against 5.8% nationwide.
+
+It is higher than in about 99% of U.S. ZIP codes.
+
+## How it compares
+
+ZIP 96792 28.5% Honolulu County 8.2% Hawaii 8.0% United States 8.6%
+
+## The full picture in ZIP 96792
+
+The dark line marks the U.S. share.
+
+Under 10 minutes 7.8% 10–19 14.1% 20–29 8.5% 30–44 20.9% 45–59 20.1% 60–89 20.1% 90 or more 8.5% Group Workers Share Hawaii U.S.
+
+Under 10 minutes 1,350 7.8% 11.5% 12.7%
+
+10–19 2,452 14.1% 28.8% 28.7%
+
+20–29 1,481 8.5% 19.4% 21.3%
+
+30–44 3,621 20.9% 23.5% 20.8%
+
+45–59 3,480 20.1% 8.7% 8.0%
+
+60–89 3,477 20.1% 5.9% 5.8%
+
+90 or more 1,470 8.5% 2.1% 2.7%
+
+## Where ZIP 96792 falls among Hawaii ZIP codes
+
+Each bar counts Hawaii ZIP codes. The purple bar is where ZIP 96792 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 77 Hawaii ZIP codes with 1,000 or more residents, those with a higher unemployment rate tend to have a higher share of commuters traveling an hour or more (correlation 0.49). ZIP 96792's unemployment rate is 10.1%. Going by that alone, you would expect its share of commuters traveling an hour or more to be about 18.5%. It is 28.5%.
+
+↑ Share of commuters traveling an hour or more (0.0% to 75.7%) Unemployment rate (0.0% to 17.2%) → Each dot is one of the Hawaii ZIP codes. The purple dot is ZIP 96792. Two things moving together does not mean one causes the other.
+
+## ZIP 96792's statistical twins
+
+We compared ZIP 96792 with 76 other Hawaii ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 96797.
+
+ZIP code Residents Share of commuters traveling an hour or more
+
+ZIP 96792 49,618 28.5%
+
+ZIP 96797 72,435 11.8%
+
+ZIP 96707 48,807 13.5%
+
+ZIP 96793 32,739 4.5%
+
+ZIP 96732 27,444 4.9%
+
+ZIP 96749 19,132 13.7%
+
+## Highest and lowest in Honolulu County
+
+ZIP code Share of commuters traveling an hour or more
+
+ZIP 96717 31.5%
+
+ZIP 96792 28.5%
+
+ZIP 96731 27.7%
+
+ZIP 96712 23.5%
+
+ZIP 96706 17.2%
+
+ZIP 96813 1.8%
+
+ZIP 96860 1.8%
+
+ZIP 96814 1.4%
+
+ZIP 96863 0.4%
+
+ZIP 96857 0.1%
+
+31 ZIP codes in Honolulu County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/commute-time/96792](https://www.aptologia.com/us/studies/commute-time/96792)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
