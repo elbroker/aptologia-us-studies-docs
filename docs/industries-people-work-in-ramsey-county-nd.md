@@ -1,0 +1,110 @@
+---
+title: "Industries People Work In in Ramsey County, ND: 28.2% In Education and Health"
+description: "In Ramsey County, ND, 28.2% of workers are in education, health care or social assistance. That is 4.7 percentage points above the U.S. share (23.5%)."
+---
+
+# Industries People Work In in Ramsey County, ND: 28.2% In Education and Health
+
+In Ramsey County, ND, 28.2% of workers are in education, health care or social assistance. That is 4.7 percentage points above the U.S. share (23.5%). Ramsey…
+
+# Industries People Work In in Ramsey County, ND
+
+In Ramsey County, ND, 28.2% of workers are in education, health care or social assistance. That is 4.7 percentage points above the U.S. share (23.5%).
+
+Ramsey County has the 8th highest share of 52 North Dakota counties.
+
+It also stands out on “Farming, forestry and mining”: 7.3%, against 1.6% nationwide.
+
+## How it compares
+
+Ramsey County 28.2% North Dakota 25.7% United States 23.5%
+
+## The full picture in Ramsey County
+
+The dark line marks the U.S. share.
+
+Farming, forestry and mining 7.3% Construction 5.8% Manufacturing 4.7% Wholesale 2.5% Retail 17.0% Transportation and utilities 5.5% Information 2.0% Finance and real estate 4.9% Professional and administrative 4.8% Education and health care 28.2% Arts, food and lodging 9.0% Other services 3.7% Public administration 4.6% Group Workers Share North Dakota U.S.
+
+Farming, forestry and mining 439 7.3% 8.0% 1.6%
+
+Construction 351 5.8% 7.1% 6.9%
+
+Manufacturing 283 4.7% 7.4% 9.9%
+
+Wholesale 152 2.5% 2.8% 2.2%
+
+Retail 1,022 17.0% 11.3% 10.8%
+
+Transportation and utilities 333 5.5% 5.9% 5.9%
+
+Information 120 2.0% 1.4% 1.9%
+
+Finance and real estate 296 4.9% 5.8% 6.7%
+
+Professional and administrative 292 4.8% 7.4% 12.6%
+
+Education and health care 1,703 28.2% 25.7% 23.5%
+
+Arts, food and lodging 540 9.0% 7.8% 8.7%
+
+Other services 221 3.7% 4.7% 4.7%
+
+Public administration 277 4.6% 4.7% 4.7%
+
+## Where Ramsey County falls among North Dakota counties
+
+Each bar counts North Dakota counties. The purple bar is where Ramsey County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 52 North Dakota counties with 1,000 or more residents, those with a higher share of households without a car tend to have a higher share of workers in education and health care (correlation 0.62). Ramsey County's share of households without a car is 10.7%. Going by that alone, you would expect its share of workers in education and health care to be about 32.1%. It is 28.2%.
+
+↑ Share of workers in education and health care (14.1% to 41.6%) Share of households without a car (0.7% to 12.7%) → Each dot is one of the North Dakota counties. The purple dot is Ramsey County. Two things moving together does not mean one causes the other.
+
+## Ramsey County's statistical twins
+
+We compared Ramsey County with 51 other North Dakota counties across up to 35 measures of housing, income, work and daily life. The closest match is Stutsman County.
+
+County Residents Share of workers in education and health care
+
+Ramsey County 11,556 28.2%
+
+Stutsman County 21,549 26.8%
+
+Foster County 3,358 25.0%
+
+Barnes County 10,773 27.1%
+
+Richland County 16,584 26.9%
+
+Sargent County 3,804 20.2%
+
+## What else is unusual about Ramsey County
+
+Measure Ramsey County Against U.S. counties
+
+Share of homeowners spending 30% or more on housing 6.2% lower than about 99%
+
+Share of one-person households 43.7% higher than about 99%
+
+Share of remote workers aged 25 to 44 64.9% higher than about 99%
+
+Income gap between owners and renters 3.14 times higher than about 99%
+
+Share of commuters traveling an hour or more 1.7% lower than about 99%
+
+Share of homes in buildings with 10 or more units 21.2% higher than about 98%
+
+## Cities and towns in Ramsey County
+
+City or town Residents Share of workers in education and health care
+
+Devils Lake 7,308 29.6%
+
+Edmore 240 25.0%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/industries-people-work-in/ramsey-county-nd](https://www.aptologia.com/us/studies/industries-people-work-in/ramsey-county-nd)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
