@@ -1,0 +1,116 @@
+---
+title: "Age Distribution in ZIP Code 58251 (Larimore, ND): 21.0% Are 65 or Older"
+description: "In ZIP Code 58251 (Larimore, ND), 21.0% of residents are 65 or older. That is 3.8 percentage points above the U.S. share (17.2%). It also stands out o"
+---
+
+# Age Distribution in ZIP Code 58251 (Larimore, ND): 21.0% Are 65 or Older
+
+In ZIP Code 58251 (Larimore, ND), 21.0% of residents are 65 or older. That is 3.8 percentage points above the U.S. share (17.2%). It also stands out on…
+
+# Age Distribution in ZIP Code 58251 (Larimore, ND)
+
+In ZIP Code 58251 (Larimore, ND), 21.0% of residents are 65 or older. That is 3.8 percentage points above the U.S. share (17.2%).
+
+It also stands out on “18–24”: 3.1%, against 9.1% nationwide.
+
+ZIP 58251 has the 76th highest share of 166 North Dakota ZIP codes.
+
+## How it compares
+
+ZIP 58251 21.0% Grand Forks County 14.2% North Dakota 16.5% United States 17.2%
+
+## The full picture in ZIP 58251
+
+The dark line marks the U.S. share.
+
+Under 18 23.4% 18–24 3.1% 25–34 10.4% 35–44 10.8% 45–54 13.0% 55–64 18.4% 65–74 9.7% 75–84 9.6% 85 and older 1.8% Group Residents Share North Dakota U.S.
+
+Under 18 472 23.4% 23.5% 22.0%
+
+18–24 62 3.1% 11.1% 9.1%
+
+25–34 209 10.4% 14.2% 13.7%
+
+35–44 217 10.8% 13.2% 13.2%
+
+45–54 262 13.0% 10.1% 12.2%
+
+55–64 370 18.4% 11.4% 12.7%
+
+65–74 195 9.7% 9.6% 10.2%
+
+75–84 193 9.6% 4.8% 5.1%
+
+85 and older 36 1.8% 2.2% 1.9%
+
+## Where ZIP 58251 falls among North Dakota ZIP codes
+
+Each bar counts North Dakota ZIP codes. The purple bar is where ZIP 58251 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 95 North Dakota ZIP codes with 1,000 or more residents, those with a higher share of households that moved in since 2020 tend to have a lower share of residents 65 or older (correlation -0.55). ZIP 58251's share of households that moved in since 2020 is 15.8%. Going by that alone, you would expect its share of residents 65 or older to be about 21.6%. It is 21.0%, close to what you would expect.
+
+↑ Share of residents 65 or older (0.0% to 37.8%) Share of households that moved in since 2020 (2.9% to 92.6%) → Each dot is one of the North Dakota ZIP codes. The purple dot is ZIP 58251. Two things moving together does not mean one causes the other.
+
+## ZIP 58251's statistical twins
+
+We compared ZIP 58251 with 95 other North Dakota ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 58225.
+
+ZIP code Residents Share of residents 65 or older
+
+ZIP 58251 2,016 21.0%
+
+ZIP 58225 1,053 26.6%
+
+ZIP 58278 2,168 11.8%
+
+ZIP 58545 3,313 25.3%
+
+ZIP 58249 2,217 28.5%
+
+ZIP 58474 2,656 19.2%
+
+## What else is unusual about ZIP 58251
+
+Measure ZIP 58251 Against U.S. ZIP codes
+
+Share of adults who are veterans 19.3% higher than about 99%
+
+Share of homes with nine or more rooms 33.4% higher than about 97%
+
+Share of homeowners spending 30% or more on housing 11.3% lower than about 95%
+
+Share of residents who came from another state 5.9% higher than about 94%
+
+## Highest and lowest in Grand Forks County
+
+ZIP code Share of residents 65 or older
+
+ZIP 58228 24.5%
+
+ZIP 58267 21.2%
+
+ZIP 58251 21.0%
+
+ZIP 58256 18.0%
+
+ZIP 58201 16.2%
+
+ZIP 58235 14.4%
+
+ZIP 58278 11.8%
+
+ZIP 58203 10.9%
+
+ZIP 58202 0.0%
+
+ZIP 58204 0.0%
+
+11 ZIP codes in Grand Forks County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/58251](https://www.aptologia.com/us/studies/age-distribution/58251)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

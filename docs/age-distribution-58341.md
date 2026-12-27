@@ -1,0 +1,88 @@
+---
+title: "Age Distribution in ZIP Code 58341 (Harvey, ND): 25.7% Are 65 or Older"
+description: "In ZIP Code 58341 (Harvey, ND), 25.7% of residents are 65 or older. That is 8.5 percentage points above the U.S. share (17.2%). It also stands out on…"
+---
+
+# Age Distribution in ZIP Code 58341 (Harvey, ND): 25.7% Are 65 or Older
+
+In ZIP Code 58341 (Harvey, ND), 25.7% of residents are 65 or older. That is 8.5 percentage points above the U.S. share (17.2%). It also stands out on…
+
+# Age Distribution in ZIP Code 58341 (Harvey, ND)
+
+In ZIP Code 58341 (Harvey, ND), 25.7% of residents are 65 or older. That is 8.5 percentage points above the U.S. share (17.2%).
+
+It also stands out on “25–34”: 9.5%, against 13.7% nationwide.
+
+ZIP 58341 has the 34th highest share of 166 North Dakota ZIP codes.
+
+## How it compares
+
+ZIP 58341 25.7% Wells County 26.7% North Dakota 16.5% United States 17.2%
+
+## The full picture in ZIP 58341
+
+The dark line marks the U.S. share.
+
+Under 18 25.6% 18–24 8.5% 25–34 9.5% 35–44 9.1% 45–54 8.3% 55–64 13.2% 65–74 12.7% 75–84 7.9% 85 and older 5.1% Group Residents Share North Dakota U.S.
+
+Under 18 659 25.6% 23.5% 22.0%
+
+18–24 218 8.5% 11.1% 9.1%
+
+25–34 244 9.5% 14.2% 13.7%
+
+35–44 235 9.1% 13.2% 13.2%
+
+45–54 214 8.3% 10.1% 12.2%
+
+55–64 340 13.2% 11.4% 12.7%
+
+65–74 327 12.7% 9.6% 10.2%
+
+75–84 204 7.9% 4.8% 5.1%
+
+85 and older 131 5.1% 2.2% 1.9%
+
+## Where ZIP 58341 falls among North Dakota ZIP codes
+
+Each bar counts North Dakota ZIP codes. The purple bar is where ZIP 58341 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 72 North Dakota ZIP codes with 1,000 or more residents, those with a higher median rent tend to have a lower share of residents 65 or older (correlation -0.58). ZIP 58341's median rent is $649. Going by that alone, you would expect its share of residents 65 or older to be about 23.3%. It is 25.7%, close to what you would expect.
+
+↑ Share of residents 65 or older (0.0% to 37.8%) Median rent ($409 to $1,626) → Each dot is one of the North Dakota ZIP codes. The purple dot is ZIP 58341. Two things moving together does not mean one causes the other.
+
+## ZIP 58341's statistical twins
+
+We compared ZIP 58341 with 95 other North Dakota ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 58561.
+
+ZIP code Residents Share of residents 65 or older
+
+ZIP 58341 2,572 25.7%
+
+ZIP 58561 1,017 27.9%
+
+ZIP 58495 1,129 28.3%
+
+ZIP 58368 3,415 23.8%
+
+ZIP 58401 17,189 21.6%
+
+ZIP 58324 1,320 19.6%
+
+## What else is unusual about ZIP 58341
+
+Measure ZIP 58341 Against U.S. ZIP codes
+
+Share of commuters who leave before 6 a.m. 3.3% lower than about 98%
+
+Median rent $649 lower than about 98%
+
+Share of residents who came from another state 6.7% higher than about 96%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/58341](https://www.aptologia.com/us/studies/age-distribution/58341)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
