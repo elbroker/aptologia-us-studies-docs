@@ -1,0 +1,78 @@
+---
+title: "Industries People Work In in Boise City, ID: 23.3% In Education and Health"
+description: "In Boise City, ID, 23.3% of workers are in education, health care or social assistance. That is about the same as the U.S. share (23.5%). Boise City h"
+---
+
+# Industries People Work In in Boise City, ID: 23.3% In Education and Health
+
+In Boise City, ID, 23.3% of workers are in education, health care or social assistance. That is about the same as the U.S. share (23.5%). Boise City has the…
+
+# Industries People Work In in Boise City, ID
+
+In Boise City, ID, 23.3% of workers are in education, health care or social assistance. That is about the same as the U.S. share (23.5%).
+
+Boise City has the 27th highest share of 92 Idaho cities and towns.
+
+## How it compares
+
+Boise City 23.3% Idaho 22.4% United States 23.5%
+
+## The full picture in Boise City
+
+The dark line marks the U.S. share.
+
+Farming, forestry and mining 1.2% Construction 7.1% Manufacturing 9.0% Wholesale 2.4% Retail 10.2% Transportation and utilities 4.3% Information 2.4% Finance and real estate 7.4% Professional and administrative 14.2% Education and health care 23.3% Arts, food and lodging 9.1% Other services 4.3% Public administration 5.1% Group Workers Share Idaho U.S.
+
+Farming, forestry and mining 1,485 1.2% 4.0% 1.6%
+
+Construction 9,211 7.1% 9.3% 6.9%
+
+Manufacturing 11,574 9.0% 9.4% 9.9%
+
+Wholesale 3,076 2.4% 2.3% 2.2%
+
+Retail 13,198 10.2% 11.6% 10.8%
+
+Transportation and utilities 5,604 4.3% 5.1% 5.9%
+
+Information 3,098 2.4% 1.6% 1.9%
+
+Finance and real estate 9,609 7.4% 5.8% 6.7%
+
+Professional and administrative 18,306 14.2% 10.5% 12.6%
+
+Education and health care 30,098 23.3% 22.4% 23.5%
+
+Arts, food and lodging 11,701 9.1% 8.7% 8.7%
+
+Other services 5,612 4.3% 4.6% 4.7%
+
+Public administration 6,554 5.1% 4.8% 4.7%
+
+## Where Boise City falls among Idaho cities and towns
+
+Each bar counts Idaho cities and towns. The purple bar is where Boise City falls. The ends group the lowest and highest 1%.
+
+## Boise City's statistical twins
+
+We compared Boise City with 100 other Idaho cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Garden City.
+
+City or town Residents Share of workers in education and health care
+
+Boise City 237,242 23.3%
+
+Garden City 12,654 21.4%
+
+Coeur d'Alene 56,447 20.8%
+
+Sandpoint 9,637 21.5%
+
+Post Falls 43,391 22.2%
+
+Meridian 130,138 22.9%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/industries-people-work-in/boise-city-id](https://www.aptologia.com/us/studies/industries-people-work-in/boise-city-id)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
