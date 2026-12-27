@@ -1,0 +1,92 @@
+---
+title: "Educational Attainment in ZIP Code 39520 (Bay Saint Louis, MS)"
+description: "In ZIP Code 39520 (Bay Saint Louis, MS), 30.8% of adults hold a bachelor's degree or higher. That is 4.9 percentage points below the U.S. share (35.7%"
+---
+
+# Educational Attainment in ZIP Code 39520 (Bay Saint Louis, MS)
+
+In ZIP Code 39520 (Bay Saint Louis, MS), 30.8% of adults hold a bachelor's degree or higher. That is 4.9 percentage points below the U.S. share (35.7%). ZIP…
+
+In ZIP Code 39520 (Bay Saint Louis, MS), 30.8% of adults hold a bachelor's degree or higher. That is 4.9 percentage points below the U.S. share (35.7%).
+
+ZIP 39520 has the 36th highest share of 340 Mississippi ZIP codes.
+
+## How it compares
+
+ZIP 39520 30.8% Hancock County 26.8% Mississippi 25.1% United States 35.7%
+
+## The full picture in ZIP 39520
+
+The dark line marks the U.S. share.
+
+No high school diploma 11.2% High school or GED 25.6% Some college, no degree 22.2% Associate's 10.2% Bachelor's 18.0% Master's 8.2% Professional or doctorate 4.6% Group Adults Share Mississippi U.S.
+
+No high school diploma 1,326 11.2% 12.9% 10.4%
+
+High school or GED 3,040 25.6% 29.9% 26.0%
+
+Some college, no degree 2,636 22.2% 21.2% 19.1%
+
+Associate's 1,204 10.2% 10.9% 8.8%
+
+Bachelor's 2,130 18.0% 15.3% 21.6%
+
+Master's 973 8.2% 7.0% 10.1%
+
+Professional or doctorate 549 4.6% 2.8% 4.0%
+
+## Where ZIP 39520 falls among Mississippi ZIP codes
+
+Each bar counts Mississippi ZIP codes. The purple bar is where ZIP 39520 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 319 Mississippi ZIP codes with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a higher share of adults with a bachelor's degree (correlation 0.71). ZIP 39520's share of workers in management, science and arts is 44.0%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 28.9%. It is 30.8%, close to what you would expect.
+
+↑ Share of adults with a bachelor's degree (3.5% to 53.9%) Share of workers in management, science and arts (11.5% to 59.1%) → Each dot is one of the Mississippi ZIP codes; 160 of 319 are drawn. The purple dot is ZIP 39520. Two things moving together does not mean one causes the other.
+
+## ZIP 39520's statistical twins
+
+We compared ZIP 39520 with 324 other Mississippi ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 39571.
+
+ZIP code Residents Share of adults with a bachelor's degree
+
+ZIP 39520 15,561 30.8%
+
+ZIP 39571 14,739 35.2%
+
+ZIP 39525 9,338 42.3%
+
+ZIP 39560 18,702 34.0%
+
+ZIP 39475 14,530 31.0%
+
+ZIP 39564 43,240 41.0%
+
+## What else is unusual about ZIP 39520
+
+Measure ZIP 39520 Against U.S. ZIP codes
+
+Share of residents who came from another state 7.0% higher than about 96%
+
+## Highest and lowest in Hancock County
+
+ZIP code Share of adults with a bachelor's degree
+
+ZIP 39525 42.3%
+
+ZIP 39520 30.8%
+
+ZIP 39576 25.2%
+
+ZIP 39556 12.9%
+
+ZIP 39572 12.2%
+
+5 ZIP codes in Hancock County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/39520](https://www.aptologia.com/us/studies/educational-attainment/39520)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
