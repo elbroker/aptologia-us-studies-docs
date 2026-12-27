@@ -1,0 +1,104 @@
+---
+title: "How People Get to Work in ZIP Code 33844 (Haines City, FL)"
+description: "In ZIP Code 33844 (Haines City, FL), 10.5% of workers work from home. That is 4.6 percentage points below the U.S. share (15.1%). It also stands out o"
+---
+
+# How People Get to Work in ZIP Code 33844 (Haines City, FL)
+
+In ZIP Code 33844 (Haines City, FL), 10.5% of workers work from home. That is 4.6 percentage points below the U.S. share (15.1%). It also stands out on…
+
+In ZIP Code 33844 (Haines City, FL), 10.5% of workers work from home. That is 4.6 percentage points below the U.S. share (15.1%).
+
+It also stands out on “Drive alone”: 79.9%, against 68.8% nationwide.
+
+ZIP 33844 has the 248th lowest share of 898 Florida ZIP codes.
+
+## How it compares
+
+ZIP 33844 10.5% Polk County 12.4% Florida 15.7% United States 15.1%
+
+## The full picture in ZIP 33844
+
+The dark line marks the U.S. share.
+
+Drive alone 79.9% Carpool 6.2% Public transit 1.1% Walk 0.3% Bicycle 0.4% Taxi, motorcycle or other 1.7% Work from home 10.5% Group Workers Share Florida U.S.
+
+Drive alone 17,681 79.9% 70.2% 68.8%
+
+Carpool 1,362 6.2% 9.2% 8.5%
+
+Public transit 235 1.1% 1.2% 3.2%
+
+Walk 74 0.3% 1.4% 2.4%
+
+Bicycle 79 0.4% 0.5% 0.4%
+
+Taxi, motorcycle or other 374 1.7% 1.9% 1.5%
+
+Work from home 2,328 10.5% 15.7% 15.1%
+
+## Where ZIP 33844 falls among Florida ZIP codes
+
+Each bar counts Florida ZIP codes. The purple bar is where ZIP 33844 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 907 Florida ZIP codes with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a higher share of workers who work from home (correlation 0.72). ZIP 33844's share of adults with a bachelor's degree is 17.5%. Going by that alone, you would expect its share of workers who work from home to be about 9.7%. It is 10.5%, close to what you would expect.
+
+↑ Share of workers who work from home (1.4% to 38.3%) Share of adults with a bachelor's degree (6.5% to 72.0%) → Each dot is one of the Florida ZIP codes; 227 of 907 are drawn. The purple dot is ZIP 33844. Two things moving together does not mean one causes the other.
+
+## ZIP 33844's statistical twins
+
+We compared ZIP 33844 with 914 other Florida ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 33823.
+
+ZIP code Residents Share of workers who work from home
+
+ZIP 33844 51,255 10.5%
+
+ZIP 33823 41,779 10.2%
+
+ZIP 33881 40,808 11.8%
+
+ZIP 33880 43,371 8.2%
+
+ZIP 33868 13,827 11.0%
+
+ZIP 32720 36,259 14.1%
+
+## What else is unusual about ZIP 33844
+
+Measure ZIP 33844 Against U.S. ZIP codes
+
+Share of homes heated with electricity 92.4% higher than about 98%
+
+## Highest and lowest in Polk County
+
+ZIP code Share of workers who work from home
+
+ZIP 33839 20.9%
+
+ZIP 33851 20.5%
+
+ZIP 33897 17.6%
+
+ZIP 33811 16.2%
+
+ZIP 33813 16.1%
+
+ZIP 33880 8.2%
+
+ZIP 33830 7.7%
+
+ZIP 33853 7.3%
+
+ZIP 33859 6.7%
+
+ZIP 33827 6.1%
+
+30 ZIP codes in Polk County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/how-people-get-to-work/33844](https://www.aptologia.com/us/studies/how-people-get-to-work/33844)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
