@@ -1,0 +1,96 @@
+---
+title: "Houses and Apartment Buildings in ZIP Code 97702 (Bend, OR)"
+description: "In ZIP Code 97702 (Bend, OR), 8.2% of homes are in buildings with 10 or more units. That is 6.4 percentage points below the U.S. share (14.6%). It als"
+---
+
+# Houses and Apartment Buildings in ZIP Code 97702 (Bend, OR)
+
+In ZIP Code 97702 (Bend, OR), 8.2% of homes are in buildings with 10 or more units. That is 6.4 percentage points below the U.S. share (14.6%). It also…
+
+In ZIP Code 97702 (Bend, OR), 8.2% of homes are in buildings with 10 or more units. That is 6.4 percentage points below the U.S. share (14.6%).
+
+It also stands out on “Detached house”: 75.1%, against 61.3% nationwide.
+
+ZIP 97702 has the 93rd highest share of 283 Oregon ZIP codes.
+
+## How it compares
+
+ZIP 97702 8.2% Deschutes County 6.5% Oregon 13.4% United States 14.6%
+
+## The full picture in ZIP 97702
+
+The dark line marks the U.S. share.
+
+Detached house 75.1% Attached house 5.4% 2–4 units 4.0% 5–9 units 1.6% 10–19 units 2.0% 20–49 units 1.3% 50 or more units 4.9% Mobile home 4.7% Boat, RV or van 0.9% Group Homes Share Oregon U.S.
+
+Detached house 18,155 75.1% 62.7% 61.3%
+
+Attached house 1,302 5.4% 5.1% 6.2%
+
+2–4 units 973 4.0% 7.0% 7.7%
+
+5–9 units 384 1.6% 4.4% 4.5%
+
+10–19 units 491 2.0% 3.7% 4.3%
+
+20–49 units 311 1.3% 3.5% 3.8%
+
+50 or more units 1,181 4.9% 6.2% 6.6%
+
+Mobile home 1,143 4.7% 7.1% 5.6%
+
+Boat, RV or van 224 0.9% 0.4% 0.1%
+
+## Where ZIP 97702 falls among Oregon ZIP codes
+
+Each bar counts Oregon ZIP codes. The purple bar is where ZIP 97702 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 275 Oregon ZIP codes with 1,000 or more residents, those with a higher share of households without a car tend to have a higher share of homes in buildings with 10 or more units (correlation 0.85). ZIP 97702's share of households without a car is 3.7%. Going by that alone, you would expect its share of homes in buildings with 10 or more units to be about 4.9%. It is 8.2%, close to what you would expect.
+
+↑ Share of homes in buildings with 10 or more units (0.0% to 76.8%) Share of households without a car (0.0% to 31.6%) → Each dot is one of the Oregon ZIP codes; 138 of 275 are drawn. The purple dot is ZIP 97702. Two things moving together does not mean one causes the other.
+
+## ZIP 97702's statistical twins
+
+We compared ZIP 97702 with 276 other Oregon ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 97701.
+
+ZIP code Residents Share of homes in buildings with 10 or more units
+
+ZIP 97702 54,657 8.2%
+
+ZIP 97701 43,293 11.4%
+
+ZIP 97031 19,138 8.1%
+
+ZIP 97070 26,902 28.9%
+
+ZIP 97132 32,486 12.2%
+
+ZIP 97123 48,410 8.1%
+
+## Highest and lowest in Deschutes County
+
+ZIP code Share of homes in buildings with 10 or more units
+
+ZIP 97701 11.4%
+
+ZIP 97702 8.2%
+
+ZIP 97756 6.3%
+
+ZIP 97703 4.7%
+
+ZIP 97739 1.2%
+
+ZIP 97707 0.2%
+
+ZIP 97760 0.0%
+
+7 ZIP codes in Deschutes County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/houses-and-apartment-buildings/97702](https://www.aptologia.com/us/studies/houses-and-apartment-buildings/97702)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

@@ -1,0 +1,102 @@
+---
+title: "Houses and Apartment Buildings in ZIP Code 98604 (Battle Ground, WA)"
+description: "In ZIP Code 98604 (Battle Ground, WA), 4.9% of homes are in buildings with 10 or more units. That is less than half the U.S. share (14.6%). It also st"
+---
+
+# Houses and Apartment Buildings in ZIP Code 98604 (Battle Ground, WA)
+
+In ZIP Code 98604 (Battle Ground, WA), 4.9% of homes are in buildings with 10 or more units. That is less than half the U.S. share (14.6%). It also stands…
+
+In ZIP Code 98604 (Battle Ground, WA), 4.9% of homes are in buildings with 10 or more units. That is less than half the U.S. share (14.6%).
+
+It also stands out on “Detached house”: 82.5%, against 61.3% nationwide.
+
+ZIP 98604 has the 198th lowest share of 422 Washington ZIP codes.
+
+## How it compares
+
+ZIP 98604 4.9% Clark County 13.2% Washington 17.8% United States 14.6%
+
+## The full picture in ZIP 98604
+
+The dark line marks the U.S. share.
+
+Detached house 82.5% Attached house 2.5% 2–4 units 3.6% 5–9 units 1.8% 10–19 units 1.4% 20–49 units 1.5% 50 or more units 2.0% Mobile home 4.7% Boat, RV or van 0.0% Group Homes Share Washington U.S.
+
+Detached house 11,394 82.5% 61.9% 61.3%
+
+Attached house 343 2.5% 4.4% 6.2%
+
+2–4 units 502 3.6% 5.8% 7.7%
+
+5–9 units 246 1.8% 4.3% 4.5%
+
+10–19 units 194 1.4% 4.9% 4.3%
+
+20–49 units 214 1.5% 4.8% 3.8%
+
+50 or more units 270 2.0% 8.2% 6.6%
+
+Mobile home 647 4.7% 5.5% 5.6%
+
+Boat, RV or van 0 0.0% 0.3% 0.1%
+
+## Where ZIP 98604 falls among Washington ZIP codes
+
+Each bar counts Washington ZIP codes. The purple bar is where ZIP 98604 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 420 Washington ZIP codes with 1,000 or more residents, those with a higher share of households without a car tend to have a higher share of homes in buildings with 10 or more units (correlation 0.84). ZIP 98604's share of households without a car is 3.4%. Going by that alone, you would expect its share of homes in buildings with 10 or more units to be about 6.4%. It is 4.9%, close to what you would expect.
+
+↑ Share of homes in buildings with 10 or more units (0.0% to 77.7%) Share of households without a car (0.0% to 28.4%) → Each dot is one of the Washington ZIP codes; 210 of 420 are drawn. The purple dot is ZIP 98604. Two things moving together does not mean one causes the other.
+
+## ZIP 98604's statistical twins
+
+We compared ZIP 98604 with 422 other Washington ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 98671.
+
+ZIP code Residents Share of homes in buildings with 10 or more units
+
+ZIP 98604 38,839 4.9%
+
+ZIP 98671 24,871 3.5%
+
+ZIP 98371 24,682 10.1%
+
+ZIP 98686 21,243 11.0%
+
+ZIP 98682 68,305 10.8%
+
+ZIP 98629 9,076 1.6%
+
+## Highest and lowest in Clark County
+
+ZIP code Share of homes in buildings with 10 or more units
+
+ZIP 98660 42.9%
+
+ZIP 98661 25.3%
+
+ZIP 98683 18.8%
+
+ZIP 98665 18.6%
+
+ZIP 98664 16.4%
+
+ZIP 98642 2.7%
+
+ZIP 98629 1.6%
+
+ZIP 98601 0.0%
+
+ZIP 98606 0.0%
+
+ZIP 98675 0.0%
+
+18 ZIP codes in Clark County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/houses-and-apartment-buildings/98604](https://www.aptologia.com/us/studies/houses-and-apartment-buildings/98604)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
