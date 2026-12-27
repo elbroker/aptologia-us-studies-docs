@@ -1,0 +1,108 @@
+---
+title: "Household Income Distribution in ZIP Code 38116 (Memphis, TN)"
+description: "In ZIP Code 38116 (Memphis, TN), 2.3% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on “Under"
+---
+
+# Household Income Distribution in ZIP Code 38116 (Memphis, TN)
+
+In ZIP Code 38116 (Memphis, TN), 2.3% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on “Under…
+
+In ZIP Code 38116 (Memphis, TN), 2.3% of households earn $200,000 or more. That is less than half the U.S. share (13.4%).
+
+It also stands out on “Under $25,000”: 29.9%, against 14.6% nationwide.
+
+ZIP 38116 has the 101st lowest share of 503 Tennessee ZIP codes.
+
+## How it compares
+
+ZIP 38116 2.3% Shelby County 9.7% Tennessee 9.0% United States 13.4%
+
+## The full picture in ZIP 38116
+
+The dark line marks the U.S. share.
+
+Under $25,000 29.9% $25,000–$49,999 29.4% $50,000–$74,999 16.5% $75,000–$99,999 9.9% $100,000–$149,999 9.7% $150,000–$199,999 2.3% $200,000 or more 2.3% Group Households Share Tennessee U.S.
+
+Under $25,000 4,666 29.9% 16.6% 14.6%
+
+$25,000–$49,999 4,592 29.4% 19.4% 16.7%
+
+$50,000–$74,999 2,570 16.5% 17.3% 15.5%
+
+$75,000–$99,999 1,546 9.9% 13.2% 12.6%
+
+$100,000–$149,999 1,506 9.7% 16.8% 17.5%
+
+$150,000–$199,999 366 2.3% 7.7% 9.6%
+
+$200,000 or more 353 2.3% 9.0% 13.4%
+
+## Where ZIP 38116 falls among Tennessee ZIP codes
+
+Each bar counts Tennessee ZIP codes. The purple bar is where ZIP 38116 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 528 Tennessee ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.84). ZIP 38116's median home value is $138,600. Going by that alone, you would expect its share of households earning $200,000 or more to be about 2.1%. It is 2.3%, close to what you would expect.
+
+↑ Share of households earning $200,000 or more (0.0% to 38.3%) Median home value ($82,000 to $907,500) → Each dot is one of the Tennessee ZIP codes; 176 of 528 are drawn. The purple dot is ZIP 38116. Two things moving together does not mean one causes the other.
+
+## ZIP 38116's statistical twins
+
+We compared ZIP 38116 with 536 other Tennessee ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 38127.
+
+ZIP code Residents Share of households earning $200,000 or more
+
+ZIP 38116 40,061 2.3%
+
+ZIP 38127 39,541 1.6%
+
+ZIP 38301 33,536 2.6%
+
+ZIP 38109 42,452 2.6%
+
+ZIP 38128 42,162 3.0%
+
+ZIP 37406 13,364 4.2%
+
+## What else is unusual about ZIP 38116
+
+Measure ZIP 38116 Against U.S. ZIP codes
+
+Unemployment rate 13.4% higher than about 97%
+
+Share of renters spending 30% or more on rent 65.9% higher than about 95%
+
+Share of households that rent 56.8% higher than about 94%
+
+## Highest and lowest in Shelby County
+
+ZIP code Share of households earning $200,000 or more
+
+ZIP 38139 43.9%
+
+ZIP 38120 32.1%
+
+ZIP 38017 30.7%
+
+ZIP 38138 29.4%
+
+ZIP 38002 20.6%
+
+ZIP 38108 1.8%
+
+ZIP 38127 1.6%
+
+ZIP 38115 1.1%
+
+ZIP 38106 0.7%
+
+ZIP 38126 0.0%
+
+32 ZIP codes in Shelby County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/38116](https://www.aptologia.com/us/studies/household-income-distribution/38116)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
