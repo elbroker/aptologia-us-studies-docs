@@ -1,0 +1,102 @@
+---
+title: "Industries People Work In in ZIP Code 64086 (Lees Summit, MO)"
+description: "In ZIP Code 64086 (Lees Summit, MO), 28.4% of workers are in education, health care or social assistance. That is 4.9 percentage points above the U.S."
+---
+
+# Industries People Work In in ZIP Code 64086 (Lees Summit, MO)
+
+In ZIP Code 64086 (Lees Summit, MO), 28.4% of workers are in education, health care or social assistance. That is 4.9 percentage points above the U.S. share…
+
+In ZIP Code 64086 (Lees Summit, MO), 28.4% of workers are in education, health care or social assistance. That is 4.9 percentage points above the U.S. share (23.5%).
+
+ZIP 64086 has the 89th highest share of 574 Missouri ZIP codes.
+
+## How it compares
+
+ZIP 64086 28.4% Jackson County 23.0% Missouri 24.3% United States 23.5%
+
+## The full picture in ZIP 64086
+
+The dark line marks the U.S. share.
+
+Farming, forestry and mining 0.5% Construction 6.6% Manufacturing 9.4% Wholesale 1.8% Retail 10.7% Transportation and utilities 3.6% Information 1.9% Finance and real estate 10.3% Professional and administrative 11.7% Education and health care 28.4% Arts, food and lodging 7.0% Other services 4.5% Public administration 3.6% Group Workers Share Missouri U.S.
+
+Farming, forestry and mining 61 0.5% 1.6% 1.6%
+
+Construction 816 6.6% 6.8% 6.9%
+
+Manufacturing 1,167 9.4% 11.3% 9.9%
+
+Wholesale 225 1.8% 2.3% 2.2%
+
+Retail 1,330 10.7% 11.3% 10.8%
+
+Transportation and utilities 453 3.6% 5.9% 5.9%
+
+Information 240 1.9% 1.5% 1.9%
+
+Finance and real estate 1,279 10.3% 7.2% 6.7%
+
+Professional and administrative 1,454 11.7% 10.4% 12.6%
+
+Education and health care 3,529 28.4% 24.3% 23.5%
+
+Arts, food and lodging 874 7.0% 8.1% 8.7%
+
+Other services 558 4.5% 4.8% 4.7%
+
+Public administration 450 3.6% 4.3% 4.7%
+
+## Where ZIP 64086 falls among Missouri ZIP codes
+
+Each bar counts Missouri ZIP codes. The purple bar is where ZIP 64086 falls. The ends group the lowest and highest 1%.
+
+## ZIP 64086's statistical twins
+
+We compared ZIP 64086 with 620 other Missouri ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 63303.
+
+ZIP code Residents Share of workers in education and health care
+
+ZIP 64086 23,599 28.4%
+
+ZIP 63303 46,089 21.8%
+
+ZIP 64151 28,526 23.8%
+
+ZIP 64155 28,824 22.3%
+
+ZIP 64079 15,160 24.6%
+
+ZIP 64068 37,758 22.0%
+
+## Highest and lowest in Jackson County
+
+ZIP code Share of workers in education and health care
+
+ZIP 64136 45.0%
+
+ZIP 64113 31.4%
+
+ZIP 64131 30.3%
+
+ZIP 64112 29.2%
+
+ZIP 64130 29.1%
+
+ZIP 64088 15.9%
+
+ZIP 64106 15.9%
+
+ZIP 64126 14.9%
+
+ZIP 64124 14.4%
+
+ZIP 64053 10.3%
+
+49 ZIP codes in Jackson County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/industries-people-work-in/64086](https://www.aptologia.com/us/studies/industries-people-work-in/64086)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
