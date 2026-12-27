@@ -1,0 +1,92 @@
+---
+title: "Educational Attainment in Dent County, MO: 16.5% Hold a Bachelor's"
+description: "In Dent County, MO, 16.5% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). It also stands out on “High sch"
+---
+
+# Educational Attainment in Dent County, MO: 16.5% Hold a Bachelor's
+
+In Dent County, MO, 16.5% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). It also stands out on “High school or…
+
+# Educational Attainment in Dent County, MO
+
+In Dent County, MO, 16.5% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%).
+
+It also stands out on “High school or GED”: 39.0%, against 26.0% nationwide.
+
+Dent County has the 40th lowest share of 115 Missouri counties.
+
+## How it compares
+
+Dent County 16.5% Missouri 32.4% United States 35.7%
+
+## The full picture in Dent County
+
+The dark line marks the U.S. share.
+
+No high school diploma 16.4% High school or GED 39.0% Some college, no degree 21.3% Associate's 6.9% Bachelor's 10.2% Master's 5.0% Professional or doctorate 1.2% Group Adults Share Missouri U.S.
+
+No high school diploma 1,681 16.4% 8.1% 10.4%
+
+High school or GED 4,002 39.0% 30.2% 26.0%
+
+Some college, no degree 2,182 21.3% 20.8% 19.1%
+
+Associate's 707 6.9% 8.4% 8.8%
+
+Bachelor's 1,047 10.2% 19.8% 21.6%
+
+Master's 518 5.0% 9.2% 10.1%
+
+Professional or doctorate 125 1.2% 3.4% 4.0%
+
+## Where Dent County falls among Missouri counties
+
+Each bar counts Missouri counties. The purple bar is where Dent County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 115 Missouri counties with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a higher share of adults with a bachelor's degree (correlation 0.88). Dent County's share of workers in management, science and arts is 30.7%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 18.0%. It is 16.5%, close to what you would expect.
+
+↑ Share of adults with a bachelor's degree (11.7% to 47.4%) Share of workers in management, science and arts (22.6% to 50.4%) → Each dot is one of the Missouri counties. The purple dot is Dent County. Two things moving together does not mean one causes the other.
+
+## Dent County's statistical twins
+
+We compared Dent County with 114 other Missouri counties across up to 35 measures of housing, income, work and daily life. The closest match is Audrain County.
+
+County Residents Share of adults with a bachelor's degree
+
+Dent County 14,539 16.5%
+
+Audrain County 24,548 16.8%
+
+Henry County 22,328 16.3%
+
+Macon County 15,163 19.4%
+
+St. Clair County 9,587 14.7%
+
+Howell County 40,383 17.8%
+
+## What else is unusual about Dent County
+
+Measure Dent County Against U.S. counties
+
+Share of homeowners spending 30% or more on housing 12.2% lower than about 97%
+
+Share of adults who are veterans 11.4% higher than about 95%
+
+Share of households earning $200,000 or more 2.1% lower than about 94%
+
+Median rent $660 lower than about 93%
+
+## Cities and towns in Dent County
+
+City or town Residents Share of adults with a bachelor's degree
+
+Salem 4,677 15.1%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/dent-county-mo](https://www.aptologia.com/us/studies/educational-attainment/dent-county-mo)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
