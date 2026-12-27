@@ -1,0 +1,104 @@
+---
+title: "Computers and Smartphones at Home in ZIP Code 02814 (Chepachet, RI)"
+description: "In ZIP Code 02814 (Chepachet, RI), 8.9% of households have a smartphone as their only computer. That is 0.6 percentage points below the U.S. share (9."
+---
+
+# Computers and Smartphones at Home in ZIP Code 02814 (Chepachet, RI)
+
+In ZIP Code 02814 (Chepachet, RI), 8.9% of households have a smartphone as their only computer. That is 0.6 percentage points below the U.S. share (9.5%)…
+
+In ZIP Code 02814 (Chepachet, RI), 8.9% of households have a smartphone as their only computer. That is 0.6 percentage points below the U.S. share (9.5%).
+
+ZIP 02814 has the 16th highest share of 62 Rhode Island ZIP codes.
+
+## How it compares
+
+ZIP 02814 8.9% Providence County 10.9% Rhode Island 8.9% United States 9.5%
+
+## The full picture in ZIP 02814
+
+The dark line marks the U.S. share. A household can be in more than one group.
+
+Desktop or laptop 81.8% Smartphone 89.2% Tablet 66.4% Other computer 0.4% No computer at all 5.2% Group Households Share Rhode Island U.S.
+
+Desktop or laptop 2,438 81.8% 79.6% 80.3%
+
+Smartphone 2,657 89.2% 89.0% 91.0%
+
+Tablet 1,979 66.4% 64.7% 64.2%
+
+Other computer 13 0.4% 2.2% 2.6%
+
+No computer at all 156 5.2% 5.3% 4.5%
+
+## Where ZIP 02814 falls among Rhode Island ZIP codes
+
+Each bar counts Rhode Island ZIP codes. The purple bar is where ZIP 02814 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 63 Rhode Island ZIP codes with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a lower share of households with only a smartphone (correlation -0.71). ZIP 02814's share of households earning $200,000 or more is 9.1%. Going by that alone, you would expect its share of households with only a smartphone to be about 10.6%. It is 8.9%, close to what you would expect.
+
+↑ Share of households with only a smartphone (0.9% to 26.2%) Share of households earning $200,000 or more (1.7% to 37.5%) → Each dot is one of the Rhode Island ZIP codes. The purple dot is ZIP 02814. Two things moving together does not mean one causes the other.
+
+## ZIP 02814's statistical twins
+
+We compared ZIP 02814 with 65 other Rhode Island ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 02892.
+
+ZIP code Residents Share of households with only a smartphone
+
+ZIP 02814 7,587 8.9%
+
+ZIP 02892 5,768 3.7%
+
+ZIP 02830 6,637 5.6%
+
+ZIP 02827 2,469 7.3%
+
+ZIP 02813 8,051 6.0%
+
+ZIP 02857 8,262 7.0%
+
+## What else is unusual about ZIP 02814
+
+Measure ZIP 02814 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 95.9% higher than about 99%
+
+Share of remote workers aged 25 to 44 22.7% lower than about 97%
+
+Share of homes heated with electricity 6.4% lower than about 95%
+
+Share of households that rent 8.1% lower than about 95%
+
+## Highest and lowest in Providence County
+
+ZIP code Share of households with only a smartphone
+
+ZIP 02863 26.2%
+
+ZIP 02907 21.5%
+
+ZIP 02909 21.2%
+
+ZIP 02904 16.2%
+
+ZIP 02860 14.8%
+
+ZIP 02838 4.8%
+
+ZIP 02831 2.8%
+
+ZIP 02839 2.8%
+
+ZIP 02921 1.6%
+
+ZIP 02906 0.9%
+
+32 ZIP codes in Providence County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/computers-and-smartphones/02814](https://www.aptologia.com/us/studies/computers-and-smartphones/02814)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
