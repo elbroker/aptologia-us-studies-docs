@@ -1,0 +1,108 @@
+---
+title: "Computers and Smartphones at Home in ZIP Code 84065 (Riverton, UT)"
+description: "In ZIP Code 84065 (Riverton, UT), 1.0% of households have a smartphone as their only computer. That is less than half the U.S. share (9.5%). ZIP 84065"
+---
+
+# Computers and Smartphones at Home in ZIP Code 84065 (Riverton, UT)
+
+In ZIP Code 84065 (Riverton, UT), 1.0% of households have a smartphone as their only computer. That is less than half the U.S. share (9.5%). ZIP 84065 has…
+
+In ZIP Code 84065 (Riverton, UT), 1.0% of households have a smartphone as their only computer. That is less than half the U.S. share (9.5%).
+
+ZIP 84065 has the 4th lowest share of 147 Utah ZIP codes.
+
+It is lower than in about 98% of U.S. ZIP codes.
+
+It is the lowest of the 35 ZIP codes measured in Salt Lake County.
+
+It also stands out on “Desktop or laptop”: 95.7%, against 80.3% nationwide.
+
+## How it compares
+
+ZIP 84065 1.0% Salt Lake County 5.9% Utah 5.7% United States 9.5%
+
+## The full picture in ZIP 84065
+
+The dark line marks the U.S. share. A household can be in more than one group.
+
+Desktop or laptop 95.7% Smartphone 95.1% Tablet 74.9% Other computer 3.6% No computer at all 2.0% Group Households Share Utah U.S.
+
+Desktop or laptop 15,117 95.7% 88.5% 80.3%
+
+Smartphone 15,023 95.1% 94.8% 91.0%
+
+Tablet 11,831 74.9% 71.8% 64.2%
+
+Other computer 574 3.6% 2.7% 2.6%
+
+No computer at all 312 2.0% 2.1% 4.5%
+
+## Where ZIP 84065 falls among Utah ZIP codes
+
+Each bar counts Utah ZIP codes. The purple bar is where ZIP 84065 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 164 Utah ZIP codes with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a lower share of households with only a smartphone (correlation -0.60). ZIP 84065's share of adults with a bachelor's degree is 38.9%. Going by that alone, you would expect its share of households with only a smartphone to be about 5.5%. It is 1.0%.
+
+↑ Share of households with only a smartphone (0.0% to 21.7%) Share of adults with a bachelor's degree (5.7% to 72.7%) → Each dot is one of the Utah ZIP codes. The purple dot is ZIP 84065. Two things moving together does not mean one causes the other.
+
+## ZIP 84065's statistical twins
+
+We compared ZIP 84065 with 164 other Utah ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 84025.
+
+ZIP code Residents Share of households with only a smartphone
+
+ZIP 84065 50,768 1.0%
+
+ZIP 84025 25,389 1.7%
+
+ZIP 84081 52,314 2.1%
+
+ZIP 84414 34,334 4.1%
+
+ZIP 84003 57,430 2.5%
+
+ZIP 84095 38,532 2.1%
+
+## What else is unusual about ZIP 84065
+
+Measure ZIP 84065 Against U.S. ZIP codes
+
+Share of homes with four or more bedrooms 62.6% higher than about 99%
+
+Share of homes built since 2010 33.1% higher than about 97%
+
+Share of homeowners with no mortgage 25.3% lower than about 95%
+
+## Highest and lowest in Salt Lake County
+
+ZIP code Share of households with only a smartphone
+
+ZIP 84119 15.3%
+
+ZIP 84104 14.9%
+
+ZIP 84111 13.2%
+
+ZIP 84044 11.8%
+
+ZIP 84115 11.8%
+
+ZIP 84124 2.1%
+
+ZIP 84092 1.3%
+
+ZIP 84096 1.2%
+
+ZIP 84108 1.0%
+
+ZIP 84065 1.0%
+
+35 ZIP codes in Salt Lake County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/computers-and-smartphones/84065](https://www.aptologia.com/us/studies/computers-and-smartphones/84065)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

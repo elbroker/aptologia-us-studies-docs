@@ -1,0 +1,112 @@
+---
+title: "Computers and Smartphones at Home in ZIP Code 87313 (Crownpoint, NM)"
+description: "In ZIP Code 87313 (Crownpoint, NM), 25.2% of households have a smartphone as their only computer. That is 2.7 times the U.S. share (9.5%). It also sta"
+---
+
+# Computers and Smartphones at Home in ZIP Code 87313 (Crownpoint, NM)
+
+In ZIP Code 87313 (Crownpoint, NM), 25.2% of households have a smartphone as their only computer. That is 2.7 times the U.S. share (9.5%). It also stands out…
+
+In ZIP Code 87313 (Crownpoint, NM), 25.2% of households have a smartphone as their only computer. That is 2.7 times the U.S. share (9.5%).
+
+It also stands out on “Desktop or laptop”: 46.9%, against 80.3% nationwide.
+
+It is higher than in about 96% of U.S. ZIP codes.
+
+ZIP 87313 has the 13th highest share of 158 New Mexico ZIP codes.
+
+## How it compares
+
+ZIP 87313 25.2% McKinley County 20.6% New Mexico 11.6% United States 9.5%
+
+## The full picture in ZIP 87313
+
+The dark line marks the U.S. share. A household can be in more than one group.
+
+Desktop or laptop 46.9% Smartphone 73.9% Tablet 38.7% Other computer 2.2% No computer at all 22.9% Group Households Share New Mexico U.S.
+
+Desktop or laptop 758 46.9% 76.0% 80.3%
+
+Smartphone 1,195 73.9% 88.6% 91.0%
+
+Tablet 625 38.7% 58.5% 64.2%
+
+Other computer 36 2.2% 3.4% 2.6%
+
+No computer at all 370 22.9% 6.3% 4.5%
+
+## Where ZIP 87313 falls among New Mexico ZIP codes
+
+Each bar counts New Mexico ZIP codes. The purple bar is where ZIP 87313 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 167 New Mexico ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a lower share of households with only a smartphone (correlation -0.63). ZIP 87313's median home value is $70,600. Going by that alone, you would expect its share of households with only a smartphone to be about 20.7%. It is 25.2%.
+
+↑ Share of households with only a smartphone (0.0% to 51.4%) Median home value ($28,000 to $673,100) → Each dot is one of the New Mexico ZIP codes. The purple dot is ZIP 87313. Two things moving together does not mean one causes the other.
+
+## ZIP 87313's statistical twins
+
+We compared ZIP 87313 with 178 other New Mexico ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 87325.
+
+ZIP code Residents Share of households with only a smartphone
+
+ZIP 87313 4,971 25.2%
+
+ZIP 87325 2,178 10.8%
+
+ZIP 87311 4,659 27.3%
+
+ZIP 87420 10,586 20.8%
+
+ZIP 87326 2,489 24.0%
+
+ZIP 86515 3,433 14.3%
+
+## What else is unusual about ZIP 87313
+
+Measure ZIP 87313 Against U.S. ZIP codes
+
+Share of homes with nine or more rooms 0.2% lower than about 99%
+
+Share of homeowners with no mortgage 89.4% higher than about 99%
+
+Share of workers in education and health care 53.2% higher than about 99%
+
+Median home value $70,600 lower than about 99%
+
+Median rent $610 lower than about 99%
+
+Share of households that moved in since 2020 8.2% lower than about 98%
+
+## Highest and lowest in McKinley County
+
+ZIP code Share of households with only a smartphone
+
+ZIP 87045 53.5%
+
+ZIP 87311 27.3%
+
+ZIP 87323 25.5%
+
+ZIP 87313 25.2%
+
+ZIP 87326 24.0%
+
+ZIP 87327 17.7%
+
+ZIP 87319 17.1%
+
+ZIP 86515 14.3%
+
+ZIP 87301 12.1%
+
+ZIP 87325 10.8%
+
+13 ZIP codes in McKinley County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/computers-and-smartphones/87313](https://www.aptologia.com/us/studies/computers-and-smartphones/87313)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
