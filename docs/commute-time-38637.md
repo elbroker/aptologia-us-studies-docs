@@ -1,0 +1,96 @@
+---
+title: "Commute Time in ZIP Code 38637 (Horn Lake, MS): 3.0% Travel an Hour or More"
+description: "In ZIP Code 38637 (Horn Lake, MS), 3.0% of commuters travel an hour or more each way. That is less than half the U.S. share (8.6%). It also stands out"
+---
+
+# Commute Time in ZIP Code 38637 (Horn Lake, MS): 3.0% Travel an Hour or More
+
+In ZIP Code 38637 (Horn Lake, MS), 3.0% of commuters travel an hour or more each way. That is less than half the U.S. share (8.6%). It also stands out on…
+
+# Commute Time in ZIP Code 38637 (Horn Lake, MS)
+
+In ZIP Code 38637 (Horn Lake, MS), 3.0% of commuters travel an hour or more each way. That is less than half the U.S. share (8.6%).
+
+It also stands out on “30–44”: 29.9%, against 20.8% nationwide.
+
+ZIP 38637 has the 42nd lowest share of 297 Mississippi ZIP codes.
+
+## How it compares
+
+ZIP 38637 3.0% DeSoto County 4.8% Mississippi 7.6% United States 8.6%
+
+## The full picture in ZIP 38637
+
+The dark line marks the U.S. share.
+
+Under 10 minutes 5.7% 10–19 26.7% 20–29 25.0% 30–44 29.9% 45–59 9.7% 60–89 2.4% 90 or more 0.6% Group Workers Share Mississippi U.S.
+
+Under 10 minutes 666 5.7% 14.1% 12.7%
+
+10–19 3,136 26.7% 30.4% 28.7%
+
+20–29 2,932 25.0% 21.2% 21.3%
+
+30–44 3,514 29.9% 19.8% 20.8%
+
+45–59 1,133 9.7% 6.9% 8.0%
+
+60–89 281 2.4% 4.7% 5.8%
+
+90 or more 71 0.6% 2.9% 2.7%
+
+## Where ZIP 38637 falls among Mississippi ZIP codes
+
+Each bar counts Mississippi ZIP codes. The purple bar is where ZIP 38637 falls. The ends group the lowest and highest 1%.
+
+## ZIP 38637's statistical twins
+
+We compared ZIP 38637 with 324 other Mississippi ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 38671.
+
+ZIP code Residents Share of commuters traveling an hour or more
+
+ZIP 38637 26,647 3.0%
+
+ZIP 38671 37,319 2.7%
+
+ZIP 39212 25,659 0.8%
+
+ZIP 39702 23,484 7.9%
+
+ZIP 39208 34,442 5.8%
+
+ZIP 39440 19,385 2.5%
+
+## What else is unusual about ZIP 38637
+
+Measure ZIP 38637 Against U.S. ZIP codes
+
+Share of remote workers aged 25 to 44 71.5% higher than about 99%
+
+## Highest and lowest in DeSoto County
+
+ZIP code Share of commuters traveling an hour or more
+
+ZIP 38651 12.0%
+
+ZIP 38680 7.3%
+
+ZIP 38632 6.5%
+
+ZIP 38654 4.8%
+
+ZIP 38672 3.6%
+
+ZIP 38637 3.0%
+
+ZIP 38671 2.7%
+
+ZIP 38641 1.1%
+
+8 ZIP codes in DeSoto County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/commute-time/38637](https://www.aptologia.com/us/studies/commute-time/38637)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
