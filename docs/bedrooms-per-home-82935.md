@@ -1,0 +1,70 @@
+---
+title: "Bedrooms per Home in ZIP Code 82935 (Green River, WY)"
+description: "In ZIP Code 82935 (Green River, WY), 35.6% of homes have four or more bedrooms. That is 13.1 percentage points above the U.S. share (22.5%). ZIP 82935"
+---
+
+# Bedrooms per Home in ZIP Code 82935 (Green River, WY)
+
+In ZIP Code 82935 (Green River, WY), 35.6% of homes have four or more bedrooms. That is 13.1 percentage points above the U.S. share (22.5%). ZIP 82935 has…
+
+In ZIP Code 82935 (Green River, WY), 35.6% of homes have four or more bedrooms. That is 13.1 percentage points above the U.S. share (22.5%).
+
+ZIP 82935 has the 4th highest share of 62 Wyoming ZIP codes.
+
+It also stands out on “5 or more”: 12.9%, against 4.9% nationwide.
+
+## How it compares
+
+ZIP 82935 35.6% Sweetwater County 28.4% Wyoming 26.8% United States 22.5%
+
+## The full picture in ZIP 82935
+
+The dark line marks the U.S. share.
+
+Studio 1.7% 1 bedroom 5.4% 2 bedrooms 17.4% 3 bedrooms 39.9% 4 bedrooms 22.7% 5 or more 12.9% Group Homes Share Wyoming U.S.
+
+Studio 88 1.7% 2.1% 2.9%
+
+1 bedroom 285 5.4% 8.6% 10.9%
+
+2 bedrooms 911 17.4% 23.6% 25.0%
+
+3 bedrooms 2,085 39.9% 38.9% 38.7%
+
+4 bedrooms 1,186 22.7% 18.3% 17.5%
+
+5 or more 675 12.9% 8.4% 4.9%
+
+## Where ZIP 82935 falls among Wyoming ZIP codes
+
+Each bar counts Wyoming ZIP codes. The purple bar is where ZIP 82935 falls. The ends group the lowest and highest 1%.
+
+## ZIP 82935's statistical twins
+
+We compared ZIP 82935 with 57 other Wyoming ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 82604.
+
+ZIP code Residents Share of homes with four or more bedrooms
+
+ZIP 82935 12,012 35.6%
+
+ZIP 82604 27,487 34.4%
+
+ZIP 82901 27,198 26.5%
+
+ZIP 82435 12,337 30.5%
+
+ZIP 82426 2,941 21.6%
+
+ZIP 82301 8,180 25.3%
+
+## What else is unusual about ZIP 82935
+
+Measure ZIP 82935 Against U.S. ZIP codes
+
+Share of remote workers aged 25 to 44 67.6% higher than about 97%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/82935](https://www.aptologia.com/us/studies/bedrooms-per-home/82935)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

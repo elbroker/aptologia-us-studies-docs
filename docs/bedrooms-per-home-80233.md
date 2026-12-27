@@ -1,0 +1,102 @@
+---
+title: "Bedrooms per Home in ZIP Code 80233 (Denver, CO)"
+description: "In ZIP Code 80233 (Denver, CO), 29.9% of homes have four or more bedrooms. That is 7.4 percentage points above the U.S. share (22.5%). It also stands "
+---
+
+# Bedrooms per Home in ZIP Code 80233 (Denver, CO)
+
+In ZIP Code 80233 (Denver, CO), 29.9% of homes have four or more bedrooms. That is 7.4 percentage points above the U.S. share (22.5%). It also stands out on…
+
+In ZIP Code 80233 (Denver, CO), 29.9% of homes have four or more bedrooms. That is 7.4 percentage points above the U.S. share (22.5%).
+
+It also stands out on “2 bedrooms”: 19.0%, against 25.0% nationwide.
+
+ZIP 80233 has the 124th highest share of 352 Colorado ZIP codes.
+
+## How it compares
+
+ZIP 80233 29.9% Adams County 29.4% Colorado 29.2% United States 22.5%
+
+## The full picture in ZIP 80233
+
+The dark line marks the U.S. share.
+
+Studio 3.2% 1 bedroom 13.1% 2 bedrooms 19.0% 3 bedrooms 34.8% 4 bedrooms 21.9% 5 or more 8.0% Group Homes Share Colorado U.S.
+
+Studio 597 3.2% 2.7% 2.9%
+
+1 bedroom 2,432 13.1% 11.7% 10.9%
+
+2 bedrooms 3,530 19.0% 24.1% 25.0%
+
+3 bedrooms 6,465 34.8% 32.3% 38.7%
+
+4 bedrooms 4,072 21.9% 20.1% 17.5%
+
+5 or more 1,481 8.0% 9.1% 4.9%
+
+## Where ZIP 80233 falls among Colorado ZIP codes
+
+Each bar counts Colorado ZIP codes. The purple bar is where ZIP 80233 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 337 Colorado ZIP codes with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with four or more bedrooms (correlation 0.70). ZIP 80233's median household income is $88,880. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 26.7%. It is 29.9%, close to what you would expect.
+
+↑ Share of homes with four or more bedrooms (3.5% to 60.1%) Median household income ($42,139 to $179,983) → Each dot is one of the Colorado ZIP codes; 169 of 337 are drawn. The purple dot is ZIP 80233. Two things moving together does not mean one causes the other.
+
+## ZIP 80233's statistical twins
+
+We compared ZIP 80233 with 340 other Colorado ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 80017.
+
+ZIP code Residents Share of homes with four or more bedrooms
+
+ZIP 80233 48,441 29.9%
+
+ZIP 80017 40,584 24.3%
+
+ZIP 80234 29,356 25.3%
+
+ZIP 80003 35,976 33.7%
+
+ZIP 80221 39,718 29.6%
+
+ZIP 80013 73,248 32.6%
+
+## What else is unusual about ZIP 80233
+
+Measure ZIP 80233 Against U.S. ZIP codes
+
+Share of homeowners with no mortgage 26.3% lower than about 94%
+
+## Highest and lowest in Adams County
+
+ZIP code Share of homes with four or more bedrooms
+
+ZIP 80602 49.8%
+
+ZIP 80136 49.6%
+
+ZIP 80102 46.1%
+
+ZIP 80103 42.1%
+
+ZIP 80022 34.2%
+
+ZIP 80229 18.8%
+
+ZIP 80011 18.6%
+
+ZIP 80260 16.9%
+
+ZIP 80030 16.7%
+
+ZIP 80045 0.0%
+
+19 ZIP codes in Adams County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/80233](https://www.aptologia.com/us/studies/bedrooms-per-home/80233)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
