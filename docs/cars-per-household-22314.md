@@ -1,0 +1,104 @@
+---
+title: "Cars per Household in ZIP Code 22314 (Alexandria, VA): 10.9% Have No Car"
+description: "In ZIP Code 22314 (Alexandria, VA), 10.9% of households have no car. That is 2.6 percentage points above the U.S. share (8.4%). It also stands out on "
+---
+
+# Cars per Household in ZIP Code 22314 (Alexandria, VA): 10.9% Have No Car
+
+In ZIP Code 22314 (Alexandria, VA), 10.9% of households have no car. That is 2.6 percentage points above the U.S. share (8.4%). It also stands out on “1…
+
+# Cars per Household in ZIP Code 22314 (Alexandria, VA)
+
+In ZIP Code 22314 (Alexandria, VA), 10.9% of households have no car. That is 2.6 percentage points above the U.S. share (8.4%).
+
+It also stands out on “1 car”: 59.9%, against 33.1% nationwide.
+
+ZIP 22314 has the 55th highest share of 605 Virginia ZIP codes.
+
+## How it compares
+
+ZIP 22314 10.9% Alexandria city 11.4% Virginia 6.1% United States 8.4%
+
+## The full picture in ZIP 22314
+
+The dark line marks the U.S. share.
+
+No car 10.9% 1 car 59.9% 2 cars 26.0% 3 cars 2.8% 4 or more 0.4% Group Households Share Virginia U.S.
+
+No car 2,190 10.9% 6.1% 8.4%
+
+1 car 12,014 59.9% 31.1% 33.1%
+
+2 cars 5,216 26.0% 37.3% 36.6%
+
+3 cars 561 2.8% 16.7% 14.5%
+
+4 or more 88 0.4% 8.9% 7.4%
+
+## Where ZIP 22314 falls among Virginia ZIP codes
+
+Each bar counts Virginia ZIP codes. The purple bar is where ZIP 22314 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 635 Virginia ZIP codes with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households without a car (correlation 0.53). ZIP 22314's share of households that rent is 53.8%. Going by that alone, you would expect its share of households without a car to be about 9.5%. It is 10.9%, close to what you would expect.
+
+↑ Share of households without a car (0.0% to 23.5%) Share of households that rent (2.2% to 90.7%) → Each dot is one of the Virginia ZIP codes; 212 of 635 are drawn. The purple dot is ZIP 22314. Two things moving together does not mean one causes the other.
+
+## ZIP 22314's statistical twins
+
+We compared ZIP 22314 with 648 other Virginia ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 22102.
+
+ZIP code Residents Share of households without a car
+
+ZIP 22314 36,612 10.9%
+
+ZIP 22102 29,184 6.6%
+
+ZIP 22201 37,473 16.6%
+
+ZIP 20190 22,012 6.1%
+
+ZIP 22302 18,026 7.0%
+
+ZIP 22203 26,594 24.9%
+
+## What else is unusual about ZIP 22314
+
+Measure ZIP 22314 Against U.S. ZIP codes
+
+Share of adults with a bachelor's degree 81.2% higher than about 99%
+
+Share of workers who work from home 37.6% higher than about 99%
+
+Share of workers in management, science and arts 78.6% higher than about 99%
+
+Share of residents who came from another state 9.8% higher than about 98%
+
+Share of one-person households 48.6% higher than about 98%
+
+Share of homes in buildings with 10 or more units 52.6% higher than about 98%
+
+## Highest and lowest in Alexandria city
+
+ZIP code Share of households without a car
+
+ZIP 22305 19.0%
+
+ZIP 22311 17.6%
+
+ZIP 22314 10.9%
+
+ZIP 22304 10.8%
+
+ZIP 22302 7.0%
+
+ZIP 22301 6.3%
+
+6 ZIP codes in Alexandria city have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/22314](https://www.aptologia.com/us/studies/cars-per-household/22314)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
