@@ -1,0 +1,88 @@
+---
+title: "Household Income Distribution in Statesboro, GA: 0.8% Earn $200,000 or More"
+description: "In Statesboro, GA, 0.8% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on “Under $25,000”: 31."
+---
+
+# Household Income Distribution in Statesboro, GA: 0.8% Earn $200,000 or More
+
+In Statesboro, GA, 0.8% of households earn $200,000 or more. That is less than half the U.S. share (13.4%). It also stands out on “Under $25,000”: 31.2%…
+
+# Household Income Distribution in Statesboro, GA
+
+In Statesboro, GA, 0.8% of households earn $200,000 or more. That is less than half the U.S. share (13.4%).
+
+It also stands out on “Under $25,000”: 31.2%, against 14.6% nationwide.
+
+It is lower than in about 92% of U.S. cities and towns.
+
+Statesboro has the 29th lowest share of 334 Georgia cities and towns.
+
+## How it compares
+
+Statesboro 0.8% Bulloch County 5.5% Georgia 11.9% United States 13.4%
+
+## The full picture in Statesboro
+
+The dark line marks the U.S. share.
+
+Under $25,000 31.2% $25,000–$49,999 24.4% $50,000–$74,999 20.4% $75,000–$99,999 11.9% $100,000–$149,999 8.4% $150,000–$199,999 3.0% $200,000 or more 0.8% Group Households Share Georgia U.S.
+
+Under $25,000 3,920 31.2% 15.4% 14.6%
+
+$25,000–$49,999 3,055 24.4% 17.5% 16.7%
+
+$50,000–$74,999 2,553 20.4% 15.9% 15.5%
+
+$75,000–$99,999 1,487 11.9% 13.0% 12.6%
+
+$100,000–$149,999 1,053 8.4% 17.3% 17.5%
+
+$150,000–$199,999 372 3.0% 9.2% 9.6%
+
+$200,000 or more 105 0.8% 11.9% 13.4%
+
+## Where Statesboro falls among Georgia cities and towns
+
+Each bar counts Georgia cities and towns. The purple bar is where Statesboro falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 375 Georgia cities and towns with 1,000 or more residents, those with a higher median home value tend to have a higher share of households earning $200,000 or more (correlation 0.83). Statesboro's median home value is $197,900. Going by that alone, you would expect its share of households earning $200,000 or more to be about 5.2%. It is 0.8%.
+
+↑ Share of households earning $200,000 or more (0.0% to 36.4%) Median home value ($48,500 to $718,300) → Each dot is one of the Georgia cities and towns; 188 of 375 are drawn. The purple dot is Statesboro. Two things moving together does not mean one causes the other.
+
+## Statesboro's statistical twins
+
+We compared Statesboro with 385 other Georgia cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Milledgeville.
+
+City or town Residents Share of households earning $200,000 or more
+
+Statesboro 34,149 0.8%
+
+Milledgeville 16,748 2.9%
+
+Carrollton 27,392 7.1%
+
+Athens-Clarke County 127,345 6.4%
+
+Valdosta 55,252 3.4%
+
+LaGrange 32,078 5.6%
+
+## What else is unusual about Statesboro
+
+Measure Statesboro Against U.S. cities and towns
+
+Share of households that rent 77.9% higher than about 99%
+
+Share of households that moved in since 2020 45.7% higher than about 99%
+
+Median age 22.6 years lower than about 99%
+
+Share of homes heated with electricity 89.3% higher than about 94%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-income-distribution/statesboro-ga](https://www.aptologia.com/us/studies/household-income-distribution/statesboro-ga)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
