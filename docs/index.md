@@ -28323,3 +28323,255 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Bedrooms per Home in North Salt Lake, UT: 39.8% Have 4 or More Bedrooms](bedrooms-per-home-north-salt-lake-ut.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/north-salt-lake-ut>
 - [Bedrooms per Home in Northampton County, VA: 19.2% Have 4 or More Bedrooms](bedrooms-per-home-northampton-county-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/northampton-county-va>
 - [Bedrooms per Home in Northwest Hills Planning Region, CT](bedrooms-per-home-northwest-hills-planning-region-ct.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/northwest-hills-planning-region-ct>
+- [Bedrooms per Home in Noxubee County, MS: 26.5% Have 4 or More Bedrooms](bedrooms-per-home-noxubee-county-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/noxubee-county-ms>
+- [Bedrooms per Home in Oak Hill, ME: 20.5% Have 4 or More Bedrooms](bedrooms-per-home-oak-hill-me.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/oak-hill-me>
+- [Bedrooms per Home in Oakdale, MN: 27.2% Have 4 or More Bedrooms](bedrooms-per-home-oakdale-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/oakdale-mn>
+- [Bedrooms per Home in Obion County, TN: 14.3% Have 4 or More Bedrooms](bedrooms-per-home-obion-county-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/obion-county-tn>
+- [Bedrooms per Home in Oceanside, CA: 23.4% Have 4 or More Bedrooms](bedrooms-per-home-oceanside-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/oceanside-ca>
+- [Bedrooms per Home in Ogallala, NE: 25.7% Have 4 or More Bedrooms](bedrooms-per-home-ogallala-ne.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/ogallala-ne>
+- [Bedrooms per Home in Okemos, MI: 33.5% Have 4 or More Bedrooms](bedrooms-per-home-okemos-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/okemos-mi>
+- [Bedrooms per Home in Old Jamestown, MO: 42.9% Have 4 or More Bedrooms](bedrooms-per-home-old-jamestown-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/old-jamestown-mo>
+- [Bedrooms per Home in Onalaska, WI: 26.6% Have 4 or More Bedrooms](bedrooms-per-home-onalaska-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/onalaska-wi>
+- [Bedrooms per Home in Ontonagon County, MI: 17.4% Have 4 or More Bedrooms](bedrooms-per-home-ontonagon-county-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/ontonagon-county-mi>
+- [Bedrooms per Home in Orange, CT: 34.0% Have 4 or More Bedrooms](bedrooms-per-home-orange-ct.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/orange-ct>
+- [Bedrooms per Home in Orleans County, VT: 21.8% Have 4 or More Bedrooms](bedrooms-per-home-orleans-county-vt.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/orleans-county-vt>
+- [Bedrooms per Home in Osceola County, FL: 32.1% Have 4 or More Bedrooms](bedrooms-per-home-osceola-county-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/osceola-county-fl>
+- [Bedrooms per Home in Otis Orchards-East Farms, WA](bedrooms-per-home-otis-orchards-east-farms-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/otis-orchards-east-farms-wa>
+- [Bedrooms per Home in Ouachita County, AR: 13.1% Have 4 or More Bedrooms](bedrooms-per-home-ouachita-county-ar.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/ouachita-county-ar>
+- [Bedrooms per Home in Owings, MD: 72.2% Have 4 or More Bedrooms](bedrooms-per-home-owings-md.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/owings-md>
+- [Bedrooms per Home in Pacific County, WA: 14.0% Have 4 or More Bedrooms](bedrooms-per-home-pacific-county-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/pacific-county-wa>
+- [Bedrooms per Home in Palmdale, CA: 39.1% Have 4 or More Bedrooms](bedrooms-per-home-palmdale-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/palmdale-ca>
+- [Bedrooms per Home in Paragould, AR: 14.3% Have 4 or More Bedrooms](bedrooms-per-home-paragould-ar.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/paragould-ar>
+- [Bedrooms per Home in Parker, SC: 7.7% Have 4 or More Bedrooms](bedrooms-per-home-parker-sc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/parker-sc>
+- [Bedrooms per Home in Pasadena, CA: 10.6% Have 4 or More Bedrooms](bedrooms-per-home-pasadena-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/pasadena-ca>
+- [Bedrooms per Home in Patterson, LA: 6.5% Have 4 or More Bedrooms](bedrooms-per-home-patterson-la.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/patterson-la>
+- [Bedrooms per Home in Payson, UT: 50.9% Have 4 or More Bedrooms](bedrooms-per-home-payson-ut.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/payson-ut>
+- [Bedrooms per Home in Pebble Creek, FL: 58.6% Have 4 or More Bedrooms](bedrooms-per-home-pebble-creek-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/pebble-creek-fl>
+- [Bedrooms per Home in Pendleton County, WV: 24.0% Have 4 or More Bedrooms](bedrooms-per-home-pendleton-county-wv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/pendleton-county-wv>
+- [Bedrooms per Home in Pendleton, OR: 16.9% Have 4 or More Bedrooms](bedrooms-per-home-pendleton-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/pendleton-or>
+- [Bedrooms per Home in Perkins County, SD: 27.1% Have 4 or More Bedrooms](bedrooms-per-home-perkins-county-sd.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/perkins-county-sd>
+- [Bedrooms per Home in Perry, GA: 26.8% Have 4 or More Bedrooms](bedrooms-per-home-perry-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/perry-ga>
+- [Bedrooms per Home in Petersburg, VA: 14.3% Have 4 or More Bedrooms](bedrooms-per-home-petersburg-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/petersburg-va>
+- [Bedrooms per Home in Phillips County, AR: 13.3% Have 4 or More Bedrooms](bedrooms-per-home-phillips-county-ar.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/phillips-county-ar>
+- [Bedrooms per Home in Pickens County, SC: 21.1% Have 4 or More Bedrooms](bedrooms-per-home-pickens-county-sc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/pickens-county-sc>
+- [Bedrooms per Home in Pike County, GA: 31.4% Have 4 or More Bedrooms](bedrooms-per-home-pike-county-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/pike-county-ga>
+- [Bedrooms per Home in Pima County, AZ: 21.0% Have 4 or More Bedrooms](bedrooms-per-home-pima-county-az.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/pima-county-az>
+- [Bedrooms per Home in Pinedale, WY: 10.5% Have 4 or More Bedrooms](bedrooms-per-home-pinedale-wy.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/pinedale-wy>
+- [Bedrooms per Home in Pittsburg, TX: 4.7% Have 4 or More Bedrooms](bedrooms-per-home-pittsburg-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/pittsburg-tx>
+- [Bedrooms per Home in Plantation, FL: 23.3% Have 4 or More Bedrooms](bedrooms-per-home-plantation-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/plantation-fl>
+- [Bedrooms per Home in Pleasants County, WV: 16.5% Have 4 or More Bedrooms](bedrooms-per-home-pleasants-county-wv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/pleasants-county-wv>
+- [Bedrooms per Home in Pocatello, ID: 32.0% Have 4 or More Bedrooms](bedrooms-per-home-pocatello-id.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/pocatello-id>
+- [Bedrooms per Home in Polk County, NC: 14.5% Have 4 or More Bedrooms](bedrooms-per-home-polk-county-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/polk-county-nc>
+- [Bedrooms per Home in Ponderosa Park, CO: 62.1% Have 4 or More Bedrooms](bedrooms-per-home-ponderosa-park-co.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/ponderosa-park-co>
+- [Bedrooms per Home in Port Charlotte, FL: 7.5% Have 4 or More Bedrooms](bedrooms-per-home-port-charlotte-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/port-charlotte-fl>
+- [Bedrooms per Home in Portales, NM: 7.1% Have 4 or More Bedrooms](bedrooms-per-home-portales-nm.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/portales-nm>
+- [Bedrooms per Home in Potosi, MO: 3.4% Have 4 or More Bedrooms](bedrooms-per-home-potosi-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/potosi-mo>
+- [Bedrooms per Home in Powell County, MT: 25.7% Have 4 or More Bedrooms](bedrooms-per-home-powell-county-mt.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/powell-county-mt>
+- [Bedrooms per Home in Pratt County, KS: 23.2% Have 4 or More Bedrooms](bedrooms-per-home-pratt-county-ks.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/pratt-county-ks>
+- [Bedrooms per Home in Price County, WI: 14.8% Have 4 or More Bedrooms](bedrooms-per-home-price-county-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/price-county-wi>
+- [Bedrooms per Home in Princeville, HI: 9.5% Have 4 or More Bedrooms](bedrooms-per-home-princeville-hi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/princeville-hi>
+- [Bedrooms per Home in Pueblo, CO: 19.4% Have 4 or More Bedrooms](bedrooms-per-home-pueblo-co.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/pueblo-co>
+- [Bedrooms per Home in Pullman, WA: 19.0% Have 4 or More Bedrooms](bedrooms-per-home-pullman-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/pullman-wa>
+- [Bedrooms per Home in Putney, GA: 7.1% Have 4 or More Bedrooms](bedrooms-per-home-putney-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/putney-ga>
+- [Bedrooms per Home in Raceland, LA: 13.7% Have 4 or More Bedrooms](bedrooms-per-home-raceland-la.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/raceland-la>
+- [Bedrooms per Home in Ramsey County, MN: 20.8% Have 4 or More Bedrooms](bedrooms-per-home-ramsey-county-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/ramsey-county-mn>
+- [Bedrooms per Home in Randolph County, IN: 21.8% Have 4 or More Bedrooms](bedrooms-per-home-randolph-county-in.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/randolph-county-in>
+- [Bedrooms per Home in Rappahannock County, VA: 25.3% Have 4 or More Bedrooms](bedrooms-per-home-rappahannock-county-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/rappahannock-county-va>
+- [Bedrooms per Home in Reagan County, TX: 14.1% Have 4 or More Bedrooms](bedrooms-per-home-reagan-county-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/reagan-county-tx>
+- [Bedrooms per Home in Redfield, SD: 18.0% Have 4 or More Bedrooms](bedrooms-per-home-redfield-sd.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/redfield-sd>
+- [Bedrooms per Home in Rensselaer County, NY: 18.7% Have 4 or More Bedrooms](bedrooms-per-home-rensselaer-county-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/rensselaer-county-ny>
+- [Bedrooms per Home in Rhinebeck, NY: 7.2% Have 4 or More Bedrooms](bedrooms-per-home-rhinebeck-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/rhinebeck-ny>
+- [Bedrooms per Home in Richland County, OH: 16.9% Have 4 or More Bedrooms](bedrooms-per-home-richland-county-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/richland-county-oh>
+- [Bedrooms per Home in Richmond, IN: 15.6% Have 4 or More Bedrooms](bedrooms-per-home-richmond-in.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/richmond-in>
+- [Bedrooms per Home in Rio Arriba County, NM: 14.1% Have 4 or More Bedrooms](bedrooms-per-home-rio-arriba-county-nm.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/rio-arriba-county-nm>
+- [Bedrooms per Home in River Falls, WI: 22.1% Have 4 or More Bedrooms](bedrooms-per-home-river-falls-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/river-falls-wi>
+- [Bedrooms per Home in Riverwoods, IL: 72.3% Have 4 or More Bedrooms](bedrooms-per-home-riverwoods-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/riverwoods-il>
+- [Bedrooms per Home in Robeson County, NC: 14.8% Have 4 or More Bedrooms](bedrooms-per-home-robeson-county-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/robeson-county-nc>
+- [Bedrooms per Home in Rock Island, IL: 13.7% Have 4 or More Bedrooms](bedrooms-per-home-rock-island-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/rock-island-il>
+- [Bedrooms per Home in Rockland County, NY: 42.1% Have 4 or More Bedrooms](bedrooms-per-home-rockland-county-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/rockland-county-ny>
+- [Bedrooms per Home in Roland, OK: 6.8% Have 4 or More Bedrooms](bedrooms-per-home-roland-ok.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/roland-ok>
+- [Bedrooms per Home in Roscommon County, MI: 11.1% Have 4 or More Bedrooms](bedrooms-per-home-roscommon-county-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/roscommon-county-mi>
+- [Bedrooms per Home in Rosita, TX: 2.4% Have 4 or More Bedrooms](bedrooms-per-home-rosita-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/rosita-tx>
+- [Bedrooms per Home in Roy, UT: 50.0% Have 4 or More Bedrooms](bedrooms-per-home-roy-ut.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/roy-ut>
+- [Bedrooms per Home in Rushville, IL: 7.1% Have 4 or More Bedrooms](bedrooms-per-home-rushville-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/rushville-il>
+- [Bedrooms per Home in Rutland County, VT: 19.0% Have 4 or More Bedrooms](bedrooms-per-home-rutland-county-vt.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/rutland-county-vt>
+- [Bedrooms per Home in Saginaw, MI: 16.6% Have 4 or More Bedrooms](bedrooms-per-home-saginaw-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/saginaw-mi>
+- [Bedrooms per Home in Saline County, AR: 21.1% Have 4 or More Bedrooms](bedrooms-per-home-saline-county-ar.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/saline-county-ar>
+- [Bedrooms per Home in Saluda County, SC: 14.5% Have 4 or More Bedrooms](bedrooms-per-home-saluda-county-sc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/saluda-county-sc>
+- [Bedrooms per Home in San Francisco County, CA: 10.1% Have 4 or More Bedrooms](bedrooms-per-home-san-francisco-county-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/san-francisco-county-ca>
+- [Bedrooms per Home in San Miguel County, CO: 20.6% Have 4 or More Bedrooms](bedrooms-per-home-san-miguel-county-co.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/san-miguel-county-co>
+- [Bedrooms per Home in Sandpoint, ID: 12.1% Have 4 or More Bedrooms](bedrooms-per-home-sandpoint-id.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sandpoint-id>
+- [Bedrooms per Home in Sansom Park, TX: 2.6% Have 4 or More Bedrooms](bedrooms-per-home-sansom-park-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sansom-park-tx>
+- [Bedrooms per Home in Santa Rosa, NM: 5.5% Have 4 or More Bedrooms](bedrooms-per-home-santa-rosa-nm.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/santa-rosa-nm>
+- [Bedrooms per Home in Saugatuck, CT: 55.4% Have 4 or More Bedrooms](bedrooms-per-home-saugatuck-ct.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/saugatuck-ct>
+- [Bedrooms per Home in Scarsdale, NY: 77.3% Have 4 or More Bedrooms](bedrooms-per-home-scarsdale-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/scarsdale-ny>
+- [Bedrooms per Home in Schuyler County, NY: 16.4% Have 4 or More Bedrooms](bedrooms-per-home-schuyler-county-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/schuyler-county-ny>
+- [Bedrooms per Home in Scott County, MN: 45.8% Have 4 or More Bedrooms](bedrooms-per-home-scott-county-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/scott-county-mn>
+- [Bedrooms per Home in Scurry County, TX: 11.9% Have 4 or More Bedrooms](bedrooms-per-home-scurry-county-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/scurry-county-tx>
+- [Bedrooms per Home in Sedgwick County, CO: 28.1% Have 4 or More Bedrooms](bedrooms-per-home-sedgwick-county-co.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sedgwick-county-co>
+- [Bedrooms per Home in Senoia, GA: 54.3% Have 4 or More Bedrooms](bedrooms-per-home-senoia-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/senoia-ga>
+- [Bedrooms per Home in Seward, AK: 21.5% Have 4 or More Bedrooms](bedrooms-per-home-seward-ak.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/seward-ak>
+- [Bedrooms per Home in Shakopee, MN: 38.8% Have 4 or More Bedrooms](bedrooms-per-home-shakopee-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/shakopee-mn>
+- [Bedrooms per Home in Sheboygan Falls, WI: 8.9% Have 4 or More Bedrooms](bedrooms-per-home-sheboygan-falls-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sheboygan-falls-wi>
+- [Bedrooms per Home in Shelby, MT: 30.7% Have 4 or More Bedrooms](bedrooms-per-home-shelby-mt.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/shelby-mt>
+- [Bedrooms per Home in Sheridan County, KS: 36.9% Have 4 or More Bedrooms](bedrooms-per-home-sheridan-county-ks.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sheridan-county-ks>
+- [Bedrooms per Home in Sherwood, OR: 31.1% Have 4 or More Bedrooms](bedrooms-per-home-sherwood-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sherwood-or>
+- [Bedrooms per Home in Short Pump, VA: 43.9% Have 4 or More Bedrooms](bedrooms-per-home-short-pump-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/short-pump-va>
+- [Bedrooms per Home in Sierra Vista Southeast, AZ: 21.5% Have 4 or More Bedrooms](bedrooms-per-home-sierra-vista-southeast-az.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sierra-vista-southeast-az>
+- [Bedrooms per Home in Simpsonville, SC: 26.7% Have 4 or More Bedrooms](bedrooms-per-home-simpsonville-sc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/simpsonville-sc>
+- [Bedrooms per Home in Sitka City and Borough, AK: 20.0% Have 4 or More Bedrooms](bedrooms-per-home-sitka-city-and-borough-ak.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sitka-city-and-borough-ak>
+- [Bedrooms per Home in Smith County, MS: 25.0% Have 4 or More Bedrooms](bedrooms-per-home-smith-county-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/smith-county-ms>
+- [Bedrooms per Home in Snyder County, PA: 22.9% Have 4 or More Bedrooms](bedrooms-per-home-snyder-county-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/snyder-county-pa>
+- [Bedrooms per Home in Somerset County, NJ: 34.7% Have 4 or More Bedrooms](bedrooms-per-home-somerset-county-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/somerset-county-nj>
+- [Bedrooms per Home in South Bethany, DE: 54.8% Have 4 or More Bedrooms](bedrooms-per-home-south-bethany-de.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/south-bethany-de>
+- [Bedrooms per Home in South Jacksonville, IL: 6.6% Have 4 or More Bedrooms](bedrooms-per-home-south-jacksonville-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/south-jacksonville-il>
+- [Bedrooms per Home in South Russell, OH: 71.0% Have 4 or More Bedrooms](bedrooms-per-home-south-russell-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/south-russell-oh>
+- [Bedrooms per Home in Southgate, KY: 7.7% Have 4 or More Bedrooms](bedrooms-per-home-southgate-ky.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/southgate-ky>
+- [Bedrooms per Home in Spearfish, SD: 19.1% Have 4 or More Bedrooms](bedrooms-per-home-spearfish-sd.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spearfish-sd>
+- [Bedrooms per Home in Spring Creek, NV: 32.9% Have 4 or More Bedrooms](bedrooms-per-home-spring-creek-nv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spring-creek-nv>
+- [Bedrooms per Home in Springfield, MO: 10.8% Have 4 or More Bedrooms](bedrooms-per-home-springfield-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/springfield-mo>
+- [Bedrooms per Home in St. Bernard Parish, LA: 15.4% Have 4 or More Bedrooms](bedrooms-per-home-st-bernard-parish-la.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-bernard-parish-la>
+- [Bedrooms per Home in St. Croix County, WI: 33.4% Have 4 or More Bedrooms](bedrooms-per-home-st-croix-county-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-croix-county-wi>
+- [Bedrooms per Home in St. Johnsbury, VT: 14.2% Have 4 or More Bedrooms](bedrooms-per-home-st-johnsbury-vt.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-johnsbury-vt>
+- [Bedrooms per Home in St. Maries, ID: 18.4% Have 4 or More Bedrooms](bedrooms-per-home-st-maries-id.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-maries-id>
+- [Bedrooms per Home in Stafford County, VA: 52.5% Have 4 or More Bedrooms](bedrooms-per-home-stafford-county-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stafford-county-va>
+- [Bedrooms per Home in Star City, AR: 6.2% Have 4 or More Bedrooms](bedrooms-per-home-star-city-ar.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/star-city-ar>
+- [Bedrooms per Home in Staunton city, VA: 17.3% Have 4 or More Bedrooms](bedrooms-per-home-staunton-city-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/staunton-city-va>
+- [Bedrooms per Home in Stepney, CT: 41.7% Have 4 or More Bedrooms](bedrooms-per-home-stepney-ct.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stepney-ct>
+- [Bedrooms per Home in Stevens Point, WI: 18.0% Have 4 or More Bedrooms](bedrooms-per-home-stevens-point-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stevens-point-wi>
+- [Bedrooms per Home in Stone County, MS: 15.5% Have 4 or More Bedrooms](bedrooms-per-home-stone-county-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stone-county-ms>
+- [Bedrooms per Home in Streamwood, IL: 26.0% Have 4 or More Bedrooms](bedrooms-per-home-streamwood-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/streamwood-il>
+- [Bedrooms per Home in Suitland, MD: 10.4% Have 4 or More Bedrooms](bedrooms-per-home-suitland-md.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/suitland-md>
+- [Bedrooms per Home in Summers County, WV: 14.8% Have 4 or More Bedrooms](bedrooms-per-home-summers-county-wv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/summers-county-wv>
+- [Bedrooms per Home in Sumter County, FL: 6.3% Have 4 or More Bedrooms](bedrooms-per-home-sumter-county-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sumter-county-fl>
+- [Bedrooms per Home in Sunland Park, NM: 29.0% Have 4 or More Bedrooms](bedrooms-per-home-sunland-park-nm.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sunland-park-nm>
+- [Bedrooms per Home in Sussex County, DE: 25.7% Have 4 or More Bedrooms](bedrooms-per-home-sussex-county-de.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sussex-county-de>
+- [Bedrooms per Home in Swift County, MN: 30.7% Have 4 or More Bedrooms](bedrooms-per-home-swift-county-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/swift-county-mn>
+- [Bedrooms per Home in Talladega, AL: 15.2% Have 4 or More Bedrooms](bedrooms-per-home-talladega-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/talladega-al>
+- [Bedrooms per Home in Taos County, NM: 7.9% Have 4 or More Bedrooms](bedrooms-per-home-taos-county-nm.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/taos-county-nm>
+- [Bedrooms per Home in Taylor County, KY: 17.0% Have 4 or More Bedrooms](bedrooms-per-home-taylor-county-ky.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/taylor-county-ky>
+- [Bedrooms per Home in Tazewell, VA: 9.1% Have 4 or More Bedrooms](bedrooms-per-home-tazewell-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tazewell-va>
+- [Bedrooms per Home in Temple, TX: 18.8% Have 4 or More Bedrooms](bedrooms-per-home-temple-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/temple-tx>
+- [Bedrooms per Home in Texas County, MO: 18.9% Have 4 or More Bedrooms](bedrooms-per-home-texas-county-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/texas-county-mo>
+- [Bedrooms per Home in Thibodaux, LA: 14.9% Have 4 or More Bedrooms](bedrooms-per-home-thibodaux-la.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thibodaux-la>
+- [Bedrooms per Home in Thurston County, WA: 21.8% Have 4 or More Bedrooms](bedrooms-per-home-thurston-county-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thurston-county-wa>
+- [Bedrooms per Home in Tioga County, NY: 24.8% Have 4 or More Bedrooms](bedrooms-per-home-tioga-county-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tioga-county-ny>
+- [Bedrooms per Home in Todd County, SD: 19.0% Have 4 or More Bedrooms](bedrooms-per-home-todd-county-sd.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/todd-county-sd>
+- [Bedrooms per Home in Tooele, UT: 44.0% Have 4 or More Bedrooms](bedrooms-per-home-tooele-ut.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tooele-ut>
+- [Bedrooms per Home in Towns County, GA: 20.7% Have 4 or More Bedrooms](bedrooms-per-home-towns-county-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/towns-county-ga>
+- [Bedrooms per Home in Treutlen County, GA: 14.9% Have 4 or More Bedrooms](bedrooms-per-home-treutlen-county-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/treutlen-county-ga>
+- [Bedrooms per Home in Troy, NY: 12.2% Have 4 or More Bedrooms](bedrooms-per-home-troy-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/troy-ny>
+- [Bedrooms per Home in Tucson, AZ: 15.8% Have 4 or More Bedrooms](bedrooms-per-home-tucson-az.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tucson-az>
+- [Bedrooms per Home in Turner County, GA: 19.6% Have 4 or More Bedrooms](bedrooms-per-home-turner-county-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/turner-county-ga>
+- [Bedrooms per Home in Twin Falls, ID: 25.4% Have 4 or More Bedrooms](bedrooms-per-home-twin-falls-id.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/twin-falls-id>
+- [Bedrooms per Home in Unicoi County, TN: 13.0% Have 4 or More Bedrooms](bedrooms-per-home-unicoi-county-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/unicoi-county-tn>
+- [Bedrooms per Home in Union County, NJ: 24.7% Have 4 or More Bedrooms](bedrooms-per-home-union-county-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/union-county-nj>
+- [Bedrooms per Home in Union Parish, LA: 15.0% Have 4 or More Bedrooms](bedrooms-per-home-union-parish-la.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/union-parish-la>
+- [Bedrooms per Home in Upton County, TX: 19.6% Have 4 or More Bedrooms](bedrooms-per-home-upton-county-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/upton-county-tx>
+- [Bedrooms per Home in Valdosta, GA: 15.4% Have 4 or More Bedrooms](bedrooms-per-home-valdosta-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/valdosta-ga>
+- [Bedrooms per Home in Valley Stream, NY: 34.6% Have 4 or More Bedrooms](bedrooms-per-home-valley-stream-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/valley-stream-ny>
+- [Bedrooms per Home in Venango County, PA: 17.5% Have 4 or More Bedrooms](bedrooms-per-home-venango-county-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/venango-county-pa>
+- [Bedrooms per Home in Vernon Parish, LA: 18.7% Have 4 or More Bedrooms](bedrooms-per-home-vernon-parish-la.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vernon-parish-la>
+- [Bedrooms per Home in Vienna, WV: 17.8% Have 4 or More Bedrooms](bedrooms-per-home-vienna-wv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vienna-wv>
+- [Bedrooms per Home in Vineyard, UT: 30.8% Have 4 or More Bedrooms](bedrooms-per-home-vineyard-ut.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vineyard-ut>
+- [Bedrooms per Home in Wabaunsee County, KS: 22.3% Have 4 or More Bedrooms](bedrooms-per-home-wabaunsee-county-ks.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wabaunsee-county-ks>
+- [Bedrooms per Home in Waihee-Waiehu, HI: 37.0% Have 4 or More Bedrooms](bedrooms-per-home-waihee-waiehu-hi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waihee-waiehu-hi>
+- [Bedrooms per Home in Waipahu, HI: 31.7% Have 4 or More Bedrooms](bedrooms-per-home-waipahu-hi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waipahu-hi>
+- [Bedrooms per Home in Walhalla, SC: 4.8% Have 4 or More Bedrooms](bedrooms-per-home-walhalla-sc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/walhalla-sc>
+- [Bedrooms per Home in Walthall County, MS: 15.9% Have 4 or More Bedrooms](bedrooms-per-home-walthall-county-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/walthall-county-ms>
+- [Bedrooms per Home in Wareham Center, MA: 9.9% Have 4 or More Bedrooms](bedrooms-per-home-wareham-center-ma.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wareham-center-ma>
+- [Bedrooms per Home in Warren County, NJ: 28.9% Have 4 or More Bedrooms](bedrooms-per-home-warren-county-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/warren-county-nj>
+- [Bedrooms per Home in Warsaw, IN: 9.6% Have 4 or More Bedrooms](bedrooms-per-home-warsaw-in.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/warsaw-in>
+- [Bedrooms per Home in Washington County, IA: 26.6% Have 4 or More Bedrooms](bedrooms-per-home-washington-county-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-county-ia>
+- [Bedrooms per Home in Washington County, NE: 32.1% Have 4 or More Bedrooms](bedrooms-per-home-washington-county-ne.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-county-ne>
+- [Bedrooms per Home in Washington County, WI: 23.2% Have 4 or More Bedrooms](bedrooms-per-home-washington-county-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/washington-county-wi>
+- [Bedrooms per Home in Watauga County, NC: 19.1% Have 4 or More Bedrooms](bedrooms-per-home-watauga-county-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/watauga-county-nc>
+- [Bedrooms per Home in Waukegan, IL: 16.6% Have 4 or More Bedrooms](bedrooms-per-home-waukegan-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waukegan-il>
+- [Bedrooms per Home in Waverly, NE: 41.0% Have 4 or More Bedrooms](bedrooms-per-home-waverly-ne.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/waverly-ne>
+- [Bedrooms per Home in Wayne County, NE: 28.3% Have 4 or More Bedrooms](bedrooms-per-home-wayne-county-ne.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wayne-county-ne>
+- [Bedrooms per Home in Weatherby Lake, MO: 65.8% Have 4 or More Bedrooms](bedrooms-per-home-weatherby-lake-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/weatherby-lake-mo>
+- [Bedrooms per Home in Webster County, WV: 18.5% Have 4 or More Bedrooms](bedrooms-per-home-webster-county-wv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/webster-county-wv>
+- [Bedrooms per Home in Wellington, KS: 22.9% Have 4 or More Bedrooms](bedrooms-per-home-wellington-ks.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wellington-ks>
+- [Bedrooms per Home in West Babylon, NY: 38.7% Have 4 or More Bedrooms](bedrooms-per-home-west-babylon-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-babylon-ny>
+- [Bedrooms per Home in West Fargo, ND: 37.4% Have 4 or More Bedrooms](bedrooms-per-home-west-fargo-nd.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-fargo-nd>
+- [Bedrooms per Home in West Loch Estate, HI: 32.3% Have 4 or More Bedrooms](bedrooms-per-home-west-loch-estate-hi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-loch-estate-hi>
+- [Bedrooms per Home in West Seneca, NY: 21.9% Have 4 or More Bedrooms](bedrooms-per-home-west-seneca-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/west-seneca-ny>
+- [Bedrooms per Home in Westfield, IN: 44.9% Have 4 or More Bedrooms](bedrooms-per-home-westfield-in.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/westfield-in>
+- [Bedrooms per Home in Westover, WV: 8.8% Have 4 or More Bedrooms](bedrooms-per-home-westover-wv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/westover-wv>
+- [Bedrooms per Home in Wheat Ridge, CO: 17.2% Have 4 or More Bedrooms](bedrooms-per-home-wheat-ridge-co.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wheat-ridge-co>
+- [Bedrooms per Home in White City, OR: 6.6% Have 4 or More Bedrooms](bedrooms-per-home-white-city-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/white-city-or>
+- [Bedrooms per Home in White Rock, NM: 39.0% Have 4 or More Bedrooms](bedrooms-per-home-white-rock-nm.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/white-rock-nm>
+- [Bedrooms per Home in Whitmore Village, HI: 39.6% Have 4 or More Bedrooms](bedrooms-per-home-whitmore-village-hi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/whitmore-village-hi>
+- [Bedrooms per Home in Wilcox County, GA: 16.8% Have 4 or More Bedrooms](bedrooms-per-home-wilcox-county-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wilcox-county-ga>
+- [Bedrooms per Home in Willacy County, TX: 17.6% Have 4 or More Bedrooms](bedrooms-per-home-willacy-county-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/willacy-county-tx>
+- [Bedrooms per Home in Willimantic, CT: 12.4% Have 4 or More Bedrooms](bedrooms-per-home-willimantic-ct.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/willimantic-ct>
+- [Bedrooms per Home in Wilson County, TX: 29.2% Have 4 or More Bedrooms](bedrooms-per-home-wilson-county-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wilson-county-tx>
+- [Bedrooms per Home in Windham County, VT: 22.4% Have 4 or More Bedrooms](bedrooms-per-home-windham-county-vt.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/windham-county-vt>
+- [Bedrooms per Home in Winnemucca, NV: 18.4% Have 4 or More Bedrooms](bedrooms-per-home-winnemucca-nv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/winnemucca-nv>
+- [Bedrooms per Home in Winston, OR: 5.2% Have 4 or More Bedrooms](bedrooms-per-home-winston-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/winston-or>
+- [Bedrooms per Home in Wolf Trap, VA: 91.6% Have 4 or More Bedrooms](bedrooms-per-home-wolf-trap-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wolf-trap-va>
+- [Bedrooms per Home in Woodbury, MN: 42.3% Have 4 or More Bedrooms](bedrooms-per-home-woodbury-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/woodbury-mn>
+- [Bedrooms per Home in Woodruff County, AR: 10.4% Have 4 or More Bedrooms](bedrooms-per-home-woodruff-county-ar.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/woodruff-county-ar>
+- [Bedrooms per Home in Worcester County, MD: 15.7% Have 4 or More Bedrooms](bedrooms-per-home-worcester-county-md.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/worcester-county-md>
+- [Bedrooms per Home in Wyandotte County, KS: 16.7% Have 4 or More Bedrooms](bedrooms-per-home-wyandotte-county-ks.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/wyandotte-county-ks>
+- [Bedrooms per Home in Yakima County, WA: 19.4% Have 4 or More Bedrooms](bedrooms-per-home-yakima-county-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/yakima-county-wa>
+- [Bedrooms per Home in Yazoo County, MS: 17.9% Have 4 or More Bedrooms](bedrooms-per-home-yazoo-county-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/yazoo-county-ms>
+- [Bedrooms per Home in York County, VA: 39.6% Have 4 or More Bedrooms](bedrooms-per-home-york-county-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/york-county-va>
+- [Bedrooms per Home in Yuma County, AZ: 16.4% Have 4 or More Bedrooms](bedrooms-per-home-yuma-county-az.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/yuma-county-az>
+- [Cars per Household in ZIP Code 01108 (Springfield, MA): 15.5% Have No Car](cars-per-household-01108.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01108>
+- [Cars per Household in ZIP Code 01757 (Milford, MA): 7.1% Have No Car](cars-per-household-01757.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01757>
+- [Cars per Household in ZIP Code 01854 (Lowell, MA): 18.0% Have No Car](cars-per-household-01854.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01854>
+- [Cars per Household in ZIP Code 02062 (Norwood, MA): 7.1% Have No Car](cars-per-household-02062.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02062>
+- [Cars per Household in ZIP Code 02135 (Brighton, MA): 29.8% Have No Car](cars-per-household-02135.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02135>
+- [Cars per Household in ZIP Code 02184 (Braintree, MA): 7.2% Have No Car](cars-per-household-02184.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02184>
+- [Cars per Household in ZIP Code 02720 (Fall River, MA): 10.2% Have No Car](cars-per-household-02720.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02720>
+- [Cars per Household in ZIP Code 02818 (East Greenwich, RI): 5.3% Have No Car](cars-per-household-02818.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02818>
+- [Cars per Household in ZIP Code 02840 (Newport, RI): 11.8% Have No Car](cars-per-household-02840.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02840>
+- [Cars per Household in ZIP Code 02878 (Tiverton, RI): 7.4% Have No Car](cars-per-household-02878.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02878>
+- [Cars per Household in ZIP Code 02896 (North Smithfield, RI): 3.0% Have No Car](cars-per-household-02896.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02896>
+- [Cars per Household in ZIP Code 02915 (Riverside, RI): 6.0% Have No Car](cars-per-household-02915.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02915>
+- [Cars per Household in ZIP Code 03045 (Goffstown, NH): 3.6% Have No Car](cars-per-household-03045.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03045>
+- [Cars per Household in ZIP Code 03071 (New Ipswich, NH): 1.1% Have No Car](cars-per-household-03071.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03071>
+- [Cars per Household in ZIP Code 03222 (Bristol, NH): 4.4% Have No Car](cars-per-household-03222.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03222>
+- [Cars per Household in ZIP Code 03281 (Weare, NH): 2.4% Have No Car](cars-per-household-03281.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03281>
+- [Cars per Household in ZIP Code 03570 (Berlin, NH): 12.6% Have No Car](cars-per-household-03570.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03570>
+- [Cars per Household in ZIP Code 03835 (Farmington, NH): 6.3% Have No Car](cars-per-household-03835.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03835>
+- [Cars per Household in ZIP Code 03885 (Stratham, NH): 0.0% Have No Car](cars-per-household-03885.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03885>
+- [Cars per Household in ZIP Code 04021 (Cumberland Center, ME): 2.9% Have No Car](cars-per-household-04021.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04021>
+- [Cars per Household in ZIP Code 04073 (Sanford, ME): 6.3% Have No Car](cars-per-household-04073.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04073>
+- [Cars per Household in ZIP Code 04105 (Falmouth, ME): 5.1% Have No Car](cars-per-household-04105.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04105>
+- [Cars per Household in ZIP Code 04280 (Sabattus, ME): 2.2% Have No Car](cars-per-household-04280.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04280>
+- [Cars per Household in ZIP Code 04457 (Lincoln, ME): 8.0% Have No Car](cars-per-household-04457.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04457>
+- [Cars per Household in ZIP Code 04841 (Rockland, ME): 11.8% Have No Car](cars-per-household-04841.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04841>
+- [Cars per Household in ZIP Code 05033 (Bradford, VT): 4.0% Have No Car](cars-per-household-05033.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05033>
+- [Cars per Household in ZIP Code 05250 (Arlington, VT): 3.1% Have No Car](cars-per-household-05250.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05250>
+- [Cars per Household in ZIP Code 05408 (Burlington, VT): 8.4% Have No Car](cars-per-household-05408.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05408>
+- [Cars per Household in ZIP Code 05468 (Milton, VT): 1.4% Have No Car](cars-per-household-05468.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05468>
+- [Cars per Household in ZIP Code 05655 (Hyde Park, VT): 1.4% Have No Car](cars-per-household-05655.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05655>
+- [Cars per Household in ZIP Code 05701 (Rutland, VT): 11.3% Have No Car](cars-per-household-05701.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05701>
+- [Cars per Household in ZIP Code 05828 (Danville, VT): 9.8% Have No Car](cars-per-household-05828.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05828>
+- [Cars per Household in ZIP Code 06040 (Manchester, CT): 8.2% Have No Car](cars-per-household-06040.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06040>
+- [Cars per Household in ZIP Code 06107 (West Hartford, CT): 2.8% Have No Car](cars-per-household-06107.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06107>
+- [Cars per Household in ZIP Code 06405 (Branford, CT): 4.7% Have No Car](cars-per-household-06405.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06405>
+- [Cars per Household in ZIP Code 06489 (Southington, CT): 3.4% Have No Car](cars-per-household-06489.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06489>
+- [Cars per Household in ZIP Code 06610 (Bridgeport, CT): 21.5% Have No Car](cars-per-household-06610.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06610>
+- [Cars per Household in ZIP Code 06611 (Trumbull, CT): 3.3% Have No Car](cars-per-household-06611.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06611>
+- [Cars per Household in ZIP Code 06811 (Danbury, CT): 2.3% Have No Car](cars-per-household-06811.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06811>
+- [Cars per Household in ZIP Code 06820 (Darien, CT): 1.7% Have No Car](cars-per-household-06820.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06820>
+- [Cars per Household in ZIP Code 06902 (Stamford, CT): 9.7% Have No Car](cars-per-household-06902.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06902>
+- [Cars per Household in ZIP Code 06905 (Stamford, CT): 8.3% Have No Car](cars-per-household-06905.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06905>
+- [Cars per Household in ZIP Code 07050 (Orange, NJ): 28.4% Have No Car](cars-per-household-07050.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07050>
+- [Cars per Household in ZIP Code 07052 (West Orange, NJ): 6.8% Have No Car](cars-per-household-07052.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07052>
+- [Cars per Household in ZIP Code 07109 (Belleville, NJ): 7.6% Have No Car](cars-per-household-07109.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07109>
+- [Cars per Household in ZIP Code 07111 (Irvington, NJ): 24.5% Have No Car](cars-per-household-07111.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07111>
+- [Cars per Household in ZIP Code 07666 (Teaneck, NJ): 5.9% Have No Car](cars-per-household-07666.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07666>
+- [Cars per Household in ZIP Code 07712 (Asbury Park, NJ): 10.7% Have No Car](cars-per-household-07712.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07712>
+- [Cars per Household in ZIP Code 08053 (Marlton, NJ): 4.7% Have No Car](cars-per-household-08053.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08053>
+- [Cars per Household in ZIP Code 08054 (Mount Laurel, NJ): 1.7% Have No Car](cars-per-household-08054.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08054>
+- [Cars per Household in ZIP Code 08540 (Princeton, NJ): 7.4% Have No Car](cars-per-household-08540.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08540>
+- [Cars per Household in ZIP Code 08610 (Trenton, NJ): 8.2% Have No Car](cars-per-household-08610.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08610>
+- [Cars per Household in ZIP Code 08820 (Edison, NJ): 7.0% Have No Car](cars-per-household-08820.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08820>
+- [Cars per Household in ZIP Code 08822 (Flemington, NJ): 3.7% Have No Car](cars-per-household-08822.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/08822>
+- [Cars per Household in ZIP Code 10009 (New York, NY): 79.4% Have No Car](cars-per-household-10009.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/10009>
+- [Cars per Household in ZIP Code 10023 (New York, NY): 72.8% Have No Car](cars-per-household-10023.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/10023>
+- [Cars per Household in ZIP Code 10314 (Staten Island, NY): 11.2% Have No Car](cars-per-household-10314.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/10314>
