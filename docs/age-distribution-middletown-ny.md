@@ -1,0 +1,102 @@
+---
+title: "Age Distribution in Middletown, NY: 13.6% Are 65 or Older"
+description: "In Middletown, NY, 13.6% of residents are 65 or older. That is 3.6 percentage points below the U.S. share (17.2%). Middletown has the 154th lowest sha"
+---
+
+# Age Distribution in Middletown, NY: 13.6% Are 65 or Older
+
+In Middletown, NY, 13.6% of residents are 65 or older. That is 3.6 percentage points below the U.S. share (17.2%). Middletown has the 154th lowest share of…
+
+# Age Distribution in Middletown, NY
+
+In Middletown, NY, 13.6% of residents are 65 or older. That is 3.6 percentage points below the U.S. share (17.2%).
+
+Middletown has the 154th lowest share of 1,056 New York cities and towns.
+
+## How it compares
+
+Middletown 13.6% Orange County 14.6% New York 17.9% United States 17.2%
+
+## The full picture in Middletown
+
+The dark line marks the U.S. share.
+
+Under 18 25.9% 18–24 8.3% 25–34 14.3% 35–44 13.8% 45–54 12.6% 55–64 11.4% 65–74 8.7% 75–84 3.3% 85 and older 1.6% Group Residents Share New York U.S.
+
+Under 18 7,852 25.9% 20.5% 22.0%
+
+18–24 2,504 8.3% 8.9% 9.1%
+
+25–34 4,345 14.3% 14.2% 13.7%
+
+35–44 4,188 13.8% 13.0% 13.2%
+
+45–54 3,820 12.6% 12.2% 12.2%
+
+55–64 3,463 11.4% 13.3% 12.7%
+
+65–74 2,632 8.7% 10.3% 10.2%
+
+75–84 1,014 3.3% 5.3% 5.1%
+
+85 and older 471 1.6% 2.2% 1.9%
+
+## Where Middletown falls among New York cities and towns
+
+Each bar counts New York cities and towns. The purple bar is where Middletown falls. The ends group the lowest and highest 1%.
+
+## Middletown's statistical twins
+
+We compared Middletown with 856 other New York cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Bay Shore.
+
+City or town Residents Share of residents 65 or older
+
+Middletown 30,289 13.6%
+
+Bay Shore 31,683 12.7%
+
+Scotchtown 10,252 11.3%
+
+Walden 6,868 11.8%
+
+Peekskill 25,625 17.3%
+
+Poughkeepsie 31,958 16.4%
+
+## What else is unusual about Middletown
+
+Measure Middletown Against U.S. cities and towns
+
+Share of commuters traveling an hour or more 20.5% higher than about 95%
+
+## Highest and lowest in Orange County
+
+City or town Share of residents 65 or older
+
+Warwick 32.0%
+
+Woodbury 30.8%
+
+Sparrow Bush 28.7%
+
+Tuxedo Park 28.1%
+
+Tuxedo 26.6%
+
+Mountain Lodge Park 8.9%
+
+Washington Heights 7.9%
+
+South Blooming Grove 7.6%
+
+Kiryas Joel 2.4%
+
+West Point 0.6%
+
+39 cities and towns in Orange County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/middletown-ny](https://www.aptologia.com/us/studies/age-distribution/middletown-ny)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
