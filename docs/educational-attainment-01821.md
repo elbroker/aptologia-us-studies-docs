@@ -1,0 +1,106 @@
+---
+title: "Educational Attainment in ZIP Code 01821 (Billerica, MA)"
+description: "In ZIP Code 01821 (Billerica, MA), 40.2% of adults hold a bachelor's degree or higher. That is 4.5 percentage points above the U.S. share (35.7%). It "
+---
+
+# Educational Attainment in ZIP Code 01821 (Billerica, MA)
+
+In ZIP Code 01821 (Billerica, MA), 40.2% of adults hold a bachelor's degree or higher. That is 4.5 percentage points above the U.S. share (35.7%). It also…
+
+In ZIP Code 01821 (Billerica, MA), 40.2% of adults hold a bachelor's degree or higher. That is 4.5 percentage points above the U.S. share (35.7%).
+
+It also stands out on “No high school diploma”: 5.3%, against 10.4% nationwide.
+
+ZIP 01821 has the 178th lowest share of 481 Massachusetts ZIP codes.
+
+## How it compares
+
+ZIP 01821 40.2% Middlesex County 59.5% Massachusetts 47.3% United States 35.7%
+
+## The full picture in ZIP 01821
+
+The dark line marks the U.S. share.
+
+No high school diploma 5.3% High school or GED 26.4% Some college, no degree 17.4% Associate's 10.8% Bachelor's 25.5% Master's 11.4% Professional or doctorate 3.2% Group Adults Share Massachusetts U.S.
+
+No high school diploma 1,189 5.3% 8.6% 10.4%
+
+High school or GED 5,927 26.4% 22.6% 26.0%
+
+Some college, no degree 3,903 17.4% 14.1% 19.1%
+
+Associate's 2,419 10.8% 7.5% 8.8%
+
+Bachelor's 5,734 25.5% 25.5% 21.6%
+
+Master's 2,564 11.4% 15.2% 10.1%
+
+Professional or doctorate 718 3.2% 6.6% 4.0%
+
+## Where ZIP 01821 falls among Massachusetts ZIP codes
+
+Each bar counts Massachusetts ZIP codes. The purple bar is where ZIP 01821 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 463 Massachusetts ZIP codes with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a higher share of adults with a bachelor's degree (correlation 0.93). ZIP 01821's share of workers in management, science and arts is 50.3%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 47.2%. It is 40.2%.
+
+↑ Share of adults with a bachelor's degree (14.5% to 89.4%) Share of workers in management, science and arts (22.1% to 83.7%) → Each dot is one of the Massachusetts ZIP codes; 232 of 463 are drawn. The purple dot is ZIP 01821. Two things moving together does not mean one causes the other.
+
+## ZIP 01821's statistical twins
+
+We compared ZIP 01821 with 466 other Massachusetts ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 01876.
+
+ZIP code Residents Share of adults with a bachelor's degree
+
+ZIP 01821 30,143 40.2%
+
+ZIP 01876 31,004 40.6%
+
+ZIP 01923 27,991 48.4%
+
+ZIP 01824 26,650 55.6%
+
+ZIP 02766 19,240 45.8%
+
+ZIP 01887 23,336 50.4%
+
+## What else is unusual about ZIP 01821
+
+Measure ZIP 01821 Against U.S. ZIP codes
+
+Median household income $149,042 higher than about 96%
+
+Median rent $2,346 higher than about 94%
+
+## Highest and lowest in Middlesex County
+
+ZIP code Share of adults with a bachelor's degree
+
+ZIP 02468 89.4%
+
+ZIP 02142 89.4%
+
+ZIP 02461 88.1%
+
+ZIP 01773 88.0%
+
+ZIP 01741 87.2%
+
+ZIP 01854 31.2%
+
+ZIP 01851 30.2%
+
+ZIP 01474 27.5%
+
+ZIP 02149 24.9%
+
+ZIP 01850 19.8%
+
+80 ZIP codes in Middlesex County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/01821](https://www.aptologia.com/us/studies/educational-attainment/01821)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

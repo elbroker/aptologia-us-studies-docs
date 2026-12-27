@@ -1,0 +1,100 @@
+---
+title: "Educational Attainment in ZIP Code 03038 (Derry, NH): 36.9% Hold a Bachelor's"
+description: "In ZIP Code 03038 (Derry, NH), 36.9% of adults hold a bachelor's degree or higher. That is about the same as the U.S. share (35.7%). It also stands ou"
+---
+
+# Educational Attainment in ZIP Code 03038 (Derry, NH): 36.9% Hold a Bachelor's
+
+In ZIP Code 03038 (Derry, NH), 36.9% of adults hold a bachelor's degree or higher. That is about the same as the U.S. share (35.7%). It also stands out on…
+
+# Educational Attainment in ZIP Code 03038 (Derry, NH)
+
+In ZIP Code 03038 (Derry, NH), 36.9% of adults hold a bachelor's degree or higher. That is about the same as the U.S. share (35.7%).
+
+It also stands out on “No high school diploma”: 6.1%, against 10.4% nationwide.
+
+ZIP 03038 has the 99th lowest share of 219 New Hampshire ZIP codes.
+
+## How it compares
+
+ZIP 03038 36.9% Rockingham County 45.7% New Hampshire 40.6% United States 35.7%
+
+## The full picture in ZIP 03038
+
+The dark line marks the U.S. share.
+
+No high school diploma 6.1% High school or GED 28.7% Some college, no degree 18.7% Associate's 9.6% Bachelor's 24.3% Master's 10.0% Professional or doctorate 2.6% Group Adults Share New Hampshire U.S.
+
+No high school diploma 1,519 6.1% 5.6% 10.4%
+
+High school or GED 7,104 28.7% 26.8% 26.0%
+
+Some college, no degree 4,618 18.7% 17.2% 19.1%
+
+Associate's 2,377 9.6% 9.8% 8.8%
+
+Bachelor's 6,008 24.3% 24.5% 21.6%
+
+Master's 2,479 10.0% 12.2% 10.1%
+
+Professional or doctorate 640 2.6% 3.9% 4.0%
+
+## Where ZIP 03038 falls among New Hampshire ZIP codes
+
+Each bar counts New Hampshire ZIP codes. The purple bar is where ZIP 03038 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 199 New Hampshire ZIP codes with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a higher share of adults with a bachelor's degree (correlation 0.82). ZIP 03038's share of workers in management, science and arts is 44.1%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 39.6%. It is 36.9%, close to what you would expect.
+
+↑ Share of adults with a bachelor's degree (12.6% to 87.0%) Share of workers in management, science and arts (21.7% to 77.1%) → Each dot is one of the New Hampshire ZIP codes. The purple dot is ZIP 03038. Two things moving together does not mean one causes the other.
+
+## ZIP 03038's statistical twins
+
+We compared ZIP 03038 with 198 other New Hampshire ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 03055.
+
+ZIP code Residents Share of adults with a bachelor's degree
+
+ZIP 03038 34,474 36.9%
+
+ZIP 03055 16,337 37.2%
+
+ZIP 03079 30,964 38.7%
+
+ZIP 03104 35,237 44.0%
+
+ZIP 03865 7,861 34.9%
+
+ZIP 03064 14,391 39.0%
+
+## Highest and lowest in Rockingham County
+
+ZIP code Share of adults with a bachelor's degree
+
+ZIP 03885 69.9%
+
+ZIP 03854 68.8%
+
+ZIP 03856 68.1%
+
+ZIP 03801 63.9%
+
+ZIP 03087 62.7%
+
+ZIP 03873 34.1%
+
+ZIP 03044 32.3%
+
+ZIP 03034 28.8%
+
+ZIP 03874 27.3%
+
+ZIP 03077 26.4%
+
+34 ZIP codes in Rockingham County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/03038](https://www.aptologia.com/us/studies/educational-attainment/03038)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
