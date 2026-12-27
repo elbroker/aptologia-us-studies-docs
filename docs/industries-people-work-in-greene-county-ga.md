@@ -1,0 +1,106 @@
+---
+title: "Industries People Work In in Greene County, GA: 21.0% In Education and Health"
+description: "In Greene County, GA, 21.0% of workers are in education, health care or social assistance. That is 2.5 percentage points below the U.S. share (23.5%)."
+---
+
+# Industries People Work In in Greene County, GA: 21.0% In Education and Health
+
+In Greene County, GA, 21.0% of workers are in education, health care or social assistance. That is 2.5 percentage points below the U.S. share (23.5%). Greene…
+
+# Industries People Work In in Greene County, GA
+
+In Greene County, GA, 21.0% of workers are in education, health care or social assistance. That is 2.5 percentage points below the U.S. share (23.5%).
+
+Greene County has the 66th lowest share of 159 Georgia counties.
+
+## How it compares
+
+Greene County 21.0% Georgia 21.0% United States 23.5%
+
+## The full picture in Greene County
+
+The dark line marks the U.S. share.
+
+Farming, forestry and mining 2.9% Construction 8.5% Manufacturing 12.0% Wholesale 2.9% Retail 8.1% Transportation and utilities 5.0% Information 1.6% Finance and real estate 6.5% Professional and administrative 13.2% Education and health care 21.0% Arts, food and lodging 9.1% Other services 4.7% Public administration 4.5% Group Workers Share Georgia U.S.
+
+Farming, forestry and mining 239 2.9% 1.0% 1.6%
+
+Construction 703 8.5% 7.0% 6.9%
+
+Manufacturing 999 12.0% 10.1% 9.9%
+
+Wholesale 242 2.9% 2.4% 2.2%
+
+Retail 670 8.1% 11.3% 10.8%
+
+Transportation and utilities 412 5.0% 7.3% 5.9%
+
+Information 134 1.6% 2.2% 1.9%
+
+Finance and real estate 540 6.5% 6.4% 6.7%
+
+Professional and administrative 1,098 13.2% 13.6% 12.6%
+
+Education and health care 1,748 21.0% 21.0% 23.5%
+
+Arts, food and lodging 752 9.1% 8.6% 8.7%
+
+Other services 393 4.7% 4.6% 4.7%
+
+Public administration 375 4.5% 4.8% 4.7%
+
+## Where Greene County falls among Georgia counties
+
+Each bar counts Georgia counties. The purple bar is where Greene County falls. The ends group the lowest and highest 1%.
+
+## Greene County's statistical twins
+
+We compared Greene County with 158 other Georgia counties across up to 35 measures of housing, income, work and daily life. The closest match is Rabun County.
+
+County Residents Share of workers in education and health care
+
+Greene County 20,109 21.0%
+
+Rabun County 17,312 18.6%
+
+Putnam County 22,855 23.1%
+
+Union County 26,304 22.9%
+
+Glynn County 85,447 22.0%
+
+Gilmer County 32,426 17.5%
+
+## What else is unusual about Greene County
+
+Measure Greene County Against U.S. counties
+
+Share of remote workers aged 25 to 44 16.6% lower than about 99%
+
+Share of homes worth $1 million or more 18.6% higher than about 99%
+
+Share of vacant homes kept for seasonal use 86.9% higher than about 98%
+
+Share of homes built since 2010 22.8% higher than about 97%
+
+Median age 53.1 years higher than about 97%
+
+Share of households earning $200,000 or more 17.4% higher than about 95%
+
+## Cities and towns in Greene County
+
+City or town Residents Share of workers in education and health care
+
+Greensboro 3,609 33.3%
+
+Union Point 1,704 36.4%
+
+Siloam 344 9.3%
+
+Woodville 241 22.2%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/industries-people-work-in/greene-county-ga](https://www.aptologia.com/us/studies/industries-people-work-in/greene-county-ga)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
