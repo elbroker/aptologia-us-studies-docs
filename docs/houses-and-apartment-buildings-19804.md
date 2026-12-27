@@ -1,0 +1,110 @@
+---
+title: "Houses and Apartment Buildings in ZIP Code 19804 (Wilmington, DE)"
+description: "In ZIP Code 19804 (Wilmington, DE), 5.5% of homes are in buildings with 10 or more units. That is less than half the U.S. share (14.6%). It also stand"
+---
+
+# Houses and Apartment Buildings in ZIP Code 19804 (Wilmington, DE)
+
+In ZIP Code 19804 (Wilmington, DE), 5.5% of homes are in buildings with 10 or more units. That is less than half the U.S. share (14.6%). It also stands out…
+
+In ZIP Code 19804 (Wilmington, DE), 5.5% of homes are in buildings with 10 or more units. That is less than half the U.S. share (14.6%).
+
+It also stands out on “Attached house”: 12.7%, against 6.2% nationwide.
+
+ZIP 19804 has the 26th highest share of 53 Delaware ZIP codes.
+
+## How it compares
+
+ZIP 19804 5.5% New Castle County 14.2% Delaware 10.5% United States 14.6%
+
+## The full picture in ZIP 19804
+
+The dark line marks the U.S. share.
+
+Detached house 68.1% Attached house 12.7% 2–4 units 9.4% 5–9 units 3.2% 10–19 units 5.3% 20–49 units 0.2% 50 or more units under 0.1% Mobile home 1.1% Boat, RV or van 0.0% Group Homes Share Delaware U.S.
+
+Detached house 5,530 68.1% 59.1% 61.3%
+
+Attached house 1,031 12.7% 15.5% 6.2%
+
+2–4 units 762 9.4% 3.8% 7.7%
+
+5–9 units 261 3.2% 3.9% 4.5%
+
+10–19 units 430 5.3% 5.1% 4.3%
+
+20–49 units 14 0.2% 2.3% 3.8%
+
+50 or more units 2 under 0.1% 3.1% 6.6%
+
+Mobile home 89 1.1% 7.0% 5.6%
+
+Boat, RV or van 0 0.0% 0.1% 0.1%
+
+## Where ZIP 19804 falls among Delaware ZIP codes
+
+Each bar counts Delaware ZIP codes. The purple bar is where ZIP 19804 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 52 Delaware ZIP codes with 1,000 or more residents, those with a higher share of one-person households tend to have a higher share of homes in buildings with 10 or more units (correlation 0.75). ZIP 19804's share of one-person households is 31.6%. Going by that alone, you would expect its share of homes in buildings with 10 or more units to be about 11.0%. It is 5.5%.
+
+↑ Share of homes in buildings with 10 or more units (0.0% to 41.4%) Share of one-person households (14.6% to 61.5%) → Each dot is one of the Delaware ZIP codes. The purple dot is ZIP 19804. Two things moving together does not mean one causes the other.
+
+## ZIP 19804's statistical twins
+
+We compared ZIP 19804 with 52 other Delaware ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 19720.
+
+ZIP code Residents Share of homes in buildings with 10 or more units
+
+ZIP 19804 18,779 5.5%
+
+ZIP 19720 62,392 13.4%
+
+ZIP 19713 30,747 22.1%
+
+ZIP 19805 41,402 5.5%
+
+ZIP 19702 55,683 15.1%
+
+ZIP 19809 14,311 12.0%
+
+## What else is unusual about ZIP 19804
+
+Measure ZIP 19804 Against U.S. ZIP codes
+
+Share of homes built since 2010 1.2% lower than about 96%
+
+Share of renters spending 30% or more on rent 31.9% lower than about 96%
+
+## Highest and lowest in New Castle County
+
+ZIP code Share of homes in buildings with 10 or more units
+
+ZIP 19806 41.4%
+
+ZIP 19801 35.5%
+
+ZIP 19703 29.1%
+
+ZIP 19713 22.1%
+
+ZIP 19711 20.6%
+
+ZIP 19804 5.5%
+
+ZIP 19805 5.5%
+
+ZIP 19709 4.2%
+
+ZIP 19734 2.7%
+
+ZIP 19706 1.0%
+
+20 ZIP codes in New Castle County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19804](https://www.aptologia.com/us/studies/houses-and-apartment-buildings/19804)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
