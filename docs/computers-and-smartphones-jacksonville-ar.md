@@ -1,0 +1,90 @@
+---
+title: "Computers and Smartphones at Home in Jacksonville, AR"
+description: "In Jacksonville, AR, 14.6% of households have a smartphone as their only computer. That is 5.1 percentage points above the U.S. share (9.5%). It also "
+---
+
+# Computers and Smartphones at Home in Jacksonville, AR
+
+In Jacksonville, AR, 14.6% of households have a smartphone as their only computer. That is 5.1 percentage points above the U.S. share (9.5%). It also stands…
+
+In Jacksonville, AR, 14.6% of households have a smartphone as their only computer. That is 5.1 percentage points above the U.S. share (9.5%).
+
+It also stands out on “Desktop or laptop”: 69.6%, against 80.3% nationwide.
+
+Jacksonville has the 66th lowest share of 186 Arkansas cities and towns.
+
+## How it compares
+
+Jacksonville 14.6% Pulaski County 13.1% Arkansas 16.3% United States 9.5%
+
+## The full picture in Jacksonville
+
+The dark line marks the U.S. share. A household can be in more than one group.
+
+Desktop or laptop 69.6% Smartphone 87.9% Tablet 57.3% Other computer 3.2% No computer at all 6.8% Group Households Share Arkansas U.S.
+
+Desktop or laptop 7,725 69.6% 70.8% 80.3%
+
+Smartphone 9,760 87.9% 89.6% 91.0%
+
+Tablet 6,359 57.3% 55.8% 64.2%
+
+Other computer 353 3.2% 1.8% 2.6%
+
+No computer at all 755 6.8% 6.4% 4.5%
+
+## Where Jacksonville falls among Arkansas cities and towns
+
+Each bar counts Arkansas cities and towns. The purple bar is where Jacksonville falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 218 Arkansas cities and towns with 1,000 or more residents, those with a higher median household income tend to have a lower share of households with only a smartphone (correlation -0.61). Jacksonville's median household income is $49,666. Going by that alone, you would expect its share of households with only a smartphone to be about 20.4%. It is 14.6%.
+
+↑ Share of households with only a smartphone (3.0% to 40.6%) Median household income ($27,212 to $146,473) → Each dot is one of the Arkansas cities and towns. The purple dot is Jacksonville. Two things moving together does not mean one causes the other.
+
+## Jacksonville's statistical twins
+
+We compared Jacksonville with 217 other Arkansas cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Fort Smith.
+
+City or town Residents Share of households with only a smartphone
+
+Jacksonville 29,221 14.6%
+
+Fort Smith 89,805 18.1%
+
+Russellville 29,162 17.3%
+
+Batesville 11,445 19.4%
+
+Van Buren 23,763 23.4%
+
+Texarkana 29,177 20.9%
+
+## Highest and lowest in Pulaski County
+
+City or town Share of households with only a smartphone
+
+McAlmont 27.6%
+
+North Little Rock 18.1%
+
+Jacksonville 14.6%
+
+Little Rock 12.1%
+
+Landmark 12.1%
+
+Gibson 11.9%
+
+Sherwood 10.4%
+
+Maumelle 5.0%
+
+8 cities and towns in Pulaski County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/computers-and-smartphones/jacksonville-ar](https://www.aptologia.com/us/studies/computers-and-smartphones/jacksonville-ar)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
