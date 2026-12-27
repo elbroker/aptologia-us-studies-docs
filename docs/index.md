@@ -57778,3 +57778,503 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [How People Get to Work in ZIP Code 72104 (Malvern, AR): 3.7% Work From Home](how-people-get-to-work-72104.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/72104>
 - [How People Get to Work in ZIP Code 72113 (Maumelle, AR): 21.2% Work From Home](how-people-get-to-work-72113.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/72113>
 - [How People Get to Work in ZIP Code 72205 (Little Rock, AR)](how-people-get-to-work-72205.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/72205>
+- [How People Get to Work in ZIP Code 72210 (Little Rock, AR)](how-people-get-to-work-72210.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/72210>
+- [How People Get to Work in ZIP Code 72211 (Little Rock, AR)](how-people-get-to-work-72211.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/72211>
+- [How People Get to Work in ZIP Code 72401 (Jonesboro, AR): 7.4% Work From Home](how-people-get-to-work-72401.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/72401>
+- [How People Get to Work in ZIP Code 72450 (Paragould, AR): 4.3% Work From Home](how-people-get-to-work-72450.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/72450>
+- [How People Get to Work in ZIP Code 72455 (Pocahontas, AR): 5.1% Work From Home](how-people-get-to-work-72455.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/72455>
+- [How People Get to Work in ZIP Code 72712 (Bentonville, AR)](how-people-get-to-work-72712.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/72712>
+- [How People Get to Work in ZIP Code 72715 (Bella Vista, AR)](how-people-get-to-work-72715.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/72715>
+- [How People Get to Work in ZIP Code 72719 (Centerton, AR): 16.3% Work From Home](how-people-get-to-work-72719.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/72719>
+- [How People Get to Work in ZIP Code 72802 (Russellville, AR)](how-people-get-to-work-72802.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/72802>
+- [How People Get to Work in ZIP Code 72903 (Fort Smith, AR): 7.2% Work From Home](how-people-get-to-work-72903.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/72903>
+- [How People Get to Work in ZIP Code 72904 (Fort Smith, AR): 4.4% Work From Home](how-people-get-to-work-72904.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/72904>
+- [How People Get to Work in ZIP Code 73012 (Edmond, OK): 14.0% Work From Home](how-people-get-to-work-73012.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/73012>
+- [How People Get to Work in ZIP Code 73020 (Choctaw, OK): 9.7% Work From Home](how-people-get-to-work-73020.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/73020>
+- [How People Get to Work in ZIP Code 73025 (Edmond, OK): 14.8% Work From Home](how-people-get-to-work-73025.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/73025>
+- [How People Get to Work in ZIP Code 73099 (Yukon, OK): 10.7% Work From Home](how-people-get-to-work-73099.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/73099>
+- [How People Get to Work in ZIP Code 73110 (Oklahoma City, OK)](how-people-get-to-work-73110.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/73110>
+- [How People Get to Work in ZIP Code 73112 (Oklahoma City, OK)](how-people-get-to-work-73112.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/73112>
+- [How People Get to Work in ZIP Code 73132 (Oklahoma City, OK)](how-people-get-to-work-73132.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/73132>
+- [How People Get to Work in ZIP Code 73142 (Oklahoma City, OK)](how-people-get-to-work-73142.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/73142>
+- [How People Get to Work in ZIP Code 73159 (Oklahoma City, OK)](how-people-get-to-work-73159.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/73159>
+- [How People Get to Work in ZIP Code 73521 (Altus, OK): 4.7% Work From Home](how-people-get-to-work-73521.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/73521>
+- [How People Get to Work in ZIP Code 73703 (Enid, OK): 4.8% Work From Home](how-people-get-to-work-73703.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/73703>
+- [How People Get to Work in ZIP Code 74006 (Bartlesville, OK)](how-people-get-to-work-74006.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/74006>
+- [How People Get to Work in ZIP Code 74037 (Jenks, OK): 13.9% Work From Home](how-people-get-to-work-74037.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/74037>
+- [How People Get to Work in ZIP Code 74066 (Sapulpa, OK): 8.5% Work From Home](how-people-get-to-work-74066.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/74066>
+- [How People Get to Work in ZIP Code 74074 (Stillwater, OK): 9.0% Work From Home](how-people-get-to-work-74074.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/74074>
+- [How People Get to Work in ZIP Code 74134 (Tulsa, OK): 11.8% Work From Home](how-people-get-to-work-74134.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/74134>
+- [How People Get to Work in ZIP Code 74137 (Tulsa, OK): 18.2% Work From Home](how-people-get-to-work-74137.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/74137>
+- [How People Get to Work in ZIP Code 74145 (Tulsa, OK): 9.2% Work From Home](how-people-get-to-work-74145.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/74145>
+- [How People Get to Work in ZIP Code 74601 (Ponca City, OK): 2.9% Work From Home](how-people-get-to-work-74601.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/74601>
+- [How People Get to Work in ZIP Code 74804 (Shawnee, OK): 9.2% Work From Home](how-people-get-to-work-74804.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/74804>
+- [How People Get to Work in ZIP Code 74820 (Ada, OK): 4.2% Work From Home](how-people-get-to-work-74820.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/74820>
+- [How People Get to Work in ZIP Code 75068 (Little Elm, TX)](how-people-get-to-work-75068.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/75068>
+- [How People Get to Work in ZIP Code 75098 (Wylie, TX): 22.9% Work From Home](how-people-get-to-work-75098.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/75098>
+- [How People Get to Work in ZIP Code 75126 (Forney, TX): 14.9% Work From Home](how-people-get-to-work-75126.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/75126>
+- [How People Get to Work in ZIP Code 76137 (Fort Worth, TX)](how-people-get-to-work-76137.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/76137>
+- [How People Get to Work in ZIP Code 76244 (Keller, TX): 23.4% Work From Home](how-people-get-to-work-76244.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/76244>
+- [How People Get to Work in ZIP Code 77036 (Houston, TX): 3.5% Work From Home](how-people-get-to-work-77036.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/77036>
+- [How People Get to Work in ZIP Code 77375 (Tomball, TX): 16.2% Work From Home](how-people-get-to-work-77375.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/77375>
+- [How People Get to Work in ZIP Code 77396 (Humble, TX): 9.8% Work From Home](how-people-get-to-work-77396.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/77396>
+- [How People Get to Work in ZIP Code 77406 (Richmond, TX): 19.4% Work From Home](how-people-get-to-work-77406.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/77406>
+- [How People Get to Work in ZIP Code 77479 (Sugar Land, TX)](how-people-get-to-work-77479.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/77479>
+- [How People Get to Work in ZIP Code 77521 (Baytown, TX): 7.2% Work From Home](how-people-get-to-work-77521.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/77521>
+- [How People Get to Work in ZIP Code 77573 (League City, TX)](how-people-get-to-work-77573.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/77573>
+- [How People Get to Work in ZIP Code 78249 (San Antonio, TX)](how-people-get-to-work-78249.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/78249>
+- [How People Get to Work in ZIP Code 78254 (San Antonio, TX)](how-people-get-to-work-78254.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/78254>
+- [How People Get to Work in ZIP Code 78504 (Mcallen, TX): 11.4% Work From Home](how-people-get-to-work-78504.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/78504>
+- [How People Get to Work in ZIP Code 78613 (Cedar Park, TX)](how-people-get-to-work-78613.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/78613>
+- [How People Get to Work in ZIP Code 78660 (Pflugerville, TX)](how-people-get-to-work-78660.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/78660>
+- [How People Get to Work in ZIP Code 78664 (Round Rock, TX)](how-people-get-to-work-78664.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/78664>
+- [How People Get to Work in ZIP Code 79938 (El Paso, TX): 9.6% Work From Home](how-people-get-to-work-79938.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/79938>
+- [How People Get to Work in ZIP Code 80010 (Aurora, CO): 9.9% Work From Home](how-people-get-to-work-80010.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/80010>
+- [How People Get to Work in ZIP Code 80011 (Aurora, CO): 7.6% Work From Home](how-people-get-to-work-80011.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/80011>
+- [How People Get to Work in ZIP Code 80021 (Broomfield, CO)](how-people-get-to-work-80021.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/80021>
+- [How People Get to Work in ZIP Code 80027 (Louisville, CO)](how-people-get-to-work-80027.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/80027>
+- [How People Get to Work in ZIP Code 80031 (Westminster, CO)](how-people-get-to-work-80031.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/80031>
+- [How People Get to Work in ZIP Code 80127 (Littleton, CO): 30.1% Work From Home](how-people-get-to-work-80127.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/80127>
+- [How People Get to Work in ZIP Code 80132 (Monument, CO): 27.2% Work From Home](how-people-get-to-work-80132.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/80132>
+- [How People Get to Work in ZIP Code 80134 (Parker, CO): 27.7% Work From Home](how-people-get-to-work-80134.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/80134>
+- [How People Get to Work in ZIP Code 80221 (Denver, CO): 17.9% Work From Home](how-people-get-to-work-80221.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/80221>
+- [How People Get to Work in ZIP Code 80228 (Denver, CO): 29.1% Work From Home](how-people-get-to-work-80228.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/80228>
+- [How People Get to Work in ZIP Code 80229 (Denver, CO): 10.9% Work From Home](how-people-get-to-work-80229.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/80229>
+- [How People Get to Work in ZIP Code 80401 (Golden, CO): 28.3% Work From Home](how-people-get-to-work-80401.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/80401>
+- [How People Get to Work in ZIP Code 80504 (Longmont, CO): 22.6% Work From Home](how-people-get-to-work-80504.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/80504>
+- [How People Get to Work in ZIP Code 80516 (Erie, CO): 32.9% Work From Home](how-people-get-to-work-80516.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/80516>
+- [How People Get to Work in ZIP Code 80601 (Brighton, CO): 13.9% Work From Home](how-people-get-to-work-80601.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/80601>
+- [How People Get to Work in ZIP Code 80634 (Greeley, CO): 11.5% Work From Home](how-people-get-to-work-80634.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/80634>
+- [How People Get to Work in ZIP Code 80817 (Fountain, CO): 10.3% Work From Home](how-people-get-to-work-80817.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/80817>
+- [How People Get to Work in ZIP Code 80918 (Colorado Springs, CO)](how-people-get-to-work-80918.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/80918>
+- [How People Get to Work in ZIP Code 80923 (Colorado Springs, CO)](how-people-get-to-work-80923.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/80923>
+- [How People Get to Work in ZIP Code 81001 (Pueblo, CO): 8.1% Work From Home](how-people-get-to-work-81001.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/81001>
+- [How People Get to Work in ZIP Code 82053 (Burns, WY): 0.2% Work From Home](how-people-get-to-work-82053.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/82053>
+- [How People Get to Work in ZIP Code 82082 (Pine Bluffs, WY)](how-people-get-to-work-82082.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/82082>
+- [How People Get to Work in ZIP Code 82190 (Yellowstone National Park, WY)](how-people-get-to-work-82190.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/82190>
+- [How People Get to Work in ZIP Code 82414 (Cody, WY): 12.1% Work From Home](how-people-get-to-work-82414.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/82414>
+- [How People Get to Work in ZIP Code 82435 (Powell, WY): 11.1% Work From Home](how-people-get-to-work-82435.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/82435>
+- [How People Get to Work in ZIP Code 82443 (Thermopolis, WY)](how-people-get-to-work-82443.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/82443>
+- [How People Get to Work in ZIP Code 82636 (Evansville, WY): 8.0% Work From Home](how-people-get-to-work-82636.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/82636>
+- [How People Get to Work in ZIP Code 82701 (Newcastle, WY): 6.4% Work From Home](how-people-get-to-work-82701.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/82701>
+- [How People Get to Work in ZIP Code 82716 (Gillette, WY): 4.5% Work From Home](how-people-get-to-work-82716.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/82716>
+- [How People Get to Work in ZIP Code 82801 (Sheridan, WY): 8.0% Work From Home](how-people-get-to-work-82801.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/82801>
+- [How People Get to Work in ZIP Code 82836 (Dayton, WY): 12.4% Work From Home](how-people-get-to-work-82836.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/82836>
+- [How People Get to Work in ZIP Code 82839 (Ranchester, WY)](how-people-get-to-work-82839.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/82839>
+- [How People Get to Work in ZIP Code 83013 (Moran, WY): 1.1% Work From Home](how-people-get-to-work-83013.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/83013>
+- [How People Get to Work in ZIP Code 83101 (Kemmerer, WY): 9.4% Work From Home](how-people-get-to-work-83101.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/83101>
+- [How People Get to Work in ZIP Code 83110 (Afton, WY): 5.1% Work From Home](how-people-get-to-work-83110.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/83110>
+- [How People Get to Work in ZIP Code 83211 (American Falls, ID)](how-people-get-to-work-83211.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/83211>
+- [How People Get to Work in ZIP Code 83263 (Preston, ID): 12.7% Work From Home](how-people-get-to-work-83263.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/83263>
+- [How People Get to Work in ZIP Code 83274 (Shelley, ID): 8.0% Work From Home](how-people-get-to-work-83274.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/83274>
+- [How People Get to Work in ZIP Code 83336 (Heyburn, ID): 1.4% Work From Home](how-people-get-to-work-83336.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/83336>
+- [How People Get to Work in ZIP Code 83341 (Kimberly, ID): 8.1% Work From Home](how-people-get-to-work-83341.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/83341>
+- [How People Get to Work in ZIP Code 83350 (Rupert, ID): 7.5% Work From Home](how-people-get-to-work-83350.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/83350>
+- [How People Get to Work in ZIP Code 83442 (Rigby, ID): 8.2% Work From Home](how-people-get-to-work-83442.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/83442>
+- [How People Get to Work in ZIP Code 83467 (Salmon, ID): 8.8% Work From Home](how-people-get-to-work-83467.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/83467>
+- [How People Get to Work in ZIP Code 83501 (Lewiston, ID): 9.3% Work From Home](how-people-get-to-work-83501.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/83501>
+- [How People Get to Work in ZIP Code 83619 (Fruitland, ID): 6.6% Work From Home](how-people-get-to-work-83619.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/83619>
+- [How People Get to Work in ZIP Code 83638 (McCall, ID): 22.3% Work From Home](how-people-get-to-work-83638.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/83638>
+- [How People Get to Work in ZIP Code 83641 (Melba, ID): 5.0% Work From Home](how-people-get-to-work-83641.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/83641>
+- [How People Get to Work in ZIP Code 83661 (Payette, ID): 5.2% Work From Home](how-people-get-to-work-83661.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/83661>
+- [How People Get to Work in ZIP Code 83676 (Wilder, ID): 8.2% Work From Home](how-people-get-to-work-83676.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/83676>
+- [How People Get to Work in ZIP Code 83686 (Nampa, ID): 14.7% Work From Home](how-people-get-to-work-83686.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/83686>
+- [How People Get to Work in ZIP Code 83712 (Boise, ID): 15.5% Work From Home](how-people-get-to-work-83712.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/83712>
+- [How People Get to Work in ZIP Code 83716 (Boise, ID): 20.5% Work From Home](how-people-get-to-work-83716.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/83716>
+- [How People Get to Work in ZIP Code 83801 (Athol, ID): 11.7% Work From Home](how-people-get-to-work-83801.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/83801>
+- [How People Get to Work in ZIP Code 83858 (Rathdrum, ID): 14.9% Work From Home](how-people-get-to-work-83858.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/83858>
+- [How People Get to Work in ZIP Code 83864 (Sandpoint, ID): 11.7% Work From Home](how-people-get-to-work-83864.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/83864>
+- [How People Get to Work in ZIP Code 83869 (Spirit Lake, ID)](how-people-get-to-work-83869.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/83869>
+- [How People Get to Work in ZIP Code 84025 (Farmington, UT)](how-people-get-to-work-84025.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/84025>
+- [How People Get to Work in ZIP Code 84040 (Layton, UT): 18.3% Work From Home](how-people-get-to-work-84040.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/84040>
+- [How People Get to Work in ZIP Code 84041 (Layton, UT): 15.3% Work From Home](how-people-get-to-work-84041.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/84041>
+- [How People Get to Work in ZIP Code 84059 (Orem, UT): 19.2% Work From Home](how-people-get-to-work-84059.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/84059>
+- [How People Get to Work in ZIP Code 84067 (Roy, UT): 15.8% Work From Home](how-people-get-to-work-84067.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/84067>
+- [How People Get to Work in ZIP Code 84070 (Sandy, UT): 16.8% Work From Home](how-people-get-to-work-84070.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/84070>
+- [How People Get to Work in ZIP Code 84092 (Sandy, UT): 29.1% Work From Home](how-people-get-to-work-84092.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/84092>
+- [How People Get to Work in ZIP Code 84095 (South Jordan, UT)](how-people-get-to-work-84095.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/84095>
+- [How People Get to Work in ZIP Code 84096 (Herriman, UT): 25.2% Work From Home](how-people-get-to-work-84096.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/84096>
+- [How People Get to Work in ZIP Code 84107 (Salt Lake City, UT)](how-people-get-to-work-84107.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/84107>
+- [How People Get to Work in ZIP Code 84115 (Salt Lake City, UT)](how-people-get-to-work-84115.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/84115>
+- [How People Get to Work in ZIP Code 84116 (Salt Lake City, UT)](how-people-get-to-work-84116.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/84116>
+- [How People Get to Work in ZIP Code 84128 (West Valley City, UT)](how-people-get-to-work-84128.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/84128>
+- [How People Get to Work in ZIP Code 84321 (Logan, UT): 13.4% Work From Home](how-people-get-to-work-84321.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/84321>
+- [How People Get to Work in ZIP Code 84335 (Smithfield, UT)](how-people-get-to-work-84335.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/84335>
+- [How People Get to Work in ZIP Code 84601 (Provo, UT): 14.7% Work From Home](how-people-get-to-work-84601.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/84601>
+- [How People Get to Work in ZIP Code 84651 (Payson, UT): 15.6% Work From Home](how-people-get-to-work-84651.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/84651>
+- [How People Get to Work in ZIP Code 84655 (Santaquin, UT): 13.9% Work From Home](how-people-get-to-work-84655.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/84655>
+- [How People Get to Work in ZIP Code 84790 (Saint George, UT)](how-people-get-to-work-84790.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/84790>
+- [How People Get to Work in ZIP Code 85015 (Phoenix, AZ): 15.3% Work From Home](how-people-get-to-work-85015.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/85015>
+- [How People Get to Work in ZIP Code 85017 (Phoenix, AZ): 8.3% Work From Home](how-people-get-to-work-85017.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/85017>
+- [How People Get to Work in ZIP Code 85037 (Phoenix, AZ): 11.1% Work From Home](how-people-get-to-work-85037.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/85037>
+- [How People Get to Work in ZIP Code 85043 (Phoenix, AZ): 9.4% Work From Home](how-people-get-to-work-85043.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/85043>
+- [How People Get to Work in ZIP Code 85044 (Phoenix, AZ): 27.5% Work From Home](how-people-get-to-work-85044.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/85044>
+- [How People Get to Work in ZIP Code 85143 (San Tan Valley, AZ)](how-people-get-to-work-85143.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/85143>
+- [How People Get to Work in ZIP Code 85203 (Mesa, AZ): 15.4% Work From Home](how-people-get-to-work-85203.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/85203>
+- [How People Get to Work in ZIP Code 85204 (Mesa, AZ): 13.1% Work From Home](how-people-get-to-work-85204.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/85204>
+- [How People Get to Work in ZIP Code 85226 (Chandler, AZ): 25.0% Work From Home](how-people-get-to-work-85226.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/85226>
+- [How People Get to Work in ZIP Code 85249 (Chandler, AZ): 29.9% Work From Home](how-people-get-to-work-85249.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/85249>
+- [How People Get to Work in ZIP Code 85251 (Scottsdale, AZ)](how-people-get-to-work-85251.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/85251>
+- [How People Get to Work in ZIP Code 85295 (Gilbert, AZ): 25.1% Work From Home](how-people-get-to-work-85295.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/85295>
+- [How People Get to Work in ZIP Code 85298 (Gilbert, AZ): 31.1% Work From Home](how-people-get-to-work-85298.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/85298>
+- [How People Get to Work in ZIP Code 85301 (Glendale, AZ): 6.5% Work From Home](how-people-get-to-work-85301.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/85301>
+- [How People Get to Work in ZIP Code 85345 (Peoria, AZ): 14.6% Work From Home](how-people-get-to-work-85345.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/85345>
+- [How People Get to Work in ZIP Code 85365 (Yuma, AZ): 9.9% Work From Home](how-people-get-to-work-85365.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/85365>
+- [How People Get to Work in ZIP Code 85374 (Surprise, AZ): 18.8% Work From Home](how-people-get-to-work-85374.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/85374>
+- [How People Get to Work in ZIP Code 85706 (Tucson, AZ): 7.9% Work From Home](how-people-get-to-work-85706.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/85706>
+- [How People Get to Work in ZIP Code 85713 (Tucson, AZ): 10.4% Work From Home](how-people-get-to-work-85713.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/85713>
+- [How People Get to Work in ZIP Code 85719 (Tucson, AZ): 14.6% Work From Home](how-people-get-to-work-85719.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/85719>
+- [How People Get to Work in ZIP Code 87015 (Edgewood, NM): 16.5% Work From Home](how-people-get-to-work-87015.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/87015>
+- [How People Get to Work in ZIP Code 87035 (Moriarty, NM): 3.5% Work From Home](how-people-get-to-work-87035.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/87035>
+- [How People Get to Work in ZIP Code 87047 (Sandia Park, NM)](how-people-get-to-work-87047.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/87047>
+- [How People Get to Work in ZIP Code 87107 (Albuquerque, NM)](how-people-get-to-work-87107.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/87107>
+- [How People Get to Work in ZIP Code 87110 (Albuquerque, NM)](how-people-get-to-work-87110.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/87110>
+- [How People Get to Work in ZIP Code 87111 (Albuquerque, NM)](how-people-get-to-work-87111.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/87111>
+- [How People Get to Work in ZIP Code 87124 (Rio Rancho, NM)](how-people-get-to-work-87124.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/87124>
+- [How People Get to Work in ZIP Code 87311 (Church Rock, NM)](how-people-get-to-work-87311.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/87311>
+- [How People Get to Work in ZIP Code 87313 (Crownpoint, NM): 6.3% Work From Home](how-people-get-to-work-87313.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/87313>
+- [How People Get to Work in ZIP Code 87417 (Kirtland, NM): 4.7% Work From Home](how-people-get-to-work-87417.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/87417>
+- [How People Get to Work in ZIP Code 87505 (Santa Fe, NM): 21.3% Work From Home](how-people-get-to-work-87505.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/87505>
+- [How People Get to Work in ZIP Code 87506 (Santa Fe, NM): 20.9% Work From Home](how-people-get-to-work-87506.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/87506>
+- [How People Get to Work in ZIP Code 87571 (Taos, NM): 16.5% Work From Home](how-people-get-to-work-87571.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/87571>
+- [How People Get to Work in ZIP Code 87801 (Socorro, NM): 8.5% Work From Home](how-people-get-to-work-87801.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/87801>
+- [How People Get to Work in ZIP Code 87901 (Truth Or Consequences, NM)](how-people-get-to-work-87901.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/87901>
+- [How People Get to Work in ZIP Code 88030 (Deming, NM): 6.0% Work From Home](how-people-get-to-work-88030.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/88030>
+- [How People Get to Work in ZIP Code 88081 (Chaparral, NM): 4.5% Work From Home](how-people-get-to-work-88081.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/88081>
+- [How People Get to Work in ZIP Code 88101 (Clovis, NM): 3.5% Work From Home](how-people-get-to-work-88101.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/88101>
+- [How People Get to Work in ZIP Code 88260 (Lovington, NM): 7.3% Work From Home](how-people-get-to-work-88260.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/88260>
+- [How People Get to Work in ZIP Code 88345 (Ruidoso, NM): 14.4% Work From Home](how-people-get-to-work-88345.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/88345>
+- [How People Get to Work in ZIP Code 88401 (Tucumcari, NM): 5.0% Work From Home](how-people-get-to-work-88401.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/88401>
+- [How People Get to Work in ZIP Code 89030 (North Las Vegas, NV)](how-people-get-to-work-89030.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/89030>
+- [How People Get to Work in ZIP Code 89044 (Henderson, NV): 24.2% Work From Home](how-people-get-to-work-89044.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/89044>
+- [How People Get to Work in ZIP Code 89048 (Pahrump, NV): 13.5% Work From Home](how-people-get-to-work-89048.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/89048>
+- [How People Get to Work in ZIP Code 89103 (Las Vegas, NV): 10.3% Work From Home](how-people-get-to-work-89103.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/89103>
+- [How People Get to Work in ZIP Code 89107 (Las Vegas, NV): 7.9% Work From Home](how-people-get-to-work-89107.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/89107>
+- [How People Get to Work in ZIP Code 89108 (Las Vegas, NV): 6.5% Work From Home](how-people-get-to-work-89108.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/89108>
+- [How People Get to Work in ZIP Code 89121 (Las Vegas, NV): 9.8% Work From Home](how-people-get-to-work-89121.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/89121>
+- [How People Get to Work in ZIP Code 89128 (Las Vegas, NV): 14.7% Work From Home](how-people-get-to-work-89128.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/89128>
+- [How People Get to Work in ZIP Code 89129 (Las Vegas, NV): 15.6% Work From Home](how-people-get-to-work-89129.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/89129>
+- [How People Get to Work in ZIP Code 89142 (Las Vegas, NV): 3.9% Work From Home](how-people-get-to-work-89142.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/89142>
+- [How People Get to Work in ZIP Code 89145 (Las Vegas, NV): 11.3% Work From Home](how-people-get-to-work-89145.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/89145>
+- [How People Get to Work in ZIP Code 89146 (Las Vegas, NV): 9.3% Work From Home](how-people-get-to-work-89146.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/89146>
+- [How People Get to Work in ZIP Code 89179 (Las Vegas, NV): 11.2% Work From Home](how-people-get-to-work-89179.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/89179>
+- [How People Get to Work in ZIP Code 89406 (Fallon, NV): 6.1% Work From Home](how-people-get-to-work-89406.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/89406>
+- [How People Get to Work in ZIP Code 89408 (Fernley, NV): 6.5% Work From Home](how-people-get-to-work-89408.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/89408>
+- [How People Get to Work in ZIP Code 89502 (Reno, NV): 8.1% Work From Home](how-people-get-to-work-89502.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/89502>
+- [How People Get to Work in ZIP Code 89508 (Reno, NV): 11.2% Work From Home](how-people-get-to-work-89508.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/89508>
+- [How People Get to Work in ZIP Code 89509 (Reno, NV): 18.1% Work From Home](how-people-get-to-work-89509.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/89509>
+- [How People Get to Work in ZIP Code 89815 (Spring Creek, NV)](how-people-get-to-work-89815.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/89815>
+- [How People Get to Work in ZIP Code 90044 (Los Angeles, CA)](how-people-get-to-work-90044.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/90044>
+- [How People Get to Work in ZIP Code 90201 (Bell Gardens, CA)](how-people-get-to-work-90201.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/90201>
+- [How People Get to Work in ZIP Code 91331 (Pacoima, CA): 6.8% Work From Home](how-people-get-to-work-91331.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/91331>
+- [How People Get to Work in ZIP Code 91706 (Baldwin Park, CA)](how-people-get-to-work-91706.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/91706>
+- [How People Get to Work in ZIP Code 91709 (Chino Hills, CA)](how-people-get-to-work-91709.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/91709>
+- [How People Get to Work in ZIP Code 92105 (San Diego, CA): 9.2% Work From Home](how-people-get-to-work-92105.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/92105>
+- [How People Get to Work in ZIP Code 92154 (San Diego, CA): 7.7% Work From Home](how-people-get-to-work-92154.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/92154>
+- [How People Get to Work in ZIP Code 92201 (Indio, CA): 3.7% Work From Home](how-people-get-to-work-92201.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/92201>
+- [How People Get to Work in ZIP Code 92553 (Moreno Valley, CA)](how-people-get-to-work-92553.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/92553>
+- [How People Get to Work in ZIP Code 92618 (Irvine, CA): 32.3% Work From Home](how-people-get-to-work-92618.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/92618>
+- [How People Get to Work in ZIP Code 92630 (Lake Forest, CA)](how-people-get-to-work-92630.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/92630>
+- [How People Get to Work in ZIP Code 93065 (Simi Valley, CA)](how-people-get-to-work-93065.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/93065>
+- [How People Get to Work in ZIP Code 93274 (Tulare, CA): 5.3% Work From Home](how-people-get-to-work-93274.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/93274>
+- [How People Get to Work in ZIP Code 93306 (Bakersfield, CA)](how-people-get-to-work-93306.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/93306>
+- [How People Get to Work in ZIP Code 94112 (San Francisco, CA)](how-people-get-to-work-94112.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/94112>
+- [How People Get to Work in ZIP Code 94533 (Fairfield, CA): 8.9% Work From Home](how-people-get-to-work-94533.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/94533>
+- [How People Get to Work in ZIP Code 94536 (Fremont, CA): 29.3% Work From Home](how-people-get-to-work-94536.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/94536>
+- [How People Get to Work in ZIP Code 95035 (Milpitas, CA): 25.2% Work From Home](how-people-get-to-work-95035.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/95035>
+- [How People Get to Work in ZIP Code 95206 (Stockton, CA): 4.8% Work From Home](how-people-get-to-work-95206.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/95206>
+- [How People Get to Work in ZIP Code 95624 (Elk Grove, CA): 18.6% Work From Home](how-people-get-to-work-95624.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/95624>
+- [How People Get to Work in ZIP Code 96705 (Eleele, HI): 0.5% Work From Home](how-people-get-to-work-96705.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/96705>
+- [How People Get to Work in ZIP Code 96708 (Haiku, HI): 16.2% Work From Home](how-people-get-to-work-96708.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/96708>
+- [How People Get to Work in ZIP Code 96712 (Haleiwa, HI): 14.5% Work From Home](how-people-get-to-work-96712.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/96712>
+- [How People Get to Work in ZIP Code 96727 (Honokaa, HI): 7.6% Work From Home](how-people-get-to-work-96727.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/96727>
+- [How People Get to Work in ZIP Code 96731 (Kahuku, HI): 14.2% Work From Home](how-people-get-to-work-96731.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/96731>
+- [How People Get to Work in ZIP Code 96732 (Kahului, HI): 5.1% Work From Home](how-people-get-to-work-96732.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/96732>
+- [How People Get to Work in ZIP Code 96746 (Kapaa, HI): 9.6% Work From Home](how-people-get-to-work-96746.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/96746>
+- [How People Get to Work in ZIP Code 96749 (Keaau, HI): 15.2% Work From Home](how-people-get-to-work-96749.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/96749>
+- [How People Get to Work in ZIP Code 96750 (Kealakekua, HI): 4.8% Work From Home](how-people-get-to-work-96750.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/96750>
+- [How People Get to Work in ZIP Code 96762 (Laie, HI): 10.9% Work From Home](how-people-get-to-work-96762.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/96762>
+- [How People Get to Work in ZIP Code 96768 (Makawao, HI): 11.3% Work From Home](how-people-get-to-work-96768.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/96768>
+- [How People Get to Work in ZIP Code 96771 (Mountain View, HI)](how-people-get-to-work-96771.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/96771>
+- [How People Get to Work in ZIP Code 96783 (Pepeekeo, HI): 2.6% Work From Home](how-people-get-to-work-96783.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/96783>
+- [How People Get to Work in ZIP Code 96789 (Mililani, HI): 8.6% Work From Home](how-people-get-to-work-96789.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/96789>
+- [How People Get to Work in ZIP Code 96790 (Kula, HI): 13.0% Work From Home](how-people-get-to-work-96790.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/96790>
+- [How People Get to Work in ZIP Code 96814 (Honolulu, HI): 13.1% Work From Home](how-people-get-to-work-96814.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/96814>
+- [How People Get to Work in ZIP Code 96817 (Honolulu, HI): 7.5% Work From Home](how-people-get-to-work-96817.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/96817>
+- [How People Get to Work in ZIP Code 96818 (Honolulu, HI): 5.2% Work From Home](how-people-get-to-work-96818.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/96818>
+- [How People Get to Work in ZIP Code 96860 (FPO AA, HI): 2.5% Work From Home](how-people-get-to-work-96860.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/96860>
+- [How People Get to Work in ZIP Code 97005 (Beaverton, OR): 14.8% Work From Home](how-people-get-to-work-97005.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/97005>
+- [How People Get to Work in ZIP Code 97006 (Beaverton, OR): 25.2% Work From Home](how-people-get-to-work-97006.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/97006>
+- [How People Get to Work in ZIP Code 97060 (Troutdale, OR): 12.8% Work From Home](how-people-get-to-work-97060.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/97060>
+- [How People Get to Work in ZIP Code 97070 (Wilsonville, OR)](how-people-get-to-work-97070.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/97070>
+- [How People Get to Work in ZIP Code 97071 (Woodburn, OR): 8.7% Work From Home](how-people-get-to-work-97071.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/97071>
+- [How People Get to Work in ZIP Code 97132 (Newberg, OR): 16.9% Work From Home](how-people-get-to-work-97132.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/97132>
+- [How People Get to Work in ZIP Code 97203 (Portland, OR): 24.1% Work From Home](how-people-get-to-work-97203.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/97203>
+- [How People Get to Work in ZIP Code 97206 (Portland, OR): 27.3% Work From Home](how-people-get-to-work-97206.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/97206>
+- [How People Get to Work in ZIP Code 97220 (Portland, OR): 19.4% Work From Home](how-people-get-to-work-97220.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/97220>
+- [How People Get to Work in ZIP Code 97224 (Portland, OR): 28.9% Work From Home](how-people-get-to-work-97224.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/97224>
+- [How People Get to Work in ZIP Code 97225 (Portland, OR): 23.3% Work From Home](how-people-get-to-work-97225.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/97225>
+- [How People Get to Work in ZIP Code 97302 (Salem, OR): 18.0% Work From Home](how-people-get-to-work-97302.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/97302>
+- [How People Get to Work in ZIP Code 97305 (Salem, OR): 8.0% Work From Home](how-people-get-to-work-97305.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/97305>
+- [How People Get to Work in ZIP Code 97306 (Salem, OR): 19.1% Work From Home](how-people-get-to-work-97306.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/97306>
+- [How People Get to Work in ZIP Code 97401 (Eugene, OR): 16.6% Work From Home](how-people-get-to-work-97401.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/97401>
+- [How People Get to Work in ZIP Code 97405 (Eugene, OR): 22.6% Work From Home](how-people-get-to-work-97405.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/97405>
+- [How People Get to Work in ZIP Code 97420 (Coos Bay, OR): 9.1% Work From Home](how-people-get-to-work-97420.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/97420>
+- [How People Get to Work in ZIP Code 97526 (Grants Pass, OR)](how-people-get-to-work-97526.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/97526>
+- [How People Get to Work in ZIP Code 97603 (Klamath Falls, OR)](how-people-get-to-work-97603.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/97603>
+- [How People Get to Work in ZIP Code 97701 (Bend, OR): 19.5% Work From Home](how-people-get-to-work-97701.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/97701>
+- [How People Get to Work in ZIP Code 98003 (Federal Way, WA)](how-people-get-to-work-98003.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/98003>
+- [How People Get to Work in ZIP Code 98012 (Bothell, WA): 28.5% Work From Home](how-people-get-to-work-98012.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/98012>
+- [How People Get to Work in ZIP Code 98021 (Bothell, WA): 36.1% Work From Home](how-people-get-to-work-98021.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/98021>
+- [How People Get to Work in ZIP Code 98036 (Lynnwood, WA): 22.2% Work From Home](how-people-get-to-work-98036.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/98036>
+- [How People Get to Work in ZIP Code 98052 (Redmond, WA): 38.3% Work From Home](how-people-get-to-work-98052.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/98052>
+- [How People Get to Work in ZIP Code 98056 (Renton, WA): 24.2% Work From Home](how-people-get-to-work-98056.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/98056>
+- [How People Get to Work in ZIP Code 98115 (Seattle, WA): 37.1% Work From Home](how-people-get-to-work-98115.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/98115>
+- [How People Get to Work in ZIP Code 98122 (Seattle, WA): 31.3% Work From Home](how-people-get-to-work-98122.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/98122>
+- [How People Get to Work in ZIP Code 98125 (Seattle, WA): 33.3% Work From Home](how-people-get-to-work-98125.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/98125>
+- [How People Get to Work in ZIP Code 98208 (Everett, WA): 16.4% Work From Home](how-people-get-to-work-98208.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/98208>
+- [How People Get to Work in ZIP Code 98226 (Bellingham, WA)](how-people-get-to-work-98226.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/98226>
+- [How People Get to Work in ZIP Code 98258 (Lake Stevens, WA)](how-people-get-to-work-98258.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/98258>
+- [How People Get to Work in ZIP Code 98391 (Bonney Lake, WA)](how-people-get-to-work-98391.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/98391>
+- [How People Get to Work in ZIP Code 98445 (Tacoma, WA): 8.3% Work From Home](how-people-get-to-work-98445.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/98445>
+- [How People Get to Work in ZIP Code 98501 (Olympia, WA): 28.0% Work From Home](how-people-get-to-work-98501.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/98501>
+- [How People Get to Work in ZIP Code 98661 (Vancouver, WA): 14.5% Work From Home](how-people-get-to-work-98661.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/98661>
+- [How People Get to Work in ZIP Code 98684 (Vancouver, WA): 18.2% Work From Home](how-people-get-to-work-98684.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/98684>
+- [How People Get to Work in ZIP Code 98801 (Wenatchee, WA): 8.0% Work From Home](how-people-get-to-work-98801.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/98801>
+- [How People Get to Work in ZIP Code 99208 (Spokane, WA): 15.9% Work From Home](how-people-get-to-work-99208.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/99208>
+- [How People Get to Work in ZIP Code 99336 (Kennewick, WA): 8.0% Work From Home](how-people-get-to-work-99336.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/99336>
+- [How People Get to Work in ZIP Code 99352 (Richland, WA): 17.6% Work From Home](how-people-get-to-work-99352.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/99352>
+- [How People Get to Work in ZIP Code 99507 (Anchorage, AK): 11.4% Work From Home](how-people-get-to-work-99507.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/99507>
+- [How People Get to Work in ZIP Code 99516 (Anchorage, AK): 17.6% Work From Home](how-people-get-to-work-99516.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/99516>
+- [How People Get to Work in ZIP Code 99517 (Anchorage, AK): 12.8% Work From Home](how-people-get-to-work-99517.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/99517>
+- [How People Get to Work in ZIP Code 99576 (Dillingham, AK): 7.5% Work From Home](how-people-get-to-work-99576.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/99576>
+- [How People Get to Work in ZIP Code 99603 (Homer, AK): 14.0% Work From Home](how-people-get-to-work-99603.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/99603>
+- [How People Get to Work in ZIP Code 99610 (Kasilof, AK): 9.7% Work From Home](how-people-get-to-work-99610.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/99610>
+- [How People Get to Work in ZIP Code 99661 (Sand Point, AK): 5.1% Work From Home](how-people-get-to-work-99661.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/99661>
+- [How People Get to Work in ZIP Code 99672 (Sterling, AK): 13.1% Work From Home](how-people-get-to-work-99672.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/99672>
+- [How People Get to Work in ZIP Code 99674 (Sutton, AK): 6.6% Work From Home](how-people-get-to-work-99674.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/99674>
+- [How People Get to Work in ZIP Code 99702 (Eielson Afb, AK)](how-people-get-to-work-99702.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/99702>
+- [How People Get to Work in ZIP Code 99709 (Fairbanks, AK): 9.0% Work From Home](how-people-get-to-work-99709.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/99709>
+- [How People Get to Work in ZIP Code 99712 (Fairbanks, AK): 10.0% Work From Home](how-people-get-to-work-99712.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/99712>
+- [How People Get to Work in ZIP Code 99801 (Juneau, AK): 12.5% Work From Home](how-people-get-to-work-99801.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/99801>
+- [How People Get to Work in ZIP Code 99833 (Petersburg, AK): 6.5% Work From Home](how-people-get-to-work-99833.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/99833>
+- [How People Get to Work in ZIP Code 99835 (Sitka, AK): 7.5% Work From Home](how-people-get-to-work-99835.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/99835>
+- [How People Get to Work in Aberdeen, ID: 1.8% Work From Home](how-people-get-to-work-aberdeen-id.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/aberdeen-id>
+- [How People Get to Work in Abilene, TX: 8.4% Work From Home](how-people-get-to-work-abilene-tx.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/abilene-tx>
+- [How People Get to Work in Abingdon, IL: 1.9% Work From Home](how-people-get-to-work-abingdon-il.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/abingdon-il>
+- [How People Get to Work in Adair County, IA: 11.2% Work From Home](how-people-get-to-work-adair-county-ia.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/adair-county-ia>
+- [How People Get to Work in Adair County, OK: 3.3% Work From Home](how-people-get-to-work-adair-county-ok.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/adair-county-ok>
+- [How People Get to Work in Adams County, CO: 15.2% Work From Home](how-people-get-to-work-adams-county-co.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/adams-county-co>
+- [How People Get to Work in Adams County, OH: 5.3% Work From Home](how-people-get-to-work-adams-county-oh.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/adams-county-oh>
+- [How People Get to Work in Adams County, WI: 9.8% Work From Home](how-people-get-to-work-adams-county-wi.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/adams-county-wi>
+- [How People Get to Work in Addison County, VT: 17.4% Work From Home](how-people-get-to-work-addison-county-vt.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/addison-county-vt>
+- [How People Get to Work in Aiea, HI: 7.8% Work From Home](how-people-get-to-work-aiea-hi.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/aiea-hi>
+- [How People Get to Work in Air Force Academy, CO: 1.4% Work From Home](how-people-get-to-work-air-force-academy-co.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/air-force-academy-co>
+- [How People Get to Work in Aitkin County, MN: 12.7% Work From Home](how-people-get-to-work-aitkin-county-mn.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/aitkin-county-mn>
+- [How People Get to Work in Alamosa, CO: 4.3% Work From Home](how-people-get-to-work-alamosa-co.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/alamosa-co>
+- [How People Get to Work in Albany County, WY: 11.1% Work From Home](how-people-get-to-work-albany-county-wy.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/albany-county-wy>
+- [How People Get to Work in Albany, GA: 9.2% Work From Home](how-people-get-to-work-albany-ga.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/albany-ga>
+- [How People Get to Work in Alcorn County, MS: 3.3% Work From Home](how-people-get-to-work-alcorn-county-ms.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/alcorn-county-ms>
+- [How People Get to Work in Alexander City, AL: 4.6% Work From Home](how-people-get-to-work-alexander-city-al.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/alexander-city-al>
+- [How People Get to Work in Alexander County, IL: 4.7% Work From Home](how-people-get-to-work-alexander-county-il.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/alexander-county-il>
+- [How People Get to Work in Alger County, MI: 8.2% Work From Home](how-people-get-to-work-alger-county-mi.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/alger-county-mi>
+- [How People Get to Work in Allegan County, MI: 9.5% Work From Home](how-people-get-to-work-allegan-county-mi.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/allegan-county-mi>
+- [How People Get to Work in Allegany County, MD: 9.1% Work From Home](how-people-get-to-work-allegany-county-md.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/allegany-county-md>
+- [How People Get to Work in Allen County, OH: 4.8% Work From Home](how-people-get-to-work-allen-county-oh.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/allen-county-oh>
+- [How People Get to Work in Allen, TX: 26.7% Work From Home](how-people-get-to-work-allen-tx.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/allen-tx>
+- [How People Get to Work in Allendale County, SC: 3.5% Work From Home](how-people-get-to-work-allendale-county-sc.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/allendale-county-sc>
+- [How People Get to Work in Alpine County, CA: 18.3% Work From Home](how-people-get-to-work-alpine-county-ca.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/alpine-county-ca>
+- [How People Get to Work in Altoona, IA: 13.0% Work From Home](how-people-get-to-work-altoona-ia.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/altoona-ia>
+- [How People Get to Work in Altoona, PA: 7.0% Work From Home](how-people-get-to-work-altoona-pa.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/altoona-pa>
+- [How People Get to Work in American Fork, UT: 18.4% Work From Home](how-people-get-to-work-american-fork-ut.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/american-fork-ut>
+- [How People Get to Work in Amherst Town, MA: 21.0% Work From Home](how-people-get-to-work-amherst-town-ma.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/amherst-town-ma>
+- [How People Get to Work in Amite County, MS: 6.9% Work From Home](how-people-get-to-work-amite-county-ms.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/amite-county-ms>
+- [How People Get to Work in Anchorage, KY: 22.2% Work From Home](how-people-get-to-work-anchorage-ky.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/anchorage-ky>
+- [How People Get to Work in Anderson County, KY: 9.5% Work From Home](how-people-get-to-work-anderson-county-ky.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/anderson-county-ky>
+- [How People Get to Work in Anderson County, SC: 7.6% Work From Home](how-people-get-to-work-anderson-county-sc.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/anderson-county-sc>
+- [How People Get to Work in Andrews County, TX: 3.7% Work From Home](how-people-get-to-work-andrews-county-tx.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/andrews-county-tx>
+- [How People Get to Work in Ankeny, IA: 20.1% Work From Home](how-people-get-to-work-ankeny-ia.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/ankeny-ia>
+- [How People Get to Work in Ann Arbor, MI: 28.7% Work From Home](how-people-get-to-work-ann-arbor-mi.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/ann-arbor-mi>
+- [How People Get to Work in Antelope County, NE: 8.7% Work From Home](how-people-get-to-work-antelope-county-ne.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/antelope-county-ne>
+- [How People Get to Work in Antioch, CA: 12.7% Work From Home](how-people-get-to-work-antioch-ca.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/antioch-ca>
+- [How People Get to Work in Antrim County, MI: 12.5% Work From Home](how-people-get-to-work-antrim-county-mi.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/antrim-county-mi>
+- [How People Get to Work in Appomattox County, VA: 10.3% Work From Home](how-people-get-to-work-appomattox-county-va.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/appomattox-county-va>
+- [How People Get to Work in Arcadia, WI: 1.6% Work From Home](how-people-get-to-work-arcadia-wi.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/arcadia-wi>
+- [How People Get to Work in Archer County, TX: 6.4% Work From Home](how-people-get-to-work-archer-county-tx.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/archer-county-tx>
+- [How People Get to Work in Arkadelphia, AR: 5.5% Work From Home](how-people-get-to-work-arkadelphia-ar.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/arkadelphia-ar>
+- [How People Get to Work in Arlington County, VA: 35.3% Work From Home](how-people-get-to-work-arlington-county-va.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/arlington-county-va>
+- [How People Get to Work in Arlington Heights, IL: 25.1% Work From Home](how-people-get-to-work-arlington-heights-il.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/arlington-heights-il>
+- [How People Get to Work in Arnold Line, MS: 0.0% Work From Home](how-people-get-to-work-arnold-line-ms.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/arnold-line-ms>
+- [How People Get to Work in Aroostook County, ME: 8.8% Work From Home](how-people-get-to-work-aroostook-county-me.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/aroostook-county-me>
+- [How People Get to Work in Arroyo Seco, NM: 19.5% Work From Home](how-people-get-to-work-arroyo-seco-nm.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/arroyo-seco-nm>
+- [How People Get to Work in Asheboro, NC: 5.7% Work From Home](how-people-get-to-work-asheboro-nc.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/asheboro-nc>
+- [How People Get to Work in Ashland County, WI: 9.7% Work From Home](how-people-get-to-work-ashland-county-wi.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/ashland-county-wi>
+- [How People Get to Work in Ashland, KY: 7.5% Work From Home](how-people-get-to-work-ashland-ky.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/ashland-ky>
+- [How People Get to Work in Aspen Hill, MD: 23.0% Work From Home](how-people-get-to-work-aspen-hill-md.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/aspen-hill-md>
+- [How People Get to Work in Atascosa County, TX: 9.1% Work From Home](how-people-get-to-work-atascosa-county-tx.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/atascosa-county-tx>
+- [How People Get to Work in Atchison County, KS: 7.5% Work From Home](how-people-get-to-work-atchison-county-ks.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/atchison-county-ks>
+- [How People Get to Work in Atkinson County, GA: 3.1% Work From Home](how-people-get-to-work-atkinson-county-ga.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/atkinson-county-ga>
+- [How People Get to Work in Atlantic County, NJ: 9.1% Work From Home](how-people-get-to-work-atlantic-county-nj.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/atlantic-county-nj>
+- [How People Get to Work in Atoka County, OK: 8.3% Work From Home](how-people-get-to-work-atoka-county-ok.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/atoka-county-ok>
+- [How People Get to Work in Auburn, WA: 14.4% Work From Home](how-people-get-to-work-auburn-wa.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/auburn-wa>
+- [How People Get to Work in Auglaize County, OH: 5.9% Work From Home](how-people-get-to-work-auglaize-county-oh.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/auglaize-county-oh>
+- [How People Get to Work in Augusta County, VA: 7.3% Work From Home](how-people-get-to-work-augusta-county-va.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/augusta-county-va>
+- [How People Get to Work in Austin, AR: 1.7% Work From Home](how-people-get-to-work-austin-ar.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/austin-ar>
+- [How People Get to Work in Austin, TX: 30.7% Work From Home](how-people-get-to-work-austin-tx.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/austin-tx>
+- [How People Get to Work in Austintown, OH: 6.8% Work From Home](how-people-get-to-work-austintown-oh.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/austintown-oh>
+- [How People Get to Work in Avondale Estates, GA: 37.0% Work From Home](how-people-get-to-work-avondale-estates-ga.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/avondale-estates-ga>
+- [How People Get to Work in Aztec, NM: 5.2% Work From Home](how-people-get-to-work-aztec-nm.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/aztec-nm>
+- [How People Get to Work in Baca County, CO: 7.9% Work From Home](how-people-get-to-work-baca-county-co.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/baca-county-co>
+- [How People Get to Work in Baker County, FL: 8.6% Work From Home](how-people-get-to-work-baker-county-fl.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/baker-county-fl>
+- [How People Get to Work in Baker, LA: 3.8% Work From Home](how-people-get-to-work-baker-la.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/baker-la>
+- [How People Get to Work in Bakersfield, CA: 8.2% Work From Home](how-people-get-to-work-bakersfield-ca.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bakersfield-ca>
+- [How People Get to Work in Ballwin, MO: 20.7% Work From Home](how-people-get-to-work-ballwin-mo.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/ballwin-mo>
+- [How People Get to Work in Baltimore, MD: 17.8% Work From Home](how-people-get-to-work-baltimore-md.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/baltimore-md>
+- [How People Get to Work in Bamberg County, SC: 7.2% Work From Home](how-people-get-to-work-bamberg-county-sc.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bamberg-county-sc>
+- [How People Get to Work in Baraga County, MI: 5.8% Work From Home](how-people-get-to-work-baraga-county-mi.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/baraga-county-mi>
+- [How People Get to Work in Barbour County, WV: 6.6% Work From Home](how-people-get-to-work-barbour-county-wv.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/barbour-county-wv>
+- [How People Get to Work in Barboursville, WV: 14.8% Work From Home](how-people-get-to-work-barboursville-wv.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/barboursville-wv>
+- [How People Get to Work in Barnwell, SC: 1.8% Work From Home](how-people-get-to-work-barnwell-sc.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/barnwell-sc>
+- [How People Get to Work in Barrington, IL: 33.9% Work From Home](how-people-get-to-work-barrington-il.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/barrington-il>
+- [How People Get to Work in Barron County, WI: 8.5% Work From Home](how-people-get-to-work-barron-county-wi.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/barron-county-wi>
+- [How People Get to Work in Bartlett, TN: 11.4% Work From Home](how-people-get-to-work-bartlett-tn.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bartlett-tn>
+- [How People Get to Work in Barton Creek, TX: 48.2% Work From Home](how-people-get-to-work-barton-creek-tx.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/barton-creek-tx>
+- [How People Get to Work in Bartow County, GA: 11.3% Work From Home](how-people-get-to-work-bartow-county-ga.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bartow-county-ga>
+- [How People Get to Work in Bath, ME: 19.3% Work From Home](how-people-get-to-work-bath-me.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bath-me>
+- [How People Get to Work in Battle Mountain, NV: 0.1% Work From Home](how-people-get-to-work-battle-mountain-nv.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/battle-mountain-nv>
+- [How People Get to Work in Bawcomville, LA: 0.4% Work From Home](how-people-get-to-work-bawcomville-la.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bawcomville-la>
+- [How People Get to Work in Bay St. Louis, MS: 15.6% Work From Home](how-people-get-to-work-bay-st-louis-ms.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bay-st-louis-ms>
+- [How People Get to Work in Baylor County, TX: 3.6% Work From Home](how-people-get-to-work-baylor-county-tx.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/baylor-county-tx>
+- [How People Get to Work in Bayonne, NJ: 14.3% Work From Home](how-people-get-to-work-bayonne-nj.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bayonne-nj>
+- [How People Get to Work in Beardstown, IL: 1.6% Work From Home](how-people-get-to-work-beardstown-il.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/beardstown-il>
+- [How People Get to Work in Beaufort County, SC: 13.2% Work From Home](how-people-get-to-work-beaufort-county-sc.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/beaufort-county-sc>
+- [How People Get to Work in Beaufort, SC: 8.0% Work From Home](how-people-get-to-work-beaufort-sc.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/beaufort-sc>
+- [How People Get to Work in Beaver Lake, NE: 22.7% Work From Home](how-people-get-to-work-beaver-lake-ne.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/beaver-lake-ne>
+- [How People Get to Work in Beaverton, OR: 25.1% Work From Home](how-people-get-to-work-beaverton-or.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/beaverton-or>
+- [How People Get to Work in Becker County, MN: 10.6% Work From Home](how-people-get-to-work-becker-county-mn.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/becker-county-mn>
+- [How People Get to Work in Beechwood, MS: 10.1% Work From Home](how-people-get-to-work-beechwood-ms.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/beechwood-ms>
+- [How People Get to Work in Bel Air South, MD: 19.2% Work From Home](how-people-get-to-work-bel-air-south-md.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bel-air-south-md>
+- [How People Get to Work in Bel Aire, KS: 12.7% Work From Home](how-people-get-to-work-bel-aire-ks.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bel-aire-ks>
+- [How People Get to Work in Bella Vista, AR: 21.5% Work From Home](how-people-get-to-work-bella-vista-ar.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bella-vista-ar>
+- [How People Get to Work in Belle Glade, FL: 1.5% Work From Home](how-people-get-to-work-belle-glade-fl.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/belle-glade-fl>
+- [How People Get to Work in Belle Mead, NJ: 35.8% Work From Home](how-people-get-to-work-belle-mead-nj.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/belle-mead-nj>
+- [How People Get to Work in Bellows Falls, VT: 6.9% Work From Home](how-people-get-to-work-bellows-falls-vt.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bellows-falls-vt>
+- [How People Get to Work in Belmont, MS: 1.2% Work From Home](how-people-get-to-work-belmont-ms.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/belmont-ms>
+- [How People Get to Work in Beloit, WI: 6.9% Work From Home](how-people-get-to-work-beloit-wi.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/beloit-wi>
+- [How People Get to Work in Benewah County, ID: 8.0% Work From Home](how-people-get-to-work-benewah-county-id.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/benewah-county-id>
+- [How People Get to Work in Bennington County, VT: 17.7% Work From Home](how-people-get-to-work-bennington-county-vt.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bennington-county-vt>
+- [How People Get to Work in Bennington, NE: 13.0% Work From Home](how-people-get-to-work-bennington-ne.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bennington-ne>
+- [How People Get to Work in Benton County, IN: 7.6% Work From Home](how-people-get-to-work-benton-county-in.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/benton-county-in>
+- [How People Get to Work in Benton County, MS: 1.9% Work From Home](how-people-get-to-work-benton-county-ms.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/benton-county-ms>
+- [How People Get to Work in Benton County, OR: 20.3% Work From Home](how-people-get-to-work-benton-county-or.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/benton-county-or>
+- [How People Get to Work in Beresford, SD: 3.8% Work From Home](how-people-get-to-work-beresford-sd.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/beresford-sd>
+- [How People Get to Work in Berkeley, CA: 37.1% Work From Home](how-people-get-to-work-berkeley-ca.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/berkeley-ca>
+- [How People Get to Work in Berkeley County, SC: 12.4% Work From Home](how-people-get-to-work-berkeley-county-sc.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/berkeley-county-sc>
+- [How People Get to Work in Bernalillo County, NM: 14.9% Work From Home](how-people-get-to-work-bernalillo-county-nm.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bernalillo-county-nm>
+- [How People Get to Work in Berrien County, MI: 11.2% Work From Home](how-people-get-to-work-berrien-county-mi.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/berrien-county-mi>
+- [How People Get to Work in Berry Hill, TN: 24.2% Work From Home](how-people-get-to-work-berry-hill-tn.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/berry-hill-tn>
+- [How People Get to Work in Bethel Census Area, AK: 7.1% Work From Home](how-people-get-to-work-bethel-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bethel-census-area-ak>
+- [How People Get to Work in Bethel Park, PA: 23.9% Work From Home](how-people-get-to-work-bethel-park-pa.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bethel-park-pa>
+- [How People Get to Work in Bethesda, MD: 38.0% Work From Home](how-people-get-to-work-bethesda-md.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bethesda-md>
+- [How People Get to Work in Bexley, OH: 27.0% Work From Home](how-people-get-to-work-bexley-oh.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bexley-oh>
+- [How People Get to Work in Biddeford, ME: 14.2% Work From Home](how-people-get-to-work-biddeford-me.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/biddeford-me>
+- [How People Get to Work in Bienville Parish, LA: 6.9% Work From Home](how-people-get-to-work-bienville-parish-la.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bienville-parish-la>
+- [How People Get to Work in Billings County, ND: 7.6% Work From Home](how-people-get-to-work-billings-county-nd.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/billings-county-nd>
+- [How People Get to Work in Bingham County, ID: 6.5% Work From Home](how-people-get-to-work-bingham-county-id.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bingham-county-id>
+- [How People Get to Work in Binghamton, NY: 9.3% Work From Home](how-people-get-to-work-binghamton-ny.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/binghamton-ny>
+- [How People Get to Work in Black Jack, MO: 25.0% Work From Home](how-people-get-to-work-black-jack-mo.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/black-jack-mo>
+- [How People Get to Work in Blackhawk, SD: 4.8% Work From Home](how-people-get-to-work-blackhawk-sd.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/blackhawk-sd>
+- [How People Get to Work in Blacksburg, VA: 18.2% Work From Home](how-people-get-to-work-blacksburg-va.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/blacksburg-va>
+- [How People Get to Work in Blair County, PA: 7.1% Work From Home](how-people-get-to-work-blair-county-pa.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/blair-county-pa>
+- [How People Get to Work in Blanco County, TX: 15.7% Work From Home](how-people-get-to-work-blanco-county-tx.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/blanco-county-tx>
+- [How People Get to Work in Bland County, VA: 10.3% Work From Home](how-people-get-to-work-bland-county-va.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bland-county-va>
+- [How People Get to Work in Bloomington, IL: 20.7% Work From Home](how-people-get-to-work-bloomington-il.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bloomington-il>
+- [How People Get to Work in Blount County, AL: 6.1% Work From Home](how-people-get-to-work-blount-county-al.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/blount-county-al>
+- [How People Get to Work in Blount County, TN: 12.3% Work From Home](how-people-get-to-work-blount-county-tn.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/blount-county-tn>
+- [How People Get to Work in Blythewood, SC: 26.3% Work From Home](how-people-get-to-work-blythewood-sc.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/blythewood-sc>
+- [How People Get to Work in Bogalusa, LA: 4.4% Work From Home](how-people-get-to-work-bogalusa-la.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bogalusa-la>
+- [How People Get to Work in Bohners Lake, WI: 3.9% Work From Home](how-people-get-to-work-bohners-lake-wi.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bohners-lake-wi>
+- [How People Get to Work in Bon Secour, AL: 1.8% Work From Home](how-people-get-to-work-bon-secour-al.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bon-secour-al>
+- [How People Get to Work in Bonne Terre, MO: 2.0% Work From Home](how-people-get-to-work-bonne-terre-mo.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bonne-terre-mo>
+- [How People Get to Work in Bonner County, ID: 12.0% Work From Home](how-people-get-to-work-bonner-county-id.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bonner-county-id>
+- [How People Get to Work in Boone County, KY: 13.4% Work From Home](how-people-get-to-work-boone-county-ky.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/boone-county-ky>
+- [How People Get to Work in Boone County, WV: 5.9% Work From Home](how-people-get-to-work-boone-county-wv.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/boone-county-wv>
+- [How People Get to Work in Boone, IA: 7.6% Work From Home](how-people-get-to-work-boone-ia.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/boone-ia>
+- [How People Get to Work in Boston, MA: 21.3% Work From Home](how-people-get-to-work-boston-ma.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/boston-ma>
+- [How People Get to Work in Bottineau County, ND: 5.0% Work From Home](how-people-get-to-work-bottineau-county-nd.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bottineau-county-nd>
+- [How People Get to Work in Bottineau, ND: 6.3% Work From Home](how-people-get-to-work-bottineau-nd.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bottineau-nd>
+- [How People Get to Work in Bowie County, TX: 6.5% Work From Home](how-people-get-to-work-bowie-county-tx.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bowie-county-tx>
+- [How People Get to Work in Bowling Green, OH: 10.5% Work From Home](how-people-get-to-work-bowling-green-oh.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bowling-green-oh>
+- [How People Get to Work in Bowman County, ND: 9.0% Work From Home](how-people-get-to-work-bowman-county-nd.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bowman-county-nd>
+- [How People Get to Work in Bozeman, MT: 16.1% Work From Home](how-people-get-to-work-bozeman-mt.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bozeman-mt>
+- [How People Get to Work in Bradford County, PA: 7.0% Work From Home](how-people-get-to-work-bradford-county-pa.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bradford-county-pa>
+- [How People Get to Work in Bradley County, AR: 2.3% Work From Home](how-people-get-to-work-bradley-county-ar.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bradley-county-ar>
+- [How People Get to Work in Branford Center, CT: 10.5% Work From Home](how-people-get-to-work-branford-center-ct.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/branford-center-ct>
+- [How People Get to Work in Braxton County, WV: 9.5% Work From Home](how-people-get-to-work-braxton-county-wv.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/braxton-county-wv>
+- [How People Get to Work in Brazil, IN: 1.3% Work From Home](how-people-get-to-work-brazil-in.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/brazil-in>
+- [How People Get to Work in Brentwood, TN: 28.1% Work From Home](how-people-get-to-work-brentwood-tn.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/brentwood-tn>
+- [How People Get to Work in Brewer, ME: 6.9% Work From Home](how-people-get-to-work-brewer-me.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/brewer-me>
+- [How People Get to Work in Brewster County, TX: 7.6% Work From Home](how-people-get-to-work-brewster-county-tx.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/brewster-county-tx>
+- [How People Get to Work in Bright, IN: 18.8% Work From Home](how-people-get-to-work-bright-in.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bright-in>
+- [How People Get to Work in Briscoe County, TX: 4.6% Work From Home](how-people-get-to-work-briscoe-county-tx.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/briscoe-county-tx>
+- [How People Get to Work in Bristol Bay Borough, AK: 7.0% Work From Home](how-people-get-to-work-bristol-bay-borough-ak.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bristol-bay-borough-ak>
+- [How People Get to Work in Broadlands, VA: 39.5% Work From Home](how-people-get-to-work-broadlands-va.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/broadlands-va>
+- [How People Get to Work in Brodhead, WI: 4.2% Work From Home](how-people-get-to-work-brodhead-wi.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/brodhead-wi>
+- [How People Get to Work in Brogden, NC: 2.4% Work From Home](how-people-get-to-work-brogden-nc.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/brogden-nc>
+- [How People Get to Work in Brookhaven, GA: 29.5% Work From Home](how-people-get-to-work-brookhaven-ga.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/brookhaven-ga>
+- [How People Get to Work in Brookings County, SD: 11.1% Work From Home](how-people-get-to-work-brookings-county-sd.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/brookings-county-sd>
+- [How People Get to Work in Brookings, SD: 10.4% Work From Home](how-people-get-to-work-brookings-sd.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/brookings-sd>
+- [How People Get to Work in Brookwood, AL: 1.6% Work From Home](how-people-get-to-work-brookwood-al.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/brookwood-al>
+- [How People Get to Work in Broomfield County, CO: 29.9% Work From Home](how-people-get-to-work-broomfield-county-co.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/broomfield-county-co>
+- [How People Get to Work in Broussard, LA: 5.0% Work From Home](how-people-get-to-work-broussard-la.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/broussard-la>
+- [How People Get to Work in Brown County, SD: 6.3% Work From Home](how-people-get-to-work-brown-county-sd.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/brown-county-sd>
+- [How People Get to Work in Brown Deer, WI: 22.5% Work From Home](how-people-get-to-work-brown-deer-wi.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/brown-deer-wi>
+- [How People Get to Work in Brownsburg, IN: 16.0% Work From Home](how-people-get-to-work-brownsburg-in.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/brownsburg-in>
+- [How People Get to Work in Brush, CO: 1.4% Work From Home](how-people-get-to-work-brush-co.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/brush-co>
+- [How People Get to Work in Bryan County, OK: 9.7% Work From Home](how-people-get-to-work-bryan-county-ok.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bryan-county-ok>
+- [How People Get to Work in Bryan, TX: 7.7% Work From Home](how-people-get-to-work-bryan-tx.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bryan-tx>
+- [How People Get to Work in Buckingham County, VA: 7.9% Work From Home](how-people-get-to-work-buckingham-county-va.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/buckingham-county-va>
+- [How People Get to Work in Buena, NJ: 3.8% Work From Home](how-people-get-to-work-buena-nj.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/buena-nj>
+- [How People Get to Work in Buena Vista city, VA: 8.1% Work From Home](how-people-get-to-work-buena-vista-city-va.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/buena-vista-city-va>
+- [How People Get to Work in Buhl, ID: 3.5% Work From Home](how-people-get-to-work-buhl-id.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/buhl-id>
+- [How People Get to Work in Bullitt County, KY: 10.0% Work From Home](how-people-get-to-work-bullitt-county-ky.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bullitt-county-ky>
+- [How People Get to Work in Bulloch County, GA: 9.1% Work From Home](how-people-get-to-work-bulloch-county-ga.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/bulloch-county-ga>
+- [How People Get to Work in Burke, VA: 30.0% Work From Home](how-people-get-to-work-burke-va.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/burke-va>
+- [How People Get to Work in Burley, ID: 6.4% Work From Home](how-people-get-to-work-burley-id.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/burley-id>
+- [How People Get to Work in Burlington County, NJ: 16.7% Work From Home](how-people-get-to-work-burlington-county-nj.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/burlington-county-nj>
+- [How People Get to Work in Burt County, NE: 12.0% Work From Home](how-people-get-to-work-burt-county-ne.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/burt-county-ne>
+- [How People Get to Work in Butler County, IA: 6.5% Work From Home](how-people-get-to-work-butler-county-ia.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/butler-county-ia>
+- [How People Get to Work in Butler County, KS: 9.0% Work From Home](how-people-get-to-work-butler-county-ks.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/butler-county-ks>
+- [How People Get to Work in Butte County, ID: 16.0% Work From Home](how-people-get-to-work-butte-county-id.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/butte-county-id>
+- [How People Get to Work in Butts County, GA: 11.0% Work From Home](how-people-get-to-work-butts-county-ga.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/butts-county-ga>
+- [How People Get to Work in Byram, MS: 7.6% Work From Home](how-people-get-to-work-byram-ms.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/byram-ms>
+- [How People Get to Work in Calais, ME: 2.6% Work From Home](how-people-get-to-work-calais-me.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/calais-me>
+- [How People Get to Work in Calcium, NY: 0.3% Work From Home](how-people-get-to-work-calcium-ny.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/calcium-ny>
+- [How People Get to Work in Caldwell County, KY: 4.0% Work From Home](how-people-get-to-work-caldwell-county-ky.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/caldwell-county-ky>
+- [How People Get to Work in Calera, AL: 16.2% Work From Home](how-people-get-to-work-calera-al.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/calera-al>
+- [How People Get to Work in Calhoun County, FL: 4.1% Work From Home](how-people-get-to-work-calhoun-county-fl.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/calhoun-county-fl>
+- [How People Get to Work in Calhoun County, GA: 9.5% Work From Home](how-people-get-to-work-calhoun-county-ga.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/calhoun-county-ga>
+- [How People Get to Work in Callahan County, TX: 9.1% Work From Home](how-people-get-to-work-callahan-county-tx.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/callahan-county-tx>
+- [How People Get to Work in Calumet City, IL: 9.8% Work From Home](how-people-get-to-work-calumet-city-il.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/calumet-city-il>
+- [How People Get to Work in Calumet County, WI: 14.4% Work From Home](how-people-get-to-work-calumet-county-wi.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/calumet-county-wi>
+- [How People Get to Work in Camden County, MO: 10.5% Work From Home](how-people-get-to-work-camden-county-mo.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/camden-county-mo>
+- [How People Get to Work in Camden, DE: 16.2% Work From Home](how-people-get-to-work-camden-de.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/camden-de>
+- [How People Get to Work in Camden, ME: 23.7% Work From Home](how-people-get-to-work-camden-me.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/camden-me>
+- [How People Get to Work in Camp County, TX: 9.0% Work From Home](how-people-get-to-work-camp-county-tx.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/camp-county-tx>
+- [How People Get to Work in Campbell County, SD: 25.1% Work From Home](how-people-get-to-work-campbell-county-sd.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/campbell-county-sd>
+- [How People Get to Work in Campbell County, TN: 8.8% Work From Home](how-people-get-to-work-campbell-county-tn.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/campbell-county-tn>
+- [How People Get to Work in Cannon AFB, NM: 1.6% Work From Home](how-people-get-to-work-cannon-afb-nm.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/cannon-afb-nm>
+- [How People Get to Work in Canton, GA: 19.7% Work From Home](how-people-get-to-work-canton-ga.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/canton-ga>
+- [How People Get to Work in Canton, MS: 9.9% Work From Home](how-people-get-to-work-canton-ms.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/canton-ms>
+- [How People Get to Work in Cape May County, NJ: 12.1% Work From Home](how-people-get-to-work-cape-may-county-nj.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/cape-may-county-nj>
+- [How People Get to Work in Carbon County, PA: 10.1% Work From Home](how-people-get-to-work-carbon-county-pa.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/carbon-county-pa>
+- [How People Get to Work in Carbon County, UT: 6.3% Work From Home](how-people-get-to-work-carbon-county-ut.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/carbon-county-ut>
+- [How People Get to Work in Carlsbad, CA: 31.9% Work From Home](how-people-get-to-work-carlsbad-ca.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/carlsbad-ca>
+- [How People Get to Work in Carlyss, LA: 1.3% Work From Home](how-people-get-to-work-carlyss-la.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/carlyss-la>
+- [How People Get to Work in Carmel, IN: 27.4% Work From Home](how-people-get-to-work-carmel-in.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/carmel-in>
+- [How People Get to Work in Carrboro, NC: 27.2% Work From Home](how-people-get-to-work-carrboro-nc.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/carrboro-nc>
+- [How People Get to Work in Carroll County, GA: 10.1% Work From Home](how-people-get-to-work-carroll-county-ga.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/carroll-county-ga>
+- [How People Get to Work in Carroll County, IA: 7.3% Work From Home](how-people-get-to-work-carroll-county-ia.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/carroll-county-ia>
+- [How People Get to Work in Carroll County, OH: 7.9% Work From Home](how-people-get-to-work-carroll-county-oh.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/carroll-county-oh>
+- [How People Get to Work in Carroll, IA: 6.4% Work From Home](how-people-get-to-work-carroll-ia.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/carroll-ia>
+- [How People Get to Work in Carrollton, GA: 12.3% Work From Home](how-people-get-to-work-carrollton-ga.md) — source: <https://www.aptologia.com/us/studies/how-people-get-to-work/carrollton-ga>
