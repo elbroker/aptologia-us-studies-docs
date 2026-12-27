@@ -1,0 +1,88 @@
+---
+title: "Educational Attainment in Kinston, NC: 16.4% Hold a Bachelor's"
+description: "In Kinston, NC, 16.4% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). It also stands out on “Bachelor's”:"
+---
+
+# Educational Attainment in Kinston, NC: 16.4% Hold a Bachelor's
+
+In Kinston, NC, 16.4% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). It also stands out on “Bachelor's”: 9.5%…
+
+# Educational Attainment in Kinston, NC
+
+In Kinston, NC, 16.4% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%).
+
+It also stands out on “Bachelor's”: 9.5%, against 21.6% nationwide.
+
+Kinston has the 132nd lowest share of 527 North Carolina cities and towns.
+
+## How it compares
+
+Kinston 16.4% Lenoir County 16.3% North Carolina 35.7% United States 35.7%
+
+## The full picture in Kinston
+
+The dark line marks the U.S. share.
+
+No high school diploma 17.2% High school or GED 34.4% Some college, no degree 22.0% Associate's 10.1% Bachelor's 9.5% Master's 5.5% Professional or doctorate 1.3% Group Adults Share North Carolina U.S.
+
+No high school diploma 2,326 17.2% 9.9% 10.4%
+
+High school or GED 4,650 34.4% 24.8% 26.0%
+
+Some college, no degree 2,975 22.0% 19.6% 19.1%
+
+Associate's 1,362 10.1% 10.1% 8.8%
+
+Bachelor's 1,290 9.5% 22.2% 21.6%
+
+Master's 751 5.5% 9.8% 10.1%
+
+Professional or doctorate 180 1.3% 3.7% 4.0%
+
+## Where Kinston falls among North Carolina cities and towns
+
+Each bar counts North Carolina cities and towns. The purple bar is where Kinston falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 454 North Carolina cities and towns with 1,000 or more residents, those with a higher median home value tend to have a higher share of adults with a bachelor's degree (correlation 0.86). Kinston's median home value is $119,300. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 15.0%. It is 16.4%, close to what you would expect.
+
+↑ Share of adults with a bachelor's degree (5.6% to 77.5%) Median home value ($86,800 to $887,400) → Each dot is one of the North Carolina cities and towns; 227 of 454 are drawn. The purple dot is Kinston. Two things moving together does not mean one causes the other.
+
+## Kinston's statistical twins
+
+We compared Kinston with 457 other North Carolina cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Burnsville.
+
+City or town Residents Share of adults with a bachelor's degree
+
+Kinston 19,505 16.4%
+
+Burnsville 2,082 25.0%
+
+Henderson 14,885 15.5%
+
+Windsor 3,269 12.0%
+
+Rocky Mount 54,297 22.9%
+
+Laurinburg 15,087 20.1%
+
+## What else is unusual about Kinston
+
+Measure Kinston Against U.S. cities and towns
+
+Share of remote workers aged 25 to 44 13.3% lower than about 99%
+
+Unemployment rate 16.1% higher than about 97%
+
+Median household income $36,878 lower than about 96%
+
+Share of households without a car 17.0% higher than about 96%
+
+Share of households that rent 57.5% higher than about 95%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/kinston-nc](https://www.aptologia.com/us/studies/educational-attainment/kinston-nc)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
