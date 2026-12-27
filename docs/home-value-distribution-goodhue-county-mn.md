@@ -1,0 +1,100 @@
+---
+title: "Home Value Distribution in Goodhue County, MN: 1.4% Worth $1 Million or More"
+description: "In Goodhue County, MN, 1.4% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands out on…"
+---
+
+# Home Value Distribution in Goodhue County, MN: 1.4% Worth $1 Million or More
+
+In Goodhue County, MN, 1.4% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands out on…
+
+# Home Value Distribution in Goodhue County, MN
+
+In Goodhue County, MN, 1.4% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%).
+
+It also stands out on “$200,000–$299,999”: 30.2%, against 17.8% nationwide.
+
+Goodhue County has the 38th highest share of 87 Minnesota counties.
+
+## How it compares
+
+Goodhue County 1.4% Minnesota 2.6% United States 7.1%
+
+## The full picture in Goodhue County
+
+The dark line marks the U.S. share.
+
+Under $100,000 7.8% $100,000–$199,999 16.2% $200,000–$299,999 30.2% $300,000–$399,999 18.9% $400,000–$499,999 14.6% $500,000–$749,999 8.3% $750,000–$999,999 2.6% $1 million or more 1.4% Group Owner-occupied homes Share Minnesota U.S.
+
+Under $100,000 1,214 7.8% 7.6% 11.4%
+
+$100,000–$199,999 2,512 16.2% 13.3% 15.8%
+
+$200,000–$299,999 4,691 30.2% 22.6% 17.8%
+
+$300,000–$399,999 2,940 18.9% 22.3% 15.2%
+
+$400,000–$499,999 2,273 14.6% 14.7% 11.7%
+
+$500,000–$749,999 1,295 8.3% 13.3% 14.2%
+
+$750,000–$999,999 411 2.6% 3.7% 6.8%
+
+$1 million or more 212 1.4% 2.6% 7.1%
+
+## Where Goodhue County falls among Minnesota counties
+
+Each bar counts Minnesota counties. The purple bar is where Goodhue County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 87 Minnesota counties with 1,000 or more residents, those with a higher share of workers who work from home tend to have a higher share of homes worth $1 million or more (correlation 0.68). Goodhue County's share of workers who work from home is 10.7%. Going by that alone, you would expect its share of homes worth $1 million or more to be about 1.4%. It is 1.4%, close to what you would expect.
+
+↑ Share of homes worth $1 million or more (0.0% to 7.2%) Share of workers who work from home (5.4% to 25.2%) → Each dot is one of the Minnesota counties. The purple dot is Goodhue County. Two things moving together does not mean one causes the other.
+
+## Goodhue County's statistical twins
+
+We compared Goodhue County with 86 other Minnesota counties across up to 35 measures of housing, income, work and daily life. The closest match is Steele County.
+
+County Residents Share of homes worth $1 million or more
+
+Goodhue County 47,943 1.4%
+
+Steele County 37,439 0.8%
+
+Rice County 67,917 1.4%
+
+Fillmore County 21,414 1.7%
+
+Mower County 40,343 0.9%
+
+Le Sueur County 29,113 2.0%
+
+## What else is unusual about Goodhue County
+
+Measure Goodhue County Against U.S. counties
+
+Income gap between owners and renters 2.78 times higher than about 98%
+
+## Cities and towns in Goodhue County
+
+City or town Residents Share of homes worth $1 million or more
+
+Red Wing 16,758 0.1%
+
+Cannon Falls 4,227 0.0%
+
+Zumbrota 3,914 0.0%
+
+Pine Island 3,580 0.7%
+
+Kenyon 1,824 0.6%
+
+Wanamingo 1,389 0.4%
+
+Goodhue 1,074 0.0%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-value-distribution/goodhue-county-mn](https://www.aptologia.com/us/studies/home-value-distribution/goodhue-county-mn)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
