@@ -1,0 +1,116 @@
+---
+title: "Cars per Household in Mahanoy City, PA: 28.5% Have No Car"
+description: "In Mahanoy City, PA, 28.5% of households have no car. That is 3.4 times the U.S. share (8.4%). It is higher than in about 99% of U.S. cities and towns"
+---
+
+# Cars per Household in Mahanoy City, PA: 28.5% Have No Car
+
+In Mahanoy City, PA, 28.5% of households have no car. That is 3.4 times the U.S. share (8.4%). It is higher than in about 99% of U.S. cities and towns.
+
+# Cars per Household in Mahanoy City, PA
+
+In Mahanoy City, PA, 28.5% of households have no car. That is 3.4 times the U.S. share (8.4%).
+
+It is higher than in about 99% of U.S. cities and towns.
+
+It is the highest of the 20 cities and towns measured in Schuylkill County.
+
+Mahanoy City has the 12th highest share of 896 Pennsylvania cities and towns.
+
+It also stands out on “3 cars”: 3.2%, against 14.5% nationwide.
+
+## How it compares
+
+Mahanoy City 28.5% Schuylkill County 8.0% Pennsylvania 10.4% United States 8.4%
+
+## The full picture in Mahanoy City
+
+The dark line marks the U.S. share.
+
+No car 28.5% 1 car 37.2% 2 cars 29.2% 3 cars 3.2% 4 or more 1.9% Group Households Share Pennsylvania U.S.
+
+No car 366 28.5% 10.4% 8.4%
+
+1 car 479 37.2% 35.1% 33.1%
+
+2 cars 375 29.2% 35.9% 36.6%
+
+3 cars 41 3.2% 12.8% 14.5%
+
+4 or more 25 1.9% 5.8% 7.4%
+
+## Where Mahanoy City falls among Pennsylvania cities and towns
+
+Each bar counts Pennsylvania cities and towns. The purple bar is where Mahanoy City falls. The ends group the lowest and highest 1%.
+
+## Mahanoy City breaks a Pennsylvania pattern
+
+Across 986 Pennsylvania cities and towns with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households without a car (correlation 0.57). Mahanoy City's share of households that rent is 42.8%. Going by that alone, you would expect its share of households without a car to be about 10.6%. It is 28.5%, much higher than expected.
+
+↑ Share of households without a car (0.0% to 29.2%) Share of households that rent (0.4% to 66.9%) → Each dot is one of the Pennsylvania cities and towns; 247 of 986 are drawn. The purple dot is Mahanoy City. Two things moving together does not mean one causes the other.
+
+## Mahanoy City's statistical twins
+
+We compared Mahanoy City with 996 other Pennsylvania cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is McKeesport.
+
+City or town Residents Share of households without a car
+
+Mahanoy City 3,507 28.5%
+
+McKeesport 17,380 28.3%
+
+Uniontown 9,742 20.6%
+
+Reading 95,242 23.3%
+
+Glassport 4,368 8.4%
+
+McKees Rocks 5,786 25.7%
+
+## What else is unusual about Mahanoy City
+
+Measure Mahanoy City Against U.S. cities and towns
+
+Median home value $52,400 lower than about 99%
+
+Share of workers in management, science and arts 16.0% lower than about 97%
+
+Share of households with only a smartphone 26.9% higher than about 96%
+
+Share of homeowners with no mortgage 66.4% higher than about 96%
+
+Share of adults with a bachelor's degree 8.2% lower than about 95%
+
+Unemployment rate 13.3% higher than about 95%
+
+## Highest and lowest in Schuylkill County
+
+City or town Share of households without a car
+
+Mahanoy City 28.5%
+
+Minersville 21.0%
+
+Pottsville 16.1%
+
+Girardville 15.0%
+
+McAdoo 13.7%
+
+Tower City 2.8%
+
+Hegins 0.0%
+
+Hometown 0.0%
+
+Lake Wynonah 0.0%
+
+Shenandoah Heights 0.0%
+
+20 cities and towns in Schuylkill County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/mahanoy-city-pa](https://www.aptologia.com/us/studies/cars-per-household/mahanoy-city-pa)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

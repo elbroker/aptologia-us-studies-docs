@@ -1,0 +1,70 @@
+---
+title: "Cars per Household in McMinnville, TN: 7.6% Have No Car"
+description: "In McMinnville, TN, 7.6% of households have no car. That is 0.7 percentage points below the U.S. share (8.4%). It also stands out on “1 car”: 44.6%, a"
+---
+
+# Cars per Household in McMinnville, TN: 7.6% Have No Car
+
+In McMinnville, TN, 7.6% of households have no car. That is 0.7 percentage points below the U.S. share (8.4%). It also stands out on “1 car”: 44.6%, against…
+
+# Cars per Household in McMinnville, TN
+
+In McMinnville, TN, 7.6% of households have no car. That is 0.7 percentage points below the U.S. share (8.4%).
+
+It also stands out on “1 car”: 44.6%, against 33.1% nationwide.
+
+McMinnville has the 72nd highest share of 268 Tennessee cities and towns.
+
+## How it compares
+
+McMinnville 7.6% Warren County 4.5% Tennessee 5.2% United States 8.4%
+
+## The full picture in McMinnville
+
+The dark line marks the U.S. share.
+
+No car 7.6% 1 car 44.6% 2 cars 31.3% 3 cars 11.9% 4 or more 4.5% Group Households Share Tennessee U.S.
+
+No car 409 7.6% 5.2% 8.4%
+
+1 car 2,391 44.6% 30.9% 33.1%
+
+2 cars 1,681 31.3% 38.0% 36.6%
+
+3 cars 641 11.9% 16.7% 14.5%
+
+4 or more 244 4.5% 9.2% 7.4%
+
+## Where McMinnville falls among Tennessee cities and towns
+
+Each bar counts Tennessee cities and towns. The purple bar is where McMinnville falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 305 Tennessee cities and towns with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households without a car (correlation 0.63). McMinnville's share of households that rent is 50.3%. Going by that alone, you would expect its share of households without a car to be about 9.3%. It is 7.6%, close to what you would expect.
+
+↑ Share of households without a car (0.0% to 20.7%) Share of households that rent (3.1% to 64.7%) → Each dot is one of the Tennessee cities and towns; 153 of 305 are drawn. The purple dot is McMinnville. Two things moving together does not mean one causes the other.
+
+## McMinnville's statistical twins
+
+We compared McMinnville with 304 other Tennessee cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Morristown.
+
+City or town Residents Share of households without a car
+
+McMinnville 13,844 7.6%
+
+Morristown 31,527 7.5%
+
+Athens 14,471 4.9%
+
+Fayetteville 7,057 10.3%
+
+Pulaski 8,285 7.8%
+
+Savannah 7,412 7.4%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/mcminnville-tn](https://www.aptologia.com/us/studies/cars-per-household/mcminnville-tn)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
