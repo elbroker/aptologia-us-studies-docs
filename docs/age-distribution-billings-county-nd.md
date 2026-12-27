@@ -1,0 +1,98 @@
+---
+title: "Age Distribution in Billings County, ND: 26.9% Are 65 or Older"
+description: "In Billings County, ND, 26.9% of residents are 65 or older. That is 9.6 percentage points above the U.S. share (17.2%). It is higher than in about 91%"
+---
+
+# Age Distribution in Billings County, ND: 26.9% Are 65 or Older
+
+In Billings County, ND, 26.9% of residents are 65 or older. That is 9.6 percentage points above the U.S. share (17.2%). It is higher than in about 91% of…
+
+# Age Distribution in Billings County, ND
+
+In Billings County, ND, 26.9% of residents are 65 or older. That is 9.6 percentage points above the U.S. share (17.2%).
+
+It is higher than in about 91% of U.S. counties.
+
+It also stands out on “75–84”: 9.3%, against 5.1% nationwide.
+
+Billings County has the 15th highest share of 53 North Dakota counties.
+
+## How it compares
+
+Billings County 26.9% North Dakota 16.5% United States 17.2%
+
+## The full picture in Billings County
+
+The dark line marks the U.S. share.
+
+Under 18 18.4% 18–24 9.8% 25–34 12.8% 35–44 12.1% 45–54 8.7% 55–64 11.4% 65–74 15.3% 75–84 9.3% 85 and older 2.2% Group Residents Share North Dakota U.S.
+
+Under 18 188 18.4% 23.5% 22.0%
+
+18–24 100 9.8% 11.1% 9.1%
+
+25–34 131 12.8% 14.2% 13.7%
+
+35–44 124 12.1% 13.2% 13.2%
+
+45–54 89 8.7% 10.1% 12.2%
+
+55–64 117 11.4% 11.4% 12.7%
+
+65–74 157 15.3% 9.6% 10.2%
+
+75–84 95 9.3% 4.8% 5.1%
+
+85 and older 23 2.2% 2.2% 1.9%
+
+## Where Billings County falls among North Dakota counties
+
+Each bar counts North Dakota counties. The purple bar is where Billings County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 52 North Dakota counties with 1,000 or more residents, those with a higher share of households that rent tend to have a lower share of residents 65 or older (correlation -0.79). Billings County's share of households that rent is 22.1%. Going by that alone, you would expect its share of residents 65 or older to be about 24.7%. It is 26.9%.
+
+↑ Share of residents 65 or older (9.3% to 32.0%) Share of households that rent (4.8% to 53.4%) → Each dot is one of the North Dakota counties. The purple dot is Billings County. Two things moving together does not mean one causes the other.
+
+## Billings County's statistical twins
+
+We compared Billings County with 51 other North Dakota counties across up to 35 measures of housing, income, work and daily life. The closest match is McLean County.
+
+County Residents Share of residents 65 or older
+
+Billings County 1,024 26.9%
+
+McLean County 9,823 26.3%
+
+Oliver County 1,839 27.2%
+
+Traill County 7,970 20.3%
+
+Morton County 33,777 17.3%
+
+Burleigh County 100,600 17.9%
+
+## What else is unusual about Billings County
+
+Measure Billings County Against U.S. counties
+
+Share of households with only a smartphone 2.7% lower than about 99%
+
+Income gap between owners and renters 1.31 times lower than about 97%
+
+Share of households without a car 2.0% lower than about 97%
+
+Share of adults who are veterans 3.1% lower than about 97%
+
+## Cities and towns in Billings County
+
+City or town Residents Share of residents 65 or older
+
+Medora 198 39.4%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/billings-county-nd](https://www.aptologia.com/us/studies/age-distribution/billings-county-nd)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

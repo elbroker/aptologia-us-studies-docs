@@ -1,0 +1,96 @@
+---
+title: "Age Distribution in Camas County, ID: 19.3% Are 65 or Older"
+description: "In Camas County, ID, 19.3% of residents are 65 or older. That is 2.1 percentage points above the U.S. share (17.2%). It also stands out on “18–24”: 3."
+---
+
+# Age Distribution in Camas County, ID: 19.3% Are 65 or Older
+
+In Camas County, ID, 19.3% of residents are 65 or older. That is 2.1 percentage points above the U.S. share (17.2%). It also stands out on “18–24”: 3.2%…
+
+# Age Distribution in Camas County, ID
+
+In Camas County, ID, 19.3% of residents are 65 or older. That is 2.1 percentage points above the U.S. share (17.2%).
+
+It also stands out on “18–24”: 3.2%, against 9.1% nationwide.
+
+Camas County has the 22nd lowest share of 44 Idaho counties.
+
+## How it compares
+
+Camas County 19.3% Idaho 17.0% United States 17.2%
+
+## The full picture in Camas County
+
+The dark line marks the U.S. share.
+
+Under 18 26.4% 18–24 3.2% 25–34 17.6% 35–44 15.7% 45–54 9.8% 55–64 8.0% 65–74 10.1% 75–84 8.3% 85 and older 1.0% Group Residents Share Idaho U.S.
+
+Under 18 297 26.4% 24.1% 22.0%
+
+18–24 36 3.2% 9.8% 9.1%
+
+25–34 198 17.6% 13.0% 13.7%
+
+35–44 176 15.7% 13.1% 13.2%
+
+45–54 110 9.8% 11.3% 12.2%
+
+55–64 90 8.0% 11.7% 12.7%
+
+65–74 113 10.1% 10.4% 10.2%
+
+75–84 93 8.3% 5.0% 5.1%
+
+85 and older 11 1.0% 1.6% 1.9%
+
+## Where Camas County falls among Idaho counties
+
+Each bar counts Idaho counties. The purple bar is where Camas County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 43 Idaho counties with 1,000 or more residents, those with a higher share of homeowners with no mortgage tend to have a higher share of residents 65 or older (correlation 0.72). Camas County's share of homeowners with no mortgage is 44.9%. Going by that alone, you would expect its share of residents 65 or older to be about 20.2%. It is 19.3%, close to what you would expect.
+
+↑ Share of residents 65 or older (5.4% to 36.6%) Share of homeowners with no mortgage (31.2% to 60.9%) → Each dot is one of the Idaho counties. The purple dot is Camas County. Two things moving together does not mean one causes the other.
+
+## Camas County's statistical twins
+
+We compared Camas County with 42 other Idaho counties across up to 35 measures of housing, income, work and daily life. The closest match is Boise County.
+
+County Residents Share of residents 65 or older
+
+Camas County 1,124 19.3%
+
+Boise County 8,273 28.3%
+
+Gem County 20,614 23.1%
+
+Bonner County 51,049 26.4%
+
+Payette County 26,771 19.8%
+
+Lewis County 3,682 28.3%
+
+## What else is unusual about Camas County
+
+Measure Camas County Against U.S. counties
+
+Share of commuters traveling an hour or more 39.0% higher than about 99%
+
+Income gap between owners and renters 1.18 times lower than about 99%
+
+Share of homeowners spending 30% or more on housing 30.1% higher than about 98%
+
+Share of homes with nine or more rooms 2.8% lower than about 97%
+
+## Cities and towns in Camas County
+
+City or town Residents Share of residents 65 or older
+
+Fairfield 499 12.4%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/camas-county-id](https://www.aptologia.com/us/studies/age-distribution/camas-county-id)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
