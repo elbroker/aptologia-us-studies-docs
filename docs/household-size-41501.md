@@ -1,0 +1,96 @@
+---
+title: "Household Size in ZIP Code 41501 (Pikeville, KY): 33.4% Live Alone"
+description: "In ZIP Code 41501 (Pikeville, KY), 33.4% of households are one person living alone. That is 4.7 percentage points above the U.S. share (28.7%). It als"
+---
+
+# Household Size in ZIP Code 41501 (Pikeville, KY): 33.4% Live Alone
+
+In ZIP Code 41501 (Pikeville, KY), 33.4% of households are one person living alone. That is 4.7 percentage points above the U.S. share (28.7%). It also…
+
+# Household Size in ZIP Code 41501 (Pikeville, KY)
+
+In ZIP Code 41501 (Pikeville, KY), 33.4% of households are one person living alone. That is 4.7 percentage points above the U.S. share (28.7%).
+
+It also stands out on “4 people”: 7.3%, against 12.6% nationwide.
+
+ZIP 41501 has the 86th highest share of 403 Kentucky ZIP codes.
+
+## How it compares
+
+ZIP 41501 33.4% Pike County 32.2% Kentucky 29.8% United States 28.7%
+
+## The full picture in ZIP 41501
+
+The dark line marks the U.S. share.
+
+1 person 33.4% 2 people 34.7% 3 people 17.2% 4 people 7.3% 5 people 4.9% 6 people 2.3% 7 or more 0.3% Group Households Share Kentucky U.S.
+
+1 person 3,449 33.4% 29.8% 28.7%
+
+2 people 3,578 34.7% 34.9% 33.8%
+
+3 people 1,771 17.2% 15.5% 15.3%
+
+4 people 751 7.3% 11.6% 12.6%
+
+5 people 502 4.9% 5.2% 5.9%
+
+6 people 234 2.3% 1.9% 2.2%
+
+7 or more 26 0.3% 1.1% 1.4%
+
+## Where ZIP 41501 falls among Kentucky ZIP codes
+
+Each bar counts Kentucky ZIP codes. The purple bar is where ZIP 41501 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 443 Kentucky ZIP codes with 1,000 or more residents, those with a higher share of homes in buildings with 10 or more units tend to have a higher share of one-person households (correlation 0.55). ZIP 41501's share of homes in buildings with 10 or more units is 8.2%. Going by that alone, you would expect its share of one-person households to be about 30.6%. It is 33.4%, close to what you would expect.
+
+↑ Share of one-person households (9.6% to 53.5%) Share of homes in buildings with 10 or more units (0.0% to 29.9%) → Each dot is one of the Kentucky ZIP codes; 222 of 443 are drawn. The purple dot is ZIP 41501. Two things moving together does not mean one causes the other.
+
+## ZIP 41501's statistical twins
+
+We compared ZIP 41501 with 444 other Kentucky ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 40351.
+
+ZIP code Residents Share of one-person households
+
+ZIP 41501 23,754 33.4%
+
+ZIP 40351 22,322 34.4%
+
+ZIP 41701 17,453 25.5%
+
+ZIP 40701 30,526 30.1%
+
+ZIP 42503 25,321 32.2%
+
+ZIP 41653 11,103 30.2%
+
+## Highest and lowest in Pike County
+
+ZIP code Share of one-person households
+
+ZIP 41553 44.1%
+
+ZIP 41522 39.1%
+
+ZIP 41562 37.4%
+
+ZIP 41501 33.4%
+
+ZIP 41572 31.6%
+
+ZIP 41514 29.3%
+
+ZIP 41557 24.9%
+
+ZIP 41539 24.1%
+
+8 ZIP codes in Pike County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/household-size/41501](https://www.aptologia.com/us/studies/household-size/41501)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
