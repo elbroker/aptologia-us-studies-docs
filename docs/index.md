@@ -122750,3 +122750,8 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [The Age of Remote Workers in St. Peters, MO: 44.4% Are 25 to 44](age-of-remote-workers-st-peters-mo.md) — source: <https://www.aptologia.com/us/studies/age-of-remote-workers/st-peters-mo>
 - [The Age of Remote Workers in Stanly County, NC: 44.6% Are 25 to 44](age-of-remote-workers-stanly-county-nc.md) — source: <https://www.aptologia.com/us/studies/age-of-remote-workers/stanly-county-nc>
 - [The Age of Remote Workers in State College, PA: 36.2% Are 25 to 44](age-of-remote-workers-state-college-pa.md) — source: <https://www.aptologia.com/us/studies/age-of-remote-workers/state-college-pa>
+- [The Age of Remote Workers in Superior, WI: 51.5% Are 25 to 44](age-of-remote-workers-superior-wi.md) — source: <https://www.aptologia.com/us/studies/age-of-remote-workers/superior-wi>
+- [The Age of Remote Workers in Terre Haute, IN: 36.7% Are 25 to 44](age-of-remote-workers-terre-haute-in.md) — source: <https://www.aptologia.com/us/studies/age-of-remote-workers/terre-haute-in>
+- [The Age of Remote Workers in Tooele County, UT: 54.5% Are 25 to 44](age-of-remote-workers-tooele-county-ut.md) — source: <https://www.aptologia.com/us/studies/age-of-remote-workers/tooele-county-ut>
+- [The Age of Remote Workers in Torrington, CT: 46.4% Are 25 to 44](age-of-remote-workers-torrington-ct.md) — source: <https://www.aptologia.com/us/studies/age-of-remote-workers/torrington-ct>
+- [The Age of Remote Workers in Travilah, MD: 23.6% Are 25 to 44](age-of-remote-workers-travilah-md.md) — source: <https://www.aptologia.com/us/studies/age-of-remote-workers/travilah-md>
