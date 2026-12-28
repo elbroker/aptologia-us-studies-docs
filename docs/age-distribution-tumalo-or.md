@@ -1,0 +1,82 @@
+---
+title: "Age Distribution in Tumalo, OR: 11.3% Are 65 or Older"
+description: "In Tumalo, OR, 11.3% of residents are 65 or older. That is 5.9 percentage points below the U.S. share (17.2%). It is the lowest of the 11 cities and t"
+---
+
+# Age Distribution in Tumalo, OR: 11.3% Are 65 or Older
+
+In Tumalo, OR, 11.3% of residents are 65 or older. That is 5.9 percentage points below the U.S. share (17.2%). It is the lowest of the 11 cities and towns…
+
+## Age Distribution in Tumalo, OR
+
+In Tumalo, OR, 11.3% of residents are 65 or older. That is 5.9 percentage points below the U.S. share (17.2%).
+
+It is the lowest of the 11 cities and towns measured in Deschutes County.
+
+It also stands out on “18–24”: 0.0%, against 9.1% nationwide.
+
+Tumalo has the 25th lowest share of 282 Oregon cities and towns.
+
+## How it compares
+
+Tumalo 11.3% Deschutes County 21.3% Oregon 19.1% United States 17.2%
+
+## The full picture in Tumalo
+
+The dark line marks the U.S. share.
+
+Under 18 20.7% 18–24 0.0% 25–34 16.8% 35–44 13.9% 45–54 16.5% 55–64 20.8% 65–74 4.4% 75–84 6.9% 85 and older 0.0% Group Residents Share Oregon U.S.
+
+Under 18 137 20.7% 19.9% 22.0%
+
+18–24 0 0.0% 8.5% 9.1%
+
+25–34 111 16.8% 14.0% 13.7%
+
+35–44 92 13.9% 14.1% 13.2%
+
+45–54 109 16.5% 12.3% 12.2%
+
+55–64 138 20.8% 12.2% 12.7%
+
+65–74 29 4.4% 11.5% 10.2%
+
+75–84 46 6.9% 5.5% 5.1%
+
+85 and older 0 0.0% 2.1% 1.9%
+
+## Where Tumalo falls among Oregon cities and towns
+
+Each bar counts Oregon cities and towns. The purple bar is where Tumalo falls. The ends group the lowest and highest 1%.
+
+## Highest and lowest in Deschutes County
+
+City or town Share of residents 65 or older
+
+Sunriver 72.2%
+
+Eagle Crest 60.3%
+
+Sisters 38.9%
+
+Tetherow 25.1%
+
+Three Rivers 21.4%
+
+Terrebonne 19.5%
+
+Deschutes River Woods 19.1%
+
+Bend 18.1%
+
+Redmond 15.6%
+
+Tumalo 11.3%
+
+11 cities and towns in Deschutes County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/tumalo-or](https://www.aptologia.com/us/studies/age-distribution/tumalo-or)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
