@@ -1,0 +1,102 @@
+---
+title: "The Age of Remote Workers in ZIP Code 32459 (Santa Rosa Beach, FL)"
+description: "In ZIP Code 32459 (Santa Rosa Beach, FL), 34.0% of people who work from home are 25 to 44. That is 13.3 percentage points below the U.S. share (47.3%)"
+---
+
+# The Age of Remote Workers in ZIP Code 32459 (Santa Rosa Beach, FL)
+
+In ZIP Code 32459 (Santa Rosa Beach, FL), 34.0% of people who work from home are 25 to 44. That is 13.3 percentage points below the U.S. share (47.3%). It…
+
+In ZIP Code 32459 (Santa Rosa Beach, FL), 34.0% of people who work from home are 25 to 44. That is 13.3 percentage points below the U.S. share (47.3%).
+
+It also stands out on “60–64”: 14.1%, against 7.8% nationwide.
+
+ZIP 32459 has the 202nd lowest share of 697 Florida ZIP codes.
+
+## How it compares
+
+ZIP 32459 34.0% Walton County 35.2% Florida 43.7% United States 47.3%
+
+## The full picture in ZIP 32459
+
+The dark line marks the U.S. share.
+
+16–24 1.9% 25–44 34.0% 45–54 26.0% 55–59 13.9% 60–64 14.1% 65 and older 10.2% Group People Share Florida U.S.
+
+16–24 46 1.9% 5.7% 6.4%
+
+25–44 807 34.0% 43.7% 47.3%
+
+45–54 616 26.0% 22.1% 21.5%
+
+55–59 329 13.9% 10.5% 9.5%
+
+60–64 334 14.1% 8.7% 7.8%
+
+65 and older 241 10.2% 9.3% 7.6%
+
+## Where ZIP 32459 falls among Florida ZIP codes
+
+Each bar counts Florida ZIP codes. The purple bar is where ZIP 32459 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 853 Florida ZIP codes with 1,000 or more residents, those with a higher median age tend to have a lower share of remote workers aged 25 to 44 (correlation -0.52). ZIP 32459's median age is 46.5 years. Going by that alone, you would expect its share of remote workers aged 25 to 44 to be about 38.7%. It is 34.0%, close to what you would expect.
+
+↑ Share of remote workers aged 25 to 44 (0.0% to 76.0%) Median age (20.9 years to 69.0 years) → Each dot is one of the Florida ZIP codes; 214 of 853 are drawn. The purple dot is ZIP 32459. Two things moving together does not mean one causes the other.
+
+## ZIP 32459's statistical twins
+
+We compared ZIP 32459 with 914 other Florida ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 34240.
+
+ZIP code Residents Share of remote workers aged 25 to 44
+
+ZIP 32459 23,522 34.0%
+
+ZIP 34240 18,774 35.3%
+
+ZIP 33458 55,512 34.9%
+
+ZIP 34120 42,345 33.6%
+
+ZIP 33410 36,759 35.6%
+
+ZIP 32541 18,855 32.3%
+
+## What else is unusual about ZIP 32459
+
+Measure ZIP 32459 Against U.S. ZIP codes
+
+Share of homes built since 2010 39.2% higher than about 99%
+
+Share of households without internet 0.7% lower than about 98%
+
+Share of workers in education and health care 13.4% lower than about 96%
+
+Share of households that moved in since 2020 36.2% higher than about 95%
+
+Share of homes heated with electricity 88.5% higher than about 95%
+
+Share of homes worth $1 million or more 28.0% higher than about 95%
+
+## Highest and lowest in Walton County
+
+ZIP code Share of remote workers aged 25 to 44
+
+ZIP 32439 56.4%
+
+ZIP 32433 53.8%
+
+ZIP 32459 34.0%
+
+ZIP 32461 24.7%
+
+ZIP 32550 14.3%
+
+5 ZIP codes in Walton County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-of-remote-workers/32459](https://www.aptologia.com/us/studies/age-of-remote-workers/32459)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
