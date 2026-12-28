@@ -1,0 +1,108 @@
+---
+title: "Cars per Household in ZIP Code 55364 (Mound, MN): 6.0% Have No Car"
+description: "In ZIP Code 55364 (Mound, MN), 6.0% of households have no car. That is 2.3 percentage points below the U.S. share (8.4%). It also stands out on “2 car"
+---
+
+# Cars per Household in ZIP Code 55364 (Mound, MN): 6.0% Have No Car
+
+In ZIP Code 55364 (Mound, MN), 6.0% of households have no car. That is 2.3 percentage points below the U.S. share (8.4%). It also stands out on “2 cars”…
+
+## Cars per Household in ZIP Code 55364 (Mound, MN)
+
+In ZIP Code 55364 (Mound, MN), 6.0% of households have no car. That is 2.3 percentage points below the U.S. share (8.4%).
+
+It also stands out on “2 cars”: 42.7%, against 36.6% nationwide.
+
+ZIP 55364 has the 158th highest share of 518 Minnesota ZIP codes.
+
+## How it compares
+
+ZIP 55364 6.0% Hennepin County 9.3% Minnesota 6.7% United States 8.4%
+
+## The full picture in ZIP 55364
+
+The dark line marks the U.S. share.
+
+No car 6.0% 1 car 27.9% 2 cars 42.7% 3 cars 18.0% 4 or more 5.4% Group Households Share Minnesota U.S.
+
+No car 386 6.0% 6.7% 8.4%
+
+1 car 1,783 27.9% 30.8% 33.1%
+
+2 cars 2,728 42.7% 39.5% 36.6%
+
+3 cars 1,153 18.0% 15.6% 14.5%
+
+4 or more 342 5.4% 7.5% 7.4%
+
+## Where ZIP 55364 falls among Minnesota ZIP codes
+
+Each bar counts Minnesota ZIP codes. The purple bar is where ZIP 55364 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 562 Minnesota ZIP codes with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households without a car (correlation 0.77). ZIP 55364's share of households that rent is 18.2%. Going by that alone, you would expect its share of households without a car to be about 4.5%. It is 6.0%.
+
+↑ Share of households without a car (0.3% to 25.3%) Share of households that rent (3.2% to 76.4%) → Each dot is one of the Minnesota ZIP codes; 188 of 562 are drawn. The purple dot is ZIP 55364. Two things moving together does not mean one causes the other.
+
+## ZIP 55364's statistical twins
+
+We compared ZIP 55364 with 564 other Minnesota ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 55359.
+
+ZIP code Residents Share of households without a car
+
+ZIP 55364 14,097 6.0%
+
+ZIP 55359 6,997 4.9%
+
+ZIP 55082 36,277 4.8%
+
+ZIP 55110 37,305 3.8%
+
+ZIP 56063 3,221 1.1%
+
+ZIP 56288 4,697 2.4%
+
+## What else is unusual about ZIP 55364
+
+Measure ZIP 55364 Against U.S. ZIP codes
+
+Income gap between owners and renters 3.98 times higher than about 99%
+
+Share of renters spending 30% or more on rent 29.6% lower than about 98%
+
+Share of homeowners with no mortgage 26.0% lower than about 94%
+
+Share of workers who work from home 26.7% higher than about 94%
+
+## Highest and lowest in Hennepin County
+
+ZIP code Share of households without a car
+
+ZIP 55454 45.5%
+
+ZIP 55404 34.2%
+
+ZIP 55403 28.9%
+
+ZIP 55414 23.7%
+
+ZIP 55411 22.0%
+
+ZIP 55374 1.6%
+
+ZIP 55347 1.5%
+
+ZIP 55346 1.5%
+
+ZIP 55375 1.2%
+
+ZIP 55357 1.1%
+
+63 ZIP codes in Hennepin County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/55364](https://www.aptologia.com/us/studies/cars-per-household/55364)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
