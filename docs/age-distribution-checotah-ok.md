@@ -1,0 +1,88 @@
+---
+title: "Age Distribution in Checotah, OK: 20.9% Are 65 or Older"
+description: "In Checotah, OK, 20.9% of residents are 65 or older. That is 3.7 percentage points above the U.S. share (17.2%). It also stands out on “25–34”: 19.1%…"
+---
+
+# Age Distribution in Checotah, OK: 20.9% Are 65 or Older
+
+In Checotah, OK, 20.9% of residents are 65 or older. That is 3.7 percentage points above the U.S. share (17.2%). It also stands out on “25–34”: 19.1%…
+
+## Age Distribution in Checotah, OK
+
+In Checotah, OK, 20.9% of residents are 65 or older. That is 3.7 percentage points above the U.S. share (17.2%).
+
+It also stands out on “25–34”: 19.1%, against 13.7% nationwide.
+
+Checotah has the 69th highest share of 357 Oklahoma cities and towns.
+
+## How it compares
+
+Checotah 20.9% McIntosh County 25.5% Oklahoma 16.3% United States 17.2%
+
+## The full picture in Checotah
+
+The dark line marks the U.S. share.
+
+Under 18 21.7% 18–24 5.5% 25–34 19.1% 35–44 8.4% 45–54 11.5% 55–64 12.9% 65–74 11.4% 75–84 7.5% 85 and older 2.0% Group Residents Share Oklahoma U.S.
+
+Under 18 664 21.7% 24.0% 22.0%
+
+18–24 168 5.5% 9.8% 9.1%
+
+25–34 585 19.1% 13.5% 13.7%
+
+35–44 257 8.4% 13.2% 13.2%
+
+45–54 353 11.5% 11.4% 12.2%
+
+55–64 396 12.9% 11.9% 12.7%
+
+65–74 348 11.4% 9.7% 10.2%
+
+75–84 231 7.5% 5.0% 5.1%
+
+85 and older 62 2.0% 1.6% 1.9%
+
+## Where Checotah falls among Oklahoma cities and towns
+
+Each bar counts Oklahoma cities and towns. The purple bar is where Checotah falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 179 Oklahoma cities and towns with 1,000 or more residents, those with a higher share of vacant homes kept for seasonal use tend to have a higher share of residents 65 or older (correlation 0.55). Checotah's share of vacant homes kept for seasonal use is 15.3%. Going by that alone, you would expect its share of residents 65 or older to be about 18.9%. It is 20.9%, close to what you would expect.
+
+↑ Share of residents 65 or older (7.8% to 41.4%) Share of vacant homes kept for seasonal use (0.0% to 79.9%) → Each dot is one of the Oklahoma cities and towns. The purple dot is Checotah. Two things moving together does not mean one causes the other.
+
+## Checotah's statistical twins
+
+We compared Checotah with 236 other Oklahoma cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Fairland.
+
+City or town Residents Share of residents 65 or older
+
+Checotah 3,064 20.9%
+
+Fairland 1,207 20.1%
+
+Poteau 8,959 16.2%
+
+Sallisaw 8,605 17.5%
+
+Arkoma 1,976 17.2%
+
+Colbert 1,277 23.0%
+
+## What else is unusual about Checotah
+
+Measure Checotah Against U.S. cities and towns
+
+Share of households without internet 21.0% higher than about 97%
+
+Median household income $37,042 lower than about 96%
+
+Share of residents without health insurance 20.7% higher than about 95%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/checotah-ok](https://www.aptologia.com/us/studies/age-distribution/checotah-ok)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
