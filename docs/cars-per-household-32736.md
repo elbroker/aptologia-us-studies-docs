@@ -1,0 +1,110 @@
+---
+title: "Cars per Household in ZIP Code 32736 (Eustis, FL): 2.7% Have No Car"
+description: "In ZIP Code 32736 (Eustis, FL), 2.7% of households have no car. That is less than half the U.S. share (8.4%). It also stands out on “1 car”: 16.8%, ag"
+---
+
+# Cars per Household in ZIP Code 32736 (Eustis, FL): 2.7% Have No Car
+
+In ZIP Code 32736 (Eustis, FL), 2.7% of households have no car. That is less than half the U.S. share (8.4%). It also stands out on “1 car”: 16.8%, against
+
+## Cars per Household in ZIP Code 32736 (Eustis, FL)
+
+In ZIP Code 32736 (Eustis, FL), 2.7% of households have no car. That is less than half the U.S. share (8.4%).
+
+It also stands out on “1 car”: 16.8%, against 33.1% nationwide.
+
+ZIP 32736 has the 222nd lowest share of 896 Florida ZIP codes.
+
+## How it compares
+
+ZIP 32736 2.7% Lake County 4.1% Florida 6.0% United States 8.4%
+
+## The full picture in ZIP 32736
+
+The dark line marks the U.S. share.
+
+No car 2.7% 1 car 16.8% 2 cars 49.4% 3 cars 21.2% 4 or more 9.9% Group Households Share Florida U.S.
+
+No car 117 2.7% 6.0% 8.4%
+
+1 car 722 16.8% 38.9% 33.1%
+
+2 cars 2,123 49.4% 38.1% 36.6%
+
+3 cars 909 21.2% 12.2% 14.5%
+
+4 or more 424 9.9% 4.8% 7.4%
+
+## Where ZIP 32736 falls among Florida ZIP codes
+
+Each bar counts Florida ZIP codes. The purple bar is where ZIP 32736 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 906 Florida ZIP codes with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households without a car (correlation 0.57). ZIP 32736's share of households that rent is 7.6%. Going by that alone, you would expect its share of households without a car to be about 2.4%. It is 2.7%, close to what you would expect.
+
+↑ Share of households without a car (0.0% to 22.7%) Share of households that rent (4.0% to 96.3%) → Each dot is one of the Florida ZIP codes; 227 of 906 are drawn. The purple dot is ZIP 32736. Two things moving together does not mean one causes the other.
+
+## ZIP 32736's statistical twins
+
+We compared ZIP 32736 with 914 other Florida ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 32567.
+
+ZIP code Residents Share of households without a car
+
+ZIP 32736 12,688 2.7%
+
+ZIP 32567 5,609 3.4%
+
+ZIP 32068 58,983 2.9%
+
+ZIP 32043 34,562 2.0%
+
+ZIP 34610 16,995 3.5%
+
+ZIP 32656 15,836 4.5%
+
+## What else is unusual about ZIP 32736
+
+Measure ZIP 32736 Against U.S. ZIP codes
+
+Share of homes heated with electricity 96.7% higher than about 99%
+
+Share of renters spending 30% or more on rent 17.1% lower than about 99%
+
+Share of remote workers aged 25 to 44 24.0% lower than about 97%
+
+Share of adults who are veterans 15.2% higher than about 97%
+
+Share of households that rent 7.6% lower than about 95%
+
+## Highest and lowest in Lake County
+
+ZIP code Share of households without a car
+
+ZIP 32702 7.0%
+
+ZIP 32726 6.7%
+
+ZIP 34748 6.3%
+
+ZIP 32159 6.0%
+
+ZIP 32757 5.8%
+
+ZIP 34737 1.7%
+
+ZIP 34715 1.4%
+
+ZIP 34705 0.3%
+
+ZIP 34756 0.0%
+
+ZIP 34762 0.0%
+
+23 ZIP codes in Lake County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/32736](https://www.aptologia.com/us/studies/cars-per-household/32736)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

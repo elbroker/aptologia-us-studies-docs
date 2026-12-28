@@ -1,0 +1,100 @@
+---
+title: "Cars per Household in ZIP Code 30147 (Lindale, GA): 2.2% Have No Car"
+description: "In ZIP Code 30147 (Lindale, GA), 2.2% of households have no car. That is less than half the U.S. share (8.4%). It also stands out on “2 cars”: 55.0%, "
+---
+
+# Cars per Household in ZIP Code 30147 (Lindale, GA): 2.2% Have No Car
+
+In ZIP Code 30147 (Lindale, GA), 2.2% of households have no car. That is less than half the U.S. share (8.4%). It also stands out on “2 cars”: 55.0%, again
+
+In ZIP Code 30147 (Lindale, GA), 2.2% of households have no car. That is less than half the U.S. share (8.4%). It also stands out on “2 cars”: 55.0%, against…
+
+## Cars per Household in ZIP Code 30147 (Lindale, GA)
+
+In ZIP Code 30147 (Lindale, GA), 2.2% of households have no car. That is less than half the U.S. share (8.4%).
+
+It also stands out on “2 cars”: 55.0%, against 36.6% nationwide.
+
+ZIP 30147 has the 110th lowest share of 590 Georgia ZIP codes.
+
+## How it compares
+
+ZIP 30147 2.2% Floyd County 7.3% Georgia 5.9% United States 8.4%
+
+## The full picture in ZIP 30147
+
+The dark line marks the U.S. share.
+
+No car 2.2% 1 car 21.2% 2 cars 55.0% 3 cars 14.2% 4 or more 7.4% Group Households Share Georgia U.S.
+
+No car 38 2.2% 5.9% 8.4%
+
+1 car 375 21.2% 32.6% 33.1%
+
+2 cars 971 55.0% 37.6% 36.6%
+
+3 cars 251 14.2% 15.8% 14.5%
+
+4 or more 131 7.4% 8.1% 7.4%
+
+## Where ZIP 30147 falls among Georgia ZIP codes
+
+Each bar counts Georgia ZIP codes. The purple bar is where ZIP 30147 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 613 Georgia ZIP codes with 1,000 or more residents, those with a higher share of one-person households tend to have a higher share of households without a car (correlation 0.61). ZIP 30147's share of one-person households is 22.0%. Going by that alone, you would expect its share of households without a car to be about 4.2%. It is 2.2%, close to what you would expect.
+
+↑ Share of households without a car (0.0% to 24.1%) Share of one-person households (11.6% to 58.6%) → Each dot is one of the Georgia ZIP codes; 205 of 613 are drawn. The purple dot is ZIP 30147. Two things moving together does not mean one causes the other.
+
+## ZIP 30147's statistical twins
+
+We compared ZIP 30147 with 624 other Georgia ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 30705.
+
+ZIP code Residents Share of households without a car
+
+ZIP 30147 4,657 2.2%
+
+ZIP 30705 33,726 4.8%
+
+ZIP 30176 7,057 2.5%
+
+ZIP 30728 18,790 4.8%
+
+ZIP 30752 9,527 2.1%
+
+ZIP 30125 24,324 6.0%
+
+## What else is unusual about ZIP 30147
+
+Measure ZIP 30147 Against U.S. ZIP codes
+
+Share of homes built since 2010 0.6% lower than about 98%
+
+Share of remote workers aged 25 to 44 66.2% higher than about 96%
+
+Share of residents without health insurance 18.6% higher than about 94%
+
+## Highest and lowest in Floyd County
+
+ZIP code Share of households without a car
+
+ZIP 30124 12.5%
+
+ZIP 30165 10.0%
+
+ZIP 30161 6.7%
+
+ZIP 30105 4.9%
+
+ZIP 30147 2.2%
+
+ZIP 30173 1.0%
+
+6 ZIP codes in Floyd County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/30147](https://www.aptologia.com/us/studies/cars-per-household/30147)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
