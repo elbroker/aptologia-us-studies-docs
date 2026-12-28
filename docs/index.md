@@ -126775,3 +126775,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Age Distribution in ZIP Code 18826 (Kingsley, PA): 22.6% Are 65 or Older](age-distribution-18826.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18826>
 - [Age Distribution in ZIP Code 18829 (Le Raysville, PA): 15.3% Are 65 or Older](age-distribution-18829.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18829>
 - [Age Distribution in ZIP Code 18830 (Little Meadows, PA): 33.2% Are 65 or Older](age-distribution-18830.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18830>
+- [Age Distribution in ZIP Code 18831 (Milan, PA): 34.0% Are 65 or Older](age-distribution-18831.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18831>
+- [Age Distribution in ZIP Code 18832 (Monroeton, PA): 20.0% Are 65 or Older](age-distribution-18832.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18832>
+- [Age Distribution in ZIP Code 18833 (New Albany, PA): 22.1% Are 65 or Older](age-distribution-18833.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18833>
+- [Age Distribution in ZIP Code 18834 (New Milford, PA): 26.3% Are 65 or Older](age-distribution-18834.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18834>
+- [Age Distribution in ZIP Code 18837 (Rome, PA): 17.8% Are 65 or Older](age-distribution-18837.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18837>
+- [Age Distribution in ZIP Code 18840 (Sayre, PA): 21.7% Are 65 or Older](age-distribution-18840.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18840>
+- [Age Distribution in ZIP Code 18844 (Springville, PA): 28.6% Are 65 or Older](age-distribution-18844.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18844>
+- [Age Distribution in ZIP Code 18846 (Sugar Run, PA): 29.4% Are 65 or Older](age-distribution-18846.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18846>
+- [Age Distribution in ZIP Code 18847 (Susquehanna, PA): 22.6% Are 65 or Older](age-distribution-18847.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18847>
+- [Age Distribution in ZIP Code 18848 (Towanda, PA): 25.6% Are 65 or Older](age-distribution-18848.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18848>
+- [Age Distribution in ZIP Code 18850 (Ulster, PA): 21.3% Are 65 or Older](age-distribution-18850.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18850>
+- [Age Distribution in ZIP Code 18851 (Warren Center, PA): 27.0% Are 65 or Older](age-distribution-18851.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18851>
+- [Age Distribution in ZIP Code 18853 (Wyalusing, PA): 22.5% Are 65 or Older](age-distribution-18853.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18853>
+- [Age Distribution in ZIP Code 18854 (Wysox, PA): 19.5% Are 65 or Older](age-distribution-18854.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18854>
+- [Age Distribution in ZIP Code 18901 (Doylestown, PA): 23.9% Are 65 or Older](age-distribution-18901.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18901>
+- [Age Distribution in ZIP Code 18902 (Doylestown, PA): 16.4% Are 65 or Older](age-distribution-18902.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18902>
+- [Age Distribution in ZIP Code 18914 (Chalfont, PA): 15.3% Are 65 or Older](age-distribution-18914.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18914>
+- [Age Distribution in ZIP Code 18915 (Colmar, PA): 22.8% Are 65 or Older](age-distribution-18915.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18915>
+- [Age Distribution in ZIP Code 18917 (Dublin, PA): 17.1% Are 65 or Older](age-distribution-18917.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18917>
+- [Age Distribution in ZIP Code 18923 (Fountainville, PA): 22.4% Are 65 or Older](age-distribution-18923.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18923>
+- [Age Distribution in ZIP Code 18925 (Furlong, PA): 12.0% Are 65 or Older](age-distribution-18925.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18925>
+- [Age Distribution in ZIP Code 18929 (Jamison, PA): 14.6% Are 65 or Older](age-distribution-18929.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18929>
+- [Age Distribution in ZIP Code 18930 (Kintnersville, PA): 26.1% Are 65 or Older](age-distribution-18930.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18930>
+- [Age Distribution in ZIP Code 18938 (New Hope, PA): 31.5% Are 65 or Older](age-distribution-18938.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18938>
+- [Age Distribution in ZIP Code 18940 (Newtown, PA): 23.5% Are 65 or Older](age-distribution-18940.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18940>
+- [Age Distribution in ZIP Code 18942 (Ottsville, PA): 39.9% Are 65 or Older](age-distribution-18942.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18942>
+- [Age Distribution in ZIP Code 18944 (Perkasie, PA): 17.2% Are 65 or Older](age-distribution-18944.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18944>
+- [Age Distribution in ZIP Code 18946 (Pineville, PA): 34.7% Are 65 or Older](age-distribution-18946.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18946>
+- [Age Distribution in ZIP Code 18947 (Pipersville, PA): 19.6% Are 65 or Older](age-distribution-18947.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18947>
+- [Age Distribution in ZIP Code 18954 (Richboro, PA): 23.0% Are 65 or Older](age-distribution-18954.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18954>
+- [Age Distribution in ZIP Code 18955 (Richlandtown, PA): 20.5% Are 65 or Older](age-distribution-18955.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18955>
+- [Age Distribution in ZIP Code 18960 (Sellersville, PA): 21.7% Are 65 or Older](age-distribution-18960.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18960>
+- [Age Distribution in ZIP Code 18962 (Silverdale, PA): 28.6% Are 65 or Older](age-distribution-18962.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18962>
+- [Age Distribution in ZIP Code 18964 (Souderton, PA): 20.7% Are 65 or Older](age-distribution-18964.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18964>
+- [Age Distribution in ZIP Code 18969 (Telford, PA): 21.2% Are 65 or Older](age-distribution-18969.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18969>
+- [Age Distribution in ZIP Code 18970 (Trumbauersville, PA)](age-distribution-18970.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18970>
+- [Age Distribution in ZIP Code 18972 (Upper Black Eddy, PA)](age-distribution-18972.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18972>
+- [Age Distribution in ZIP Code 18976 (Warrington, PA): 23.3% Are 65 or Older](age-distribution-18976.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18976>
+- [Age Distribution in ZIP Code 18977 (Washington Crossing, PA)](age-distribution-18977.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18977>
+- [Age Distribution in ZIP Code 19001 (Abington, PA): 17.3% Are 65 or Older](age-distribution-19001.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19001>
+- [Age Distribution in ZIP Code 19002 (Ambler, PA): 21.8% Are 65 or Older](age-distribution-19002.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19002>
+- [Age Distribution in ZIP Code 19003 (Ardmore, PA): 16.4% Are 65 or Older](age-distribution-19003.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19003>
+- [Age Distribution in ZIP Code 19004 (Bala Cynwyd, PA): 21.0% Are 65 or Older](age-distribution-19004.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19004>
+- [Age Distribution in ZIP Code 19006 (Huntingdon Valley, PA)](age-distribution-19006.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19006>
+- [Age Distribution in ZIP Code 19007 (Bristol, PA): 18.6% Are 65 or Older](age-distribution-19007.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19007>
+- [Age Distribution in ZIP Code 19008 (Broomall, PA): 23.7% Are 65 or Older](age-distribution-19008.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19008>
+- [Age Distribution in ZIP Code 19009 (Bryn Athyn, PA): 26.2% Are 65 or Older](age-distribution-19009.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19009>
+- [Age Distribution in ZIP Code 19010 (Bryn Mawr, PA): 18.6% Are 65 or Older](age-distribution-19010.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19010>
+- [Age Distribution in ZIP Code 19012 (Cheltenham, PA): 16.2% Are 65 or Older](age-distribution-19012.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19012>
+- [Age Distribution in ZIP Code 19014 (Aston, PA): 21.5% Are 65 or Older](age-distribution-19014.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19014>
+- [Age Distribution in ZIP Code 19015 (Brookhaven, PA): 16.5% Are 65 or Older](age-distribution-19015.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19015>
+- [Age Distribution in ZIP Code 19018 (Clifton Heights, PA)](age-distribution-19018.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19018>
+- [Age Distribution in ZIP Code 19021 (Croydon, PA): 13.9% Are 65 or Older](age-distribution-19021.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19021>
+- [Age Distribution in ZIP Code 19022 (Crum Lynne, PA): 17.0% Are 65 or Older](age-distribution-19022.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19022>
+- [Age Distribution in ZIP Code 19023 (Darby, PA): 10.5% Are 65 or Older](age-distribution-19023.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19023>
+- [Age Distribution in ZIP Code 19025 (Dresher, PA): 26.3% Are 65 or Older](age-distribution-19025.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19025>
+- [Age Distribution in ZIP Code 19026 (Drexel Hill, PA): 15.4% Are 65 or Older](age-distribution-19026.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19026>
+- [Age Distribution in ZIP Code 19027 (Elkins Park, PA): 22.0% Are 65 or Older](age-distribution-19027.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19027>
+- [Age Distribution in ZIP Code 19029 (Essington, PA): 23.3% Are 65 or Older](age-distribution-19029.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19029>
+- [Age Distribution in ZIP Code 19030 (Fairless Hills, PA): 20.6% Are 65 or Older](age-distribution-19030.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19030>
+- [Age Distribution in ZIP Code 19031 (Flourtown, PA): 26.8% Are 65 or Older](age-distribution-19031.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19031>
+- [Age Distribution in ZIP Code 19032 (Folcroft, PA): 8.7% Are 65 or Older](age-distribution-19032.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19032>
+- [Age Distribution in ZIP Code 19033 (Folsom, PA): 13.6% Are 65 or Older](age-distribution-19033.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19033>
+- [Age Distribution in ZIP Code 19034 (Fort Washington, PA)](age-distribution-19034.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19034>
+- [Age Distribution in ZIP Code 19035 (Gladwyne, PA): 18.5% Are 65 or Older](age-distribution-19035.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19035>
+- [Age Distribution in ZIP Code 19036 (Glenolden, PA): 15.1% Are 65 or Older](age-distribution-19036.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19036>
+- [Age Distribution in ZIP Code 19038 (Glenside, PA): 18.1% Are 65 or Older](age-distribution-19038.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19038>
+- [Age Distribution in ZIP Code 19040 (Hatboro, PA): 19.5% Are 65 or Older](age-distribution-19040.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19040>
+- [Age Distribution in ZIP Code 19041 (Haverford, PA): 30.1% Are 65 or Older](age-distribution-19041.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19041>
+- [Age Distribution in ZIP Code 19043 (Holmes, PA): 14.7% Are 65 or Older](age-distribution-19043.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19043>
+- [Age Distribution in ZIP Code 19044 (Horsham, PA): 12.3% Are 65 or Older](age-distribution-19044.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19044>
+- [Age Distribution in ZIP Code 19046 (Jenkintown, PA): 22.8% Are 65 or Older](age-distribution-19046.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19046>
+- [Age Distribution in ZIP Code 19050 (Lansdowne, PA): 19.0% Are 65 or Older](age-distribution-19050.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19050>
+- [Age Distribution in ZIP Code 19052 (Lenni, PA): 27.7% Are 65 or Older](age-distribution-19052.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19052>
+- [Age Distribution in ZIP Code 19053 (Feasterville Trevose, PA)](age-distribution-19053.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19053>
+- [Age Distribution in ZIP Code 19054 (Levittown, PA): 14.9% Are 65 or Older](age-distribution-19054.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19054>
+- [Age Distribution in ZIP Code 19055 (Levittown, PA): 15.5% Are 65 or Older](age-distribution-19055.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19055>
+- [Age Distribution in ZIP Code 19056 (Levittown, PA): 13.9% Are 65 or Older](age-distribution-19056.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19056>
+- [Age Distribution in ZIP Code 19057 (Levittown, PA): 15.5% Are 65 or Older](age-distribution-19057.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19057>
+- [Age Distribution in ZIP Code 19060 (Garnet Valley, PA): 21.4% Are 65 or Older](age-distribution-19060.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19060>
+- [Age Distribution in ZIP Code 19061 (Marcus Hook, PA): 15.5% Are 65 or Older](age-distribution-19061.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19061>
+- [Age Distribution in ZIP Code 19064 (Springfield, PA): 18.5% Are 65 or Older](age-distribution-19064.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19064>
+- [Age Distribution in ZIP Code 19066 (Merion Station, PA): 20.3% Are 65 or Older](age-distribution-19066.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19066>
+- [Age Distribution in ZIP Code 19070 (Morton, PA): 20.8% Are 65 or Older](age-distribution-19070.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19070>
+- [Age Distribution in ZIP Code 19072 (Narberth, PA): 19.9% Are 65 or Older](age-distribution-19072.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19072>
+- [Age Distribution in ZIP Code 19073 (Newtown Square, PA): 26.8% Are 65 or Older](age-distribution-19073.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19073>
+- [Age Distribution in ZIP Code 19074 (Norwood, PA): 13.5% Are 65 or Older](age-distribution-19074.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19074>
+- [Age Distribution in ZIP Code 19075 (Oreland, PA): 17.5% Are 65 or Older](age-distribution-19075.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19075>
+- [Age Distribution in ZIP Code 19076 (Prospect Park, PA): 14.3% Are 65 or Older](age-distribution-19076.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19076>
+- [Age Distribution in ZIP Code 19078 (Ridley Park, PA): 17.3% Are 65 or Older](age-distribution-19078.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19078>
+- [Age Distribution in ZIP Code 19079 (Sharon Hill, PA): 12.9% Are 65 or Older](age-distribution-19079.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19079>
+- [Age Distribution in ZIP Code 19081 (Swarthmore, PA): 17.0% Are 65 or Older](age-distribution-19081.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19081>
+- [Age Distribution in ZIP Code 19085 (Villanova, PA): 10.2% Are 65 or Older](age-distribution-19085.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19085>
+- [Age Distribution in ZIP Code 19086 (Wallingford, PA): 18.2% Are 65 or Older](age-distribution-19086.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19086>
+- [Age Distribution in ZIP Code 19087 (Wayne, PA): 16.0% Are 65 or Older](age-distribution-19087.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19087>
+- [Age Distribution in ZIP Code 19090 (Willow Grove, PA): 14.4% Are 65 or Older](age-distribution-19090.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19090>
+- [Age Distribution in ZIP Code 19094 (Woodlyn, PA): 17.4% Are 65 or Older](age-distribution-19094.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19094>
+- [Age Distribution in ZIP Code 19095 (Wyncote, PA): 26.0% Are 65 or Older](age-distribution-19095.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19095>
+- [Age Distribution in ZIP Code 19096 (Wynnewood, PA): 24.0% Are 65 or Older](age-distribution-19096.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19096>
+- [Age Distribution in ZIP Code 19102 (Philadelphia, PA): 11.0% Are 65 or Older](age-distribution-19102.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19102>
+- [Age Distribution in ZIP Code 19103 (Philadelphia, PA): 22.4% Are 65 or Older](age-distribution-19103.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19103>
+- [Age Distribution in ZIP Code 19106 (Philadelphia, PA): 24.9% Are 65 or Older](age-distribution-19106.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19106>
+- [Age Distribution in ZIP Code 19107 (Philadelphia, PA): 13.6% Are 65 or Older](age-distribution-19107.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19107>
+- [Age Distribution in ZIP Code 19114 (Philadelphia, PA): 21.3% Are 65 or Older](age-distribution-19114.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19114>
+- [Age Distribution in ZIP Code 19118 (Philadelphia, PA): 24.2% Are 65 or Older](age-distribution-19118.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19118>
+- [Age Distribution in ZIP Code 19119 (Philadelphia, PA): 19.9% Are 65 or Older](age-distribution-19119.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19119>
+- [Age Distribution in ZIP Code 19122 (Philadelphia, PA): 7.9% Are 65 or Older](age-distribution-19122.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19122>
+- [Age Distribution in ZIP Code 19123 (Philadelphia, PA): 10.4% Are 65 or Older](age-distribution-19123.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19123>
+- [Age Distribution in ZIP Code 19125 (Philadelphia, PA): 6.4% Are 65 or Older](age-distribution-19125.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19125>
+- [Age Distribution in ZIP Code 19126 (Philadelphia, PA): 18.7% Are 65 or Older](age-distribution-19126.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19126>
+- [Age Distribution in ZIP Code 19127 (Philadelphia, PA): 10.6% Are 65 or Older](age-distribution-19127.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19127>
+- [Age Distribution in ZIP Code 19129 (Philadelphia, PA): 15.8% Are 65 or Older](age-distribution-19129.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19129>
+- [Age Distribution in ZIP Code 19130 (Philadelphia, PA): 14.5% Are 65 or Older](age-distribution-19130.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19130>
+- [Age Distribution in ZIP Code 19132 (Philadelphia, PA): 16.5% Are 65 or Older](age-distribution-19132.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19132>
+- [Age Distribution in ZIP Code 19133 (Philadelphia, PA): 14.7% Are 65 or Older](age-distribution-19133.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19133>
+- [Age Distribution in ZIP Code 19137 (Philadelphia, PA): 16.0% Are 65 or Older](age-distribution-19137.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19137>
+- [Age Distribution in ZIP Code 19138 (Philadelphia, PA): 16.7% Are 65 or Older](age-distribution-19138.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19138>
+- [Age Distribution in ZIP Code 19141 (Philadelphia, PA): 22.0% Are 65 or Older](age-distribution-19141.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19141>
+- [Age Distribution in ZIP Code 19142 (Philadelphia, PA): 8.6% Are 65 or Older](age-distribution-19142.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19142>
+- [Age Distribution in ZIP Code 19150 (Philadelphia, PA): 20.2% Are 65 or Older](age-distribution-19150.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19150>
+- [Age Distribution in ZIP Code 19151 (Philadelphia, PA): 13.1% Are 65 or Older](age-distribution-19151.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19151>
+- [Age Distribution in ZIP Code 19153 (Philadelphia, PA): 19.9% Are 65 or Older](age-distribution-19153.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19153>
+- [Age Distribution in ZIP Code 19301 (Paoli, PA): 21.4% Are 65 or Older](age-distribution-19301.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19301>
+- [Age Distribution in ZIP Code 19310 (Atglen, PA): 11.7% Are 65 or Older](age-distribution-19310.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19310>
+- [Age Distribution in ZIP Code 19311 (Avondale, PA): 10.8% Are 65 or Older](age-distribution-19311.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19311>
+- [Age Distribution in ZIP Code 19312 (Berwyn, PA): 17.6% Are 65 or Older](age-distribution-19312.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19312>
+- [Age Distribution in ZIP Code 19317 (Chadds Ford, PA): 18.2% Are 65 or Older](age-distribution-19317.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19317>
+- [Age Distribution in ZIP Code 19319 (Cheyney, PA): 2.5% Are 65 or Older](age-distribution-19319.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19319>
+- [Age Distribution in ZIP Code 19330 (Cochranville, PA): 18.0% Are 65 or Older](age-distribution-19330.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19330>
+- [Age Distribution in ZIP Code 19333 (Devon, PA): 16.5% Are 65 or Older](age-distribution-19333.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19333>
+- [Age Distribution in ZIP Code 19341 (Exton, PA): 16.8% Are 65 or Older](age-distribution-19341.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19341>
+- [Age Distribution in ZIP Code 19342 (Glen Mills, PA): 23.7% Are 65 or Older](age-distribution-19342.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19342>
+- [Age Distribution in ZIP Code 19343 (Glenmoore, PA): 23.3% Are 65 or Older](age-distribution-19343.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19343>
+- [Age Distribution in ZIP Code 19344 (Honey Brook, PA): 24.3% Are 65 or Older](age-distribution-19344.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19344>
+- [Age Distribution in ZIP Code 19345 (Immaculata, PA): 32.7% Are 65 or Older](age-distribution-19345.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19345>
+- [Age Distribution in ZIP Code 19348 (Kennett Square, PA): 23.0% Are 65 or Older](age-distribution-19348.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19348>
+- [Age Distribution in ZIP Code 19350 (Landenberg, PA): 18.1% Are 65 or Older](age-distribution-19350.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19350>
+- [Age Distribution in ZIP Code 19352 (Lincoln University, PA)](age-distribution-19352.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19352>
+- [Age Distribution in ZIP Code 19355 (Malvern, PA): 16.8% Are 65 or Older](age-distribution-19355.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19355>
+- [Age Distribution in ZIP Code 19362 (Nottingham, PA): 20.5% Are 65 or Older](age-distribution-19362.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19362>
+- [Age Distribution in ZIP Code 19363 (Oxford, PA): 15.5% Are 65 or Older](age-distribution-19363.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19363>
+- [Age Distribution in ZIP Code 19365 (Parkesburg, PA): 13.7% Are 65 or Older](age-distribution-19365.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19365>
+- [Age Distribution in ZIP Code 19372 (Thorndale, PA): 19.0% Are 65 or Older](age-distribution-19372.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19372>
+- [Age Distribution in ZIP Code 19373 (Thornton, PA): 16.3% Are 65 or Older](age-distribution-19373.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19373>
+- [Age Distribution in ZIP Code 19383 (West Chester, PA): 0.0% Are 65 or Older](age-distribution-19383.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19383>
+- [Age Distribution in ZIP Code 19390 (West Grove, PA): 21.8% Are 65 or Older](age-distribution-19390.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19390>
+- [Age Distribution in ZIP Code 19405 (Bridgeport, PA): 9.7% Are 65 or Older](age-distribution-19405.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19405>
+- [Age Distribution in ZIP Code 19406 (King Of Prussia, PA)](age-distribution-19406.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19406>
+- [Age Distribution in ZIP Code 19422 (Blue Bell, PA): 22.1% Are 65 or Older](age-distribution-19422.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19422>
+- [Age Distribution in ZIP Code 19425 (Chester Springs, PA)](age-distribution-19425.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19425>
+- [Age Distribution in ZIP Code 19428 (Conshohocken, PA): 12.9% Are 65 or Older](age-distribution-19428.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19428>
+- [Age Distribution in ZIP Code 19437 (Gwynedd Valley, PA): 16.8% Are 65 or Older](age-distribution-19437.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19437>
+- [Age Distribution in ZIP Code 19438 (Harleysville, PA): 19.1% Are 65 or Older](age-distribution-19438.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19438>
+- [Age Distribution in ZIP Code 19440 (Hatfield, PA): 17.5% Are 65 or Older](age-distribution-19440.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19440>
+- [Age Distribution in ZIP Code 19444 (Lafayette Hill, PA): 25.6% Are 65 or Older](age-distribution-19444.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19444>
+- [Age Distribution in ZIP Code 19453 (Mont Clare, PA): 21.4% Are 65 or Older](age-distribution-19453.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19453>
+- [Age Distribution in ZIP Code 19454 (North Wales, PA): 22.3% Are 65 or Older](age-distribution-19454.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19454>
+- [Age Distribution in ZIP Code 19462 (Plymouth Meeting, PA)](age-distribution-19462.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19462>
+- [Age Distribution in ZIP Code 19465 (Pottstown, PA): 19.8% Are 65 or Older](age-distribution-19465.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19465>
+- [Age Distribution in ZIP Code 19468 (Royersford, PA): 14.5% Are 65 or Older](age-distribution-19468.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19468>
+- [Age Distribution in ZIP Code 19473 (Schwenksville, PA): 13.0% Are 65 or Older](age-distribution-19473.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19473>
+- [Age Distribution in ZIP Code 19475 (Spring City, PA): 14.9% Are 65 or Older](age-distribution-19475.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19475>
+- [Age Distribution in ZIP Code 19490 (Worcester, PA): 18.3% Are 65 or Older](age-distribution-19490.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19490>
+- [Age Distribution in ZIP Code 19492 (Zieglerville, PA): 58.8% Are 65 or Older](age-distribution-19492.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19492>
+- [Age Distribution in ZIP Code 19501 (Adamstown, PA): 8.7% Are 65 or Older](age-distribution-19501.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19501>
+- [Age Distribution in ZIP Code 19503 (Bally, PA): 20.8% Are 65 or Older](age-distribution-19503.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19503>
+- [Age Distribution in ZIP Code 19504 (Barto, PA): 27.3% Are 65 or Older](age-distribution-19504.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19504>
+- [Age Distribution in ZIP Code 19505 (Bechtelsville, PA): 41.8% Are 65 or Older](age-distribution-19505.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19505>
+- [Age Distribution in ZIP Code 19506 (Bernville, PA): 20.0% Are 65 or Older](age-distribution-19506.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19506>
+- [Age Distribution in ZIP Code 19507 (Bethel, PA): 14.2% Are 65 or Older](age-distribution-19507.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19507>
+- [Age Distribution in ZIP Code 19508 (Birdsboro, PA): 19.1% Are 65 or Older](age-distribution-19508.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19508>
+- [Age Distribution in ZIP Code 19510 (Blandon, PA): 15.3% Are 65 or Older](age-distribution-19510.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19510>
+- [Age Distribution in ZIP Code 19512 (Boyertown, PA): 24.1% Are 65 or Older](age-distribution-19512.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19512>
+- [Age Distribution in ZIP Code 19518 (Douglassville, PA): 18.7% Are 65 or Older](age-distribution-19518.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19518>
+- [Age Distribution in ZIP Code 19520 (Elverson, PA): 30.3% Are 65 or Older](age-distribution-19520.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19520>
+- [Age Distribution in ZIP Code 19522 (Fleetwood, PA): 22.7% Are 65 or Older](age-distribution-19522.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19522>
+- [Age Distribution in ZIP Code 19525 (Gilbertsville, PA): 14.3% Are 65 or Older](age-distribution-19525.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19525>
+- [Age Distribution in ZIP Code 19526 (Hamburg, PA): 19.5% Are 65 or Older](age-distribution-19526.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19526>
+- [Age Distribution in ZIP Code 19529 (Kempton, PA): 28.2% Are 65 or Older](age-distribution-19529.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19529>
+- [Age Distribution in ZIP Code 19530 (Kutztown, PA): 15.4% Are 65 or Older](age-distribution-19530.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19530>
+- [Age Distribution in ZIP Code 19533 (Leesport, PA): 22.8% Are 65 or Older](age-distribution-19533.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19533>
+- [Age Distribution in ZIP Code 19534 (Lenhartsville, PA): 21.2% Are 65 or Older](age-distribution-19534.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19534>
+- [Age Distribution in ZIP Code 19539 (Mertztown, PA): 19.7% Are 65 or Older](age-distribution-19539.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19539>
+- [Age Distribution in ZIP Code 19540 (Mohnton, PA): 18.7% Are 65 or Older](age-distribution-19540.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19540>
+- [Age Distribution in ZIP Code 19541 (Mohrsville, PA): 16.7% Are 65 or Older](age-distribution-19541.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19541>
+- [Age Distribution in ZIP Code 19543 (Morgantown, PA): 12.1% Are 65 or Older](age-distribution-19543.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19543>
+- [Age Distribution in ZIP Code 19545 (New Berlinville, PA): 0.0% Are 65 or Older](age-distribution-19545.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19545>
+- [Age Distribution in ZIP Code 19547 (Oley, PA): 20.6% Are 65 or Older](age-distribution-19547.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19547>
+- [Age Distribution in ZIP Code 19551 (Robesonia, PA): 23.4% Are 65 or Older](age-distribution-19551.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19551>
+- [Age Distribution in ZIP Code 19555 (Shoemakersville, PA)](age-distribution-19555.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19555>
+- [Age Distribution in ZIP Code 19560 (Temple, PA): 17.4% Are 65 or Older](age-distribution-19560.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19560>
+- [Age Distribution in ZIP Code 19562 (Topton, PA): 31.5% Are 65 or Older](age-distribution-19562.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19562>
+- [Age Distribution in ZIP Code 19565 (Wernersville, PA): 23.1% Are 65 or Older](age-distribution-19565.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19565>
+- [Age Distribution in ZIP Code 19567 (Womelsdorf, PA): 18.2% Are 65 or Older](age-distribution-19567.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19567>
+- [Age Distribution in ZIP Code 19602 (Reading, PA): 9.2% Are 65 or Older](age-distribution-19602.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19602>
+- [Age Distribution in ZIP Code 19604 (Reading, PA): 8.6% Are 65 or Older](age-distribution-19604.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19604>
+- [Age Distribution in ZIP Code 19605 (Reading, PA): 19.5% Are 65 or Older](age-distribution-19605.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19605>
+- [Age Distribution in ZIP Code 19607 (Reading, PA): 20.1% Are 65 or Older](age-distribution-19607.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19607>
+- [Age Distribution in ZIP Code 19608 (Reading, PA): 18.6% Are 65 or Older](age-distribution-19608.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19608>
+- [Age Distribution in ZIP Code 19609 (Reading, PA): 16.9% Are 65 or Older](age-distribution-19609.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19609>
+- [Age Distribution in ZIP Code 19610 (Reading, PA): 27.1% Are 65 or Older](age-distribution-19610.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19610>
+- [Age Distribution in ZIP Code 19611 (Reading, PA): 15.5% Are 65 or Older](age-distribution-19611.md) — source: <https://www.aptologia.com/us/studies/age-distribution/19611>
+- [Age Distribution in ZIP Code 20106 (Amissville, VA): 22.1% Are 65 or Older](age-distribution-20106.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20106>
+- [Age Distribution in ZIP Code 20112 (Manassas, VA): 12.6% Are 65 or Older](age-distribution-20112.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20112>
+- [Age Distribution in ZIP Code 20115 (Marshall, VA): 20.5% Are 65 or Older](age-distribution-20115.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20115>
+- [Age Distribution in ZIP Code 20117 (Middleburg, VA): 26.6% Are 65 or Older](age-distribution-20117.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20117>
+- [Age Distribution in ZIP Code 20119 (Catlett, VA): 16.2% Are 65 or Older](age-distribution-20119.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20119>
+- [Age Distribution in ZIP Code 20121 (Centreville, VA): 8.5% Are 65 or Older](age-distribution-20121.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20121>
+- [Age Distribution in ZIP Code 20124 (Clifton, VA): 20.1% Are 65 or Older](age-distribution-20124.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20124>
+- [Age Distribution in ZIP Code 20129 (Paeonian Springs, VA)](age-distribution-20129.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20129>
+- [Age Distribution in ZIP Code 20132 (Purcellville, VA): 11.7% Are 65 or Older](age-distribution-20132.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20132>
+- [Age Distribution in ZIP Code 20135 (Bluemont, VA): 27.0% Are 65 or Older](age-distribution-20135.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20135>
+- [Age Distribution in ZIP Code 20136 (Bristow, VA): 8.5% Are 65 or Older](age-distribution-20136.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20136>
+- [Age Distribution in ZIP Code 20137 (Broad Run, VA): 22.3% Are 65 or Older](age-distribution-20137.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20137>
+- [Age Distribution in ZIP Code 20141 (Round Hill, VA): 10.7% Are 65 or Older](age-distribution-20141.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20141>
+- [Age Distribution in ZIP Code 20143 (Catharpin, VA): 20.0% Are 65 or Older](age-distribution-20143.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20143>
+- [Age Distribution in ZIP Code 20144 (Delaplane, VA): 36.0% Are 65 or Older](age-distribution-20144.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20144>
+- [Age Distribution in ZIP Code 20151 (Chantilly, VA): 13.6% Are 65 or Older](age-distribution-20151.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20151>
+- [Age Distribution in ZIP Code 20158 (Hamilton, VA): 21.9% Are 65 or Older](age-distribution-20158.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20158>
+- [Age Distribution in ZIP Code 20166 (Sterling, VA): 6.2% Are 65 or Older](age-distribution-20166.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20166>
+- [Age Distribution in ZIP Code 20169 (Haymarket, VA): 15.9% Are 65 or Older](age-distribution-20169.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20169>
+- [Age Distribution in ZIP Code 20180 (Lovettsville, VA): 16.1% Are 65 or Older](age-distribution-20180.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20180>
+- [Age Distribution in ZIP Code 20181 (Nokesville, VA): 14.5% Are 65 or Older](age-distribution-20181.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20181>
+- [Age Distribution in ZIP Code 20184 (Upperville, VA): 16.5% Are 65 or Older](age-distribution-20184.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20184>
+- [Age Distribution in ZIP Code 20186 (Warrenton, VA): 18.5% Are 65 or Older](age-distribution-20186.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20186>
+- [Age Distribution in ZIP Code 20187 (Warrenton, VA): 15.9% Are 65 or Older](age-distribution-20187.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20187>
+- [Age Distribution in ZIP Code 20190 (Reston, VA): 15.1% Are 65 or Older](age-distribution-20190.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20190>
+- [Age Distribution in ZIP Code 20191 (Reston, VA): 16.3% Are 65 or Older](age-distribution-20191.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20191>
+- [Age Distribution in ZIP Code 20194 (Reston, VA): 17.0% Are 65 or Older](age-distribution-20194.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20194>
+- [Age Distribution in ZIP Code 20197 (Waterford, VA): 20.2% Are 65 or Older](age-distribution-20197.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20197>
+- [Age Distribution in ZIP Code 20198 (The Plains, VA): 23.8% Are 65 or Older](age-distribution-20198.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20198>
+- [Age Distribution in ZIP Code 20601 (Waldorf, MD): 13.3% Are 65 or Older](age-distribution-20601.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20601>
+- [Age Distribution in ZIP Code 20602 (Waldorf, MD): 11.0% Are 65 or Older](age-distribution-20602.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20602>
+- [Age Distribution in ZIP Code 20607 (Accokeek, MD): 13.8% Are 65 or Older](age-distribution-20607.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20607>
+- [Age Distribution in ZIP Code 20608 (Aquasco, MD): 19.0% Are 65 or Older](age-distribution-20608.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20608>
+- [Age Distribution in ZIP Code 20609 (Avenue, MD): 29.0% Are 65 or Older](age-distribution-20609.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20609>
+- [Age Distribution in ZIP Code 20611 (Bel Alton, MD): 17.7% Are 65 or Older](age-distribution-20611.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20611>
+- [Age Distribution in ZIP Code 20613 (Brandywine, MD): 16.0% Are 65 or Older](age-distribution-20613.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20613>
+- [Age Distribution in ZIP Code 20616 (Bryans Road, MD): 9.2% Are 65 or Older](age-distribution-20616.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20616>
+- [Age Distribution in ZIP Code 20618 (Bushwood, MD): 31.6% Are 65 or Older](age-distribution-20618.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20618>
+- [Age Distribution in ZIP Code 20619 (California, MD): 11.8% Are 65 or Older](age-distribution-20619.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20619>
+- [Age Distribution in ZIP Code 20620 (Callaway, MD): 3.1% Are 65 or Older](age-distribution-20620.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20620>
+- [Age Distribution in ZIP Code 20621 (Chaptico, MD): 24.1% Are 65 or Older](age-distribution-20621.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20621>
+- [Age Distribution in ZIP Code 20622 (Charlotte Hall, MD): 18.7% Are 65 or Older](age-distribution-20622.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20622>
+- [Age Distribution in ZIP Code 20623 (Cheltenham, MD): 24.4% Are 65 or Older](age-distribution-20623.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20623>
+- [Age Distribution in ZIP Code 20624 (Clements, MD): 19.0% Are 65 or Older](age-distribution-20624.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20624>
+- [Age Distribution in ZIP Code 20625 (Cobb Island, MD): 4.7% Are 65 or Older](age-distribution-20625.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20625>
+- [Age Distribution in ZIP Code 20628 (Dameron, MD): 30.4% Are 65 or Older](age-distribution-20628.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20628>
+- [Age Distribution in ZIP Code 20629 (Dowell, MD): 40.3% Are 65 or Older](age-distribution-20629.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20629>
+- [Age Distribution in ZIP Code 20630 (Drayden, MD): 27.5% Are 65 or Older](age-distribution-20630.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20630>
+- [Age Distribution in ZIP Code 20634 (Great Mills, MD): 8.4% Are 65 or Older](age-distribution-20634.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20634>
+- [Age Distribution in ZIP Code 20636 (Hollywood, MD): 14.6% Are 65 or Older](age-distribution-20636.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20636>
+- [Age Distribution in ZIP Code 20637 (Hughesville, MD): 18.4% Are 65 or Older](age-distribution-20637.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20637>
+- [Age Distribution in ZIP Code 20639 (Huntingtown, MD): 15.7% Are 65 or Older](age-distribution-20639.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20639>
+- [Age Distribution in ZIP Code 20640 (Indian Head, MD): 13.8% Are 65 or Older](age-distribution-20640.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20640>
+- [Age Distribution in ZIP Code 20645 (Issue, MD): 23.3% Are 65 or Older](age-distribution-20645.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20645>
+- [Age Distribution in ZIP Code 20646 (La Plata, MD): 18.0% Are 65 or Older](age-distribution-20646.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20646>
+- [Age Distribution in ZIP Code 20650 (Leonardtown, MD): 12.5% Are 65 or Older](age-distribution-20650.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20650>
+- [Age Distribution in ZIP Code 20653 (Lexington Park, MD): 13.8% Are 65 or Older](age-distribution-20653.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20653>
+- [Age Distribution in ZIP Code 20657 (Lusby, MD): 12.8% Are 65 or Older](age-distribution-20657.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20657>
+- [Age Distribution in ZIP Code 20658 (Marbury, MD): 28.3% Are 65 or Older](age-distribution-20658.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20658>
+- [Age Distribution in ZIP Code 20659 (Mechanicsville, MD): 14.0% Are 65 or Older](age-distribution-20659.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20659>
+- [Age Distribution in ZIP Code 20662 (Nanjemoy, MD): 17.8% Are 65 or Older](age-distribution-20662.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20662>
+- [Age Distribution in ZIP Code 20664 (Newburg, MD): 22.3% Are 65 or Older](age-distribution-20664.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20664>
+- [Age Distribution in ZIP Code 20670 (Patuxent River, MD): 0.7% Are 65 or Older](age-distribution-20670.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20670>
+- [Age Distribution in ZIP Code 20674 (Piney Point, MD): 22.4% Are 65 or Older](age-distribution-20674.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20674>
+- [Age Distribution in ZIP Code 20675 (Pomfret, MD): 32.1% Are 65 or Older](age-distribution-20675.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20675>
+- [Age Distribution in ZIP Code 20676 (Port Republic, MD): 18.1% Are 65 or Older](age-distribution-20676.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20676>
+- [Age Distribution in ZIP Code 20677 (Port Tobacco, MD): 18.2% Are 65 or Older](age-distribution-20677.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20677>
+- [Age Distribution in ZIP Code 20678 (Prince Frederick, MD)](age-distribution-20678.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20678>
+- [Age Distribution in ZIP Code 20680 (Ridge, MD): 23.8% Are 65 or Older](age-distribution-20680.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20680>
+- [Age Distribution in ZIP Code 20684 (Saint Inigoes, MD): 20.6% Are 65 or Older](age-distribution-20684.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20684>
+- [Age Distribution in ZIP Code 20685 (Saint Leonard, MD): 16.5% Are 65 or Older](age-distribution-20685.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20685>
+- [Age Distribution in ZIP Code 20686 (Saint Marys City, MD)](age-distribution-20686.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20686>
+- [Age Distribution in ZIP Code 20688 (Solomons, MD): 46.7% Are 65 or Older](age-distribution-20688.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20688>
+- [Age Distribution in ZIP Code 20689 (Sunderland, MD): 12.5% Are 65 or Older](age-distribution-20689.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20689>
+- [Age Distribution in ZIP Code 20690 (Tall Timbers, MD): 26.4% Are 65 or Older](age-distribution-20690.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20690>
+- [Age Distribution in ZIP Code 20692 (Valley Lee, MD): 35.2% Are 65 or Older](age-distribution-20692.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20692>
+- [Age Distribution in ZIP Code 20693 (Welcome, MD): 12.2% Are 65 or Older](age-distribution-20693.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20693>
+- [Age Distribution in ZIP Code 20695 (White Plains, MD): 14.3% Are 65 or Older](age-distribution-20695.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20695>
+- [Age Distribution in ZIP Code 20701 (Annapolis Junction, MD)](age-distribution-20701.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20701>
+- [Age Distribution in ZIP Code 20705 (Beltsville, MD): 14.2% Are 65 or Older](age-distribution-20705.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20705>
+- [Age Distribution in ZIP Code 20708 (Laurel, MD): 11.3% Are 65 or Older](age-distribution-20708.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20708>
+- [Age Distribution in ZIP Code 20710 (Bladensburg, MD): 12.9% Are 65 or Older](age-distribution-20710.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20710>
+- [Age Distribution in ZIP Code 20711 (Lothian, MD): 18.8% Are 65 or Older](age-distribution-20711.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20711>
+- [Age Distribution in ZIP Code 20712 (Mount Rainier, MD): 14.6% Are 65 or Older](age-distribution-20712.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20712>
+- [Age Distribution in ZIP Code 20714 (North Beach, MD): 15.6% Are 65 or Older](age-distribution-20714.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20714>
+- [Age Distribution in ZIP Code 20715 (Bowie, MD): 17.3% Are 65 or Older](age-distribution-20715.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20715>
+- [Age Distribution in ZIP Code 20716 (Bowie, MD): 17.3% Are 65 or Older](age-distribution-20716.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20716>
+- [Age Distribution in ZIP Code 20720 (Bowie, MD): 15.6% Are 65 or Older](age-distribution-20720.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20720>
+- [Age Distribution in ZIP Code 20722 (Brentwood, MD): 12.4% Are 65 or Older](age-distribution-20722.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20722>
+- [Age Distribution in ZIP Code 20724 (Laurel, MD): 7.8% Are 65 or Older](age-distribution-20724.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20724>
+- [Age Distribution in ZIP Code 20732 (Chesapeake Beach, MD)](age-distribution-20732.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20732>
+- [Age Distribution in ZIP Code 20733 (Churchton, MD): 17.9% Are 65 or Older](age-distribution-20733.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20733>
+- [Age Distribution in ZIP Code 20736 (Owings, MD): 14.9% Are 65 or Older](age-distribution-20736.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20736>
+- [Age Distribution in ZIP Code 20737 (Riverdale, MD): 8.2% Are 65 or Older](age-distribution-20737.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20737>
+- [Age Distribution in ZIP Code 20742 (College Park, MD): 0.0% Are 65 or Older](age-distribution-20742.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20742>
+- [Age Distribution in ZIP Code 20745 (Oxon Hill, MD): 16.3% Are 65 or Older](age-distribution-20745.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20745>
+- [Age Distribution in ZIP Code 20746 (Suitland, MD): 13.7% Are 65 or Older](age-distribution-20746.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20746>
+- [Age Distribution in ZIP Code 20751 (Deale, MD): 18.0% Are 65 or Older](age-distribution-20751.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20751>
+- [Age Distribution in ZIP Code 20754 (Dunkirk, MD): 14.0% Are 65 or Older](age-distribution-20754.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20754>
+- [Age Distribution in ZIP Code 20755 (Fort George G Meade, MD)](age-distribution-20755.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20755>
+- [Age Distribution in ZIP Code 20758 (Friendship, MD): 15.1% Are 65 or Older](age-distribution-20758.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20758>
+- [Age Distribution in ZIP Code 20759 (Fulton, MD): 8.4% Are 65 or Older](age-distribution-20759.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20759>
+- [Age Distribution in ZIP Code 20762 (Andrews Air Force Base, MD)](age-distribution-20762.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20762>
+- [Age Distribution in ZIP Code 20763 (Savage, MD): 5.3% Are 65 or Older](age-distribution-20763.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20763>
+- [Age Distribution in ZIP Code 20764 (Shady Side, MD): 22.1% Are 65 or Older](age-distribution-20764.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20764>
+- [Age Distribution in ZIP Code 20765 (Galesville, MD): 39.2% Are 65 or Older](age-distribution-20765.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20765>
+- [Age Distribution in ZIP Code 20769 (Glenn Dale, MD): 22.1% Are 65 or Older](age-distribution-20769.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20769>
+- [Age Distribution in ZIP Code 20770 (Greenbelt, MD): 13.7% Are 65 or Older](age-distribution-20770.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20770>
+- [Age Distribution in ZIP Code 20776 (Harwood, MD): 23.2% Are 65 or Older](age-distribution-20776.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20776>
+- [Age Distribution in ZIP Code 20777 (Highland, MD): 19.6% Are 65 or Older](age-distribution-20777.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20777>
+- [Age Distribution in ZIP Code 20778 (West River, MD): 16.0% Are 65 or Older](age-distribution-20778.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20778>
+- [Age Distribution in ZIP Code 20779 (Tracys Landing, MD): 22.5% Are 65 or Older](age-distribution-20779.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20779>
+- [Age Distribution in ZIP Code 20781 (Hyattsville, MD): 12.9% Are 65 or Older](age-distribution-20781.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20781>
+- [Age Distribution in ZIP Code 20794 (Jessup, MD): 7.5% Are 65 or Older](age-distribution-20794.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20794>
+- [Age Distribution in ZIP Code 20815 (Chevy Chase, MD): 25.0% Are 65 or Older](age-distribution-20815.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20815>
+- [Age Distribution in ZIP Code 20816 (Bethesda, MD): 18.8% Are 65 or Older](age-distribution-20816.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20816>
+- [Age Distribution in ZIP Code 20818 (Cabin John, MD): 23.6% Are 65 or Older](age-distribution-20818.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20818>
+- [Age Distribution in ZIP Code 20832 (Olney, MD): 15.4% Are 65 or Older](age-distribution-20832.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20832>
+- [Age Distribution in ZIP Code 20833 (Brookeville, MD): 20.5% Are 65 or Older](age-distribution-20833.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20833>
+- [Age Distribution in ZIP Code 20837 (Poolesville, MD): 17.3% Are 65 or Older](age-distribution-20837.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20837>
+- [Age Distribution in ZIP Code 20841 (Boyds, MD): 19.3% Are 65 or Older](age-distribution-20841.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20841>
+- [Age Distribution in ZIP Code 20842 (Dickerson, MD): 14.5% Are 65 or Older](age-distribution-20842.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20842>
+- [Age Distribution in ZIP Code 20851 (Rockville, MD): 13.1% Are 65 or Older](age-distribution-20851.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20851>
+- [Age Distribution in ZIP Code 20855 (Derwood, MD): 19.6% Are 65 or Older](age-distribution-20855.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20855>
+- [Age Distribution in ZIP Code 20860 (Sandy Spring, MD): 32.5% Are 65 or Older](age-distribution-20860.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20860>
+- [Age Distribution in ZIP Code 20861 (Ashton, MD): 30.5% Are 65 or Older](age-distribution-20861.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20861>
+- [Age Distribution in ZIP Code 20866 (Burtonsville, MD): 17.1% Are 65 or Older](age-distribution-20866.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20866>
+- [Age Distribution in ZIP Code 20871 (Clarksburg, MD): 9.0% Are 65 or Older](age-distribution-20871.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20871>
+- [Age Distribution in ZIP Code 20872 (Damascus, MD): 17.1% Are 65 or Older](age-distribution-20872.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20872>
+- [Age Distribution in ZIP Code 20876 (Germantown, MD): 11.9% Are 65 or Older](age-distribution-20876.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20876>
+- [Age Distribution in ZIP Code 20879 (Gaithersburg, MD): 14.9% Are 65 or Older](age-distribution-20879.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20879>
+- [Age Distribution in ZIP Code 20880 (Washington Grove, MD)](age-distribution-20880.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20880>
+- [Age Distribution in ZIP Code 20882 (Gaithersburg, MD): 19.5% Are 65 or Older](age-distribution-20882.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20882>
+- [Age Distribution in ZIP Code 20889 (Bethesda, MD): 0.0% Are 65 or Older](age-distribution-20889.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20889>
+- [Age Distribution in ZIP Code 20895 (Kensington, MD): 18.7% Are 65 or Older](age-distribution-20895.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20895>
+- [Age Distribution in ZIP Code 20896 (Garrett Park, MD): 23.2% Are 65 or Older](age-distribution-20896.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20896>
+- [Age Distribution in ZIP Code 20903 (Silver Spring, MD): 11.6% Are 65 or Older](age-distribution-20903.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20903>
+- [Age Distribution in ZIP Code 20905 (Silver Spring, MD): 19.7% Are 65 or Older](age-distribution-20905.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20905>
+- [Age Distribution in ZIP Code 20912 (Takoma Park, MD): 11.7% Are 65 or Older](age-distribution-20912.md) — source: <https://www.aptologia.com/us/studies/age-distribution/20912>
+- [Age Distribution in ZIP Code 21001 (Aberdeen, MD): 15.3% Are 65 or Older](age-distribution-21001.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21001>
+- [Age Distribution in ZIP Code 21005 (Aberdeen Proving Ground, MD)](age-distribution-21005.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21005>
+- [Age Distribution in ZIP Code 21012 (Arnold, MD): 15.4% Are 65 or Older](age-distribution-21012.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21012>
+- [Age Distribution in ZIP Code 21013 (Baldwin, MD): 23.5% Are 65 or Older](age-distribution-21013.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21013>
+- [Age Distribution in ZIP Code 21015 (Bel Air, MD): 16.0% Are 65 or Older](age-distribution-21015.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21015>
+- [Age Distribution in ZIP Code 21017 (Belcamp, MD): 13.5% Are 65 or Older](age-distribution-21017.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21017>
+- [Age Distribution in ZIP Code 21028 (Churchville, MD): 20.1% Are 65 or Older](age-distribution-21028.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21028>
+- [Age Distribution in ZIP Code 21029 (Clarksville, MD): 12.8% Are 65 or Older](age-distribution-21029.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21029>
+- [Age Distribution in ZIP Code 21030 (Cockeysville, MD): 17.0% Are 65 or Older](age-distribution-21030.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21030>
+- [Age Distribution in ZIP Code 21032 (Crownsville, MD): 19.4% Are 65 or Older](age-distribution-21032.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21032>
+- [Age Distribution in ZIP Code 21034 (Darlington, MD): 21.2% Are 65 or Older](age-distribution-21034.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21034>
+- [Age Distribution in ZIP Code 21035 (Davidsonville, MD): 17.3% Are 65 or Older](age-distribution-21035.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21035>
+- [Age Distribution in ZIP Code 21036 (Dayton, MD): 25.2% Are 65 or Older](age-distribution-21036.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21036>
+- [Age Distribution in ZIP Code 21037 (Edgewater, MD): 17.4% Are 65 or Older](age-distribution-21037.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21037>
+- [Age Distribution in ZIP Code 21040 (Edgewood, MD): 14.2% Are 65 or Older](age-distribution-21040.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21040>
+- [Age Distribution in ZIP Code 21046 (Columbia, MD): 12.6% Are 65 or Older](age-distribution-21046.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21046>
+- [Age Distribution in ZIP Code 21047 (Fallston, MD): 19.9% Are 65 or Older](age-distribution-21047.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21047>
+- [Age Distribution in ZIP Code 21048 (Finksburg, MD): 17.4% Are 65 or Older](age-distribution-21048.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21048>
+- [Age Distribution in ZIP Code 21050 (Forest Hill, MD): 20.8% Are 65 or Older](age-distribution-21050.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21050>
+- [Age Distribution in ZIP Code 21053 (Freeland, MD): 24.0% Are 65 or Older](age-distribution-21053.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21053>
+- [Age Distribution in ZIP Code 21054 (Gambrills, MD): 15.5% Are 65 or Older](age-distribution-21054.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21054>
+- [Age Distribution in ZIP Code 21057 (Glen Arm, MD): 21.8% Are 65 or Older](age-distribution-21057.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21057>
+- [Age Distribution in ZIP Code 21074 (Hampstead, MD): 17.3% Are 65 or Older](age-distribution-21074.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21074>
+- [Age Distribution in ZIP Code 21076 (Hanover, MD): 11.1% Are 65 or Older](age-distribution-21076.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21076>
+- [Age Distribution in ZIP Code 21078 (Havre De Grace, MD): 22.9% Are 65 or Older](age-distribution-21078.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21078>
+- [Age Distribution in ZIP Code 21082 (Hydes, MD): 26.0% Are 65 or Older](age-distribution-21082.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21082>
+- [Age Distribution in ZIP Code 21084 (Jarrettsville, MD): 25.6% Are 65 or Older](age-distribution-21084.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21084>
+- [Age Distribution in ZIP Code 21085 (Joppa, MD): 20.7% Are 65 or Older](age-distribution-21085.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21085>
+- [Age Distribution in ZIP Code 21087 (Kingsville, MD): 27.4% Are 65 or Older](age-distribution-21087.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21087>
+- [Age Distribution in ZIP Code 21090 (Linthicum Heights, MD)](age-distribution-21090.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21090>
+- [Age Distribution in ZIP Code 21102 (Manchester, MD): 17.4% Are 65 or Older](age-distribution-21102.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21102>
+- [Age Distribution in ZIP Code 21104 (Marriottsville, MD): 18.1% Are 65 or Older](age-distribution-21104.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21104>
+- [Age Distribution in ZIP Code 21108 (Millersville, MD): 17.3% Are 65 or Older](age-distribution-21108.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21108>
+- [Age Distribution in ZIP Code 21111 (Monkton, MD): 23.8% Are 65 or Older](age-distribution-21111.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21111>
+- [Age Distribution in ZIP Code 21114 (Crofton, MD): 12.3% Are 65 or Older](age-distribution-21114.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21114>
+- [Age Distribution in ZIP Code 21120 (Parkton, MD): 16.6% Are 65 or Older](age-distribution-21120.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21120>
+- [Age Distribution in ZIP Code 21128 (Perry Hall, MD): 17.5% Are 65 or Older](age-distribution-21128.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21128>
+- [Age Distribution in ZIP Code 21131 (Phoenix, MD): 22.2% Are 65 or Older](age-distribution-21131.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21131>
+- [Age Distribution in ZIP Code 21132 (Pylesville, MD): 12.4% Are 65 or Older](age-distribution-21132.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21132>
+- [Age Distribution in ZIP Code 21140 (Riva, MD): 24.0% Are 65 or Older](age-distribution-21140.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21140>
+- [Age Distribution in ZIP Code 21146 (Severna Park, MD): 17.8% Are 65 or Older](age-distribution-21146.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21146>
+- [Age Distribution in ZIP Code 21152 (Sparks Glencoe, MD): 18.9% Are 65 or Older](age-distribution-21152.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21152>
+- [Age Distribution in ZIP Code 21154 (Street, MD): 23.2% Are 65 or Older](age-distribution-21154.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21154>
+- [Age Distribution in ZIP Code 21155 (Upperco, MD): 20.3% Are 65 or Older](age-distribution-21155.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21155>
+- [Age Distribution in ZIP Code 21158 (Westminster, MD): 19.0% Are 65 or Older](age-distribution-21158.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21158>
+- [Age Distribution in ZIP Code 21160 (Whiteford, MD): 16.6% Are 65 or Older](age-distribution-21160.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21160>
+- [Age Distribution in ZIP Code 21161 (White Hall, MD): 24.9% Are 65 or Older](age-distribution-21161.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21161>
+- [Age Distribution in ZIP Code 21162 (White Marsh, MD): 11.7% Are 65 or Older](age-distribution-21162.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21162>
+- [Age Distribution in ZIP Code 21163 (Woodstock, MD): 18.4% Are 65 or Older](age-distribution-21163.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21163>
+- [Age Distribution in ZIP Code 21201 (Baltimore, MD): 11.7% Are 65 or Older](age-distribution-21201.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21201>
+- [Age Distribution in ZIP Code 21202 (Baltimore, MD): 9.9% Are 65 or Older](age-distribution-21202.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21202>
+- [Age Distribution in ZIP Code 21204 (Towson, MD): 20.5% Are 65 or Older](age-distribution-21204.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21204>
+- [Age Distribution in ZIP Code 21205 (Baltimore, MD): 15.0% Are 65 or Older](age-distribution-21205.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21205>
+- [Age Distribution in ZIP Code 21209 (Baltimore, MD): 18.0% Are 65 or Older](age-distribution-21209.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21209>
+- [Age Distribution in ZIP Code 21210 (Baltimore, MD): 17.5% Are 65 or Older](age-distribution-21210.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21210>
+- [Age Distribution in ZIP Code 21211 (Baltimore, MD): 17.1% Are 65 or Older](age-distribution-21211.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21211>
+- [Age Distribution in ZIP Code 21213 (Baltimore, MD): 14.9% Are 65 or Older](age-distribution-21213.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21213>
+- [Age Distribution in ZIP Code 21214 (Baltimore, MD): 15.7% Are 65 or Older](age-distribution-21214.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21214>
+- [Age Distribution in ZIP Code 21216 (Baltimore, MD): 16.3% Are 65 or Older](age-distribution-21216.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21216>
+- [Age Distribution in ZIP Code 21217 (Baltimore, MD): 17.0% Are 65 or Older](age-distribution-21217.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21217>
+- [Age Distribution in ZIP Code 21219 (Sparrows Point, MD): 20.6% Are 65 or Older](age-distribution-21219.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21219>
+- [Age Distribution in ZIP Code 21223 (Baltimore, MD): 13.5% Are 65 or Older](age-distribution-21223.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21223>
+- [Age Distribution in ZIP Code 21226 (Curtis Bay, MD): 9.9% Are 65 or Older](age-distribution-21226.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21226>
+- [Age Distribution in ZIP Code 21231 (Baltimore, MD): 9.2% Are 65 or Older](age-distribution-21231.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21231>
+- [Age Distribution in ZIP Code 21239 (Baltimore, MD): 17.8% Are 65 or Older](age-distribution-21239.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21239>
+- [Age Distribution in ZIP Code 21250 (Baltimore, MD): 0.0% Are 65 or Older](age-distribution-21250.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21250>
+- [Age Distribution in ZIP Code 21252 (Towson, MD): 0.0% Are 65 or Older](age-distribution-21252.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21252>
+- [Age Distribution in ZIP Code 21286 (Towson, MD): 22.2% Are 65 or Older](age-distribution-21286.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21286>
+- [Age Distribution in ZIP Code 21402 (Annapolis, MD): 1.3% Are 65 or Older](age-distribution-21402.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21402>
+- [Age Distribution in ZIP Code 21409 (Annapolis, MD): 19.1% Are 65 or Older](age-distribution-21409.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21409>
+- [Age Distribution in ZIP Code 21520 (Accident, MD): 19.9% Are 65 or Older](age-distribution-21520.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21520>
+- [Age Distribution in ZIP Code 21521 (Barton, MD): 32.0% Are 65 or Older](age-distribution-21521.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21521>
+- [Age Distribution in ZIP Code 21524 (Corriganville, MD): 16.5% Are 65 or Older](age-distribution-21524.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21524>
+- [Age Distribution in ZIP Code 21529 (Ellerslie, MD): 30.9% Are 65 or Older](age-distribution-21529.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21529>
+- [Age Distribution in ZIP Code 21530 (Flintstone, MD): 27.0% Are 65 or Older](age-distribution-21530.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21530>
+- [Age Distribution in ZIP Code 21531 (Friendsville, MD): 22.8% Are 65 or Older](age-distribution-21531.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21531>
+- [Age Distribution in ZIP Code 21532 (Frostburg, MD): 16.6% Are 65 or Older](age-distribution-21532.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21532>
+- [Age Distribution in ZIP Code 21536 (Grantsville, MD): 24.4% Are 65 or Older](age-distribution-21536.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21536>
+- [Age Distribution in ZIP Code 21538 (Kitzmiller, MD): 12.1% Are 65 or Older](age-distribution-21538.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21538>
+- [Age Distribution in ZIP Code 21539 (Lonaconing, MD): 28.2% Are 65 or Older](age-distribution-21539.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21539>
+- [Age Distribution in ZIP Code 21541 (Mc Henry, MD): 20.2% Are 65 or Older](age-distribution-21541.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21541>
+- [Age Distribution in ZIP Code 21545 (Mount Savage, MD): 20.2% Are 65 or Older](age-distribution-21545.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21545>
+- [Age Distribution in ZIP Code 21550 (Oakland, MD): 25.1% Are 65 or Older](age-distribution-21550.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21550>
+- [Age Distribution in ZIP Code 21555 (Oldtown, MD): 16.2% Are 65 or Older](age-distribution-21555.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21555>
+- [Age Distribution in ZIP Code 21557 (Rawlings, MD): 20.8% Are 65 or Older](age-distribution-21557.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21557>
+- [Age Distribution in ZIP Code 21561 (Swanton, MD): 35.5% Are 65 or Older](age-distribution-21561.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21561>
+- [Age Distribution in ZIP Code 21562 (Westernport, MD): 19.9% Are 65 or Older](age-distribution-21562.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21562>
+- [Age Distribution in ZIP Code 21601 (Easton, MD): 28.3% Are 65 or Older](age-distribution-21601.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21601>
+- [Age Distribution in ZIP Code 21607 (Barclay, MD): 20.8% Are 65 or Older](age-distribution-21607.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21607>
+- [Age Distribution in ZIP Code 21613 (Cambridge, MD): 23.8% Are 65 or Older](age-distribution-21613.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21613>
+- [Age Distribution in ZIP Code 21617 (Centreville, MD): 18.6% Are 65 or Older](age-distribution-21617.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21617>
+- [Age Distribution in ZIP Code 21619 (Chester, MD): 23.1% Are 65 or Older](age-distribution-21619.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21619>
+- [Age Distribution in ZIP Code 21620 (Chestertown, MD): 25.4% Are 65 or Older](age-distribution-21620.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21620>
+- [Age Distribution in ZIP Code 21623 (Church Hill, MD): 14.8% Are 65 or Older](age-distribution-21623.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21623>
+- [Age Distribution in ZIP Code 21625 (Cordova, MD): 16.7% Are 65 or Older](age-distribution-21625.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21625>
+- [Age Distribution in ZIP Code 21629 (Denton, MD): 16.6% Are 65 or Older](age-distribution-21629.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21629>
+- [Age Distribution in ZIP Code 21631 (East New Market, MD)](age-distribution-21631.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21631>
+- [Age Distribution in ZIP Code 21632 (Federalsburg, MD): 16.2% Are 65 or Older](age-distribution-21632.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21632>
+- [Age Distribution in ZIP Code 21635 (Galena, MD): 29.0% Are 65 or Older](age-distribution-21635.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21635>
+- [Age Distribution in ZIP Code 21636 (Goldsboro, MD): 18.0% Are 65 or Older](age-distribution-21636.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21636>
+- [Age Distribution in ZIP Code 21638 (Grasonville, MD): 17.4% Are 65 or Older](age-distribution-21638.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21638>
+- [Age Distribution in ZIP Code 21639 (Greensboro, MD): 15.9% Are 65 or Older](age-distribution-21639.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21639>
+- [Age Distribution in ZIP Code 21640 (Henderson, MD): 24.8% Are 65 or Older](age-distribution-21640.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21640>
+- [Age Distribution in ZIP Code 21643 (Hurlock, MD): 22.5% Are 65 or Older](age-distribution-21643.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21643>
+- [Age Distribution in ZIP Code 21645 (Kennedyville, MD): 25.9% Are 65 or Older](age-distribution-21645.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21645>
+- [Age Distribution in ZIP Code 21649 (Marydel, MD): 16.2% Are 65 or Older](age-distribution-21649.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21649>
+- [Age Distribution in ZIP Code 21651 (Millington, MD): 17.2% Are 65 or Older](age-distribution-21651.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21651>
+- [Age Distribution in ZIP Code 21654 (Oxford, MD): 55.3% Are 65 or Older](age-distribution-21654.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21654>
+- [Age Distribution in ZIP Code 21655 (Preston, MD): 18.7% Are 65 or Older](age-distribution-21655.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21655>
+- [Age Distribution in ZIP Code 21657 (Queen Anne, MD): 37.7% Are 65 or Older](age-distribution-21657.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21657>
+- [Age Distribution in ZIP Code 21658 (Queenstown, MD): 24.2% Are 65 or Older](age-distribution-21658.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21658>
+- [Age Distribution in ZIP Code 21659 (Rhodesdale, MD): 20.2% Are 65 or Older](age-distribution-21659.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21659>
+- [Age Distribution in ZIP Code 21660 (Ridgely, MD): 15.6% Are 65 or Older](age-distribution-21660.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21660>
+- [Age Distribution in ZIP Code 21661 (Rock Hall, MD): 33.1% Are 65 or Older](age-distribution-21661.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21661>
+- [Age Distribution in ZIP Code 21662 (Royal Oak, MD): 22.0% Are 65 or Older](age-distribution-21662.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21662>
+- [Age Distribution in ZIP Code 21663 (Saint Michaels, MD): 33.4% Are 65 or Older](age-distribution-21663.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21663>
+- [Age Distribution in ZIP Code 21664 (Secretary, MD): 12.8% Are 65 or Older](age-distribution-21664.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21664>
+- [Age Distribution in ZIP Code 21666 (Stevensville, MD): 22.5% Are 65 or Older](age-distribution-21666.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21666>
+- [Age Distribution in ZIP Code 21668 (Sudlersville, MD): 17.7% Are 65 or Older](age-distribution-21668.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21668>
+- [Age Distribution in ZIP Code 21671 (Tilghman, MD): 31.5% Are 65 or Older](age-distribution-21671.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21671>
+- [Age Distribution in ZIP Code 21673 (Trappe, MD): 17.1% Are 65 or Older](age-distribution-21673.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21673>
+- [Age Distribution in ZIP Code 21678 (Worton, MD): 28.6% Are 65 or Older](age-distribution-21678.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21678>
+- [Age Distribution in ZIP Code 21704 (Frederick, MD): 10.9% Are 65 or Older](age-distribution-21704.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21704>
+- [Age Distribution in ZIP Code 21710 (Adamstown, MD): 23.6% Are 65 or Older](age-distribution-21710.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21710>
+- [Age Distribution in ZIP Code 21711 (Big Pool, MD): 21.9% Are 65 or Older](age-distribution-21711.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21711>
+- [Age Distribution in ZIP Code 21713 (Boonsboro, MD): 23.4% Are 65 or Older](age-distribution-21713.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21713>
+- [Age Distribution in ZIP Code 21716 (Brunswick, MD): 14.4% Are 65 or Older](age-distribution-21716.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21716>
+- [Age Distribution in ZIP Code 21719 (Cascade, MD): 18.3% Are 65 or Older](age-distribution-21719.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21719>
+- [Age Distribution in ZIP Code 21722 (Clear Spring, MD): 16.5% Are 65 or Older](age-distribution-21722.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21722>
+- [Age Distribution in ZIP Code 21723 (Cooksville, MD): 10.0% Are 65 or Older](age-distribution-21723.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21723>
+- [Age Distribution in ZIP Code 21727 (Emmitsburg, MD): 19.0% Are 65 or Older](age-distribution-21727.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21727>
+- [Age Distribution in ZIP Code 21733 (Fairplay, MD): 22.9% Are 65 or Older](age-distribution-21733.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21733>
+- [Age Distribution in ZIP Code 21734 (Funkstown, MD): 20.6% Are 65 or Older](age-distribution-21734.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21734>
+- [Age Distribution in ZIP Code 21737 (Glenelg, MD): 9.4% Are 65 or Older](age-distribution-21737.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21737>
+- [Age Distribution in ZIP Code 21738 (Glenwood, MD): 17.2% Are 65 or Older](age-distribution-21738.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21738>
+- [Age Distribution in ZIP Code 21746 (Hagerstown, MD): 3.6% Are 65 or Older](age-distribution-21746.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21746>
+- [Age Distribution in ZIP Code 21750 (Hancock, MD): 22.5% Are 65 or Older](age-distribution-21750.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21750>
+- [Age Distribution in ZIP Code 21754 (Ijamsville, MD): 16.3% Are 65 or Older](age-distribution-21754.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21754>
+- [Age Distribution in ZIP Code 21755 (Jefferson, MD): 19.5% Are 65 or Older](age-distribution-21755.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21755>
+- [Age Distribution in ZIP Code 21756 (Keedysville, MD): 16.0% Are 65 or Older](age-distribution-21756.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21756>
+- [Age Distribution in ZIP Code 21757 (Keymar, MD): 18.9% Are 65 or Older](age-distribution-21757.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21757>
+- [Age Distribution in ZIP Code 21758 (Knoxville, MD): 17.7% Are 65 or Older](age-distribution-21758.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21758>
+- [Age Distribution in ZIP Code 21766 (Little Orleans, MD): 14.1% Are 65 or Older](age-distribution-21766.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21766>
+- [Age Distribution in ZIP Code 21767 (Maugansville, MD): 37.8% Are 65 or Older](age-distribution-21767.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21767>
+- [Age Distribution in ZIP Code 21769 (Middletown, MD): 19.1% Are 65 or Older](age-distribution-21769.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21769>
+- [Age Distribution in ZIP Code 21770 (Monrovia, MD): 17.7% Are 65 or Older](age-distribution-21770.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21770>
+- [Age Distribution in ZIP Code 21773 (Myersville, MD): 16.6% Are 65 or Older](age-distribution-21773.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21773>
+- [Age Distribution in ZIP Code 21774 (New Market, MD): 9.4% Are 65 or Older](age-distribution-21774.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21774>
+- [Age Distribution in ZIP Code 21776 (New Windsor, MD): 20.8% Are 65 or Older](age-distribution-21776.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21776>
+- [Age Distribution in ZIP Code 21777 (Point Of Rocks, MD): 13.0% Are 65 or Older](age-distribution-21777.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21777>
+- [Age Distribution in ZIP Code 21778 (Rocky Ridge, MD): 33.7% Are 65 or Older](age-distribution-21778.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21778>
+- [Age Distribution in ZIP Code 21779 (Rohrersville, MD): 12.2% Are 65 or Older](age-distribution-21779.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21779>
+- [Age Distribution in ZIP Code 21780 (Sabillasville, MD): 17.0% Are 65 or Older](age-distribution-21780.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21780>
+- [Age Distribution in ZIP Code 21782 (Sharpsburg, MD): 22.4% Are 65 or Older](age-distribution-21782.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21782>
+- [Age Distribution in ZIP Code 21783 (Smithsburg, MD): 18.4% Are 65 or Older](age-distribution-21783.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21783>
+- [Age Distribution in ZIP Code 21787 (Taneytown, MD): 21.4% Are 65 or Older](age-distribution-21787.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21787>
+- [Age Distribution in ZIP Code 21788 (Thurmont, MD): 20.1% Are 65 or Older](age-distribution-21788.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21788>
+- [Age Distribution in ZIP Code 21791 (Union Bridge, MD): 19.2% Are 65 or Older](age-distribution-21791.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21791>
+- [Age Distribution in ZIP Code 21793 (Walkersville, MD): 14.9% Are 65 or Older](age-distribution-21793.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21793>
+- [Age Distribution in ZIP Code 21794 (West Friendship, MD)](age-distribution-21794.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21794>
+- [Age Distribution in ZIP Code 21795 (Williamsport, MD): 20.1% Are 65 or Older](age-distribution-21795.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21795>
+- [Age Distribution in ZIP Code 21797 (Woodbine, MD): 16.0% Are 65 or Older](age-distribution-21797.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21797>
+- [Age Distribution in ZIP Code 21798 (Woodsboro, MD): 13.4% Are 65 or Older](age-distribution-21798.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21798>
+- [Age Distribution in ZIP Code 21801 (Salisbury, MD): 18.5% Are 65 or Older](age-distribution-21801.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21801>
+- [Age Distribution in ZIP Code 21811 (Berlin, MD): 34.9% Are 65 or Older](age-distribution-21811.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21811>
+- [Age Distribution in ZIP Code 21813 (Bishopville, MD): 25.3% Are 65 or Older](age-distribution-21813.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21813>
+- [Age Distribution in ZIP Code 21817 (Crisfield, MD): 25.9% Are 65 or Older](age-distribution-21817.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21817>
+- [Age Distribution in ZIP Code 21821 (Deal Island, MD): 30.0% Are 65 or Older](age-distribution-21821.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21821>
+- [Age Distribution in ZIP Code 21822 (Eden, MD): 16.7% Are 65 or Older](age-distribution-21822.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21822>
+- [Age Distribution in ZIP Code 21826 (Fruitland, MD): 13.1% Are 65 or Older](age-distribution-21826.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21826>
+- [Age Distribution in ZIP Code 21830 (Hebron, MD): 12.0% Are 65 or Older](age-distribution-21830.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21830>
+- [Age Distribution in ZIP Code 21837 (Mardela Springs, MD)](age-distribution-21837.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21837>
+- [Age Distribution in ZIP Code 21838 (Marion Station, MD): 13.4% Are 65 or Older](age-distribution-21838.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21838>
+- [Age Distribution in ZIP Code 21840 (Nanticoke, MD): 27.1% Are 65 or Older](age-distribution-21840.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21840>
+- [Age Distribution in ZIP Code 21841 (Newark, MD): 19.2% Are 65 or Older](age-distribution-21841.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21841>
+- [Age Distribution in ZIP Code 21842 (Ocean City, MD): 27.4% Are 65 or Older](age-distribution-21842.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21842>
+- [Age Distribution in ZIP Code 21849 (Parsonsburg, MD): 19.7% Are 65 or Older](age-distribution-21849.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21849>
+- [Age Distribution in ZIP Code 21850 (Pittsville, MD): 21.6% Are 65 or Older](age-distribution-21850.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21850>
+- [Age Distribution in ZIP Code 21851 (Pocomoke City, MD): 20.8% Are 65 or Older](age-distribution-21851.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21851>
+- [Age Distribution in ZIP Code 21853 (Princess Anne, MD): 14.5% Are 65 or Older](age-distribution-21853.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21853>
+- [Age Distribution in ZIP Code 21856 (Quantico, MD): 17.6% Are 65 or Older](age-distribution-21856.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21856>
+- [Age Distribution in ZIP Code 21861 (Sharptown, MD): 19.1% Are 65 or Older](age-distribution-21861.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21861>
+- [Age Distribution in ZIP Code 21863 (Snow Hill, MD): 23.6% Are 65 or Older](age-distribution-21863.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21863>
+- [Age Distribution in ZIP Code 21864 (Stockton, MD): 21.0% Are 65 or Older](age-distribution-21864.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21864>
+- [Age Distribution in ZIP Code 21869 (Vienna, MD): 24.1% Are 65 or Older](age-distribution-21869.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21869>
+- [Age Distribution in ZIP Code 21871 (Westover, MD): 40.6% Are 65 or Older](age-distribution-21871.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21871>
+- [Age Distribution in ZIP Code 21872 (Whaleyville, MD): 12.0% Are 65 or Older](age-distribution-21872.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21872>
+- [Age Distribution in ZIP Code 21874 (Willards, MD): 13.8% Are 65 or Older](age-distribution-21874.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21874>
+- [Age Distribution in ZIP Code 21875 (Delmar, MD): 16.8% Are 65 or Older](age-distribution-21875.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21875>
+- [Age Distribution in ZIP Code 21890 (Westover, MD): 2.9% Are 65 or Older](age-distribution-21890.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21890>
+- [Age Distribution in ZIP Code 21901 (North East, MD): 12.7% Are 65 or Older](age-distribution-21901.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21901>
+- [Age Distribution in ZIP Code 21903 (Perryville, MD): 18.5% Are 65 or Older](age-distribution-21903.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21903>
+- [Age Distribution in ZIP Code 21904 (Port Deposit, MD): 13.3% Are 65 or Older](age-distribution-21904.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21904>
+- [Age Distribution in ZIP Code 21911 (Rising Sun, MD): 16.6% Are 65 or Older](age-distribution-21911.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21911>
+- [Age Distribution in ZIP Code 21912 (Warwick, MD): 33.3% Are 65 or Older](age-distribution-21912.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21912>
+- [Age Distribution in ZIP Code 21913 (Cecilton, MD): 14.4% Are 65 or Older](age-distribution-21913.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21913>
+- [Age Distribution in ZIP Code 21914 (Charlestown, MD): 27.2% Are 65 or Older](age-distribution-21914.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21914>
+- [Age Distribution in ZIP Code 21915 (Chesapeake City, MD)](age-distribution-21915.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21915>
+- [Age Distribution in ZIP Code 21917 (Colora, MD): 15.9% Are 65 or Older](age-distribution-21917.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21917>
+- [Age Distribution in ZIP Code 21918 (Conowingo, MD): 22.4% Are 65 or Older](age-distribution-21918.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21918>
+- [Age Distribution in ZIP Code 21919 (Earleville, MD): 25.2% Are 65 or Older](age-distribution-21919.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21919>
+- [Age Distribution in ZIP Code 21920 (Elk Mills, MD): 16.8% Are 65 or Older](age-distribution-21920.md) — source: <https://www.aptologia.com/us/studies/age-distribution/21920>
+- [Age Distribution in ZIP Code 22025 (Dumfries, VA): 16.6% Are 65 or Older](age-distribution-22025.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22025>
+- [Age Distribution in ZIP Code 22026 (Dumfries, VA): 6.1% Are 65 or Older](age-distribution-22026.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22026>
+- [Age Distribution in ZIP Code 22027 (Dunn Loring, VA): 28.1% Are 65 or Older](age-distribution-22027.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22027>
+- [Age Distribution in ZIP Code 22032 (Fairfax, VA): 17.9% Are 65 or Older](age-distribution-22032.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22032>
+- [Age Distribution in ZIP Code 22039 (Fairfax Station, VA)](age-distribution-22039.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22039>
+- [Age Distribution in ZIP Code 22041 (Falls Church, VA): 16.6% Are 65 or Older](age-distribution-22041.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22041>
+- [Age Distribution in ZIP Code 22043 (Falls Church, VA): 13.0% Are 65 or Older](age-distribution-22043.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22043>
+- [Age Distribution in ZIP Code 22044 (Falls Church, VA): 17.6% Are 65 or Older](age-distribution-22044.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22044>
+- [Age Distribution in ZIP Code 22046 (Falls Church, VA): 16.0% Are 65 or Older](age-distribution-22046.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22046>
+- [Age Distribution in ZIP Code 22060 (Fort Belvoir, VA): 7.3% Are 65 or Older](age-distribution-22060.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22060>
+- [Age Distribution in ZIP Code 22066 (Great Falls, VA): 18.8% Are 65 or Older](age-distribution-22066.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22066>
+- [Age Distribution in ZIP Code 22101 (Mc Lean, VA): 20.9% Are 65 or Older](age-distribution-22101.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22101>
+- [Age Distribution in ZIP Code 22102 (Mc Lean, VA): 15.7% Are 65 or Older](age-distribution-22102.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22102>
+- [Age Distribution in ZIP Code 22124 (Oakton, VA): 18.7% Are 65 or Older](age-distribution-22124.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22124>
+- [Age Distribution in ZIP Code 22125 (Occoquan, VA): 11.2% Are 65 or Older](age-distribution-22125.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22125>
+- [Age Distribution in ZIP Code 22134 (Quantico, VA): 0.8% Are 65 or Older](age-distribution-22134.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22134>
+- [Age Distribution in ZIP Code 22150 (Springfield, VA): 21.6% Are 65 or Older](age-distribution-22150.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22150>
+- [Age Distribution in ZIP Code 22151 (Springfield, VA): 19.2% Are 65 or Older](age-distribution-22151.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22151>
+- [Age Distribution in ZIP Code 22152 (Springfield, VA): 15.5% Are 65 or Older](age-distribution-22152.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22152>
+- [Age Distribution in ZIP Code 22153 (Springfield, VA): 16.3% Are 65 or Older](age-distribution-22153.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22153>
+- [Age Distribution in ZIP Code 22172 (Triangle, VA): 8.4% Are 65 or Older](age-distribution-22172.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22172>
+- [Age Distribution in ZIP Code 22180 (Vienna, VA): 13.4% Are 65 or Older](age-distribution-22180.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22180>
+- [Age Distribution in ZIP Code 22181 (Vienna, VA): 18.6% Are 65 or Older](age-distribution-22181.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22181>
+- [Age Distribution in ZIP Code 22182 (Vienna, VA): 17.1% Are 65 or Older](age-distribution-22182.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22182>
+- [Age Distribution in ZIP Code 22202 (Arlington, VA): 12.0% Are 65 or Older](age-distribution-22202.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22202>
+- [Age Distribution in ZIP Code 22203 (Arlington, VA): 12.8% Are 65 or Older](age-distribution-22203.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22203>
+- [Age Distribution in ZIP Code 22205 (Arlington, VA): 17.4% Are 65 or Older](age-distribution-22205.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22205>
+- [Age Distribution in ZIP Code 22206 (Arlington, VA): 9.5% Are 65 or Older](age-distribution-22206.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22206>
+- [Age Distribution in ZIP Code 22209 (Arlington, VA): 12.1% Are 65 or Older](age-distribution-22209.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22209>
+- [Age Distribution in ZIP Code 22211 (Fort Myer, VA): 0.0% Are 65 or Older](age-distribution-22211.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22211>
+- [Age Distribution in ZIP Code 22213 (Arlington, VA): 10.2% Are 65 or Older](age-distribution-22213.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22213>
+- [Age Distribution in ZIP Code 22301 (Alexandria, VA): 10.8% Are 65 or Older](age-distribution-22301.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22301>
+- [Age Distribution in ZIP Code 22302 (Alexandria, VA): 14.6% Are 65 or Older](age-distribution-22302.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22302>
+- [Age Distribution in ZIP Code 22303 (Alexandria, VA): 11.4% Are 65 or Older](age-distribution-22303.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22303>
+- [Age Distribution in ZIP Code 22305 (Alexandria, VA): 8.4% Are 65 or Older](age-distribution-22305.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22305>
+- [Age Distribution in ZIP Code 22306 (Alexandria, VA): 13.5% Are 65 or Older](age-distribution-22306.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22306>
+- [Age Distribution in ZIP Code 22307 (Alexandria, VA): 22.0% Are 65 or Older](age-distribution-22307.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22307>
+- [Age Distribution in ZIP Code 22308 (Alexandria, VA): 19.6% Are 65 or Older](age-distribution-22308.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22308>
+- [Age Distribution in ZIP Code 22310 (Alexandria, VA): 15.3% Are 65 or Older](age-distribution-22310.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22310>
+- [Age Distribution in ZIP Code 22311 (Alexandria, VA): 11.8% Are 65 or Older](age-distribution-22311.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22311>
+- [Age Distribution in ZIP Code 22312 (Alexandria, VA): 11.7% Are 65 or Older](age-distribution-22312.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22312>
+- [Age Distribution in ZIP Code 22315 (Alexandria, VA): 15.9% Are 65 or Older](age-distribution-22315.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22315>
+- [Age Distribution in ZIP Code 22401 (Fredericksburg, VA): 11.5% Are 65 or Older](age-distribution-22401.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22401>
+- [Age Distribution in ZIP Code 22406 (Fredericksburg, VA): 16.5% Are 65 or Older](age-distribution-22406.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22406>
+- [Age Distribution in ZIP Code 22408 (Fredericksburg, VA): 11.4% Are 65 or Older](age-distribution-22408.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22408>
+- [Age Distribution in ZIP Code 22427 (Bowling Green, VA): 13.3% Are 65 or Older](age-distribution-22427.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22427>
+- [Age Distribution in ZIP Code 22435 (Callao, VA): 24.3% Are 65 or Older](age-distribution-22435.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22435>
+- [Age Distribution in ZIP Code 22436 (Caret, VA): 54.0% Are 65 or Older](age-distribution-22436.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22436>
+- [Age Distribution in ZIP Code 22437 (Center Cross, VA): 26.6% Are 65 or Older](age-distribution-22437.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22437>
+- [Age Distribution in ZIP Code 22443 (Colonial Beach, VA): 23.8% Are 65 or Older](age-distribution-22443.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22443>
+- [Age Distribution in ZIP Code 22448 (Dahlgren, VA): 0.3% Are 65 or Older](age-distribution-22448.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22448>
+- [Age Distribution in ZIP Code 22454 (Dunnsville, VA): 20.5% Are 65 or Older](age-distribution-22454.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22454>
+- [Age Distribution in ZIP Code 22460 (Farnham, VA): 24.2% Are 65 or Older](age-distribution-22460.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22460>
+- [Age Distribution in ZIP Code 22469 (Hague, VA): 27.3% Are 65 or Older](age-distribution-22469.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22469>
+- [Age Distribution in ZIP Code 22472 (Haynesville, VA): 2.4% Are 65 or Older](age-distribution-22472.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22472>
+- [Age Distribution in ZIP Code 22473 (Heathsville, VA): 33.9% Are 65 or Older](age-distribution-22473.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22473>
+- [Age Distribution in ZIP Code 22480 (Irvington, VA): 68.3% Are 65 or Older](age-distribution-22480.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22480>
+- [Age Distribution in ZIP Code 22482 (Kilmarnock, VA): 52.2% Are 65 or Older](age-distribution-22482.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22482>
+- [Age Distribution in ZIP Code 22485 (King George, VA): 14.7% Are 65 or Older](age-distribution-22485.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22485>
+- [Age Distribution in ZIP Code 22488 (Kinsale, VA): 35.5% Are 65 or Older](age-distribution-22488.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22488>
+- [Age Distribution in ZIP Code 22503 (Lancaster, VA): 31.6% Are 65 or Older](age-distribution-22503.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22503>
+- [Age Distribution in ZIP Code 22508 (Locust Grove, VA): 23.6% Are 65 or Older](age-distribution-22508.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22508>
+- [Age Distribution in ZIP Code 22511 (Lottsburg, VA): 47.3% Are 65 or Older](age-distribution-22511.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22511>
+- [Age Distribution in ZIP Code 22514 (Milford, VA): 27.2% Are 65 or Older](age-distribution-22514.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22514>
+- [Age Distribution in ZIP Code 22520 (Montross, VA): 28.6% Are 65 or Older](age-distribution-22520.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22520>
+- [Age Distribution in ZIP Code 22534 (Partlow, VA): 11.6% Are 65 or Older](age-distribution-22534.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22534>
+- [Age Distribution in ZIP Code 22539 (Reedville, VA): 48.6% Are 65 or Older](age-distribution-22539.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22539>
+- [Age Distribution in ZIP Code 22542 (Rhoadesville, VA): 20.3% Are 65 or Older](age-distribution-22542.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22542>
+- [Age Distribution in ZIP Code 22546 (Ruther Glen, VA): 14.9% Are 65 or Older](age-distribution-22546.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22546>
+- [Age Distribution in ZIP Code 22551 (Spotsylvania, VA): 17.2% Are 65 or Older](age-distribution-22551.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22551>
+- [Age Distribution in ZIP Code 22553 (Spotsylvania, VA): 13.1% Are 65 or Older](age-distribution-22553.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22553>
+- [Age Distribution in ZIP Code 22556 (Stafford, VA): 9.7% Are 65 or Older](age-distribution-22556.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22556>
+- [Age Distribution in ZIP Code 22560 (Tappahannock, VA): 20.7% Are 65 or Older](age-distribution-22560.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22560>
+- [Age Distribution in ZIP Code 22567 (Unionville, VA): 18.3% Are 65 or Older](age-distribution-22567.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22567>
+- [Age Distribution in ZIP Code 22572 (Warsaw, VA): 22.9% Are 65 or Older](age-distribution-22572.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22572>
+- [Age Distribution in ZIP Code 22576 (Weems, VA): 38.5% Are 65 or Older](age-distribution-22576.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22576>
+- [Age Distribution in ZIP Code 22578 (White Stone, VA): 36.4% Are 65 or Older](age-distribution-22578.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22578>
+- [Age Distribution in ZIP Code 22580 (Woodford, VA): 18.3% Are 65 or Older](age-distribution-22580.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22580>
+- [Age Distribution in ZIP Code 22601 (Winchester, VA): 16.9% Are 65 or Older](age-distribution-22601.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22601>
+- [Age Distribution in ZIP Code 22602 (Winchester, VA): 16.6% Are 65 or Older](age-distribution-22602.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22602>
+- [Age Distribution in ZIP Code 22603 (Winchester, VA): 27.6% Are 65 or Older](age-distribution-22603.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22603>
+- [Age Distribution in ZIP Code 22610 (Bentonville, VA): 22.0% Are 65 or Older](age-distribution-22610.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22610>
+- [Age Distribution in ZIP Code 22611 (Berryville, VA): 20.3% Are 65 or Older](age-distribution-22611.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22611>
+- [Age Distribution in ZIP Code 22620 (Boyce, VA): 29.7% Are 65 or Older](age-distribution-22620.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22620>
+- [Age Distribution in ZIP Code 22623 (Chester Gap, VA): 18.7% Are 65 or Older](age-distribution-22623.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22623>
+- [Age Distribution in ZIP Code 22624 (Clear Brook, VA): 12.6% Are 65 or Older](age-distribution-22624.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22624>
+- [Age Distribution in ZIP Code 22625 (Cross Junction, VA): 22.3% Are 65 or Older](age-distribution-22625.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22625>
+- [Age Distribution in ZIP Code 22627 (Flint Hill, VA): 21.1% Are 65 or Older](age-distribution-22627.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22627>
+- [Age Distribution in ZIP Code 22637 (Gore, VA): 19.7% Are 65 or Older](age-distribution-22637.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22637>
+- [Age Distribution in ZIP Code 22639 (Hume, VA): 29.2% Are 65 or Older](age-distribution-22639.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22639>
+- [Age Distribution in ZIP Code 22640 (Huntly, VA): 12.9% Are 65 or Older](age-distribution-22640.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22640>
+- [Age Distribution in ZIP Code 22642 (Linden, VA): 14.1% Are 65 or Older](age-distribution-22642.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22642>
+- [Age Distribution in ZIP Code 22644 (Maurertown, VA): 22.3% Are 65 or Older](age-distribution-22644.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22644>
+- [Age Distribution in ZIP Code 22645 (Middletown, VA): 19.9% Are 65 or Older](age-distribution-22645.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22645>
+- [Age Distribution in ZIP Code 22650 (Rileyville, VA): 30.1% Are 65 or Older](age-distribution-22650.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22650>
+- [Age Distribution in ZIP Code 22652 (Fort Valley, VA): 24.5% Are 65 or Older](age-distribution-22652.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22652>
+- [Age Distribution in ZIP Code 22654 (Star Tannery, VA): 35.1% Are 65 or Older](age-distribution-22654.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22654>
+- [Age Distribution in ZIP Code 22655 (Stephens City, VA): 14.0% Are 65 or Older](age-distribution-22655.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22655>
+- [Age Distribution in ZIP Code 22656 (Stephenson, VA): 15.1% Are 65 or Older](age-distribution-22656.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22656>
+- [Age Distribution in ZIP Code 22657 (Strasburg, VA): 17.5% Are 65 or Older](age-distribution-22657.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22657>
+- [Age Distribution in ZIP Code 22660 (Toms Brook, VA): 20.9% Are 65 or Older](age-distribution-22660.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22660>
+- [Age Distribution in ZIP Code 22663 (White Post, VA): 20.8% Are 65 or Older](age-distribution-22663.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22663>
+- [Age Distribution in ZIP Code 22664 (Woodstock, VA): 17.8% Are 65 or Older](age-distribution-22664.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22664>
+- [Age Distribution in ZIP Code 22709 (Aroda, VA): 35.9% Are 65 or Older](age-distribution-22709.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22709>
+- [Age Distribution in ZIP Code 22712 (Bealeton, VA): 9.7% Are 65 or Older](age-distribution-22712.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22712>
+- [Age Distribution in ZIP Code 22713 (Boston, VA): 21.3% Are 65 or Older](age-distribution-22713.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22713>
+- [Age Distribution in ZIP Code 22714 (Brandy Station, VA): 14.3% Are 65 or Older](age-distribution-22714.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22714>
+- [Age Distribution in ZIP Code 22715 (Brightwood, VA): 21.0% Are 65 or Older](age-distribution-22715.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22715>
+- [Age Distribution in ZIP Code 22716 (Castleton, VA): 35.3% Are 65 or Older](age-distribution-22716.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22716>
+- [Age Distribution in ZIP Code 22718 (Elkwood, VA): 22.6% Are 65 or Older](age-distribution-22718.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22718>
+- [Age Distribution in ZIP Code 22720 (Goldvein, VA): 12.7% Are 65 or Older](age-distribution-22720.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22720>
+- [Age Distribution in ZIP Code 22724 (Jeffersonton, VA): 11.1% Are 65 or Older](age-distribution-22724.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22724>
+- [Age Distribution in ZIP Code 22726 (Lignum, VA): 12.3% Are 65 or Older](age-distribution-22726.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22726>
+- [Age Distribution in ZIP Code 22727 (Madison, VA): 24.7% Are 65 or Older](age-distribution-22727.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22727>
+- [Age Distribution in ZIP Code 22728 (Midland, VA): 19.6% Are 65 or Older](age-distribution-22728.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22728>
+- [Age Distribution in ZIP Code 22729 (Mitchells, VA): 5.1% Are 65 or Older](age-distribution-22729.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22729>
+- [Age Distribution in ZIP Code 22733 (Rapidan, VA): 20.2% Are 65 or Older](age-distribution-22733.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22733>
+- [Age Distribution in ZIP Code 22734 (Remington, VA): 9.7% Are 65 or Older](age-distribution-22734.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22734>
+- [Age Distribution in ZIP Code 22735 (Reva, VA): 13.8% Are 65 or Older](age-distribution-22735.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22735>
+- [Age Distribution in ZIP Code 22736 (Richardsville, VA): 4.5% Are 65 or Older](age-distribution-22736.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22736>
+- [Age Distribution in ZIP Code 22737 (Rixeyville, VA): 21.2% Are 65 or Older](age-distribution-22737.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22737>
+- [Age Distribution in ZIP Code 22738 (Rochelle, VA): 23.1% Are 65 or Older](age-distribution-22738.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22738>
+- [Age Distribution in ZIP Code 22740 (Sperryville, VA): 49.4% Are 65 or Older](age-distribution-22740.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22740>
+- [Age Distribution in ZIP Code 22742 (Sumerduck, VA): 19.5% Are 65 or Older](age-distribution-22742.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22742>
+- [Age Distribution in ZIP Code 22746 (Viewtown, VA): 0.0% Are 65 or Older](age-distribution-22746.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22746>
+- [Age Distribution in ZIP Code 22747 (Washington, VA): 38.4% Are 65 or Older](age-distribution-22747.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22747>
+- [Age Distribution in ZIP Code 22802 (Harrisonburg, VA): 15.4% Are 65 or Older](age-distribution-22802.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22802>
+- [Age Distribution in ZIP Code 22807 (Harrisonburg, VA): 0.0% Are 65 or Older](age-distribution-22807.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22807>
+- [Age Distribution in ZIP Code 22810 (Basye, VA): 75.2% Are 65 or Older](age-distribution-22810.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22810>
+- [Age Distribution in ZIP Code 22812 (Bridgewater, VA): 19.2% Are 65 or Older](age-distribution-22812.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22812>
+- [Age Distribution in ZIP Code 22815 (Broadway, VA): 19.7% Are 65 or Older](age-distribution-22815.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22815>
+- [Age Distribution in ZIP Code 22821 (Dayton, VA): 16.6% Are 65 or Older](age-distribution-22821.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22821>
+- [Age Distribution in ZIP Code 22824 (Edinburg, VA): 23.6% Are 65 or Older](age-distribution-22824.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22824>
+- [Age Distribution in ZIP Code 22827 (Elkton, VA): 21.1% Are 65 or Older](age-distribution-22827.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22827>
+- [Age Distribution in ZIP Code 22830 (Fulks Run, VA): 20.1% Are 65 or Older](age-distribution-22830.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22830>
+- [Age Distribution in ZIP Code 22832 (Keezletown, VA): 18.0% Are 65 or Older](age-distribution-22832.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22832>
+- [Age Distribution in ZIP Code 22834 (Linville, VA): 29.4% Are 65 or Older](age-distribution-22834.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22834>
+- [Age Distribution in ZIP Code 22835 (Luray, VA): 25.9% Are 65 or Older](age-distribution-22835.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22835>
+- [Age Distribution in ZIP Code 22840 (Mc Gaheysville, VA): 21.1% Are 65 or Older](age-distribution-22840.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22840>
+- [Age Distribution in ZIP Code 22841 (Mount Crawford, VA): 26.5% Are 65 or Older](age-distribution-22841.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22841>
+- [Age Distribution in ZIP Code 22842 (Mount Jackson, VA): 22.1% Are 65 or Older](age-distribution-22842.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22842>
+- [Age Distribution in ZIP Code 22843 (Mount Solon, VA): 13.6% Are 65 or Older](age-distribution-22843.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22843>
+- [Age Distribution in ZIP Code 22844 (New Market, VA): 32.9% Are 65 or Older](age-distribution-22844.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22844>
+- [Age Distribution in ZIP Code 22846 (Penn Laird, VA): 14.8% Are 65 or Older](age-distribution-22846.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22846>
+- [Age Distribution in ZIP Code 22847 (Quicksburg, VA): 18.0% Are 65 or Older](age-distribution-22847.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22847>
+- [Age Distribution in ZIP Code 22849 (Shenandoah, VA): 18.6% Are 65 or Older](age-distribution-22849.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22849>
+- [Age Distribution in ZIP Code 22850 (Singers Glen, VA): 18.6% Are 65 or Older](age-distribution-22850.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22850>
+- [Age Distribution in ZIP Code 22851 (Stanley, VA): 18.8% Are 65 or Older](age-distribution-22851.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22851>
+- [Age Distribution in ZIP Code 22853 (Timberville, VA): 19.2% Are 65 or Older](age-distribution-22853.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22853>
+- [Age Distribution in ZIP Code 22902 (Charlottesville, VA)](age-distribution-22902.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22902>
+- [Age Distribution in ZIP Code 22904 (Charlottesville, VA): 0.0% Are 65 or Older](age-distribution-22904.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22904>
+- [Age Distribution in ZIP Code 22911 (Charlottesville, VA)](age-distribution-22911.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22911>
+- [Age Distribution in ZIP Code 22920 (Afton, VA): 35.1% Are 65 or Older](age-distribution-22920.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22920>
+- [Age Distribution in ZIP Code 22922 (Arrington, VA): 27.5% Are 65 or Older](age-distribution-22922.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22922>
+- [Age Distribution in ZIP Code 22923 (Barboursville, VA): 14.1% Are 65 or Older](age-distribution-22923.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22923>
+- [Age Distribution in ZIP Code 22932 (Crozet, VA): 21.5% Are 65 or Older](age-distribution-22932.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22932>
+- [Age Distribution in ZIP Code 22935 (Dyke, VA): 23.3% Are 65 or Older](age-distribution-22935.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22935>
+- [Age Distribution in ZIP Code 22936 (Earlysville, VA): 23.2% Are 65 or Older](age-distribution-22936.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22936>
+- [Age Distribution in ZIP Code 22937 (Esmont, VA): 23.5% Are 65 or Older](age-distribution-22937.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22937>
+- [Age Distribution in ZIP Code 22938 (Faber, VA): 26.6% Are 65 or Older](age-distribution-22938.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22938>
+- [Age Distribution in ZIP Code 22939 (Fishersville, VA): 19.4% Are 65 or Older](age-distribution-22939.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22939>
+- [Age Distribution in ZIP Code 22940 (Free Union, VA): 17.2% Are 65 or Older](age-distribution-22940.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22940>
+- [Age Distribution in ZIP Code 22942 (Gordonsville, VA): 20.4% Are 65 or Older](age-distribution-22942.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22942>
+- [Age Distribution in ZIP Code 22947 (Keswick, VA): 33.1% Are 65 or Older](age-distribution-22947.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22947>
+- [Age Distribution in ZIP Code 22949 (Lovingston, VA): 27.8% Are 65 or Older](age-distribution-22949.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22949>
+- [Age Distribution in ZIP Code 22952 (Lyndhurst, VA): 25.4% Are 65 or Older](age-distribution-22952.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22952>
+- [Age Distribution in ZIP Code 22958 (Nellysford, VA): 44.1% Are 65 or Older](age-distribution-22958.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22958>
+- [Age Distribution in ZIP Code 22959 (North Garden, VA): 26.0% Are 65 or Older](age-distribution-22959.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22959>
+- [Age Distribution in ZIP Code 22960 (Orange, VA): 17.2% Are 65 or Older](age-distribution-22960.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22960>
+- [Age Distribution in ZIP Code 22963 (Palmyra, VA): 23.9% Are 65 or Older](age-distribution-22963.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22963>
+- [Age Distribution in ZIP Code 22967 (Roseland, VA): 21.4% Are 65 or Older](age-distribution-22967.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22967>
+- [Age Distribution in ZIP Code 22968 (Ruckersville, VA): 19.1% Are 65 or Older](age-distribution-22968.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22968>
+- [Age Distribution in ZIP Code 22969 (Schuyler, VA): 17.7% Are 65 or Older](age-distribution-22969.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22969>
+- [Age Distribution in ZIP Code 22971 (Shipman, VA): 13.3% Are 65 or Older](age-distribution-22971.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22971>
+- [Age Distribution in ZIP Code 22973 (Stanardsville, VA): 26.2% Are 65 or Older](age-distribution-22973.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22973>
+- [Age Distribution in ZIP Code 22974 (Troy, VA): 16.1% Are 65 or Older](age-distribution-22974.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22974>
+- [Age Distribution in ZIP Code 22980 (Waynesboro, VA): 20.0% Are 65 or Older](age-distribution-22980.md) — source: <https://www.aptologia.com/us/studies/age-distribution/22980>
+- [Age Distribution in ZIP Code 23002 (Amelia Court House, VA)](age-distribution-23002.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23002>
+- [Age Distribution in ZIP Code 23004 (Arvonia, VA): 25.0% Are 65 or Older](age-distribution-23004.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23004>
+- [Age Distribution in ZIP Code 23005 (Ashland, VA): 18.9% Are 65 or Older](age-distribution-23005.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23005>
+- [Age Distribution in ZIP Code 23009 (Aylett, VA): 13.6% Are 65 or Older](age-distribution-23009.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23009>
+- [Age Distribution in ZIP Code 23011 (Barhamsville, VA): 8.4% Are 65 or Older](age-distribution-23011.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23011>
+- [Age Distribution in ZIP Code 23015 (Beaverdam, VA): 23.5% Are 65 or Older](age-distribution-23015.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23015>
+- [Age Distribution in ZIP Code 23022 (Bremo Bluff, VA): 23.3% Are 65 or Older](age-distribution-23022.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23022>
+- [Age Distribution in ZIP Code 23024 (Bumpass, VA): 17.9% Are 65 or Older](age-distribution-23024.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23024>
+- [Age Distribution in ZIP Code 23025 (Cardinal, VA): 43.7% Are 65 or Older](age-distribution-23025.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23025>
+- [Age Distribution in ZIP Code 23027 (Cartersville, VA): 21.8% Are 65 or Older](age-distribution-23027.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23027>
+- [Age Distribution in ZIP Code 23030 (Charles City, VA): 27.6% Are 65 or Older](age-distribution-23030.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23030>
+- [Age Distribution in ZIP Code 23035 (Cobbs Creek, VA): 27.2% Are 65 or Older](age-distribution-23035.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23035>
+- [Age Distribution in ZIP Code 23038 (Columbia, VA): 30.7% Are 65 or Older](age-distribution-23038.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23038>
+- [Age Distribution in ZIP Code 23039 (Crozier, VA): 18.0% Are 65 or Older](age-distribution-23039.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23039>
+- [Age Distribution in ZIP Code 23040 (Cumberland, VA): 24.4% Are 65 or Older](age-distribution-23040.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23040>
+- [Age Distribution in ZIP Code 23043 (Deltaville, VA): 35.3% Are 65 or Older](age-distribution-23043.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23043>
+- [Age Distribution in ZIP Code 23047 (Doswell, VA): 36.7% Are 65 or Older](age-distribution-23047.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23047>
+- [Age Distribution in ZIP Code 23055 (Fork Union, VA): 18.4% Are 65 or Older](age-distribution-23055.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23055>
+- [Age Distribution in ZIP Code 23061 (Gloucester, VA): 21.6% Are 65 or Older](age-distribution-23061.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23061>
+- [Age Distribution in ZIP Code 23062 (Gloucester Point, VA)](age-distribution-23062.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23062>
+- [Age Distribution in ZIP Code 23063 (Goochland, VA): 18.2% Are 65 or Older](age-distribution-23063.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23063>
+- [Age Distribution in ZIP Code 23065 (Gum Spring, VA): 19.2% Are 65 or Older](age-distribution-23065.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23065>
+- [Age Distribution in ZIP Code 23066 (Gwynn, VA): 18.9% Are 65 or Older](age-distribution-23066.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23066>
+- [Age Distribution in ZIP Code 23069 (Hanover, VA): 23.3% Are 65 or Older](age-distribution-23069.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23069>
+- [Age Distribution in ZIP Code 23070 (Hardyville, VA): 56.2% Are 65 or Older](age-distribution-23070.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23070>
+- [Age Distribution in ZIP Code 23071 (Hartfield, VA): 29.7% Are 65 or Older](age-distribution-23071.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23071>
+- [Age Distribution in ZIP Code 23072 (Hayes, VA): 19.5% Are 65 or Older](age-distribution-23072.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23072>
+- [Age Distribution in ZIP Code 23075 (Henrico, VA): 17.9% Are 65 or Older](age-distribution-23075.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23075>
+- [Age Distribution in ZIP Code 23076 (Hudgins, VA): 64.3% Are 65 or Older](age-distribution-23076.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23076>
+- [Age Distribution in ZIP Code 23083 (Jetersville, VA): 13.6% Are 65 or Older](age-distribution-23083.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23083>
+- [Age Distribution in ZIP Code 23084 (Kents Store, VA): 30.0% Are 65 or Older](age-distribution-23084.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23084>
+- [Age Distribution in ZIP Code 23086 (King William, VA): 18.1% Are 65 or Older](age-distribution-23086.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23086>
+- [Age Distribution in ZIP Code 23089 (Lanexa, VA): 26.4% Are 65 or Older](age-distribution-23089.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23089>
+- [Age Distribution in ZIP Code 23091 (Little Plymouth, VA)](age-distribution-23091.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23091>
+- [Age Distribution in ZIP Code 23092 (Locust Hill, VA): 33.9% Are 65 or Older](age-distribution-23092.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23092>
+- [Age Distribution in ZIP Code 23093 (Louisa, VA): 20.9% Are 65 or Older](age-distribution-23093.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23093>
+- [Age Distribution in ZIP Code 23102 (Maidens, VA): 20.5% Are 65 or Older](age-distribution-23102.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23102>
+- [Age Distribution in ZIP Code 23103 (Manakin Sabot, VA): 33.7% Are 65 or Older](age-distribution-23103.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23103>
+- [Age Distribution in ZIP Code 23106 (Manquin, VA): 25.1% Are 65 or Older](age-distribution-23106.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23106>
+- [Age Distribution in ZIP Code 23109 (Mathews, VA): 25.5% Are 65 or Older](age-distribution-23109.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23109>
+- [Age Distribution in ZIP Code 23110 (Mattaponi, VA): 37.8% Are 65 or Older](age-distribution-23110.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23110>
+- [Age Distribution in ZIP Code 23113 (Midlothian, VA): 22.3% Are 65 or Older](age-distribution-23113.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23113>
+- [Age Distribution in ZIP Code 23114 (Midlothian, VA): 19.9% Are 65 or Older](age-distribution-23114.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23114>
+- [Age Distribution in ZIP Code 23117 (Mineral, VA): 24.0% Are 65 or Older](age-distribution-23117.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23117>
+- [Age Distribution in ZIP Code 23120 (Moseley, VA): 9.4% Are 65 or Older](age-distribution-23120.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23120>
+- [Age Distribution in ZIP Code 23123 (New Canton, VA): 21.4% Are 65 or Older](age-distribution-23123.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23123>
+- [Age Distribution in ZIP Code 23124 (New Kent, VA): 22.4% Are 65 or Older](age-distribution-23124.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23124>
+- [Age Distribution in ZIP Code 23138 (Port Haywood, VA): 36.6% Are 65 or Older](age-distribution-23138.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23138>
+- [Age Distribution in ZIP Code 23139 (Powhatan, VA): 19.3% Are 65 or Older](age-distribution-23139.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23139>
+- [Age Distribution in ZIP Code 23140 (Providence Forge, VA)](age-distribution-23140.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23140>
+- [Age Distribution in ZIP Code 23141 (Quinton, VA): 18.6% Are 65 or Older](age-distribution-23141.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23141>
+- [Age Distribution in ZIP Code 23146 (Rockville, VA): 23.9% Are 65 or Older](age-distribution-23146.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23146>
+- [Age Distribution in ZIP Code 23148 (Saint Stephens Church, VA)](age-distribution-23148.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23148>
+- [Age Distribution in ZIP Code 23149 (Saluda, VA): 23.8% Are 65 or Older](age-distribution-23149.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23149>
+- [Age Distribution in ZIP Code 23150 (Sandston, VA): 20.4% Are 65 or Older](age-distribution-23150.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23150>
+- [Age Distribution in ZIP Code 23153 (Sandy Hook, VA): 11.3% Are 65 or Older](age-distribution-23153.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23153>
+- [Age Distribution in ZIP Code 23156 (Shacklefords, VA): 32.0% Are 65 or Older](age-distribution-23156.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23156>
+- [Age Distribution in ZIP Code 23160 (State Farm, VA): 7.7% Are 65 or Older](age-distribution-23160.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23160>
+- [Age Distribution in ZIP Code 23168 (Toano, VA): 15.4% Are 65 or Older](age-distribution-23168.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23168>
+- [Age Distribution in ZIP Code 23169 (Topping, VA): 24.5% Are 65 or Older](age-distribution-23169.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23169>
+- [Age Distribution in ZIP Code 23173 (Richmond, VA): 0.0% Are 65 or Older](age-distribution-23173.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23173>
+- [Age Distribution in ZIP Code 23175 (Urbanna, VA): 40.1% Are 65 or Older](age-distribution-23175.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23175>
+- [Age Distribution in ZIP Code 23176 (Wake, VA): 19.5% Are 65 or Older](age-distribution-23176.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23176>
+- [Age Distribution in ZIP Code 23177 (Walkerton, VA): 35.7% Are 65 or Older](age-distribution-23177.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23177>
+- [Age Distribution in ZIP Code 23181 (West Point, VA): 17.1% Are 65 or Older](age-distribution-23181.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23181>
+- [Age Distribution in ZIP Code 23192 (Montpelier, VA): 14.9% Are 65 or Older](age-distribution-23192.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23192>
+- [Age Distribution in ZIP Code 23219 (Richmond, VA): 8.3% Are 65 or Older](age-distribution-23219.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23219>
+- [Age Distribution in ZIP Code 23221 (Richmond, VA): 12.4% Are 65 or Older](age-distribution-23221.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23221>
+- [Age Distribution in ZIP Code 23222 (Richmond, VA): 15.6% Are 65 or Older](age-distribution-23222.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23222>
+- [Age Distribution in ZIP Code 23226 (Richmond, VA): 20.4% Are 65 or Older](age-distribution-23226.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23226>
+- [Age Distribution in ZIP Code 23227 (Richmond, VA): 23.8% Are 65 or Older](age-distribution-23227.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23227>
+- [Age Distribution in ZIP Code 23230 (Richmond, VA): 12.6% Are 65 or Older](age-distribution-23230.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23230>
+- [Age Distribution in ZIP Code 23233 (Henrico, VA): 16.4% Are 65 or Older](age-distribution-23233.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23233>
+- [Age Distribution in ZIP Code 23235 (Richmond, VA): 21.6% Are 65 or Older](age-distribution-23235.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23235>
+- [Age Distribution in ZIP Code 23236 (Richmond, VA): 20.5% Are 65 or Older](age-distribution-23236.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23236>
+- [Age Distribution in ZIP Code 23237 (Richmond, VA): 15.0% Are 65 or Older](age-distribution-23237.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23237>
+- [Age Distribution in ZIP Code 23238 (Henrico, VA): 24.6% Are 65 or Older](age-distribution-23238.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23238>
+- [Age Distribution in ZIP Code 23284 (Richmond, VA): 0.0% Are 65 or Older](age-distribution-23284.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23284>
+- [Age Distribution in ZIP Code 23294 (Henrico, VA): 10.4% Are 65 or Older](age-distribution-23294.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23294>
+- [Age Distribution in ZIP Code 23301 (Accomac, VA): 23.8% Are 65 or Older](age-distribution-23301.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23301>
+- [Age Distribution in ZIP Code 23306 (Belle Haven, VA): 22.6% Are 65 or Older](age-distribution-23306.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23306>
+- [Age Distribution in ZIP Code 23307 (Birdsnest, VA): 21.0% Are 65 or Older](age-distribution-23307.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23307>
+- [Age Distribution in ZIP Code 23308 (Bloxom, VA): 19.4% Are 65 or Older](age-distribution-23308.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23308>
+- [Age Distribution in ZIP Code 23310 (Cape Charles, VA): 31.3% Are 65 or Older](age-distribution-23310.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23310>
+- [Age Distribution in ZIP Code 23314 (Carrollton, VA): 14.5% Are 65 or Older](age-distribution-23314.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23314>
+- [Age Distribution in ZIP Code 23315 (Carrsville, VA): 28.4% Are 65 or Older](age-distribution-23315.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23315>
+- [Age Distribution in ZIP Code 23324 (Chesapeake, VA): 13.3% Are 65 or Older](age-distribution-23324.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23324>
+- [Age Distribution in ZIP Code 23325 (Chesapeake, VA): 17.3% Are 65 or Older](age-distribution-23325.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23325>
+- [Age Distribution in ZIP Code 23336 (Chincoteague Island, VA)](age-distribution-23336.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23336>
+- [Age Distribution in ZIP Code 23337 (Wallops Island, VA): 10.7% Are 65 or Older](age-distribution-23337.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23337>
+- [Age Distribution in ZIP Code 23347 (Eastville, VA): 34.5% Are 65 or Older](age-distribution-23347.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23347>
+- [Age Distribution in ZIP Code 23350 (Exmore, VA): 28.9% Are 65 or Older](age-distribution-23350.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23350>
+- [Age Distribution in ZIP Code 23356 (Greenbackville, VA): 30.7% Are 65 or Older](age-distribution-23356.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23356>
+- [Age Distribution in ZIP Code 23357 (Greenbush, VA): 5.2% Are 65 or Older](age-distribution-23357.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23357>
+- [Age Distribution in ZIP Code 23359 (Hallwood, VA): 10.2% Are 65 or Older](age-distribution-23359.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23359>
+- [Age Distribution in ZIP Code 23405 (Machipongo, VA): 25.0% Are 65 or Older](age-distribution-23405.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23405>
+- [Age Distribution in ZIP Code 23410 (Melfa, VA): 26.6% Are 65 or Older](age-distribution-23410.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23410>
+- [Age Distribution in ZIP Code 23413 (Nassawadox, VA): 27.2% Are 65 or Older](age-distribution-23413.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23413>
+- [Age Distribution in ZIP Code 23415 (New Church, VA): 14.3% Are 65 or Older](age-distribution-23415.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23415>
+- [Age Distribution in ZIP Code 23417 (Onancock, VA): 33.6% Are 65 or Older](age-distribution-23417.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23417>
+- [Age Distribution in ZIP Code 23418 (Onley, VA): 17.9% Are 65 or Older](age-distribution-23418.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23418>
+- [Age Distribution in ZIP Code 23420 (Painter, VA): 20.5% Are 65 or Older](age-distribution-23420.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23420>
+- [Age Distribution in ZIP Code 23421 (Parksley, VA): 21.6% Are 65 or Older](age-distribution-23421.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23421>
+- [Age Distribution in ZIP Code 23430 (Smithfield, VA): 21.1% Are 65 or Older](age-distribution-23430.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23430>
+- [Age Distribution in ZIP Code 23432 (Suffolk, VA): 22.5% Are 65 or Older](age-distribution-23432.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23432>
+- [Age Distribution in ZIP Code 23433 (Suffolk, VA): 31.6% Are 65 or Older](age-distribution-23433.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23433>
+- [Age Distribution in ZIP Code 23436 (Suffolk, VA): 26.6% Are 65 or Older](age-distribution-23436.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23436>
+- [Age Distribution in ZIP Code 23437 (Suffolk, VA): 21.6% Are 65 or Older](age-distribution-23437.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23437>
+- [Age Distribution in ZIP Code 23438 (Suffolk, VA): 24.9% Are 65 or Older](age-distribution-23438.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23438>
+- [Age Distribution in ZIP Code 23457 (Virginia Beach, VA): 17.6% Are 65 or Older](age-distribution-23457.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23457>
+- [Age Distribution in ZIP Code 23459 (Virginia Beach, VA): 0.0% Are 65 or Older](age-distribution-23459.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23459>
+- [Age Distribution in ZIP Code 23460 (Virginia Beach, VA): 0.0% Are 65 or Older](age-distribution-23460.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23460>
+- [Age Distribution in ZIP Code 23461 (Virginia Beach, VA): 0.0% Are 65 or Older](age-distribution-23461.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23461>
+- [Age Distribution in ZIP Code 23487 (Windsor, VA): 20.1% Are 65 or Older](age-distribution-23487.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23487>
+- [Age Distribution in ZIP Code 23502 (Norfolk, VA): 14.3% Are 65 or Older](age-distribution-23502.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23502>
+- [Age Distribution in ZIP Code 23503 (Norfolk, VA): 14.3% Are 65 or Older](age-distribution-23503.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23503>
+- [Age Distribution in ZIP Code 23504 (Norfolk, VA): 10.6% Are 65 or Older](age-distribution-23504.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23504>
+- [Age Distribution in ZIP Code 23505 (Norfolk, VA): 12.1% Are 65 or Older](age-distribution-23505.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23505>
+- [Age Distribution in ZIP Code 23507 (Norfolk, VA): 16.6% Are 65 or Older](age-distribution-23507.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23507>
+- [Age Distribution in ZIP Code 23508 (Norfolk, VA): 9.6% Are 65 or Older](age-distribution-23508.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23508>
+- [Age Distribution in ZIP Code 23509 (Norfolk, VA): 17.2% Are 65 or Older](age-distribution-23509.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23509>
+- [Age Distribution in ZIP Code 23510 (Norfolk, VA): 15.2% Are 65 or Older](age-distribution-23510.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23510>
+- [Age Distribution in ZIP Code 23511 (Norfolk, VA): 0.0% Are 65 or Older](age-distribution-23511.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23511>
+- [Age Distribution in ZIP Code 23513 (Norfolk, VA): 14.3% Are 65 or Older](age-distribution-23513.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23513>
+- [Age Distribution in ZIP Code 23517 (Norfolk, VA): 14.4% Are 65 or Older](age-distribution-23517.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23517>
+- [Age Distribution in ZIP Code 23518 (Norfolk, VA): 16.9% Are 65 or Older](age-distribution-23518.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23518>
+- [Age Distribution in ZIP Code 23523 (Norfolk, VA): 10.5% Are 65 or Older](age-distribution-23523.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23523>
+- [Age Distribution in ZIP Code 23551 (Norfolk, VA): 0.0% Are 65 or Older](age-distribution-23551.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23551>
+- [Age Distribution in ZIP Code 23601 (Newport News, VA): 15.0% Are 65 or Older](age-distribution-23601.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23601>
+- [Age Distribution in ZIP Code 23603 (Newport News, VA): 10.8% Are 65 or Older](age-distribution-23603.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23603>
+- [Age Distribution in ZIP Code 23604 (Fort Eustis, VA): 0.3% Are 65 or Older](age-distribution-23604.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23604>
+- [Age Distribution in ZIP Code 23605 (Newport News, VA): 13.0% Are 65 or Older](age-distribution-23605.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23605>
+- [Age Distribution in ZIP Code 23606 (Newport News, VA): 15.4% Are 65 or Older](age-distribution-23606.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23606>
+- [Age Distribution in ZIP Code 23607 (Newport News, VA): 14.5% Are 65 or Older](age-distribution-23607.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23607>
+- [Age Distribution in ZIP Code 23661 (Hampton, VA): 21.4% Are 65 or Older](age-distribution-23661.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23661>
+- [Age Distribution in ZIP Code 23662 (Poquoson, VA): 19.6% Are 65 or Older](age-distribution-23662.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23662>
+- [Age Distribution in ZIP Code 23663 (Hampton, VA): 15.6% Are 65 or Older](age-distribution-23663.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23663>
+- [Age Distribution in ZIP Code 23664 (Hampton, VA): 20.0% Are 65 or Older](age-distribution-23664.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23664>
+- [Age Distribution in ZIP Code 23665 (Hampton, VA): 0.2% Are 65 or Older](age-distribution-23665.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23665>
+- [Age Distribution in ZIP Code 23668 (Hampton, VA): 0.0% Are 65 or Older](age-distribution-23668.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23668>
+- [Age Distribution in ZIP Code 23690 (Yorktown, VA): 12.0% Are 65 or Older](age-distribution-23690.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23690>
+- [Age Distribution in ZIP Code 23692 (Yorktown, VA): 23.1% Are 65 or Older](age-distribution-23692.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23692>
+- [Age Distribution in ZIP Code 23693 (Yorktown, VA): 14.9% Are 65 or Older](age-distribution-23693.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23693>
+- [Age Distribution in ZIP Code 23696 (Seaford, VA): 18.0% Are 65 or Older](age-distribution-23696.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23696>
+- [Age Distribution in ZIP Code 23701 (Portsmouth, VA): 19.3% Are 65 or Older](age-distribution-23701.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23701>
+- [Age Distribution in ZIP Code 23702 (Portsmouth, VA): 9.0% Are 65 or Older](age-distribution-23702.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23702>
+- [Age Distribution in ZIP Code 23703 (Portsmouth, VA): 14.5% Are 65 or Older](age-distribution-23703.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23703>
+- [Age Distribution in ZIP Code 23704 (Portsmouth, VA): 15.9% Are 65 or Older](age-distribution-23704.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23704>
+- [Age Distribution in ZIP Code 23707 (Portsmouth, VA): 16.6% Are 65 or Older](age-distribution-23707.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23707>
+- [Age Distribution in ZIP Code 23709 (Portsmouth, VA): 0.0% Are 65 or Older](age-distribution-23709.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23709>
+- [Age Distribution in ZIP Code 23801 (Fort Lee, VA): 0.2% Are 65 or Older](age-distribution-23801.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23801>
+- [Age Distribution in ZIP Code 23805 (Petersburg, VA): 18.9% Are 65 or Older](age-distribution-23805.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23805>
+- [Age Distribution in ZIP Code 23821 (Alberta, VA): 19.0% Are 65 or Older](age-distribution-23821.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23821>
+- [Age Distribution in ZIP Code 23824 (Blackstone, VA): 23.6% Are 65 or Older](age-distribution-23824.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23824>
+- [Age Distribution in ZIP Code 23827 (Boykins, VA): 14.9% Are 65 or Older](age-distribution-23827.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23827>
+- [Age Distribution in ZIP Code 23828 (Branchville, VA): 36.4% Are 65 or Older](age-distribution-23828.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23828>
+- [Age Distribution in ZIP Code 23829 (Capron, VA): 12.0% Are 65 or Older](age-distribution-23829.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23829>
+- [Age Distribution in ZIP Code 23830 (Carson, VA): 21.9% Are 65 or Older](age-distribution-23830.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23830>
+- [Age Distribution in ZIP Code 23833 (Church Road, VA): 16.0% Are 65 or Older](age-distribution-23833.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23833>
+- [Age Distribution in ZIP Code 23834 (Colonial Heights, VA)](age-distribution-23834.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23834>
+- [Age Distribution in ZIP Code 23836 (Chester, VA): 13.3% Are 65 or Older](age-distribution-23836.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23836>
+- [Age Distribution in ZIP Code 23837 (Courtland, VA): 21.3% Are 65 or Older](age-distribution-23837.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23837>
+- [Age Distribution in ZIP Code 23838 (Chesterfield, VA): 20.1% Are 65 or Older](age-distribution-23838.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23838>
+- [Age Distribution in ZIP Code 23839 (Dendron, VA): 20.0% Are 65 or Older](age-distribution-23839.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23839>
+- [Age Distribution in ZIP Code 23840 (Dewitt, VA): 29.3% Are 65 or Older](age-distribution-23840.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23840>
+- [Age Distribution in ZIP Code 23841 (Dinwiddie, VA): 27.3% Are 65 or Older](age-distribution-23841.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23841>
+- [Age Distribution in ZIP Code 23842 (Disputanta, VA): 19.1% Are 65 or Older](age-distribution-23842.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23842>
+- [Age Distribution in ZIP Code 23844 (Drewryville, VA): 22.8% Are 65 or Older](age-distribution-23844.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23844>
+- [Age Distribution in ZIP Code 23846 (Elberon, VA): 45.6% Are 65 or Older](age-distribution-23846.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23846>
+- [Age Distribution in ZIP Code 23847 (Emporia, VA): 19.7% Are 65 or Older](age-distribution-23847.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23847>
+- [Age Distribution in ZIP Code 23850 (Ford, VA): 28.2% Are 65 or Older](age-distribution-23850.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23850>
+- [Age Distribution in ZIP Code 23851 (Franklin, VA): 20.0% Are 65 or Older](age-distribution-23851.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23851>
+- [Age Distribution in ZIP Code 23856 (Freeman, VA): 42.6% Are 65 or Older](age-distribution-23856.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23856>
+- [Age Distribution in ZIP Code 23860 (Hopewell, VA): 14.8% Are 65 or Older](age-distribution-23860.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23860>
+- [Age Distribution in ZIP Code 23866 (Ivor, VA): 27.7% Are 65 or Older](age-distribution-23866.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23866>
+- [Age Distribution in ZIP Code 23867 (Jarratt, VA): 11.1% Are 65 or Older](age-distribution-23867.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23867>
+- [Age Distribution in ZIP Code 23868 (Lawrenceville, VA): 15.4% Are 65 or Older](age-distribution-23868.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23868>
+- [Age Distribution in ZIP Code 23872 (Mc Kenney, VA): 17.7% Are 65 or Older](age-distribution-23872.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23872>
+- [Age Distribution in ZIP Code 23874 (Newsoms, VA): 24.8% Are 65 or Older](age-distribution-23874.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23874>
+- [Age Distribution in ZIP Code 23875 (Prince George, VA): 15.4% Are 65 or Older](age-distribution-23875.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23875>
+- [Age Distribution in ZIP Code 23878 (Sedley, VA): 33.2% Are 65 or Older](age-distribution-23878.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23878>
+- [Age Distribution in ZIP Code 23881 (Spring Grove, VA): 12.6% Are 65 or Older](age-distribution-23881.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23881>
+- [Age Distribution in ZIP Code 23882 (Stony Creek, VA): 25.5% Are 65 or Older](age-distribution-23882.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23882>
+- [Age Distribution in ZIP Code 23883 (Surry, VA): 28.3% Are 65 or Older](age-distribution-23883.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23883>
+- [Age Distribution in ZIP Code 23885 (Sutherland, VA): 21.6% Are 65 or Older](age-distribution-23885.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23885>
+- [Age Distribution in ZIP Code 23887 (Valentines, VA): 45.2% Are 65 or Older](age-distribution-23887.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23887>
+- [Age Distribution in ZIP Code 23888 (Wakefield, VA): 19.1% Are 65 or Older](age-distribution-23888.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23888>
+- [Age Distribution in ZIP Code 23889 (Warfield, VA): 17.0% Are 65 or Older](age-distribution-23889.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23889>
+- [Age Distribution in ZIP Code 23890 (Waverly, VA): 20.0% Are 65 or Older](age-distribution-23890.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23890>
+- [Age Distribution in ZIP Code 23891 (Waverly, VA): 11.2% Are 65 or Older](age-distribution-23891.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23891>
+- [Age Distribution in ZIP Code 23893 (White Plains, VA): 15.7% Are 65 or Older](age-distribution-23893.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23893>
+- [Age Distribution in ZIP Code 23897 (Yale, VA): 10.1% Are 65 or Older](age-distribution-23897.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23897>
+- [Age Distribution in ZIP Code 23898 (Zuni, VA): 29.8% Are 65 or Older](age-distribution-23898.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23898>
+- [Age Distribution in ZIP Code 23901 (Farmville, VA): 19.1% Are 65 or Older](age-distribution-23901.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23901>
+- [Age Distribution in ZIP Code 23909 (Farmville, VA): 0.0% Are 65 or Older](age-distribution-23909.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23909>
+- [Age Distribution in ZIP Code 23915 (Baskerville, VA): 14.6% Are 65 or Older](age-distribution-23915.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23915>
+- [Age Distribution in ZIP Code 23917 (Boydton, VA): 32.4% Are 65 or Older](age-distribution-23917.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23917>
+- [Age Distribution in ZIP Code 23919 (Bracey, VA): 36.3% Are 65 or Older](age-distribution-23919.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23919>
+- [Age Distribution in ZIP Code 23920 (Brodnax, VA): 24.8% Are 65 or Older](age-distribution-23920.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23920>
+- [Age Distribution in ZIP Code 23921 (Buckingham, VA): 28.6% Are 65 or Older](age-distribution-23921.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23921>
+- [Age Distribution in ZIP Code 23922 (Burkeville, VA): 15.7% Are 65 or Older](age-distribution-23922.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23922>
+- [Age Distribution in ZIP Code 23923 (Charlotte Court House, VA)](age-distribution-23923.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23923>
+- [Age Distribution in ZIP Code 23924 (Chase City, VA): 25.0% Are 65 or Older](age-distribution-23924.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23924>
+- [Age Distribution in ZIP Code 23927 (Clarksville, VA): 31.8% Are 65 or Older](age-distribution-23927.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23927>
+- [Age Distribution in ZIP Code 23930 (Crewe, VA): 16.3% Are 65 or Older](age-distribution-23930.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23930>
+- [Age Distribution in ZIP Code 23936 (Dillwyn, VA): 19.0% Are 65 or Older](age-distribution-23936.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23936>
+- [Age Distribution in ZIP Code 23937 (Drakes Branch, VA): 17.7% Are 65 or Older](age-distribution-23937.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23937>
+- [Age Distribution in ZIP Code 23942 (Green Bay, VA): 32.0% Are 65 or Older](age-distribution-23942.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23942>
+- [Age Distribution in ZIP Code 23943 (Hampden Sydney, VA): 0.0% Are 65 or Older](age-distribution-23943.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23943>
+- [Age Distribution in ZIP Code 23944 (Kenbridge, VA): 22.5% Are 65 or Older](age-distribution-23944.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23944>
+- [Age Distribution in ZIP Code 23947 (Keysville, VA): 24.8% Are 65 or Older](age-distribution-23947.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23947>
+- [Age Distribution in ZIP Code 23950 (La Crosse, VA): 19.2% Are 65 or Older](age-distribution-23950.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23950>
+- [Age Distribution in ZIP Code 23954 (Meherrin, VA): 16.4% Are 65 or Older](age-distribution-23954.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23954>
+- [Age Distribution in ZIP Code 23958 (Pamplin, VA): 22.0% Are 65 or Older](age-distribution-23958.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23958>
+- [Age Distribution in ZIP Code 23959 (Phenix, VA): 29.3% Are 65 or Older](age-distribution-23959.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23959>
+- [Age Distribution in ZIP Code 23960 (Prospect, VA): 10.5% Are 65 or Older](age-distribution-23960.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23960>
+- [Age Distribution in ZIP Code 23962 (Randolph, VA): 25.8% Are 65 or Older](age-distribution-23962.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23962>
+- [Age Distribution in ZIP Code 23964 (Red Oak, VA): 31.2% Are 65 or Older](age-distribution-23964.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23964>
+- [Age Distribution in ZIP Code 23966 (Rice, VA): 23.9% Are 65 or Older](age-distribution-23966.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23966>
+- [Age Distribution in ZIP Code 23967 (Saxe, VA): 11.3% Are 65 or Older](age-distribution-23967.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23967>
+- [Age Distribution in ZIP Code 23968 (Skipwith, VA): 44.1% Are 65 or Older](age-distribution-23968.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23968>
+- [Age Distribution in ZIP Code 23970 (South Hill, VA): 23.4% Are 65 or Older](age-distribution-23970.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23970>
+- [Age Distribution in ZIP Code 23974 (Victoria, VA): 19.6% Are 65 or Older](age-distribution-23974.md) — source: <https://www.aptologia.com/us/studies/age-distribution/23974>
+- [Age Distribution in ZIP Code 24011 (Roanoke, VA): 10.3% Are 65 or Older](age-distribution-24011.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24011>
+- [Age Distribution in ZIP Code 24012 (Roanoke, VA): 18.8% Are 65 or Older](age-distribution-24012.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24012>
+- [Age Distribution in ZIP Code 24013 (Roanoke, VA): 12.1% Are 65 or Older](age-distribution-24013.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24013>
+- [Age Distribution in ZIP Code 24014 (Roanoke, VA): 25.9% Are 65 or Older](age-distribution-24014.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24014>
+- [Age Distribution in ZIP Code 24015 (Roanoke, VA): 15.6% Are 65 or Older](age-distribution-24015.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24015>
+- [Age Distribution in ZIP Code 24016 (Roanoke, VA): 13.4% Are 65 or Older](age-distribution-24016.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24016>
+- [Age Distribution in ZIP Code 24017 (Roanoke, VA): 18.1% Are 65 or Older](age-distribution-24017.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24017>
+- [Age Distribution in ZIP Code 24019 (Roanoke, VA): 23.0% Are 65 or Older](age-distribution-24019.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24019>
+- [Age Distribution in ZIP Code 24020 (Roanoke, VA): 0.0% Are 65 or Older](age-distribution-24020.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24020>
+- [Age Distribution in ZIP Code 24053 (Ararat, VA): 20.0% Are 65 or Older](age-distribution-24053.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24053>
+- [Age Distribution in ZIP Code 24054 (Axton, VA): 22.6% Are 65 or Older](age-distribution-24054.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24054>
+- [Age Distribution in ZIP Code 24055 (Bassett, VA): 28.5% Are 65 or Older](age-distribution-24055.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24055>
+- [Age Distribution in ZIP Code 24059 (Bent Mountain, VA): 45.9% Are 65 or Older](age-distribution-24059.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24059>
+- [Age Distribution in ZIP Code 24061 (Blacksburg, VA): 0.0% Are 65 or Older](age-distribution-24061.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24061>
+- [Age Distribution in ZIP Code 24064 (Blue Ridge, VA): 18.3% Are 65 or Older](age-distribution-24064.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24064>
+- [Age Distribution in ZIP Code 24065 (Boones Mill, VA): 26.7% Are 65 or Older](age-distribution-24065.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24065>
+- [Age Distribution in ZIP Code 24066 (Buchanan, VA): 25.2% Are 65 or Older](age-distribution-24066.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24066>
+- [Age Distribution in ZIP Code 24067 (Callaway, VA): 18.6% Are 65 or Older](age-distribution-24067.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24067>
+- [Age Distribution in ZIP Code 24069 (Cascade, VA): 13.3% Are 65 or Older](age-distribution-24069.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24069>
+- [Age Distribution in ZIP Code 24070 (Catawba, VA): 26.5% Are 65 or Older](age-distribution-24070.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24070>
+- [Age Distribution in ZIP Code 24072 (Check, VA): 20.0% Are 65 or Older](age-distribution-24072.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24072>
+- [Age Distribution in ZIP Code 24073 (Christiansburg, VA): 20.0% Are 65 or Older](age-distribution-24073.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24073>
+- [Age Distribution in ZIP Code 24076 (Claudville, VA): 33.3% Are 65 or Older](age-distribution-24076.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24076>
+- [Age Distribution in ZIP Code 24077 (Cloverdale, VA): 23.5% Are 65 or Older](age-distribution-24077.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24077>
+- [Age Distribution in ZIP Code 24078 (Collinsville, VA): 16.5% Are 65 or Older](age-distribution-24078.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24078>
+- [Age Distribution in ZIP Code 24079 (Copper Hill, VA): 13.3% Are 65 or Older](age-distribution-24079.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24079>
+- [Age Distribution in ZIP Code 24083 (Daleville, VA): 29.7% Are 65 or Older](age-distribution-24083.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24083>
+- [Age Distribution in ZIP Code 24084 (Dublin, VA): 24.1% Are 65 or Older](age-distribution-24084.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24084>
+- [Age Distribution in ZIP Code 24085 (Eagle Rock, VA): 24.6% Are 65 or Older](age-distribution-24085.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24085>
+- [Age Distribution in ZIP Code 24087 (Elliston, VA): 19.4% Are 65 or Older](age-distribution-24087.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24087>
+- [Age Distribution in ZIP Code 24088 (Ferrum, VA): 14.7% Are 65 or Older](age-distribution-24088.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24088>
+- [Age Distribution in ZIP Code 24089 (Fieldale, VA): 16.0% Are 65 or Older](age-distribution-24089.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24089>
+- [Age Distribution in ZIP Code 24090 (Fincastle, VA): 25.6% Are 65 or Older](age-distribution-24090.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24090>
+- [Age Distribution in ZIP Code 24091 (Floyd, VA): 29.0% Are 65 or Older](age-distribution-24091.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24091>
+- [Age Distribution in ZIP Code 24092 (Glade Hill, VA): 14.5% Are 65 or Older](age-distribution-24092.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24092>
+- [Age Distribution in ZIP Code 24095 (Goodview, VA): 20.8% Are 65 or Older](age-distribution-24095.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24095>
+- [Age Distribution in ZIP Code 24101 (Hardy, VA): 27.0% Are 65 or Older](age-distribution-24101.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24101>
+- [Age Distribution in ZIP Code 24102 (Henry, VA): 39.4% Are 65 or Older](age-distribution-24102.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24102>
+- [Age Distribution in ZIP Code 24104 (Huddleston, VA): 35.6% Are 65 or Older](age-distribution-24104.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24104>
+- [Age Distribution in ZIP Code 24112 (Martinsville, VA): 23.3% Are 65 or Older](age-distribution-24112.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24112>
+- [Age Distribution in ZIP Code 24120 (Meadows Of Dan, VA): 32.5% Are 65 or Older](age-distribution-24120.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24120>
+- [Age Distribution in ZIP Code 24121 (Moneta, VA): 35.7% Are 65 or Older](age-distribution-24121.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24121>
+- [Age Distribution in ZIP Code 24122 (Montvale, VA): 21.2% Are 65 or Older](age-distribution-24122.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24122>
+- [Age Distribution in ZIP Code 24124 (Narrows, VA): 15.9% Are 65 or Older](age-distribution-24124.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24124>
+- [Age Distribution in ZIP Code 24127 (New Castle, VA): 18.4% Are 65 or Older](age-distribution-24127.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24127>
+- [Age Distribution in ZIP Code 24128 (Newport, VA): 31.2% Are 65 or Older](age-distribution-24128.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24128>
+- [Age Distribution in ZIP Code 24132 (Parrott, VA): 25.9% Are 65 or Older](age-distribution-24132.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24132>
+- [Age Distribution in ZIP Code 24133 (Patrick Springs, VA)](age-distribution-24133.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24133>
+- [Age Distribution in ZIP Code 24134 (Pearisburg, VA): 22.0% Are 65 or Older](age-distribution-24134.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24134>
+- [Age Distribution in ZIP Code 24136 (Pembroke, VA): 20.3% Are 65 or Older](age-distribution-24136.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24136>
+- [Age Distribution in ZIP Code 24137 (Penhook, VA): 35.1% Are 65 or Older](age-distribution-24137.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24137>
+- [Age Distribution in ZIP Code 24138 (Pilot, VA): 13.0% Are 65 or Older](age-distribution-24138.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24138>
+- [Age Distribution in ZIP Code 24139 (Pittsville, VA): 51.2% Are 65 or Older](age-distribution-24139.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24139>
+- [Age Distribution in ZIP Code 24141 (Radford, VA): 14.7% Are 65 or Older](age-distribution-24141.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24141>
+- [Age Distribution in ZIP Code 24142 (Radford, VA): 0.0% Are 65 or Older](age-distribution-24142.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24142>
+- [Age Distribution in ZIP Code 24147 (Rich Creek, VA): 23.8% Are 65 or Older](age-distribution-24147.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24147>
+- [Age Distribution in ZIP Code 24148 (Ridgeway, VA): 23.2% Are 65 or Older](age-distribution-24148.md) — source: <https://www.aptologia.com/us/studies/age-distribution/24148>
