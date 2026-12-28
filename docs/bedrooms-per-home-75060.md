@@ -1,0 +1,106 @@
+---
+title: "Bedrooms per Home in ZIP Code 75060 (Irving, TX)"
+description: "In ZIP Code 75060 (Irving, TX), 12.3% of homes have four or more bedrooms. That is 10.2 percentage points below the U.S. share (22.5%). It also stands"
+---
+
+# Bedrooms per Home in ZIP Code 75060 (Irving, TX)
+
+In ZIP Code 75060 (Irving, TX), 12.3% of homes have four or more bedrooms. That is 10.2 percentage points below the U.S. share (22.5%). It also stands out
+
+In ZIP Code 75060 (Irving, TX), 12.3% of homes have four or more bedrooms. That is 10.2 percentage points below the U.S. share (22.5%). It also stands out on…
+
+In ZIP Code 75060 (Irving, TX), 12.3% of homes have four or more bedrooms. That is 10.2 percentage points below the U.S. share (22.5%).
+
+It also stands out on “3 bedrooms”: 56.2%, against 38.7% nationwide.
+
+ZIP 75060 has the 388th lowest share of 1,450 Texas ZIP codes.
+
+## How it compares
+
+ZIP 75060 12.3% Dallas County 18.1% Texas 23.9% United States 22.5%
+
+## The full picture in ZIP 75060
+
+The dark line marks the U.S. share.
+
+Studio 1.5% 1 bedroom 6.7% 2 bedrooms 23.3% 3 bedrooms 56.2% 4 bedrooms 9.9% 5 or more 2.4% Group Homes Share Texas U.S.
+
+Studio 241 1.5% 3.0% 2.9%
+
+1 bedroom 1,042 6.7% 12.7% 10.9%
+
+2 bedrooms 3,631 23.3% 21.0% 25.0%
+
+3 bedrooms 8,761 56.2% 39.5% 38.7%
+
+4 bedrooms 1,551 9.9% 19.8% 17.5%
+
+5 or more 369 2.4% 4.1% 4.9%
+
+## Where ZIP 75060 falls among Texas ZIP codes
+
+Each bar counts Texas ZIP codes. The purple bar is where ZIP 75060 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,452 Texas ZIP codes with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with four or more bedrooms (correlation 0.75). ZIP 75060's median household income is $71,575. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 18.9%. It is 12.3%.
+
+↑ Share of homes with four or more bedrooms (1.6% to 63.5%) Median household income ($30,377 to $180,982) → Each dot is one of the Texas ZIP codes; 242 of 1,452 are drawn. The purple dot is ZIP 75060. Two things moving together does not mean one causes the other.
+
+## ZIP 75060's statistical twins
+
+We compared ZIP 75060 with 1,469 other Texas ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 75042.
+
+ZIP code Residents Share of homes with four or more bedrooms
+
+ZIP 75060 47,591 12.3%
+
+ZIP 75042 38,112 15.5%
+
+ZIP 75041 32,943 17.0%
+
+ZIP 75227 58,319 13.9%
+
+ZIP 76111 20,989 8.5%
+
+ZIP 75149 58,262 18.8%
+
+## What else is unusual about ZIP 75060
+
+Measure ZIP 75060 Against U.S. ZIP codes
+
+Share of residents without health insurance 31.4% higher than about 99%
+
+Share of workers in education and health care 13.5% lower than about 96%
+
+## Highest and lowest in Dallas County
+
+ZIP code Share of homes with four or more bedrooms
+
+ZIP 75182 71.8%
+
+ZIP 75181 51.7%
+
+ZIP 75048 50.5%
+
+ZIP 75225 47.9%
+
+ZIP 75089 47.4%
+
+ZIP 75226 1.2%
+
+ZIP 75201 0.9%
+
+ZIP 75202 0.0%
+
+ZIP 75207 0.0%
+
+ZIP 75251 0.0%
+
+81 ZIP codes in Dallas County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/75060](https://www.aptologia.com/us/studies/bedrooms-per-home/75060)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
