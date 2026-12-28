@@ -1,0 +1,88 @@
+---
+title: "Cars per Household in ZIP Code 49412 (Fremont, MI): 5.3% Have No Car"
+description: "In ZIP Code 49412 (Fremont, MI), 5.3% of households have no car. That is 3.1 percentage points below the U.S. share (8.4%). It also stands out on “2 c"
+---
+
+# Cars per Household in ZIP Code 49412 (Fremont, MI): 5.3% Have No Car
+
+In ZIP Code 49412 (Fremont, MI), 5.3% of households have no car. That is 3.1 percentage points below the U.S. share (8.4%). It also stands out on “2 cars”…
+
+## Cars per Household in ZIP Code 49412 (Fremont, MI)
+
+In ZIP Code 49412 (Fremont, MI), 5.3% of households have no car. That is 3.1 percentage points below the U.S. share (8.4%).
+
+It also stands out on “2 cars”: 41.6%, against 36.6% nationwide.
+
+ZIP 49412 has the 339th highest share of 788 Michigan ZIP codes.
+
+## How it compares
+
+ZIP 49412 5.3% Newaygo County 4.7% Michigan 7.0% United States 8.4%
+
+## The full picture in ZIP 49412
+
+The dark line marks the U.S. share.
+
+No car 5.3% 1 car 31.1% 2 cars 41.6% 3 cars 13.0% 4 or more 9.0% Group Households Share Michigan U.S.
+
+No car 245 5.3% 7.0% 8.4%
+
+1 car 1,442 31.1% 34.8% 33.1%
+
+2 cars 1,927 41.6% 38.3% 36.6%
+
+3 cars 602 13.0% 13.5% 14.5%
+
+4 or more 418 9.0% 6.4% 7.4%
+
+## Where ZIP 49412 falls among Michigan ZIP codes
+
+Each bar counts Michigan ZIP codes. The purple bar is where ZIP 49412 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 813 Michigan ZIP codes with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households without a car (correlation 0.71). ZIP 49412's share of households that rent is 17.0%. Going by that alone, you would expect its share of households without a car to be about 5.0%. It is 5.3%, close to what you would expect.
+
+↑ Share of households without a car (0.3% to 24.2%) Share of households that rent (2.8% to 74.2%) → Each dot is one of the Michigan ZIP codes; 204 of 813 are drawn. The purple dot is ZIP 49412. Two things moving together does not mean one causes the other.
+
+## ZIP 49412's statistical twins
+
+We compared ZIP 49412 with 816 other Michigan ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 49058.
+
+ZIP code Residents Share of households without a car
+
+ZIP 49412 12,097 5.3%
+
+ZIP 49058 19,551 3.7%
+
+ZIP 49055 5,941 6.3%
+
+ZIP 48866 4,607 3.2%
+
+ZIP 49010 18,175 2.0%
+
+ZIP 48890 2,055 2.8%
+
+## Highest and lowest in Newaygo County
+
+ZIP code Share of households without a car
+
+ZIP 49349 7.6%
+
+ZIP 49412 5.3%
+
+ZIP 49338 4.1%
+
+ZIP 49337 3.9%
+
+ZIP 49309 3.7%
+
+ZIP 49327 2.7%
+
+6 ZIP codes in Newaygo County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/49412](https://www.aptologia.com/us/studies/cars-per-household/49412)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
