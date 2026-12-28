@@ -1,0 +1,96 @@
+---
+title: "Bedrooms per Home in ZIP Code 95695 (Woodland, CA)"
+description: "In ZIP Code 95695 (Woodland, CA), 17.7% of homes have four or more bedrooms. That is 4.8 percentage points below the U.S. share (22.5%). It also stand"
+---
+
+# Bedrooms per Home in ZIP Code 95695 (Woodland, CA)
+
+In ZIP Code 95695 (Woodland, CA), 17.7% of homes have four or more bedrooms. That is 4.8 percentage points below the U.S. share (22.5%). It also stands out
+
+In ZIP Code 95695 (Woodland, CA), 17.7% of homes have four or more bedrooms. That is 4.8 percentage points below the U.S. share (22.5%).
+
+It also stands out on “1 bedroom”: 17.2%, against 10.9% nationwide.
+
+ZIP 95695 has the 677th lowest share of 1,405 California ZIP codes.
+
+## How it compares
+
+ZIP 95695 17.7% Yolo County 23.4% California 22.1% United States 22.5%
+
+## The full picture in ZIP 95695
+
+The dark line marks the U.S. share.
+
+Studio 4.1% 1 bedroom 17.2% 2 bedrooms 18.4% 3 bedrooms 42.6% 4 bedrooms 15.3% 5 or more 2.4% Group Homes Share California U.S.
+
+Studio 615 4.1% 5.0% 2.9%
+
+1 bedroom 2,609 17.2% 13.2% 10.9%
+
+2 bedrooms 2,788 18.4% 26.9% 25.0%
+
+3 bedrooms 6,444 42.6% 32.8% 38.7%
+
+4 bedrooms 2,312 15.3% 17.6% 17.5%
+
+5 or more 368 2.4% 4.5% 4.9%
+
+## Where ZIP 95695 falls among California ZIP codes
+
+Each bar counts California ZIP codes. The purple bar is where ZIP 95695 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,390 California ZIP codes with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with four or more bedrooms (correlation 0.56). ZIP 95695's median household income is $79,486. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 17.1%. It is 17.7%, close to what you would expect.
+
+↑ Share of homes with four or more bedrooms (1.2% to 63.6%) Median household income ($37,222 to $243,552) → Each dot is one of the California ZIP codes; 232 of 1,390 are drawn. The purple dot is ZIP 95695. Two things moving together does not mean one causes the other.
+
+## ZIP 95695's statistical twins
+
+We compared ZIP 95695 with 1,418 other California ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 91910.
+
+ZIP code Residents Share of homes with four or more bedrooms
+
+ZIP 95695 37,702 17.7%
+
+ZIP 91910 77,123 21.8%
+
+ZIP 95991 42,579 17.3%
+
+ZIP 90032 43,117 12.1%
+
+ZIP 95822 46,569 16.3%
+
+ZIP 95350 57,136 13.5%
+
+## Highest and lowest in Yolo County
+
+ZIP code Share of homes with four or more bedrooms
+
+ZIP 95776 32.2%
+
+ZIP 95618 29.1%
+
+ZIP 95612 26.6%
+
+ZIP 95691 26.4%
+
+ZIP 95694 25.4%
+
+ZIP 95616 21.9%
+
+ZIP 95627 20.0%
+
+ZIP 95695 17.7%
+
+ZIP 95645 11.5%
+
+ZIP 95605 10.9%
+
+10 ZIP codes in Yolo County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/95695](https://www.aptologia.com/us/studies/bedrooms-per-home/95695)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
