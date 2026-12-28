@@ -1,0 +1,108 @@
+---
+title: "Cars per Household in ZIP Code 01505 (Boylston, MA): 2.7% Have No Car"
+description: "In ZIP Code 01505 (Boylston, MA), 2.7% of households have no car. That is less than half the U.S. share (8.4%). It also stands out on “2 cars”: 53.3%…"
+---
+
+# Cars per Household in ZIP Code 01505 (Boylston, MA): 2.7% Have No Car
+
+In ZIP Code 01505 (Boylston, MA), 2.7% of households have no car. That is less than half the U.S. share (8.4%). It also stands out on “2 cars”: 53.3%…
+
+## Cars per Household in ZIP Code 01505 (Boylston, MA)
+
+In ZIP Code 01505 (Boylston, MA), 2.7% of households have no car. That is less than half the U.S. share (8.4%).
+
+It also stands out on “2 cars”: 53.3%, against 36.6% nationwide.
+
+ZIP 01505 has the 118th lowest share of 453 Massachusetts ZIP codes.
+
+## How it compares
+
+ZIP 01505 2.7% Worcester County 8.3% Massachusetts 11.7% United States 8.4%
+
+## The full picture in ZIP 01505
+
+The dark line marks the U.S. share.
+
+No car 2.7% 1 car 20.9% 2 cars 53.3% 3 cars 14.1% 4 or more 9.0% Group Households Share Massachusetts U.S.
+
+No car 54 2.7% 11.7% 8.4%
+
+1 car 410 20.9% 36.1% 33.1%
+
+2 cars 1,048 53.3% 35.7% 36.6%
+
+3 cars 278 14.1% 11.3% 14.5%
+
+4 or more 176 9.0% 5.2% 7.4%
+
+## Where ZIP 01505 falls among Massachusetts ZIP codes
+
+Each bar counts Massachusetts ZIP codes. The purple bar is where ZIP 01505 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 462 Massachusetts ZIP codes with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households without a car (correlation 0.83). ZIP 01505's share of households that rent is 20.8%. Going by that alone, you would expect its share of households without a car to be about 5.2%. It is 2.7%, close to what you would expect.
+
+↑ Share of households without a car (0.0% to 58.6%) Share of households that rent (3.1% to 97.5%) → Each dot is one of the Massachusetts ZIP codes; 231 of 462 are drawn. The purple dot is ZIP 01505. Two things moving together does not mean one causes the other.
+
+## ZIP 01505's statistical twins
+
+We compared ZIP 01505 with 466 other Massachusetts ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 02054.
+
+ZIP code Residents Share of households without a car
+
+ZIP 01505 4,948 2.7%
+
+ZIP 02054 8,888 1.7%
+
+ZIP 01460 10,280 3.7%
+
+ZIP 01923 27,991 5.7%
+
+ZIP 01520 16,912 1.7%
+
+ZIP 01821 30,143 4.0%
+
+## What else is unusual about ZIP 01505
+
+Measure ZIP 01505 Against U.S. ZIP codes
+
+Share of residents without health insurance 0.2% lower than about 99%
+
+Median household income $140,962 higher than about 95%
+
+Share of households without internet 1.4% lower than about 95%
+
+Share of workers in management, science and arts 64.1% higher than about 95%
+
+## Highest and lowest in Worcester County
+
+ZIP code Share of households without a car
+
+ZIP 01608 24.4%
+
+ZIP 01610 24.2%
+
+ZIP 01609 22.8%
+
+ZIP 01603 21.4%
+
+ZIP 01605 16.3%
+
+ZIP 01541 0.8%
+
+ZIP 01560 0.7%
+
+ZIP 01566 0.5%
+
+ZIP 01468 0.0%
+
+ZIP 01537 0.0%
+
+75 ZIP codes in Worcester County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/01505](https://www.aptologia.com/us/studies/cars-per-household/01505)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

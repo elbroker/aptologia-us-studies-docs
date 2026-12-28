@@ -200937,3 +200937,975 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Cars per Household in ZIP Code 01230 (Great Barrington, MA): 3.3% Have No Car](cars-per-household-01230.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01230>
 - [Cars per Household in ZIP Code 01235 (Hinsdale, MA): 1.4% Have No Car](cars-per-household-01235.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01235>
 - [Cars per Household in ZIP Code 01236 (Housatonic, MA): 6.0% Have No Car](cars-per-household-01236.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01236>
+- [Cars per Household in ZIP Code 01237 (Lanesborough, MA): 3.4% Have No Car](cars-per-household-01237.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01237>
+- [Cars per Household in ZIP Code 01238 (Lee, MA): 8.2% Have No Car](cars-per-household-01238.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01238>
+- [Cars per Household in ZIP Code 01240 (Lenox, MA): 9.6% Have No Car](cars-per-household-01240.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01240>
+- [Cars per Household in ZIP Code 01247 (North Adams, MA): 15.0% Have No Car](cars-per-household-01247.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01247>
+- [Cars per Household in ZIP Code 01257 (Sheffield, MA): 1.2% Have No Car](cars-per-household-01257.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01257>
+- [Cars per Household in ZIP Code 01262 (Stockbridge, MA): 2.0% Have No Car](cars-per-household-01262.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01262>
+- [Cars per Household in ZIP Code 01267 (Williamstown, MA): 8.5% Have No Car](cars-per-household-01267.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01267>
+- [Cars per Household in ZIP Code 01301 (Greenfield, MA): 14.8% Have No Car](cars-per-household-01301.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01301>
+- [Cars per Household in ZIP Code 01330 (Ashfield, MA): 4.3% Have No Car](cars-per-household-01330.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01330>
+- [Cars per Household in ZIP Code 01331 (Athol, MA): 10.5% Have No Car](cars-per-household-01331.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01331>
+- [Cars per Household in ZIP Code 01337 (Bernardston, MA): 5.2% Have No Car](cars-per-household-01337.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01337>
+- [Cars per Household in ZIP Code 01339 (Charlemont, MA): 3.9% Have No Car](cars-per-household-01339.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01339>
+- [Cars per Household in ZIP Code 01340 (Colrain, MA): 1.1% Have No Car](cars-per-household-01340.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01340>
+- [Cars per Household in ZIP Code 01341 (Conway, MA): 1.3% Have No Car](cars-per-household-01341.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01341>
+- [Cars per Household in ZIP Code 01344 (Erving, MA): 2.5% Have No Car](cars-per-household-01344.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01344>
+- [Cars per Household in ZIP Code 01351 (Montague, MA): 0.8% Have No Car](cars-per-household-01351.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01351>
+- [Cars per Household in ZIP Code 01354 (Gill, MA): 3.4% Have No Car](cars-per-household-01354.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01354>
+- [Cars per Household in ZIP Code 01360 (Northfield, MA): 1.7% Have No Car](cars-per-household-01360.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01360>
+- [Cars per Household in ZIP Code 01364 (Orange, MA): 10.9% Have No Car](cars-per-household-01364.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01364>
+- [Cars per Household in ZIP Code 01368 (Royalston, MA): 2.1% Have No Car](cars-per-household-01368.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01368>
+- [Cars per Household in ZIP Code 01370 (Shelburne Falls, MA): 4.0% Have No Car](cars-per-household-01370.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01370>
+- [Cars per Household in ZIP Code 01373 (South Deerfield, MA): 3.5% Have No Car](cars-per-household-01373.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01373>
+- [Cars per Household in ZIP Code 01375 (Sunderland, MA): 4.8% Have No Car](cars-per-household-01375.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01375>
+- [Cars per Household in ZIP Code 01376 (Turners Falls, MA): 16.4% Have No Car](cars-per-household-01376.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01376>
+- [Cars per Household in ZIP Code 01430 (Ashburnham, MA): 1.8% Have No Car](cars-per-household-01430.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01430>
+- [Cars per Household in ZIP Code 01431 (Ashby, MA): 0.8% Have No Car](cars-per-household-01431.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01431>
+- [Cars per Household in ZIP Code 01432 (Ayer, MA): 3.9% Have No Car](cars-per-household-01432.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01432>
+- [Cars per Household in ZIP Code 01436 (Baldwinville, MA): 3.5% Have No Car](cars-per-household-01436.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01436>
+- [Cars per Household in ZIP Code 01440 (Gardner, MA): 11.0% Have No Car](cars-per-household-01440.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01440>
+- [Cars per Household in ZIP Code 01450 (Groton, MA): 1.9% Have No Car](cars-per-household-01450.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01450>
+- [Cars per Household in ZIP Code 01451 (Harvard, MA): 1.7% Have No Car](cars-per-household-01451.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01451>
+- [Cars per Household in ZIP Code 01452 (Hubbardston, MA): 1.0% Have No Car](cars-per-household-01452.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01452>
+- [Cars per Household in ZIP Code 01460 (Littleton, MA): 3.7% Have No Car](cars-per-household-01460.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01460>
+- [Cars per Household in ZIP Code 01462 (Lunenburg, MA): 3.1% Have No Car](cars-per-household-01462.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01462>
+- [Cars per Household in ZIP Code 01463 (Pepperell, MA): 2.3% Have No Car](cars-per-household-01463.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01463>
+- [Cars per Household in ZIP Code 01464 (Shirley, MA): 3.3% Have No Car](cars-per-household-01464.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01464>
+- [Cars per Household in ZIP Code 01468 (Templeton, MA): 0.0% Have No Car](cars-per-household-01468.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01468>
+- [Cars per Household in ZIP Code 01469 (Townsend, MA): 3.1% Have No Car](cars-per-household-01469.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01469>
+- [Cars per Household in ZIP Code 01473 (Westminster, MA): 3.5% Have No Car](cars-per-household-01473.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01473>
+- [Cars per Household in ZIP Code 01474 (West Townsend, MA): 0.0% Have No Car](cars-per-household-01474.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01474>
+- [Cars per Household in ZIP Code 01475 (Winchendon, MA): 6.7% Have No Car](cars-per-household-01475.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01475>
+- [Cars per Household in ZIP Code 01501 (Auburn, MA): 6.5% Have No Car](cars-per-household-01501.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01501>
+- [Cars per Household in ZIP Code 01503 (Berlin, MA): 2.0% Have No Car](cars-per-household-01503.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01503>
+- [Cars per Household in ZIP Code 01504 (Blackstone, MA): 4.0% Have No Car](cars-per-household-01504.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01504>
+- [Cars per Household in ZIP Code 01505 (Boylston, MA): 2.7% Have No Car](cars-per-household-01505.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01505>
+- [Cars per Household in ZIP Code 01506 (Brookfield, MA): 6.0% Have No Car](cars-per-household-01506.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01506>
+- [Cars per Household in ZIP Code 01507 (Charlton, MA): 2.2% Have No Car](cars-per-household-01507.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01507>
+- [Cars per Household in ZIP Code 01510 (Clinton, MA): 5.4% Have No Car](cars-per-household-01510.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01510>
+- [Cars per Household in ZIP Code 01515 (East Brookfield, MA): 3.9% Have No Car](cars-per-household-01515.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01515>
+- [Cars per Household in ZIP Code 01516 (Douglas, MA): 3.6% Have No Car](cars-per-household-01516.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01516>
+- [Cars per Household in ZIP Code 01518 (Fiskdale, MA): 5.1% Have No Car](cars-per-household-01518.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01518>
+- [Cars per Household in ZIP Code 01519 (Grafton, MA): 2.4% Have No Car](cars-per-household-01519.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01519>
+- [Cars per Household in ZIP Code 01520 (Holden, MA): 1.7% Have No Car](cars-per-household-01520.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01520>
+- [Cars per Household in ZIP Code 01521 (Holland, MA): 3.1% Have No Car](cars-per-household-01521.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01521>
+- [Cars per Household in ZIP Code 01522 (Jefferson, MA): 1.6% Have No Car](cars-per-household-01522.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01522>
+- [Cars per Household in ZIP Code 01523 (Lancaster, MA): 2.2% Have No Car](cars-per-household-01523.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01523>
+- [Cars per Household in ZIP Code 01524 (Leicester, MA): 1.3% Have No Car](cars-per-household-01524.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01524>
+- [Cars per Household in ZIP Code 01527 (Millbury, MA): 5.9% Have No Car](cars-per-household-01527.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01527>
+- [Cars per Household in ZIP Code 01529 (Millville, MA): 2.8% Have No Car](cars-per-household-01529.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01529>
+- [Cars per Household in ZIP Code 01532 (Northborough, MA): 4.9% Have No Car](cars-per-household-01532.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01532>
+- [Cars per Household in ZIP Code 01534 (Northbridge, MA): 1.5% Have No Car](cars-per-household-01534.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01534>
+- [Cars per Household in ZIP Code 01535 (North Brookfield, MA): 1.3% Have No Car](cars-per-household-01535.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01535>
+- [Cars per Household in ZIP Code 01536 (North Grafton, MA): 9.4% Have No Car](cars-per-household-01536.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01536>
+- [Cars per Household in ZIP Code 01537 (North Oxford, MA): 0.0% Have No Car](cars-per-household-01537.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01537>
+- [Cars per Household in ZIP Code 01540 (Oxford, MA): 7.1% Have No Car](cars-per-household-01540.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01540>
+- [Cars per Household in ZIP Code 01541 (Princeton, MA): 0.8% Have No Car](cars-per-household-01541.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01541>
+- [Cars per Household in ZIP Code 01542 (Rochdale, MA): 1.8% Have No Car](cars-per-household-01542.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01542>
+- [Cars per Household in ZIP Code 01543 (Rutland, MA): 1.7% Have No Car](cars-per-household-01543.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01543>
+- [Cars per Household in ZIP Code 01550 (Southbridge, MA): 13.0% Have No Car](cars-per-household-01550.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01550>
+- [Cars per Household in ZIP Code 01560 (South Grafton, MA): 0.7% Have No Car](cars-per-household-01560.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01560>
+- [Cars per Household in ZIP Code 01562 (Spencer, MA): 8.9% Have No Car](cars-per-household-01562.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01562>
+- [Cars per Household in ZIP Code 01564 (Sterling, MA): 2.7% Have No Car](cars-per-household-01564.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01564>
+- [Cars per Household in ZIP Code 01566 (Sturbridge, MA): 0.5% Have No Car](cars-per-household-01566.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01566>
+- [Cars per Household in ZIP Code 01568 (Upton, MA): 1.8% Have No Car](cars-per-household-01568.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01568>
+- [Cars per Household in ZIP Code 01569 (Uxbridge, MA): 4.6% Have No Car](cars-per-household-01569.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01569>
+- [Cars per Household in ZIP Code 01570 (Webster, MA): 10.4% Have No Car](cars-per-household-01570.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01570>
+- [Cars per Household in ZIP Code 01571 (Dudley, MA): 10.1% Have No Car](cars-per-household-01571.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01571>
+- [Cars per Household in ZIP Code 01581 (Westborough, MA): 5.4% Have No Car](cars-per-household-01581.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01581>
+- [Cars per Household in ZIP Code 01583 (West Boylston, MA): 4.8% Have No Car](cars-per-household-01583.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01583>
+- [Cars per Household in ZIP Code 01585 (West Brookfield, MA): 3.2% Have No Car](cars-per-household-01585.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01585>
+- [Cars per Household in ZIP Code 01588 (Whitinsville, MA): 3.7% Have No Car](cars-per-household-01588.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01588>
+- [Cars per Household in ZIP Code 01590 (Sutton, MA): 1.3% Have No Car](cars-per-household-01590.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01590>
+- [Cars per Household in ZIP Code 01602 (Worcester, MA): 10.6% Have No Car](cars-per-household-01602.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01602>
+- [Cars per Household in ZIP Code 01603 (Worcester, MA): 21.4% Have No Car](cars-per-household-01603.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01603>
+- [Cars per Household in ZIP Code 01606 (Worcester, MA): 9.6% Have No Car](cars-per-household-01606.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01606>
+- [Cars per Household in ZIP Code 01607 (Worcester, MA): 11.5% Have No Car](cars-per-household-01607.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01607>
+- [Cars per Household in ZIP Code 01608 (Worcester, MA): 24.4% Have No Car](cars-per-household-01608.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01608>
+- [Cars per Household in ZIP Code 01609 (Worcester, MA): 22.8% Have No Car](cars-per-household-01609.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01609>
+- [Cars per Household in ZIP Code 01611 (Cherry Valley, MA): 8.9% Have No Car](cars-per-household-01611.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01611>
+- [Cars per Household in ZIP Code 01612 (Paxton, MA): 1.7% Have No Car](cars-per-household-01612.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01612>
+- [Cars per Household in ZIP Code 01719 (Boxborough, MA): 3.6% Have No Car](cars-per-household-01719.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01719>
+- [Cars per Household in ZIP Code 01720 (Acton, MA): 3.2% Have No Car](cars-per-household-01720.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01720>
+- [Cars per Household in ZIP Code 01721 (Ashland, MA): 5.3% Have No Car](cars-per-household-01721.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01721>
+- [Cars per Household in ZIP Code 01730 (Bedford, MA): 5.4% Have No Car](cars-per-household-01730.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01730>
+- [Cars per Household in ZIP Code 01731 (Hanscom Afb, MA): 0.0% Have No Car](cars-per-household-01731.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01731>
+- [Cars per Household in ZIP Code 01740 (Bolton, MA): 0.9% Have No Car](cars-per-household-01740.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01740>
+- [Cars per Household in ZIP Code 01741 (Carlisle, MA): 0.8% Have No Car](cars-per-household-01741.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01741>
+- [Cars per Household in ZIP Code 01742 (Concord, MA): 2.4% Have No Car](cars-per-household-01742.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01742>
+- [Cars per Household in ZIP Code 01746 (Holliston, MA): 3.2% Have No Car](cars-per-household-01746.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01746>
+- [Cars per Household in ZIP Code 01747 (Hopedale, MA): 10.0% Have No Car](cars-per-household-01747.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01747>
+- [Cars per Household in ZIP Code 01748 (Hopkinton, MA): 2.3% Have No Car](cars-per-household-01748.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01748>
+- [Cars per Household in ZIP Code 01749 (Hudson, MA): 3.7% Have No Car](cars-per-household-01749.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01749>
+- [Cars per Household in ZIP Code 01754 (Maynard, MA): 4.6% Have No Car](cars-per-household-01754.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01754>
+- [Cars per Household in ZIP Code 01756 (Mendon, MA): 3.1% Have No Car](cars-per-household-01756.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01756>
+- [Cars per Household in ZIP Code 01770 (Sherborn, MA): 1.5% Have No Car](cars-per-household-01770.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01770>
+- [Cars per Household in ZIP Code 01772 (Southborough, MA): 1.6% Have No Car](cars-per-household-01772.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01772>
+- [Cars per Household in ZIP Code 01773 (Lincoln, MA): 9.0% Have No Car](cars-per-household-01773.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01773>
+- [Cars per Household in ZIP Code 01775 (Stow, MA): 2.2% Have No Car](cars-per-household-01775.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01775>
+- [Cars per Household in ZIP Code 01776 (Sudbury, MA): 2.2% Have No Car](cars-per-household-01776.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01776>
+- [Cars per Household in ZIP Code 01778 (Wayland, MA): 4.5% Have No Car](cars-per-household-01778.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01778>
+- [Cars per Household in ZIP Code 01803 (Burlington, MA): 3.4% Have No Car](cars-per-household-01803.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01803>
+- [Cars per Household in ZIP Code 01824 (Chelmsford, MA): 4.8% Have No Car](cars-per-household-01824.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01824>
+- [Cars per Household in ZIP Code 01827 (Dunstable, MA): 1.3% Have No Car](cars-per-household-01827.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01827>
+- [Cars per Household in ZIP Code 01830 (Haverhill, MA): 12.0% Have No Car](cars-per-household-01830.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01830>
+- [Cars per Household in ZIP Code 01832 (Haverhill, MA): 8.0% Have No Car](cars-per-household-01832.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01832>
+- [Cars per Household in ZIP Code 01833 (Georgetown, MA): 6.3% Have No Car](cars-per-household-01833.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01833>
+- [Cars per Household in ZIP Code 01834 (Groveland, MA): 0.8% Have No Car](cars-per-household-01834.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01834>
+- [Cars per Household in ZIP Code 01835 (Haverhill, MA): 2.9% Have No Car](cars-per-household-01835.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01835>
+- [Cars per Household in ZIP Code 01840 (Lawrence, MA): 32.8% Have No Car](cars-per-household-01840.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01840>
+- [Cars per Household in ZIP Code 01850 (Lowell, MA): 13.6% Have No Car](cars-per-household-01850.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01850>
+- [Cars per Household in ZIP Code 01860 (Merrimac, MA): 3.0% Have No Car](cars-per-household-01860.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01860>
+- [Cars per Household in ZIP Code 01862 (North Billerica, MA): 4.5% Have No Car](cars-per-household-01862.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01862>
+- [Cars per Household in ZIP Code 01863 (North Chelmsford, MA): 5.4% Have No Car](cars-per-household-01863.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01863>
+- [Cars per Household in ZIP Code 01864 (North Reading, MA): 5.4% Have No Car](cars-per-household-01864.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01864>
+- [Cars per Household in ZIP Code 01867 (Reading, MA): 3.9% Have No Car](cars-per-household-01867.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01867>
+- [Cars per Household in ZIP Code 01879 (Tyngsboro, MA): 1.9% Have No Car](cars-per-household-01879.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01879>
+- [Cars per Household in ZIP Code 01886 (Westford, MA): 1.3% Have No Car](cars-per-household-01886.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01886>
+- [Cars per Household in ZIP Code 01887 (Wilmington, MA): 4.2% Have No Car](cars-per-household-01887.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01887>
+- [Cars per Household in ZIP Code 01890 (Winchester, MA): 5.1% Have No Car](cars-per-household-01890.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01890>
+- [Cars per Household in ZIP Code 01901 (Lynn, MA): 50.9% Have No Car](cars-per-household-01901.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01901>
+- [Cars per Household in ZIP Code 01904 (Lynn, MA): 5.3% Have No Car](cars-per-household-01904.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01904>
+- [Cars per Household in ZIP Code 01907 (Swampscott, MA): 5.6% Have No Car](cars-per-household-01907.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01907>
+- [Cars per Household in ZIP Code 01908 (Nahant, MA): 2.1% Have No Car](cars-per-household-01908.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01908>
+- [Cars per Household in ZIP Code 01913 (Amesbury, MA): 5.8% Have No Car](cars-per-household-01913.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01913>
+- [Cars per Household in ZIP Code 01921 (Boxford, MA): 1.3% Have No Car](cars-per-household-01921.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01921>
+- [Cars per Household in ZIP Code 01922 (Byfield, MA): 0.0% Have No Car](cars-per-household-01922.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01922>
+- [Cars per Household in ZIP Code 01929 (Essex, MA): 1.2% Have No Car](cars-per-household-01929.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01929>
+- [Cars per Household in ZIP Code 01938 (Ipswich, MA): 5.3% Have No Car](cars-per-household-01938.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01938>
+- [Cars per Household in ZIP Code 01940 (Lynnfield, MA): 4.2% Have No Car](cars-per-household-01940.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01940>
+- [Cars per Household in ZIP Code 01944 (Manchester, MA): 0.0% Have No Car](cars-per-household-01944.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01944>
+- [Cars per Household in ZIP Code 01945 (Marblehead, MA): 3.6% Have No Car](cars-per-household-01945.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01945>
+- [Cars per Household in ZIP Code 01949 (Middleton, MA): 1.2% Have No Car](cars-per-household-01949.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01949>
+- [Cars per Household in ZIP Code 01950 (Newburyport, MA): 5.8% Have No Car](cars-per-household-01950.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01950>
+- [Cars per Household in ZIP Code 01951 (Newbury, MA): 4.4% Have No Car](cars-per-household-01951.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01951>
+- [Cars per Household in ZIP Code 01952 (Salisbury, MA): 5.6% Have No Car](cars-per-household-01952.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01952>
+- [Cars per Household in ZIP Code 01966 (Rockport, MA): 7.7% Have No Car](cars-per-household-01966.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01966>
+- [Cars per Household in ZIP Code 01969 (Rowley, MA): 4.9% Have No Car](cars-per-household-01969.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01969>
+- [Cars per Household in ZIP Code 01982 (South Hamilton, MA): 0.7% Have No Car](cars-per-household-01982.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01982>
+- [Cars per Household in ZIP Code 01983 (Topsfield, MA): 1.9% Have No Car](cars-per-household-01983.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01983>
+- [Cars per Household in ZIP Code 01984 (Wenham, MA): 3.9% Have No Car](cars-per-household-01984.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01984>
+- [Cars per Household in ZIP Code 01985 (West Newbury, MA): 0.4% Have No Car](cars-per-household-01985.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/01985>
+- [Cars per Household in ZIP Code 02019 (Bellingham, MA): 1.5% Have No Car](cars-per-household-02019.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02019>
+- [Cars per Household in ZIP Code 02021 (Canton, MA): 7.9% Have No Car](cars-per-household-02021.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02021>
+- [Cars per Household in ZIP Code 02025 (Cohasset, MA): 3.4% Have No Car](cars-per-household-02025.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02025>
+- [Cars per Household in ZIP Code 02026 (Dedham, MA): 7.9% Have No Car](cars-per-household-02026.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02026>
+- [Cars per Household in ZIP Code 02030 (Dover, MA): 1.1% Have No Car](cars-per-household-02030.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02030>
+- [Cars per Household in ZIP Code 02032 (East Walpole, MA): 2.7% Have No Car](cars-per-household-02032.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02032>
+- [Cars per Household in ZIP Code 02035 (Foxboro, MA): 3.2% Have No Car](cars-per-household-02035.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02035>
+- [Cars per Household in ZIP Code 02043 (Hingham, MA): 5.1% Have No Car](cars-per-household-02043.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02043>
+- [Cars per Household in ZIP Code 02045 (Hull, MA): 2.3% Have No Car](cars-per-household-02045.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02045>
+- [Cars per Household in ZIP Code 02048 (Mansfield, MA): 3.5% Have No Car](cars-per-household-02048.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02048>
+- [Cars per Household in ZIP Code 02050 (Marshfield, MA): 2.3% Have No Car](cars-per-household-02050.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02050>
+- [Cars per Household in ZIP Code 02052 (Medfield, MA): 2.9% Have No Car](cars-per-household-02052.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02052>
+- [Cars per Household in ZIP Code 02053 (Medway, MA): 5.0% Have No Car](cars-per-household-02053.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02053>
+- [Cars per Household in ZIP Code 02054 (Millis, MA): 1.7% Have No Car](cars-per-household-02054.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02054>
+- [Cars per Household in ZIP Code 02056 (Norfolk, MA): 0.3% Have No Car](cars-per-household-02056.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02056>
+- [Cars per Household in ZIP Code 02061 (Norwell, MA): 1.3% Have No Car](cars-per-household-02061.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02061>
+- [Cars per Household in ZIP Code 02066 (Scituate, MA): 1.9% Have No Car](cars-per-household-02066.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02066>
+- [Cars per Household in ZIP Code 02067 (Sharon, MA): 2.8% Have No Car](cars-per-household-02067.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02067>
+- [Cars per Household in ZIP Code 02071 (South Walpole, MA): 0.0% Have No Car](cars-per-household-02071.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02071>
+- [Cars per Household in ZIP Code 02081 (Walpole, MA): 4.2% Have No Car](cars-per-household-02081.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02081>
+- [Cars per Household in ZIP Code 02090 (Westwood, MA): 4.0% Have No Car](cars-per-household-02090.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02090>
+- [Cars per Household in ZIP Code 02093 (Wrentham, MA): 4.7% Have No Car](cars-per-household-02093.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02093>
+- [Cars per Household in ZIP Code 02108 (Boston, MA): 47.8% Have No Car](cars-per-household-02108.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02108>
+- [Cars per Household in ZIP Code 02109 (Boston, MA): 54.2% Have No Car](cars-per-household-02109.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02109>
+- [Cars per Household in ZIP Code 02110 (Boston, MA): 31.3% Have No Car](cars-per-household-02110.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02110>
+- [Cars per Household in ZIP Code 02111 (Boston, MA): 56.3% Have No Car](cars-per-household-02111.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02111>
+- [Cars per Household in ZIP Code 02113 (Boston, MA): 60.1% Have No Car](cars-per-household-02113.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02113>
+- [Cars per Household in ZIP Code 02114 (Boston, MA): 62.9% Have No Car](cars-per-household-02114.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02114>
+- [Cars per Household in ZIP Code 02116 (Boston, MA): 49.4% Have No Car](cars-per-household-02116.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02116>
+- [Cars per Household in ZIP Code 02120 (Roxbury Crossing, MA): 48.9% Have No Car](cars-per-household-02120.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02120>
+- [Cars per Household in ZIP Code 02122 (Dorchester, MA): 21.0% Have No Car](cars-per-household-02122.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02122>
+- [Cars per Household in ZIP Code 02126 (Mattapan, MA): 25.4% Have No Car](cars-per-household-02126.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02126>
+- [Cars per Household in ZIP Code 02129 (Charlestown, MA): 19.4% Have No Car](cars-per-household-02129.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02129>
+- [Cars per Household in ZIP Code 02132 (West Roxbury, MA): 10.4% Have No Car](cars-per-household-02132.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02132>
+- [Cars per Household in ZIP Code 02134 (Allston, MA): 46.9% Have No Car](cars-per-household-02134.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02134>
+- [Cars per Household in ZIP Code 02140 (Cambridge, MA): 24.4% Have No Car](cars-per-household-02140.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02140>
+- [Cars per Household in ZIP Code 02141 (Cambridge, MA): 32.7% Have No Car](cars-per-household-02141.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02141>
+- [Cars per Household in ZIP Code 02142 (Cambridge, MA): 48.2% Have No Car](cars-per-household-02142.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02142>
+- [Cars per Household in ZIP Code 02143 (Somerville, MA): 23.4% Have No Car](cars-per-household-02143.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02143>
+- [Cars per Household in ZIP Code 02144 (Somerville, MA): 22.9% Have No Car](cars-per-household-02144.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02144>
+- [Cars per Household in ZIP Code 02152 (Winthrop, MA): 14.8% Have No Car](cars-per-household-02152.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02152>
+- [Cars per Household in ZIP Code 02170 (Quincy, MA): 12.2% Have No Car](cars-per-household-02170.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02170>
+- [Cars per Household in ZIP Code 02171 (Quincy, MA): 13.4% Have No Car](cars-per-household-02171.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02171>
+- [Cars per Household in ZIP Code 02180 (Stoneham, MA): 3.9% Have No Car](cars-per-household-02180.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02180>
+- [Cars per Household in ZIP Code 02188 (Weymouth, MA): 8.9% Have No Car](cars-per-household-02188.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02188>
+- [Cars per Household in ZIP Code 02189 (East Weymouth, MA): 11.5% Have No Car](cars-per-household-02189.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02189>
+- [Cars per Household in ZIP Code 02190 (South Weymouth, MA): 5.4% Have No Car](cars-per-household-02190.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02190>
+- [Cars per Household in ZIP Code 02191 (North Weymouth, MA): 4.4% Have No Car](cars-per-household-02191.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02191>
+- [Cars per Household in ZIP Code 02199 (Boston, MA): 36.6% Have No Car](cars-per-household-02199.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02199>
+- [Cars per Household in ZIP Code 02210 (Boston, MA): 43.0% Have No Car](cars-per-household-02210.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02210>
+- [Cars per Household in ZIP Code 02215 (Boston, MA): 58.6% Have No Car](cars-per-household-02215.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02215>
+- [Cars per Household in ZIP Code 02322 (Avon, MA): 5.9% Have No Car](cars-per-household-02322.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02322>
+- [Cars per Household in ZIP Code 02324 (Bridgewater, MA): 1.6% Have No Car](cars-per-household-02324.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02324>
+- [Cars per Household in ZIP Code 02330 (Carver, MA): 4.3% Have No Car](cars-per-household-02330.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02330>
+- [Cars per Household in ZIP Code 02332 (Duxbury, MA): 3.9% Have No Car](cars-per-household-02332.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02332>
+- [Cars per Household in ZIP Code 02333 (East Bridgewater, MA): 6.3% Have No Car](cars-per-household-02333.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02333>
+- [Cars per Household in ZIP Code 02338 (Halifax, MA): 3.1% Have No Car](cars-per-household-02338.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02338>
+- [Cars per Household in ZIP Code 02339 (Hanover, MA): 2.6% Have No Car](cars-per-household-02339.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02339>
+- [Cars per Household in ZIP Code 02341 (Hanson, MA): 3.4% Have No Car](cars-per-household-02341.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02341>
+- [Cars per Household in ZIP Code 02343 (Holbrook, MA): 6.7% Have No Car](cars-per-household-02343.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02343>
+- [Cars per Household in ZIP Code 02346 (Middleboro, MA): 3.3% Have No Car](cars-per-household-02346.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02346>
+- [Cars per Household in ZIP Code 02347 (Lakeville, MA): 1.6% Have No Car](cars-per-household-02347.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02347>
+- [Cars per Household in ZIP Code 02351 (Abington, MA): 3.8% Have No Car](cars-per-household-02351.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02351>
+- [Cars per Household in ZIP Code 02356 (North Easton, MA): 4.6% Have No Car](cars-per-household-02356.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02356>
+- [Cars per Household in ZIP Code 02359 (Pembroke, MA): 2.4% Have No Car](cars-per-household-02359.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02359>
+- [Cars per Household in ZIP Code 02364 (Kingston, MA): 7.8% Have No Car](cars-per-household-02364.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02364>
+- [Cars per Household in ZIP Code 02367 (Plympton, MA): 2.2% Have No Car](cars-per-household-02367.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02367>
+- [Cars per Household in ZIP Code 02370 (Rockland, MA): 4.3% Have No Car](cars-per-household-02370.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02370>
+- [Cars per Household in ZIP Code 02375 (South Easton, MA): 4.6% Have No Car](cars-per-household-02375.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02375>
+- [Cars per Household in ZIP Code 02379 (West Bridgewater, MA): 3.0% Have No Car](cars-per-household-02379.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02379>
+- [Cars per Household in ZIP Code 02382 (Whitman, MA): 2.8% Have No Car](cars-per-household-02382.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02382>
+- [Cars per Household in ZIP Code 02420 (Lexington, MA): 1.8% Have No Car](cars-per-household-02420.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02420>
+- [Cars per Household in ZIP Code 02421 (Lexington, MA): 6.6% Have No Car](cars-per-household-02421.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02421>
+- [Cars per Household in ZIP Code 02445 (Brookline, MA): 22.0% Have No Car](cars-per-household-02445.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02445>
+- [Cars per Household in ZIP Code 02451 (Waltham, MA): 8.4% Have No Car](cars-per-household-02451.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02451>
+- [Cars per Household in ZIP Code 02452 (Waltham, MA): 8.0% Have No Car](cars-per-household-02452.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02452>
+- [Cars per Household in ZIP Code 02458 (Newton, MA): 7.6% Have No Car](cars-per-household-02458.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02458>
+- [Cars per Household in ZIP Code 02459 (Newton Center, MA): 5.2% Have No Car](cars-per-household-02459.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02459>
+- [Cars per Household in ZIP Code 02460 (Newtonville, MA): 7.8% Have No Car](cars-per-household-02460.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02460>
+- [Cars per Household in ZIP Code 02461 (Newton Highlands, MA): 3.2% Have No Car](cars-per-household-02461.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02461>
+- [Cars per Household in ZIP Code 02462 (Newton Lower Falls, MA)](cars-per-household-02462.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02462>
+- [Cars per Household in ZIP Code 02464 (Newton Upper Falls, MA)](cars-per-household-02464.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02464>
+- [Cars per Household in ZIP Code 02465 (West Newton, MA): 3.3% Have No Car](cars-per-household-02465.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02465>
+- [Cars per Household in ZIP Code 02466 (Auburndale, MA): 14.9% Have No Car](cars-per-household-02466.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02466>
+- [Cars per Household in ZIP Code 02467 (Chestnut Hill, MA): 7.5% Have No Car](cars-per-household-02467.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02467>
+- [Cars per Household in ZIP Code 02468 (Waban, MA): 2.0% Have No Car](cars-per-household-02468.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02468>
+- [Cars per Household in ZIP Code 02476 (Arlington, MA): 12.6% Have No Car](cars-per-household-02476.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02476>
+- [Cars per Household in ZIP Code 02481 (Wellesley Hills, MA): 2.4% Have No Car](cars-per-household-02481.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02481>
+- [Cars per Household in ZIP Code 02482 (Wellesley, MA): 5.6% Have No Car](cars-per-household-02482.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02482>
+- [Cars per Household in ZIP Code 02492 (Needham, MA): 7.7% Have No Car](cars-per-household-02492.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02492>
+- [Cars per Household in ZIP Code 02493 (Weston, MA): 4.5% Have No Car](cars-per-household-02493.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02493>
+- [Cars per Household in ZIP Code 02494 (Needham Heights, MA): 6.9% Have No Car](cars-per-household-02494.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02494>
+- [Cars per Household in ZIP Code 02532 (Buzzards Bay, MA): 5.6% Have No Car](cars-per-household-02532.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02532>
+- [Cars per Household in ZIP Code 02534 (Cataumet, MA): 0.0% Have No Car](cars-per-household-02534.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02534>
+- [Cars per Household in ZIP Code 02535 (Chilmark, MA): 0.7% Have No Car](cars-per-household-02535.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02535>
+- [Cars per Household in ZIP Code 02536 (East Falmouth, MA): 3.7% Have No Car](cars-per-household-02536.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02536>
+- [Cars per Household in ZIP Code 02537 (East Sandwich, MA): 0.4% Have No Car](cars-per-household-02537.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02537>
+- [Cars per Household in ZIP Code 02538 (East Wareham, MA): 2.8% Have No Car](cars-per-household-02538.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02538>
+- [Cars per Household in ZIP Code 02539 (Edgartown, MA): 0.0% Have No Car](cars-per-household-02539.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02539>
+- [Cars per Household in ZIP Code 02540 (Falmouth, MA): 14.5% Have No Car](cars-per-household-02540.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02540>
+- [Cars per Household in ZIP Code 02554 (Nantucket, MA): 3.6% Have No Car](cars-per-household-02554.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02554>
+- [Cars per Household in ZIP Code 02556 (North Falmouth, MA): 1.3% Have No Car](cars-per-household-02556.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02556>
+- [Cars per Household in ZIP Code 02557 (Oak Bluffs, MA): 9.9% Have No Car](cars-per-household-02557.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02557>
+- [Cars per Household in ZIP Code 02558 (Onset, MA): 13.9% Have No Car](cars-per-household-02558.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02558>
+- [Cars per Household in ZIP Code 02559 (Pocasset, MA): 7.2% Have No Car](cars-per-household-02559.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02559>
+- [Cars per Household in ZIP Code 02562 (Sagamore Beach, MA): 5.1% Have No Car](cars-per-household-02562.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02562>
+- [Cars per Household in ZIP Code 02563 (Sandwich, MA): 4.3% Have No Car](cars-per-household-02563.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02563>
+- [Cars per Household in ZIP Code 02568 (Vineyard Haven, MA): 4.6% Have No Car](cars-per-household-02568.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02568>
+- [Cars per Household in ZIP Code 02571 (Wareham, MA): 5.8% Have No Car](cars-per-household-02571.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02571>
+- [Cars per Household in ZIP Code 02575 (West Tisbury, MA): 0.0% Have No Car](cars-per-household-02575.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02575>
+- [Cars per Household in ZIP Code 02576 (West Wareham, MA): 1.1% Have No Car](cars-per-household-02576.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02576>
+- [Cars per Household in ZIP Code 02601 (Hyannis, MA): 14.4% Have No Car](cars-per-household-02601.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02601>
+- [Cars per Household in ZIP Code 02630 (Barnstable, MA): 0.0% Have No Car](cars-per-household-02630.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02630>
+- [Cars per Household in ZIP Code 02631 (Brewster, MA): 7.4% Have No Car](cars-per-household-02631.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02631>
+- [Cars per Household in ZIP Code 02632 (Centerville, MA): 0.5% Have No Car](cars-per-household-02632.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02632>
+- [Cars per Household in ZIP Code 02633 (Chatham, MA): 3.8% Have No Car](cars-per-household-02633.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02633>
+- [Cars per Household in ZIP Code 02635 (Cotuit, MA): 4.3% Have No Car](cars-per-household-02635.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02635>
+- [Cars per Household in ZIP Code 02638 (Dennis, MA): 1.1% Have No Car](cars-per-household-02638.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02638>
+- [Cars per Household in ZIP Code 02639 (Dennis Port, MA): 3.7% Have No Car](cars-per-household-02639.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02639>
+- [Cars per Household in ZIP Code 02642 (Eastham, MA): 4.7% Have No Car](cars-per-household-02642.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02642>
+- [Cars per Household in ZIP Code 02644 (Forestdale, MA): 1.3% Have No Car](cars-per-household-02644.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02644>
+- [Cars per Household in ZIP Code 02645 (Harwich, MA): 3.7% Have No Car](cars-per-household-02645.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02645>
+- [Cars per Household in ZIP Code 02646 (Harwich Port, MA): 1.6% Have No Car](cars-per-household-02646.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02646>
+- [Cars per Household in ZIP Code 02648 (Marstons Mills, MA): 0.8% Have No Car](cars-per-household-02648.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02648>
+- [Cars per Household in ZIP Code 02649 (Mashpee, MA): 5.2% Have No Car](cars-per-household-02649.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02649>
+- [Cars per Household in ZIP Code 02652 (North Truro, MA): 0.0% Have No Car](cars-per-household-02652.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02652>
+- [Cars per Household in ZIP Code 02653 (Orleans, MA): 4.1% Have No Car](cars-per-household-02653.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02653>
+- [Cars per Household in ZIP Code 02655 (Osterville, MA): 4.6% Have No Car](cars-per-household-02655.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02655>
+- [Cars per Household in ZIP Code 02657 (Provincetown, MA): 10.1% Have No Car](cars-per-household-02657.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02657>
+- [Cars per Household in ZIP Code 02659 (South Chatham, MA): 1.7% Have No Car](cars-per-household-02659.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02659>
+- [Cars per Household in ZIP Code 02660 (South Dennis, MA): 2.3% Have No Car](cars-per-household-02660.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02660>
+- [Cars per Household in ZIP Code 02664 (South Yarmouth, MA): 6.5% Have No Car](cars-per-household-02664.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02664>
+- [Cars per Household in ZIP Code 02667 (Wellfleet, MA): 7.1% Have No Car](cars-per-household-02667.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02667>
+- [Cars per Household in ZIP Code 02668 (West Barnstable, MA): 2.0% Have No Car](cars-per-household-02668.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02668>
+- [Cars per Household in ZIP Code 02670 (West Dennis, MA): 5.5% Have No Car](cars-per-household-02670.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02670>
+- [Cars per Household in ZIP Code 02673 (West Yarmouth, MA): 7.7% Have No Car](cars-per-household-02673.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02673>
+- [Cars per Household in ZIP Code 02675 (Yarmouth Port, MA): 2.9% Have No Car](cars-per-household-02675.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02675>
+- [Cars per Household in ZIP Code 02702 (Assonet, MA): 0.0% Have No Car](cars-per-household-02702.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02702>
+- [Cars per Household in ZIP Code 02715 (Dighton, MA): 3.5% Have No Car](cars-per-household-02715.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02715>
+- [Cars per Household in ZIP Code 02717 (East Freetown, MA): 5.3% Have No Car](cars-per-household-02717.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02717>
+- [Cars per Household in ZIP Code 02718 (East Taunton, MA): 0.4% Have No Car](cars-per-household-02718.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02718>
+- [Cars per Household in ZIP Code 02719 (Fairhaven, MA): 8.3% Have No Car](cars-per-household-02719.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02719>
+- [Cars per Household in ZIP Code 02721 (Fall River, MA): 18.9% Have No Car](cars-per-household-02721.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02721>
+- [Cars per Household in ZIP Code 02723 (Fall River, MA): 18.3% Have No Car](cars-per-household-02723.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02723>
+- [Cars per Household in ZIP Code 02724 (Fall River, MA): 22.7% Have No Car](cars-per-household-02724.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02724>
+- [Cars per Household in ZIP Code 02725 (Somerset, MA): 0.0% Have No Car](cars-per-household-02725.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02725>
+- [Cars per Household in ZIP Code 02726 (Somerset, MA): 4.3% Have No Car](cars-per-household-02726.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02726>
+- [Cars per Household in ZIP Code 02738 (Marion, MA): 4.3% Have No Car](cars-per-household-02738.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02738>
+- [Cars per Household in ZIP Code 02739 (Mattapoisett, MA): 1.3% Have No Car](cars-per-household-02739.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02739>
+- [Cars per Household in ZIP Code 02743 (Acushnet, MA): 4.3% Have No Car](cars-per-household-02743.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02743>
+- [Cars per Household in ZIP Code 02744 (New Bedford, MA): 14.8% Have No Car](cars-per-household-02744.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02744>
+- [Cars per Household in ZIP Code 02745 (New Bedford, MA): 8.3% Have No Car](cars-per-household-02745.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02745>
+- [Cars per Household in ZIP Code 02746 (New Bedford, MA): 22.5% Have No Car](cars-per-household-02746.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02746>
+- [Cars per Household in ZIP Code 02747 (North Dartmouth, MA): 7.8% Have No Car](cars-per-household-02747.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02747>
+- [Cars per Household in ZIP Code 02748 (South Dartmouth, MA): 6.2% Have No Car](cars-per-household-02748.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02748>
+- [Cars per Household in ZIP Code 02762 (Plainville, MA): 3.2% Have No Car](cars-per-household-02762.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02762>
+- [Cars per Household in ZIP Code 02763 (Attleboro Falls, MA): 21.5% Have No Car](cars-per-household-02763.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02763>
+- [Cars per Household in ZIP Code 02764 (North Dighton, MA): 6.1% Have No Car](cars-per-household-02764.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02764>
+- [Cars per Household in ZIP Code 02766 (Norton, MA): 3.2% Have No Car](cars-per-household-02766.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02766>
+- [Cars per Household in ZIP Code 02767 (Raynham, MA): 6.8% Have No Car](cars-per-household-02767.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02767>
+- [Cars per Household in ZIP Code 02769 (Rehoboth, MA): 1.1% Have No Car](cars-per-household-02769.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02769>
+- [Cars per Household in ZIP Code 02770 (Rochester, MA): 2.4% Have No Car](cars-per-household-02770.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02770>
+- [Cars per Household in ZIP Code 02771 (Seekonk, MA): 1.7% Have No Car](cars-per-household-02771.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02771>
+- [Cars per Household in ZIP Code 02777 (Swansea, MA): 2.9% Have No Car](cars-per-household-02777.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02777>
+- [Cars per Household in ZIP Code 02779 (Berkley, MA): 0.8% Have No Car](cars-per-household-02779.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02779>
+- [Cars per Household in ZIP Code 02790 (Westport, MA): 2.5% Have No Car](cars-per-household-02790.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/02790>
+- [Cars per Household in ZIP Code 03034 (Candia, NH): 3.3% Have No Car](cars-per-household-03034.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03034>
+- [Cars per Household in ZIP Code 03037 (Deerfield, NH): 1.8% Have No Car](cars-per-household-03037.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03037>
+- [Cars per Household in ZIP Code 03043 (Francestown, NH): 0.0% Have No Car](cars-per-household-03043.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03043>
+- [Cars per Household in ZIP Code 03044 (Fremont, NH): 4.3% Have No Car](cars-per-household-03044.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03044>
+- [Cars per Household in ZIP Code 03046 (Dunbarton, NH): 2.3% Have No Car](cars-per-household-03046.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03046>
+- [Cars per Household in ZIP Code 03047 (Greenfield, NH): 2.4% Have No Car](cars-per-household-03047.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03047>
+- [Cars per Household in ZIP Code 03048 (Greenville, NH): 4.1% Have No Car](cars-per-household-03048.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03048>
+- [Cars per Household in ZIP Code 03057 (Mont Vernon, NH): 4.3% Have No Car](cars-per-household-03057.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03057>
+- [Cars per Household in ZIP Code 03082 (Lyndeborough, NH): 1.0% Have No Car](cars-per-household-03082.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03082>
+- [Cars per Household in ZIP Code 03084 (Temple, NH): 4.5% Have No Car](cars-per-household-03084.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03084>
+- [Cars per Household in ZIP Code 03086 (Wilton, NH): 7.9% Have No Car](cars-per-household-03086.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03086>
+- [Cars per Household in ZIP Code 03101 (Manchester, NH): 26.1% Have No Car](cars-per-household-03101.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03101>
+- [Cars per Household in ZIP Code 03216 (Andover, NH): 2.0% Have No Car](cars-per-household-03216.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03216>
+- [Cars per Household in ZIP Code 03217 (Ashland, NH): 10.0% Have No Car](cars-per-household-03217.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03217>
+- [Cars per Household in ZIP Code 03221 (Bradford, NH): 1.9% Have No Car](cars-per-household-03221.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03221>
+- [Cars per Household in ZIP Code 03223 (Campton, NH): 0.0% Have No Car](cars-per-household-03223.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03223>
+- [Cars per Household in ZIP Code 03224 (Canterbury, NH): 0.7% Have No Car](cars-per-household-03224.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03224>
+- [Cars per Household in ZIP Code 03225 (Center Barnstead, NH): 0.0% Have No Car](cars-per-household-03225.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03225>
+- [Cars per Household in ZIP Code 03227 (Center Sandwich, NH): 1.5% Have No Car](cars-per-household-03227.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03227>
+- [Cars per Household in ZIP Code 03230 (Danbury, NH): 7.6% Have No Car](cars-per-household-03230.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03230>
+- [Cars per Household in ZIP Code 03234 (Epsom, NH): 2.3% Have No Car](cars-per-household-03234.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03234>
+- [Cars per Household in ZIP Code 03237 (Gilmanton, NH): 0.0% Have No Car](cars-per-household-03237.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03237>
+- [Cars per Household in ZIP Code 03240 (Grafton, NH): 0.9% Have No Car](cars-per-household-03240.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03240>
+- [Cars per Household in ZIP Code 03245 (Holderness, NH): 4.6% Have No Car](cars-per-household-03245.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03245>
+- [Cars per Household in ZIP Code 03251 (Lincoln, NH): 4.4% Have No Car](cars-per-household-03251.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03251>
+- [Cars per Household in ZIP Code 03255 (Newbury, NH): 2.9% Have No Car](cars-per-household-03255.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03255>
+- [Cars per Household in ZIP Code 03256 (New Hampton, NH): 1.4% Have No Car](cars-per-household-03256.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03256>
+- [Cars per Household in ZIP Code 03257 (New London, NH): 4.5% Have No Car](cars-per-household-03257.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03257>
+- [Cars per Household in ZIP Code 03258 (Chichester, NH): 0.9% Have No Car](cars-per-household-03258.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03258>
+- [Cars per Household in ZIP Code 03261 (Northwood, NH): 0.5% Have No Car](cars-per-household-03261.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03261>
+- [Cars per Household in ZIP Code 03263 (Pittsfield, NH): 3.5% Have No Car](cars-per-household-03263.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03263>
+- [Cars per Household in ZIP Code 03266 (Rumney, NH): 1.5% Have No Car](cars-per-household-03266.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03266>
+- [Cars per Household in ZIP Code 03268 (Salisbury, NH): 9.4% Have No Car](cars-per-household-03268.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03268>
+- [Cars per Household in ZIP Code 03269 (Sanbornton, NH): 1.1% Have No Car](cars-per-household-03269.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03269>
+- [Cars per Household in ZIP Code 03278 (Warner, NH): 4.6% Have No Car](cars-per-household-03278.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03278>
+- [Cars per Household in ZIP Code 03285 (Thornton, NH): 0.8% Have No Car](cars-per-household-03285.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03285>
+- [Cars per Household in ZIP Code 03287 (Wilmot, NH): 0.3% Have No Car](cars-per-household-03287.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03287>
+- [Cars per Household in ZIP Code 03440 (Antrim, NH): 4.7% Have No Car](cars-per-household-03440.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03440>
+- [Cars per Household in ZIP Code 03442 (Bennington, NH): 4.2% Have No Car](cars-per-household-03442.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03442>
+- [Cars per Household in ZIP Code 03444 (Dublin, NH): 1.3% Have No Car](cars-per-household-03444.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03444>
+- [Cars per Household in ZIP Code 03447 (Fitzwilliam, NH): 1.0% Have No Car](cars-per-household-03447.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03447>
+- [Cars per Household in ZIP Code 03449 (Hancock, NH): 1.6% Have No Car](cars-per-household-03449.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03449>
+- [Cars per Household in ZIP Code 03451 (Hinsdale, NH): 6.5% Have No Car](cars-per-household-03451.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03451>
+- [Cars per Household in ZIP Code 03455 (Marlborough, NH): 4.1% Have No Car](cars-per-household-03455.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03455>
+- [Cars per Household in ZIP Code 03462 (Spofford, NH): 0.0% Have No Car](cars-per-household-03462.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03462>
+- [Cars per Household in ZIP Code 03465 (Troy, NH): 2.4% Have No Car](cars-per-household-03465.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03465>
+- [Cars per Household in ZIP Code 03467 (Westmoreland, NH): 5.6% Have No Car](cars-per-household-03467.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03467>
+- [Cars per Household in ZIP Code 03470 (Winchester, NH): 4.9% Have No Car](cars-per-household-03470.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03470>
+- [Cars per Household in ZIP Code 03574 (Bethlehem, NH): 3.1% Have No Car](cars-per-household-03574.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03574>
+- [Cars per Household in ZIP Code 03576 (Colebrook, NH): 9.6% Have No Car](cars-per-household-03576.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03576>
+- [Cars per Household in ZIP Code 03580 (Franconia, NH): 2.1% Have No Car](cars-per-household-03580.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03580>
+- [Cars per Household in ZIP Code 03581 (Gorham, NH): 5.9% Have No Car](cars-per-household-03581.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03581>
+- [Cars per Household in ZIP Code 03582 (Groveton, NH): 9.3% Have No Car](cars-per-household-03582.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03582>
+- [Cars per Household in ZIP Code 03583 (Jefferson, NH): 15.1% Have No Car](cars-per-household-03583.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03583>
+- [Cars per Household in ZIP Code 03584 (Lancaster, NH): 8.1% Have No Car](cars-per-household-03584.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03584>
+- [Cars per Household in ZIP Code 03585 (Lisbon, NH): 3.6% Have No Car](cars-per-household-03585.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03585>
+- [Cars per Household in ZIP Code 03588 (Milan, NH): 2.8% Have No Car](cars-per-household-03588.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03588>
+- [Cars per Household in ZIP Code 03590 (North Stratford, NH): 5.3% Have No Car](cars-per-household-03590.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03590>
+- [Cars per Household in ZIP Code 03592 (Pittsburg, NH): 4.0% Have No Car](cars-per-household-03592.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03592>
+- [Cars per Household in ZIP Code 03598 (Whitefield, NH): 10.8% Have No Car](cars-per-household-03598.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03598>
+- [Cars per Household in ZIP Code 03602 (Alstead, NH): 10.0% Have No Car](cars-per-household-03602.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03602>
+- [Cars per Household in ZIP Code 03608 (Walpole, NH): 0.0% Have No Car](cars-per-household-03608.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03608>
+- [Cars per Household in ZIP Code 03741 (Canaan, NH): 5.1% Have No Car](cars-per-household-03741.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03741>
+- [Cars per Household in ZIP Code 03745 (Cornish, NH): 2.2% Have No Car](cars-per-household-03745.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03745>
+- [Cars per Household in ZIP Code 03748 (Enfield, NH): 2.6% Have No Car](cars-per-household-03748.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03748>
+- [Cars per Household in ZIP Code 03753 (Grantham, NH): 0.0% Have No Car](cars-per-household-03753.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03753>
+- [Cars per Household in ZIP Code 03768 (Lyme, NH): 0.9% Have No Car](cars-per-household-03768.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03768>
+- [Cars per Household in ZIP Code 03774 (North Haverhill, NH): 16.5% Have No Car](cars-per-household-03774.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03774>
+- [Cars per Household in ZIP Code 03777 (Orford, NH): 4.3% Have No Car](cars-per-household-03777.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03777>
+- [Cars per Household in ZIP Code 03781 (Plainfield, NH): 1.3% Have No Car](cars-per-household-03781.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03781>
+- [Cars per Household in ZIP Code 03782 (Sunapee, NH): 1.2% Have No Car](cars-per-household-03782.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03782>
+- [Cars per Household in ZIP Code 03784 (West Lebanon, NH): 10.4% Have No Car](cars-per-household-03784.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03784>
+- [Cars per Household in ZIP Code 03785 (Woodsville, NH): 18.5% Have No Car](cars-per-household-03785.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03785>
+- [Cars per Household in ZIP Code 03809 (Alton, NH): 2.1% Have No Car](cars-per-household-03809.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03809>
+- [Cars per Household in ZIP Code 03810 (Alton Bay, NH): 0.7% Have No Car](cars-per-household-03810.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03810>
+- [Cars per Household in ZIP Code 03813 (Center Conway, NH): 0.5% Have No Car](cars-per-household-03813.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03813>
+- [Cars per Household in ZIP Code 03814 (Center Ossipee, NH): 6.3% Have No Car](cars-per-household-03814.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03814>
+- [Cars per Household in ZIP Code 03816 (Center Tuftonboro, NH): 2.1% Have No Car](cars-per-household-03816.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03816>
+- [Cars per Household in ZIP Code 03818 (Conway, NH): 10.1% Have No Car](cars-per-household-03818.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03818>
+- [Cars per Household in ZIP Code 03819 (Danville, NH): 0.5% Have No Car](cars-per-household-03819.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03819>
+- [Cars per Household in ZIP Code 03823 (Madbury, NH): 1.5% Have No Car](cars-per-household-03823.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03823>
+- [Cars per Household in ZIP Code 03826 (East Hampstead, NH): 0.0% Have No Car](cars-per-household-03826.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03826>
+- [Cars per Household in ZIP Code 03827 (East Kingston, NH): 0.9% Have No Car](cars-per-household-03827.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03827>
+- [Cars per Household in ZIP Code 03830 (East Wakefield, NH): 2.8% Have No Car](cars-per-household-03830.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03830>
+- [Cars per Household in ZIP Code 03836 (Freedom, NH): 4.3% Have No Car](cars-per-household-03836.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03836>
+- [Cars per Household in ZIP Code 03837 (Gilmanton Iron Works, NH)](cars-per-household-03837.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03837>
+- [Cars per Household in ZIP Code 03838 (Glen, NH): 3.0% Have No Car](cars-per-household-03838.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03838>
+- [Cars per Household in ZIP Code 03839 (Rochester, NH): 2.1% Have No Car](cars-per-household-03839.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03839>
+- [Cars per Household in ZIP Code 03840 (Greenland, NH): 0.0% Have No Car](cars-per-household-03840.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03840>
+- [Cars per Household in ZIP Code 03844 (Hampton Falls, NH): 3.3% Have No Car](cars-per-household-03844.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03844>
+- [Cars per Household in ZIP Code 03845 (Intervale, NH): 0.0% Have No Car](cars-per-household-03845.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03845>
+- [Cars per Household in ZIP Code 03849 (Madison, NH): 0.8% Have No Car](cars-per-household-03849.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03849>
+- [Cars per Household in ZIP Code 03851 (Milton, NH): 0.0% Have No Car](cars-per-household-03851.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03851>
+- [Cars per Household in ZIP Code 03855 (New Durham, NH): 2.4% Have No Car](cars-per-household-03855.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03855>
+- [Cars per Household in ZIP Code 03856 (Newfields, NH): 1.4% Have No Car](cars-per-household-03856.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03856>
+- [Cars per Household in ZIP Code 03858 (Newton, NH): 1.2% Have No Car](cars-per-household-03858.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03858>
+- [Cars per Household in ZIP Code 03860 (North Conway, NH): 3.7% Have No Car](cars-per-household-03860.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03860>
+- [Cars per Household in ZIP Code 03861 (Lee, NH): 0.0% Have No Car](cars-per-household-03861.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03861>
+- [Cars per Household in ZIP Code 03862 (North Hampton, NH): 1.3% Have No Car](cars-per-household-03862.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03862>
+- [Cars per Household in ZIP Code 03864 (Ossipee, NH): 1.1% Have No Car](cars-per-household-03864.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03864>
+- [Cars per Household in ZIP Code 03869 (Rollinsford, NH): 11.3% Have No Car](cars-per-household-03869.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03869>
+- [Cars per Household in ZIP Code 03872 (Sanbornville, NH): 0.9% Have No Car](cars-per-household-03872.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03872>
+- [Cars per Household in ZIP Code 03882 (Effingham, NH): 2.9% Have No Car](cars-per-household-03882.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03882>
+- [Cars per Household in ZIP Code 03884 (Strafford, NH): 1.2% Have No Car](cars-per-household-03884.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03884>
+- [Cars per Household in ZIP Code 03886 (Tamworth, NH): 12.6% Have No Car](cars-per-household-03886.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03886>
+- [Cars per Household in ZIP Code 03887 (Union, NH): 2.2% Have No Car](cars-per-household-03887.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03887>
+- [Cars per Household in ZIP Code 03902 (Cape Neddick, ME): 0.7% Have No Car](cars-per-household-03902.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03902>
+- [Cars per Household in ZIP Code 03905 (Kittery Point, ME): 0.8% Have No Car](cars-per-household-03905.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03905>
+- [Cars per Household in ZIP Code 03907 (Ogunquit, ME): 4.1% Have No Car](cars-per-household-03907.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/03907>
+- [Cars per Household in ZIP Code 04001 (Acton, ME): 4.5% Have No Car](cars-per-household-04001.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04001>
+- [Cars per Household in ZIP Code 04008 (Bowdoinham, ME): 0.0% Have No Car](cars-per-household-04008.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04008>
+- [Cars per Household in ZIP Code 04010 (Brownfield, ME): 5.1% Have No Car](cars-per-household-04010.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04010>
+- [Cars per Household in ZIP Code 04015 (Casco, ME): 1.4% Have No Car](cars-per-household-04015.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04015>
+- [Cars per Household in ZIP Code 04020 (Cornish, ME): 4.9% Have No Car](cars-per-household-04020.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04020>
+- [Cars per Household in ZIP Code 04029 (Sebago, ME): 1.2% Have No Car](cars-per-household-04029.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04029>
+- [Cars per Household in ZIP Code 04030 (East Waterboro, ME): 0.9% Have No Car](cars-per-household-04030.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04030>
+- [Cars per Household in ZIP Code 04037 (Fryeburg, ME): 3.1% Have No Car](cars-per-household-04037.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04037>
+- [Cars per Household in ZIP Code 04040 (Harrison, ME): 0.3% Have No Car](cars-per-household-04040.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04040>
+- [Cars per Household in ZIP Code 04041 (Hiram, ME): 4.5% Have No Car](cars-per-household-04041.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04041>
+- [Cars per Household in ZIP Code 04047 (Parsonsfield, ME): 4.0% Have No Car](cars-per-household-04047.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04047>
+- [Cars per Household in ZIP Code 04048 (Limerick, ME): 3.3% Have No Car](cars-per-household-04048.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04048>
+- [Cars per Household in ZIP Code 04049 (Limington, ME): 1.5% Have No Car](cars-per-household-04049.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04049>
+- [Cars per Household in ZIP Code 04051 (Lovell, ME): 1.0% Have No Car](cars-per-household-04051.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04051>
+- [Cars per Household in ZIP Code 04055 (Naples, ME): 3.3% Have No Car](cars-per-household-04055.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04055>
+- [Cars per Household in ZIP Code 04061 (North Waterboro, ME): 2.1% Have No Car](cars-per-household-04061.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04061>
+- [Cars per Household in ZIP Code 04068 (Porter, ME): 1.9% Have No Car](cars-per-household-04068.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04068>
+- [Cars per Household in ZIP Code 04069 (Pownal, ME): 1.0% Have No Car](cars-per-household-04069.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04069>
+- [Cars per Household in ZIP Code 04076 (Shapleigh, ME): 1.1% Have No Car](cars-per-household-04076.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04076>
+- [Cars per Household in ZIP Code 04079 (Harpswell, ME): 2.3% Have No Car](cars-per-household-04079.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04079>
+- [Cars per Household in ZIP Code 04085 (Steep Falls, ME): 0.0% Have No Car](cars-per-household-04085.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04085>
+- [Cars per Household in ZIP Code 04087 (Waterboro, ME): 0.0% Have No Car](cars-per-household-04087.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04087>
+- [Cars per Household in ZIP Code 04088 (Waterford, ME): 5.6% Have No Car](cars-per-household-04088.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04088>
+- [Cars per Household in ZIP Code 04095 (West Newfield, ME): 9.8% Have No Car](cars-per-household-04095.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04095>
+- [Cars per Household in ZIP Code 04097 (North Yarmouth, ME): 1.4% Have No Car](cars-per-household-04097.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04097>
+- [Cars per Household in ZIP Code 04110 (Cumberland Foreside, ME)](cars-per-household-04110.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04110>
+- [Cars per Household in ZIP Code 04217 (Bethel, ME): 3.1% Have No Car](cars-per-household-04217.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04217>
+- [Cars per Household in ZIP Code 04219 (Bryant Pond, ME): 0.4% Have No Car](cars-per-household-04219.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04219>
+- [Cars per Household in ZIP Code 04220 (Buckfield, ME): 4.7% Have No Car](cars-per-household-04220.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04220>
+- [Cars per Household in ZIP Code 04222 (Durham, ME): 0.7% Have No Car](cars-per-household-04222.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04222>
+- [Cars per Household in ZIP Code 04224 (Dixfield, ME): 7.9% Have No Car](cars-per-household-04224.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04224>
+- [Cars per Household in ZIP Code 04236 (Greene, ME): 6.6% Have No Car](cars-per-household-04236.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04236>
+- [Cars per Household in ZIP Code 04239 (Jay, ME): 1.9% Have No Car](cars-per-household-04239.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04239>
+- [Cars per Household in ZIP Code 04253 (Livermore, ME): 2.2% Have No Car](cars-per-household-04253.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04253>
+- [Cars per Household in ZIP Code 04254 (Livermore Falls, ME): 7.7% Have No Car](cars-per-household-04254.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04254>
+- [Cars per Household in ZIP Code 04256 (Mechanic Falls, ME): 1.1% Have No Car](cars-per-household-04256.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04256>
+- [Cars per Household in ZIP Code 04257 (Mexico, ME): 13.2% Have No Car](cars-per-household-04257.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04257>
+- [Cars per Household in ZIP Code 04258 (Minot, ME): 2.1% Have No Car](cars-per-household-04258.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04258>
+- [Cars per Household in ZIP Code 04259 (Monmouth, ME): 0.5% Have No Car](cars-per-household-04259.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04259>
+- [Cars per Household in ZIP Code 04263 (Leeds, ME): 2.7% Have No Car](cars-per-household-04263.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04263>
+- [Cars per Household in ZIP Code 04284 (Wayne, ME): 0.6% Have No Car](cars-per-household-04284.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04284>
+- [Cars per Household in ZIP Code 04287 (Bowdoin, ME): 0.0% Have No Car](cars-per-household-04287.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04287>
+- [Cars per Household in ZIP Code 04289 (West Paris, ME): 11.0% Have No Car](cars-per-household-04289.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04289>
+- [Cars per Household in ZIP Code 04290 (Peru, ME): 2.9% Have No Car](cars-per-household-04290.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04290>
+- [Cars per Household in ZIP Code 04294 (Wilton, ME): 5.4% Have No Car](cars-per-household-04294.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04294>
+- [Cars per Household in ZIP Code 04342 (Dresden, ME): 5.7% Have No Car](cars-per-household-04342.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04342>
+- [Cars per Household in ZIP Code 04344 (Farmingdale, ME): 4.3% Have No Car](cars-per-household-04344.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04344>
+- [Cars per Household in ZIP Code 04346 (Randolph, ME): 4.9% Have No Car](cars-per-household-04346.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04346>
+- [Cars per Household in ZIP Code 04347 (Hallowell, ME): 9.5% Have No Car](cars-per-household-04347.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04347>
+- [Cars per Household in ZIP Code 04348 (Jefferson, ME): 0.9% Have No Car](cars-per-household-04348.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04348>
+- [Cars per Household in ZIP Code 04349 (Kents Hill, ME): 2.4% Have No Car](cars-per-household-04349.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04349>
+- [Cars per Household in ZIP Code 04350 (Litchfield, ME): 3.9% Have No Car](cars-per-household-04350.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04350>
+- [Cars per Household in ZIP Code 04351 (Manchester, ME): 3.5% Have No Car](cars-per-household-04351.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04351>
+- [Cars per Household in ZIP Code 04352 (Mount Vernon, ME): 1.8% Have No Car](cars-per-household-04352.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04352>
+- [Cars per Household in ZIP Code 04353 (Whitefield, ME): 2.6% Have No Car](cars-per-household-04353.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04353>
+- [Cars per Household in ZIP Code 04354 (Palermo, ME): 1.7% Have No Car](cars-per-household-04354.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04354>
+- [Cars per Household in ZIP Code 04355 (Readfield, ME): 1.3% Have No Car](cars-per-household-04355.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04355>
+- [Cars per Household in ZIP Code 04357 (Richmond, ME): 11.1% Have No Car](cars-per-household-04357.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04357>
+- [Cars per Household in ZIP Code 04358 (South China, ME): 3.6% Have No Car](cars-per-household-04358.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04358>
+- [Cars per Household in ZIP Code 04363 (Windsor, ME): 4.8% Have No Car](cars-per-household-04363.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04363>
+- [Cars per Household in ZIP Code 04411 (Bradley, ME): 2.0% Have No Car](cars-per-household-04411.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04411>
+- [Cars per Household in ZIP Code 04414 (Brownville, ME): 6.2% Have No Car](cars-per-household-04414.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04414>
+- [Cars per Household in ZIP Code 04418 (Greenbush, ME): 0.8% Have No Car](cars-per-household-04418.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04418>
+- [Cars per Household in ZIP Code 04419 (Carmel, ME): 5.4% Have No Car](cars-per-household-04419.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04419>
+- [Cars per Household in ZIP Code 04427 (Corinth, ME): 4.1% Have No Car](cars-per-household-04427.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04427>
+- [Cars per Household in ZIP Code 04428 (Eddington, ME): 1.7% Have No Car](cars-per-household-04428.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04428>
+- [Cars per Household in ZIP Code 04430 (East Millinocket, ME): 10.0% Have No Car](cars-per-household-04430.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04430>
+- [Cars per Household in ZIP Code 04441 (Greenville, ME): 2.1% Have No Car](cars-per-household-04441.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04441>
+- [Cars per Household in ZIP Code 04443 (Guilford, ME): 8.4% Have No Car](cars-per-household-04443.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04443>
+- [Cars per Household in ZIP Code 04448 (Howland, ME): 5.5% Have No Car](cars-per-household-04448.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04448>
+- [Cars per Household in ZIP Code 04449 (Hudson, ME): 0.2% Have No Car](cars-per-household-04449.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04449>
+- [Cars per Household in ZIP Code 04450 (Kenduskeag, ME): 5.7% Have No Car](cars-per-household-04450.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04450>
+- [Cars per Household in ZIP Code 04456 (Levant, ME): 0.0% Have No Car](cars-per-household-04456.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04456>
+- [Cars per Household in ZIP Code 04460 (Medway, ME): 1.7% Have No Car](cars-per-household-04460.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04460>
+- [Cars per Household in ZIP Code 04461 (Milford, ME): 12.5% Have No Car](cars-per-household-04461.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04461>
+- [Cars per Household in ZIP Code 04462 (Millinocket, ME): 8.8% Have No Car](cars-per-household-04462.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04462>
+- [Cars per Household in ZIP Code 04463 (Milo, ME): 5.1% Have No Car](cars-per-household-04463.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04463>
+- [Cars per Household in ZIP Code 04472 (Orland, ME): 1.8% Have No Car](cars-per-household-04472.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04472>
+- [Cars per Household in ZIP Code 04474 (Orrington, ME): 0.5% Have No Car](cars-per-household-04474.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04474>
+- [Cars per Household in ZIP Code 04476 (Penobscot, ME): 0.8% Have No Car](cars-per-household-04476.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04476>
+- [Cars per Household in ZIP Code 04479 (Sangerville, ME): 2.8% Have No Car](cars-per-household-04479.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04479>
+- [Cars per Household in ZIP Code 04493 (West Enfield, ME): 4.0% Have No Car](cars-per-household-04493.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04493>
+- [Cars per Household in ZIP Code 04496 (Winterport, ME): 0.9% Have No Car](cars-per-household-04496.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04496>
+- [Cars per Household in ZIP Code 04537 (Boothbay, ME): 4.7% Have No Car](cars-per-household-04537.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04537>
+- [Cars per Household in ZIP Code 04538 (Boothbay Harbor, ME): 4.7% Have No Car](cars-per-household-04538.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04538>
+- [Cars per Household in ZIP Code 04539 (Bristol, ME): 2.2% Have No Car](cars-per-household-04539.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04539>
+- [Cars per Household in ZIP Code 04543 (Damariscotta, ME): 6.5% Have No Car](cars-per-household-04543.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04543>
+- [Cars per Household in ZIP Code 04544 (East Boothbay, ME): 0.0% Have No Car](cars-per-household-04544.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04544>
+- [Cars per Household in ZIP Code 04547 (Friendship, ME): 3.8% Have No Car](cars-per-household-04547.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04547>
+- [Cars per Household in ZIP Code 04553 (Newcastle, ME): 7.1% Have No Car](cars-per-household-04553.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04553>
+- [Cars per Household in ZIP Code 04555 (Nobleboro, ME): 1.8% Have No Car](cars-per-household-04555.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04555>
+- [Cars per Household in ZIP Code 04556 (Edgecomb, ME): 0.7% Have No Car](cars-per-household-04556.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04556>
+- [Cars per Household in ZIP Code 04562 (Phippsburg, ME): 4.7% Have No Car](cars-per-household-04562.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04562>
+- [Cars per Household in ZIP Code 04563 (Cushing, ME): 2.2% Have No Car](cars-per-household-04563.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04563>
+- [Cars per Household in ZIP Code 04574 (Washington, ME): 3.9% Have No Car](cars-per-household-04574.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04574>
+- [Cars per Household in ZIP Code 04579 (Woolwich, ME): 5.5% Have No Car](cars-per-household-04579.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04579>
+- [Cars per Household in ZIP Code 04606 (Addison, ME): 3.2% Have No Car](cars-per-household-04606.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04606>
+- [Cars per Household in ZIP Code 04607 (Gouldsboro, ME): 1.4% Have No Car](cars-per-household-04607.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04607>
+- [Cars per Household in ZIP Code 04614 (Blue Hill, ME): 11.7% Have No Car](cars-per-household-04614.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04614>
+- [Cars per Household in ZIP Code 04619 (Calais, ME): 5.7% Have No Car](cars-per-household-04619.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04619>
+- [Cars per Household in ZIP Code 04622 (Cherryfield, ME): 10.1% Have No Car](cars-per-household-04622.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04622>
+- [Cars per Household in ZIP Code 04627 (Deer Isle, ME): 8.5% Have No Car](cars-per-household-04627.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04627>
+- [Cars per Household in ZIP Code 04630 (East Machias, ME): 3.8% Have No Car](cars-per-household-04630.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04630>
+- [Cars per Household in ZIP Code 04631 (Eastport, ME): 13.4% Have No Car](cars-per-household-04631.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04631>
+- [Cars per Household in ZIP Code 04634 (Franklin, ME): 1.4% Have No Car](cars-per-household-04634.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04634>
+- [Cars per Household in ZIP Code 04640 (Hancock, ME): 2.6% Have No Car](cars-per-household-04640.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04640>
+- [Cars per Household in ZIP Code 04649 (Jonesport, ME): 4.0% Have No Car](cars-per-household-04649.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04649>
+- [Cars per Household in ZIP Code 04652 (Lubec, ME): 12.0% Have No Car](cars-per-household-04652.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04652>
+- [Cars per Household in ZIP Code 04654 (Machias, ME): 7.7% Have No Car](cars-per-household-04654.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04654>
+- [Cars per Household in ZIP Code 04658 (Milbridge, ME): 8.2% Have No Car](cars-per-household-04658.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04658>
+- [Cars per Household in ZIP Code 04660 (Mount Desert, ME): 1.7% Have No Car](cars-per-household-04660.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04660>
+- [Cars per Household in ZIP Code 04664 (Sullivan, ME): 1.7% Have No Car](cars-per-household-04664.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04664>
+- [Cars per Household in ZIP Code 04666 (Pembroke, ME): 6.1% Have No Car](cars-per-household-04666.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04666>
+- [Cars per Household in ZIP Code 04667 (Perry, ME): 9.7% Have No Car](cars-per-household-04667.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04667>
+- [Cars per Household in ZIP Code 04668 (Princeton, ME): 10.1% Have No Car](cars-per-household-04668.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04668>
+- [Cars per Household in ZIP Code 04676 (Sedgwick, ME): 1.7% Have No Car](cars-per-household-04676.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04676>
+- [Cars per Household in ZIP Code 04679 (Southwest Harbor, ME): 9.4% Have No Car](cars-per-household-04679.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04679>
+- [Cars per Household in ZIP Code 04680 (Steuben, ME): 4.7% Have No Car](cars-per-household-04680.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04680>
+- [Cars per Household in ZIP Code 04684 (Surry, ME): 2.0% Have No Car](cars-per-household-04684.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04684>
+- [Cars per Household in ZIP Code 04694 (Baileyville, ME): 3.2% Have No Car](cars-per-household-04694.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04694>
+- [Cars per Household in ZIP Code 04732 (Ashland, ME): 3.9% Have No Car](cars-per-household-04732.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04732>
+- [Cars per Household in ZIP Code 04740 (Easton, ME): 9.6% Have No Car](cars-per-household-04740.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04740>
+- [Cars per Household in ZIP Code 04742 (Fort Fairfield, ME): 8.4% Have No Car](cars-per-household-04742.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04742>
+- [Cars per Household in ZIP Code 04747 (Island Falls, ME): 4.4% Have No Car](cars-per-household-04747.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04747>
+- [Cars per Household in ZIP Code 04750 (Limestone, ME): 11.7% Have No Car](cars-per-household-04750.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04750>
+- [Cars per Household in ZIP Code 04756 (Madawaska, ME): 21.2% Have No Car](cars-per-household-04756.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04756>
+- [Cars per Household in ZIP Code 04757 (Mapleton, ME): 3.6% Have No Car](cars-per-household-04757.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04757>
+- [Cars per Household in ZIP Code 04758 (Mars Hill, ME): 8.1% Have No Car](cars-per-household-04758.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04758>
+- [Cars per Household in ZIP Code 04765 (Patten, ME): 6.5% Have No Car](cars-per-household-04765.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04765>
+- [Cars per Household in ZIP Code 04785 (Van Buren, ME): 12.1% Have No Car](cars-per-household-04785.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04785>
+- [Cars per Household in ZIP Code 04786 (Washburn, ME): 6.7% Have No Car](cars-per-household-04786.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04786>
+- [Cars per Household in ZIP Code 04847 (Hope, ME): 1.3% Have No Car](cars-per-household-04847.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04847>
+- [Cars per Household in ZIP Code 04849 (Lincolnville, ME): 2.1% Have No Car](cars-per-household-04849.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04849>
+- [Cars per Household in ZIP Code 04854 (Owls Head, ME): 2.2% Have No Car](cars-per-household-04854.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04854>
+- [Cars per Household in ZIP Code 04856 (Rockport, ME): 3.9% Have No Car](cars-per-household-04856.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04856>
+- [Cars per Household in ZIP Code 04858 (South Thomaston, ME): 2.5% Have No Car](cars-per-household-04858.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04858>
+- [Cars per Household in ZIP Code 04860 (Tenants Harbor, ME): 5.3% Have No Car](cars-per-household-04860.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04860>
+- [Cars per Household in ZIP Code 04861 (Thomaston, ME): 2.2% Have No Car](cars-per-household-04861.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04861>
+- [Cars per Household in ZIP Code 04862 (Union, ME): 6.7% Have No Car](cars-per-household-04862.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04862>
+- [Cars per Household in ZIP Code 04863 (Vinalhaven, ME): 2.4% Have No Car](cars-per-household-04863.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04863>
+- [Cars per Household in ZIP Code 04910 (Albion, ME): 5.1% Have No Car](cars-per-household-04910.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04910>
+- [Cars per Household in ZIP Code 04911 (Anson, ME): 3.5% Have No Car](cars-per-household-04911.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04911>
+- [Cars per Household in ZIP Code 04917 (Belgrade, ME): 0.8% Have No Car](cars-per-household-04917.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04917>
+- [Cars per Household in ZIP Code 04920 (Bingham, ME): 3.2% Have No Car](cars-per-household-04920.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04920>
+- [Cars per Household in ZIP Code 04921 (Brooks, ME): 4.0% Have No Car](cars-per-household-04921.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04921>
+- [Cars per Household in ZIP Code 04924 (Canaan, ME): 6.0% Have No Car](cars-per-household-04924.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04924>
+- [Cars per Household in ZIP Code 04927 (Clinton, ME): 2.0% Have No Car](cars-per-household-04927.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04927>
+- [Cars per Household in ZIP Code 04928 (Corinna, ME): 1.9% Have No Car](cars-per-household-04928.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04928>
+- [Cars per Household in ZIP Code 04930 (Dexter, ME): 11.6% Have No Car](cars-per-household-04930.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04930>
+- [Cars per Household in ZIP Code 04932 (Dixmont, ME): 2.1% Have No Car](cars-per-household-04932.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04932>
+- [Cars per Household in ZIP Code 04941 (Freedom, ME): 3.8% Have No Car](cars-per-household-04941.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04941>
+- [Cars per Household in ZIP Code 04942 (Harmony, ME): 0.7% Have No Car](cars-per-household-04942.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04942>
+- [Cars per Household in ZIP Code 04943 (Hartland, ME): 1.4% Have No Car](cars-per-household-04943.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04943>
+- [Cars per Household in ZIP Code 04945 (Jackman, ME): 5.4% Have No Car](cars-per-household-04945.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04945>
+- [Cars per Household in ZIP Code 04947 (Kingfield, ME): 13.1% Have No Car](cars-per-household-04947.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04947>
+- [Cars per Household in ZIP Code 04952 (Morrill, ME): 2.8% Have No Car](cars-per-household-04952.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04952>
+- [Cars per Household in ZIP Code 04953 (Newport, ME): 13.9% Have No Car](cars-per-household-04953.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04953>
+- [Cars per Household in ZIP Code 04955 (New Sharon, ME): 4.5% Have No Car](cars-per-household-04955.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04955>
+- [Cars per Household in ZIP Code 04957 (Norridgewock, ME): 1.3% Have No Car](cars-per-household-04957.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04957>
+- [Cars per Household in ZIP Code 04958 (North Anson, ME): 3.3% Have No Car](cars-per-household-04958.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04958>
+- [Cars per Household in ZIP Code 04965 (Palmyra, ME): 10.1% Have No Car](cars-per-household-04965.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04965>
+- [Cars per Household in ZIP Code 04966 (Phillips, ME): 11.8% Have No Car](cars-per-household-04966.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04966>
+- [Cars per Household in ZIP Code 04967 (Pittsfield, ME): 8.3% Have No Car](cars-per-household-04967.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04967>
+- [Cars per Household in ZIP Code 04969 (Plymouth, ME): 4.9% Have No Car](cars-per-household-04969.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04969>
+- [Cars per Household in ZIP Code 04970 (Rangeley, ME): 7.8% Have No Car](cars-per-household-04970.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04970>
+- [Cars per Household in ZIP Code 04971 (Saint Albans, ME): 8.9% Have No Car](cars-per-household-04971.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04971>
+- [Cars per Household in ZIP Code 04973 (Searsmont, ME): 0.3% Have No Car](cars-per-household-04973.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04973>
+- [Cars per Household in ZIP Code 04974 (Searsport, ME): 7.2% Have No Car](cars-per-household-04974.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04974>
+- [Cars per Household in ZIP Code 04981 (Stockton Springs, ME): 1.9% Have No Car](cars-per-household-04981.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04981>
+- [Cars per Household in ZIP Code 04983 (Strong, ME): 5.1% Have No Car](cars-per-household-04983.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04983>
+- [Cars per Household in ZIP Code 04986 (Thorndike, ME): 9.3% Have No Car](cars-per-household-04986.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04986>
+- [Cars per Household in ZIP Code 04988 (Unity, ME): 11.2% Have No Car](cars-per-household-04988.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04988>
+- [Cars per Household in ZIP Code 04989 (Vassalboro, ME): 5.1% Have No Car](cars-per-household-04989.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/04989>
+- [Cars per Household in ZIP Code 05036 (Brookfield, VT): 3.0% Have No Car](cars-per-household-05036.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05036>
+- [Cars per Household in ZIP Code 05038 (Chelsea, VT): 3.7% Have No Car](cars-per-household-05038.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05038>
+- [Cars per Household in ZIP Code 05045 (Fairlee, VT): 3.1% Have No Car](cars-per-household-05045.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05045>
+- [Cars per Household in ZIP Code 05046 (Groton, VT): 5.8% Have No Car](cars-per-household-05046.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05046>
+- [Cars per Household in ZIP Code 05061 (Randolph Center, VT): 0.0% Have No Car](cars-per-household-05061.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05061>
+- [Cars per Household in ZIP Code 05075 (Thetford Center, VT): 0.0% Have No Car](cars-per-household-05075.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05075>
+- [Cars per Household in ZIP Code 05148 (Londonderry, VT): 0.4% Have No Car](cars-per-household-05148.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05148>
+- [Cars per Household in ZIP Code 05151 (Perkinsville, VT): 1.6% Have No Car](cars-per-household-05151.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05151>
+- [Cars per Household in ZIP Code 05251 (Dorset, VT): 0.0% Have No Car](cars-per-household-05251.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05251>
+- [Cars per Household in ZIP Code 05345 (Newfane, VT): 2.7% Have No Car](cars-per-household-05345.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05345>
+- [Cars per Household in ZIP Code 05353 (Townshend, VT): 6.7% Have No Car](cars-per-household-05353.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05353>
+- [Cars per Household in ZIP Code 05440 (Alburgh, VT): 0.6% Have No Car](cars-per-household-05440.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05440>
+- [Cars per Household in ZIP Code 05444 (Cambridge, VT): 3.0% Have No Car](cars-per-household-05444.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05444>
+- [Cars per Household in ZIP Code 05457 (Franklin, VT): 5.3% Have No Car](cars-per-household-05457.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05457>
+- [Cars per Household in ZIP Code 05462 (Huntington, VT): 2.4% Have No Car](cars-per-household-05462.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05462>
+- [Cars per Household in ZIP Code 05473 (North Ferrisburgh, VT): 0.0% Have No Car](cars-per-household-05473.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05473>
+- [Cars per Household in ZIP Code 05474 (North Hero, VT): 1.2% Have No Car](cars-per-household-05474.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05474>
+- [Cars per Household in ZIP Code 05483 (Sheldon, VT): 1.4% Have No Car](cars-per-household-05483.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05483>
+- [Cars per Household in ZIP Code 05486 (South Hero, VT): 3.2% Have No Car](cars-per-household-05486.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05486>
+- [Cars per Household in ZIP Code 05487 (Starksboro, VT): 4.0% Have No Car](cars-per-household-05487.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05487>
+- [Cars per Household in ZIP Code 05494 (Westford, VT): 2.2% Have No Car](cars-per-household-05494.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05494>
+- [Cars per Household in ZIP Code 05651 (East Montpelier, VT): 1.3% Have No Car](cars-per-household-05651.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05651>
+- [Cars per Household in ZIP Code 05658 (Marshfield, VT): 0.7% Have No Car](cars-per-household-05658.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05658>
+- [Cars per Household in ZIP Code 05674 (Warren, VT): 0.0% Have No Car](cars-per-household-05674.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05674>
+- [Cars per Household in ZIP Code 05732 (Bomoseen, VT): 14.1% Have No Car](cars-per-household-05732.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05732>
+- [Cars per Household in ZIP Code 05734 (Bridport, VT): 2.8% Have No Car](cars-per-household-05734.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05734>
+- [Cars per Household in ZIP Code 05739 (Danby, VT): 2.7% Have No Car](cars-per-household-05739.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05739>
+- [Cars per Household in ZIP Code 05765 (Proctor, VT): 4.5% Have No Car](cars-per-household-05765.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05765>
+- [Cars per Household in ZIP Code 05767 (Rochester, VT): 5.2% Have No Car](cars-per-household-05767.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05767>
+- [Cars per Household in ZIP Code 05770 (Shoreham, VT): 0.6% Have No Car](cars-per-household-05770.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05770>
+- [Cars per Household in ZIP Code 05824 (Concord, VT): 3.0% Have No Car](cars-per-household-05824.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05824>
+- [Cars per Household in ZIP Code 05829 (Derby, VT): 3.2% Have No Car](cars-per-household-05829.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05829>
+- [Cars per Household in ZIP Code 05830 (Derby Line, VT): 6.2% Have No Car](cars-per-household-05830.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05830>
+- [Cars per Household in ZIP Code 05836 (East Hardwick, VT): 0.3% Have No Car](cars-per-household-05836.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05836>
+- [Cars per Household in ZIP Code 05845 (Irasburg, VT): 1.0% Have No Car](cars-per-household-05845.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05845>
+- [Cars per Household in ZIP Code 05846 (Island Pond, VT): 10.5% Have No Car](cars-per-household-05846.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05846>
+- [Cars per Household in ZIP Code 05857 (Newport Center, VT): 10.4% Have No Car](cars-per-household-05857.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05857>
+- [Cars per Household in ZIP Code 05871 (West Burke, VT): 1.0% Have No Car](cars-per-household-05871.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05871>
+- [Cars per Household in ZIP Code 05906 (Lunenburg, VT): 2.2% Have No Car](cars-per-household-05906.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/05906>
+- [Cars per Household in ZIP Code 06013 (Burlington, CT): 2.1% Have No Car](cars-per-household-06013.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06013>
+- [Cars per Household in ZIP Code 06016 (Broad Brook, CT): 4.3% Have No Car](cars-per-household-06016.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06016>
+- [Cars per Household in ZIP Code 06018 (Canaan, CT): 8.2% Have No Car](cars-per-household-06018.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06018>
+- [Cars per Household in ZIP Code 06019 (Canton, CT): 6.6% Have No Car](cars-per-household-06019.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06019>
+- [Cars per Household in ZIP Code 06021 (Colebrook, CT): 1.5% Have No Car](cars-per-household-06021.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06021>
+- [Cars per Household in ZIP Code 06023 (East Berlin, CT): 0.0% Have No Car](cars-per-household-06023.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06023>
+- [Cars per Household in ZIP Code 06026 (East Granby, CT): 4.2% Have No Car](cars-per-household-06026.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06026>
+- [Cars per Household in ZIP Code 06027 (East Hartland, CT): 4.3% Have No Car](cars-per-household-06027.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06027>
+- [Cars per Household in ZIP Code 06029 (Ellington, CT): 2.6% Have No Car](cars-per-household-06029.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06029>
+- [Cars per Household in ZIP Code 06031 (Falls Village, CT): 3.1% Have No Car](cars-per-household-06031.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06031>
+- [Cars per Household in ZIP Code 06035 (Granby, CT): 2.9% Have No Car](cars-per-household-06035.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06035>
+- [Cars per Household in ZIP Code 06039 (Lakeville, CT): 0.0% Have No Car](cars-per-household-06039.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06039>
+- [Cars per Household in ZIP Code 06043 (Bolton, CT): 1.1% Have No Car](cars-per-household-06043.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06043>
+- [Cars per Household in ZIP Code 06052 (New Britain, CT): 13.6% Have No Car](cars-per-household-06052.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06052>
+- [Cars per Household in ZIP Code 06057 (New Hartford, CT): 3.8% Have No Car](cars-per-household-06057.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06057>
+- [Cars per Household in ZIP Code 06058 (Norfolk, CT): 2.9% Have No Car](cars-per-household-06058.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06058>
+- [Cars per Household in ZIP Code 06060 (North Granby, CT): 1.8% Have No Car](cars-per-household-06060.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06060>
+- [Cars per Household in ZIP Code 06063 (Barkhamsted, CT): 0.0% Have No Car](cars-per-household-06063.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06063>
+- [Cars per Household in ZIP Code 06068 (Salisbury, CT): 11.4% Have No Car](cars-per-household-06068.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06068>
+- [Cars per Household in ZIP Code 06069 (Sharon, CT): 1.2% Have No Car](cars-per-household-06069.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06069>
+- [Cars per Household in ZIP Code 06070 (Simsbury, CT): 3.7% Have No Car](cars-per-household-06070.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06070>
+- [Cars per Household in ZIP Code 06071 (Somers, CT): 3.3% Have No Car](cars-per-household-06071.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06071>
+- [Cars per Household in ZIP Code 06073 (South Glastonbury, CT): 0.8% Have No Car](cars-per-household-06073.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06073>
+- [Cars per Household in ZIP Code 06076 (Stafford Springs, CT): 4.3% Have No Car](cars-per-household-06076.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06076>
+- [Cars per Household in ZIP Code 06078 (Suffield, CT): 3.6% Have No Car](cars-per-household-06078.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06078>
+- [Cars per Household in ZIP Code 06081 (Tariffville, CT): 0.0% Have No Car](cars-per-household-06081.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06081>
+- [Cars per Household in ZIP Code 06084 (Tolland, CT): 1.1% Have No Car](cars-per-household-06084.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06084>
+- [Cars per Household in ZIP Code 06085 (Unionville, CT): 4.2% Have No Car](cars-per-household-06085.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06085>
+- [Cars per Household in ZIP Code 06088 (East Windsor, CT): 7.1% Have No Car](cars-per-household-06088.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06088>
+- [Cars per Household in ZIP Code 06089 (Weatogue, CT): 8.5% Have No Car](cars-per-household-06089.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06089>
+- [Cars per Household in ZIP Code 06092 (West Simsbury, CT): 0.0% Have No Car](cars-per-household-06092.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06092>
+- [Cars per Household in ZIP Code 06093 (West Suffield, CT): 9.1% Have No Car](cars-per-household-06093.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06093>
+- [Cars per Household in ZIP Code 06096 (Windsor Locks, CT): 9.4% Have No Car](cars-per-household-06096.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06096>
+- [Cars per Household in ZIP Code 06098 (Winsted, CT): 9.7% Have No Car](cars-per-household-06098.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06098>
+- [Cars per Household in ZIP Code 06103 (Hartford, CT): 30.2% Have No Car](cars-per-household-06103.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06103>
+- [Cars per Household in ZIP Code 06110 (West Hartford, CT): 15.2% Have No Car](cars-per-household-06110.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06110>
+- [Cars per Household in ZIP Code 06117 (West Hartford, CT): 9.3% Have No Car](cars-per-household-06117.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06117>
+- [Cars per Household in ZIP Code 06119 (West Hartford, CT): 11.1% Have No Car](cars-per-household-06119.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06119>
+- [Cars per Household in ZIP Code 06120 (Hartford, CT): 39.3% Have No Car](cars-per-household-06120.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06120>
+- [Cars per Household in ZIP Code 06231 (Amston, CT): 3.8% Have No Car](cars-per-household-06231.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06231>
+- [Cars per Household in ZIP Code 06232 (Andover, CT): 0.7% Have No Car](cars-per-household-06232.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06232>
+- [Cars per Household in ZIP Code 06234 (Brooklyn, CT): 4.2% Have No Car](cars-per-household-06234.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06234>
+- [Cars per Household in ZIP Code 06235 (Chaplin, CT): 3.2% Have No Car](cars-per-household-06235.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06235>
+- [Cars per Household in ZIP Code 06237 (Columbia, CT): 1.6% Have No Car](cars-per-household-06237.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06237>
+- [Cars per Household in ZIP Code 06238 (Coventry, CT): 3.6% Have No Car](cars-per-household-06238.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06238>
+- [Cars per Household in ZIP Code 06239 (Danielson, CT): 6.4% Have No Car](cars-per-household-06239.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06239>
+- [Cars per Household in ZIP Code 06241 (Dayville, CT): 4.2% Have No Car](cars-per-household-06241.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06241>
+- [Cars per Household in ZIP Code 06242 (Eastford, CT): 3.4% Have No Car](cars-per-household-06242.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06242>
+- [Cars per Household in ZIP Code 06247 (Hampton, CT): 1.9% Have No Car](cars-per-household-06247.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06247>
+- [Cars per Household in ZIP Code 06248 (Hebron, CT): 1.2% Have No Car](cars-per-household-06248.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06248>
+- [Cars per Household in ZIP Code 06249 (Lebanon, CT): 0.0% Have No Car](cars-per-household-06249.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06249>
+- [Cars per Household in ZIP Code 06250 (Mansfield Center, CT): 3.2% Have No Car](cars-per-household-06250.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06250>
+- [Cars per Household in ZIP Code 06254 (North Franklin, CT): 7.3% Have No Car](cars-per-household-06254.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06254>
+- [Cars per Household in ZIP Code 06255 (North Grosvenordale, CT)](cars-per-household-06255.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06255>
+- [Cars per Household in ZIP Code 06256 (North Windham, CT): 2.3% Have No Car](cars-per-household-06256.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06256>
+- [Cars per Household in ZIP Code 06259 (Pomfret Center, CT): 4.9% Have No Car](cars-per-household-06259.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06259>
+- [Cars per Household in ZIP Code 06260 (Putnam, CT): 9.3% Have No Car](cars-per-household-06260.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06260>
+- [Cars per Household in ZIP Code 06268 (Storrs Mansfield, CT): 13.9% Have No Car](cars-per-household-06268.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06268>
+- [Cars per Household in ZIP Code 06277 (Thompson, CT): 4.0% Have No Car](cars-per-household-06277.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06277>
+- [Cars per Household in ZIP Code 06278 (Ashford, CT): 1.1% Have No Car](cars-per-household-06278.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06278>
+- [Cars per Household in ZIP Code 06279 (Willington, CT): 5.8% Have No Car](cars-per-household-06279.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06279>
+- [Cars per Household in ZIP Code 06280 (Windham, CT): 1.1% Have No Car](cars-per-household-06280.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06280>
+- [Cars per Household in ZIP Code 06281 (Woodstock, CT): 2.4% Have No Car](cars-per-household-06281.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06281>
+- [Cars per Household in ZIP Code 06282 (Woodstock Valley, CT): 1.4% Have No Car](cars-per-household-06282.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06282>
+- [Cars per Household in ZIP Code 06330 (Baltic, CT): 1.2% Have No Car](cars-per-household-06330.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06330>
+- [Cars per Household in ZIP Code 06331 (Canterbury, CT): 2.8% Have No Car](cars-per-household-06331.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06331>
+- [Cars per Household in ZIP Code 06333 (East Lyme, CT): 3.1% Have No Car](cars-per-household-06333.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06333>
+- [Cars per Household in ZIP Code 06334 (Bozrah, CT): 2.4% Have No Car](cars-per-household-06334.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06334>
+- [Cars per Household in ZIP Code 06335 (Gales Ferry, CT): 1.1% Have No Car](cars-per-household-06335.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06335>
+- [Cars per Household in ZIP Code 06339 (Ledyard, CT): 4.0% Have No Car](cars-per-household-06339.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06339>
+- [Cars per Household in ZIP Code 06351 (Jewett City, CT): 5.2% Have No Car](cars-per-household-06351.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06351>
+- [Cars per Household in ZIP Code 06354 (Moosup, CT): 3.6% Have No Car](cars-per-household-06354.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06354>
+- [Cars per Household in ZIP Code 06355 (Mystic, CT): 7.2% Have No Car](cars-per-household-06355.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06355>
+- [Cars per Household in ZIP Code 06357 (Niantic, CT): 1.7% Have No Car](cars-per-household-06357.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06357>
+- [Cars per Household in ZIP Code 06359 (North Stonington, CT): 1.6% Have No Car](cars-per-household-06359.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06359>
+- [Cars per Household in ZIP Code 06365 (Preston, CT): 0.9% Have No Car](cars-per-household-06365.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06365>
+- [Cars per Household in ZIP Code 06370 (Oakdale, CT): 3.8% Have No Car](cars-per-household-06370.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06370>
+- [Cars per Household in ZIP Code 06371 (Old Lyme, CT): 2.3% Have No Car](cars-per-household-06371.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06371>
+- [Cars per Household in ZIP Code 06374 (Plainfield, CT): 7.0% Have No Car](cars-per-household-06374.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06374>
+- [Cars per Household in ZIP Code 06375 (Quaker Hill, CT): 0.7% Have No Car](cars-per-household-06375.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06375>
+- [Cars per Household in ZIP Code 06377 (Sterling, CT): 0.0% Have No Car](cars-per-household-06377.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06377>
+- [Cars per Household in ZIP Code 06378 (Stonington, CT): 2.6% Have No Car](cars-per-household-06378.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06378>
+- [Cars per Household in ZIP Code 06379 (Pawcatuck, CT): 5.6% Have No Car](cars-per-household-06379.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06379>
+- [Cars per Household in ZIP Code 06380 (Taftville, CT): 11.3% Have No Car](cars-per-household-06380.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06380>
+- [Cars per Household in ZIP Code 06382 (Uncasville, CT): 6.0% Have No Car](cars-per-household-06382.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06382>
+- [Cars per Household in ZIP Code 06384 (Voluntown, CT): 8.6% Have No Car](cars-per-household-06384.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06384>
+- [Cars per Household in ZIP Code 06385 (Waterford, CT): 5.6% Have No Car](cars-per-household-06385.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06385>
+- [Cars per Household in ZIP Code 06403 (Beacon Falls, CT): 8.6% Have No Car](cars-per-household-06403.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06403>
+- [Cars per Household in ZIP Code 06412 (Chester, CT): 7.2% Have No Car](cars-per-household-06412.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06412>
+- [Cars per Household in ZIP Code 06413 (Clinton, CT): 4.8% Have No Car](cars-per-household-06413.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06413>
+- [Cars per Household in ZIP Code 06415 (Colchester, CT): 5.3% Have No Car](cars-per-household-06415.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06415>
+- [Cars per Household in ZIP Code 06416 (Cromwell, CT): 1.8% Have No Car](cars-per-household-06416.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06416>
+- [Cars per Household in ZIP Code 06417 (Deep River, CT): 9.5% Have No Car](cars-per-household-06417.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06417>
+- [Cars per Household in ZIP Code 06418 (Derby, CT): 8.1% Have No Car](cars-per-household-06418.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06418>
+- [Cars per Household in ZIP Code 06419 (Killingworth, CT): 1.0% Have No Car](cars-per-household-06419.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06419>
+- [Cars per Household in ZIP Code 06420 (Salem, CT): 0.6% Have No Car](cars-per-household-06420.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06420>
+- [Cars per Household in ZIP Code 06422 (Durham, CT): 1.3% Have No Car](cars-per-household-06422.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06422>
+- [Cars per Household in ZIP Code 06423 (East Haddam, CT): 0.0% Have No Car](cars-per-household-06423.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06423>
+- [Cars per Household in ZIP Code 06424 (East Hampton, CT): 0.5% Have No Car](cars-per-household-06424.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06424>
+- [Cars per Household in ZIP Code 06426 (Essex, CT): 8.3% Have No Car](cars-per-household-06426.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06426>
+- [Cars per Household in ZIP Code 06438 (Haddam, CT): 10.7% Have No Car](cars-per-household-06438.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06438>
+- [Cars per Household in ZIP Code 06441 (Higganum, CT): 2.6% Have No Car](cars-per-household-06441.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06441>
+- [Cars per Household in ZIP Code 06442 (Ivoryton, CT): 0.0% Have No Car](cars-per-household-06442.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06442>
+- [Cars per Household in ZIP Code 06447 (Marlborough, CT): 2.3% Have No Car](cars-per-household-06447.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06447>
+- [Cars per Household in ZIP Code 06455 (Middlefield, CT): 3.0% Have No Car](cars-per-household-06455.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06455>
+- [Cars per Household in ZIP Code 06461 (Milford, CT): 3.1% Have No Car](cars-per-household-06461.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06461>
+- [Cars per Household in ZIP Code 06469 (Moodus, CT): 5.6% Have No Car](cars-per-household-06469.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06469>
+- [Cars per Household in ZIP Code 06470 (Newtown, CT): 3.6% Have No Car](cars-per-household-06470.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06470>
+- [Cars per Household in ZIP Code 06471 (North Branford, CT): 5.0% Have No Car](cars-per-household-06471.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06471>
+- [Cars per Household in ZIP Code 06472 (Northford, CT): 4.2% Have No Car](cars-per-household-06472.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06472>
+- [Cars per Household in ZIP Code 06475 (Old Saybrook, CT): 3.2% Have No Car](cars-per-household-06475.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06475>
+- [Cars per Household in ZIP Code 06477 (Orange, CT): 4.0% Have No Car](cars-per-household-06477.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06477>
+- [Cars per Household in ZIP Code 06478 (Oxford, CT): 1.3% Have No Car](cars-per-household-06478.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06478>
+- [Cars per Household in ZIP Code 06479 (Plantsville, CT): 4.6% Have No Car](cars-per-household-06479.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06479>
+- [Cars per Household in ZIP Code 06480 (Portland, CT): 4.0% Have No Car](cars-per-household-06480.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06480>
+- [Cars per Household in ZIP Code 06481 (Rockfall, CT): 2.5% Have No Car](cars-per-household-06481.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06481>
+- [Cars per Household in ZIP Code 06482 (Sandy Hook, CT): 2.1% Have No Car](cars-per-household-06482.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06482>
+- [Cars per Household in ZIP Code 06483 (Seymour, CT): 6.9% Have No Car](cars-per-household-06483.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06483>
+- [Cars per Household in ZIP Code 06498 (Westbrook, CT): 6.4% Have No Car](cars-per-household-06498.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06498>
+- [Cars per Household in ZIP Code 06510 (New Haven, CT): 44.9% Have No Car](cars-per-household-06510.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06510>
+- [Cars per Household in ZIP Code 06517 (Hamden, CT): 11.2% Have No Car](cars-per-household-06517.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06517>
+- [Cars per Household in ZIP Code 06519 (New Haven, CT): 28.4% Have No Car](cars-per-household-06519.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06519>
+- [Cars per Household in ZIP Code 06524 (Bethany, CT): 0.0% Have No Car](cars-per-household-06524.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06524>
+- [Cars per Household in ZIP Code 06525 (New Haven, CT): 6.5% Have No Car](cars-per-household-06525.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06525>
+- [Cars per Household in ZIP Code 06607 (Bridgeport, CT): 17.3% Have No Car](cars-per-household-06607.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06607>
+- [Cars per Household in ZIP Code 06608 (Bridgeport, CT): 30.7% Have No Car](cars-per-household-06608.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06608>
+- [Cars per Household in ZIP Code 06612 (Easton, CT): 0.7% Have No Car](cars-per-household-06612.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06612>
+- [Cars per Household in ZIP Code 06615 (Stratford, CT): 8.8% Have No Car](cars-per-household-06615.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06615>
+- [Cars per Household in ZIP Code 06702 (Waterbury, CT): 68.7% Have No Car](cars-per-household-06702.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06702>
+- [Cars per Household in ZIP Code 06706 (Waterbury, CT): 23.0% Have No Car](cars-per-household-06706.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06706>
+- [Cars per Household in ZIP Code 06710 (Waterbury, CT): 41.2% Have No Car](cars-per-household-06710.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06710>
+- [Cars per Household in ZIP Code 06712 (Prospect, CT): 2.3% Have No Car](cars-per-household-06712.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06712>
+- [Cars per Household in ZIP Code 06716 (Wolcott, CT): 2.0% Have No Car](cars-per-household-06716.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06716>
+- [Cars per Household in ZIP Code 06750 (Bantam, CT): 8.3% Have No Car](cars-per-household-06750.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06750>
+- [Cars per Household in ZIP Code 06751 (Bethlehem, CT): 0.8% Have No Car](cars-per-household-06751.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06751>
+- [Cars per Household in ZIP Code 06752 (Bridgewater, CT): 2.1% Have No Car](cars-per-household-06752.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06752>
+- [Cars per Household in ZIP Code 06754 (Cornwall Bridge, CT): 0.4% Have No Car](cars-per-household-06754.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06754>
+- [Cars per Household in ZIP Code 06756 (Goshen, CT): 1.0% Have No Car](cars-per-household-06756.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06756>
+- [Cars per Household in ZIP Code 06757 (Kent, CT): 9.0% Have No Car](cars-per-household-06757.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06757>
+- [Cars per Household in ZIP Code 06759 (Litchfield, CT): 1.6% Have No Car](cars-per-household-06759.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06759>
+- [Cars per Household in ZIP Code 06762 (Middlebury, CT): 2.6% Have No Car](cars-per-household-06762.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06762>
+- [Cars per Household in ZIP Code 06763 (Morris, CT): 3.8% Have No Car](cars-per-household-06763.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06763>
+- [Cars per Household in ZIP Code 06777 (New Preston Marble Dale, CT)](cars-per-household-06777.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06777>
+- [Cars per Household in ZIP Code 06778 (Northfield, CT): 0.0% Have No Car](cars-per-household-06778.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06778>
+- [Cars per Household in ZIP Code 06779 (Oakville, CT): 7.3% Have No Car](cars-per-household-06779.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06779>
+- [Cars per Household in ZIP Code 06782 (Plymouth, CT): 5.1% Have No Car](cars-per-household-06782.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06782>
+- [Cars per Household in ZIP Code 06783 (Roxbury, CT): 0.9% Have No Car](cars-per-household-06783.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06783>
+- [Cars per Household in ZIP Code 06784 (Sherman, CT): 9.1% Have No Car](cars-per-household-06784.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06784>
+- [Cars per Household in ZIP Code 06786 (Terryville, CT): 5.3% Have No Car](cars-per-household-06786.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06786>
+- [Cars per Household in ZIP Code 06787 (Thomaston, CT): 6.2% Have No Car](cars-per-household-06787.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06787>
+- [Cars per Household in ZIP Code 06791 (Harwinton, CT): 5.2% Have No Car](cars-per-household-06791.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06791>
+- [Cars per Household in ZIP Code 06795 (Watertown, CT): 2.9% Have No Car](cars-per-household-06795.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06795>
+- [Cars per Household in ZIP Code 06798 (Woodbury, CT): 4.5% Have No Car](cars-per-household-06798.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06798>
+- [Cars per Household in ZIP Code 06807 (Cos Cob, CT): 2.9% Have No Car](cars-per-household-06807.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06807>
+- [Cars per Household in ZIP Code 06812 (New Fairfield, CT): 0.6% Have No Car](cars-per-household-06812.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06812>
+- [Cars per Household in ZIP Code 06831 (Greenwich, CT): 4.2% Have No Car](cars-per-household-06831.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06831>
+- [Cars per Household in ZIP Code 06853 (Norwalk, CT): 3.5% Have No Car](cars-per-household-06853.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06853>
+- [Cars per Household in ZIP Code 06855 (Norwalk, CT): 11.0% Have No Car](cars-per-household-06855.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06855>
+- [Cars per Household in ZIP Code 06870 (Old Greenwich, CT): 1.1% Have No Car](cars-per-household-06870.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06870>
+- [Cars per Household in ZIP Code 06878 (Riverside, CT): 2.0% Have No Car](cars-per-household-06878.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06878>
+- [Cars per Household in ZIP Code 06883 (Weston, CT): 0.5% Have No Car](cars-per-household-06883.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06883>
+- [Cars per Household in ZIP Code 06890 (Southport, CT): 3.6% Have No Car](cars-per-household-06890.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06890>
+- [Cars per Household in ZIP Code 06896 (Redding, CT): 4.0% Have No Car](cars-per-household-06896.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06896>
+- [Cars per Household in ZIP Code 06901 (Stamford, CT): 20.2% Have No Car](cars-per-household-06901.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06901>
+- [Cars per Household in ZIP Code 06903 (Stamford, CT): 1.3% Have No Car](cars-per-household-06903.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06903>
+- [Cars per Household in ZIP Code 06906 (Stamford, CT): 3.9% Have No Car](cars-per-household-06906.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06906>
+- [Cars per Household in ZIP Code 06907 (Stamford, CT): 7.1% Have No Car](cars-per-household-06907.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/06907>
+- [Cars per Household in ZIP Code 07001 (Avenel, NJ): 4.4% Have No Car](cars-per-household-07001.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07001>
+- [Cars per Household in ZIP Code 07004 (Fairfield, NJ): 5.5% Have No Car](cars-per-household-07004.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07004>
+- [Cars per Household in ZIP Code 07005 (Boonton, NJ): 4.5% Have No Car](cars-per-household-07005.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07005>
+- [Cars per Household in ZIP Code 07006 (Caldwell, NJ): 5.9% Have No Car](cars-per-household-07006.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07006>
+- [Cars per Household in ZIP Code 07008 (Carteret, NJ): 9.0% Have No Car](cars-per-household-07008.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07008>
+- [Cars per Household in ZIP Code 07009 (Cedar Grove, NJ): 4.2% Have No Car](cars-per-household-07009.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07009>
+- [Cars per Household in ZIP Code 07010 (Cliffside Park, NJ): 13.3% Have No Car](cars-per-household-07010.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07010>
+- [Cars per Household in ZIP Code 07012 (Clifton, NJ): 7.0% Have No Car](cars-per-household-07012.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07012>
+- [Cars per Household in ZIP Code 07013 (Clifton, NJ): 11.0% Have No Car](cars-per-household-07013.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07013>
+- [Cars per Household in ZIP Code 07014 (Clifton, NJ): 0.4% Have No Car](cars-per-household-07014.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07014>
+- [Cars per Household in ZIP Code 07016 (Cranford, NJ): 7.1% Have No Car](cars-per-household-07016.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07016>
+- [Cars per Household in ZIP Code 07018 (East Orange, NJ): 35.4% Have No Car](cars-per-household-07018.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07018>
+- [Cars per Household in ZIP Code 07020 (Edgewater, NJ): 13.4% Have No Car](cars-per-household-07020.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07020>
+- [Cars per Household in ZIP Code 07021 (Essex Fells, NJ): 2.8% Have No Car](cars-per-household-07021.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07021>
+- [Cars per Household in ZIP Code 07022 (Fairview, NJ): 21.0% Have No Car](cars-per-household-07022.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07022>
+- [Cars per Household in ZIP Code 07023 (Fanwood, NJ): 5.6% Have No Car](cars-per-household-07023.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07023>
+- [Cars per Household in ZIP Code 07027 (Garwood, NJ): 12.8% Have No Car](cars-per-household-07027.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07027>
+- [Cars per Household in ZIP Code 07028 (Glen Ridge, NJ): 2.1% Have No Car](cars-per-household-07028.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07028>
+- [Cars per Household in ZIP Code 07029 (Harrison, NJ): 28.0% Have No Car](cars-per-household-07029.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07029>
+- [Cars per Household in ZIP Code 07031 (North Arlington, NJ): 4.9% Have No Car](cars-per-household-07031.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07031>
+- [Cars per Household in ZIP Code 07033 (Kenilworth, NJ): 3.3% Have No Car](cars-per-household-07033.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07033>
+- [Cars per Household in ZIP Code 07034 (Lake Hiawatha, NJ): 3.9% Have No Car](cars-per-household-07034.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07034>
+- [Cars per Household in ZIP Code 07035 (Lincoln Park, NJ): 1.0% Have No Car](cars-per-household-07035.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07035>
+- [Cars per Household in ZIP Code 07039 (Livingston, NJ): 3.3% Have No Car](cars-per-household-07039.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07039>
+- [Cars per Household in ZIP Code 07040 (Maplewood, NJ): 8.6% Have No Car](cars-per-household-07040.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07040>
+- [Cars per Household in ZIP Code 07041 (Millburn, NJ): 5.5% Have No Car](cars-per-household-07041.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07041>
+- [Cars per Household in ZIP Code 07042 (Montclair, NJ): 10.2% Have No Car](cars-per-household-07042.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07042>
+- [Cars per Household in ZIP Code 07043 (Montclair, NJ): 5.2% Have No Car](cars-per-household-07043.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07043>
+- [Cars per Household in ZIP Code 07044 (Verona, NJ): 5.6% Have No Car](cars-per-household-07044.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07044>
+- [Cars per Household in ZIP Code 07045 (Montville, NJ): 1.6% Have No Car](cars-per-household-07045.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07045>
+- [Cars per Household in ZIP Code 07046 (Mountain Lakes, NJ): 0.6% Have No Car](cars-per-household-07046.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07046>
+- [Cars per Household in ZIP Code 07054 (Parsippany, NJ): 10.3% Have No Car](cars-per-household-07054.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07054>
+- [Cars per Household in ZIP Code 07057 (Wallington, NJ): 8.1% Have No Car](cars-per-household-07057.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07057>
+- [Cars per Household in ZIP Code 07058 (Pine Brook, NJ): 5.0% Have No Car](cars-per-household-07058.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07058>
+- [Cars per Household in ZIP Code 07059 (Warren, NJ): 1.6% Have No Car](cars-per-household-07059.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07059>
+- [Cars per Household in ZIP Code 07062 (Plainfield, NJ): 8.7% Have No Car](cars-per-household-07062.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07062>
+- [Cars per Household in ZIP Code 07063 (Plainfield, NJ): 11.6% Have No Car](cars-per-household-07063.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07063>
+- [Cars per Household in ZIP Code 07064 (Port Reading, NJ): 3.9% Have No Car](cars-per-household-07064.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07064>
+- [Cars per Household in ZIP Code 07065 (Rahway, NJ): 9.4% Have No Car](cars-per-household-07065.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07065>
+- [Cars per Household in ZIP Code 07066 (Clark, NJ): 3.4% Have No Car](cars-per-household-07066.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07066>
+- [Cars per Household in ZIP Code 07067 (Colonia, NJ): 3.1% Have No Car](cars-per-household-07067.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07067>
+- [Cars per Household in ZIP Code 07068 (Roseland, NJ): 5.1% Have No Car](cars-per-household-07068.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07068>
+- [Cars per Household in ZIP Code 07069 (Watchung, NJ): 5.3% Have No Car](cars-per-household-07069.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07069>
+- [Cars per Household in ZIP Code 07070 (Rutherford, NJ): 5.4% Have No Car](cars-per-household-07070.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07070>
+- [Cars per Household in ZIP Code 07071 (Lyndhurst, NJ): 8.0% Have No Car](cars-per-household-07071.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07071>
+- [Cars per Household in ZIP Code 07072 (Carlstadt, NJ): 4.8% Have No Car](cars-per-household-07072.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07072>
+- [Cars per Household in ZIP Code 07073 (East Rutherford, NJ): 7.1% Have No Car](cars-per-household-07073.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07073>
+- [Cars per Household in ZIP Code 07074 (Moonachie, NJ): 9.6% Have No Car](cars-per-household-07074.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07074>
+- [Cars per Household in ZIP Code 07075 (Wood Ridge, NJ): 4.6% Have No Car](cars-per-household-07075.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07075>
+- [Cars per Household in ZIP Code 07076 (Scotch Plains, NJ): 1.4% Have No Car](cars-per-household-07076.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07076>
+- [Cars per Household in ZIP Code 07077 (Sewaren, NJ): 8.2% Have No Car](cars-per-household-07077.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07077>
+- [Cars per Household in ZIP Code 07078 (Short Hills, NJ): 1.5% Have No Car](cars-per-household-07078.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07078>
+- [Cars per Household in ZIP Code 07079 (South Orange, NJ): 8.5% Have No Car](cars-per-household-07079.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07079>
+- [Cars per Household in ZIP Code 07080 (South Plainfield, NJ): 2.5% Have No Car](cars-per-household-07080.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07080>
+- [Cars per Household in ZIP Code 07081 (Springfield, NJ): 4.9% Have No Car](cars-per-household-07081.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07081>
+- [Cars per Household in ZIP Code 07082 (Towaco, NJ): 1.4% Have No Car](cars-per-household-07082.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07082>
+- [Cars per Household in ZIP Code 07086 (Weehawken, NJ): 20.9% Have No Car](cars-per-household-07086.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07086>
+- [Cars per Household in ZIP Code 07088 (Vauxhall, NJ): 6.0% Have No Car](cars-per-household-07088.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07088>
+- [Cars per Household in ZIP Code 07090 (Westfield, NJ): 3.1% Have No Car](cars-per-household-07090.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07090>
+- [Cars per Household in ZIP Code 07092 (Mountainside, NJ): 2.6% Have No Car](cars-per-household-07092.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07092>
+- [Cars per Household in ZIP Code 07094 (Secaucus, NJ): 12.8% Have No Car](cars-per-household-07094.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07094>
+- [Cars per Household in ZIP Code 07095 (Woodbridge, NJ): 6.3% Have No Car](cars-per-household-07095.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07095>
+- [Cars per Household in ZIP Code 07102 (Newark, NJ): 58.8% Have No Car](cars-per-household-07102.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07102>
+- [Cars per Household in ZIP Code 07108 (Newark, NJ): 35.3% Have No Car](cars-per-household-07108.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07108>
+- [Cars per Household in ZIP Code 07110 (Nutley, NJ): 4.8% Have No Car](cars-per-household-07110.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07110>
+- [Cars per Household in ZIP Code 07112 (Newark, NJ): 30.4% Have No Car](cars-per-household-07112.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07112>
+- [Cars per Household in ZIP Code 07114 (Newark, NJ): 40.0% Have No Car](cars-per-household-07114.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07114>
+- [Cars per Household in ZIP Code 07201 (Elizabeth, NJ): 23.3% Have No Car](cars-per-household-07201.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07201>
+- [Cars per Household in ZIP Code 07203 (Roselle, NJ): 10.6% Have No Car](cars-per-household-07203.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07203>
+- [Cars per Household in ZIP Code 07204 (Roselle Park, NJ): 4.5% Have No Car](cars-per-household-07204.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07204>
+- [Cars per Household in ZIP Code 07205 (Hillside, NJ): 10.5% Have No Car](cars-per-household-07205.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07205>
+- [Cars per Household in ZIP Code 07206 (Elizabethport, NJ): 24.4% Have No Car](cars-per-household-07206.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07206>
+- [Cars per Household in ZIP Code 07208 (Elizabeth, NJ): 16.4% Have No Car](cars-per-household-07208.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07208>
+- [Cars per Household in ZIP Code 07310 (Jersey City, NJ): 56.0% Have No Car](cars-per-household-07310.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07310>
+- [Cars per Household in ZIP Code 07311 (Jersey City, NJ): 59.6% Have No Car](cars-per-household-07311.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07311>
+- [Cars per Household in ZIP Code 07401 (Allendale, NJ): 4.7% Have No Car](cars-per-household-07401.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07401>
+- [Cars per Household in ZIP Code 07403 (Bloomingdale, NJ): 3.4% Have No Car](cars-per-household-07403.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07403>
+- [Cars per Household in ZIP Code 07405 (Butler, NJ): 3.8% Have No Car](cars-per-household-07405.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07405>
+- [Cars per Household in ZIP Code 07407 (Elmwood Park, NJ): 6.8% Have No Car](cars-per-household-07407.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07407>
+- [Cars per Household in ZIP Code 07416 (Franklin, NJ): 8.0% Have No Car](cars-per-household-07416.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07416>
+- [Cars per Household in ZIP Code 07417 (Franklin Lakes, NJ): 1.3% Have No Car](cars-per-household-07417.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07417>
+- [Cars per Household in ZIP Code 07418 (Glenwood, NJ): 2.5% Have No Car](cars-per-household-07418.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07418>
+- [Cars per Household in ZIP Code 07419 (Hamburg, NJ): 3.0% Have No Car](cars-per-household-07419.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07419>
+- [Cars per Household in ZIP Code 07420 (Haskell, NJ): 4.6% Have No Car](cars-per-household-07420.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07420>
+- [Cars per Household in ZIP Code 07421 (Hewitt, NJ): 1.3% Have No Car](cars-per-household-07421.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07421>
+- [Cars per Household in ZIP Code 07422 (Highland Lakes, NJ): 1.8% Have No Car](cars-per-household-07422.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07422>
+- [Cars per Household in ZIP Code 07423 (Ho Ho Kus, NJ): 0.4% Have No Car](cars-per-household-07423.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07423>
+- [Cars per Household in ZIP Code 07424 (Little Falls, NJ): 4.7% Have No Car](cars-per-household-07424.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07424>
+- [Cars per Household in ZIP Code 07430 (Mahwah, NJ): 4.2% Have No Car](cars-per-household-07430.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07430>
+- [Cars per Household in ZIP Code 07432 (Midland Park, NJ): 7.4% Have No Car](cars-per-household-07432.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07432>
+- [Cars per Household in ZIP Code 07435 (Newfoundland, NJ): 7.1% Have No Car](cars-per-household-07435.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07435>
+- [Cars per Household in ZIP Code 07436 (Oakland, NJ): 3.7% Have No Car](cars-per-household-07436.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07436>
+- [Cars per Household in ZIP Code 07438 (Oak Ridge, NJ): 1.0% Have No Car](cars-per-household-07438.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07438>
+- [Cars per Household in ZIP Code 07439 (Ogdensburg, NJ): 5.9% Have No Car](cars-per-household-07439.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07439>
+- [Cars per Household in ZIP Code 07440 (Pequannock, NJ): 4.1% Have No Car](cars-per-household-07440.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07440>
+- [Cars per Household in ZIP Code 07442 (Pompton Lakes, NJ): 2.5% Have No Car](cars-per-household-07442.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07442>
+- [Cars per Household in ZIP Code 07444 (Pompton Plains, NJ): 17.2% Have No Car](cars-per-household-07444.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07444>
+- [Cars per Household in ZIP Code 07446 (Ramsey, NJ): 5.7% Have No Car](cars-per-household-07446.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07446>
+- [Cars per Household in ZIP Code 07450 (Ridgewood, NJ): 5.0% Have No Car](cars-per-household-07450.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07450>
+- [Cars per Household in ZIP Code 07452 (Glen Rock, NJ): 3.9% Have No Car](cars-per-household-07452.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07452>
+- [Cars per Household in ZIP Code 07456 (Ringwood, NJ): 1.1% Have No Car](cars-per-household-07456.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07456>
+- [Cars per Household in ZIP Code 07457 (Riverdale, NJ): 3.4% Have No Car](cars-per-household-07457.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07457>
+- [Cars per Household in ZIP Code 07458 (Saddle River, NJ): 4.9% Have No Car](cars-per-household-07458.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07458>
+- [Cars per Household in ZIP Code 07460 (Stockholm, NJ): 3.6% Have No Car](cars-per-household-07460.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07460>
+- [Cars per Household in ZIP Code 07461 (Sussex, NJ): 2.6% Have No Car](cars-per-household-07461.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07461>
+- [Cars per Household in ZIP Code 07462 (Vernon, NJ): 2.2% Have No Car](cars-per-household-07462.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07462>
+- [Cars per Household in ZIP Code 07463 (Waldwick, NJ): 5.2% Have No Car](cars-per-household-07463.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07463>
+- [Cars per Household in ZIP Code 07465 (Wanaque, NJ): 2.1% Have No Car](cars-per-household-07465.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07465>
+- [Cars per Household in ZIP Code 07480 (West Milford, NJ): 4.0% Have No Car](cars-per-household-07480.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07480>
+- [Cars per Household in ZIP Code 07481 (Wyckoff, NJ): 1.3% Have No Car](cars-per-household-07481.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07481>
+- [Cars per Household in ZIP Code 07502 (Paterson, NJ): 19.1% Have No Car](cars-per-household-07502.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07502>
+- [Cars per Household in ZIP Code 07503 (Paterson, NJ): 19.9% Have No Car](cars-per-household-07503.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07503>
+- [Cars per Household in ZIP Code 07504 (Paterson, NJ): 15.0% Have No Car](cars-per-household-07504.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07504>
+- [Cars per Household in ZIP Code 07505 (Paterson, NJ): 50.2% Have No Car](cars-per-household-07505.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07505>
+- [Cars per Household in ZIP Code 07506 (Hawthorne, NJ): 3.6% Have No Car](cars-per-household-07506.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07506>
+- [Cars per Household in ZIP Code 07508 (Haledon, NJ): 8.0% Have No Car](cars-per-household-07508.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07508>
+- [Cars per Household in ZIP Code 07512 (Totowa, NJ): 3.8% Have No Car](cars-per-household-07512.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07512>
+- [Cars per Household in ZIP Code 07513 (Paterson, NJ): 24.1% Have No Car](cars-per-household-07513.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07513>
+- [Cars per Household in ZIP Code 07514 (Paterson, NJ): 15.8% Have No Car](cars-per-household-07514.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07514>
+- [Cars per Household in ZIP Code 07522 (Paterson, NJ): 23.0% Have No Car](cars-per-household-07522.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07522>
+- [Cars per Household in ZIP Code 07524 (Paterson, NJ): 30.4% Have No Car](cars-per-household-07524.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07524>
+- [Cars per Household in ZIP Code 07603 (Bogota, NJ): 12.6% Have No Car](cars-per-household-07603.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07603>
+- [Cars per Household in ZIP Code 07604 (Hasbrouck Heights, NJ): 7.9% Have No Car](cars-per-household-07604.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07604>
+- [Cars per Household in ZIP Code 07605 (Leonia, NJ): 4.7% Have No Car](cars-per-household-07605.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07605>
+- [Cars per Household in ZIP Code 07606 (South Hackensack, NJ): 10.3% Have No Car](cars-per-household-07606.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07606>
+- [Cars per Household in ZIP Code 07607 (Maywood, NJ): 11.6% Have No Car](cars-per-household-07607.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07607>
+- [Cars per Household in ZIP Code 07620 (Alpine, NJ): 1.9% Have No Car](cars-per-household-07620.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07620>
+- [Cars per Household in ZIP Code 07621 (Bergenfield, NJ): 6.9% Have No Car](cars-per-household-07621.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07621>
+- [Cars per Household in ZIP Code 07624 (Closter, NJ): 2.6% Have No Car](cars-per-household-07624.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07624>
+- [Cars per Household in ZIP Code 07626 (Cresskill, NJ): 7.7% Have No Car](cars-per-household-07626.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07626>
+- [Cars per Household in ZIP Code 07627 (Demarest, NJ): 1.7% Have No Car](cars-per-household-07627.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07627>
+- [Cars per Household in ZIP Code 07628 (Dumont, NJ): 5.2% Have No Car](cars-per-household-07628.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07628>
+- [Cars per Household in ZIP Code 07630 (Emerson, NJ): 2.8% Have No Car](cars-per-household-07630.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07630>
+- [Cars per Household in ZIP Code 07631 (Englewood, NJ): 8.3% Have No Car](cars-per-household-07631.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07631>
+- [Cars per Household in ZIP Code 07632 (Englewood Cliffs, NJ): 1.1% Have No Car](cars-per-household-07632.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07632>
+- [Cars per Household in ZIP Code 07640 (Harrington Park, NJ): 3.3% Have No Car](cars-per-household-07640.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07640>
+- [Cars per Household in ZIP Code 07641 (Haworth, NJ): 3.7% Have No Car](cars-per-household-07641.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07641>
+- [Cars per Household in ZIP Code 07642 (Hillsdale, NJ): 2.6% Have No Car](cars-per-household-07642.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07642>
+- [Cars per Household in ZIP Code 07643 (Little Ferry, NJ): 6.3% Have No Car](cars-per-household-07643.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07643>
+- [Cars per Household in ZIP Code 07644 (Lodi, NJ): 11.2% Have No Car](cars-per-household-07644.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07644>
+- [Cars per Household in ZIP Code 07645 (Montvale, NJ): 1.0% Have No Car](cars-per-household-07645.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07645>
+- [Cars per Household in ZIP Code 07646 (New Milford, NJ): 4.3% Have No Car](cars-per-household-07646.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07646>
+- [Cars per Household in ZIP Code 07647 (Northvale, NJ): 5.2% Have No Car](cars-per-household-07647.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07647>
+- [Cars per Household in ZIP Code 07648 (Norwood, NJ): 2.5% Have No Car](cars-per-household-07648.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07648>
+- [Cars per Household in ZIP Code 07649 (Oradell, NJ): 2.4% Have No Car](cars-per-household-07649.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07649>
+- [Cars per Household in ZIP Code 07650 (Palisades Park, NJ): 17.9% Have No Car](cars-per-household-07650.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07650>
+- [Cars per Household in ZIP Code 07652 (Paramus, NJ): 3.4% Have No Car](cars-per-household-07652.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07652>
+- [Cars per Household in ZIP Code 07656 (Park Ridge, NJ): 8.1% Have No Car](cars-per-household-07656.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07656>
+- [Cars per Household in ZIP Code 07657 (Ridgefield, NJ): 5.2% Have No Car](cars-per-household-07657.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07657>
+- [Cars per Household in ZIP Code 07660 (Ridgefield Park, NJ): 11.3% Have No Car](cars-per-household-07660.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07660>
+- [Cars per Household in ZIP Code 07661 (River Edge, NJ): 6.3% Have No Car](cars-per-household-07661.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07661>
+- [Cars per Household in ZIP Code 07662 (Rochelle Park, NJ): 5.0% Have No Car](cars-per-household-07662.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07662>
+- [Cars per Household in ZIP Code 07663 (Saddle Brook, NJ): 6.5% Have No Car](cars-per-household-07663.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07663>
+- [Cars per Household in ZIP Code 07670 (Tenafly, NJ): 2.1% Have No Car](cars-per-household-07670.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07670>
+- [Cars per Household in ZIP Code 07675 (Westwood, NJ): 3.8% Have No Car](cars-per-household-07675.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07675>
+- [Cars per Household in ZIP Code 07676 (Township Of Washington, NJ)](cars-per-household-07676.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07676>
+- [Cars per Household in ZIP Code 07677 (Woodcliff Lake, NJ): 8.1% Have No Car](cars-per-household-07677.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07677>
+- [Cars per Household in ZIP Code 07701 (Red Bank, NJ): 9.7% Have No Car](cars-per-household-07701.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07701>
+- [Cars per Household in ZIP Code 07702 (Shrewsbury, NJ): 9.4% Have No Car](cars-per-household-07702.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07702>
+- [Cars per Household in ZIP Code 07704 (Fair Haven, NJ): 2.0% Have No Car](cars-per-household-07704.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07704>
+- [Cars per Household in ZIP Code 07711 (Allenhurst, NJ): 1.5% Have No Car](cars-per-household-07711.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07711>
+- [Cars per Household in ZIP Code 07716 (Atlantic Highlands, NJ)](cars-per-household-07716.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07716>
+- [Cars per Household in ZIP Code 07717 (Avon By The Sea, NJ): 6.1% Have No Car](cars-per-household-07717.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07717>
+- [Cars per Household in ZIP Code 07718 (Belford, NJ): 2.7% Have No Car](cars-per-household-07718.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07718>
+- [Cars per Household in ZIP Code 07719 (Belmar, NJ): 4.6% Have No Car](cars-per-household-07719.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07719>
+- [Cars per Household in ZIP Code 07720 (Bradley Beach, NJ): 3.6% Have No Car](cars-per-household-07720.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07720>
+- [Cars per Household in ZIP Code 07721 (Cliffwood, NJ): 3.1% Have No Car](cars-per-household-07721.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/07721>
