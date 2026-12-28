@@ -1,0 +1,116 @@
+---
+title: "Bedrooms per Home in Fairhope, PA: 7.1% Have 4 or More Bedrooms"
+description: "In Fairhope, PA, 7.1% of homes have four or more bedrooms. That is less than half the U.S. share (22.5%). Fairhope has the 47th lowest share of 951…"
+---
+
+# Bedrooms per Home in Fairhope, PA: 7.1% Have 4 or More Bedrooms
+
+In Fairhope, PA, 7.1% of homes have four or more bedrooms. That is less than half the U.S. share (22.5%). Fairhope has the 47th lowest share of 951…
+
+## Bedrooms per Home in Fairhope, PA
+
+In Fairhope, PA, 7.1% of homes have four or more bedrooms. That is less than half the U.S. share (22.5%).
+
+Fairhope has the 47th lowest share of 951 Pennsylvania cities and towns.
+
+It also stands out on “2 bedrooms”: 44.5%, against 25.0% nationwide.
+
+It is lower than in about 93% of U.S. cities and towns.
+
+## How it compares
+
+Fairhope 7.1% Fayette County 15.8% Pennsylvania 22.5% United States 22.5%
+
+## The full picture in Fairhope
+
+The dark line marks the U.S. share.
+
+Studio 0.0% 1 bedroom 0.0% 2 bedrooms 44.5% 3 bedrooms 48.4% 4 bedrooms 4.2% 5 or more 2.9% Group Homes Share Pennsylvania U.S.
+
+Studio 0 0.0% 2.3% 2.9%
+
+1 bedroom 0 0.0% 10.4% 10.9%
+
+2 bedrooms 244 44.5% 22.5% 25.0%
+
+3 bedrooms 265 48.4% 42.3% 38.7%
+
+4 bedrooms 23 4.2% 18.0% 17.5%
+
+5 or more 16 2.9% 4.6% 4.9%
+
+## Where Fairhope falls among Pennsylvania cities and towns
+
+Each bar counts Pennsylvania cities and towns. The purple bar is where Fairhope falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 985 Pennsylvania cities and towns with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with four or more bedrooms (correlation 0.72). Fairhope's median household income is $37,014. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 9.2%. It is 7.1%, close to what you would expect.
+
+↑ Share of homes with four or more bedrooms (3.3% to 65.4%) Median household income ($36,538 to $186,000) → Each dot is one of the Pennsylvania cities and towns; 247 of 985 are drawn. The purple dot is Fairhope. Two things moving together does not mean one causes the other.
+
+## Fairhope's statistical twins
+
+We compared Fairhope with 996 other Pennsylvania cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is New Eagle.
+
+City or town Residents Share of homes with four or more bedrooms
+
+Fairhope 1,082 7.1%
+
+New Eagle 2,085 8.5%
+
+Hopwood 1,767 17.9%
+
+Sugarcreek 4,716 14.9%
+
+Avoca 2,526 10.9%
+
+Throop 4,081 10.1%
+
+## What else is unusual about Fairhope
+
+Measure Fairhope Against U.S. cities and towns
+
+Share of households that moved in since 2020 3.8% lower than about 99%
+
+Share of homes heated with electricity 3.8% lower than about 98%
+
+Share of adults with a bachelor's degree 5.8% lower than about 98%
+
+Share of homeowners with no mortgage 66.2% higher than about 96%
+
+Median household income $37,014 lower than about 96%
+
+Share of adults who are veterans 1.6% lower than about 96%
+
+## Highest and lowest in Fayette County
+
+City or town Share of homes with four or more bedrooms
+
+Leith-Hatfield 36.8%
+
+Hiller 30.4%
+
+Point Marion 19.5%
+
+Dunbar 19.0%
+
+Lynnwood-Pricedale 18.7%
+
+Oliver 7.8%
+
+Brownsville 7.7%
+
+Belle Vernon 7.4%
+
+Fairhope 7.1%
+
+East Uniontown 6.3%
+
+20 cities and towns in Fayette County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/fairhope-pa](https://www.aptologia.com/us/studies/bedrooms-per-home/fairhope-pa)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
