@@ -1,0 +1,106 @@
+---
+title: "Bedrooms per Home in ZIP Code 46809 (Fort Wayne, IN)"
+description: "In ZIP Code 46809 (Fort Wayne, IN), 13.1% of homes have four or more bedrooms. That is 9.3 percentage points below the U.S. share (22.5%). It also sta"
+---
+
+# Bedrooms per Home in ZIP Code 46809 (Fort Wayne, IN)
+
+In ZIP Code 46809 (Fort Wayne, IN), 13.1% of homes have four or more bedrooms. That is 9.3 percentage points below the U.S. share (22.5%). It also stands o
+
+In ZIP Code 46809 (Fort Wayne, IN), 13.1% of homes have four or more bedrooms. That is 9.3 percentage points below the U.S. share (22.5%). It also stands out…
+
+In ZIP Code 46809 (Fort Wayne, IN), 13.1% of homes have four or more bedrooms. That is 9.3 percentage points below the U.S. share (22.5%).
+
+It also stands out on “3 bedrooms”: 49.1%, against 38.7% nationwide.
+
+ZIP 46809 has the 88th lowest share of 567 Indiana ZIP codes.
+
+## How it compares
+
+ZIP 46809 13.1% Allen County 23.9% Indiana 21.1% United States 22.5%
+
+## The full picture in ZIP 46809
+
+The dark line marks the U.S. share.
+
+Studio 1.9% 1 bedroom 10.8% 2 bedrooms 25.1% 3 bedrooms 49.1% 4 bedrooms 11.3% 5 or more 1.9% Group Homes Share Indiana U.S.
+
+Studio 81 1.9% 1.7% 2.9%
+
+1 bedroom 456 10.8% 9.2% 10.9%
+
+2 bedrooms 1,062 25.1% 24.7% 25.0%
+
+3 bedrooms 2,074 49.1% 43.3% 38.7%
+
+4 bedrooms 476 11.3% 16.8% 17.5%
+
+5 or more 79 1.9% 4.3% 4.9%
+
+## Where ZIP 46809 falls among Indiana ZIP codes
+
+Each bar counts Indiana ZIP codes. The purple bar is where ZIP 46809 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 585 Indiana ZIP codes with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of homes with four or more bedrooms (correlation 0.69). ZIP 46809's share of households earning $200,000 or more is 4.6%. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 18.3%. It is 13.1%.
+
+↑ Share of homes with four or more bedrooms (3.4% to 49.6%) Share of households earning $200,000 or more (0.0% to 29.3%) → Each dot is one of the Indiana ZIP codes; 195 of 585 are drawn. The purple dot is ZIP 46809. Two things moving together does not mean one causes the other.
+
+## ZIP 46809's statistical twins
+
+We compared ZIP 46809 with 589 other Indiana ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 47714.
+
+ZIP code Residents Share of homes with four or more bedrooms
+
+ZIP 46809 8,589 13.1%
+
+ZIP 47714 32,132 11.9%
+
+ZIP 46901 38,082 17.6%
+
+ZIP 46808 19,684 10.9%
+
+ZIP 46902 37,017 14.6%
+
+ZIP 46013 19,073 7.0%
+
+## What else is unusual about ZIP 46809
+
+Measure ZIP 46809 Against U.S. ZIP codes
+
+Share of homeowners spending 30% or more on housing 11.7% lower than about 95%
+
+Share of workers in management, science and arts 21.1% lower than about 95%
+
+## Highest and lowest in Allen County
+
+ZIP code Share of homes with four or more bedrooms
+
+ZIP 46814 59.4%
+
+ZIP 46765 55.4%
+
+ZIP 46845 42.7%
+
+ZIP 46745 42.3%
+
+ZIP 46748 41.2%
+
+ZIP 46809 13.1%
+
+ZIP 46806 12.0%
+
+ZIP 46802 11.8%
+
+ZIP 46808 10.9%
+
+ZIP 46805 9.6%
+
+24 ZIP codes in Allen County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/46809](https://www.aptologia.com/us/studies/bedrooms-per-home/46809)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

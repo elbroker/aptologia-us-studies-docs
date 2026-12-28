@@ -1,0 +1,80 @@
+---
+title: "Bedrooms per Home in ZIP Code 46975 (Rochester, IN)"
+description: "In ZIP Code 46975 (Rochester, IN), 18.6% of homes have four or more bedrooms. That is 3.8 percentage points below the U.S. share (22.5%). It also stan"
+---
+
+# Bedrooms per Home in ZIP Code 46975 (Rochester, IN)
+
+In ZIP Code 46975 (Rochester, IN), 18.6% of homes have four or more bedrooms. That is 3.8 percentage points below the U.S. share (22.5%). It also stands ou
+
+In ZIP Code 46975 (Rochester, IN), 18.6% of homes have four or more bedrooms. That is 3.8 percentage points below the U.S. share (22.5%). It also stands out…
+
+In ZIP Code 46975 (Rochester, IN), 18.6% of homes have four or more bedrooms. That is 3.8 percentage points below the U.S. share (22.5%).
+
+It also stands out on “1 bedroom”: 6.9%, against 10.9% nationwide.
+
+ZIP 46975 has the 273rd lowest share of 567 Indiana ZIP codes.
+
+## How it compares
+
+ZIP 46975 18.6% Fulton County 18.8% Indiana 21.1% United States 22.5%
+
+## The full picture in ZIP 46975
+
+The dark line marks the U.S. share.
+
+Studio 0.3% 1 bedroom 6.9% 2 bedrooms 29.7% 3 bedrooms 44.4% 4 bedrooms 15.5% 5 or more 3.1% Group Homes Share Indiana U.S.
+
+Studio 21 0.3% 1.7% 2.9%
+
+1 bedroom 464 6.9% 9.2% 10.9%
+
+2 bedrooms 1,985 29.7% 24.7% 25.0%
+
+3 bedrooms 2,972 44.4% 43.3% 38.7%
+
+4 bedrooms 1,036 15.5% 16.8% 17.5%
+
+5 or more 210 3.1% 4.3% 4.9%
+
+## Where ZIP 46975 falls among Indiana ZIP codes
+
+Each bar counts Indiana ZIP codes. The purple bar is where ZIP 46975 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 585 Indiana ZIP codes with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of homes with four or more bedrooms (correlation 0.69). ZIP 46975's share of households earning $200,000 or more is 6.4%. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 20.4%. It is 18.6%, close to what you would expect.
+
+↑ Share of homes with four or more bedrooms (3.4% to 49.6%) Share of households earning $200,000 or more (0.0% to 29.3%) → Each dot is one of the Indiana ZIP codes; 195 of 585 are drawn. The purple dot is ZIP 46975. Two things moving together does not mean one causes the other.
+
+## ZIP 46975's statistical twins
+
+We compared ZIP 46975 with 589 other Indiana ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 46923.
+
+ZIP code Residents Share of homes with four or more bedrooms
+
+ZIP 46975 13,824 18.6%
+
+ZIP 46923 8,221 16.7%
+
+ZIP 47960 14,825 19.0%
+
+ZIP 46701 7,944 15.6%
+
+ZIP 46792 3,621 19.3%
+
+ZIP 46017 5,181 19.7%
+
+## What else is unusual about ZIP 46975
+
+Measure ZIP 46975 Against U.S. ZIP codes
+
+Share of remote workers aged 25 to 44 23.2% lower than about 97%
+
+Share of homeowners spending 30% or more on housing 11.8% lower than about 95%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/46975](https://www.aptologia.com/us/studies/bedrooms-per-home/46975)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
