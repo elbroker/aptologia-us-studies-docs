@@ -1,0 +1,86 @@
+---
+title: "Cars per Household in ZIP Code 20769 (Glenn Dale, MD): 1.2% Have No Car"
+description: "In ZIP Code 20769 (Glenn Dale, MD), 1.2% of households have no car. That is less than half the U.S. share (8.4%). It also stands out on “3 cars”: 27.9"
+---
+
+# Cars per Household in ZIP Code 20769 (Glenn Dale, MD): 1.2% Have No Car
+
+In ZIP Code 20769 (Glenn Dale, MD), 1.2% of households have no car. That is less than half the U.S. share (8.4%). It also stands out on “3 cars”: 27.9%…
+
+## Cars per Household in ZIP Code 20769 (Glenn Dale, MD)
+
+In ZIP Code 20769 (Glenn Dale, MD), 1.2% of households have no car. That is less than half the U.S. share (8.4%).
+
+It also stands out on “3 cars”: 27.9%, against 14.5% nationwide.
+
+It is lower than in about 91% of U.S. ZIP codes.
+
+ZIP 20769 has the 55th lowest share of 332 Maryland ZIP codes.
+
+## How it compares
+
+ZIP 20769 1.2% Maryland 8.8% United States 8.4%
+
+## The full picture in ZIP 20769
+
+The dark line marks the U.S. share.
+
+No car 1.2% 1 car 24.7% 2 cars 29.9% 3 cars 27.9% 4 or more 16.3% Group Households Share Maryland U.S.
+
+No car 29 1.2% 8.8% 8.4%
+
+1 car 587 24.7% 33.5% 33.1%
+
+2 cars 711 29.9% 35.8% 36.6%
+
+3 cars 663 27.9% 14.6% 14.5%
+
+4 or more 388 16.3% 7.3% 7.4%
+
+## Where ZIP 20769 falls among Maryland ZIP codes
+
+Each bar counts Maryland ZIP codes. The purple bar is where ZIP 20769 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 344 Maryland ZIP codes with 1,000 or more residents, those with a higher share of one-person households tend to have a higher share of households without a car (correlation 0.64). ZIP 20769's share of one-person households is 29.3%. Going by that alone, you would expect its share of households without a car to be about 7.9%. It is 1.2%.
+
+↑ Share of households without a car (0.0% to 38.8%) Share of one-person households (4.9% to 50.6%) → Each dot is one of the Maryland ZIP codes; 172 of 344 are drawn. The purple dot is ZIP 20769. Two things moving together does not mean one causes the other.
+
+## ZIP 20769's statistical twins
+
+We compared ZIP 20769 with 348 other Maryland ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 21048.
+
+ZIP code Residents Share of households without a car
+
+ZIP 20769 6,947 1.2%
+
+ZIP 21048 10,481 1.8%
+
+ZIP 21028 3,103 0.4%
+
+ZIP 21057 4,386 8.2%
+
+ZIP 21163 7,539 1.0%
+
+ZIP 21111 4,714 0.0%
+
+## What else is unusual about ZIP 20769
+
+Measure ZIP 20769 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 84.6% higher than about 99%
+
+Share of homes with nine or more rooms 49.6% higher than about 99%
+
+Share of households earning $200,000 or more 33.0% higher than about 95%
+
+Income gap between owners and renters 3.17 times higher than about 95%
+
+Share of households with only a smartphone 2.3% lower than about 94%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/20769](https://www.aptologia.com/us/studies/cars-per-household/20769)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
