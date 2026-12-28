@@ -1,0 +1,88 @@
+---
+title: "Bedrooms per Home in ZIP Code 52342 (Toledo, IA)"
+description: "In ZIP Code 52342 (Toledo, IA), 24.5% of homes have four or more bedrooms. That is 2.0 percentage points above the U.S. share (22.5%). It also stands "
+---
+
+# Bedrooms per Home in ZIP Code 52342 (Toledo, IA)
+
+In ZIP Code 52342 (Toledo, IA), 24.5% of homes have four or more bedrooms. That is 2.0 percentage points above the U.S. share (22.5%). It also stands out o
+
+In ZIP Code 52342 (Toledo, IA), 24.5% of homes have four or more bedrooms. That is 2.0 percentage points above the U.S. share (22.5%). It also stands out on…
+
+In ZIP Code 52342 (Toledo, IA), 24.5% of homes have four or more bedrooms. That is 2.0 percentage points above the U.S. share (22.5%).
+
+It also stands out on “3 bedrooms”: 30.7%, against 38.7% nationwide.
+
+ZIP 52342 has the 191st lowest share of 435 Iowa ZIP codes.
+
+## How it compares
+
+ZIP 52342 24.5% Tama County 24.9% Iowa 24.7% United States 22.5%
+
+## The full picture in ZIP 52342
+
+The dark line marks the U.S. share.
+
+Studio 2.5% 1 bedroom 11.1% 2 bedrooms 31.2% 3 bedrooms 30.7% 4 bedrooms 19.0% 5 or more 5.5% Group Homes Share Iowa U.S.
+
+Studio 34 2.5% 1.7% 2.9%
+
+1 bedroom 150 11.1% 9.2% 10.9%
+
+2 bedrooms 421 31.2% 27.0% 25.0%
+
+3 bedrooms 415 30.7% 37.3% 38.7%
+
+4 bedrooms 257 19.0% 18.6% 17.5%
+
+5 or more 74 5.5% 6.1% 4.9%
+
+## Where ZIP 52342 falls among Iowa ZIP codes
+
+Each bar counts Iowa ZIP codes. The purple bar is where ZIP 52342 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 462 Iowa ZIP codes with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with four or more bedrooms (correlation 0.65). ZIP 52342's median household income is $57,813. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 20.3%. It is 24.5%.
+
+↑ Share of homes with four or more bedrooms (7.3% to 57.2%) Median household income ($48,646 to $134,906) → Each dot is one of the Iowa ZIP codes; 231 of 462 are drawn. The purple dot is ZIP 52342. Two things moving together does not mean one causes the other.
+
+## ZIP 52342's statistical twins
+
+We compared ZIP 52342 with 464 other Iowa ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 50158.
+
+ZIP code Residents Share of homes with four or more bedrooms
+
+ZIP 52342 2,705 24.5%
+
+ZIP 50158 31,396 20.0%
+
+ZIP 52339 4,326 25.8%
+
+ZIP 50401 28,703 17.8%
+
+ZIP 52501 30,371 13.8%
+
+ZIP 52632 11,711 21.3%
+
+## Highest and lowest in Tama County
+
+ZIP code Share of homes with four or more bedrooms
+
+ZIP 52339 25.8%
+
+ZIP 50635 25.6%
+
+ZIP 52342 24.5%
+
+ZIP 50675 19.7%
+
+ZIP 50632 16.7%
+
+5 ZIP codes in Tama County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/52342](https://www.aptologia.com/us/studies/bedrooms-per-home/52342)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

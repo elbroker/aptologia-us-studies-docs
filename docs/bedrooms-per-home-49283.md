@@ -1,0 +1,110 @@
+---
+title: "Bedrooms per Home in ZIP Code 49283 (Spring Arbor, MI)"
+description: "In ZIP Code 49283 (Spring Arbor, MI), 17.9% of homes have four or more bedrooms. That is 4.6 percentage points below the U.S. share (22.5%). It also s"
+---
+
+# Bedrooms per Home in ZIP Code 49283 (Spring Arbor, MI)
+
+In ZIP Code 49283 (Spring Arbor, MI), 17.9% of homes have four or more bedrooms. That is 4.6 percentage points below the U.S. share (22.5%). It also stands
+
+In ZIP Code 49283 (Spring Arbor, MI), 17.9% of homes have four or more bedrooms. That is 4.6 percentage points below the U.S. share (22.5%).
+
+It also stands out on “3 bedrooms”: 55.3%, against 38.7% nationwide.
+
+ZIP 49283 has the 345th lowest share of 844 Michigan ZIP codes.
+
+## How it compares
+
+ZIP 49283 17.9% Jackson County 18.6% Michigan 21.5% United States 22.5%
+
+## The full picture in ZIP 49283
+
+The dark line marks the U.S. share.
+
+Studio 0.0% 1 bedroom 10.6% 2 bedrooms 16.2% 3 bedrooms 55.3% 4 bedrooms 17.2% 5 or more 0.6% Group Homes Share Michigan U.S.
+
+Studio 0 0.0% 1.6% 2.9%
+
+1 bedroom 153 10.6% 8.9% 10.9%
+
+2 bedrooms 234 16.2% 24.6% 25.0%
+
+3 bedrooms 799 55.3% 43.5% 38.7%
+
+4 bedrooms 249 17.2% 17.3% 17.5%
+
+5 or more 9 0.6% 4.1% 4.9%
+
+## Where ZIP 49283 falls among Michigan ZIP codes
+
+Each bar counts Michigan ZIP codes. The purple bar is where ZIP 49283 falls. The ends group the lowest and highest 1%.
+
+## ZIP 49283 breaks a Michigan pattern
+
+Across 813 Michigan ZIP codes with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with four or more bedrooms (correlation 0.75). ZIP 49283's median household income is $108,464. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 31.3%. It is 17.9%, much lower than expected.
+
+↑ Share of homes with four or more bedrooms (5.4% to 54.5%) Median household income ($34,003 to $167,143) → Each dot is one of the Michigan ZIP codes; 204 of 813 are drawn. The purple dot is ZIP 49283. Two things moving together does not mean one causes the other.
+
+## ZIP 49283's statistical twins
+
+We compared ZIP 49283 with 816 other Michigan ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 48873.
+
+ZIP code Residents Share of homes with four or more bedrooms
+
+ZIP 49283 5,039 17.9%
+
+ZIP 48873 1,250 24.2%
+
+ZIP 49236 5,026 25.6%
+
+ZIP 49269 5,544 28.7%
+
+ZIP 48872 6,142 18.7%
+
+ZIP 48881 5,499 27.6%
+
+## What else is unusual about ZIP 49283
+
+Measure ZIP 49283 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 21.6% lower than about 99%
+
+Share of remote workers aged 25 to 44 14.5% lower than about 99%
+
+Share of workers in education and health care 35.7% higher than about 96%
+
+Share of residents without health insurance 1.2% lower than about 95%
+
+Share of households that moved in since 2020 10.4% lower than about 94%
+
+## Highest and lowest in Jackson County
+
+ZIP code Share of homes with four or more bedrooms
+
+ZIP 49234 29.4%
+
+ZIP 49269 28.7%
+
+ZIP 49241 28.6%
+
+ZIP 49233 27.1%
+
+ZIP 49277 25.6%
+
+ZIP 49272 15.8%
+
+ZIP 49203 14.6%
+
+ZIP 49259 12.6%
+
+ZIP 49254 12.4%
+
+ZIP 49202 11.6%
+
+17 ZIP codes in Jackson County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/49283](https://www.aptologia.com/us/studies/bedrooms-per-home/49283)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

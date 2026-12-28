@@ -1,0 +1,96 @@
+---
+title: "Bedrooms per Home in ZIP Code 48729 (Deford, MI)"
+description: "In ZIP Code 48729 (Deford, MI), 21.7% of homes have four or more bedrooms. That is about the same as the U.S. share (22.5%). It also stands out on “1…"
+---
+
+# Bedrooms per Home in ZIP Code 48729 (Deford, MI)
+
+In ZIP Code 48729 (Deford, MI), 21.7% of homes have four or more bedrooms. That is about the same as the U.S. share (22.5%). It also stands out on “1…
+
+In ZIP Code 48729 (Deford, MI), 21.7% of homes have four or more bedrooms. That is about the same as the U.S. share (22.5%).
+
+It also stands out on “1 bedroom”: 2.0%, against 10.9% nationwide.
+
+ZIP 48729 has the 360th highest share of 844 Michigan ZIP codes.
+
+## How it compares
+
+ZIP 48729 21.7% Tuscola County 18.3% Michigan 21.5% United States 22.5%
+
+## The full picture in ZIP 48729
+
+The dark line marks the U.S. share.
+
+Studio 0.0% 1 bedroom 2.0% 2 bedrooms 32.0% 3 bedrooms 44.4% 4 bedrooms 16.3% 5 or more 5.4% Group Homes Share Michigan U.S.
+
+Studio 0 0.0% 1.6% 2.9%
+
+1 bedroom 14 2.0% 8.9% 10.9%
+
+2 bedrooms 224 32.0% 24.6% 25.0%
+
+3 bedrooms 311 44.4% 43.5% 38.7%
+
+4 bedrooms 114 16.3% 17.3% 17.5%
+
+5 or more 38 5.4% 4.1% 4.9%
+
+## Where ZIP 48729 falls among Michigan ZIP codes
+
+Each bar counts Michigan ZIP codes. The purple bar is where ZIP 48729 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 813 Michigan ZIP codes with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with four or more bedrooms (correlation 0.75). ZIP 48729's median household income is $60,776. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 17.4%. It is 21.7%.
+
+↑ Share of homes with four or more bedrooms (5.4% to 54.5%) Median household income ($34,003 to $167,143) → Each dot is one of the Michigan ZIP codes; 204 of 813 are drawn. The purple dot is ZIP 48729. Two things moving together does not mean one causes the other.
+
+## ZIP 48729's statistical twins
+
+We compared ZIP 48729 with 816 other Michigan ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 48659.
+
+ZIP code Residents Share of homes with four or more bedrooms
+
+ZIP 48729 1,555 21.7%
+
+ZIP 48659 2,563 14.9%
+
+ZIP 49663 6,409 23.1%
+
+ZIP 49659 7,140 14.4%
+
+ZIP 48883 7,292 17.3%
+
+ZIP 48726 5,872 17.2%
+
+## Highest and lowest in Tuscola County
+
+ZIP code Share of homes with four or more bedrooms
+
+ZIP 48767 28.9%
+
+ZIP 48757 27.1%
+
+ZIP 48729 21.7%
+
+ZIP 48435 21.2%
+
+ZIP 48741 19.9%
+
+ZIP 48726 17.2%
+
+ZIP 48733 17.1%
+
+ZIP 48746 17.0%
+
+ZIP 48744 15.3%
+
+ZIP 48768 15.2%
+
+12 ZIP codes in Tuscola County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/48729](https://www.aptologia.com/us/studies/bedrooms-per-home/48729)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

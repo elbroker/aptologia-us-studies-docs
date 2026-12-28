@@ -1,0 +1,114 @@
+---
+title: "Bedrooms per Home in ZIP Code 49287 (Tipton, MI)"
+description: "In ZIP Code 49287 (Tipton, MI), 28.4% of homes have four or more bedrooms. That is 5.9 percentage points above the U.S. share (22.5%). It also stands "
+---
+
+# Bedrooms per Home in ZIP Code 49287 (Tipton, MI)
+
+In ZIP Code 49287 (Tipton, MI), 28.4% of homes have four or more bedrooms. That is 5.9 percentage points above the U.S. share (22.5%). It also stands out o
+
+In ZIP Code 49287 (Tipton, MI), 28.4% of homes have four or more bedrooms. That is 5.9 percentage points above the U.S. share (22.5%). It also stands out on…
+
+In ZIP Code 49287 (Tipton, MI), 28.4% of homes have four or more bedrooms. That is 5.9 percentage points above the U.S. share (22.5%).
+
+It also stands out on “4 bedrooms”: 26.4%, against 17.5% nationwide.
+
+ZIP 49287 has the 141st highest share of 844 Michigan ZIP codes.
+
+## How it compares
+
+ZIP 49287 28.4% Lenawee County 22.7% Michigan 21.5% United States 22.5%
+
+## The full picture in ZIP 49287
+
+The dark line marks the U.S. share.
+
+Studio 0.0% 1 bedroom 4.0% 2 bedrooms 21.9% 3 bedrooms 45.7% 4 bedrooms 26.4% 5 or more 2.0% Group Homes Share Michigan U.S.
+
+Studio 0 0.0% 1.6% 2.9%
+
+1 bedroom 41 4.0% 8.9% 10.9%
+
+2 bedrooms 223 21.9% 24.6% 25.0%
+
+3 bedrooms 465 45.7% 43.5% 38.7%
+
+4 bedrooms 269 26.4% 17.3% 17.5%
+
+5 or more 20 2.0% 4.1% 4.9%
+
+## Where ZIP 49287 falls among Michigan ZIP codes
+
+Each bar counts Michigan ZIP codes. The purple bar is where ZIP 49287 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 813 Michigan ZIP codes with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with four or more bedrooms (correlation 0.75). ZIP 49287's median household income is $88,068. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 25.3%. It is 28.4%, close to what you would expect.
+
+↑ Share of homes with four or more bedrooms (5.4% to 54.5%) Median household income ($34,003 to $167,143) → Each dot is one of the Michigan ZIP codes; 204 of 813 are drawn. The purple dot is ZIP 49287. Two things moving together does not mean one causes the other.
+
+## ZIP 49287's statistical twins
+
+We compared ZIP 49287 with 816 other Michigan ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 49265.
+
+ZIP code Residents Share of homes with four or more bedrooms
+
+ZIP 49287 1,958 28.4%
+
+ZIP 49265 5,157 29.5%
+
+ZIP 48628 2,076 23.6%
+
+ZIP 48819 2,550 27.2%
+
+ZIP 49457 11,086 27.0%
+
+ZIP 48626 5,766 24.9%
+
+## What else is unusual about ZIP 49287
+
+Measure ZIP 49287 Against U.S. ZIP codes
+
+Share of households that moved in since 2020 2.3% lower than about 99%
+
+Share of homes heated with electricity 3.1% lower than about 99%
+
+Share of homes built since 2010 0.8% lower than about 97%
+
+Share of workers in education and health care 12.4% lower than about 97%
+
+Share of residents without health insurance 1.0% lower than about 96%
+
+Share of vacant homes kept for seasonal use 92.7% higher than about 96%
+
+## Highest and lowest in Lenawee County
+
+ZIP code Share of homes with four or more bedrooms
+
+ZIP 49235 30.5%
+
+ZIP 49265 29.5%
+
+ZIP 49287 28.4%
+
+ZIP 49229 27.7%
+
+ZIP 49247 27.6%
+
+ZIP 49221 20.9%
+
+ZIP 49286 20.7%
+
+ZIP 49220 19.2%
+
+ZIP 49253 18.6%
+
+ZIP 49238 18.6%
+
+13 ZIP codes in Lenawee County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/49287](https://www.aptologia.com/us/studies/bedrooms-per-home/49287)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

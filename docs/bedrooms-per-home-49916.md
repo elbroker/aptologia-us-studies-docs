@@ -1,0 +1,102 @@
+---
+title: "Bedrooms per Home in ZIP Code 49916 (Chassell, MI)"
+description: "In ZIP Code 49916 (Chassell, MI), 23.2% of homes have four or more bedrooms. That is about the same as the U.S. share (22.5%). It is the highest of th"
+---
+
+# Bedrooms per Home in ZIP Code 49916 (Chassell, MI)
+
+In ZIP Code 49916 (Chassell, MI), 23.2% of homes have four or more bedrooms. That is about the same as the U.S. share (22.5%). It is the highest of the 9 Z
+
+In ZIP Code 49916 (Chassell, MI), 23.2% of homes have four or more bedrooms. That is about the same as the U.S. share (22.5%). It is the highest of the 9 ZIP…
+
+In ZIP Code 49916 (Chassell, MI), 23.2% of homes have four or more bedrooms. That is about the same as the U.S. share (22.5%).
+
+It is the highest of the 9 ZIP codes measured in Houghton County.
+
+ZIP 49916 has the 297th highest share of 844 Michigan ZIP codes.
+
+## How it compares
+
+ZIP 49916 23.2% Houghton County 20.1% Michigan 21.5% United States 22.5%
+
+## The full picture in ZIP 49916
+
+The dark line marks the U.S. share.
+
+Studio 3.6% 1 bedroom 9.0% 2 bedrooms 23.0% 3 bedrooms 41.1% 4 bedrooms 19.4% 5 or more 3.8% Group Homes Share Michigan U.S.
+
+Studio 63 3.6% 1.6% 2.9%
+
+1 bedroom 158 9.0% 8.9% 10.9%
+
+2 bedrooms 403 23.0% 24.6% 25.0%
+
+3 bedrooms 720 41.1% 43.5% 38.7%
+
+4 bedrooms 340 19.4% 17.3% 17.5%
+
+5 or more 66 3.8% 4.1% 4.9%
+
+## Where ZIP 49916 falls among Michigan ZIP codes
+
+Each bar counts Michigan ZIP codes. The purple bar is where ZIP 49916 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 813 Michigan ZIP codes with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with four or more bedrooms (correlation 0.75). ZIP 49916's median household income is $74,625. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 21.4%. It is 23.2%, close to what you would expect.
+
+↑ Share of homes with four or more bedrooms (5.4% to 54.5%) Median household income ($34,003 to $167,143) → Each dot is one of the Michigan ZIP codes; 204 of 813 are drawn. The purple dot is ZIP 49916. Two things moving together does not mean one causes the other.
+
+## ZIP 49916's statistical twins
+
+We compared ZIP 49916 with 816 other Michigan ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 48611.
+
+ZIP code Residents Share of homes with four or more bedrooms
+
+ZIP 49916 2,865 23.2%
+
+ZIP 48611 6,093 23.5%
+
+ZIP 48706 38,974 17.0%
+
+ZIP 48657 7,578 23.8%
+
+ZIP 49068 14,729 21.5%
+
+ZIP 48873 1,250 24.2%
+
+## What else is unusual about ZIP 49916
+
+Measure ZIP 49916 Against U.S. ZIP codes
+
+Share of homes heated with electricity 5.6% lower than about 96%
+
+## Highest and lowest in Houghton County
+
+ZIP code Share of homes with four or more bedrooms
+
+ZIP 49916 23.2%
+
+ZIP 49931 23.1%
+
+ZIP 49913 21.5%
+
+ZIP 49930 21.4%
+
+ZIP 49965 13.7%
+
+ZIP 49905 13.0%
+
+ZIP 49967 10.1%
+
+ZIP 49958 9.9%
+
+ZIP 49945 9.7%
+
+9 ZIP codes in Houghton County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/49916](https://www.aptologia.com/us/studies/bedrooms-per-home/49916)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
