@@ -1,0 +1,56 @@
+---
+title: "Age Distribution in Tamms, IL: 29.9% Are 65 or Older"
+description: "In Tamms, IL, 29.9% of residents are 65 or older. That is 12.7 percentage points above the U.S. share (17.2%). Tamms has the 44th highest share of 935"
+---
+
+# Age Distribution in Tamms, IL: 29.9% Are 65 or Older
+
+In Tamms, IL, 29.9% of residents are 65 or older. That is 12.7 percentage points above the U.S. share (17.2%). Tamms has the 44th highest share of 935…
+
+## Age Distribution in Tamms, IL
+
+In Tamms, IL, 29.9% of residents are 65 or older. That is 12.7 percentage points above the U.S. share (17.2%).
+
+Tamms has the 44th highest share of 935 Illinois cities and towns.
+
+It is higher than in about 90% of U.S. cities and towns.
+
+It also stands out on “75–84”: 11.5%, against 5.1% nationwide.
+
+## How it compares
+
+Tamms 29.9% Alexander County 24.9% Illinois 17.0% United States 17.2%
+
+## The full picture in Tamms
+
+The dark line marks the U.S. share.
+
+Under 18 24.6% 18–24 6.3% 25–34 5.3% 35–44 8.7% 45–54 13.1% 55–64 12.2% 65–74 17.8% 75–84 11.5% 85 and older 0.5% Group Residents Share Illinois U.S.
+
+Under 18 145 24.6% 21.8% 22.0%
+
+18–24 37 6.3% 9.1% 9.1%
+
+25–34 31 5.3% 13.6% 13.7%
+
+35–44 51 8.7% 13.3% 13.2%
+
+45–54 77 13.1% 12.4% 12.2%
+
+55–64 72 12.2% 12.8% 12.7%
+
+65–74 105 17.8% 10.0% 10.2%
+
+75–84 68 11.5% 4.9% 5.1%
+
+85 and older 3 0.5% 2.0% 1.9%
+
+## Where Tamms falls among Illinois cities and towns
+
+Each bar counts Illinois cities and towns. The purple bar is where Tamms falls. The ends group the lowest and highest 1%.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/tamms-il](https://www.aptologia.com/us/studies/age-distribution/tamms-il)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

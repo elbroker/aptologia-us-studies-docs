@@ -1,0 +1,116 @@
+---
+title: "Age Distribution in South Gate Ridge, FL: 29.3% Are 65 or Older"
+description: "In South Gate Ridge, FL, 29.3% of residents are 65 or older. That is 12.1 percentage points above the U.S. share (17.2%). It is higher than in about 9"
+---
+
+# Age Distribution in South Gate Ridge, FL: 29.3% Are 65 or Older
+
+In South Gate Ridge, FL, 29.3% of residents are 65 or older. That is 12.1 percentage points above the U.S. share (17.2%). It is higher than in about 90% of
+
+## Age Distribution in South Gate Ridge, FL
+
+In South Gate Ridge, FL, 29.3% of residents are 65 or older. That is 12.1 percentage points above the U.S. share (17.2%).
+
+It is higher than in about 90% of U.S. cities and towns.
+
+It also stands out on “65–74”: 16.4%, against 10.2% nationwide.
+
+South Gate Ridge has the 229th highest share of 854 Florida cities and towns.
+
+## How it compares
+
+South Gate Ridge 29.3% Sarasota County 37.5% Florida 21.3% United States 17.2%
+
+## The full picture in South Gate Ridge
+
+The dark line marks the U.S. share.
+
+Under 18 17.8% 18–24 3.7% 25–34 8.7% 35–44 10.7% 45–54 15.8% 55–64 14.0% 65–74 16.4% 75–84 8.6% 85 and older 4.3% Group Residents Share Florida U.S.
+
+Under 18 943 17.8% 19.5% 22.0%
+
+18–24 195 3.7% 8.1% 9.1%
+
+25–34 462 8.7% 12.7% 13.7%
+
+35–44 569 10.7% 12.7% 13.2%
+
+45–54 840 15.8% 12.3% 12.2%
+
+55–64 743 14.0% 13.4% 12.7%
+
+65–74 870 16.4% 11.7% 10.2%
+
+75–84 458 8.6% 7.0% 5.1%
+
+85 and older 230 4.3% 2.6% 1.9%
+
+## Where South Gate Ridge falls among Florida cities and towns
+
+Each bar counts Florida cities and towns. The purple bar is where South Gate Ridge falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 651 Florida cities and towns with 1,000 or more residents, those with a higher share of vacant homes kept for seasonal use tend to have a higher share of residents 65 or older (correlation 0.59). South Gate Ridge's share of vacant homes kept for seasonal use is 51.7%. Going by that alone, you would expect its share of residents 65 or older to be about 29.3%. It is 29.3%, close to what you would expect.
+
+↑ Share of residents 65 or older (7.6% to 76.3%) Share of vacant homes kept for seasonal use (0.0% to 94.2%) → Each dot is one of the Florida cities and towns; 217 of 651 are drawn. The purple dot is South Gate Ridge. Two things moving together does not mean one causes the other.
+
+## South Gate Ridge's statistical twins
+
+We compared South Gate Ridge with 779 other Florida cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is South Daytona.
+
+City or town Residents Share of residents 65 or older
+
+South Gate Ridge 5,310 29.3%
+
+South Daytona 13,543 23.0%
+
+Bradenton 57,014 28.1%
+
+Villas 13,644 29.5%
+
+Port Orange 64,767 25.2%
+
+Boynton Beach 81,435 22.5%
+
+## What else is unusual about South Gate Ridge
+
+Measure South Gate Ridge Against U.S. cities and towns
+
+Share of homes heated with electricity 97.8% higher than about 99%
+
+Share of remote workers aged 25 to 44 13.1% lower than about 99%
+
+Share of homeowners spending 30% or more on housing 37.1% higher than about 95%
+
+## Highest and lowest in Sarasota County
+
+City or town Share of residents 65 or older
+
+Warm Mineral Springs 70.3%
+
+The Meadows 70.3%
+
+Longboat Key 68.4%
+
+Vamo 62.7%
+
+Venice 61.4%
+
+Sarasota Springs 17.8%
+
+Desoto Lakes 16.8%
+
+Kensington Park 16.6%
+
+Lake Sarasota 14.5%
+
+North Sarasota 11.4%
+
+29 cities and towns in Sarasota County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/south-gate-ridge-fl](https://www.aptologia.com/us/studies/age-distribution/south-gate-ridge-fl)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
