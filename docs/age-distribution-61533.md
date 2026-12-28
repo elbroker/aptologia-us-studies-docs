@@ -1,0 +1,112 @@
+---
+title: "Age Distribution in ZIP Code 61533 (Glasford, IL): 16.8% Are 65 or Older"
+description: "In ZIP Code 61533 (Glasford, IL), 16.8% of residents are 65 or older. That is about the same as the U.S. share (17.2%). It also stands out on “18–24”:"
+---
+
+# Age Distribution in ZIP Code 61533 (Glasford, IL): 16.8% Are 65 or Older
+
+In ZIP Code 61533 (Glasford, IL), 16.8% of residents are 65 or older. That is about the same as the U.S. share (17.2%). It also stands out on “18–24”: 4.8%
+
+## Age Distribution in ZIP Code 61533 (Glasford, IL)
+
+In ZIP Code 61533 (Glasford, IL), 16.8% of residents are 65 or older. That is about the same as the U.S. share (17.2%).
+
+It also stands out on “18–24”: 4.8%, against 9.1% nationwide.
+
+ZIP 61533 has the 359th lowest share of 1,116 Illinois ZIP codes.
+
+## How it compares
+
+ZIP 61533 16.8% Peoria County 18.3% Illinois 17.0% United States 17.2%
+
+## The full picture in ZIP 61533
+
+The dark line marks the U.S. share.
+
+Under 18 26.4% 18–24 4.8% 25–34 9.5% 35–44 18.2% 45–54 10.8% 55–64 13.4% 65–74 9.3% 75–84 5.7% 85 and older 1.8% Group Residents Share Illinois U.S.
+
+Under 18 644 26.4% 21.8% 22.0%
+
+18–24 117 4.8% 9.1% 9.1%
+
+25–34 233 9.5% 13.6% 13.7%
+
+35–44 445 18.2% 13.3% 13.2%
+
+45–54 264 10.8% 12.4% 12.2%
+
+55–64 327 13.4% 12.8% 12.7%
+
+65–74 227 9.3% 10.0% 10.2%
+
+75–84 139 5.7% 4.9% 5.1%
+
+85 and older 45 1.8% 2.0% 1.9%
+
+## Where ZIP 61533 falls among Illinois ZIP codes
+
+Each bar counts Illinois ZIP codes. The purple bar is where ZIP 61533 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 913 Illinois ZIP codes with 1,000 or more residents, those with a higher share of homeowners with no mortgage tend to have a higher share of residents 65 or older (correlation 0.46). ZIP 61533's share of homeowners with no mortgage is 43.9%. Going by that alone, you would expect its share of residents 65 or older to be about 19.2%. It is 16.8%.
+
+↑ Share of residents 65 or older (7.0% to 33.0%) Share of homeowners with no mortgage (20.4% to 75.6%) → Each dot is one of the Illinois ZIP codes; 229 of 913 are drawn. The purple dot is ZIP 61533. Two things moving together does not mean one causes the other.
+
+## ZIP 61533's statistical twins
+
+We compared ZIP 61533 with 916 other Illinois ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 62061.
+
+ZIP code Residents Share of residents 65 or older
+
+ZIP 61533 2,441 16.8%
+
+ZIP 62061 1,487 16.9%
+
+ZIP 61486 1,330 18.7%
+
+ZIP 61350 23,713 18.3%
+
+ZIP 61021 22,308 21.9%
+
+ZIP 61060 1,554 17.4%
+
+## What else is unusual about ZIP 61533
+
+Measure ZIP 61533 Against U.S. ZIP codes
+
+Share of households that moved in since 2020 9.3% lower than about 96%
+
+Share of workers in education and health care 33.5% higher than about 94%
+
+## Highest and lowest in Peoria County
+
+ZIP code Share of residents 65 or older
+
+ZIP 61559 27.3%
+
+ZIP 61523 22.8%
+
+ZIP 61536 22.8%
+
+ZIP 61614 22.7%
+
+ZIP 61547 22.0%
+
+ZIP 61528 14.9%
+
+ZIP 61602 14.6%
+
+ZIP 61603 13.9%
+
+ZIP 61525 11.5%
+
+ZIP 61606 8.3%
+
+20 ZIP codes in Peoria County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/61533](https://www.aptologia.com/us/studies/age-distribution/61533)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

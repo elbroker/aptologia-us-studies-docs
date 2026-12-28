@@ -1,0 +1,94 @@
+---
+title: "Age Distribution in ZIP Code 61008 (Belvidere, IL): 16.9% Are 65 or Older"
+description: "In ZIP Code 61008 (Belvidere, IL), 16.9% of residents are 65 or older. That is about the same as the U.S. share (17.2%). ZIP 61008 has the 372nd lowes"
+---
+
+# Age Distribution in ZIP Code 61008 (Belvidere, IL): 16.9% Are 65 or Older
+
+In ZIP Code 61008 (Belvidere, IL), 16.9% of residents are 65 or older. That is about the same as the U.S. share (17.2%). ZIP 61008 has the 372nd lowest sha
+
+In ZIP Code 61008 (Belvidere, IL), 16.9% of residents are 65 or older. That is about the same as the U.S. share (17.2%). ZIP 61008 has the 372nd lowest share…
+
+## Age Distribution in ZIP Code 61008 (Belvidere, IL)
+
+In ZIP Code 61008 (Belvidere, IL), 16.9% of residents are 65 or older. That is about the same as the U.S. share (17.2%).
+
+ZIP 61008 has the 372nd lowest share of 1,116 Illinois ZIP codes.
+
+## How it compares
+
+ZIP 61008 16.9% Boone County 16.7% Illinois 17.0% United States 17.2%
+
+## The full picture in ZIP 61008
+
+The dark line marks the U.S. share.
+
+Under 18 23.0% 18–24 9.6% 25–34 10.9% 35–44 12.0% 45–54 13.0% 55–64 14.7% 65–74 9.9% 75–84 5.5% 85 and older 1.5% Group Residents Share Illinois U.S.
+
+Under 18 7,728 23.0% 21.8% 22.0%
+
+18–24 3,230 9.6% 9.1% 9.1%
+
+25–34 3,650 10.9% 13.6% 13.7%
+
+35–44 4,014 12.0% 13.3% 13.2%
+
+45–54 4,349 13.0% 12.4% 12.2%
+
+55–64 4,922 14.7% 12.8% 12.7%
+
+65–74 3,335 9.9% 10.0% 10.2%
+
+75–84 1,850 5.5% 4.9% 5.1%
+
+85 and older 504 1.5% 2.0% 1.9%
+
+## Where ZIP 61008 falls among Illinois ZIP codes
+
+Each bar counts Illinois ZIP codes. The purple bar is where ZIP 61008 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 913 Illinois ZIP codes with 1,000 or more residents, those with a higher share of homeowners with no mortgage tend to have a higher share of residents 65 or older (correlation 0.46). ZIP 61008's share of homeowners with no mortgage is 40.7%. Going by that alone, you would expect its share of residents 65 or older to be about 18.5%. It is 16.9%, close to what you would expect.
+
+↑ Share of residents 65 or older (7.0% to 33.0%) Share of homeowners with no mortgage (20.4% to 75.6%) → Each dot is one of the Illinois ZIP codes; 229 of 913 are drawn. The purple dot is ZIP 61008. Two things moving together does not mean one causes the other.
+
+## ZIP 61008's statistical twins
+
+We compared ZIP 61008 with 916 other Illinois ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 61115.
+
+ZIP code Residents Share of residents 65 or older
+
+ZIP 61008 33,582 16.9%
+
+ZIP 61115 22,364 17.0%
+
+ZIP 61350 23,713 18.3%
+
+ZIP 60123 48,379 16.6%
+
+ZIP 60444 1,901 15.2%
+
+ZIP 61108 30,355 20.9%
+
+## Highest and lowest in Boone County
+
+ZIP code Share of residents 65 or older
+
+ZIP 61011 20.2%
+
+ZIP 61038 18.7%
+
+ZIP 61008 16.9%
+
+ZIP 61065 13.4%
+
+ZIP 61012 12.5%
+
+5 ZIP codes in Boone County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/61008](https://www.aptologia.com/us/studies/age-distribution/61008)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
