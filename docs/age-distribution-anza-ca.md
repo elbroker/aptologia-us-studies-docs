@@ -1,0 +1,114 @@
+---
+title: "Age Distribution in Anza, CA: 16.4% Are 65 or Older"
+description: "In Anza, CA, 16.4% of residents are 65 or older. That is about the same as the U.S. share (17.2%). Anza has the 552nd lowest share of 1,212 California"
+---
+
+# Age Distribution in Anza, CA: 16.4% Are 65 or Older
+
+In Anza, CA, 16.4% of residents are 65 or older. That is about the same as the U.S. share (17.2%). Anza has the 552nd lowest share of 1,212 California citi
+
+In Anza, CA, 16.4% of residents are 65 or older. That is about the same as the U.S. share (17.2%). Anza has the 552nd lowest share of 1,212 California cities…
+
+## Age Distribution in Anza, CA
+
+In Anza, CA, 16.4% of residents are 65 or older. That is about the same as the U.S. share (17.2%).
+
+Anza has the 552nd lowest share of 1,212 California cities and towns.
+
+## How it compares
+
+Anza 16.4% Riverside County 15.4% California 15.7% United States 17.2%
+
+## The full picture in Anza
+
+The dark line marks the U.S. share.
+
+Under 18 19.9% 18–24 9.6% 25–34 16.0% 35–44 15.2% 45–54 8.5% 55–64 14.2% 65–74 8.0% 75–84 6.5% 85 and older 1.9% Group Residents Share California U.S.
+
+Under 18 378 19.9% 22.0% 22.0%
+
+18–24 183 9.6% 9.1% 9.1%
+
+25–34 304 16.0% 14.8% 13.7%
+
+35–44 289 15.2% 13.9% 13.2%
+
+45–54 162 8.5% 12.5% 12.2%
+
+55–64 270 14.2% 12.1% 12.7%
+
+65–74 152 8.0% 9.2% 10.2%
+
+75–84 124 6.5% 4.6% 5.1%
+
+85 and older 36 1.9% 1.9% 1.9%
+
+## Where Anza falls among California cities and towns
+
+Each bar counts California cities and towns. The purple bar is where Anza falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 772 California cities and towns with 1,000 or more residents, those with a higher share of vacant homes kept for seasonal use tend to have a higher share of residents 65 or older (correlation 0.54). Anza's share of vacant homes kept for seasonal use is 75.5%. Going by that alone, you would expect its share of residents 65 or older to be about 28.7%. It is 16.4%.
+
+↑ Share of residents 65 or older (5.1% to 52.5%) Share of vacant homes kept for seasonal use (0.0% to 95.8%) → Each dot is one of the California cities and towns; 258 of 772 are drawn. The purple dot is Anza. Two things moving together does not mean one causes the other.
+
+## Anza's statistical twins
+
+We compared Anza with 1,061 other California cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Rollingwood.
+
+City or town Residents Share of residents 65 or older
+
+Anza 1,898 16.4%
+
+Rollingwood 3,627 10.3%
+
+Golden Hills 9,891 21.3%
+
+Good Hope 8,816 11.2%
+
+Lakeland Village 12,236 10.0%
+
+Lucerne Valley 5,957 20.4%
+
+## What else is unusual about Anza
+
+Measure Anza Against U.S. cities and towns
+
+Share of workers in education and health care 6.8% lower than about 99%
+
+Share of commuters traveling an hour or more 31.0% higher than about 99%
+
+Share of homes with nine or more rooms 1.1% lower than about 97%
+
+## Highest and lowest in Riverside County
+
+City or town Share of residents 65 or older
+
+Desert Palms 84.3%
+
+Indian Wells 56.6%
+
+Rancho Mirage 52.6%
+
+Desert Edge 46.4%
+
+Palm Desert 37.7%
+
+Romoland 7.5%
+
+Highgrove 6.1%
+
+Oasis 5.7%
+
+Winchester 5.1%
+
+Mesa Verde 3.9%
+
+70 cities and towns in Riverside County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/anza-ca](https://www.aptologia.com/us/studies/age-distribution/anza-ca)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
