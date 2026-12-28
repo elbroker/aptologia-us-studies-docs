@@ -1,0 +1,104 @@
+---
+title: "Age Distribution in ZIP Code 54469 (Port Edwards, WI): 22.3% Are 65 or Older"
+description: "In ZIP Code 54469 (Port Edwards, WI), 22.3% of residents are 65 or older. That is 5.0 percentage points above the U.S. share (17.2%). It also stands o"
+---
+
+# Age Distribution in ZIP Code 54469 (Port Edwards, WI): 22.3% Are 65 or Older
+
+In ZIP Code 54469 (Port Edwards, WI), 22.3% of residents are 65 or older. That is 5.0 percentage points above the U.S. share (17.2%). It also stands out on
+
+## Age Distribution in ZIP Code 54469 (Port Edwards, WI)
+
+In ZIP Code 54469 (Port Edwards, WI), 22.3% of residents are 65 or older. That is 5.0 percentage points above the U.S. share (17.2%).
+
+It also stands out on “25–34”: 8.6%, against 13.7% nationwide.
+
+ZIP 54469 has the 251st highest share of 692 Wisconsin ZIP codes.
+
+## How it compares
+
+ZIP 54469 22.3% Wood County 21.8% Wisconsin 18.5% United States 17.2%
+
+## The full picture in ZIP 54469
+
+The dark line marks the U.S. share.
+
+Under 18 24.9% 18–24 8.2% 25–34 8.6% 35–44 10.8% 45–54 10.9% 55–64 14.3% 65–74 12.4% 75–84 6.9% 85 and older 2.9% Group Residents Share Wisconsin U.S.
+
+Under 18 453 24.9% 21.4% 22.0%
+
+18–24 150 8.2% 9.3% 9.1%
+
+25–34 157 8.6% 12.6% 13.7%
+
+35–44 197 10.8% 12.7% 13.2%
+
+45–54 198 10.9% 11.8% 12.2%
+
+55–64 260 14.3% 13.8% 12.7%
+
+65–74 226 12.4% 11.2% 10.2%
+
+75–84 126 6.9% 5.2% 5.1%
+
+85 and older 53 2.9% 2.1% 1.9%
+
+## Where ZIP 54469 falls among Wisconsin ZIP codes
+
+Each bar counts Wisconsin ZIP codes. The purple bar is where ZIP 54469 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 628 Wisconsin ZIP codes with 1,000 or more residents, those with a higher share of adults who are veterans tend to have a higher share of residents 65 or older (correlation 0.52). ZIP 54469's share of adults who are veterans is 7.8%. Going by that alone, you would expect its share of residents 65 or older to be about 21.9%. It is 22.3%, close to what you would expect.
+
+↑ Share of residents 65 or older (8.5% to 40.7%) Share of adults who are veterans (1.8% to 13.7%) → Each dot is one of the Wisconsin ZIP codes; 210 of 628 are drawn. The purple dot is ZIP 54469. Two things moving together does not mean one causes the other.
+
+## ZIP 54469's statistical twins
+
+We compared ZIP 54469 with 627 other Wisconsin ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 53538.
+
+ZIP code Residents Share of residents 65 or older
+
+ZIP 54469 1,820 22.3%
+
+ZIP 53538 18,813 19.6%
+
+ZIP 53563 11,280 18.6%
+
+ZIP 54767 3,352 17.2%
+
+ZIP 53070 4,951 20.7%
+
+ZIP 53503 2,057 19.9%
+
+## Highest and lowest in Wood County
+
+ZIP code Share of residents 65 or older
+
+ZIP 54475 26.5%
+
+ZIP 54489 24.1%
+
+ZIP 54494 23.1%
+
+ZIP 54466 22.6%
+
+ZIP 54454 22.6%
+
+ZIP 54449 22.2%
+
+ZIP 54412 21.9%
+
+ZIP 54441 18.1%
+
+ZIP 54495 16.2%
+
+ZIP 54410 13.9%
+
+11 ZIP codes in Wood County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/54469](https://www.aptologia.com/us/studies/age-distribution/54469)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
