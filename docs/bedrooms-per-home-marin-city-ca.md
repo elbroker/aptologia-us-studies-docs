@@ -1,0 +1,118 @@
+---
+title: "Bedrooms per Home in Marin City, CA: 2.9% Have 4 or More Bedrooms"
+description: "In Marin City, CA, 2.9% of homes have four or more bedrooms. That is less than half the U.S. share (22.5%). It is lower than in about 98% of U.S. citi"
+---
+
+# Bedrooms per Home in Marin City, CA: 2.9% Have 4 or More Bedrooms
+
+In Marin City, CA, 2.9% of homes have four or more bedrooms. That is less than half the U.S. share (22.5%). It is lower than in about 98% of U.S. cities an
+
+In Marin City, CA, 2.9% of homes have four or more bedrooms. That is less than half the U.S. share (22.5%). It is lower than in about 98% of U.S. cities and…
+
+## Bedrooms per Home in Marin City, CA
+
+In Marin City, CA, 2.9% of homes have four or more bedrooms. That is less than half the U.S. share (22.5%).
+
+It is lower than in about 98% of U.S. cities and towns.
+
+It is the lowest of the 22 cities and towns measured in Marin County.
+
+It also stands out on “Studio”: 10.3%, against 2.9% nationwide.
+
+Marin City has the 30th lowest share of 1,038 California cities and towns.
+
+## How it compares
+
+Marin City 2.9% Marin County 25.6% California 22.1% United States 22.5%
+
+## The full picture in Marin City
+
+The dark line marks the U.S. share.
+
+Studio 10.3% 1 bedroom 17.7% 2 bedrooms 40.1% 3 bedrooms 29.0% 4 bedrooms 2.9% 5 or more 0.0% Group Homes Share California U.S.
+
+Studio 160 10.3% 5.0% 2.9%
+
+1 bedroom 273 17.7% 13.2% 10.9%
+
+2 bedrooms 620 40.1% 26.9% 25.0%
+
+3 bedrooms 448 29.0% 32.8% 38.7%
+
+4 bedrooms 45 2.9% 17.6% 17.5%
+
+5 or more 0 0.0% 4.5% 4.9%
+
+## Where Marin City falls among California cities and towns
+
+Each bar counts California cities and towns. The purple bar is where Marin City falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,053 California cities and towns with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with four or more bedrooms (correlation 0.66). Marin City's median household income is $68,846. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 16.0%. It is 2.9%.
+
+↑ Share of homes with four or more bedrooms (1.2% to 77.0%) Median household income ($34,583 to over $250,000) → Each dot is one of the California cities and towns; 211 of 1,053 are drawn. The purple dot is Marin City. Two things moving together does not mean one causes the other.
+
+## Marin City's statistical twins
+
+We compared Marin City with 1,061 other California cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Los Angeles.
+
+City or town Residents Share of homes with four or more bedrooms
+
+Marin City 3,195 2.9%
+
+Los Angeles 3,857,263 12.0%
+
+Glendale 190,748 8.8%
+
+El Cajon 104,449 14.7%
+
+Burbank 104,546 9.1%
+
+Arden-Arcade 94,994 16.6%
+
+## What else is unusual about Marin City
+
+Measure Marin City Against U.S. cities and towns
+
+Share of commuters who leave before 6 a.m. 1.2% lower than about 99%
+
+Share of homeowners spending 30% or more on housing 40.4% higher than about 98%
+
+Share of homes in buildings with 10 or more units 38.0% higher than about 98%
+
+Median home value $1,142,700 higher than about 98%
+
+Income gap between owners and renters 3.23 times higher than about 94%
+
+## Highest and lowest in Marin County
+
+City or town Share of homes with four or more bedrooms
+
+Ross 63.0%
+
+Sleepy Hollow 58.3%
+
+Lucas Valley-Marinwood 56.5%
+
+Black Point-Green Point 49.9%
+
+Belvedere 49.1%
+
+Larkspur 14.7%
+
+Woodacre 12.4%
+
+Lagunitas-Forest Knolls 9.4%
+
+Sausalito 8.5%
+
+Marin City 2.9%
+
+22 cities and towns in Marin County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/marin-city-ca](https://www.aptologia.com/us/studies/bedrooms-per-home/marin-city-ca)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
