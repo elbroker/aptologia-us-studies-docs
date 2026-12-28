@@ -198986,3 +198986,981 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Bedrooms per Home in Sparta, IL: 10.7% Have 4 or More Bedrooms](bedrooms-per-home-sparta-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sparta-il>
 - [Bedrooms per Home in Sparta, MI: 18.1% Have 4 or More Bedrooms](bedrooms-per-home-sparta-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sparta-mi>
 - [Bedrooms per Home in Sparta, MO: 11.5% Have 4 or More Bedrooms](bedrooms-per-home-sparta-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sparta-mo>
+- [Bedrooms per Home in Sparta, NC: 7.4% Have 4 or More Bedrooms](bedrooms-per-home-sparta-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sparta-nc>
+- [Bedrooms per Home in Sparta, TN: 24.0% Have 4 or More Bedrooms](bedrooms-per-home-sparta-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sparta-tn>
+- [Bedrooms per Home in Sparta, WI: 17.6% Have 4 or More Bedrooms](bedrooms-per-home-sparta-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sparta-wi>
+- [Bedrooms per Home in Spaulding, CA: 9.1% Have 4 or More Bedrooms](bedrooms-per-home-spaulding-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spaulding-ca>
+- [Bedrooms per Home in Spearman, TX: 17.0% Have 4 or More Bedrooms](bedrooms-per-home-spearman-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spearman-tx>
+- [Bedrooms per Home in Speculator, NY: 22.0% Have 4 or More Bedrooms](bedrooms-per-home-speculator-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/speculator-ny>
+- [Bedrooms per Home in Speedway, IN: 11.0% Have 4 or More Bedrooms](bedrooms-per-home-speedway-in.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/speedway-in>
+- [Bedrooms per Home in Speers, PA: 8.8% Have 4 or More Bedrooms](bedrooms-per-home-speers-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/speers-pa>
+- [Bedrooms per Home in Spencer, IN: 12.1% Have 4 or More Bedrooms](bedrooms-per-home-spencer-in.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spencer-in>
+- [Bedrooms per Home in Spencer, NC: 28.2% Have 4 or More Bedrooms](bedrooms-per-home-spencer-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spencer-nc>
+- [Bedrooms per Home in Spencer, OK: 15.5% Have 4 or More Bedrooms](bedrooms-per-home-spencer-ok.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spencer-ok>
+- [Bedrooms per Home in Spencer, TN: 3.4% Have 4 or More Bedrooms](bedrooms-per-home-spencer-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spencer-tn>
+- [Bedrooms per Home in Spencer, WI: 18.8% Have 4 or More Bedrooms](bedrooms-per-home-spencer-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spencer-wi>
+- [Bedrooms per Home in Spencerport, NY: 28.4% Have 4 or More Bedrooms](bedrooms-per-home-spencerport-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spencerport-ny>
+- [Bedrooms per Home in Spencerville, OH: 16.7% Have 4 or More Bedrooms](bedrooms-per-home-spencerville-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spencerville-oh>
+- [Bedrooms per Home in Sperry, OK: 7.6% Have 4 or More Bedrooms](bedrooms-per-home-sperry-ok.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sperry-ok>
+- [Bedrooms per Home in Spicer, MN: 24.1% Have 4 or More Bedrooms](bedrooms-per-home-spicer-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spicer-mn>
+- [Bedrooms per Home in Spindale, NC: 13.6% Have 4 or More Bedrooms](bedrooms-per-home-spindale-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spindale-nc>
+- [Bedrooms per Home in Spinnerstown, PA: 51.1% Have 4 or More Bedrooms](bedrooms-per-home-spinnerstown-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spinnerstown-pa>
+- [Bedrooms per Home in Spirit Lake, IA: 25.0% Have 4 or More Bedrooms](bedrooms-per-home-spirit-lake-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spirit-lake-ia>
+- [Bedrooms per Home in Spirit Lake, ID: 6.8% Have 4 or More Bedrooms](bedrooms-per-home-spirit-lake-id.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spirit-lake-id>
+- [Bedrooms per Home in Splendora, TX: 24.9% Have 4 or More Bedrooms](bedrooms-per-home-splendora-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/splendora-tx>
+- [Bedrooms per Home in Spooner, WI: 17.5% Have 4 or More Bedrooms](bedrooms-per-home-spooner-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spooner-wi>
+- [Bedrooms per Home in Spotswood, NJ: 23.0% Have 4 or More Bedrooms](bedrooms-per-home-spotswood-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spotswood-nj>
+- [Bedrooms per Home in Spotsylvania Courthouse, VA](bedrooms-per-home-spotsylvania-courthouse-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spotsylvania-courthouse-va>
+- [Bedrooms per Home in Spout Springs, NC: 54.0% Have 4 or More Bedrooms](bedrooms-per-home-spout-springs-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spout-springs-nc>
+- [Bedrooms per Home in Spring Arbor, MI: 10.8% Have 4 or More Bedrooms](bedrooms-per-home-spring-arbor-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spring-arbor-mi>
+- [Bedrooms per Home in Spring City, PA: 19.0% Have 4 or More Bedrooms](bedrooms-per-home-spring-city-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spring-city-pa>
+- [Bedrooms per Home in Spring City, TN: 16.7% Have 4 or More Bedrooms](bedrooms-per-home-spring-city-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spring-city-tn>
+- [Bedrooms per Home in Spring Glen, UT: 37.9% Have 4 or More Bedrooms](bedrooms-per-home-spring-glen-ut.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spring-glen-ut>
+- [Bedrooms per Home in Spring Green, WI: 20.8% Have 4 or More Bedrooms](bedrooms-per-home-spring-green-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spring-green-wi>
+- [Bedrooms per Home in Spring Grove, IL: 55.8% Have 4 or More Bedrooms](bedrooms-per-home-spring-grove-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spring-grove-il>
+- [Bedrooms per Home in Spring Grove, MN: 18.8% Have 4 or More Bedrooms](bedrooms-per-home-spring-grove-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spring-grove-mn>
+- [Bedrooms per Home in Spring Grove, PA: 9.1% Have 4 or More Bedrooms](bedrooms-per-home-spring-grove-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spring-grove-pa>
+- [Bedrooms per Home in Spring Hope, NC: 11.2% Have 4 or More Bedrooms](bedrooms-per-home-spring-hope-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spring-hope-nc>
+- [Bedrooms per Home in Spring House, PA: 44.4% Have 4 or More Bedrooms](bedrooms-per-home-spring-house-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spring-house-pa>
+- [Bedrooms per Home in Spring Lake Heights, NJ: 20.5% Have 4 or More Bedrooms](bedrooms-per-home-spring-lake-heights-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spring-lake-heights-nj>
+- [Bedrooms per Home in Spring Lake, MI: 23.4% Have 4 or More Bedrooms](bedrooms-per-home-spring-lake-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spring-lake-mi>
+- [Bedrooms per Home in Spring Lake, NC: 13.6% Have 4 or More Bedrooms](bedrooms-per-home-spring-lake-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spring-lake-nc>
+- [Bedrooms per Home in Spring Lake Park, MN: 25.2% Have 4 or More Bedrooms](bedrooms-per-home-spring-lake-park-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spring-lake-park-mn>
+- [Bedrooms per Home in Spring Mount, PA: 2.9% Have 4 or More Bedrooms](bedrooms-per-home-spring-mount-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spring-mount-pa>
+- [Bedrooms per Home in Spring Ridge, MD: 48.6% Have 4 or More Bedrooms](bedrooms-per-home-spring-ridge-md.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spring-ridge-md>
+- [Bedrooms per Home in Spring, TX: 34.7% Have 4 or More Bedrooms](bedrooms-per-home-spring-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spring-tx>
+- [Bedrooms per Home in Spring Valley, AZ: 11.6% Have 4 or More Bedrooms](bedrooms-per-home-spring-valley-az.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spring-valley-az>
+- [Bedrooms per Home in Spring Valley CDP (San Diego County), CA](bedrooms-per-home-spring-valley-cdp-san-diego-county-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spring-valley-cdp-san-diego-county-ca>
+- [Bedrooms per Home in Spring Valley, IL: 16.2% Have 4 or More Bedrooms](bedrooms-per-home-spring-valley-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spring-valley-il>
+- [Bedrooms per Home in Spring Valley Lake, CA: 30.4% Have 4 or More Bedrooms](bedrooms-per-home-spring-valley-lake-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spring-valley-lake-ca>
+- [Bedrooms per Home in Spring Valley, MN: 19.2% Have 4 or More Bedrooms](bedrooms-per-home-spring-valley-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spring-valley-mn>
+- [Bedrooms per Home in Spring Valley Village, TX: 68.1% Have 4 or More Bedrooms](bedrooms-per-home-spring-valley-village-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spring-valley-village-tx>
+- [Bedrooms per Home in Spring Valley, WI: 20.3% Have 4 or More Bedrooms](bedrooms-per-home-spring-valley-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spring-valley-wi>
+- [Bedrooms per Home in Springboro, OH: 44.7% Have 4 or More Bedrooms](bedrooms-per-home-springboro-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/springboro-oh>
+- [Bedrooms per Home in Springdale, NJ: 65.0% Have 4 or More Bedrooms](bedrooms-per-home-springdale-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/springdale-nj>
+- [Bedrooms per Home in Springdale, OH: 19.3% Have 4 or More Bedrooms](bedrooms-per-home-springdale-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/springdale-oh>
+- [Bedrooms per Home in Springdale, PA: 11.9% Have 4 or More Bedrooms](bedrooms-per-home-springdale-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/springdale-pa>
+- [Bedrooms per Home in Springdale, SC: 16.5% Have 4 or More Bedrooms](bedrooms-per-home-springdale-sc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/springdale-sc>
+- [Bedrooms per Home in Springdale, SC: 18.4% Have 4 or More Bedrooms](bedrooms-per-home-springdale-sc-4568425.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/springdale-sc-4568425>
+- [Bedrooms per Home in Springer, NM: 16.4% Have 4 or More Bedrooms](bedrooms-per-home-springer-nm.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/springer-nm>
+- [Bedrooms per Home in Springerville, AZ: 18.4% Have 4 or More Bedrooms](bedrooms-per-home-springerville-az.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/springerville-az>
+- [Bedrooms per Home in Springfield, CO: 14.1% Have 4 or More Bedrooms](bedrooms-per-home-springfield-co.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/springfield-co>
+- [Bedrooms per Home in Springfield, FL: 10.0% Have 4 or More Bedrooms](bedrooms-per-home-springfield-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/springfield-fl>
+- [Bedrooms per Home in Springfield, GA: 23.0% Have 4 or More Bedrooms](bedrooms-per-home-springfield-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/springfield-ga>
+- [Bedrooms per Home in Springfield, KY: 19.9% Have 4 or More Bedrooms](bedrooms-per-home-springfield-ky.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/springfield-ky>
+- [Bedrooms per Home in Springfield, MI: 10.3% Have 4 or More Bedrooms](bedrooms-per-home-springfield-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/springfield-mi>
+- [Bedrooms per Home in Springfield, MN: 29.2% Have 4 or More Bedrooms](bedrooms-per-home-springfield-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/springfield-mn>
+- [Bedrooms per Home in Springfield, NE: 19.3% Have 4 or More Bedrooms](bedrooms-per-home-springfield-ne.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/springfield-ne>
+- [Bedrooms per Home in Springs, NY: 21.0% Have 4 or More Bedrooms](bedrooms-per-home-springs-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/springs-ny>
+- [Bedrooms per Home in Springtown, TX: 21.2% Have 4 or More Bedrooms](bedrooms-per-home-springtown-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/springtown-tx>
+- [Bedrooms per Home in Springville, AL: 36.2% Have 4 or More Bedrooms](bedrooms-per-home-springville-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/springville-al>
+- [Bedrooms per Home in Springville, IA: 25.0% Have 4 or More Bedrooms](bedrooms-per-home-springville-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/springville-ia>
+- [Bedrooms per Home in Springville, NY: 20.8% Have 4 or More Bedrooms](bedrooms-per-home-springville-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/springville-ny>
+- [Bedrooms per Home in Springville, VA: 6.6% Have 4 or More Bedrooms](bedrooms-per-home-springville-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/springville-va>
+- [Bedrooms per Home in Spruce Pine, NC: 7.8% Have 4 or More Bedrooms](bedrooms-per-home-spruce-pine-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spruce-pine-nc>
+- [Bedrooms per Home in Spry, PA: 13.1% Have 4 or More Bedrooms](bedrooms-per-home-spry-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spry-pa>
+- [Bedrooms per Home in Spur, TX: 12.9% Have 4 or More Bedrooms](bedrooms-per-home-spur-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spur-tx>
+- [Bedrooms per Home in Spurgeon, TN: 15.3% Have 4 or More Bedrooms](bedrooms-per-home-spurgeon-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/spurgeon-tn>
+- [Bedrooms per Home in Squaw Valley, CA: 8.2% Have 4 or More Bedrooms](bedrooms-per-home-squaw-valley-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/squaw-valley-ca>
+- [Bedrooms per Home in Squirrel Mountain Valley, CA](bedrooms-per-home-squirrel-mountain-valley-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/squirrel-mountain-valley-ca>
+- [Bedrooms per Home in St. Ann, MO: 7.7% Have 4 or More Bedrooms](bedrooms-per-home-st-ann-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-ann-mo>
+- [Bedrooms per Home in St. Anne, IL: 23.5% Have 4 or More Bedrooms](bedrooms-per-home-st-anne-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-anne-il>
+- [Bedrooms per Home in St. Ansgar, IA: 24.0% Have 4 or More Bedrooms](bedrooms-per-home-st-ansgar-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-ansgar-ia>
+- [Bedrooms per Home in St. Anthony city (Hennepin and Ramsey Counties), MN](bedrooms-per-home-st-anthony-city-hennepin-and-ramsey-counties-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-anthony-city-hennepin-and-ramsey-counties-mn>
+- [Bedrooms per Home in St. Augusta, MN: 54.4% Have 4 or More Bedrooms](bedrooms-per-home-st-augusta-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-augusta-mn>
+- [Bedrooms per Home in St. Augustine Beach, FL: 18.8% Have 4 or More Bedrooms](bedrooms-per-home-st-augustine-beach-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-augustine-beach-fl>
+- [Bedrooms per Home in St. Augustine, FL: 13.8% Have 4 or More Bedrooms](bedrooms-per-home-st-augustine-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-augustine-fl>
+- [Bedrooms per Home in St. Augustine Shores, FL: 12.1% Have 4 or More Bedrooms](bedrooms-per-home-st-augustine-shores-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-augustine-shores-fl>
+- [Bedrooms per Home in St. Augustine South, FL: 18.8% Have 4 or More Bedrooms](bedrooms-per-home-st-augustine-south-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-augustine-south-fl>
+- [Bedrooms per Home in St. Bernard, OH: 13.8% Have 4 or More Bedrooms](bedrooms-per-home-st-bernard-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-bernard-oh>
+- [Bedrooms per Home in St. Bonifacius, MN: 45.1% Have 4 or More Bedrooms](bedrooms-per-home-st-bonifacius-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-bonifacius-mn>
+- [Bedrooms per Home in St. Charles, MI: 12.1% Have 4 or More Bedrooms](bedrooms-per-home-st-charles-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-charles-mi>
+- [Bedrooms per Home in St. Charles, MN: 37.6% Have 4 or More Bedrooms](bedrooms-per-home-st-charles-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-charles-mn>
+- [Bedrooms per Home in St. Clair, MI: 20.6% Have 4 or More Bedrooms](bedrooms-per-home-st-clair-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-clair-mi>
+- [Bedrooms per Home in St. Clair, MO: 15.4% Have 4 or More Bedrooms](bedrooms-per-home-st-clair-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-clair-mo>
+- [Bedrooms per Home in St. Clair, PA: 16.9% Have 4 or More Bedrooms](bedrooms-per-home-st-clair-pa-4267224.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-clair-pa-4267224>
+- [Bedrooms per Home in St. Clairsville, OH: 19.8% Have 4 or More Bedrooms](bedrooms-per-home-st-clairsville-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-clairsville-oh>
+- [Bedrooms per Home in St. Croix Falls, WI: 12.6% Have 4 or More Bedrooms](bedrooms-per-home-st-croix-falls-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-croix-falls-wi>
+- [Bedrooms per Home in St. David, AZ: 15.1% Have 4 or More Bedrooms](bedrooms-per-home-st-david-az.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-david-az>
+- [Bedrooms per Home in St. Davids, PA: 45.3% Have 4 or More Bedrooms](bedrooms-per-home-st-davids-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-davids-pa>
+- [Bedrooms per Home in St. Elmo, IL: 18.2% Have 4 or More Bedrooms](bedrooms-per-home-st-elmo-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-elmo-il>
+- [Bedrooms per Home in St. Francis, KS: 24.7% Have 4 or More Bedrooms](bedrooms-per-home-st-francis-ks.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-francis-ks>
+- [Bedrooms per Home in St. Francis, MN: 33.1% Have 4 or More Bedrooms](bedrooms-per-home-st-francis-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-francis-mn>
+- [Bedrooms per Home in St. Francisville, LA: 19.8% Have 4 or More Bedrooms](bedrooms-per-home-st-francisville-la.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-francisville-la>
+- [Bedrooms per Home in St. Gabriel, LA: 22.6% Have 4 or More Bedrooms](bedrooms-per-home-st-gabriel-la.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-gabriel-la>
+- [Bedrooms per Home in St. George Island, FL: 31.3% Have 4 or More Bedrooms](bedrooms-per-home-st-george-island-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-george-island-fl>
+- [Bedrooms per Home in St. George, MO: 5.3% Have 4 or More Bedrooms](bedrooms-per-home-st-george-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-george-mo>
+- [Bedrooms per Home in St. George, SC: 20.7% Have 4 or More Bedrooms](bedrooms-per-home-st-george-sc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-george-sc>
+- [Bedrooms per Home in St. Georges, DE: 76.9% Have 4 or More Bedrooms](bedrooms-per-home-st-georges-de.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-georges-de>
+- [Bedrooms per Home in St. Hedwig, TX: 14.2% Have 4 or More Bedrooms](bedrooms-per-home-st-hedwig-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-hedwig-tx>
+- [Bedrooms per Home in St. Helena, CA: 14.0% Have 4 or More Bedrooms](bedrooms-per-home-st-helena-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-helena-ca>
+- [Bedrooms per Home in St. Henry, OH: 25.4% Have 4 or More Bedrooms](bedrooms-per-home-st-henry-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-henry-oh>
+- [Bedrooms per Home in St. Ignace, MI: 18.4% Have 4 or More Bedrooms](bedrooms-per-home-st-ignace-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-ignace-mi>
+- [Bedrooms per Home in St. Jacob, IL: 28.0% Have 4 or More Bedrooms](bedrooms-per-home-st-jacob-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-jacob-il>
+- [Bedrooms per Home in St. James City, FL: 2.8% Have 4 or More Bedrooms](bedrooms-per-home-st-james-city-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-james-city-fl>
+- [Bedrooms per Home in St. James, MD: 37.3% Have 4 or More Bedrooms](bedrooms-per-home-st-james-md.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-james-md>
+- [Bedrooms per Home in St. James, MN: 20.0% Have 4 or More Bedrooms](bedrooms-per-home-st-james-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-james-mn>
+- [Bedrooms per Home in St. James, MO: 22.3% Have 4 or More Bedrooms](bedrooms-per-home-st-james-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-james-mo>
+- [Bedrooms per Home in St. James, NC: 34.0% Have 4 or More Bedrooms](bedrooms-per-home-st-james-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-james-nc>
+- [Bedrooms per Home in St. James, NY: 38.5% Have 4 or More Bedrooms](bedrooms-per-home-st-james-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-james-ny>
+- [Bedrooms per Home in St. John, KS: 20.4% Have 4 or More Bedrooms](bedrooms-per-home-st-john-ks.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-john-ks>
+- [Bedrooms per Home in St. John, MO: 14.3% Have 4 or More Bedrooms](bedrooms-per-home-st-john-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-john-mo>
+- [Bedrooms per Home in St. Johns, AZ: 37.4% Have 4 or More Bedrooms](bedrooms-per-home-st-johns-az.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-johns-az>
+- [Bedrooms per Home in St. Johns, MI: 20.6% Have 4 or More Bedrooms](bedrooms-per-home-st-johns-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-johns-mi>
+- [Bedrooms per Home in St. Johnsville, NY: 19.4% Have 4 or More Bedrooms](bedrooms-per-home-st-johnsville-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-johnsville-ny>
+- [Bedrooms per Home in St. Joseph, IL: 43.7% Have 4 or More Bedrooms](bedrooms-per-home-st-joseph-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-joseph-il>
+- [Bedrooms per Home in St. Joseph, MI: 15.9% Have 4 or More Bedrooms](bedrooms-per-home-st-joseph-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-joseph-mi>
+- [Bedrooms per Home in St. Joseph, MN: 36.9% Have 4 or More Bedrooms](bedrooms-per-home-st-joseph-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-joseph-mn>
+- [Bedrooms per Home in St. Lawrence, PA: 18.1% Have 4 or More Bedrooms](bedrooms-per-home-st-lawrence-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-lawrence-pa>
+- [Bedrooms per Home in St. Louis, MI: 17.7% Have 4 or More Bedrooms](bedrooms-per-home-st-louis-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-louis-mi>
+- [Bedrooms per Home in St. Marie, MT: 31.3% Have 4 or More Bedrooms](bedrooms-per-home-st-marie-mt.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-marie-mt>
+- [Bedrooms per Home in St. Martinville, LA: 9.6% Have 4 or More Bedrooms](bedrooms-per-home-st-martinville-la.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-martinville-la>
+- [Bedrooms per Home in St. Marys, GA: 22.3% Have 4 or More Bedrooms](bedrooms-per-home-st-marys-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-marys-ga>
+- [Bedrooms per Home in St. Marys, KS: 30.1% Have 4 or More Bedrooms](bedrooms-per-home-st-marys-ks.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-marys-ks>
+- [Bedrooms per Home in St. Marys, OH: 16.7% Have 4 or More Bedrooms](bedrooms-per-home-st-marys-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-marys-oh>
+- [Bedrooms per Home in St. Marys, PA: 16.3% Have 4 or More Bedrooms](bedrooms-per-home-st-marys-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-marys-pa>
+- [Bedrooms per Home in St. Marys, WV: 12.6% Have 4 or More Bedrooms](bedrooms-per-home-st-marys-wv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-marys-wv>
+- [Bedrooms per Home in St. Matthews, SC: 21.6% Have 4 or More Bedrooms](bedrooms-per-home-st-matthews-sc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-matthews-sc>
+- [Bedrooms per Home in St. Michael, MN: 51.4% Have 4 or More Bedrooms](bedrooms-per-home-st-michael-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-michael-mn>
+- [Bedrooms per Home in St. Michaels, MD: 26.2% Have 4 or More Bedrooms](bedrooms-per-home-st-michaels-md.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-michaels-md>
+- [Bedrooms per Home in St. Nazianz, WI: 11.1% Have 4 or More Bedrooms](bedrooms-per-home-st-nazianz-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-nazianz-wi>
+- [Bedrooms per Home in St. Paris, OH: 12.6% Have 4 or More Bedrooms](bedrooms-per-home-st-paris-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-paris-oh>
+- [Bedrooms per Home in St. Paul, MO: 37.6% Have 4 or More Bedrooms](bedrooms-per-home-st-paul-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-paul-mo>
+- [Bedrooms per Home in St. Paul Park, MN: 27.8% Have 4 or More Bedrooms](bedrooms-per-home-st-paul-park-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-paul-park-mn>
+- [Bedrooms per Home in St. Pauls, NC: 10.4% Have 4 or More Bedrooms](bedrooms-per-home-st-pauls-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-pauls-nc>
+- [Bedrooms per Home in St. Pete Beach, FL: 6.3% Have 4 or More Bedrooms](bedrooms-per-home-st-pete-beach-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-pete-beach-fl>
+- [Bedrooms per Home in St. Peter, MN: 25.6% Have 4 or More Bedrooms](bedrooms-per-home-st-peter-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-peter-mn>
+- [Bedrooms per Home in St. Peter, WI: 23.3% Have 4 or More Bedrooms](bedrooms-per-home-st-peter-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-peter-wi>
+- [Bedrooms per Home in St. Regis Park, KY: 40.9% Have 4 or More Bedrooms](bedrooms-per-home-st-regis-park-ky.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-regis-park-ky>
+- [Bedrooms per Home in St. Robert, MO: 34.1% Have 4 or More Bedrooms](bedrooms-per-home-st-robert-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-robert-mo>
+- [Bedrooms per Home in St. Rose, LA: 29.3% Have 4 or More Bedrooms](bedrooms-per-home-st-rose-la.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-rose-la>
+- [Bedrooms per Home in St. Simons, GA: 25.3% Have 4 or More Bedrooms](bedrooms-per-home-st-simons-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-simons-ga>
+- [Bedrooms per Home in St. Stephen, SC: 15.0% Have 4 or More Bedrooms](bedrooms-per-home-st-stephen-sc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-stephen-sc>
+- [Bedrooms per Home in St. Stephens, NC: 14.7% Have 4 or More Bedrooms](bedrooms-per-home-st-stephens-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/st-stephens-nc>
+- [Bedrooms per Home in Stacy, MN: 30.1% Have 4 or More Bedrooms](bedrooms-per-home-stacy-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stacy-mn>
+- [Bedrooms per Home in Stafford Courthouse, VA: 41.5% Have 4 or More Bedrooms](bedrooms-per-home-stafford-courthouse-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stafford-courthouse-va>
+- [Bedrooms per Home in Stafford, KS: 21.1% Have 4 or More Bedrooms](bedrooms-per-home-stafford-ks.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stafford-ks>
+- [Bedrooms per Home in Stafford, OR: 44.6% Have 4 or More Bedrooms](bedrooms-per-home-stafford-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stafford-or>
+- [Bedrooms per Home in Stafford Springs, CT: 14.4% Have 4 or More Bedrooms](bedrooms-per-home-stafford-springs-ct.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stafford-springs-ct>
+- [Bedrooms per Home in Stafford, TX: 23.0% Have 4 or More Bedrooms](bedrooms-per-home-stafford-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stafford-tx>
+- [Bedrooms per Home in Stagecoach, NV: 12.0% Have 4 or More Bedrooms](bedrooms-per-home-stagecoach-nv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stagecoach-nv>
+- [Bedrooms per Home in Stallings, NC: 45.5% Have 4 or More Bedrooms](bedrooms-per-home-stallings-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stallings-nc>
+- [Bedrooms per Home in Stallion Springs, CA: 16.6% Have 4 or More Bedrooms](bedrooms-per-home-stallion-springs-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stallion-springs-ca>
+- [Bedrooms per Home in Stamford, NY: 19.1% Have 4 or More Bedrooms](bedrooms-per-home-stamford-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stamford-ny>
+- [Bedrooms per Home in Stamps, AR: 6.6% Have 4 or More Bedrooms](bedrooms-per-home-stamps-ar.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stamps-ar>
+- [Bedrooms per Home in Stanaford, WV: 26.3% Have 4 or More Bedrooms](bedrooms-per-home-stanaford-wv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stanaford-wv>
+- [Bedrooms per Home in Stanberry, MO: 12.2% Have 4 or More Bedrooms](bedrooms-per-home-stanberry-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stanberry-mo>
+- [Bedrooms per Home in Standish, MI: 12.0% Have 4 or More Bedrooms](bedrooms-per-home-standish-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/standish-mi>
+- [Bedrooms per Home in Stanfield, NC: 19.7% Have 4 or More Bedrooms](bedrooms-per-home-stanfield-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stanfield-nc>
+- [Bedrooms per Home in Stanfield, OR: 5.9% Have 4 or More Bedrooms](bedrooms-per-home-stanfield-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stanfield-or>
+- [Bedrooms per Home in Stanford, CA: 13.4% Have 4 or More Bedrooms](bedrooms-per-home-stanford-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stanford-ca>
+- [Bedrooms per Home in Stanford, KY: 14.6% Have 4 or More Bedrooms](bedrooms-per-home-stanford-ky.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stanford-ky>
+- [Bedrooms per Home in Stanhope, NJ: 30.8% Have 4 or More Bedrooms](bedrooms-per-home-stanhope-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stanhope-nj>
+- [Bedrooms per Home in Stanley, NC: 12.9% Have 4 or More Bedrooms](bedrooms-per-home-stanley-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stanley-nc>
+- [Bedrooms per Home in Stanley, VA: 19.2% Have 4 or More Bedrooms](bedrooms-per-home-stanley-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stanley-va>
+- [Bedrooms per Home in Stanley, WI: 12.7% Have 4 or More Bedrooms](bedrooms-per-home-stanley-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stanley-wi>
+- [Bedrooms per Home in Stanleytown, VA: 12.6% Have 4 or More Bedrooms](bedrooms-per-home-stanleytown-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stanleytown-va>
+- [Bedrooms per Home in Stansberry Lake, WA: 11.1% Have 4 or More Bedrooms](bedrooms-per-home-stansberry-lake-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stansberry-lake-wa>
+- [Bedrooms per Home in Stanton, CA: 10.8% Have 4 or More Bedrooms](bedrooms-per-home-stanton-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stanton-ca>
+- [Bedrooms per Home in Stanton, MI: 13.5% Have 4 or More Bedrooms](bedrooms-per-home-stanton-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stanton-mi>
+- [Bedrooms per Home in Stanton, NE: 28.3% Have 4 or More Bedrooms](bedrooms-per-home-stanton-ne.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stanton-ne>
+- [Bedrooms per Home in Stanton, TX: 23.9% Have 4 or More Bedrooms](bedrooms-per-home-stanton-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stanton-tx>
+- [Bedrooms per Home in Stanwood, WA: 31.0% Have 4 or More Bedrooms](bedrooms-per-home-stanwood-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stanwood-wa>
+- [Bedrooms per Home in Staples, MN: 26.3% Have 4 or More Bedrooms](bedrooms-per-home-staples-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/staples-mn>
+- [Bedrooms per Home in Stapleton, AL: 38.9% Have 4 or More Bedrooms](bedrooms-per-home-stapleton-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stapleton-al>
+- [Bedrooms per Home in Star City, WV: 21.2% Have 4 or More Bedrooms](bedrooms-per-home-star-city-wv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/star-city-wv>
+- [Bedrooms per Home in Star Valley, AZ: 12.0% Have 4 or More Bedrooms](bedrooms-per-home-star-valley-az.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/star-valley-az>
+- [Bedrooms per Home in Starbuck, MN: 22.3% Have 4 or More Bedrooms](bedrooms-per-home-starbuck-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/starbuck-mn>
+- [Bedrooms per Home in Starke, FL: 14.7% Have 4 or More Bedrooms](bedrooms-per-home-starke-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/starke-fl>
+- [Bedrooms per Home in State Center, IA: 28.9% Have 4 or More Bedrooms](bedrooms-per-home-state-center-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/state-center-ia>
+- [Bedrooms per Home in State Line, PA: 29.3% Have 4 or More Bedrooms](bedrooms-per-home-state-line-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/state-line-pa>
+- [Bedrooms per Home in Stateburg, SC: 28.1% Have 4 or More Bedrooms](bedrooms-per-home-stateburg-sc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stateburg-sc>
+- [Bedrooms per Home in Statham, GA: 27.8% Have 4 or More Bedrooms](bedrooms-per-home-statham-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/statham-ga>
+- [Bedrooms per Home in Staunton, IL: 14.8% Have 4 or More Bedrooms](bedrooms-per-home-staunton-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/staunton-il>
+- [Bedrooms per Home in Stayton, OR: 21.1% Have 4 or More Bedrooms](bedrooms-per-home-stayton-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stayton-or>
+- [Bedrooms per Home in Ste. Genevieve, MO: 23.3% Have 4 or More Bedrooms](bedrooms-per-home-ste-genevieve-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/ste-genevieve-mo>
+- [Bedrooms per Home in Stearns, KY: 25.2% Have 4 or More Bedrooms](bedrooms-per-home-stearns-ky.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stearns-ky>
+- [Bedrooms per Home in Stedman, NC: 31.2% Have 4 or More Bedrooms](bedrooms-per-home-stedman-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stedman-nc>
+- [Bedrooms per Home in Steele, AL: 3.8% Have 4 or More Bedrooms](bedrooms-per-home-steele-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/steele-al>
+- [Bedrooms per Home in Steele, MO: 15.9% Have 4 or More Bedrooms](bedrooms-per-home-steele-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/steele-mo>
+- [Bedrooms per Home in Steeleville, IL: 19.4% Have 4 or More Bedrooms](bedrooms-per-home-steeleville-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/steeleville-il>
+- [Bedrooms per Home in Steelton, PA: 25.8% Have 4 or More Bedrooms](bedrooms-per-home-steelton-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/steelton-pa>
+- [Bedrooms per Home in Steelville, MO: 15.5% Have 4 or More Bedrooms](bedrooms-per-home-steelville-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/steelville-mo>
+- [Bedrooms per Home in Steep Falls, ME: 33.6% Have 4 or More Bedrooms](bedrooms-per-home-steep-falls-me.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/steep-falls-me>
+- [Bedrooms per Home in Steger, IL: 19.3% Have 4 or More Bedrooms](bedrooms-per-home-steger-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/steger-il>
+- [Bedrooms per Home in Steilacoom, WA: 30.1% Have 4 or More Bedrooms](bedrooms-per-home-steilacoom-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/steilacoom-wa>
+- [Bedrooms per Home in Steiner Ranch, TX: 57.0% Have 4 or More Bedrooms](bedrooms-per-home-steiner-ranch-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/steiner-ranch-tx>
+- [Bedrooms per Home in Steinhatchee, FL: 7.1% Have 4 or More Bedrooms](bedrooms-per-home-steinhatchee-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/steinhatchee-fl>
+- [Bedrooms per Home in Stephens City, VA: 28.0% Have 4 or More Bedrooms](bedrooms-per-home-stephens-city-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stephens-city-va>
+- [Bedrooms per Home in Stephenville, TX: 16.3% Have 4 or More Bedrooms](bedrooms-per-home-stephenville-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stephenville-tx>
+- [Bedrooms per Home in Sterling, GA: 17.2% Have 4 or More Bedrooms](bedrooms-per-home-sterling-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sterling-ga>
+- [Bedrooms per Home in Sterling, IL: 13.7% Have 4 or More Bedrooms](bedrooms-per-home-sterling-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sterling-il>
+- [Bedrooms per Home in Sterling, KS: 10.4% Have 4 or More Bedrooms](bedrooms-per-home-sterling-ks.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sterling-ks>
+- [Bedrooms per Home in Sterling Ranch, CO: 50.6% Have 4 or More Bedrooms](bedrooms-per-home-sterling-ranch-co.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sterling-ranch-co>
+- [Bedrooms per Home in Sterlington, LA: 12.8% Have 4 or More Bedrooms](bedrooms-per-home-sterlington-la.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sterlington-la>
+- [Bedrooms per Home in Steubenville, OH: 16.8% Have 4 or More Bedrooms](bedrooms-per-home-steubenville-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/steubenville-oh>
+- [Bedrooms per Home in Stevenson, AL: 20.8% Have 4 or More Bedrooms](bedrooms-per-home-stevenson-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stevenson-al>
+- [Bedrooms per Home in Stevenson Ranch, CA: 45.5% Have 4 or More Bedrooms](bedrooms-per-home-stevenson-ranch-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stevenson-ranch-ca>
+- [Bedrooms per Home in Stevenson, WA: 13.0% Have 4 or More Bedrooms](bedrooms-per-home-stevenson-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stevenson-wa>
+- [Bedrooms per Home in Stevensville, MD: 40.5% Have 4 or More Bedrooms](bedrooms-per-home-stevensville-md.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stevensville-md>
+- [Bedrooms per Home in Stevensville, MI: 11.1% Have 4 or More Bedrooms](bedrooms-per-home-stevensville-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stevensville-mi>
+- [Bedrooms per Home in Stevensville, MT: 4.7% Have 4 or More Bedrooms](bedrooms-per-home-stevensville-mt.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stevensville-mt>
+- [Bedrooms per Home in Stewart Manor, NY: 27.1% Have 4 or More Bedrooms](bedrooms-per-home-stewart-manor-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stewart-manor-ny>
+- [Bedrooms per Home in Stewartstown, PA: 26.4% Have 4 or More Bedrooms](bedrooms-per-home-stewartstown-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stewartstown-pa>
+- [Bedrooms per Home in Stewartville, AL: 15.2% Have 4 or More Bedrooms](bedrooms-per-home-stewartville-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stewartville-al>
+- [Bedrooms per Home in Stewartville, MN: 33.8% Have 4 or More Bedrooms](bedrooms-per-home-stewartville-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stewartville-mn>
+- [Bedrooms per Home in Stickney, IL: 24.3% Have 4 or More Bedrooms](bedrooms-per-home-stickney-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stickney-il>
+- [Bedrooms per Home in Stigler, OK: 9.1% Have 4 or More Bedrooms](bedrooms-per-home-stigler-ok.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stigler-ok>
+- [Bedrooms per Home in Stillman Valley, IL: 16.6% Have 4 or More Bedrooms](bedrooms-per-home-stillman-valley-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stillman-valley-il>
+- [Bedrooms per Home in Stillwater, MN: 30.1% Have 4 or More Bedrooms](bedrooms-per-home-stillwater-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stillwater-mn>
+- [Bedrooms per Home in Stillwater, NY: 18.6% Have 4 or More Bedrooms](bedrooms-per-home-stillwater-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stillwater-ny>
+- [Bedrooms per Home in Stinnett, TX: 1.3% Have 4 or More Bedrooms](bedrooms-per-home-stinnett-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stinnett-tx>
+- [Bedrooms per Home in Stinson Beach, CA: 30.6% Have 4 or More Bedrooms](bedrooms-per-home-stinson-beach-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stinson-beach-ca>
+- [Bedrooms per Home in Stirling, NJ: 58.7% Have 4 or More Bedrooms](bedrooms-per-home-stirling-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stirling-nj>
+- [Bedrooms per Home in Stock Island, FL: 6.2% Have 4 or More Bedrooms](bedrooms-per-home-stock-island-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stock-island-fl>
+- [Bedrooms per Home in Stockbridge, MI: 19.4% Have 4 or More Bedrooms](bedrooms-per-home-stockbridge-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stockbridge-mi>
+- [Bedrooms per Home in Stockbridge, WI: 45.9% Have 4 or More Bedrooms](bedrooms-per-home-stockbridge-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stockbridge-wi>
+- [Bedrooms per Home in Stockton, IL: 15.3% Have 4 or More Bedrooms](bedrooms-per-home-stockton-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stockton-il>
+- [Bedrooms per Home in Stockton, KS: 24.4% Have 4 or More Bedrooms](bedrooms-per-home-stockton-ks.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stockton-ks>
+- [Bedrooms per Home in Stockton, MO: 14.6% Have 4 or More Bedrooms](bedrooms-per-home-stockton-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stockton-mo>
+- [Bedrooms per Home in Stokesdale, NC: 35.5% Have 4 or More Bedrooms](bedrooms-per-home-stokesdale-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stokesdale-nc>
+- [Bedrooms per Home in Stone Harbor, NJ: 55.3% Have 4 or More Bedrooms](bedrooms-per-home-stone-harbor-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stone-harbor-nj>
+- [Bedrooms per Home in Stone Mountain, GA: 15.2% Have 4 or More Bedrooms](bedrooms-per-home-stone-mountain-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stone-mountain-ga>
+- [Bedrooms per Home in Stone Park, IL: 10.1% Have 4 or More Bedrooms](bedrooms-per-home-stone-park-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stone-park-il>
+- [Bedrooms per Home in Stone Ridge, NY: 43.2% Have 4 or More Bedrooms](bedrooms-per-home-stone-ridge-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stone-ridge-ny>
+- [Bedrooms per Home in Stone Ridge, VA: 40.2% Have 4 or More Bedrooms](bedrooms-per-home-stone-ridge-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stone-ridge-va>
+- [Bedrooms per Home in Stonebridge, NJ: 6.8% Have 4 or More Bedrooms](bedrooms-per-home-stonebridge-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stonebridge-nj>
+- [Bedrooms per Home in Stoneham, MA: 17.7% Have 4 or More Bedrooms](bedrooms-per-home-stoneham-ma.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stoneham-ma>
+- [Bedrooms per Home in Stoneville, NC: 9.6% Have 4 or More Bedrooms](bedrooms-per-home-stoneville-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stoneville-nc>
+- [Bedrooms per Home in Stonewall, MS: 15.6% Have 4 or More Bedrooms](bedrooms-per-home-stonewall-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stonewall-ms>
+- [Bedrooms per Home in Stonewood, WV: 7.3% Have 4 or More Bedrooms](bedrooms-per-home-stonewood-wv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stonewood-wv>
+- [Bedrooms per Home in Stonington, CT: 19.1% Have 4 or More Bedrooms](bedrooms-per-home-stonington-ct.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stonington-ct>
+- [Bedrooms per Home in Stony Brook, NY: 48.6% Have 4 or More Bedrooms](bedrooms-per-home-stony-brook-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stony-brook-ny>
+- [Bedrooms per Home in Stony Point, MI: 12.0% Have 4 or More Bedrooms](bedrooms-per-home-stony-point-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stony-point-mi>
+- [Bedrooms per Home in Stony Point, NC: 9.0% Have 4 or More Bedrooms](bedrooms-per-home-stony-point-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stony-point-nc>
+- [Bedrooms per Home in Stony Point, NY: 45.1% Have 4 or More Bedrooms](bedrooms-per-home-stony-point-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stony-point-ny>
+- [Bedrooms per Home in Stony Prairie, OH: 15.5% Have 4 or More Bedrooms](bedrooms-per-home-stony-prairie-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stony-prairie-oh>
+- [Bedrooms per Home in Stonybrook, PA: 51.0% Have 4 or More Bedrooms](bedrooms-per-home-stonybrook-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stonybrook-pa>
+- [Bedrooms per Home in Stormstown, PA: 53.2% Have 4 or More Bedrooms](bedrooms-per-home-stormstown-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stormstown-pa>
+- [Bedrooms per Home in Story City, IA: 27.7% Have 4 or More Bedrooms](bedrooms-per-home-story-city-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/story-city-ia>
+- [Bedrooms per Home in Story, WY: 6.3% Have 4 or More Bedrooms](bedrooms-per-home-story-wy.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/story-wy>
+- [Bedrooms per Home in Stottville, NY: 15.2% Have 4 or More Bedrooms](bedrooms-per-home-stottville-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stottville-ny>
+- [Bedrooms per Home in Stoughton, WI: 19.4% Have 4 or More Bedrooms](bedrooms-per-home-stoughton-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stoughton-wi>
+- [Bedrooms per Home in Stowe, PA: 16.7% Have 4 or More Bedrooms](bedrooms-per-home-stowe-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stowe-pa>
+- [Bedrooms per Home in Stowe, VT: 2.2% Have 4 or More Bedrooms](bedrooms-per-home-stowe-vt.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stowe-vt>
+- [Bedrooms per Home in Stowell, TX: 16.6% Have 4 or More Bedrooms](bedrooms-per-home-stowell-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stowell-tx>
+- [Bedrooms per Home in Strafford, MO: 10.1% Have 4 or More Bedrooms](bedrooms-per-home-strafford-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/strafford-mo>
+- [Bedrooms per Home in Strasburg, CO: 50.3% Have 4 or More Bedrooms](bedrooms-per-home-strasburg-co.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/strasburg-co>
+- [Bedrooms per Home in Strasburg, OH: 16.9% Have 4 or More Bedrooms](bedrooms-per-home-strasburg-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/strasburg-oh>
+- [Bedrooms per Home in Strasburg, PA: 25.3% Have 4 or More Bedrooms](bedrooms-per-home-strasburg-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/strasburg-pa>
+- [Bedrooms per Home in Strasburg, VA: 16.3% Have 4 or More Bedrooms](bedrooms-per-home-strasburg-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/strasburg-va>
+- [Bedrooms per Home in Stratford Downtown, CT: 17.3% Have 4 or More Bedrooms](bedrooms-per-home-stratford-downtown-ct.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stratford-downtown-ct>
+- [Bedrooms per Home in Stratford, NJ: 28.3% Have 4 or More Bedrooms](bedrooms-per-home-stratford-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stratford-nj>
+- [Bedrooms per Home in Stratford, OK: 3.2% Have 4 or More Bedrooms](bedrooms-per-home-stratford-ok.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stratford-ok>
+- [Bedrooms per Home in Stratford, TX: 15.0% Have 4 or More Bedrooms](bedrooms-per-home-stratford-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stratford-tx>
+- [Bedrooms per Home in Stratford, WI: 22.3% Have 4 or More Bedrooms](bedrooms-per-home-stratford-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stratford-wi>
+- [Bedrooms per Home in Strathmere, NJ: 20.5% Have 4 or More Bedrooms](bedrooms-per-home-strathmere-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/strathmere-nj>
+- [Bedrooms per Home in Strathmore, CA: 0.0% Have 4 or More Bedrooms](bedrooms-per-home-strathmore-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/strathmore-ca>
+- [Bedrooms per Home in Strathmore, NJ: 41.2% Have 4 or More Bedrooms](bedrooms-per-home-strathmore-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/strathmore-nj>
+- [Bedrooms per Home in Stratmoor, CO: 28.9% Have 4 or More Bedrooms](bedrooms-per-home-stratmoor-co.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stratmoor-co>
+- [Bedrooms per Home in Strawberry, AZ: 12.9% Have 4 or More Bedrooms](bedrooms-per-home-strawberry-az.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/strawberry-az>
+- [Bedrooms per Home in Strawberry CDP (Marin County), CA](bedrooms-per-home-strawberry-cdp-marin-county-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/strawberry-cdp-marin-county-ca>
+- [Bedrooms per Home in Strawberry Plains, TN: 16.7% Have 4 or More Bedrooms](bedrooms-per-home-strawberry-plains-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/strawberry-plains-tn>
+- [Bedrooms per Home in Strawberry Point, IA: 21.4% Have 4 or More Bedrooms](bedrooms-per-home-strawberry-point-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/strawberry-point-ia>
+- [Bedrooms per Home in Streator, IL: 9.0% Have 4 or More Bedrooms](bedrooms-per-home-streator-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/streator-il>
+- [Bedrooms per Home in Streetsboro, OH: 20.7% Have 4 or More Bedrooms](bedrooms-per-home-streetsboro-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/streetsboro-oh>
+- [Bedrooms per Home in Stromsburg, NE: 28.5% Have 4 or More Bedrooms](bedrooms-per-home-stromsburg-ne.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stromsburg-ne>
+- [Bedrooms per Home in Stroud, OK: 13.2% Have 4 or More Bedrooms](bedrooms-per-home-stroud-ok.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stroud-ok>
+- [Bedrooms per Home in Stroudsburg, PA: 15.1% Have 4 or More Bedrooms](bedrooms-per-home-stroudsburg-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stroudsburg-pa>
+- [Bedrooms per Home in Struthers, OH: 16.3% Have 4 or More Bedrooms](bedrooms-per-home-struthers-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/struthers-oh>
+- [Bedrooms per Home in Stryker, OH: 14.8% Have 4 or More Bedrooms](bedrooms-per-home-stryker-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stryker-oh>
+- [Bedrooms per Home in Stuart, FL: 8.0% Have 4 or More Bedrooms](bedrooms-per-home-stuart-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stuart-fl>
+- [Bedrooms per Home in Stuart, IA: 25.0% Have 4 or More Bedrooms](bedrooms-per-home-stuart-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stuart-ia>
+- [Bedrooms per Home in Stuart, VA: 11.4% Have 4 or More Bedrooms](bedrooms-per-home-stuart-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stuart-va>
+- [Bedrooms per Home in Stuarts Draft, VA: 18.5% Have 4 or More Bedrooms](bedrooms-per-home-stuarts-draft-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/stuarts-draft-va>
+- [Bedrooms per Home in Sturbridge, MA: 28.3% Have 4 or More Bedrooms](bedrooms-per-home-sturbridge-ma.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sturbridge-ma>
+- [Bedrooms per Home in Sturgeon Bay, WI: 11.0% Have 4 or More Bedrooms](bedrooms-per-home-sturgeon-bay-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sturgeon-bay-wi>
+- [Bedrooms per Home in Sturgeon, MO: 13.0% Have 4 or More Bedrooms](bedrooms-per-home-sturgeon-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sturgeon-mo>
+- [Bedrooms per Home in Sturgeon, PA: 42.9% Have 4 or More Bedrooms](bedrooms-per-home-sturgeon-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sturgeon-pa>
+- [Bedrooms per Home in Sturgis, KY: 14.2% Have 4 or More Bedrooms](bedrooms-per-home-sturgis-ky.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sturgis-ky>
+- [Bedrooms per Home in Sturgis, MI: 18.1% Have 4 or More Bedrooms](bedrooms-per-home-sturgis-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sturgis-mi>
+- [Bedrooms per Home in Sturtevant, WI: 24.4% Have 4 or More Bedrooms](bedrooms-per-home-sturtevant-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sturtevant-wi>
+- [Bedrooms per Home in Suamico, WI: 28.8% Have 4 or More Bedrooms](bedrooms-per-home-suamico-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/suamico-wi>
+- [Bedrooms per Home in Sublette, KS: 44.2% Have 4 or More Bedrooms](bedrooms-per-home-sublette-ks.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sublette-ks>
+- [Bedrooms per Home in Sublimity, OR: 17.6% Have 4 or More Bedrooms](bedrooms-per-home-sublimity-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sublimity-or>
+- [Bedrooms per Home in Succasunna, NJ: 59.8% Have 4 or More Bedrooms](bedrooms-per-home-succasunna-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/succasunna-nj>
+- [Bedrooms per Home in Sudan, TX: 19.5% Have 4 or More Bedrooms](bedrooms-per-home-sudan-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sudan-tx>
+- [Bedrooms per Home in Sudden Valley, WA: 17.6% Have 4 or More Bedrooms](bedrooms-per-home-sudden-valley-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sudden-valley-wa>
+- [Bedrooms per Home in Sudley, VA: 33.4% Have 4 or More Bedrooms](bedrooms-per-home-sudley-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sudley-va>
+- [Bedrooms per Home in Suffern, NY: 13.4% Have 4 or More Bedrooms](bedrooms-per-home-suffern-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/suffern-ny>
+- [Bedrooms per Home in Suffield Depot, CT: 32.5% Have 4 or More Bedrooms](bedrooms-per-home-suffield-depot-ct.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/suffield-depot-ct>
+- [Bedrooms per Home in Sugar City, ID: 31.7% Have 4 or More Bedrooms](bedrooms-per-home-sugar-city-id.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sugar-city-id>
+- [Bedrooms per Home in Sugar Creek, MO: 13.8% Have 4 or More Bedrooms](bedrooms-per-home-sugar-creek-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sugar-creek-mo>
+- [Bedrooms per Home in Sugar Grove, IL: 46.8% Have 4 or More Bedrooms](bedrooms-per-home-sugar-grove-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sugar-grove-il>
+- [Bedrooms per Home in Sugar Mountain, NC: 12.2% Have 4 or More Bedrooms](bedrooms-per-home-sugar-mountain-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sugar-mountain-nc>
+- [Bedrooms per Home in Sugar Notch, PA: 16.8% Have 4 or More Bedrooms](bedrooms-per-home-sugar-notch-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sugar-notch-pa>
+- [Bedrooms per Home in Sugarcreek, OH: 15.6% Have 4 or More Bedrooms](bedrooms-per-home-sugarcreek-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sugarcreek-oh>
+- [Bedrooms per Home in Sugarcreek, PA: 14.9% Have 4 or More Bedrooms](bedrooms-per-home-sugarcreek-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sugarcreek-pa>
+- [Bedrooms per Home in Sugarland Run, VA: 56.9% Have 4 or More Bedrooms](bedrooms-per-home-sugarland-run-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sugarland-run-va>
+- [Bedrooms per Home in Sugarmill Woods, FL: 17.9% Have 4 or More Bedrooms](bedrooms-per-home-sugarmill-woods-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sugarmill-woods-fl>
+- [Bedrooms per Home in Suissevale, NH: 17.0% Have 4 or More Bedrooms](bedrooms-per-home-suissevale-nh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/suissevale-nh>
+- [Bedrooms per Home in Suisun City, CA: 35.8% Have 4 or More Bedrooms](bedrooms-per-home-suisun-city-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/suisun-city-ca>
+- [Bedrooms per Home in Sulligent, AL: 14.1% Have 4 or More Bedrooms](bedrooms-per-home-sulligent-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sulligent-al>
+- [Bedrooms per Home in Sullivan City, TX: 15.6% Have 4 or More Bedrooms](bedrooms-per-home-sullivan-city-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sullivan-city-tx>
+- [Bedrooms per Home in Sullivan Gardens, TN: 36.4% Have 4 or More Bedrooms](bedrooms-per-home-sullivan-gardens-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sullivan-gardens-tn>
+- [Bedrooms per Home in Sullivan, IL: 10.9% Have 4 or More Bedrooms](bedrooms-per-home-sullivan-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sullivan-il>
+- [Bedrooms per Home in Sullivan, IN: 19.8% Have 4 or More Bedrooms](bedrooms-per-home-sullivan-in.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sullivan-in>
+- [Bedrooms per Home in Sullivan, MO: 13.8% Have 4 or More Bedrooms](bedrooms-per-home-sullivan-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sullivan-mo>
+- [Bedrooms per Home in Sully Square, VA: 20.3% Have 4 or More Bedrooms](bedrooms-per-home-sully-square-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sully-square-va>
+- [Bedrooms per Home in Sulphur, OK: 15.4% Have 4 or More Bedrooms](bedrooms-per-home-sulphur-ok.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sulphur-ok>
+- [Bedrooms per Home in Sulphur Rock, AR: 31.6% Have 4 or More Bedrooms](bedrooms-per-home-sulphur-rock-ar.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sulphur-rock-ar>
+- [Bedrooms per Home in Sulphur Springs, TX: 11.4% Have 4 or More Bedrooms](bedrooms-per-home-sulphur-springs-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sulphur-springs-tx>
+- [Bedrooms per Home in Sultan, WA: 28.5% Have 4 or More Bedrooms](bedrooms-per-home-sultan-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sultan-wa>
+- [Bedrooms per Home in Sumas, WA: 13.4% Have 4 or More Bedrooms](bedrooms-per-home-sumas-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sumas-wa>
+- [Bedrooms per Home in Sumiton, AL: 15.1% Have 4 or More Bedrooms](bedrooms-per-home-sumiton-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sumiton-al>
+- [Bedrooms per Home in Summer Set, MO: 29.0% Have 4 or More Bedrooms](bedrooms-per-home-summer-set-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/summer-set-mo>
+- [Bedrooms per Home in Summerdale, AL: 13.0% Have 4 or More Bedrooms](bedrooms-per-home-summerdale-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/summerdale-al>
+- [Bedrooms per Home in Summerfield, MD: 17.5% Have 4 or More Bedrooms](bedrooms-per-home-summerfield-md.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/summerfield-md>
+- [Bedrooms per Home in Summerland, CA: 12.0% Have 4 or More Bedrooms](bedrooms-per-home-summerland-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/summerland-ca>
+- [Bedrooms per Home in Summerside, OH: 9.6% Have 4 or More Bedrooms](bedrooms-per-home-summerside-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/summerside-oh>
+- [Bedrooms per Home in Summerville, GA: 17.3% Have 4 or More Bedrooms](bedrooms-per-home-summerville-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/summerville-ga>
+- [Bedrooms per Home in Summit, AZ: 14.4% Have 4 or More Bedrooms](bedrooms-per-home-summit-az.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/summit-az>
+- [Bedrooms per Home in Summit Hill, PA: 18.9% Have 4 or More Bedrooms](bedrooms-per-home-summit-hill-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/summit-hill-pa>
+- [Bedrooms per Home in Summit, IL: 18.4% Have 4 or More Bedrooms](bedrooms-per-home-summit-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/summit-il>
+- [Bedrooms per Home in Summit, MS: 22.7% Have 4 or More Bedrooms](bedrooms-per-home-summit-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/summit-ms>
+- [Bedrooms per Home in Summit Park, UT: 60.7% Have 4 or More Bedrooms](bedrooms-per-home-summit-park-ut.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/summit-park-ut>
+- [Bedrooms per Home in Summit View, WA: 27.0% Have 4 or More Bedrooms](bedrooms-per-home-summit-view-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/summit-view-wa>
+- [Bedrooms per Home in Summit, WA: 28.9% Have 4 or More Bedrooms](bedrooms-per-home-summit-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/summit-wa>
+- [Bedrooms per Home in Summitview, WA: 39.7% Have 4 or More Bedrooms](bedrooms-per-home-summitview-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/summitview-wa>
+- [Bedrooms per Home in Sumner, IA: 18.0% Have 4 or More Bedrooms](bedrooms-per-home-sumner-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sumner-ia>
+- [Bedrooms per Home in Sumner, WA: 15.1% Have 4 or More Bedrooms](bedrooms-per-home-sumner-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sumner-wa>
+- [Bedrooms per Home in Sumrall, MS: 20.7% Have 4 or More Bedrooms](bedrooms-per-home-sumrall-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sumrall-ms>
+- [Bedrooms per Home in Sun City Center, FL: 13.5% Have 4 or More Bedrooms](bedrooms-per-home-sun-city-center-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sun-city-center-fl>
+- [Bedrooms per Home in Sun Prairie, MT: 36.9% Have 4 or More Bedrooms](bedrooms-per-home-sun-prairie-mt.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sun-prairie-mt>
+- [Bedrooms per Home in Sun Valley, ID: 20.8% Have 4 or More Bedrooms](bedrooms-per-home-sun-valley-id.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sun-valley-id>
+- [Bedrooms per Home in Sun Valley Lake, IA: 17.1% Have 4 or More Bedrooms](bedrooms-per-home-sun-valley-lake-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sun-valley-lake-ia>
+- [Bedrooms per Home in Sun Valley, PA: 29.2% Have 4 or More Bedrooms](bedrooms-per-home-sun-valley-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sun-valley-pa>
+- [Bedrooms per Home in Sun Village, CA: 24.8% Have 4 or More Bedrooms](bedrooms-per-home-sun-village-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sun-village-ca>
+- [Bedrooms per Home in Sunbury, OH: 30.7% Have 4 or More Bedrooms](bedrooms-per-home-sunbury-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sunbury-oh>
+- [Bedrooms per Home in Sunbury, PA: 15.7% Have 4 or More Bedrooms](bedrooms-per-home-sunbury-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sunbury-pa>
+- [Bedrooms per Home in Suncoast Estates, FL: 5.0% Have 4 or More Bedrooms](bedrooms-per-home-suncoast-estates-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/suncoast-estates-fl>
+- [Bedrooms per Home in Sundance, WY: 21.5% Have 4 or More Bedrooms](bedrooms-per-home-sundance-wy.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sundance-wy>
+- [Bedrooms per Home in Sunday Lake, WA: 44.4% Have 4 or More Bedrooms](bedrooms-per-home-sunday-lake-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sunday-lake-wa>
+- [Bedrooms per Home in Sundown, TX: 19.0% Have 4 or More Bedrooms](bedrooms-per-home-sundown-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sundown-tx>
+- [Bedrooms per Home in Sunland Estates, WA: 9.8% Have 4 or More Bedrooms](bedrooms-per-home-sunland-estates-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sunland-estates-wa>
+- [Bedrooms per Home in Sunny Isles Beach, FL: 2.9% Have 4 or More Bedrooms](bedrooms-per-home-sunny-isles-beach-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sunny-isles-beach-fl>
+- [Bedrooms per Home in Sunnyside, CA: 31.1% Have 4 or More Bedrooms](bedrooms-per-home-sunnyside-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sunnyside-ca>
+- [Bedrooms per Home in Sunnyside, GA: 7.8% Have 4 or More Bedrooms](bedrooms-per-home-sunnyside-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sunnyside-ga>
+- [Bedrooms per Home in Sunnyside-Tahoe City, CA: 32.4% Have 4 or More Bedrooms](bedrooms-per-home-sunnyside-tahoe-city-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sunnyside-tahoe-city-ca>
+- [Bedrooms per Home in Sunnyside, WA: 17.5% Have 4 or More Bedrooms](bedrooms-per-home-sunnyside-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sunnyside-wa>
+- [Bedrooms per Home in Sunnyslope, WA: 40.0% Have 4 or More Bedrooms](bedrooms-per-home-sunnyslope-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sunnyslope-wa>
+- [Bedrooms per Home in Sunnyvale, TX: 71.8% Have 4 or More Bedrooms](bedrooms-per-home-sunnyvale-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sunnyvale-tx>
+- [Bedrooms per Home in Sunray, TX: 20.1% Have 4 or More Bedrooms](bedrooms-per-home-sunray-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sunray-tx>
+- [Bedrooms per Home in Sunrise Beach, MO: 14.7% Have 4 or More Bedrooms](bedrooms-per-home-sunrise-beach-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sunrise-beach-mo>
+- [Bedrooms per Home in Sunrise Beach Village, TX: 17.9% Have 4 or More Bedrooms](bedrooms-per-home-sunrise-beach-village-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sunrise-beach-village-tx>
+- [Bedrooms per Home in Sunrise Lake, PA: 6.4% Have 4 or More Bedrooms](bedrooms-per-home-sunrise-lake-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sunrise-lake-pa>
+- [Bedrooms per Home in Sunriver, OR: 27.4% Have 4 or More Bedrooms](bedrooms-per-home-sunriver-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sunriver-or>
+- [Bedrooms per Home in Sunset Beach, NC: 19.4% Have 4 or More Bedrooms](bedrooms-per-home-sunset-beach-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sunset-beach-nc>
+- [Bedrooms per Home in Sunset, FL: 36.4% Have 4 or More Bedrooms](bedrooms-per-home-sunset-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sunset-fl>
+- [Bedrooms per Home in Sunset, LA: 18.0% Have 4 or More Bedrooms](bedrooms-per-home-sunset-la.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sunset-la>
+- [Bedrooms per Home in Sunset, UT: 34.7% Have 4 or More Bedrooms](bedrooms-per-home-sunset-ut.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sunset-ut>
+- [Bedrooms per Home in Superior, AZ: 16.3% Have 4 or More Bedrooms](bedrooms-per-home-superior-az.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/superior-az>
+- [Bedrooms per Home in Superior, NE: 22.8% Have 4 or More Bedrooms](bedrooms-per-home-superior-ne.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/superior-ne>
+- [Bedrooms per Home in Suquamish, WA: 13.5% Have 4 or More Bedrooms](bedrooms-per-home-suquamish-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/suquamish-wa>
+- [Bedrooms per Home in Surf City, NC: 38.2% Have 4 or More Bedrooms](bedrooms-per-home-surf-city-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/surf-city-nc>
+- [Bedrooms per Home in Surf City, NJ: 65.8% Have 4 or More Bedrooms](bedrooms-per-home-surf-city-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/surf-city-nj>
+- [Bedrooms per Home in Surfside Beach, SC: 26.0% Have 4 or More Bedrooms](bedrooms-per-home-surfside-beach-sc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/surfside-beach-sc>
+- [Bedrooms per Home in Surfside Beach, TX: 15.1% Have 4 or More Bedrooms](bedrooms-per-home-surfside-beach-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/surfside-beach-tx>
+- [Bedrooms per Home in Surfside, FL: 9.6% Have 4 or More Bedrooms](bedrooms-per-home-surfside-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/surfside-fl>
+- [Bedrooms per Home in Surgoinsville, TN: 15.1% Have 4 or More Bedrooms](bedrooms-per-home-surgoinsville-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/surgoinsville-tn>
+- [Bedrooms per Home in Surrey, ND: 53.1% Have 4 or More Bedrooms](bedrooms-per-home-surrey-nd.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/surrey-nd>
+- [Bedrooms per Home in Susanville, CA: 13.2% Have 4 or More Bedrooms](bedrooms-per-home-susanville-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/susanville-ca>
+- [Bedrooms per Home in Susquehanna Depot, PA: 18.0% Have 4 or More Bedrooms](bedrooms-per-home-susquehanna-depot-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/susquehanna-depot-pa>
+- [Bedrooms per Home in Susquehanna Trails, PA: 22.1% Have 4 or More Bedrooms](bedrooms-per-home-susquehanna-trails-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/susquehanna-trails-pa>
+- [Bedrooms per Home in Sussex, NJ: 12.4% Have 4 or More Bedrooms](bedrooms-per-home-sussex-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sussex-nj>
+- [Bedrooms per Home in Sussex, WI: 20.5% Have 4 or More Bedrooms](bedrooms-per-home-sussex-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sussex-wi>
+- [Bedrooms per Home in Sutherland, NE: 33.9% Have 4 or More Bedrooms](bedrooms-per-home-sutherland-ne.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sutherland-ne>
+- [Bedrooms per Home in Sutherlin, OR: 8.4% Have 4 or More Bedrooms](bedrooms-per-home-sutherlin-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sutherlin-or>
+- [Bedrooms per Home in Sutter, CA: 9.5% Have 4 or More Bedrooms](bedrooms-per-home-sutter-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sutter-ca>
+- [Bedrooms per Home in Sutter Creek, CA: 14.1% Have 4 or More Bedrooms](bedrooms-per-home-sutter-creek-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sutter-creek-ca>
+- [Bedrooms per Home in Sutton-Alpine, AK: 13.8% Have 4 or More Bedrooms](bedrooms-per-home-sutton-alpine-ak.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sutton-alpine-ak>
+- [Bedrooms per Home in Sutton, NE: 42.5% Have 4 or More Bedrooms](bedrooms-per-home-sutton-ne.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sutton-ne>
+- [Bedrooms per Home in Sutton, WV: 14.7% Have 4 or More Bedrooms](bedrooms-per-home-sutton-wv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sutton-wv>
+- [Bedrooms per Home in Swainsboro, GA: 16.6% Have 4 or More Bedrooms](bedrooms-per-home-swainsboro-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/swainsboro-ga>
+- [Bedrooms per Home in Swampscott, MA: 27.6% Have 4 or More Bedrooms](bedrooms-per-home-swampscott-ma.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/swampscott-ma>
+- [Bedrooms per Home in Swannanoa, NC: 6.9% Have 4 or More Bedrooms](bedrooms-per-home-swannanoa-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/swannanoa-nc>
+- [Bedrooms per Home in Swansboro, NC: 39.7% Have 4 or More Bedrooms](bedrooms-per-home-swansboro-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/swansboro-nc>
+- [Bedrooms per Home in Swansea, IL: 30.7% Have 4 or More Bedrooms](bedrooms-per-home-swansea-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/swansea-il>
+- [Bedrooms per Home in Swanton, OH: 13.4% Have 4 or More Bedrooms](bedrooms-per-home-swanton-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/swanton-oh>
+- [Bedrooms per Home in Swarthmore, PA: 37.8% Have 4 or More Bedrooms](bedrooms-per-home-swarthmore-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/swarthmore-pa>
+- [Bedrooms per Home in Swartz Creek, MI: 15.4% Have 4 or More Bedrooms](bedrooms-per-home-swartz-creek-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/swartz-creek-mi>
+- [Bedrooms per Home in Swartz, LA: 8.5% Have 4 or More Bedrooms](bedrooms-per-home-swartz-la.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/swartz-la>
+- [Bedrooms per Home in Swartzville, PA: 53.5% Have 4 or More Bedrooms](bedrooms-per-home-swartzville-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/swartzville-pa>
+- [Bedrooms per Home in Swedeland, PA: 10.0% Have 4 or More Bedrooms](bedrooms-per-home-swedeland-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/swedeland-pa>
+- [Bedrooms per Home in Swedesboro, NJ: 24.2% Have 4 or More Bedrooms](bedrooms-per-home-swedesboro-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/swedesboro-nj>
+- [Bedrooms per Home in Sweeny, TX: 11.9% Have 4 or More Bedrooms](bedrooms-per-home-sweeny-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sweeny-tx>
+- [Bedrooms per Home in Sweet Springs, MO: 9.0% Have 4 or More Bedrooms](bedrooms-per-home-sweet-springs-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sweet-springs-mo>
+- [Bedrooms per Home in Sweetwater, FL: 6.3% Have 4 or More Bedrooms](bedrooms-per-home-sweetwater-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sweetwater-fl>
+- [Bedrooms per Home in Sweetwater, TN: 20.9% Have 4 or More Bedrooms](bedrooms-per-home-sweetwater-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sweetwater-tn>
+- [Bedrooms per Home in Sweetwater, TX: 6.7% Have 4 or More Bedrooms](bedrooms-per-home-sweetwater-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sweetwater-tx>
+- [Bedrooms per Home in Swepsonville, NC: 34.1% Have 4 or More Bedrooms](bedrooms-per-home-swepsonville-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/swepsonville-nc>
+- [Bedrooms per Home in Swift Trail Junction, AZ: 16.4% Have 4 or More Bedrooms](bedrooms-per-home-swift-trail-junction-az.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/swift-trail-junction-az>
+- [Bedrooms per Home in Swissvale, PA: 11.2% Have 4 or More Bedrooms](bedrooms-per-home-swissvale-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/swissvale-pa>
+- [Bedrooms per Home in Swoyersville, PA: 11.1% Have 4 or More Bedrooms](bedrooms-per-home-swoyersville-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/swoyersville-pa>
+- [Bedrooms per Home in Sycamore, IL: 24.2% Have 4 or More Bedrooms](bedrooms-per-home-sycamore-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sycamore-il>
+- [Bedrooms per Home in Sykesville, MD: 37.1% Have 4 or More Bedrooms](bedrooms-per-home-sykesville-md.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sykesville-md>
+- [Bedrooms per Home in Sykesville, PA: 9.2% Have 4 or More Bedrooms](bedrooms-per-home-sykesville-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sykesville-pa>
+- [Bedrooms per Home in Sylva, NC: 13.0% Have 4 or More Bedrooms](bedrooms-per-home-sylva-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sylva-nc>
+- [Bedrooms per Home in Sylvan Beach, NY: 19.9% Have 4 or More Bedrooms](bedrooms-per-home-sylvan-beach-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sylvan-beach-ny>
+- [Bedrooms per Home in Sylvan Lake, MI: 23.5% Have 4 or More Bedrooms](bedrooms-per-home-sylvan-lake-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sylvan-lake-mi>
+- [Bedrooms per Home in Sylvan Springs, AL: 19.2% Have 4 or More Bedrooms](bedrooms-per-home-sylvan-springs-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sylvan-springs-al>
+- [Bedrooms per Home in Sylvania, AL: 14.0% Have 4 or More Bedrooms](bedrooms-per-home-sylvania-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sylvania-al>
+- [Bedrooms per Home in Sylvania, GA: 15.0% Have 4 or More Bedrooms](bedrooms-per-home-sylvania-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sylvania-ga>
+- [Bedrooms per Home in Sylvania, OH: 34.9% Have 4 or More Bedrooms](bedrooms-per-home-sylvania-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sylvania-oh>
+- [Bedrooms per Home in Sylvester, GA: 11.5% Have 4 or More Bedrooms](bedrooms-per-home-sylvester-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/sylvester-ga>
+- [Bedrooms per Home in Syosset, NY: 47.3% Have 4 or More Bedrooms](bedrooms-per-home-syosset-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/syosset-ny>
+- [Bedrooms per Home in Syracuse, IN: 14.1% Have 4 or More Bedrooms](bedrooms-per-home-syracuse-in.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/syracuse-in>
+- [Bedrooms per Home in Syracuse, KS: 24.1% Have 4 or More Bedrooms](bedrooms-per-home-syracuse-ks.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/syracuse-ks>
+- [Bedrooms per Home in Syracuse, NE: 21.3% Have 4 or More Bedrooms](bedrooms-per-home-syracuse-ne.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/syracuse-ne>
+- [Bedrooms per Home in Tabor City, NC: 10.0% Have 4 or More Bedrooms](bedrooms-per-home-tabor-city-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tabor-city-nc>
+- [Bedrooms per Home in Taconic Shores, NY: 5.2% Have 4 or More Bedrooms](bedrooms-per-home-taconic-shores-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/taconic-shores-ny>
+- [Bedrooms per Home in Taft, CA: 15.2% Have 4 or More Bedrooms](bedrooms-per-home-taft-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/taft-ca>
+- [Bedrooms per Home in Taft, FL: 6.9% Have 4 or More Bedrooms](bedrooms-per-home-taft-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/taft-fl>
+- [Bedrooms per Home in Taft Heights, CA: 9.9% Have 4 or More Bedrooms](bedrooms-per-home-taft-heights-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/taft-heights-ca>
+- [Bedrooms per Home in Taft Southwest, TX: 0.0% Have 4 or More Bedrooms](bedrooms-per-home-taft-southwest-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/taft-southwest-tx>
+- [Bedrooms per Home in Taft, TX: 19.9% Have 4 or More Bedrooms](bedrooms-per-home-taft-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/taft-tx>
+- [Bedrooms per Home in Tahoe Vista, CA: 29.7% Have 4 or More Bedrooms](bedrooms-per-home-tahoe-vista-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tahoe-vista-ca>
+- [Bedrooms per Home in Tahoka, TX: 7.8% Have 4 or More Bedrooms](bedrooms-per-home-tahoka-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tahoka-tx>
+- [Bedrooms per Home in Tahoma, CA: 20.7% Have 4 or More Bedrooms](bedrooms-per-home-tahoma-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tahoma-ca>
+- [Bedrooms per Home in Tainter Lake, WI: 33.0% Have 4 or More Bedrooms](bedrooms-per-home-tainter-lake-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tainter-lake-wi>
+- [Bedrooms per Home in Takoma Park, MD: 25.2% Have 4 or More Bedrooms](bedrooms-per-home-takoma-park-md.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/takoma-park-md>
+- [Bedrooms per Home in Talihina, OK: 12.4% Have 4 or More Bedrooms](bedrooms-per-home-talihina-ok.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/talihina-ok>
+- [Bedrooms per Home in Talkeetna, AK: 3.0% Have 4 or More Bedrooms](bedrooms-per-home-talkeetna-ak.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/talkeetna-ak>
+- [Bedrooms per Home in Tallapoosa, GA: 13.9% Have 4 or More Bedrooms](bedrooms-per-home-tallapoosa-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tallapoosa-ga>
+- [Bedrooms per Home in Tallassee, AL: 15.4% Have 4 or More Bedrooms](bedrooms-per-home-tallassee-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tallassee-al>
+- [Bedrooms per Home in Tallmadge, OH: 24.2% Have 4 or More Bedrooms](bedrooms-per-home-tallmadge-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tallmadge-oh>
+- [Bedrooms per Home in Tallulah, LA: 10.2% Have 4 or More Bedrooms](bedrooms-per-home-tallulah-la.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tallulah-la>
+- [Bedrooms per Home in Talpa, NM: 7.6% Have 4 or More Bedrooms](bedrooms-per-home-talpa-nm.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/talpa-nm>
+- [Bedrooms per Home in Talty, TX: 59.6% Have 4 or More Bedrooms](bedrooms-per-home-talty-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/talty-tx>
+- [Bedrooms per Home in Tama, IA: 22.3% Have 4 or More Bedrooms](bedrooms-per-home-tama-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tama-ia>
+- [Bedrooms per Home in Tamalpais-Homestead Valley, CA](bedrooms-per-home-tamalpais-homestead-valley-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tamalpais-homestead-valley-ca>
+- [Bedrooms per Home in Tamaqua, PA: 15.4% Have 4 or More Bedrooms](bedrooms-per-home-tamaqua-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tamaqua-pa>
+- [Bedrooms per Home in Tamiami, FL: 25.1% Have 4 or More Bedrooms](bedrooms-per-home-tamiami-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tamiami-fl>
+- [Bedrooms per Home in Taneytown, MD: 26.0% Have 4 or More Bedrooms](bedrooms-per-home-taneytown-md.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/taneytown-md>
+- [Bedrooms per Home in Tangelo Park, FL: 15.9% Have 4 or More Bedrooms](bedrooms-per-home-tangelo-park-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tangelo-park-fl>
+- [Bedrooms per Home in Tangerine, FL: 37.1% Have 4 or More Bedrooms](bedrooms-per-home-tangerine-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tangerine-fl>
+- [Bedrooms per Home in Tanglewilde, WA: 29.8% Have 4 or More Bedrooms](bedrooms-per-home-tanglewilde-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tanglewilde-wa>
+- [Bedrooms per Home in Tannersville, NY: 19.0% Have 4 or More Bedrooms](bedrooms-per-home-tannersville-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tannersville-ny>
+- [Bedrooms per Home in Tano Road, NM: 22.9% Have 4 or More Bedrooms](bedrooms-per-home-tano-road-nm.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tano-road-nm>
+- [Bedrooms per Home in Tappan, NY: 60.9% Have 4 or More Bedrooms](bedrooms-per-home-tappan-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tappan-ny>
+- [Bedrooms per Home in Tara Hills, CA: 16.1% Have 4 or More Bedrooms](bedrooms-per-home-tara-hills-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tara-hills-ca>
+- [Bedrooms per Home in Tarboro, NC: 12.3% Have 4 or More Bedrooms](bedrooms-per-home-tarboro-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tarboro-nc>
+- [Bedrooms per Home in Tarentum, PA: 22.7% Have 4 or More Bedrooms](bedrooms-per-home-tarentum-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tarentum-pa>
+- [Bedrooms per Home in Tariffville, CT: 9.1% Have 4 or More Bedrooms](bedrooms-per-home-tariffville-ct.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tariffville-ct>
+- [Bedrooms per Home in Tarkio, MO: 15.4% Have 4 or More Bedrooms](bedrooms-per-home-tarkio-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tarkio-mo>
+- [Bedrooms per Home in Tarpey Village, CA: 21.9% Have 4 or More Bedrooms](bedrooms-per-home-tarpey-village-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tarpey-village-ca>
+- [Bedrooms per Home in Tarpon Springs, FL: 14.4% Have 4 or More Bedrooms](bedrooms-per-home-tarpon-springs-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tarpon-springs-fl>
+- [Bedrooms per Home in Tarrytown, NY: 18.2% Have 4 or More Bedrooms](bedrooms-per-home-tarrytown-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tarrytown-ny>
+- [Bedrooms per Home in Tatum, TX: 16.2% Have 4 or More Bedrooms](bedrooms-per-home-tatum-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tatum-tx>
+- [Bedrooms per Home in Tavares, FL: 12.0% Have 4 or More Bedrooms](bedrooms-per-home-tavares-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tavares-fl>
+- [Bedrooms per Home in Tavernier, FL: 9.1% Have 4 or More Bedrooms](bedrooms-per-home-tavernier-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tavernier-fl>
+- [Bedrooms per Home in Tawas City, MI: 11.7% Have 4 or More Bedrooms](bedrooms-per-home-tawas-city-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tawas-city-mi>
+- [Bedrooms per Home in Taylor, AL: 15.8% Have 4 or More Bedrooms](bedrooms-per-home-taylor-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/taylor-al>
+- [Bedrooms per Home in Taylor, AZ: 29.8% Have 4 or More Bedrooms](bedrooms-per-home-taylor-az.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/taylor-az>
+- [Bedrooms per Home in Taylor Creek, OH: 30.8% Have 4 or More Bedrooms](bedrooms-per-home-taylor-creek-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/taylor-creek-oh>
+- [Bedrooms per Home in Taylor, PA: 22.0% Have 4 or More Bedrooms](bedrooms-per-home-taylor-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/taylor-pa>
+- [Bedrooms per Home in Taylor, TX: 11.5% Have 4 or More Bedrooms](bedrooms-per-home-taylor-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/taylor-tx>
+- [Bedrooms per Home in Taylors Falls, MN: 22.0% Have 4 or More Bedrooms](bedrooms-per-home-taylors-falls-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/taylors-falls-mn>
+- [Bedrooms per Home in Taylorsville, KY: 10.5% Have 4 or More Bedrooms](bedrooms-per-home-taylorsville-ky.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/taylorsville-ky>
+- [Bedrooms per Home in Taylorsville, MS: 13.6% Have 4 or More Bedrooms](bedrooms-per-home-taylorsville-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/taylorsville-ms>
+- [Bedrooms per Home in Taylorsville, NC: 16.7% Have 4 or More Bedrooms](bedrooms-per-home-taylorsville-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/taylorsville-nc>
+- [Bedrooms per Home in Taylorville, IL: 7.8% Have 4 or More Bedrooms](bedrooms-per-home-taylorville-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/taylorville-il>
+- [Bedrooms per Home in Tazewell, TN: 21.7% Have 4 or More Bedrooms](bedrooms-per-home-tazewell-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tazewell-tn>
+- [Bedrooms per Home in Tchula, MS: 12.5% Have 4 or More Bedrooms](bedrooms-per-home-tchula-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tchula-ms>
+- [Bedrooms per Home in Teague, TX: 15.4% Have 4 or More Bedrooms](bedrooms-per-home-teague-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/teague-tx>
+- [Bedrooms per Home in Teaticket, MA: 26.8% Have 4 or More Bedrooms](bedrooms-per-home-teaticket-ma.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/teaticket-ma>
+- [Bedrooms per Home in Tecumseh, MI: 13.7% Have 4 or More Bedrooms](bedrooms-per-home-tecumseh-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tecumseh-mi>
+- [Bedrooms per Home in Tecumseh, NE: 11.0% Have 4 or More Bedrooms](bedrooms-per-home-tecumseh-ne.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tecumseh-ne>
+- [Bedrooms per Home in Tehachapi, CA: 20.0% Have 4 or More Bedrooms](bedrooms-per-home-tehachapi-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tehachapi-ca>
+- [Bedrooms per Home in Tekamah, NE: 20.6% Have 4 or More Bedrooms](bedrooms-per-home-tekamah-ne.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tekamah-ne>
+- [Bedrooms per Home in Telford, PA: 13.3% Have 4 or More Bedrooms](bedrooms-per-home-telford-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/telford-pa>
+- [Bedrooms per Home in Tell City, IN: 12.8% Have 4 or More Bedrooms](bedrooms-per-home-tell-city-in.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tell-city-in>
+- [Bedrooms per Home in Tellico Plains, TN: 14.0% Have 4 or More Bedrooms](bedrooms-per-home-tellico-plains-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tellico-plains-tn>
+- [Bedrooms per Home in Tellico Village, TN: 36.0% Have 4 or More Bedrooms](bedrooms-per-home-tellico-village-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tellico-village-tn>
+- [Bedrooms per Home in Telluride, CO: 18.3% Have 4 or More Bedrooms](bedrooms-per-home-telluride-co.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/telluride-co>
+- [Bedrooms per Home in Temescal Valley, CA: 43.8% Have 4 or More Bedrooms](bedrooms-per-home-temescal-valley-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/temescal-valley-ca>
+- [Bedrooms per Home in Temperance, MI: 26.7% Have 4 or More Bedrooms](bedrooms-per-home-temperance-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/temperance-mi>
+- [Bedrooms per Home in Temple City, CA: 24.3% Have 4 or More Bedrooms](bedrooms-per-home-temple-city-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/temple-city-ca>
+- [Bedrooms per Home in Temple, GA: 29.3% Have 4 or More Bedrooms](bedrooms-per-home-temple-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/temple-ga>
+- [Bedrooms per Home in Temple Hills, MD: 12.8% Have 4 or More Bedrooms](bedrooms-per-home-temple-hills-md.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/temple-hills-md>
+- [Bedrooms per Home in Temple, OK: 7.5% Have 4 or More Bedrooms](bedrooms-per-home-temple-ok.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/temple-ok>
+- [Bedrooms per Home in Temple, PA: 15.7% Have 4 or More Bedrooms](bedrooms-per-home-temple-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/temple-pa>
+- [Bedrooms per Home in Temple Terrace, FL: 19.9% Have 4 or More Bedrooms](bedrooms-per-home-temple-terrace-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/temple-terrace-fl>
+- [Bedrooms per Home in Templeton, CA: 28.2% Have 4 or More Bedrooms](bedrooms-per-home-templeton-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/templeton-ca>
+- [Bedrooms per Home in Ten Mile Run, NJ: 64.6% Have 4 or More Bedrooms](bedrooms-per-home-ten-mile-run-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/ten-mile-run-nj>
+- [Bedrooms per Home in Tenafly, NJ: 56.1% Have 4 or More Bedrooms](bedrooms-per-home-tenafly-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tenafly-nj>
+- [Bedrooms per Home in Tenino, WA: 21.9% Have 4 or More Bedrooms](bedrooms-per-home-tenino-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tenino-wa>
+- [Bedrooms per Home in Tennessee Ridge, TN: 14.0% Have 4 or More Bedrooms](bedrooms-per-home-tennessee-ridge-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tennessee-ridge-tn>
+- [Bedrooms per Home in Tennille, GA: 16.4% Have 4 or More Bedrooms](bedrooms-per-home-tennille-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tennille-ga>
+- [Bedrooms per Home in Tequesta, FL: 14.1% Have 4 or More Bedrooms](bedrooms-per-home-tequesta-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tequesta-fl>
+- [Bedrooms per Home in Terra Alta, WV: 20.5% Have 4 or More Bedrooms](bedrooms-per-home-terra-alta-wv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/terra-alta-wv>
+- [Bedrooms per Home in Terra Bella, CA: 16.3% Have 4 or More Bedrooms](bedrooms-per-home-terra-bella-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/terra-bella-ca>
+- [Bedrooms per Home in Terrace Heights, WA: 15.1% Have 4 or More Bedrooms](bedrooms-per-home-terrace-heights-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/terrace-heights-wa>
+- [Bedrooms per Home in Terrace Park, OH: 63.1% Have 4 or More Bedrooms](bedrooms-per-home-terrace-park-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/terrace-park-oh>
+- [Bedrooms per Home in Terre du Lac, MO: 27.6% Have 4 or More Bedrooms](bedrooms-per-home-terre-du-lac-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/terre-du-lac-mo>
+- [Bedrooms per Home in Terrebonne, OR: 34.9% Have 4 or More Bedrooms](bedrooms-per-home-terrebonne-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/terrebonne-or>
+- [Bedrooms per Home in Terrell Hills, TX: 38.8% Have 4 or More Bedrooms](bedrooms-per-home-terrell-hills-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/terrell-hills-tx>
+- [Bedrooms per Home in Terrell, TX: 14.7% Have 4 or More Bedrooms](bedrooms-per-home-terrell-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/terrell-tx>
+- [Bedrooms per Home in Terry, MS: 19.0% Have 4 or More Bedrooms](bedrooms-per-home-terry-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/terry-ms>
+- [Bedrooms per Home in Terryville, CT: 12.5% Have 4 or More Bedrooms](bedrooms-per-home-terryville-ct.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/terryville-ct>
+- [Bedrooms per Home in Terryville, NY: 33.6% Have 4 or More Bedrooms](bedrooms-per-home-terryville-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/terryville-ny>
+- [Bedrooms per Home in Tesuque, NM: 10.0% Have 4 or More Bedrooms](bedrooms-per-home-tesuque-nm.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tesuque-nm>
+- [Bedrooms per Home in Teton Village, WY: 16.3% Have 4 or More Bedrooms](bedrooms-per-home-teton-village-wy.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/teton-village-wy>
+- [Bedrooms per Home in Teutopolis, IL: 30.2% Have 4 or More Bedrooms](bedrooms-per-home-teutopolis-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/teutopolis-il>
+- [Bedrooms per Home in Texanna, OK: 15.9% Have 4 or More Bedrooms](bedrooms-per-home-texanna-ok.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/texanna-ok>
+- [Bedrooms per Home in Texarkana, TX: 12.9% Have 4 or More Bedrooms](bedrooms-per-home-texarkana-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/texarkana-tx>
+- [Bedrooms per Home in Texas City, TX: 22.7% Have 4 or More Bedrooms](bedrooms-per-home-texas-city-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/texas-city-tx>
+- [Bedrooms per Home in Thayer, MO: 9.8% Have 4 or More Bedrooms](bedrooms-per-home-thayer-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thayer-mo>
+- [Bedrooms per Home in The Acreage, FL: 32.8% Have 4 or More Bedrooms](bedrooms-per-home-the-acreage-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/the-acreage-fl>
+- [Bedrooms per Home in The College of New Jersey, NJ](bedrooms-per-home-the-college-of-new-jersey-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/the-college-of-new-jersey-nj>
+- [Bedrooms per Home in The Colony, TX: 25.3% Have 4 or More Bedrooms](bedrooms-per-home-the-colony-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/the-colony-tx>
+- [Bedrooms per Home in The Crossings, FL: 21.9% Have 4 or More Bedrooms](bedrooms-per-home-the-crossings-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/the-crossings-fl>
+- [Bedrooms per Home in The Escape, PA: 9.6% Have 4 or More Bedrooms](bedrooms-per-home-the-escape-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/the-escape-pa>
+- [Bedrooms per Home in The Galena Territory, IL: 26.1% Have 4 or More Bedrooms](bedrooms-per-home-the-galena-territory-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/the-galena-territory-il>
+- [Bedrooms per Home in The Hammocks, FL: 24.4% Have 4 or More Bedrooms](bedrooms-per-home-the-hammocks-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/the-hammocks-fl>
+- [Bedrooms per Home in The Hideout, PA: 34.3% Have 4 or More Bedrooms](bedrooms-per-home-the-hideout-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/the-hideout-pa>
+- [Bedrooms per Home in The Hills, NJ: 22.6% Have 4 or More Bedrooms](bedrooms-per-home-the-hills-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/the-hills-nj>
+- [Bedrooms per Home in The Hills, TX: 49.5% Have 4 or More Bedrooms](bedrooms-per-home-the-hills-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/the-hills-tx>
+- [Bedrooms per Home in The Homesteads, TX: 25.3% Have 4 or More Bedrooms](bedrooms-per-home-the-homesteads-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/the-homesteads-tx>
+- [Bedrooms per Home in The Lakes, MN: 27.7% Have 4 or More Bedrooms](bedrooms-per-home-the-lakes-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/the-lakes-mn>
+- [Bedrooms per Home in The Meadows, FL: 4.7% Have 4 or More Bedrooms](bedrooms-per-home-the-meadows-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/the-meadows-fl>
+- [Bedrooms per Home in The Plains, OH: 20.0% Have 4 or More Bedrooms](bedrooms-per-home-the-plains-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/the-plains-oh>
+- [Bedrooms per Home in The Ponds, NJ: 1.7% Have 4 or More Bedrooms](bedrooms-per-home-the-ponds-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/the-ponds-nj>
+- [Bedrooms per Home in Theodore, AL: 20.6% Have 4 or More Bedrooms](bedrooms-per-home-theodore-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/theodore-al>
+- [Bedrooms per Home in Theresa, WI: 15.1% Have 4 or More Bedrooms](bedrooms-per-home-theresa-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/theresa-wi>
+- [Bedrooms per Home in Thermal, CA: 1.0% Have 4 or More Bedrooms](bedrooms-per-home-thermal-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thermal-ca>
+- [Bedrooms per Home in Thermalito, CA: 9.8% Have 4 or More Bedrooms](bedrooms-per-home-thermalito-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thermalito-ca>
+- [Bedrooms per Home in Thief River Falls, MN: 19.1% Have 4 or More Bedrooms](bedrooms-per-home-thief-river-falls-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thief-river-falls-mn>
+- [Bedrooms per Home in Thiensville, WI: 20.1% Have 4 or More Bedrooms](bedrooms-per-home-thiensville-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thiensville-wi>
+- [Bedrooms per Home in Thomas, OK: 12.1% Have 4 or More Bedrooms](bedrooms-per-home-thomas-ok.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thomas-ok>
+- [Bedrooms per Home in Thomasboro, IL: 13.1% Have 4 or More Bedrooms](bedrooms-per-home-thomasboro-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thomasboro-il>
+- [Bedrooms per Home in Thomaston, CT: 13.0% Have 4 or More Bedrooms](bedrooms-per-home-thomaston-ct.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thomaston-ct>
+- [Bedrooms per Home in Thomaston, GA: 12.8% Have 4 or More Bedrooms](bedrooms-per-home-thomaston-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thomaston-ga>
+- [Bedrooms per Home in Thomaston, ME: 16.8% Have 4 or More Bedrooms](bedrooms-per-home-thomaston-me.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thomaston-me>
+- [Bedrooms per Home in Thomaston, NY: 47.6% Have 4 or More Bedrooms](bedrooms-per-home-thomaston-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thomaston-ny>
+- [Bedrooms per Home in Thomasville, AL: 18.0% Have 4 or More Bedrooms](bedrooms-per-home-thomasville-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thomasville-al>
+- [Bedrooms per Home in Thomasville, GA: 15.0% Have 4 or More Bedrooms](bedrooms-per-home-thomasville-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thomasville-ga>
+- [Bedrooms per Home in Thompson Falls, MT: 18.3% Have 4 or More Bedrooms](bedrooms-per-home-thompson-falls-mt.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thompson-falls-mt>
+- [Bedrooms per Home in Thompsonville, PA: 48.3% Have 4 or More Bedrooms](bedrooms-per-home-thompsonville-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thompsonville-pa>
+- [Bedrooms per Home in Thomson, GA: 20.5% Have 4 or More Bedrooms](bedrooms-per-home-thomson-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thomson-ga>
+- [Bedrooms per Home in Thonotosassa, FL: 25.2% Have 4 or More Bedrooms](bedrooms-per-home-thonotosassa-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thonotosassa-fl>
+- [Bedrooms per Home in Thoreau, NM: 15.0% Have 4 or More Bedrooms](bedrooms-per-home-thoreau-nm.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thoreau-nm>
+- [Bedrooms per Home in Thorndale, PA: 26.2% Have 4 or More Bedrooms](bedrooms-per-home-thorndale-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thorndale-pa>
+- [Bedrooms per Home in Thorndale, TX: 7.6% Have 4 or More Bedrooms](bedrooms-per-home-thorndale-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thorndale-tx>
+- [Bedrooms per Home in Thornport, OH: 18.9% Have 4 or More Bedrooms](bedrooms-per-home-thornport-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thornport-oh>
+- [Bedrooms per Home in Thornton, IL: 13.5% Have 4 or More Bedrooms](bedrooms-per-home-thornton-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thornton-il>
+- [Bedrooms per Home in Thornville, OH: 28.5% Have 4 or More Bedrooms](bedrooms-per-home-thornville-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thornville-oh>
+- [Bedrooms per Home in Thornwood, NY: 32.5% Have 4 or More Bedrooms](bedrooms-per-home-thornwood-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thornwood-ny>
+- [Bedrooms per Home in Thorofare, NJ: 7.1% Have 4 or More Bedrooms](bedrooms-per-home-thorofare-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thorofare-nj>
+- [Bedrooms per Home in Thorp, WI: 14.0% Have 4 or More Bedrooms](bedrooms-per-home-thorp-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thorp-wi>
+- [Bedrooms per Home in Thorsby, AL: 20.9% Have 4 or More Bedrooms](bedrooms-per-home-thorsby-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thorsby-al>
+- [Bedrooms per Home in Thousand Island Park, NY: 44.2% Have 4 or More Bedrooms](bedrooms-per-home-thousand-island-park-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thousand-island-park-ny>
+- [Bedrooms per Home in Thousand Palms, CA: 11.7% Have 4 or More Bedrooms](bedrooms-per-home-thousand-palms-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thousand-palms-ca>
+- [Bedrooms per Home in Three Forks, MT: 17.1% Have 4 or More Bedrooms](bedrooms-per-home-three-forks-mt.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/three-forks-mt>
+- [Bedrooms per Home in Three Lakes, FL: 26.0% Have 4 or More Bedrooms](bedrooms-per-home-three-lakes-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/three-lakes-fl>
+- [Bedrooms per Home in Three Lakes, WA: 35.8% Have 4 or More Bedrooms](bedrooms-per-home-three-lakes-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/three-lakes-wa>
+- [Bedrooms per Home in Three Oaks, FL: 24.0% Have 4 or More Bedrooms](bedrooms-per-home-three-oaks-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/three-oaks-fl>
+- [Bedrooms per Home in Three Oaks, MI: 16.3% Have 4 or More Bedrooms](bedrooms-per-home-three-oaks-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/three-oaks-mi>
+- [Bedrooms per Home in Three Points, AZ: 23.6% Have 4 or More Bedrooms](bedrooms-per-home-three-points-az.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/three-points-az>
+- [Bedrooms per Home in Three Rivers, CA: 7.4% Have 4 or More Bedrooms](bedrooms-per-home-three-rivers-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/three-rivers-ca>
+- [Bedrooms per Home in Three Rivers, MI: 19.2% Have 4 or More Bedrooms](bedrooms-per-home-three-rivers-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/three-rivers-mi>
+- [Bedrooms per Home in Three Rivers, OR: 17.9% Have 4 or More Bedrooms](bedrooms-per-home-three-rivers-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/three-rivers-or>
+- [Bedrooms per Home in Three Rivers, TX: 4.8% Have 4 or More Bedrooms](bedrooms-per-home-three-rivers-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/three-rivers-tx>
+- [Bedrooms per Home in Three Way, TN: 25.0% Have 4 or More Bedrooms](bedrooms-per-home-three-way-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/three-way-tn>
+- [Bedrooms per Home in Throop, PA: 10.1% Have 4 or More Bedrooms](bedrooms-per-home-throop-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/throop-pa>
+- [Bedrooms per Home in Thruston, KY: 1.8% Have 4 or More Bedrooms](bedrooms-per-home-thruston-ky.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thruston-ky>
+- [Bedrooms per Home in Thunder Mountain, NM: 24.2% Have 4 or More Bedrooms](bedrooms-per-home-thunder-mountain-nm.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thunder-mountain-nm>
+- [Bedrooms per Home in Thunderbird Bay, TX: 5.1% Have 4 or More Bedrooms](bedrooms-per-home-thunderbird-bay-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thunderbird-bay-tx>
+- [Bedrooms per Home in Thunderbolt, GA: 9.9% Have 4 or More Bedrooms](bedrooms-per-home-thunderbolt-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thunderbolt-ga>
+- [Bedrooms per Home in Thurmont, MD: 32.6% Have 4 or More Bedrooms](bedrooms-per-home-thurmont-md.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/thurmont-md>
+- [Bedrooms per Home in Tiburon, CA: 40.2% Have 4 or More Bedrooms](bedrooms-per-home-tiburon-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tiburon-ca>
+- [Bedrooms per Home in Tice, FL: 9.7% Have 4 or More Bedrooms](bedrooms-per-home-tice-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tice-fl>
+- [Bedrooms per Home in Tichigan, WI: 32.5% Have 4 or More Bedrooms](bedrooms-per-home-tichigan-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tichigan-wi>
+- [Bedrooms per Home in Ticonderoga, NY: 20.1% Have 4 or More Bedrooms](bedrooms-per-home-ticonderoga-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/ticonderoga-ny>
+- [Bedrooms per Home in Tidmore Bend, AL: 13.3% Have 4 or More Bedrooms](bedrooms-per-home-tidmore-bend-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tidmore-bend-al>
+- [Bedrooms per Home in Tierra Verde, FL: 21.2% Have 4 or More Bedrooms](bedrooms-per-home-tierra-verde-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tierra-verde-fl>
+- [Bedrooms per Home in Tieton, WA: 20.4% Have 4 or More Bedrooms](bedrooms-per-home-tieton-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tieton-wa>
+- [Bedrooms per Home in Tiffin, OH: 11.9% Have 4 or More Bedrooms](bedrooms-per-home-tiffin-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tiffin-oh>
+- [Bedrooms per Home in Tifton, GA: 11.2% Have 4 or More Bedrooms](bedrooms-per-home-tifton-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tifton-ga>
+- [Bedrooms per Home in Tiger Point, FL: 32.0% Have 4 or More Bedrooms](bedrooms-per-home-tiger-point-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tiger-point-fl>
+- [Bedrooms per Home in Tiki Island, TX: 30.0% Have 4 or More Bedrooms](bedrooms-per-home-tiki-island-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tiki-island-tx>
+- [Bedrooms per Home in Tilghman Island, MD: 11.5% Have 4 or More Bedrooms](bedrooms-per-home-tilghman-island-md.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tilghman-island-md>
+- [Bedrooms per Home in Tillamook, OR: 17.2% Have 4 or More Bedrooms](bedrooms-per-home-tillamook-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tillamook-or>
+- [Bedrooms per Home in Tillson, NY: 26.2% Have 4 or More Bedrooms](bedrooms-per-home-tillson-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tillson-ny>
+- [Bedrooms per Home in Tilton, IL: 7.3% Have 4 or More Bedrooms](bedrooms-per-home-tilton-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tilton-il>
+- [Bedrooms per Home in Tiltonsville, OH: 10.8% Have 4 or More Bedrooms](bedrooms-per-home-tiltonsville-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tiltonsville-oh>
+- [Bedrooms per Home in Timber Lakes, UT: 62.9% Have 4 or More Bedrooms](bedrooms-per-home-timber-lakes-ut.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/timber-lakes-ut>
+- [Bedrooms per Home in Timberlake, VA: 18.4% Have 4 or More Bedrooms](bedrooms-per-home-timberlake-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/timberlake-va>
+- [Bedrooms per Home in Timberline-Fernwood, AZ: 38.0% Have 4 or More Bedrooms](bedrooms-per-home-timberline-fernwood-az.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/timberline-fernwood-az>
+- [Bedrooms per Home in Timberville, VA: 13.9% Have 4 or More Bedrooms](bedrooms-per-home-timberville-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/timberville-va>
+- [Bedrooms per Home in Timberwood Park, TX: 56.5% Have 4 or More Bedrooms](bedrooms-per-home-timberwood-park-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/timberwood-park-tx>
+- [Bedrooms per Home in Timnath, CO: 57.4% Have 4 or More Bedrooms](bedrooms-per-home-timnath-co.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/timnath-co>
+- [Bedrooms per Home in Timonium, MD: 33.2% Have 4 or More Bedrooms](bedrooms-per-home-timonium-md.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/timonium-md>
+- [Bedrooms per Home in Timpson, TX: 6.2% Have 4 or More Bedrooms](bedrooms-per-home-timpson-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/timpson-tx>
+- [Bedrooms per Home in Tinton Falls, NJ: 23.1% Have 4 or More Bedrooms](bedrooms-per-home-tinton-falls-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tinton-falls-nj>
+- [Bedrooms per Home in Tioga Terrace, NY: 59.7% Have 4 or More Bedrooms](bedrooms-per-home-tioga-terrace-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tioga-terrace-ny>
+- [Bedrooms per Home in Tioga, TX: 8.3% Have 4 or More Bedrooms](bedrooms-per-home-tioga-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tioga-tx>
+- [Bedrooms per Home in Tipp City, OH: 27.5% Have 4 or More Bedrooms](bedrooms-per-home-tipp-city-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tipp-city-oh>
+- [Bedrooms per Home in Tipton, CA: 8.6% Have 4 or More Bedrooms](bedrooms-per-home-tipton-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tipton-ca>
+- [Bedrooms per Home in Tipton, IA: 23.5% Have 4 or More Bedrooms](bedrooms-per-home-tipton-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tipton-ia>
+- [Bedrooms per Home in Tipton, IN: 19.2% Have 4 or More Bedrooms](bedrooms-per-home-tipton-in.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tipton-in>
+- [Bedrooms per Home in Tipton, MO: 12.1% Have 4 or More Bedrooms](bedrooms-per-home-tipton-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tipton-mo>
+- [Bedrooms per Home in Tiptonville, TN: 17.0% Have 4 or More Bedrooms](bedrooms-per-home-tiptonville-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tiptonville-tn>
+- [Bedrooms per Home in Tishomingo, OK: 14.2% Have 4 or More Bedrooms](bedrooms-per-home-tishomingo-ok.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tishomingo-ok>
+- [Bedrooms per Home in Titusville, FL: 21.3% Have 4 or More Bedrooms](bedrooms-per-home-titusville-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/titusville-fl>
+- [Bedrooms per Home in Titusville, PA: 16.9% Have 4 or More Bedrooms](bedrooms-per-home-titusville-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/titusville-pa>
+- [Bedrooms per Home in Tivoli, NY: 8.4% Have 4 or More Bedrooms](bedrooms-per-home-tivoli-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tivoli-ny>
+- [Bedrooms per Home in Toast, NC: 6.4% Have 4 or More Bedrooms](bedrooms-per-home-toast-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/toast-nc>
+- [Bedrooms per Home in Tobaccoville, NC: 17.7% Have 4 or More Bedrooms](bedrooms-per-home-tobaccoville-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tobaccoville-nc>
+- [Bedrooms per Home in Toccoa, GA: 20.5% Have 4 or More Bedrooms](bedrooms-per-home-toccoa-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/toccoa-ga>
+- [Bedrooms per Home in Toftrees, PA: 9.6% Have 4 or More Bedrooms](bedrooms-per-home-toftrees-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/toftrees-pa>
+- [Bedrooms per Home in Tok, AK: 15.7% Have 4 or More Bedrooms](bedrooms-per-home-tok-ak.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tok-ak>
+- [Bedrooms per Home in Tokeneke, CT: 80.0% Have 4 or More Bedrooms](bedrooms-per-home-tokeneke-ct.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tokeneke-ct>
+- [Bedrooms per Home in Toledo, IA: 19.3% Have 4 or More Bedrooms](bedrooms-per-home-toledo-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/toledo-ia>
+- [Bedrooms per Home in Toledo, IL: 11.8% Have 4 or More Bedrooms](bedrooms-per-home-toledo-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/toledo-il>
+- [Bedrooms per Home in Toledo, OR: 11.6% Have 4 or More Bedrooms](bedrooms-per-home-toledo-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/toledo-or>
+- [Bedrooms per Home in Tolleson, AZ: 8.5% Have 4 or More Bedrooms](bedrooms-per-home-tolleson-az.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tolleson-az>
+- [Bedrooms per Home in Tolono, IL: 18.4% Have 4 or More Bedrooms](bedrooms-per-home-tolono-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tolono-il>
+- [Bedrooms per Home in Toluca, IL: 15.5% Have 4 or More Bedrooms](bedrooms-per-home-toluca-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/toluca-il>
+- [Bedrooms per Home in Tomah, WI: 11.9% Have 4 or More Bedrooms](bedrooms-per-home-tomah-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tomah-wi>
+- [Bedrooms per Home in Tomahawk, WI: 15.4% Have 4 or More Bedrooms](bedrooms-per-home-tomahawk-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tomahawk-wi>
+- [Bedrooms per Home in Tomball, TX: 26.4% Have 4 or More Bedrooms](bedrooms-per-home-tomball-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tomball-tx>
+- [Bedrooms per Home in Tombstone, AZ: 11.4% Have 4 or More Bedrooms](bedrooms-per-home-tombstone-az.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tombstone-az>
+- [Bedrooms per Home in Tome, NM: 16.0% Have 4 or More Bedrooms](bedrooms-per-home-tome-nm.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tome-nm>
+- [Bedrooms per Home in Tompkinsville, KY: 13.4% Have 4 or More Bedrooms](bedrooms-per-home-tompkinsville-ky.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tompkinsville-ky>
+- [Bedrooms per Home in Tonasket, WA: 4.2% Have 4 or More Bedrooms](bedrooms-per-home-tonasket-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tonasket-wa>
+- [Bedrooms per Home in Tonawanda, NY: 15.7% Have 4 or More Bedrooms](bedrooms-per-home-tonawanda-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tonawanda-ny>
+- [Bedrooms per Home in Tonka Bay, MN: 43.1% Have 4 or More Bedrooms](bedrooms-per-home-tonka-bay-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tonka-bay-mn>
+- [Bedrooms per Home in Tonkawa, OK: 14.1% Have 4 or More Bedrooms](bedrooms-per-home-tonkawa-ok.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tonkawa-ok>
+- [Bedrooms per Home in Tool, TX: 13.4% Have 4 or More Bedrooms](bedrooms-per-home-tool-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tool-tx>
+- [Bedrooms per Home in Topanga, CA: 26.6% Have 4 or More Bedrooms](bedrooms-per-home-topanga-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/topanga-ca>
+- [Bedrooms per Home in Topaz Ranch Estates, NV: 8.6% Have 4 or More Bedrooms](bedrooms-per-home-topaz-ranch-estates-nv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/topaz-ranch-estates-nv>
+- [Bedrooms per Home in Toppenish, WA: 23.6% Have 4 or More Bedrooms](bedrooms-per-home-toppenish-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/toppenish-wa>
+- [Bedrooms per Home in Toppers, OK: 11.2% Have 4 or More Bedrooms](bedrooms-per-home-toppers-ok.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/toppers-ok>
+- [Bedrooms per Home in Topsail Beach, NC: 45.3% Have 4 or More Bedrooms](bedrooms-per-home-topsail-beach-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/topsail-beach-nc>
+- [Bedrooms per Home in Topsfield, MA: 37.6% Have 4 or More Bedrooms](bedrooms-per-home-topsfield-ma.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/topsfield-ma>
+- [Bedrooms per Home in Topton, PA: 13.5% Have 4 or More Bedrooms](bedrooms-per-home-topton-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/topton-pa>
+- [Bedrooms per Home in Toquerville, UT: 47.1% Have 4 or More Bedrooms](bedrooms-per-home-toquerville-ut.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/toquerville-ut>
+- [Bedrooms per Home in Toro Canyon, CA: 25.7% Have 4 or More Bedrooms](bedrooms-per-home-toro-canyon-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/toro-canyon-ca>
+- [Bedrooms per Home in Toronto, OH: 17.0% Have 4 or More Bedrooms](bedrooms-per-home-toronto-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/toronto-oh>
+- [Bedrooms per Home in Totowa, NJ: 22.9% Have 4 or More Bedrooms](bedrooms-per-home-totowa-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/totowa-nj>
+- [Bedrooms per Home in Toulon, IL: 27.8% Have 4 or More Bedrooms](bedrooms-per-home-toulon-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/toulon-il>
+- [Bedrooms per Home in Towaco, NJ: 66.1% Have 4 or More Bedrooms](bedrooms-per-home-towaco-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/towaco-nj>
+- [Bedrooms per Home in Towamensing Trails, PA: 17.1% Have 4 or More Bedrooms](bedrooms-per-home-towamensing-trails-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/towamensing-trails-pa>
+- [Bedrooms per Home in Towanda, KS: 22.2% Have 4 or More Bedrooms](bedrooms-per-home-towanda-ks.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/towanda-ks>
+- [Bedrooms per Home in Towanda, PA: 22.8% Have 4 or More Bedrooms](bedrooms-per-home-towanda-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/towanda-pa>
+- [Bedrooms per Home in Tower City, PA: 28.7% Have 4 or More Bedrooms](bedrooms-per-home-tower-city-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tower-city-pa>
+- [Bedrooms per Home in Town and Country, WA: 33.0% Have 4 or More Bedrooms](bedrooms-per-home-town-and-country-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/town-and-country-wa>
+- [Bedrooms per Home in Town Line, NY: 37.8% Have 4 or More Bedrooms](bedrooms-per-home-town-line-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/town-line-ny>
+- [Bedrooms per Home in Town of Pecos, TX: 18.2% Have 4 or More Bedrooms](bedrooms-per-home-town-of-pecos-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/town-of-pecos-tx>
+- [Bedrooms per Home in Townsend, DE: 78.5% Have 4 or More Bedrooms](bedrooms-per-home-townsend-de.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/townsend-de>
+- [Bedrooms per Home in Townsend, MT: 12.7% Have 4 or More Bedrooms](bedrooms-per-home-townsend-mt.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/townsend-mt>
+- [Bedrooms per Home in Tracy, CA: 43.3% Have 4 or More Bedrooms](bedrooms-per-home-tracy-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tracy-ca>
+- [Bedrooms per Home in Tracy City, TN: 13.4% Have 4 or More Bedrooms](bedrooms-per-home-tracy-city-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tracy-city-tn>
+- [Bedrooms per Home in Tracy, MN: 17.6% Have 4 or More Bedrooms](bedrooms-per-home-tracy-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tracy-mn>
+- [Bedrooms per Home in Tracyton, WA: 34.2% Have 4 or More Bedrooms](bedrooms-per-home-tracyton-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tracyton-wa>
+- [Bedrooms per Home in Traer, IA: 12.4% Have 4 or More Bedrooms](bedrooms-per-home-traer-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/traer-ia>
+- [Bedrooms per Home in Trafalgar, IN: 22.5% Have 4 or More Bedrooms](bedrooms-per-home-trafalgar-in.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/trafalgar-in>
+- [Bedrooms per Home in Trafford, PA: 13.3% Have 4 or More Bedrooms](bedrooms-per-home-trafford-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/trafford-pa>
+- [Bedrooms per Home in Trail Creek, IN: 21.2% Have 4 or More Bedrooms](bedrooms-per-home-trail-creek-in.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/trail-creek-in>
+- [Bedrooms per Home in Trainer, PA: 7.3% Have 4 or More Bedrooms](bedrooms-per-home-trainer-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/trainer-pa>
+- [Bedrooms per Home in Trappe, PA: 29.2% Have 4 or More Bedrooms](bedrooms-per-home-trappe-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/trappe-pa>
+- [Bedrooms per Home in Trapper Creek, AK: 0.9% Have 4 or More Bedrooms](bedrooms-per-home-trapper-creek-ak.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/trapper-creek-ak>
+- [Bedrooms per Home in Travelers Rest, SC: 20.3% Have 4 or More Bedrooms](bedrooms-per-home-travelers-rest-sc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/travelers-rest-sc>
+- [Bedrooms per Home in Traverse City, MI: 20.4% Have 4 or More Bedrooms](bedrooms-per-home-traverse-city-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/traverse-city-mi>
+- [Bedrooms per Home in Travis Ranch, TX: 68.2% Have 4 or More Bedrooms](bedrooms-per-home-travis-ranch-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/travis-ranch-tx>
+- [Bedrooms per Home in Treasure Island, FL: 10.2% Have 4 or More Bedrooms](bedrooms-per-home-treasure-island-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/treasure-island-fl>
+- [Bedrooms per Home in Treasure Lake, PA: 51.3% Have 4 or More Bedrooms](bedrooms-per-home-treasure-lake-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/treasure-lake-pa>
+- [Bedrooms per Home in Tremont, IL: 18.2% Have 4 or More Bedrooms](bedrooms-per-home-tremont-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tremont-il>
+- [Bedrooms per Home in Tremont, PA: 22.1% Have 4 or More Bedrooms](bedrooms-per-home-tremont-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tremont-pa>
+- [Bedrooms per Home in Trempealeau, WI: 13.4% Have 4 or More Bedrooms](bedrooms-per-home-trempealeau-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/trempealeau-wi>
+- [Bedrooms per Home in Trent Woods, NC: 38.9% Have 4 or More Bedrooms](bedrooms-per-home-trent-woods-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/trent-woods-nc>
+- [Bedrooms per Home in Trenton, FL: 5.3% Have 4 or More Bedrooms](bedrooms-per-home-trenton-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/trenton-fl>
+- [Bedrooms per Home in Trenton, GA: 11.7% Have 4 or More Bedrooms](bedrooms-per-home-trenton-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/trenton-ga>
+- [Bedrooms per Home in Trenton, IL: 12.1% Have 4 or More Bedrooms](bedrooms-per-home-trenton-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/trenton-il>
+- [Bedrooms per Home in Trenton, MI: 16.6% Have 4 or More Bedrooms](bedrooms-per-home-trenton-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/trenton-mi>
+- [Bedrooms per Home in Trenton, MO: 17.4% Have 4 or More Bedrooms](bedrooms-per-home-trenton-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/trenton-mo>
+- [Bedrooms per Home in Trenton, OH: 22.2% Have 4 or More Bedrooms](bedrooms-per-home-trenton-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/trenton-oh>
+- [Bedrooms per Home in Trenton, TN: 8.6% Have 4 or More Bedrooms](bedrooms-per-home-trenton-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/trenton-tn>
+- [Bedrooms per Home in Tres Arroyos, NM: 11.1% Have 4 or More Bedrooms](bedrooms-per-home-tres-arroyos-nm.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tres-arroyos-nm>
+- [Bedrooms per Home in Trevorton, PA: 22.0% Have 4 or More Bedrooms](bedrooms-per-home-trevorton-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/trevorton-pa>
+- [Bedrooms per Home in Trevose, PA: 21.9% Have 4 or More Bedrooms](bedrooms-per-home-trevose-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/trevose-pa>
+- [Bedrooms per Home in Tri-City, OR: 18.1% Have 4 or More Bedrooms](bedrooms-per-home-tri-city-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tri-city-or>
+- [Bedrooms per Home in Tri-Lakes, IN: 11.2% Have 4 or More Bedrooms](bedrooms-per-home-tri-lakes-in.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tri-lakes-in>
+- [Bedrooms per Home in Triana, AL: 26.8% Have 4 or More Bedrooms](bedrooms-per-home-triana-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/triana-al>
+- [Bedrooms per Home in Triangle, VA: 51.7% Have 4 or More Bedrooms](bedrooms-per-home-triangle-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/triangle-va>
+- [Bedrooms per Home in Trinidad, CO: 17.4% Have 4 or More Bedrooms](bedrooms-per-home-trinidad-co.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/trinidad-co>
+- [Bedrooms per Home in Trinity, AL: 26.9% Have 4 or More Bedrooms](bedrooms-per-home-trinity-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/trinity-al>
+- [Bedrooms per Home in Trinity, FL: 42.3% Have 4 or More Bedrooms](bedrooms-per-home-trinity-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/trinity-fl>
+- [Bedrooms per Home in Trinity, NC: 20.3% Have 4 or More Bedrooms](bedrooms-per-home-trinity-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/trinity-nc>
+- [Bedrooms per Home in Trinity, TX: 12.7% Have 4 or More Bedrooms](bedrooms-per-home-trinity-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/trinity-tx>
+- [Bedrooms per Home in Trion, GA: 18.9% Have 4 or More Bedrooms](bedrooms-per-home-trion-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/trion-ga>
+- [Bedrooms per Home in Tripoli, IA: 30.3% Have 4 or More Bedrooms](bedrooms-per-home-tripoli-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tripoli-ia>
+- [Bedrooms per Home in Trooper, PA: 50.8% Have 4 or More Bedrooms](bedrooms-per-home-trooper-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/trooper-pa>
+- [Bedrooms per Home in Trophy Club, TX: 69.4% Have 4 or More Bedrooms](bedrooms-per-home-trophy-club-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/trophy-club-tx>
+- [Bedrooms per Home in Tropical Park, FL: 28.7% Have 4 or More Bedrooms](bedrooms-per-home-tropical-park-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tropical-park-fl>
+- [Bedrooms per Home in Trotwood, OH: 15.1% Have 4 or More Bedrooms](bedrooms-per-home-trotwood-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/trotwood-oh>
+- [Bedrooms per Home in Troup, TX: 13.9% Have 4 or More Bedrooms](bedrooms-per-home-troup-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/troup-tx>
+- [Bedrooms per Home in Troutman, NC: 40.4% Have 4 or More Bedrooms](bedrooms-per-home-troutman-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/troutman-nc>
+- [Bedrooms per Home in Trowbridge Park, MI: 10.8% Have 4 or More Bedrooms](bedrooms-per-home-trowbridge-park-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/trowbridge-park-mi>
+- [Bedrooms per Home in Troy Hills, NJ: 61.8% Have 4 or More Bedrooms](bedrooms-per-home-troy-hills-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/troy-hills-nj>
+- [Bedrooms per Home in Troy, IL: 30.0% Have 4 or More Bedrooms](bedrooms-per-home-troy-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/troy-il>
+- [Bedrooms per Home in Troy, MO: 15.0% Have 4 or More Bedrooms](bedrooms-per-home-troy-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/troy-mo>
+- [Bedrooms per Home in Troy, NC: 8.1% Have 4 or More Bedrooms](bedrooms-per-home-troy-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/troy-nc>
+- [Bedrooms per Home in Troy, PA: 14.5% Have 4 or More Bedrooms](bedrooms-per-home-troy-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/troy-pa>
+- [Bedrooms per Home in Troy, TN: 4.7% Have 4 or More Bedrooms](bedrooms-per-home-troy-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/troy-tn>
+- [Bedrooms per Home in Troy, TX: 25.0% Have 4 or More Bedrooms](bedrooms-per-home-troy-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/troy-tx>
+- [Bedrooms per Home in Truckee, CA: 25.3% Have 4 or More Bedrooms](bedrooms-per-home-truckee-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/truckee-ca>
+- [Bedrooms per Home in Trucksville, PA: 27.3% Have 4 or More Bedrooms](bedrooms-per-home-trucksville-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/trucksville-pa>
+- [Bedrooms per Home in Truman, MN: 28.4% Have 4 or More Bedrooms](bedrooms-per-home-truman-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/truman-mn>
+- [Bedrooms per Home in Trumansburg, NY: 22.2% Have 4 or More Bedrooms](bedrooms-per-home-trumansburg-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/trumansburg-ny>
+- [Bedrooms per Home in Tryon, NC: 12.5% Have 4 or More Bedrooms](bedrooms-per-home-tryon-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tryon-nc>
+- [Bedrooms per Home in Tuba City, AZ: 14.0% Have 4 or More Bedrooms](bedrooms-per-home-tuba-city-az.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tuba-city-az>
+- [Bedrooms per Home in Tuckahoe, NY: 34.5% Have 4 or More Bedrooms](bedrooms-per-home-tuckahoe-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tuckahoe-ny>
+- [Bedrooms per Home in Tuckahoe, NY: 10.5% Have 4 or More Bedrooms](bedrooms-per-home-tuckahoe-ny-3675583.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tuckahoe-ny-3675583>
+- [Bedrooms per Home in Tuckerman, AR: 11.8% Have 4 or More Bedrooms](bedrooms-per-home-tuckerman-ar.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tuckerman-ar>
+- [Bedrooms per Home in Tuckerton, NJ: 17.6% Have 4 or More Bedrooms](bedrooms-per-home-tuckerton-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tuckerton-nj>
+- [Bedrooms per Home in Tucson Estates, AZ: 13.7% Have 4 or More Bedrooms](bedrooms-per-home-tucson-estates-az.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tucson-estates-az>
+- [Bedrooms per Home in Tucson Mountains, AZ: 30.1% Have 4 or More Bedrooms](bedrooms-per-home-tucson-mountains-az.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tucson-mountains-az>
+- [Bedrooms per Home in Tukwila, WA: 14.2% Have 4 or More Bedrooms](bedrooms-per-home-tukwila-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tukwila-wa>
+- [Bedrooms per Home in Tulare, CA: 22.4% Have 4 or More Bedrooms](bedrooms-per-home-tulare-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tulare-ca>
+- [Bedrooms per Home in Tularosa, NM: 13.3% Have 4 or More Bedrooms](bedrooms-per-home-tularosa-nm.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tularosa-nm>
+- [Bedrooms per Home in Tulia, TX: 11.7% Have 4 or More Bedrooms](bedrooms-per-home-tulia-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tulia-tx>
+- [Bedrooms per Home in Tullytown, PA: 21.9% Have 4 or More Bedrooms](bedrooms-per-home-tullytown-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tullytown-pa>
+- [Bedrooms per Home in Tumbling Shoals, AR: 13.9% Have 4 or More Bedrooms](bedrooms-per-home-tumbling-shoals-ar.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tumbling-shoals-ar>
+- [Bedrooms per Home in Tunica, MS: 17.0% Have 4 or More Bedrooms](bedrooms-per-home-tunica-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tunica-ms>
+- [Bedrooms per Home in Tunkhannock, PA: 28.7% Have 4 or More Bedrooms](bedrooms-per-home-tunkhannock-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tunkhannock-pa>
+- [Bedrooms per Home in Tuolumne City, CA: 24.2% Have 4 or More Bedrooms](bedrooms-per-home-tuolumne-city-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tuolumne-city-ca>
+- [Bedrooms per Home in Tupper Lake, NY: 12.9% Have 4 or More Bedrooms](bedrooms-per-home-tupper-lake-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tupper-lake-ny>
+- [Bedrooms per Home in Turlock, CA: 22.1% Have 4 or More Bedrooms](bedrooms-per-home-turlock-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/turlock-ca>
+- [Bedrooms per Home in Turner, OR: 26.9% Have 4 or More Bedrooms](bedrooms-per-home-turner-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/turner-or>
+- [Bedrooms per Home in Turners Falls, MA: 14.1% Have 4 or More Bedrooms](bedrooms-per-home-turners-falls-ma.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/turners-falls-ma>
+- [Bedrooms per Home in Turtle Lake, WI: 8.4% Have 4 or More Bedrooms](bedrooms-per-home-turtle-lake-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/turtle-lake-wi>
+- [Bedrooms per Home in Tuscarawas, OH: 15.0% Have 4 or More Bedrooms](bedrooms-per-home-tuscarawas-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tuscarawas-oh>
+- [Bedrooms per Home in Tuscola, IL: 18.5% Have 4 or More Bedrooms](bedrooms-per-home-tuscola-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tuscola-il>
+- [Bedrooms per Home in Tusculum, TN: 16.1% Have 4 or More Bedrooms](bedrooms-per-home-tusculum-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tusculum-tn>
+- [Bedrooms per Home in Tuscumbia, AL: 21.5% Have 4 or More Bedrooms](bedrooms-per-home-tuscumbia-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tuscumbia-al>
+- [Bedrooms per Home in Tuskegee, AL: 19.6% Have 4 or More Bedrooms](bedrooms-per-home-tuskegee-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tuskegee-al>
+- [Bedrooms per Home in Tustin, CA: 21.0% Have 4 or More Bedrooms](bedrooms-per-home-tustin-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tustin-ca>
+- [Bedrooms per Home in Tutwiler, MS: 18.2% Have 4 or More Bedrooms](bedrooms-per-home-tutwiler-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tutwiler-ms>
+- [Bedrooms per Home in Tuxedo, NY: 25.9% Have 4 or More Bedrooms](bedrooms-per-home-tuxedo-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tuxedo-ny>
+- [Bedrooms per Home in Twain Harte, CA: 30.6% Have 4 or More Bedrooms](bedrooms-per-home-twain-harte-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/twain-harte-ca>
+- [Bedrooms per Home in Twentynine Palms, CA: 9.8% Have 4 or More Bedrooms](bedrooms-per-home-twentynine-palms-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/twentynine-palms-ca>
+- [Bedrooms per Home in Twin City, GA: 15.9% Have 4 or More Bedrooms](bedrooms-per-home-twin-city-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/twin-city-ga>
+- [Bedrooms per Home in Twin Grove, IL: 42.2% Have 4 or More Bedrooms](bedrooms-per-home-twin-grove-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/twin-grove-il>
+- [Bedrooms per Home in Twin Lake, MI: 34.0% Have 4 or More Bedrooms](bedrooms-per-home-twin-lake-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/twin-lake-mi>
+- [Bedrooms per Home in Twin Lakes CDP (Adams County), CO](bedrooms-per-home-twin-lakes-cdp-adams-county-co.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/twin-lakes-cdp-adams-county-co>
+- [Bedrooms per Home in Twin Lakes CDP (Santa Cruz County), CA](bedrooms-per-home-twin-lakes-cdp-santa-cruz-county-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/twin-lakes-cdp-santa-cruz-county-ca>
+- [Bedrooms per Home in Twin Lakes, VA: 24.6% Have 4 or More Bedrooms](bedrooms-per-home-twin-lakes-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/twin-lakes-va>
+- [Bedrooms per Home in Twin Lakes, WI: 18.6% Have 4 or More Bedrooms](bedrooms-per-home-twin-lakes-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/twin-lakes-wi>
+- [Bedrooms per Home in Twin Rivers, NJ: 7.7% Have 4 or More Bedrooms](bedrooms-per-home-twin-rivers-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/twin-rivers-nj>
+- [Bedrooms per Home in Twinsburg, OH: 35.8% Have 4 or More Bedrooms](bedrooms-per-home-twinsburg-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/twinsburg-oh>
+- [Bedrooms per Home in Twisp, WA: 2.8% Have 4 or More Bedrooms](bedrooms-per-home-twisp-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/twisp-wa>
+- [Bedrooms per Home in Two Harbors, MN: 26.1% Have 4 or More Bedrooms](bedrooms-per-home-two-harbors-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/two-harbors-mn>
+- [Bedrooms per Home in Two Rivers, WI: 14.0% Have 4 or More Bedrooms](bedrooms-per-home-two-rivers-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/two-rivers-wi>
+- [Bedrooms per Home in Tybee Island, GA: 22.7% Have 4 or More Bedrooms](bedrooms-per-home-tybee-island-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tybee-island-ga>
+- [Bedrooms per Home in Tyler Run, PA: 14.5% Have 4 or More Bedrooms](bedrooms-per-home-tyler-run-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tyler-run-pa>
+- [Bedrooms per Home in Tylertown, MS: 11.1% Have 4 or More Bedrooms](bedrooms-per-home-tylertown-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tylertown-ms>
+- [Bedrooms per Home in Tyndall, SD: 24.8% Have 4 or More Bedrooms](bedrooms-per-home-tyndall-sd.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tyndall-sd>
+- [Bedrooms per Home in Tyro, NC: 15.0% Have 4 or More Bedrooms](bedrooms-per-home-tyro-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tyro-nc>
+- [Bedrooms per Home in Tyrone, PA: 18.7% Have 4 or More Bedrooms](bedrooms-per-home-tyrone-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/tyrone-pa>
+- [Bedrooms per Home in Ucon, ID: 53.4% Have 4 or More Bedrooms](bedrooms-per-home-ucon-id.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/ucon-id>
+- [Bedrooms per Home in Uhland, TX: 26.1% Have 4 or More Bedrooms](bedrooms-per-home-uhland-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/uhland-tx>
+- [Bedrooms per Home in Uhrichsville, OH: 9.4% Have 4 or More Bedrooms](bedrooms-per-home-uhrichsville-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/uhrichsville-oh>
+- [Bedrooms per Home in Uintah, UT: 60.1% Have 4 or More Bedrooms](bedrooms-per-home-uintah-ut.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/uintah-ut>
+- [Bedrooms per Home in Ukiah, CA: 6.9% Have 4 or More Bedrooms](bedrooms-per-home-ukiah-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/ukiah-ca>
+- [Bedrooms per Home in Ulysses, KS: 23.3% Have 4 or More Bedrooms](bedrooms-per-home-ulysses-ks.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/ulysses-ks>
+- [Bedrooms per Home in Umatilla, FL: 6.9% Have 4 or More Bedrooms](bedrooms-per-home-umatilla-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/umatilla-fl>
+- [Bedrooms per Home in Umatilla, OR: 9.5% Have 4 or More Bedrooms](bedrooms-per-home-umatilla-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/umatilla-or>
+- [Bedrooms per Home in Unadilla, GA: 8.4% Have 4 or More Bedrooms](bedrooms-per-home-unadilla-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/unadilla-ga>
+- [Bedrooms per Home in Unadilla, NY: 29.8% Have 4 or More Bedrooms](bedrooms-per-home-unadilla-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/unadilla-ny>
+- [Bedrooms per Home in Underwood-Petersville, AL: 10.5% Have 4 or More Bedrooms](bedrooms-per-home-underwood-petersville-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/underwood-petersville-al>
+- [Bedrooms per Home in Unicoi, TN: 11.7% Have 4 or More Bedrooms](bedrooms-per-home-unicoi-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/unicoi-tn>
+- [Bedrooms per Home in Union Beach, NJ: 42.5% Have 4 or More Bedrooms](bedrooms-per-home-union-beach-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/union-beach-nj>
+- [Bedrooms per Home in Union Bridge, MD: 16.0% Have 4 or More Bedrooms](bedrooms-per-home-union-bridge-md.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/union-bridge-md>
+- [Bedrooms per Home in Union City, CA: 36.9% Have 4 or More Bedrooms](bedrooms-per-home-union-city-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/union-city-ca>
+- [Bedrooms per Home in Union City, IN: 24.2% Have 4 or More Bedrooms](bedrooms-per-home-union-city-in.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/union-city-in>
+- [Bedrooms per Home in Union City, MI: 23.0% Have 4 or More Bedrooms](bedrooms-per-home-union-city-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/union-city-mi>
+- [Bedrooms per Home in Union City, OH: 15.2% Have 4 or More Bedrooms](bedrooms-per-home-union-city-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/union-city-oh>
+- [Bedrooms per Home in Union City, OK: 17.2% Have 4 or More Bedrooms](bedrooms-per-home-union-city-ok.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/union-city-ok>
+- [Bedrooms per Home in Union City, PA: 17.4% Have 4 or More Bedrooms](bedrooms-per-home-union-city-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/union-city-pa>
+- [Bedrooms per Home in Union City, TN: 18.3% Have 4 or More Bedrooms](bedrooms-per-home-union-city-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/union-city-tn>
+- [Bedrooms per Home in Union Grove, WI: 13.2% Have 4 or More Bedrooms](bedrooms-per-home-union-grove-wi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/union-grove-wi>
+- [Bedrooms per Home in Union Hall, VA: 31.7% Have 4 or More Bedrooms](bedrooms-per-home-union-hall-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/union-hall-va>
+- [Bedrooms per Home in Union, MO: 18.9% Have 4 or More Bedrooms](bedrooms-per-home-union-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/union-mo>
+- [Bedrooms per Home in Union, MS: 17.4% Have 4 or More Bedrooms](bedrooms-per-home-union-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/union-ms>
+- [Bedrooms per Home in Union, NJ: 35.5% Have 4 or More Bedrooms](bedrooms-per-home-union-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/union-nj>
+- [Bedrooms per Home in Union, OH: 13.2% Have 4 or More Bedrooms](bedrooms-per-home-union-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/union-oh>
+- [Bedrooms per Home in Union, OR: 12.1% Have 4 or More Bedrooms](bedrooms-per-home-union-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/union-or>
+- [Bedrooms per Home in Union Park, FL: 29.2% Have 4 or More Bedrooms](bedrooms-per-home-union-park-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/union-park-fl>
+- [Bedrooms per Home in Union Point, GA: 11.9% Have 4 or More Bedrooms](bedrooms-per-home-union-point-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/union-point-ga>
+- [Bedrooms per Home in Union, SC: 12.7% Have 4 or More Bedrooms](bedrooms-per-home-union-sc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/union-sc>
+- [Bedrooms per Home in Union Springs, NY: 20.0% Have 4 or More Bedrooms](bedrooms-per-home-union-springs-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/union-springs-ny>
+- [Bedrooms per Home in Uniontown, AL: 29.8% Have 4 or More Bedrooms](bedrooms-per-home-uniontown-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/uniontown-al>
+- [Bedrooms per Home in Uniontown, OH: 30.8% Have 4 or More Bedrooms](bedrooms-per-home-uniontown-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/uniontown-oh>
+- [Bedrooms per Home in Uniontown, PA: 16.1% Have 4 or More Bedrooms](bedrooms-per-home-uniontown-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/uniontown-pa>
+- [Bedrooms per Home in Unionville, GA: 4.8% Have 4 or More Bedrooms](bedrooms-per-home-unionville-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/unionville-ga>
+- [Bedrooms per Home in Unionville, MO: 11.5% Have 4 or More Bedrooms](bedrooms-per-home-unionville-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/unionville-mo>
+- [Bedrooms per Home in Unionville, NC: 26.9% Have 4 or More Bedrooms](bedrooms-per-home-unionville-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/unionville-nc>
+- [Bedrooms per Home in Unionville, TN: 14.7% Have 4 or More Bedrooms](bedrooms-per-home-unionville-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/unionville-tn>
+- [Bedrooms per Home in Universal City, TX: 24.0% Have 4 or More Bedrooms](bedrooms-per-home-universal-city-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/universal-city-tx>
+- [Bedrooms per Home in University CDP (Hillsborough County), FL](bedrooms-per-home-university-cdp-hillsborough-county-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/university-cdp-hillsborough-county-fl>
+- [Bedrooms per Home in University CDP (Orange County), FL](bedrooms-per-home-university-cdp-orange-county-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/university-cdp-orange-county-fl>
+- [Bedrooms per Home in University Gardens, NY: 23.1% Have 4 or More Bedrooms](bedrooms-per-home-university-gardens-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/university-gardens-ny>
+- [Bedrooms per Home in University Heights, IA: 28.5% Have 4 or More Bedrooms](bedrooms-per-home-university-heights-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/university-heights-ia>
+- [Bedrooms per Home in University Heights, OH: 36.1% Have 4 or More Bedrooms](bedrooms-per-home-university-heights-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/university-heights-oh>
+- [Bedrooms per Home in University of California-Davis, CA](bedrooms-per-home-university-of-california-davis-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/university-of-california-davis-ca>
+- [Bedrooms per Home in University of California-Santa Barbara, CA](bedrooms-per-home-university-of-california-santa-barbara-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/university-of-california-santa-barbara-ca>
+- [Bedrooms per Home in University Park, IL: 25.3% Have 4 or More Bedrooms](bedrooms-per-home-university-park-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/university-park-il>
+- [Bedrooms per Home in University Park, MD: 47.1% Have 4 or More Bedrooms](bedrooms-per-home-university-park-md.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/university-park-md>
+- [Bedrooms per Home in University Park, NM: 0.0% Have 4 or More Bedrooms](bedrooms-per-home-university-park-nm.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/university-park-nm>
+- [Bedrooms per Home in University Park, TX: 63.2% Have 4 or More Bedrooms](bedrooms-per-home-university-park-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/university-park-tx>
+- [Bedrooms per Home in Upland, CA: 27.0% Have 4 or More Bedrooms](bedrooms-per-home-upland-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/upland-ca>
+- [Bedrooms per Home in Upland, IN: 25.0% Have 4 or More Bedrooms](bedrooms-per-home-upland-in.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/upland-in>
+- [Bedrooms per Home in Upland, PA: 21.7% Have 4 or More Bedrooms](bedrooms-per-home-upland-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/upland-pa>
+- [Bedrooms per Home in Upper Bear Creek, CO: 49.5% Have 4 or More Bedrooms](bedrooms-per-home-upper-bear-creek-co.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/upper-bear-creek-co>
+- [Bedrooms per Home in Upper Brookville, NY: 71.2% Have 4 or More Bedrooms](bedrooms-per-home-upper-brookville-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/upper-brookville-ny>
+- [Bedrooms per Home in Upper Fruitland, NM: 9.9% Have 4 or More Bedrooms](bedrooms-per-home-upper-fruitland-nm.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/upper-fruitland-nm>
+- [Bedrooms per Home in Upper Grand Lagoon, FL: 13.4% Have 4 or More Bedrooms](bedrooms-per-home-upper-grand-lagoon-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/upper-grand-lagoon-fl>
+- [Bedrooms per Home in Upper Greenwood Lake, NJ: 11.5% Have 4 or More Bedrooms](bedrooms-per-home-upper-greenwood-lake-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/upper-greenwood-lake-nj>
+- [Bedrooms per Home in Upper Montclair, NJ: 57.2% Have 4 or More Bedrooms](bedrooms-per-home-upper-montclair-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/upper-montclair-nj>
+- [Bedrooms per Home in Upper Nyack, NY: 42.5% Have 4 or More Bedrooms](bedrooms-per-home-upper-nyack-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/upper-nyack-ny>
+- [Bedrooms per Home in Upper Pohatcong, NJ: 33.3% Have 4 or More Bedrooms](bedrooms-per-home-upper-pohatcong-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/upper-pohatcong-nj>
+- [Bedrooms per Home in Upper Sandusky, OH: 18.6% Have 4 or More Bedrooms](bedrooms-per-home-upper-sandusky-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/upper-sandusky-oh>
+- [Bedrooms per Home in Upton, MA: 40.3% Have 4 or More Bedrooms](bedrooms-per-home-upton-ma.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/upton-ma>
+- [Bedrooms per Home in Upton, WY: 14.6% Have 4 or More Bedrooms](bedrooms-per-home-upton-wy.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/upton-wy>
+- [Bedrooms per Home in Urbana, IA: 34.5% Have 4 or More Bedrooms](bedrooms-per-home-urbana-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/urbana-ia>
+- [Bedrooms per Home in Urbana, MD: 51.7% Have 4 or More Bedrooms](bedrooms-per-home-urbana-md.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/urbana-md>
+- [Bedrooms per Home in Urbana, OH: 10.8% Have 4 or More Bedrooms](bedrooms-per-home-urbana-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/urbana-oh>
+- [Bedrooms per Home in Utica, OH: 11.1% Have 4 or More Bedrooms](bedrooms-per-home-utica-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/utica-oh>
+- [Bedrooms per Home in Utica, SC: 12.6% Have 4 or More Bedrooms](bedrooms-per-home-utica-sc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/utica-sc>
+- [Bedrooms per Home in Uvalde Estates, TX: 10.3% Have 4 or More Bedrooms](bedrooms-per-home-uvalde-estates-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/uvalde-estates-tx>
+- [Bedrooms per Home in Uvalde, TX: 11.2% Have 4 or More Bedrooms](bedrooms-per-home-uvalde-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/uvalde-tx>
+- [Bedrooms per Home in Vacaville, CA: 33.9% Have 4 or More Bedrooms](bedrooms-per-home-vacaville-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vacaville-ca>
+- [Bedrooms per Home in Vadnais Heights, MN: 24.5% Have 4 or More Bedrooms](bedrooms-per-home-vadnais-heights-mn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vadnais-heights-mn>
+- [Bedrooms per Home in Vado, NM: 14.3% Have 4 or More Bedrooms](bedrooms-per-home-vado-nm.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vado-nm>
+- [Bedrooms per Home in Vail, CO: 23.1% Have 4 or More Bedrooms](bedrooms-per-home-vail-co.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vail-co>
+- [Bedrooms per Home in Vails Gate, NY: 12.3% Have 4 or More Bedrooms](bedrooms-per-home-vails-gate-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vails-gate-ny>
+- [Bedrooms per Home in Val Verde, CA: 27.5% Have 4 or More Bedrooms](bedrooms-per-home-val-verde-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/val-verde-ca>
+- [Bedrooms per Home in Val Verde Park, TX: 9.0% Have 4 or More Bedrooms](bedrooms-per-home-val-verde-park-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/val-verde-park-tx>
+- [Bedrooms per Home in Valatie, NY: 16.5% Have 4 or More Bedrooms](bedrooms-per-home-valatie-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/valatie-ny>
+- [Bedrooms per Home in Valdese, NC: 14.6% Have 4 or More Bedrooms](bedrooms-per-home-valdese-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/valdese-nc>
+- [Bedrooms per Home in Vale, OR: 13.9% Have 4 or More Bedrooms](bedrooms-per-home-vale-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vale-or>
+- [Bedrooms per Home in Valencia CDP (Valencia County), NM](bedrooms-per-home-valencia-cdp-valencia-county-nm.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/valencia-cdp-valencia-county-nm>
+- [Bedrooms per Home in Valhalla, NY: 24.5% Have 4 or More Bedrooms](bedrooms-per-home-valhalla-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/valhalla-ny>
+- [Bedrooms per Home in Valinda, CA: 36.7% Have 4 or More Bedrooms](bedrooms-per-home-valinda-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/valinda-ca>
+- [Bedrooms per Home in Valle Vista, AZ: 6.1% Have 4 or More Bedrooms](bedrooms-per-home-valle-vista-az.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/valle-vista-az>
+- [Bedrooms per Home in Valle Vista, CA: 23.1% Have 4 or More Bedrooms](bedrooms-per-home-valle-vista-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/valle-vista-ca>
+- [Bedrooms per Home in Valley, AL: 14.8% Have 4 or More Bedrooms](bedrooms-per-home-valley-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/valley-al>
+- [Bedrooms per Home in Valley Center, CA: 41.8% Have 4 or More Bedrooms](bedrooms-per-home-valley-center-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/valley-center-ca>
+- [Bedrooms per Home in Valley Cottage, NY: 37.8% Have 4 or More Bedrooms](bedrooms-per-home-valley-cottage-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/valley-cottage-ny>
+- [Bedrooms per Home in Valley Falls, KS: 20.2% Have 4 or More Bedrooms](bedrooms-per-home-valley-falls-ks.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/valley-falls-ks>
+- [Bedrooms per Home in Valley Falls, SC: 25.2% Have 4 or More Bedrooms](bedrooms-per-home-valley-falls-sc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/valley-falls-sc>
+- [Bedrooms per Home in Valley Forge, TN: 20.2% Have 4 or More Bedrooms](bedrooms-per-home-valley-forge-tn.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/valley-forge-tn>
+- [Bedrooms per Home in Valley Grande, AL: 16.7% Have 4 or More Bedrooms](bedrooms-per-home-valley-grande-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/valley-grande-al>
+- [Bedrooms per Home in Valley Green, PA: 31.6% Have 4 or More Bedrooms](bedrooms-per-home-valley-green-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/valley-green-pa>
+- [Bedrooms per Home in Valley Hill, NC: 11.0% Have 4 or More Bedrooms](bedrooms-per-home-valley-hill-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/valley-hill-nc>
+- [Bedrooms per Home in Valley Park, MO: 9.9% Have 4 or More Bedrooms](bedrooms-per-home-valley-park-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/valley-park-mo>
+- [Bedrooms per Home in Valley View CDP (Schuylkill County), PA](bedrooms-per-home-valley-view-cdp-schuylkill-county-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/valley-view-cdp-schuylkill-county-pa>
+- [Bedrooms per Home in Valley View CDP (York County), PA](bedrooms-per-home-valley-view-cdp-york-county-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/valley-view-cdp-york-county-pa>
+- [Bedrooms per Home in Valley View, OH: 37.7% Have 4 or More Bedrooms](bedrooms-per-home-valley-view-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/valley-view-oh>
+- [Bedrooms per Home in Valparaiso, FL: 23.7% Have 4 or More Bedrooms](bedrooms-per-home-valparaiso-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/valparaiso-fl>
+- [Bedrooms per Home in Valrico, FL: 48.2% Have 4 or More Bedrooms](bedrooms-per-home-valrico-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/valrico-fl>
+- [Bedrooms per Home in Vamo, FL: 2.6% Have 4 or More Bedrooms](bedrooms-per-home-vamo-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vamo-fl>
+- [Bedrooms per Home in Van Alstyne, TX: 31.0% Have 4 or More Bedrooms](bedrooms-per-home-van-alstyne-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/van-alstyne-tx>
+- [Bedrooms per Home in Van Buren, ME: 16.6% Have 4 or More Bedrooms](bedrooms-per-home-van-buren-me.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/van-buren-me>
+- [Bedrooms per Home in Van Buren, MO: 12.6% Have 4 or More Bedrooms](bedrooms-per-home-van-buren-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/van-buren-mo>
+- [Bedrooms per Home in Van Horn, TX: 16.1% Have 4 or More Bedrooms](bedrooms-per-home-van-horn-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/van-horn-tx>
+- [Bedrooms per Home in Van Meter, IA: 39.2% Have 4 or More Bedrooms](bedrooms-per-home-van-meter-ia.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/van-meter-ia>
+- [Bedrooms per Home in Van, TX: 11.2% Have 4 or More Bedrooms](bedrooms-per-home-van-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/van-tx>
+- [Bedrooms per Home in Van Vleck, TX: 15.9% Have 4 or More Bedrooms](bedrooms-per-home-van-vleck-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/van-vleck-tx>
+- [Bedrooms per Home in Van Wert, OH: 18.4% Have 4 or More Bedrooms](bedrooms-per-home-van-wert-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/van-wert-oh>
+- [Bedrooms per Home in Vance, AL: 27.4% Have 4 or More Bedrooms](bedrooms-per-home-vance-al.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vance-al>
+- [Bedrooms per Home in Vanceboro, NC: 7.0% Have 4 or More Bedrooms](bedrooms-per-home-vanceboro-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vanceboro-nc>
+- [Bedrooms per Home in Vanceburg, KY: 12.5% Have 4 or More Bedrooms](bedrooms-per-home-vanceburg-ky.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vanceburg-ky>
+- [Bedrooms per Home in Vancleave, MS: 21.1% Have 4 or More Bedrooms](bedrooms-per-home-vancleave-ms.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vancleave-ms>
+- [Bedrooms per Home in Vandalia, IL: 9.2% Have 4 or More Bedrooms](bedrooms-per-home-vandalia-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vandalia-il>
+- [Bedrooms per Home in Vandalia, MO: 13.1% Have 4 or More Bedrooms](bedrooms-per-home-vandalia-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vandalia-mo>
+- [Bedrooms per Home in Vandalia, OH: 19.2% Have 4 or More Bedrooms](bedrooms-per-home-vandalia-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vandalia-oh>
+- [Bedrooms per Home in Vandenberg AFB, CA: 18.9% Have 4 or More Bedrooms](bedrooms-per-home-vandenberg-afb-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vandenberg-afb-ca>
+- [Bedrooms per Home in Vandenberg Village, CA: 43.1% Have 4 or More Bedrooms](bedrooms-per-home-vandenberg-village-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vandenberg-village-ca>
+- [Bedrooms per Home in Vander, NC: 14.2% Have 4 or More Bedrooms](bedrooms-per-home-vander-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vander-nc>
+- [Bedrooms per Home in Vandercook Lake, MI: 10.8% Have 4 or More Bedrooms](bedrooms-per-home-vandercook-lake-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vandercook-lake-mi>
+- [Bedrooms per Home in Vandergrift, PA: 12.6% Have 4 or More Bedrooms](bedrooms-per-home-vandergrift-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vandergrift-pa>
+- [Bedrooms per Home in Varnell, GA: 25.6% Have 4 or More Bedrooms](bedrooms-per-home-varnell-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/varnell-ga>
+- [Bedrooms per Home in Varnville, SC: 16.4% Have 4 or More Bedrooms](bedrooms-per-home-varnville-sc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/varnville-sc>
+- [Bedrooms per Home in Vashon, WA: 17.0% Have 4 or More Bedrooms](bedrooms-per-home-vashon-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vashon-wa>
+- [Bedrooms per Home in Vass, NC: 38.6% Have 4 or More Bedrooms](bedrooms-per-home-vass-nc.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vass-nc>
+- [Bedrooms per Home in Vassar, MI: 11.0% Have 4 or More Bedrooms](bedrooms-per-home-vassar-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vassar-mi>
+- [Bedrooms per Home in Vauxhall, NJ: 20.0% Have 4 or More Bedrooms](bedrooms-per-home-vauxhall-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vauxhall-nj>
+- [Bedrooms per Home in Veazie, ME: 24.7% Have 4 or More Bedrooms](bedrooms-per-home-veazie-me.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/veazie-me>
+- [Bedrooms per Home in Veedersburg, IN: 10.5% Have 4 or More Bedrooms](bedrooms-per-home-veedersburg-in.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/veedersburg-in>
+- [Bedrooms per Home in Velda City, MO: 4.2% Have 4 or More Bedrooms](bedrooms-per-home-velda-city-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/velda-city-mo>
+- [Bedrooms per Home in Venersborg, WA: 44.8% Have 4 or More Bedrooms](bedrooms-per-home-venersborg-wa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/venersborg-wa>
+- [Bedrooms per Home in Veneta, OR: 20.2% Have 4 or More Bedrooms](bedrooms-per-home-veneta-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/veneta-or>
+- [Bedrooms per Home in Venetian Village, IL: 17.1% Have 4 or More Bedrooms](bedrooms-per-home-venetian-village-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/venetian-village-il>
+- [Bedrooms per Home in Venice, FL: 5.4% Have 4 or More Bedrooms](bedrooms-per-home-venice-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/venice-fl>
+- [Bedrooms per Home in Venice Gardens, FL: 4.8% Have 4 or More Bedrooms](bedrooms-per-home-venice-gardens-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/venice-gardens-fl>
+- [Bedrooms per Home in Venice, IL: 6.6% Have 4 or More Bedrooms](bedrooms-per-home-venice-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/venice-il>
+- [Bedrooms per Home in Ventnor City, NJ: 28.0% Have 4 or More Bedrooms](bedrooms-per-home-ventnor-city-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/ventnor-city-nj>
+- [Bedrooms per Home in Ventress, LA: 12.1% Have 4 or More Bedrooms](bedrooms-per-home-ventress-la.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/ventress-la>
+- [Bedrooms per Home in Venus, TX: 35.7% Have 4 or More Bedrooms](bedrooms-per-home-venus-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/venus-tx>
+- [Bedrooms per Home in Verandah, FL: 10.3% Have 4 or More Bedrooms](bedrooms-per-home-verandah-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/verandah-fl>
+- [Bedrooms per Home in Verde Village, AZ: 13.9% Have 4 or More Bedrooms](bedrooms-per-home-verde-village-az.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/verde-village-az>
+- [Bedrooms per Home in Verdi, NV: 24.1% Have 4 or More Bedrooms](bedrooms-per-home-verdi-nv.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/verdi-nv>
+- [Bedrooms per Home in Verdigris, OK: 20.3% Have 4 or More Bedrooms](bedrooms-per-home-verdigris-ok.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/verdigris-ok>
+- [Bedrooms per Home in Vermilion, OH: 22.9% Have 4 or More Bedrooms](bedrooms-per-home-vermilion-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vermilion-oh>
+- [Bedrooms per Home in Vernon Hills, IL: 25.8% Have 4 or More Bedrooms](bedrooms-per-home-vernon-hills-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vernon-hills-il>
+- [Bedrooms per Home in Vernon, NY: 25.0% Have 4 or More Bedrooms](bedrooms-per-home-vernon-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vernon-ny>
+- [Bedrooms per Home in Vernon Valley, NJ: 21.0% Have 4 or More Bedrooms](bedrooms-per-home-vernon-valley-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vernon-valley-nj>
+- [Bedrooms per Home in Vernonia, OR: 16.4% Have 4 or More Bedrooms](bedrooms-per-home-vernonia-or.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vernonia-or>
+- [Bedrooms per Home in Vero Beach, FL: 12.2% Have 4 or More Bedrooms](bedrooms-per-home-vero-beach-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vero-beach-fl>
+- [Bedrooms per Home in Vero Beach South, FL: 16.1% Have 4 or More Bedrooms](bedrooms-per-home-vero-beach-south-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vero-beach-south-fl>
+- [Bedrooms per Home in Vero Lake Estates, FL: 14.7% Have 4 or More Bedrooms](bedrooms-per-home-vero-lake-estates-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vero-lake-estates-fl>
+- [Bedrooms per Home in Verona, KY: 34.9% Have 4 or More Bedrooms](bedrooms-per-home-verona-ky.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/verona-ky>
+- [Bedrooms per Home in Verona, NY: 40.1% Have 4 or More Bedrooms](bedrooms-per-home-verona-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/verona-ny>
+- [Bedrooms per Home in Verona, PA: 14.5% Have 4 or More Bedrooms](bedrooms-per-home-verona-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/verona-pa>
+- [Bedrooms per Home in Verona, VA: 10.5% Have 4 or More Bedrooms](bedrooms-per-home-verona-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/verona-va>
+- [Bedrooms per Home in Verona Walk, FL: 7.0% Have 4 or More Bedrooms](bedrooms-per-home-verona-walk-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/verona-walk-fl>
+- [Bedrooms per Home in Versailles, IN: 5.6% Have 4 or More Bedrooms](bedrooms-per-home-versailles-in.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/versailles-in>
+- [Bedrooms per Home in Versailles, MO: 8.5% Have 4 or More Bedrooms](bedrooms-per-home-versailles-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/versailles-mo>
+- [Bedrooms per Home in Versailles, OH: 18.2% Have 4 or More Bedrooms](bedrooms-per-home-versailles-oh.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/versailles-oh>
+- [Bedrooms per Home in Versailles, PA: 6.8% Have 4 or More Bedrooms](bedrooms-per-home-versailles-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/versailles-pa>
+- [Bedrooms per Home in Vevay, IN: 12.7% Have 4 or More Bedrooms](bedrooms-per-home-vevay-in.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vevay-in>
+- [Bedrooms per Home in Vian, OK: 9.8% Have 4 or More Bedrooms](bedrooms-per-home-vian-ok.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vian-ok>
+- [Bedrooms per Home in Vicksburg, AZ: 1.1% Have 4 or More Bedrooms](bedrooms-per-home-vicksburg-az.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vicksburg-az>
+- [Bedrooms per Home in Vicksburg, MI: 30.3% Have 4 or More Bedrooms](bedrooms-per-home-vicksburg-mi.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vicksburg-mi>
+- [Bedrooms per Home in Victor, NY: 29.2% Have 4 or More Bedrooms](bedrooms-per-home-victor-ny.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/victor-ny>
+- [Bedrooms per Home in Victoria, KS: 34.1% Have 4 or More Bedrooms](bedrooms-per-home-victoria-ks.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/victoria-ks>
+- [Bedrooms per Home in Victoria, TX: 14.6% Have 4 or More Bedrooms](bedrooms-per-home-victoria-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/victoria-tx>
+- [Bedrooms per Home in Victoria, VA: 14.1% Have 4 or More Bedrooms](bedrooms-per-home-victoria-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/victoria-va>
+- [Bedrooms per Home in Victory Gardens, NJ: 2.1% Have 4 or More Bedrooms](bedrooms-per-home-victory-gardens-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/victory-gardens-nj>
+- [Bedrooms per Home in Victory Lakes, NJ: 10.6% Have 4 or More Bedrooms](bedrooms-per-home-victory-lakes-nj.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/victory-lakes-nj>
+- [Bedrooms per Home in Vidalia, GA: 15.5% Have 4 or More Bedrooms](bedrooms-per-home-vidalia-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vidalia-ga>
+- [Bedrooms per Home in Vidalia, LA: 26.9% Have 4 or More Bedrooms](bedrooms-per-home-vidalia-la.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vidalia-la>
+- [Bedrooms per Home in Vidor, TX: 10.6% Have 4 or More Bedrooms](bedrooms-per-home-vidor-tx.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vidor-tx>
+- [Bedrooms per Home in Vienna Bend, LA: 29.7% Have 4 or More Bedrooms](bedrooms-per-home-vienna-bend-la.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vienna-bend-la>
+- [Bedrooms per Home in Vienna, GA: 13.3% Have 4 or More Bedrooms](bedrooms-per-home-vienna-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vienna-ga>
+- [Bedrooms per Home in Vienna, IL: 1.9% Have 4 or More Bedrooms](bedrooms-per-home-vienna-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vienna-il>
+- [Bedrooms per Home in Vienna, VA: 63.3% Have 4 or More Bedrooms](bedrooms-per-home-vienna-va.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vienna-va>
+- [Bedrooms per Home in Viera East, FL: 27.7% Have 4 or More Bedrooms](bedrooms-per-home-viera-east-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/viera-east-fl>
+- [Bedrooms per Home in Viera West, FL: 35.8% Have 4 or More Bedrooms](bedrooms-per-home-viera-west-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/viera-west-fl>
+- [Bedrooms per Home in View Park-Windsor Hills, CA](bedrooms-per-home-view-park-windsor-hills-ca.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/view-park-windsor-hills-ca>
+- [Bedrooms per Home in Vilano Beach, FL: 24.3% Have 4 or More Bedrooms](bedrooms-per-home-vilano-beach-fl.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/vilano-beach-fl>
+- [Bedrooms per Home in Villa Grove, IL: 9.8% Have 4 or More Bedrooms](bedrooms-per-home-villa-grove-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/villa-grove-il>
+- [Bedrooms per Home in Villa Park, IL: 19.1% Have 4 or More Bedrooms](bedrooms-per-home-villa-park-il.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/villa-park-il>
+- [Bedrooms per Home in Villa Rica, GA: 31.6% Have 4 or More Bedrooms](bedrooms-per-home-villa-rica-ga.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/villa-rica-ga>
+- [Bedrooms per Home in Villa Ridge, MO: 18.1% Have 4 or More Bedrooms](bedrooms-per-home-villa-ridge-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/villa-ridge-mo>
+- [Bedrooms per Home in Village Green-Green Ridge, PA](bedrooms-per-home-village-green-green-ridge-pa.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/village-green-green-ridge-pa>
+- [Bedrooms per Home in Village of Four Seasons, MO](bedrooms-per-home-village-of-four-seasons-mo.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/village-of-four-seasons-mo>
+- [Bedrooms per Home in Village of Oak Creek (Big Park), AZ](bedrooms-per-home-village-of-oak-creek-big-park-az.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/village-of-oak-creek-big-park-az>
