@@ -1,0 +1,106 @@
+---
+title: "The Age of Remote Workers in Winter Haven, FL: 48.4% Are 25 to 44"
+description: "In Winter Haven, FL, 48.4% of people who work from home are 25 to 44. That is about the same as the U.S. share (47.3%). It also stands out on “16–24”:"
+---
+
+# The Age of Remote Workers in Winter Haven, FL: 48.4% Are 25 to 44
+
+In Winter Haven, FL, 48.4% of people who work from home are 25 to 44. That is about the same as the U.S. share (47.3%). It also stands out on “16–24”: 15.6
+
+In Winter Haven, FL, 48.4% of people who work from home are 25 to 44. That is about the same as the U.S. share (47.3%). It also stands out on “16–24”: 15.6%…
+
+## The Age of Remote Workers in Winter Haven, FL
+
+In Winter Haven, FL, 48.4% of people who work from home are 25 to 44. That is about the same as the U.S. share (47.3%).
+
+It also stands out on “16–24”: 15.6%, against 6.4% nationwide.
+
+Winter Haven has the 122nd highest share of 379 Florida cities and towns.
+
+## How it compares
+
+Winter Haven 48.4% Polk County 50.8% Florida 43.7% United States 47.3%
+
+## The full picture in Winter Haven
+
+The dark line marks the U.S. share.
+
+16–24 15.6% 25–44 48.4% 45–54 20.7% 55–59 6.2% 60–64 6.2% 65 and older 2.8% Group People Share Florida U.S.
+
+16–24 366 15.6% 5.7% 6.4%
+
+25–44 1,134 48.4% 43.7% 47.3%
+
+45–54 484 20.7% 22.1% 21.5%
+
+55–59 146 6.2% 10.5% 9.5%
+
+60–64 145 6.2% 8.7% 7.8%
+
+65 and older 66 2.8% 9.3% 7.6%
+
+## Where Winter Haven falls among Florida cities and towns
+
+Each bar counts Florida cities and towns. The purple bar is where Winter Haven falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 647 Florida cities and towns with 1,000 or more residents, those with a higher median age tend to have a lower share of remote workers aged 25 to 44 (correlation -0.59). Winter Haven's median age is 40.1 years. Going by that alone, you would expect its share of remote workers aged 25 to 44 to be about 45.8%. It is 48.4%, close to what you would expect.
+
+↑ Share of remote workers aged 25 to 44 (0.0% to 84.7%) Median age (25.6 years to 72.6 years) → Each dot is one of the Florida cities and towns; 216 of 647 are drawn. The purple dot is Winter Haven. Two things moving together does not mean one causes the other.
+
+## Winter Haven's statistical twins
+
+We compared Winter Haven with 779 other Florida cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Lakeland.
+
+City or town Residents Share of remote workers aged 25 to 44
+
+Winter Haven 55,200 48.4%
+
+Lakeland 119,961 48.2%
+
+Plant City 40,887 53.5%
+
+Orange City 14,372 57.8%
+
+Palm Bay 130,132 49.5%
+
+Kissimmee 81,479 56.0%
+
+## What else is unusual about Winter Haven
+
+Measure Winter Haven Against U.S. cities and towns
+
+Share of homes heated with electricity 91.6% higher than about 96%
+
+## Highest and lowest in Polk County
+
+City or town Share of remote workers aged 25 to 44
+
+Inwood 79.5%
+
+Loughman 72.6%
+
+Davenport 66.6%
+
+Poinciana 66.1%
+
+Haines City 62.3%
+
+Winter Haven 48.4%
+
+Lakeland 48.2%
+
+Fuller Heights 42.9%
+
+Auburndale 41.3%
+
+Lakeland Highlands 36.7%
+
+13 cities and towns in Polk County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-of-remote-workers/winter-haven-fl](https://www.aptologia.com/us/studies/age-of-remote-workers/winter-haven-fl)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
