@@ -1,0 +1,110 @@
+---
+title: "Age Distribution in ZIP Code 01536 (North Grafton, MA): 19.7% Are 65 or Older"
+description: "In ZIP Code 01536 (North Grafton, MA), 19.7% of residents are 65 or older. That is 2.4 percentage points above the U.S. share (17.2%). ZIP 01536 has t"
+---
+
+# Age Distribution in ZIP Code 01536 (North Grafton, MA): 19.7% Are 65 or Older
+
+In ZIP Code 01536 (North Grafton, MA), 19.7% of residents are 65 or older. That is 2.4 percentage points above the U.S. share (17.2%). ZIP 01536 has the…
+
+## Age Distribution in ZIP Code 01536 (North Grafton, MA)
+
+In ZIP Code 01536 (North Grafton, MA), 19.7% of residents are 65 or older. That is 2.4 percentage points above the U.S. share (17.2%).
+
+ZIP 01536 has the 230th highest share of 494 Massachusetts ZIP codes.
+
+## How it compares
+
+ZIP 01536 19.7% Worcester County 17.0% Massachusetts 17.9% United States 17.2%
+
+## The full picture in ZIP 01536
+
+The dark line marks the U.S. share.
+
+Under 18 19.6% 18–24 6.8% 25–34 13.7% 35–44 12.6% 45–54 15.0% 55–64 12.7% 65–74 11.2% 75–84 7.0% 85 and older 1.4% Group Residents Share Massachusetts U.S.
+
+Under 18 1,343 19.6% 19.4% 22.0%
+
+18–24 469 6.8% 9.8% 9.1%
+
+25–34 937 13.7% 14.0% 13.7%
+
+35–44 863 12.6% 13.0% 13.2%
+
+45–54 1,032 15.0% 12.3% 12.2%
+
+55–64 868 12.7% 13.6% 12.7%
+
+65–74 771 11.2% 10.5% 10.2%
+
+75–84 481 7.0% 5.2% 5.1%
+
+85 and older 96 1.4% 2.2% 1.9%
+
+## Where ZIP 01536 falls among Massachusetts ZIP codes
+
+Each bar counts Massachusetts ZIP codes. The purple bar is where ZIP 01536 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 369 Massachusetts ZIP codes with 1,000 or more residents, those with a higher share of vacant homes kept for seasonal use tend to have a higher share of residents 65 or older (correlation 0.64). ZIP 01536's share of vacant homes kept for seasonal use is 0.0%. Going by that alone, you would expect its share of residents 65 or older to be about 15.7%. It is 19.7%.
+
+↑ Share of residents 65 or older (6.3% to 45.2%) Share of vacant homes kept for seasonal use (0.0% to 100.0%) → Each dot is one of the Massachusetts ZIP codes; 185 of 369 are drawn. The purple dot is ZIP 01536. Two things moving together does not mean one causes the other.
+
+## ZIP 01536's statistical twins
+
+We compared ZIP 01536 with 466 other Massachusetts ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 02370.
+
+ZIP code Residents Share of residents 65 or older
+
+ZIP 01536 6,860 19.7%
+
+ZIP 02370 17,701 15.9%
+
+ZIP 01913 17,403 18.2%
+
+ZIP 02703 46,713 15.7%
+
+ZIP 01915 41,994 18.8%
+
+ZIP 01501 16,877 20.9%
+
+## What else is unusual about ZIP 01536
+
+Measure ZIP 01536 Against U.S. ZIP codes
+
+Income gap between owners and renters 3.71 times higher than about 98%
+
+Share of homeowners with no mortgage 26.4% lower than about 94%
+
+## Highest and lowest in Worcester County
+
+ZIP code Share of residents 65 or older
+
+ZIP 01037 53.0%
+
+ZIP 01542 34.4%
+
+ZIP 01585 32.3%
+
+ZIP 01366 30.5%
+
+ZIP 01503 30.1%
+
+ZIP 01607 10.2%
+
+ZIP 01611 8.9%
+
+ZIP 01083 8.3%
+
+ZIP 01610 7.9%
+
+ZIP 01608 6.2%
+
+80 ZIP codes in Worcester County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/01536](https://www.aptologia.com/us/studies/age-distribution/01536)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
