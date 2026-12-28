@@ -1,0 +1,108 @@
+---
+title: "Bedrooms per Home in ZIP Code 32819 (Orlando, FL)"
+description: "In ZIP Code 32819 (Orlando, FL), 27.2% of homes have four or more bedrooms. That is 4.7 percentage points above the U.S. share (22.5%). It also stands"
+---
+
+# Bedrooms per Home in ZIP Code 32819 (Orlando, FL)
+
+In ZIP Code 32819 (Orlando, FL), 27.2% of homes have four or more bedrooms. That is 4.7 percentage points above the U.S. share (22.5%). It also stands out
+
+In ZIP Code 32819 (Orlando, FL), 27.2% of homes have four or more bedrooms. That is 4.7 percentage points above the U.S. share (22.5%). It also stands out on…
+
+In ZIP Code 32819 (Orlando, FL), 27.2% of homes have four or more bedrooms. That is 4.7 percentage points above the U.S. share (22.5%).
+
+It also stands out on “3 bedrooms”: 27.2%, against 38.7% nationwide.
+
+ZIP 32819 has the 187th highest share of 915 Florida ZIP codes.
+
+## How it compares
+
+ZIP 32819 27.2% Orange County 26.5% Florida 18.1% United States 22.5%
+
+## The full picture in ZIP 32819
+
+The dark line marks the U.S. share.
+
+Studio 4.7% 1 bedroom 15.4% 2 bedrooms 25.6% 3 bedrooms 27.2% 4 bedrooms 22.2% 5 or more 4.9% Group Homes Share Florida U.S.
+
+Studio 719 4.7% 2.3% 2.9%
+
+1 bedroom 2,372 15.4% 10.0% 10.9%
+
+2 bedrooms 3,945 25.6% 31.4% 25.0%
+
+3 bedrooms 4,201 27.2% 38.1% 38.7%
+
+4 bedrooms 3,432 22.2% 15.0% 17.5%
+
+5 or more 758 4.9% 3.0% 4.9%
+
+## Where ZIP 32819 falls among Florida ZIP codes
+
+Each bar counts Florida ZIP codes. The purple bar is where ZIP 32819 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 906 Florida ZIP codes with 1,000 or more residents, those with a higher share of one-person households tend to have a lower share of homes with four or more bedrooms (correlation -0.63). ZIP 32819's share of one-person households is 29.4%. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 17.1%. It is 27.2%.
+
+↑ Share of homes with four or more bedrooms (2.2% to 59.2%) Share of one-person households (8.4% to 52.2%) → Each dot is one of the Florida ZIP codes; 227 of 906 are drawn. The purple dot is ZIP 32819. Two things moving together does not mean one causes the other.
+
+## ZIP 32819's statistical twins
+
+We compared ZIP 32819 with 914 other Florida ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 32751.
+
+ZIP code Residents Share of homes with four or more bedrooms
+
+ZIP 32819 30,213 27.2%
+
+ZIP 32751 22,103 27.1%
+
+ZIP 33616 15,830 16.0%
+
+ZIP 32746 46,684 35.4%
+
+ZIP 33324 50,151 13.5%
+
+ZIP 32904 37,241 30.1%
+
+## What else is unusual about ZIP 32819
+
+Measure ZIP 32819 Against U.S. ZIP codes
+
+Share of households that moved in since 2020 39.1% higher than about 97%
+
+Share of homes heated with electricity 90.8% higher than about 97%
+
+Share of homes in buildings with 10 or more units 36.1% higher than about 96%
+
+## Highest and lowest in Orange County
+
+ZIP code Share of homes with four or more bedrooms
+
+ZIP 32820 66.6%
+
+ZIP 34787 49.3%
+
+ZIP 34786 48.8%
+
+ZIP 32712 48.2%
+
+ZIP 32836 46.5%
+
+ZIP 32822 8.2%
+
+ZIP 32798 6.9%
+
+ZIP 32839 6.5%
+
+ZIP 32821 2.3%
+
+ZIP 32801 2.0%
+
+40 ZIP codes in Orange County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/32819](https://www.aptologia.com/us/studies/bedrooms-per-home/32819)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
