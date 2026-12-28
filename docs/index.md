@@ -208867,3 +208867,998 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Cars per Household in ZIP Code 43154 (Stoutsville, OH): 0.1% Have No Car](cars-per-household-43154.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43154>
 - [Cars per Household in ZIP Code 43155 (Sugar Grove, OH): 2.6% Have No Car](cars-per-household-43155.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43155>
 - [Cars per Household in ZIP Code 43160 (Washington Court House, OH)](cars-per-household-43160.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43160>
+- [Cars per Household in ZIP Code 43162 (West Jefferson, OH): 2.9% Have No Car](cars-per-household-43162.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43162>
+- [Cars per Household in ZIP Code 43164 (Williamsport, OH): 3.7% Have No Car](cars-per-household-43164.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43164>
+- [Cars per Household in ZIP Code 43202 (Columbus, OH): 10.8% Have No Car](cars-per-household-43202.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43202>
+- [Cars per Household in ZIP Code 43203 (Columbus, OH): 26.0% Have No Car](cars-per-household-43203.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43203>
+- [Cars per Household in ZIP Code 43205 (Columbus, OH): 15.4% Have No Car](cars-per-household-43205.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43205>
+- [Cars per Household in ZIP Code 43206 (Columbus, OH): 9.0% Have No Car](cars-per-household-43206.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43206>
+- [Cars per Household in ZIP Code 43209 (Columbus, OH): 7.8% Have No Car](cars-per-household-43209.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43209>
+- [Cars per Household in ZIP Code 43211 (Columbus, OH): 19.3% Have No Car](cars-per-household-43211.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43211>
+- [Cars per Household in ZIP Code 43212 (Columbus, OH): 5.7% Have No Car](cars-per-household-43212.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43212>
+- [Cars per Household in ZIP Code 43214 (Columbus, OH): 6.9% Have No Car](cars-per-household-43214.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43214>
+- [Cars per Household in ZIP Code 43215 (Columbus, OH): 13.1% Have No Car](cars-per-household-43215.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43215>
+- [Cars per Household in ZIP Code 43217 (Columbus, OH): 5.4% Have No Car](cars-per-household-43217.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43217>
+- [Cars per Household in ZIP Code 43219 (Columbus, OH): 11.5% Have No Car](cars-per-household-43219.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43219>
+- [Cars per Household in ZIP Code 43220 (Columbus, OH): 4.8% Have No Car](cars-per-household-43220.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43220>
+- [Cars per Household in ZIP Code 43222 (Columbus, OH): 21.0% Have No Car](cars-per-household-43222.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43222>
+- [Cars per Household in ZIP Code 43223 (Columbus, OH): 14.2% Have No Car](cars-per-household-43223.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43223>
+- [Cars per Household in ZIP Code 43227 (Columbus, OH): 12.5% Have No Car](cars-per-household-43227.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43227>
+- [Cars per Household in ZIP Code 43231 (Columbus, OH): 6.9% Have No Car](cars-per-household-43231.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43231>
+- [Cars per Household in ZIP Code 43240 (Columbus, OH): 2.0% Have No Car](cars-per-household-43240.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43240>
+- [Cars per Household in ZIP Code 43310 (Belle Center, OH): 2.6% Have No Car](cars-per-household-43310.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43310>
+- [Cars per Household in ZIP Code 43311 (Bellefontaine, OH): 8.5% Have No Car](cars-per-household-43311.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43311>
+- [Cars per Household in ZIP Code 43314 (Caledonia, OH): 0.4% Have No Car](cars-per-household-43314.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43314>
+- [Cars per Household in ZIP Code 43315 (Cardington, OH): 2.7% Have No Car](cars-per-household-43315.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43315>
+- [Cars per Household in ZIP Code 43316 (Carey, OH): 3.3% Have No Car](cars-per-household-43316.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43316>
+- [Cars per Household in ZIP Code 43318 (De Graff, OH): 8.3% Have No Car](cars-per-household-43318.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43318>
+- [Cars per Household in ZIP Code 43320 (Edison, OH): 1.0% Have No Car](cars-per-household-43320.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43320>
+- [Cars per Household in ZIP Code 43324 (Huntsville, OH): 4.0% Have No Car](cars-per-household-43324.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43324>
+- [Cars per Household in ZIP Code 43326 (Kenton, OH): 8.5% Have No Car](cars-per-household-43326.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43326>
+- [Cars per Household in ZIP Code 43331 (Lakeview, OH): 3.2% Have No Car](cars-per-household-43331.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43331>
+- [Cars per Household in ZIP Code 43332 (La Rue, OH): 0.1% Have No Car](cars-per-household-43332.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43332>
+- [Cars per Household in ZIP Code 43334 (Marengo, OH): 1.4% Have No Car](cars-per-household-43334.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43334>
+- [Cars per Household in ZIP Code 43338 (Mount Gilead, OH): 4.0% Have No Car](cars-per-household-43338.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43338>
+- [Cars per Household in ZIP Code 43340 (Mount Victory, OH): 21.5% Have No Car](cars-per-household-43340.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43340>
+- [Cars per Household in ZIP Code 43342 (Prospect, OH): 0.7% Have No Car](cars-per-household-43342.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43342>
+- [Cars per Household in ZIP Code 43343 (Quincy, OH): 1.4% Have No Car](cars-per-household-43343.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43343>
+- [Cars per Household in ZIP Code 43344 (Richwood, OH): 3.8% Have No Car](cars-per-household-43344.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43344>
+- [Cars per Household in ZIP Code 43348 (Russells Point, OH): 9.6% Have No Car](cars-per-household-43348.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43348>
+- [Cars per Household in ZIP Code 43351 (Upper Sandusky, OH): 6.9% Have No Car](cars-per-household-43351.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43351>
+- [Cars per Household in ZIP Code 43356 (Waldo, OH): 2.9% Have No Car](cars-per-household-43356.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43356>
+- [Cars per Household in ZIP Code 43357 (West Liberty, OH): 4.4% Have No Car](cars-per-household-43357.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43357>
+- [Cars per Household in ZIP Code 43358 (West Mansfield, OH): 1.0% Have No Car](cars-per-household-43358.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43358>
+- [Cars per Household in ZIP Code 43360 (Zanesfield, OH): 0.3% Have No Car](cars-per-household-43360.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43360>
+- [Cars per Household in ZIP Code 43402 (Bowling Green, OH): 8.5% Have No Car](cars-per-household-43402.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43402>
+- [Cars per Household in ZIP Code 43406 (Bradner, OH): 3.3% Have No Car](cars-per-household-43406.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43406>
+- [Cars per Household in ZIP Code 43410 (Clyde, OH): 1.8% Have No Car](cars-per-household-43410.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43410>
+- [Cars per Household in ZIP Code 43412 (Curtice, OH): 1.2% Have No Car](cars-per-household-43412.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43412>
+- [Cars per Household in ZIP Code 43416 (Elmore, OH): 6.5% Have No Car](cars-per-household-43416.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43416>
+- [Cars per Household in ZIP Code 43420 (Fremont, OH): 3.1% Have No Car](cars-per-household-43420.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43420>
+- [Cars per Household in ZIP Code 43430 (Genoa, OH): 4.1% Have No Car](cars-per-household-43430.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43430>
+- [Cars per Household in ZIP Code 43431 (Gibsonburg, OH): 4.2% Have No Car](cars-per-household-43431.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43431>
+- [Cars per Household in ZIP Code 43432 (Graytown, OH): 0.0% Have No Car](cars-per-household-43432.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43432>
+- [Cars per Household in ZIP Code 43435 (Helena, OH): 0.0% Have No Car](cars-per-household-43435.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43435>
+- [Cars per Household in ZIP Code 43440 (Lakeside Marblehead, OH)](cars-per-household-43440.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43440>
+- [Cars per Household in ZIP Code 43443 (Luckey, OH): 1.3% Have No Car](cars-per-household-43443.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43443>
+- [Cars per Household in ZIP Code 43447 (Millbury, OH): 1.3% Have No Car](cars-per-household-43447.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43447>
+- [Cars per Household in ZIP Code 43449 (Oak Harbor, OH): 4.3% Have No Car](cars-per-household-43449.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43449>
+- [Cars per Household in ZIP Code 43450 (Pemberville, OH): 6.6% Have No Car](cars-per-household-43450.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43450>
+- [Cars per Household in ZIP Code 43451 (Portage, OH): 6.7% Have No Car](cars-per-household-43451.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43451>
+- [Cars per Household in ZIP Code 43452 (Port Clinton, OH): 2.8% Have No Car](cars-per-household-43452.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43452>
+- [Cars per Household in ZIP Code 43457 (Risingsun, OH): 2.5% Have No Car](cars-per-household-43457.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43457>
+- [Cars per Household in ZIP Code 43460 (Rossford, OH): 4.9% Have No Car](cars-per-household-43460.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43460>
+- [Cars per Household in ZIP Code 43464 (Vickery, OH): 1.8% Have No Car](cars-per-household-43464.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43464>
+- [Cars per Household in ZIP Code 43465 (Walbridge, OH): 2.1% Have No Car](cars-per-household-43465.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43465>
+- [Cars per Household in ZIP Code 43466 (Wayne, OH): 5.3% Have No Car](cars-per-household-43466.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43466>
+- [Cars per Household in ZIP Code 43469 (Woodville, OH): 1.5% Have No Car](cars-per-household-43469.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43469>
+- [Cars per Household in ZIP Code 43502 (Archbold, OH): 2.8% Have No Car](cars-per-household-43502.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43502>
+- [Cars per Household in ZIP Code 43506 (Bryan, OH): 5.7% Have No Car](cars-per-household-43506.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43506>
+- [Cars per Household in ZIP Code 43512 (Defiance, OH): 4.7% Have No Car](cars-per-household-43512.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43512>
+- [Cars per Household in ZIP Code 43515 (Delta, OH): 2.4% Have No Car](cars-per-household-43515.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43515>
+- [Cars per Household in ZIP Code 43516 (Deshler, OH): 2.8% Have No Car](cars-per-household-43516.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43516>
+- [Cars per Household in ZIP Code 43517 (Edgerton, OH): 5.9% Have No Car](cars-per-household-43517.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43517>
+- [Cars per Household in ZIP Code 43518 (Edon, OH): 0.6% Have No Car](cars-per-household-43518.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43518>
+- [Cars per Household in ZIP Code 43521 (Fayette, OH): 7.1% Have No Car](cars-per-household-43521.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43521>
+- [Cars per Household in ZIP Code 43522 (Grand Rapids, OH): 0.2% Have No Car](cars-per-household-43522.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43522>
+- [Cars per Household in ZIP Code 43526 (Hicksville, OH): 8.1% Have No Car](cars-per-household-43526.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43526>
+- [Cars per Household in ZIP Code 43527 (Holgate, OH): 3.9% Have No Car](cars-per-household-43527.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43527>
+- [Cars per Household in ZIP Code 43528 (Holland, OH): 4.6% Have No Car](cars-per-household-43528.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43528>
+- [Cars per Household in ZIP Code 43532 (Liberty Center, OH): 3.0% Have No Car](cars-per-household-43532.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43532>
+- [Cars per Household in ZIP Code 43533 (Lyons, OH): 2.1% Have No Car](cars-per-household-43533.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43533>
+- [Cars per Household in ZIP Code 43534 (Mc Clure, OH): 8.0% Have No Car](cars-per-household-43534.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43534>
+- [Cars per Household in ZIP Code 43537 (Maumee, OH): 2.6% Have No Car](cars-per-household-43537.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43537>
+- [Cars per Household in ZIP Code 43540 (Metamora, OH): 3.2% Have No Car](cars-per-household-43540.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43540>
+- [Cars per Household in ZIP Code 43542 (Monclova, OH): 0.0% Have No Car](cars-per-household-43542.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43542>
+- [Cars per Household in ZIP Code 43543 (Montpelier, OH): 7.5% Have No Car](cars-per-household-43543.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43543>
+- [Cars per Household in ZIP Code 43545 (Napoleon, OH): 3.9% Have No Car](cars-per-household-43545.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43545>
+- [Cars per Household in ZIP Code 43554 (Pioneer, OH): 3.1% Have No Car](cars-per-household-43554.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43554>
+- [Cars per Household in ZIP Code 43556 (Sherwood, OH): 0.0% Have No Car](cars-per-household-43556.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43556>
+- [Cars per Household in ZIP Code 43557 (Stryker, OH): 2.6% Have No Car](cars-per-household-43557.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43557>
+- [Cars per Household in ZIP Code 43558 (Swanton, OH): 1.4% Have No Car](cars-per-household-43558.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43558>
+- [Cars per Household in ZIP Code 43566 (Waterville, OH): 1.9% Have No Car](cars-per-household-43566.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43566>
+- [Cars per Household in ZIP Code 43567 (Wauseon, OH): 3.6% Have No Car](cars-per-household-43567.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43567>
+- [Cars per Household in ZIP Code 43569 (Weston, OH): 6.0% Have No Car](cars-per-household-43569.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43569>
+- [Cars per Household in ZIP Code 43570 (West Unity, OH): 5.4% Have No Car](cars-per-household-43570.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43570>
+- [Cars per Household in ZIP Code 43571 (Whitehouse, OH): 1.5% Have No Car](cars-per-household-43571.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43571>
+- [Cars per Household in ZIP Code 43604 (Toledo, OH): 38.1% Have No Car](cars-per-household-43604.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43604>
+- [Cars per Household in ZIP Code 43605 (Toledo, OH): 12.9% Have No Car](cars-per-household-43605.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43605>
+- [Cars per Household in ZIP Code 43606 (Toledo, OH): 8.7% Have No Car](cars-per-household-43606.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43606>
+- [Cars per Household in ZIP Code 43607 (Toledo, OH): 14.4% Have No Car](cars-per-household-43607.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43607>
+- [Cars per Household in ZIP Code 43608 (Toledo, OH): 14.7% Have No Car](cars-per-household-43608.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43608>
+- [Cars per Household in ZIP Code 43609 (Toledo, OH): 15.7% Have No Car](cars-per-household-43609.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43609>
+- [Cars per Household in ZIP Code 43610 (Toledo, OH): 7.6% Have No Car](cars-per-household-43610.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43610>
+- [Cars per Household in ZIP Code 43611 (Toledo, OH): 6.4% Have No Car](cars-per-household-43611.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43611>
+- [Cars per Household in ZIP Code 43612 (Toledo, OH): 7.6% Have No Car](cars-per-household-43612.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43612>
+- [Cars per Household in ZIP Code 43613 (Toledo, OH): 8.6% Have No Car](cars-per-household-43613.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43613>
+- [Cars per Household in ZIP Code 43614 (Toledo, OH): 7.9% Have No Car](cars-per-household-43614.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43614>
+- [Cars per Household in ZIP Code 43616 (Oregon, OH): 5.6% Have No Car](cars-per-household-43616.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43616>
+- [Cars per Household in ZIP Code 43617 (Toledo, OH): 1.1% Have No Car](cars-per-household-43617.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43617>
+- [Cars per Household in ZIP Code 43619 (Northwood, OH): 4.5% Have No Car](cars-per-household-43619.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43619>
+- [Cars per Household in ZIP Code 43620 (Toledo, OH): 32.5% Have No Car](cars-per-household-43620.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43620>
+- [Cars per Household in ZIP Code 43623 (Toledo, OH): 6.6% Have No Car](cars-per-household-43623.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43623>
+- [Cars per Household in ZIP Code 43713 (Barnesville, OH): 5.9% Have No Car](cars-per-household-43713.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43713>
+- [Cars per Household in ZIP Code 43716 (Beallsville, OH): 19.8% Have No Car](cars-per-household-43716.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43716>
+- [Cars per Household in ZIP Code 43718 (Belmont, OH): 1.1% Have No Car](cars-per-household-43718.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43718>
+- [Cars per Household in ZIP Code 43719 (Bethesda, OH): 2.8% Have No Car](cars-per-household-43719.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43719>
+- [Cars per Household in ZIP Code 43720 (Blue Rock, OH): 2.3% Have No Car](cars-per-household-43720.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43720>
+- [Cars per Household in ZIP Code 43723 (Byesville, OH): 12.7% Have No Car](cars-per-household-43723.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43723>
+- [Cars per Household in ZIP Code 43724 (Caldwell, OH): 6.7% Have No Car](cars-per-household-43724.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43724>
+- [Cars per Household in ZIP Code 43725 (Cambridge, OH): 8.7% Have No Car](cars-per-household-43725.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43725>
+- [Cars per Household in ZIP Code 43727 (Chandlersville, OH): 0.9% Have No Car](cars-per-household-43727.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43727>
+- [Cars per Household in ZIP Code 43730 (Corning, OH): 1.9% Have No Car](cars-per-household-43730.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43730>
+- [Cars per Household in ZIP Code 43731 (Crooksville, OH): 6.8% Have No Car](cars-per-household-43731.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43731>
+- [Cars per Household in ZIP Code 43732 (Cumberland, OH): 2.0% Have No Car](cars-per-household-43732.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43732>
+- [Cars per Household in ZIP Code 43734 (Duncan Falls, OH): 0.0% Have No Car](cars-per-household-43734.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43734>
+- [Cars per Household in ZIP Code 43739 (Glenford, OH): 1.4% Have No Car](cars-per-household-43739.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43739>
+- [Cars per Household in ZIP Code 43748 (Junction City, OH): 15.0% Have No Car](cars-per-household-43748.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43748>
+- [Cars per Household in ZIP Code 43749 (Kimbolton, OH): 9.3% Have No Car](cars-per-household-43749.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43749>
+- [Cars per Household in ZIP Code 43754 (Lewisville, OH): 7.9% Have No Car](cars-per-household-43754.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43754>
+- [Cars per Household in ZIP Code 43755 (Lore City, OH): 1.5% Have No Car](cars-per-household-43755.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43755>
+- [Cars per Household in ZIP Code 43756 (Mcconnelsville, OH): 8.3% Have No Car](cars-per-household-43756.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43756>
+- [Cars per Household in ZIP Code 43758 (Malta, OH): 4.4% Have No Car](cars-per-household-43758.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43758>
+- [Cars per Household in ZIP Code 43760 (Mount Perry, OH): 0.0% Have No Car](cars-per-household-43760.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43760>
+- [Cars per Household in ZIP Code 43762 (New Concord, OH): 5.3% Have No Car](cars-per-household-43762.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43762>
+- [Cars per Household in ZIP Code 43764 (New Lexington, OH): 13.1% Have No Car](cars-per-household-43764.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43764>
+- [Cars per Household in ZIP Code 43767 (Norwich, OH): 0.0% Have No Car](cars-per-household-43767.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43767>
+- [Cars per Household in ZIP Code 43771 (Philo, OH): 2.3% Have No Car](cars-per-household-43771.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43771>
+- [Cars per Household in ZIP Code 43772 (Pleasant City, OH): 0.3% Have No Car](cars-per-household-43772.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43772>
+- [Cars per Household in ZIP Code 43773 (Quaker City, OH): 23.2% Have No Car](cars-per-household-43773.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43773>
+- [Cars per Household in ZIP Code 43777 (Roseville, OH): 3.5% Have No Car](cars-per-household-43777.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43777>
+- [Cars per Household in ZIP Code 43778 (Salesville, OH): 19.1% Have No Car](cars-per-household-43778.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43778>
+- [Cars per Household in ZIP Code 43780 (Senecaville, OH): 2.4% Have No Car](cars-per-household-43780.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43780>
+- [Cars per Household in ZIP Code 43783 (Somerset, OH): 5.3% Have No Car](cars-per-household-43783.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43783>
+- [Cars per Household in ZIP Code 43787 (Stockport, OH): 8.7% Have No Car](cars-per-household-43787.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43787>
+- [Cars per Household in ZIP Code 43793 (Woodsfield, OH): 12.5% Have No Car](cars-per-household-43793.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43793>
+- [Cars per Household in ZIP Code 43804 (Baltic, OH): 46.5% Have No Car](cars-per-household-43804.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43804>
+- [Cars per Household in ZIP Code 43812 (Coshocton, OH): 10.3% Have No Car](cars-per-household-43812.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43812>
+- [Cars per Household in ZIP Code 43821 (Dresden, OH): 6.3% Have No Car](cars-per-household-43821.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43821>
+- [Cars per Household in ZIP Code 43822 (Frazeysburg, OH): 7.4% Have No Car](cars-per-household-43822.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43822>
+- [Cars per Household in ZIP Code 43824 (Fresno, OH): 30.4% Have No Car](cars-per-household-43824.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43824>
+- [Cars per Household in ZIP Code 43830 (Nashport, OH): 6.5% Have No Car](cars-per-household-43830.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43830>
+- [Cars per Household in ZIP Code 43832 (Newcomerstown, OH): 11.3% Have No Car](cars-per-household-43832.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43832>
+- [Cars per Household in ZIP Code 43837 (Port Washington, OH): 2.8% Have No Car](cars-per-household-43837.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43837>
+- [Cars per Household in ZIP Code 43844 (Warsaw, OH): 8.5% Have No Car](cars-per-household-43844.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43844>
+- [Cars per Household in ZIP Code 43845 (West Lafayette, OH): 3.3% Have No Car](cars-per-household-43845.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43845>
+- [Cars per Household in ZIP Code 43901 (Adena, OH): 5.4% Have No Car](cars-per-household-43901.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43901>
+- [Cars per Household in ZIP Code 43903 (Amsterdam, OH): 7.3% Have No Car](cars-per-household-43903.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43903>
+- [Cars per Household in ZIP Code 43906 (Bellaire, OH): 9.0% Have No Car](cars-per-household-43906.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43906>
+- [Cars per Household in ZIP Code 43907 (Cadiz, OH): 3.2% Have No Car](cars-per-household-43907.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43907>
+- [Cars per Household in ZIP Code 43910 (Bloomingdale, OH): 4.2% Have No Car](cars-per-household-43910.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43910>
+- [Cars per Household in ZIP Code 43912 (Bridgeport, OH): 6.0% Have No Car](cars-per-household-43912.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43912>
+- [Cars per Household in ZIP Code 43913 (Brilliant, OH): 11.2% Have No Car](cars-per-household-43913.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43913>
+- [Cars per Household in ZIP Code 43915 (Clarington, OH): 1.3% Have No Car](cars-per-household-43915.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43915>
+- [Cars per Household in ZIP Code 43917 (Dillonvale, OH): 10.3% Have No Car](cars-per-household-43917.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43917>
+- [Cars per Household in ZIP Code 43920 (East Liverpool, OH): 8.8% Have No Car](cars-per-household-43920.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43920>
+- [Cars per Household in ZIP Code 43933 (Jacobsburg, OH): 3.1% Have No Car](cars-per-household-43933.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43933>
+- [Cars per Household in ZIP Code 43935 (Martins Ferry, OH): 13.3% Have No Car](cars-per-household-43935.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43935>
+- [Cars per Household in ZIP Code 43938 (Mingo Junction, OH): 7.3% Have No Car](cars-per-household-43938.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43938>
+- [Cars per Household in ZIP Code 43942 (Powhatan Point, OH): 5.5% Have No Car](cars-per-household-43942.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43942>
+- [Cars per Household in ZIP Code 43943 (Rayland, OH): 5.9% Have No Car](cars-per-household-43943.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43943>
+- [Cars per Household in ZIP Code 43944 (Richmond, OH): 0.2% Have No Car](cars-per-household-43944.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43944>
+- [Cars per Household in ZIP Code 43945 (Salineville, OH): 7.0% Have No Car](cars-per-household-43945.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43945>
+- [Cars per Household in ZIP Code 43946 (Sardis, OH): 4.4% Have No Car](cars-per-household-43946.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43946>
+- [Cars per Household in ZIP Code 43947 (Shadyside, OH): 6.3% Have No Car](cars-per-household-43947.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43947>
+- [Cars per Household in ZIP Code 43950 (Saint Clairsville, OH): 5.0% Have No Car](cars-per-household-43950.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43950>
+- [Cars per Household in ZIP Code 43952 (Steubenville, OH): 15.4% Have No Car](cars-per-household-43952.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43952>
+- [Cars per Household in ZIP Code 43953 (Steubenville, OH): 3.4% Have No Car](cars-per-household-43953.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43953>
+- [Cars per Household in ZIP Code 43963 (Tiltonsville, OH): 10.8% Have No Car](cars-per-household-43963.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43963>
+- [Cars per Household in ZIP Code 43964 (Toronto, OH): 8.7% Have No Car](cars-per-household-43964.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43964>
+- [Cars per Household in ZIP Code 43968 (Wellsville, OH): 11.6% Have No Car](cars-per-household-43968.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43968>
+- [Cars per Household in ZIP Code 43973 (Freeport, OH): 14.4% Have No Car](cars-per-household-43973.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43973>
+- [Cars per Household in ZIP Code 43976 (Hopedale, OH): 4.0% Have No Car](cars-per-household-43976.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43976>
+- [Cars per Household in ZIP Code 43977 (Flushing, OH): 5.1% Have No Car](cars-per-household-43977.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43977>
+- [Cars per Household in ZIP Code 43986 (Jewett, OH): 2.3% Have No Car](cars-per-household-43986.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43986>
+- [Cars per Household in ZIP Code 43988 (Scio, OH): 13.0% Have No Car](cars-per-household-43988.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/43988>
+- [Cars per Household in ZIP Code 44001 (Amherst, OH): 2.6% Have No Car](cars-per-household-44001.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44001>
+- [Cars per Household in ZIP Code 44003 (Andover, OH): 12.6% Have No Car](cars-per-household-44003.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44003>
+- [Cars per Household in ZIP Code 44004 (Ashtabula, OH): 8.8% Have No Car](cars-per-household-44004.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44004>
+- [Cars per Household in ZIP Code 44010 (Austinburg, OH): 7.5% Have No Car](cars-per-household-44010.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44010>
+- [Cars per Household in ZIP Code 44011 (Avon, OH): 2.6% Have No Car](cars-per-household-44011.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44011>
+- [Cars per Household in ZIP Code 44012 (Avon Lake, OH): 3.2% Have No Car](cars-per-household-44012.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44012>
+- [Cars per Household in ZIP Code 44017 (Berea, OH): 7.0% Have No Car](cars-per-household-44017.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44017>
+- [Cars per Household in ZIP Code 44021 (Burton, OH): 17.1% Have No Car](cars-per-household-44021.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44021>
+- [Cars per Household in ZIP Code 44022 (Chagrin Falls, OH): 3.9% Have No Car](cars-per-household-44022.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44022>
+- [Cars per Household in ZIP Code 44023 (Chagrin Falls, OH): 2.5% Have No Car](cars-per-household-44023.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44023>
+- [Cars per Household in ZIP Code 44024 (Chardon, OH): 3.5% Have No Car](cars-per-household-44024.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44024>
+- [Cars per Household in ZIP Code 44026 (Chesterland, OH): 3.7% Have No Car](cars-per-household-44026.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44026>
+- [Cars per Household in ZIP Code 44028 (Columbia Station, OH): 3.5% Have No Car](cars-per-household-44028.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44028>
+- [Cars per Household in ZIP Code 44030 (Conneaut, OH): 6.5% Have No Car](cars-per-household-44030.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44030>
+- [Cars per Household in ZIP Code 44032 (Dorset, OH): 16.7% Have No Car](cars-per-household-44032.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44032>
+- [Cars per Household in ZIP Code 44040 (Gates Mills, OH): 0.6% Have No Car](cars-per-household-44040.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44040>
+- [Cars per Household in ZIP Code 44041 (Geneva, OH): 5.3% Have No Car](cars-per-household-44041.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44041>
+- [Cars per Household in ZIP Code 44044 (Grafton, OH): 2.1% Have No Car](cars-per-household-44044.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44044>
+- [Cars per Household in ZIP Code 44046 (Huntsburg, OH): 14.6% Have No Car](cars-per-household-44046.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44046>
+- [Cars per Household in ZIP Code 44047 (Jefferson, OH): 1.5% Have No Car](cars-per-household-44047.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44047>
+- [Cars per Household in ZIP Code 44048 (Kingsville, OH): 5.5% Have No Car](cars-per-household-44048.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44048>
+- [Cars per Household in ZIP Code 44050 (Lagrange, OH): 5.4% Have No Car](cars-per-household-44050.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44050>
+- [Cars per Household in ZIP Code 44052 (Lorain, OH): 10.8% Have No Car](cars-per-household-44052.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44052>
+- [Cars per Household in ZIP Code 44053 (Lorain, OH): 7.5% Have No Car](cars-per-household-44053.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44053>
+- [Cars per Household in ZIP Code 44054 (Sheffield Lake, OH): 3.6% Have No Car](cars-per-household-44054.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44054>
+- [Cars per Household in ZIP Code 44055 (Lorain, OH): 7.7% Have No Car](cars-per-household-44055.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44055>
+- [Cars per Household in ZIP Code 44056 (Macedonia, OH): 5.0% Have No Car](cars-per-household-44056.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44056>
+- [Cars per Household in ZIP Code 44057 (Madison, OH): 4.2% Have No Car](cars-per-household-44057.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44057>
+- [Cars per Household in ZIP Code 44062 (Middlefield, OH): 45.9% Have No Car](cars-per-household-44062.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44062>
+- [Cars per Household in ZIP Code 44064 (Montville, OH): 0.9% Have No Car](cars-per-household-44064.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44064>
+- [Cars per Household in ZIP Code 44065 (Newbury, OH): 8.3% Have No Car](cars-per-household-44065.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44065>
+- [Cars per Household in ZIP Code 44067 (Northfield, OH): 1.1% Have No Car](cars-per-household-44067.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44067>
+- [Cars per Household in ZIP Code 44070 (North Olmsted, OH): 5.6% Have No Car](cars-per-household-44070.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44070>
+- [Cars per Household in ZIP Code 44072 (Novelty, OH): 0.0% Have No Car](cars-per-household-44072.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44072>
+- [Cars per Household in ZIP Code 44074 (Oberlin, OH): 6.5% Have No Car](cars-per-household-44074.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44074>
+- [Cars per Household in ZIP Code 44076 (Orwell, OH): 18.8% Have No Car](cars-per-household-44076.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44076>
+- [Cars per Household in ZIP Code 44081 (Perry, OH): 3.6% Have No Car](cars-per-household-44081.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44081>
+- [Cars per Household in ZIP Code 44082 (Pierpont, OH): 6.7% Have No Car](cars-per-household-44082.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44082>
+- [Cars per Household in ZIP Code 44084 (Rock Creek, OH): 2.4% Have No Car](cars-per-household-44084.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44084>
+- [Cars per Household in ZIP Code 44085 (Rome, OH): 4.7% Have No Car](cars-per-household-44085.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44085>
+- [Cars per Household in ZIP Code 44086 (Thompson, OH): 1.3% Have No Car](cars-per-household-44086.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44086>
+- [Cars per Household in ZIP Code 44087 (Twinsburg, OH): 5.7% Have No Car](cars-per-household-44087.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44087>
+- [Cars per Household in ZIP Code 44089 (Vermilion, OH): 3.7% Have No Car](cars-per-household-44089.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44089>
+- [Cars per Household in ZIP Code 44090 (Wellington, OH): 8.9% Have No Car](cars-per-household-44090.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44090>
+- [Cars per Household in ZIP Code 44092 (Wickliffe, OH): 6.1% Have No Car](cars-per-household-44092.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44092>
+- [Cars per Household in ZIP Code 44093 (Williamsfield, OH): 2.3% Have No Car](cars-per-household-44093.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44093>
+- [Cars per Household in ZIP Code 44095 (Eastlake, OH): 5.4% Have No Car](cars-per-household-44095.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44095>
+- [Cars per Household in ZIP Code 44103 (Cleveland, OH): 36.5% Have No Car](cars-per-household-44103.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44103>
+- [Cars per Household in ZIP Code 44104 (Cleveland, OH): 37.3% Have No Car](cars-per-household-44104.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44104>
+- [Cars per Household in ZIP Code 44105 (Cleveland, OH): 20.9% Have No Car](cars-per-household-44105.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44105>
+- [Cars per Household in ZIP Code 44106 (Cleveland, OH): 31.0% Have No Car](cars-per-household-44106.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44106>
+- [Cars per Household in ZIP Code 44108 (Cleveland, OH): 27.6% Have No Car](cars-per-household-44108.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44108>
+- [Cars per Household in ZIP Code 44110 (Cleveland, OH): 25.3% Have No Car](cars-per-household-44110.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44110>
+- [Cars per Household in ZIP Code 44112 (Cleveland, OH): 31.0% Have No Car](cars-per-household-44112.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44112>
+- [Cars per Household in ZIP Code 44113 (Cleveland, OH): 13.5% Have No Car](cars-per-household-44113.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44113>
+- [Cars per Household in ZIP Code 44114 (Cleveland, OH): 42.9% Have No Car](cars-per-household-44114.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44114>
+- [Cars per Household in ZIP Code 44115 (Cleveland, OH): 40.6% Have No Car](cars-per-household-44115.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44115>
+- [Cars per Household in ZIP Code 44116 (Rocky River, OH): 8.0% Have No Car](cars-per-household-44116.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44116>
+- [Cars per Household in ZIP Code 44117 (Euclid, OH): 23.9% Have No Car](cars-per-household-44117.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44117>
+- [Cars per Household in ZIP Code 44119 (Cleveland, OH): 14.3% Have No Car](cars-per-household-44119.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44119>
+- [Cars per Household in ZIP Code 44121 (Cleveland, OH): 6.3% Have No Car](cars-per-household-44121.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44121>
+- [Cars per Household in ZIP Code 44123 (Euclid, OH): 14.7% Have No Car](cars-per-household-44123.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44123>
+- [Cars per Household in ZIP Code 44125 (Cleveland, OH): 10.1% Have No Car](cars-per-household-44125.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44125>
+- [Cars per Household in ZIP Code 44126 (Cleveland, OH): 4.7% Have No Car](cars-per-household-44126.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44126>
+- [Cars per Household in ZIP Code 44127 (Cleveland, OH): 29.6% Have No Car](cars-per-household-44127.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44127>
+- [Cars per Household in ZIP Code 44128 (Cleveland, OH): 14.5% Have No Car](cars-per-household-44128.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44128>
+- [Cars per Household in ZIP Code 44129 (Cleveland, OH): 4.7% Have No Car](cars-per-household-44129.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44129>
+- [Cars per Household in ZIP Code 44131 (Independence, OH): 1.6% Have No Car](cars-per-household-44131.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44131>
+- [Cars per Household in ZIP Code 44132 (Euclid, OH): 10.4% Have No Car](cars-per-household-44132.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44132>
+- [Cars per Household in ZIP Code 44133 (North Royalton, OH): 4.9% Have No Car](cars-per-household-44133.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44133>
+- [Cars per Household in ZIP Code 44135 (Cleveland, OH): 11.6% Have No Car](cars-per-household-44135.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44135>
+- [Cars per Household in ZIP Code 44136 (Strongsville, OH): 4.3% Have No Car](cars-per-household-44136.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44136>
+- [Cars per Household in ZIP Code 44137 (Maple Heights, OH): 7.0% Have No Car](cars-per-household-44137.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44137>
+- [Cars per Household in ZIP Code 44138 (Olmsted Falls, OH): 4.6% Have No Car](cars-per-household-44138.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44138>
+- [Cars per Household in ZIP Code 44139 (Solon, OH): 3.3% Have No Car](cars-per-household-44139.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44139>
+- [Cars per Household in ZIP Code 44140 (Bay Village, OH): 3.0% Have No Car](cars-per-household-44140.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44140>
+- [Cars per Household in ZIP Code 44141 (Brecksville, OH): 3.3% Have No Car](cars-per-household-44141.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44141>
+- [Cars per Household in ZIP Code 44142 (Brookpark, OH): 5.0% Have No Car](cars-per-household-44142.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44142>
+- [Cars per Household in ZIP Code 44143 (Cleveland, OH): 7.8% Have No Car](cars-per-household-44143.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44143>
+- [Cars per Household in ZIP Code 44144 (Cleveland, OH): 8.3% Have No Car](cars-per-household-44144.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44144>
+- [Cars per Household in ZIP Code 44146 (Bedford, OH): 8.6% Have No Car](cars-per-household-44146.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44146>
+- [Cars per Household in ZIP Code 44147 (Broadview Heights, OH): 4.0% Have No Car](cars-per-household-44147.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44147>
+- [Cars per Household in ZIP Code 44149 (Strongsville, OH): 5.9% Have No Car](cars-per-household-44149.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44149>
+- [Cars per Household in ZIP Code 44201 (Atwater, OH): 3.0% Have No Car](cars-per-household-44201.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44201>
+- [Cars per Household in ZIP Code 44202 (Aurora, OH): 4.0% Have No Car](cars-per-household-44202.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44202>
+- [Cars per Household in ZIP Code 44214 (Burbank, OH): 2.8% Have No Car](cars-per-household-44214.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44214>
+- [Cars per Household in ZIP Code 44215 (Chippewa Lake, OH): 4.3% Have No Car](cars-per-household-44215.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44215>
+- [Cars per Household in ZIP Code 44216 (Clinton, OH): 1.4% Have No Car](cars-per-household-44216.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44216>
+- [Cars per Household in ZIP Code 44217 (Creston, OH): 2.2% Have No Car](cars-per-household-44217.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44217>
+- [Cars per Household in ZIP Code 44221 (Cuyahoga Falls, OH): 5.7% Have No Car](cars-per-household-44221.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44221>
+- [Cars per Household in ZIP Code 44223 (Cuyahoga Falls, OH): 4.4% Have No Car](cars-per-household-44223.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44223>
+- [Cars per Household in ZIP Code 44230 (Doylestown, OH): 4.1% Have No Car](cars-per-household-44230.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44230>
+- [Cars per Household in ZIP Code 44231 (Garrettsville, OH): 8.0% Have No Car](cars-per-household-44231.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44231>
+- [Cars per Household in ZIP Code 44233 (Hinckley, OH): 1.1% Have No Car](cars-per-household-44233.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44233>
+- [Cars per Household in ZIP Code 44234 (Hiram, OH): 4.7% Have No Car](cars-per-household-44234.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44234>
+- [Cars per Household in ZIP Code 44235 (Homerville, OH): 7.4% Have No Car](cars-per-household-44235.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44235>
+- [Cars per Household in ZIP Code 44236 (Hudson, OH): 2.2% Have No Car](cars-per-household-44236.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44236>
+- [Cars per Household in ZIP Code 44241 (Streetsboro, OH): 6.3% Have No Car](cars-per-household-44241.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44241>
+- [Cars per Household in ZIP Code 44250 (Lakemore, OH): 1.6% Have No Car](cars-per-household-44250.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44250>
+- [Cars per Household in ZIP Code 44253 (Litchfield, OH): 0.8% Have No Car](cars-per-household-44253.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44253>
+- [Cars per Household in ZIP Code 44254 (Lodi, OH): 2.8% Have No Car](cars-per-household-44254.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44254>
+- [Cars per Household in ZIP Code 44255 (Mantua, OH): 1.2% Have No Car](cars-per-household-44255.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44255>
+- [Cars per Household in ZIP Code 44260 (Mogadore, OH): 5.7% Have No Car](cars-per-household-44260.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44260>
+- [Cars per Household in ZIP Code 44262 (Munroe Falls, OH): 10.1% Have No Car](cars-per-household-44262.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44262>
+- [Cars per Household in ZIP Code 44264 (Peninsula, OH): 3.1% Have No Car](cars-per-household-44264.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44264>
+- [Cars per Household in ZIP Code 44266 (Ravenna, OH): 6.3% Have No Car](cars-per-household-44266.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44266>
+- [Cars per Household in ZIP Code 44270 (Rittman, OH): 5.4% Have No Car](cars-per-household-44270.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44270>
+- [Cars per Household in ZIP Code 44272 (Rootstown, OH): 1.7% Have No Car](cars-per-household-44272.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44272>
+- [Cars per Household in ZIP Code 44273 (Seville, OH): 2.0% Have No Car](cars-per-household-44273.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44273>
+- [Cars per Household in ZIP Code 44275 (Spencer, OH): 2.2% Have No Car](cars-per-household-44275.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44275>
+- [Cars per Household in ZIP Code 44276 (Sterling, OH): 0.6% Have No Car](cars-per-household-44276.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44276>
+- [Cars per Household in ZIP Code 44278 (Tallmadge, OH): 3.2% Have No Car](cars-per-household-44278.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44278>
+- [Cars per Household in ZIP Code 44280 (Valley City, OH): 2.0% Have No Car](cars-per-household-44280.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44280>
+- [Cars per Household in ZIP Code 44286 (Richfield, OH): 2.2% Have No Car](cars-per-household-44286.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44286>
+- [Cars per Household in ZIP Code 44287 (West Salem, OH): 9.7% Have No Car](cars-per-household-44287.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44287>
+- [Cars per Household in ZIP Code 44288 (Windham, OH): 3.9% Have No Car](cars-per-household-44288.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44288>
+- [Cars per Household in ZIP Code 44301 (Akron, OH): 11.2% Have No Car](cars-per-household-44301.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44301>
+- [Cars per Household in ZIP Code 44302 (Akron, OH): 32.6% Have No Car](cars-per-household-44302.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44302>
+- [Cars per Household in ZIP Code 44303 (Akron, OH): 9.4% Have No Car](cars-per-household-44303.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44303>
+- [Cars per Household in ZIP Code 44304 (Akron, OH): 22.7% Have No Car](cars-per-household-44304.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44304>
+- [Cars per Household in ZIP Code 44305 (Akron, OH): 10.4% Have No Car](cars-per-household-44305.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44305>
+- [Cars per Household in ZIP Code 44306 (Akron, OH): 19.5% Have No Car](cars-per-household-44306.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44306>
+- [Cars per Household in ZIP Code 44307 (Akron, OH): 34.2% Have No Car](cars-per-household-44307.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44307>
+- [Cars per Household in ZIP Code 44310 (Akron, OH): 15.6% Have No Car](cars-per-household-44310.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44310>
+- [Cars per Household in ZIP Code 44311 (Akron, OH): 26.6% Have No Car](cars-per-household-44311.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44311>
+- [Cars per Household in ZIP Code 44312 (Akron, OH): 6.3% Have No Car](cars-per-household-44312.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44312>
+- [Cars per Household in ZIP Code 44313 (Akron, OH): 5.7% Have No Car](cars-per-household-44313.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44313>
+- [Cars per Household in ZIP Code 44314 (Akron, OH): 10.4% Have No Car](cars-per-household-44314.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44314>
+- [Cars per Household in ZIP Code 44319 (Akron, OH): 4.7% Have No Car](cars-per-household-44319.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44319>
+- [Cars per Household in ZIP Code 44320 (Akron, OH): 14.7% Have No Car](cars-per-household-44320.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44320>
+- [Cars per Household in ZIP Code 44321 (Akron, OH): 3.0% Have No Car](cars-per-household-44321.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44321>
+- [Cars per Household in ZIP Code 44333 (Akron, OH): 5.1% Have No Car](cars-per-household-44333.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44333>
+- [Cars per Household in ZIP Code 44401 (Berlin Center, OH): 4.1% Have No Car](cars-per-household-44401.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44401>
+- [Cars per Household in ZIP Code 44402 (Bristolville, OH): 4.6% Have No Car](cars-per-household-44402.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44402>
+- [Cars per Household in ZIP Code 44403 (Brookfield, OH): 9.9% Have No Car](cars-per-household-44403.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44403>
+- [Cars per Household in ZIP Code 44404 (Burghill, OH): 8.8% Have No Car](cars-per-household-44404.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44404>
+- [Cars per Household in ZIP Code 44405 (Campbell, OH): 11.7% Have No Car](cars-per-household-44405.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44405>
+- [Cars per Household in ZIP Code 44406 (Canfield, OH): 2.7% Have No Car](cars-per-household-44406.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44406>
+- [Cars per Household in ZIP Code 44408 (Columbiana, OH): 7.9% Have No Car](cars-per-household-44408.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44408>
+- [Cars per Household in ZIP Code 44410 (Cortland, OH): 4.8% Have No Car](cars-per-household-44410.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44410>
+- [Cars per Household in ZIP Code 44411 (Deerfield, OH): 1.3% Have No Car](cars-per-household-44411.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44411>
+- [Cars per Household in ZIP Code 44412 (Diamond, OH): 0.0% Have No Car](cars-per-household-44412.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44412>
+- [Cars per Household in ZIP Code 44413 (East Palestine, OH): 4.5% Have No Car](cars-per-household-44413.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44413>
+- [Cars per Household in ZIP Code 44417 (Farmdale, OH): 7.9% Have No Car](cars-per-household-44417.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44417>
+- [Cars per Household in ZIP Code 44418 (Fowler, OH): 0.0% Have No Car](cars-per-household-44418.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44418>
+- [Cars per Household in ZIP Code 44420 (Girard, OH): 4.7% Have No Car](cars-per-household-44420.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44420>
+- [Cars per Household in ZIP Code 44423 (Hanoverton, OH): 6.4% Have No Car](cars-per-household-44423.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44423>
+- [Cars per Household in ZIP Code 44425 (Hubbard, OH): 5.7% Have No Car](cars-per-household-44425.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44425>
+- [Cars per Household in ZIP Code 44427 (Kensington, OH): 1.3% Have No Car](cars-per-household-44427.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44427>
+- [Cars per Household in ZIP Code 44428 (Kinsman, OH): 3.6% Have No Car](cars-per-household-44428.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44428>
+- [Cars per Household in ZIP Code 44429 (Lake Milton, OH): 5.1% Have No Car](cars-per-household-44429.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44429>
+- [Cars per Household in ZIP Code 44430 (Leavittsburg, OH): 8.9% Have No Car](cars-per-household-44430.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44430>
+- [Cars per Household in ZIP Code 44431 (Leetonia, OH): 1.8% Have No Car](cars-per-household-44431.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44431>
+- [Cars per Household in ZIP Code 44432 (Lisbon, OH): 7.5% Have No Car](cars-per-household-44432.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44432>
+- [Cars per Household in ZIP Code 44436 (Lowellville, OH): 3.5% Have No Car](cars-per-household-44436.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44436>
+- [Cars per Household in ZIP Code 44437 (Mc Donald, OH): 4.8% Have No Car](cars-per-household-44437.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44437>
+- [Cars per Household in ZIP Code 44438 (Masury, OH): 3.4% Have No Car](cars-per-household-44438.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44438>
+- [Cars per Household in ZIP Code 44440 (Mineral Ridge, OH): 3.2% Have No Car](cars-per-household-44440.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44440>
+- [Cars per Household in ZIP Code 44441 (Negley, OH): 2.2% Have No Car](cars-per-household-44441.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44441>
+- [Cars per Household in ZIP Code 44442 (New Middletown, OH): 4.1% Have No Car](cars-per-household-44442.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44442>
+- [Cars per Household in ZIP Code 44443 (New Springfield, OH): 6.9% Have No Car](cars-per-household-44443.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44443>
+- [Cars per Household in ZIP Code 44444 (Newton Falls, OH): 6.5% Have No Car](cars-per-household-44444.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44444>
+- [Cars per Household in ZIP Code 44445 (New Waterford, OH): 3.3% Have No Car](cars-per-household-44445.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44445>
+- [Cars per Household in ZIP Code 44446 (Niles, OH): 10.0% Have No Car](cars-per-household-44446.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44446>
+- [Cars per Household in ZIP Code 44449 (North Benton, OH): 2.9% Have No Car](cars-per-household-44449.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44449>
+- [Cars per Household in ZIP Code 44450 (North Bloomfield, OH): 10.4% Have No Car](cars-per-household-44450.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44450>
+- [Cars per Household in ZIP Code 44451 (North Jackson, OH): 5.1% Have No Car](cars-per-household-44451.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44451>
+- [Cars per Household in ZIP Code 44452 (North Lima, OH): 9.9% Have No Car](cars-per-household-44452.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44452>
+- [Cars per Household in ZIP Code 44455 (Rogers, OH): 9.4% Have No Car](cars-per-household-44455.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44455>
+- [Cars per Household in ZIP Code 44460 (Salem, OH): 8.5% Have No Car](cars-per-household-44460.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44460>
+- [Cars per Household in ZIP Code 44470 (Southington, OH): 6.6% Have No Car](cars-per-household-44470.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44470>
+- [Cars per Household in ZIP Code 44471 (Struthers, OH): 5.0% Have No Car](cars-per-household-44471.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44471>
+- [Cars per Household in ZIP Code 44473 (Vienna, OH): 2.9% Have No Car](cars-per-household-44473.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44473>
+- [Cars per Household in ZIP Code 44481 (Warren, OH): 5.8% Have No Car](cars-per-household-44481.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44481>
+- [Cars per Household in ZIP Code 44483 (Warren, OH): 9.2% Have No Car](cars-per-household-44483.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44483>
+- [Cars per Household in ZIP Code 44484 (Warren, OH): 6.5% Have No Car](cars-per-household-44484.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44484>
+- [Cars per Household in ZIP Code 44485 (Warren, OH): 13.6% Have No Car](cars-per-household-44485.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44485>
+- [Cars per Household in ZIP Code 44491 (West Farmington, OH): 23.7% Have No Car](cars-per-household-44491.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44491>
+- [Cars per Household in ZIP Code 44502 (Youngstown, OH): 14.6% Have No Car](cars-per-household-44502.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44502>
+- [Cars per Household in ZIP Code 44503 (Youngstown, OH): 78.6% Have No Car](cars-per-household-44503.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44503>
+- [Cars per Household in ZIP Code 44504 (Youngstown, OH): 10.3% Have No Car](cars-per-household-44504.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44504>
+- [Cars per Household in ZIP Code 44505 (Youngstown, OH): 15.9% Have No Car](cars-per-household-44505.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44505>
+- [Cars per Household in ZIP Code 44506 (Youngstown, OH): 15.1% Have No Car](cars-per-household-44506.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44506>
+- [Cars per Household in ZIP Code 44507 (Youngstown, OH): 22.1% Have No Car](cars-per-household-44507.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44507>
+- [Cars per Household in ZIP Code 44509 (Youngstown, OH): 18.6% Have No Car](cars-per-household-44509.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44509>
+- [Cars per Household in ZIP Code 44510 (Youngstown, OH): 33.0% Have No Car](cars-per-household-44510.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44510>
+- [Cars per Household in ZIP Code 44511 (Youngstown, OH): 5.3% Have No Car](cars-per-household-44511.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44511>
+- [Cars per Household in ZIP Code 44512 (Youngstown, OH): 7.1% Have No Car](cars-per-household-44512.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44512>
+- [Cars per Household in ZIP Code 44514 (Youngstown, OH): 4.5% Have No Car](cars-per-household-44514.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44514>
+- [Cars per Household in ZIP Code 44515 (Youngstown, OH): 6.1% Have No Car](cars-per-household-44515.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44515>
+- [Cars per Household in ZIP Code 44606 (Apple Creek, OH): 46.6% Have No Car](cars-per-household-44606.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44606>
+- [Cars per Household in ZIP Code 44608 (Beach City, OH): 8.0% Have No Car](cars-per-household-44608.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44608>
+- [Cars per Household in ZIP Code 44609 (Beloit, OH): 1.6% Have No Car](cars-per-household-44609.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44609>
+- [Cars per Household in ZIP Code 44611 (Big Prairie, OH): 14.2% Have No Car](cars-per-household-44611.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44611>
+- [Cars per Household in ZIP Code 44612 (Bolivar, OH): 5.2% Have No Car](cars-per-household-44612.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44612>
+- [Cars per Household in ZIP Code 44613 (Brewster, OH): 1.6% Have No Car](cars-per-household-44613.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44613>
+- [Cars per Household in ZIP Code 44614 (Canal Fulton, OH): 3.7% Have No Car](cars-per-household-44614.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44614>
+- [Cars per Household in ZIP Code 44615 (Carrollton, OH): 6.8% Have No Car](cars-per-household-44615.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44615>
+- [Cars per Household in ZIP Code 44618 (Dalton, OH): 16.2% Have No Car](cars-per-household-44618.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44618>
+- [Cars per Household in ZIP Code 44620 (Dellroy, OH): 0.7% Have No Car](cars-per-household-44620.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44620>
+- [Cars per Household in ZIP Code 44621 (Dennison, OH): 5.0% Have No Car](cars-per-household-44621.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44621>
+- [Cars per Household in ZIP Code 44622 (Dover, OH): 6.3% Have No Car](cars-per-household-44622.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44622>
+- [Cars per Household in ZIP Code 44624 (Dundee, OH): 38.2% Have No Car](cars-per-household-44624.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44624>
+- [Cars per Household in ZIP Code 44626 (East Sparta, OH): 8.9% Have No Car](cars-per-household-44626.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44626>
+- [Cars per Household in ZIP Code 44627 (Fredericksburg, OH): 50.7% Have No Car](cars-per-household-44627.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44627>
+- [Cars per Household in ZIP Code 44628 (Glenmont, OH): 1.9% Have No Car](cars-per-household-44628.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44628>
+- [Cars per Household in ZIP Code 44629 (Gnadenhutten, OH): 2.3% Have No Car](cars-per-household-44629.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44629>
+- [Cars per Household in ZIP Code 44632 (Hartville, OH): 2.9% Have No Car](cars-per-household-44632.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44632>
+- [Cars per Household in ZIP Code 44633 (Holmesville, OH): 32.4% Have No Car](cars-per-household-44633.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44633>
+- [Cars per Household in ZIP Code 44634 (Homeworth, OH): 0.2% Have No Car](cars-per-household-44634.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44634>
+- [Cars per Household in ZIP Code 44637 (Killbuck, OH): 3.0% Have No Car](cars-per-household-44637.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44637>
+- [Cars per Household in ZIP Code 44638 (Lakeville, OH): 4.0% Have No Car](cars-per-household-44638.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44638>
+- [Cars per Household in ZIP Code 44641 (Louisville, OH): 4.9% Have No Car](cars-per-household-44641.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44641>
+- [Cars per Household in ZIP Code 44643 (Magnolia, OH): 3.4% Have No Car](cars-per-household-44643.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44643>
+- [Cars per Household in ZIP Code 44644 (Malvern, OH): 11.1% Have No Car](cars-per-household-44644.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44644>
+- [Cars per Household in ZIP Code 44645 (Marshallville, OH): 1.6% Have No Car](cars-per-household-44645.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44645>
+- [Cars per Household in ZIP Code 44647 (Massillon, OH): 4.0% Have No Car](cars-per-household-44647.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44647>
+- [Cars per Household in ZIP Code 44654 (Millersburg, OH): 29.4% Have No Car](cars-per-household-44654.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44654>
+- [Cars per Household in ZIP Code 44656 (Mineral City, OH): 13.1% Have No Car](cars-per-household-44656.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44656>
+- [Cars per Household in ZIP Code 44657 (Minerva, OH): 3.5% Have No Car](cars-per-household-44657.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44657>
+- [Cars per Household in ZIP Code 44662 (Navarre, OH): 4.6% Have No Car](cars-per-household-44662.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44662>
+- [Cars per Household in ZIP Code 44663 (New Philadelphia, OH): 5.7% Have No Car](cars-per-household-44663.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44663>
+- [Cars per Household in ZIP Code 44666 (North Lawrence, OH): 0.0% Have No Car](cars-per-household-44666.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44666>
+- [Cars per Household in ZIP Code 44667 (Orrville, OH): 7.8% Have No Car](cars-per-household-44667.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44667>
+- [Cars per Household in ZIP Code 44669 (Paris, OH): 0.0% Have No Car](cars-per-household-44669.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44669>
+- [Cars per Household in ZIP Code 44672 (Sebring, OH): 15.9% Have No Car](cars-per-household-44672.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44672>
+- [Cars per Household in ZIP Code 44675 (Sherrodsville, OH): 3.1% Have No Car](cars-per-household-44675.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44675>
+- [Cars per Household in ZIP Code 44676 (Shreve, OH): 2.6% Have No Car](cars-per-household-44676.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44676>
+- [Cars per Household in ZIP Code 44677 (Smithville, OH): 2.6% Have No Car](cars-per-household-44677.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44677>
+- [Cars per Household in ZIP Code 44680 (Strasburg, OH): 3.9% Have No Car](cars-per-household-44680.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44680>
+- [Cars per Household in ZIP Code 44681 (Sugarcreek, OH): 33.7% Have No Car](cars-per-household-44681.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44681>
+- [Cars per Household in ZIP Code 44683 (Uhrichsville, OH): 8.9% Have No Car](cars-per-household-44683.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44683>
+- [Cars per Household in ZIP Code 44685 (Uniontown, OH): 3.6% Have No Car](cars-per-household-44685.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44685>
+- [Cars per Household in ZIP Code 44688 (Waynesburg, OH): 6.0% Have No Car](cars-per-household-44688.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44688>
+- [Cars per Household in ZIP Code 44695 (Bowerston, OH): 4.7% Have No Car](cars-per-household-44695.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44695>
+- [Cars per Household in ZIP Code 44702 (Canton, OH): 67.8% Have No Car](cars-per-household-44702.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44702>
+- [Cars per Household in ZIP Code 44703 (Canton, OH): 17.4% Have No Car](cars-per-household-44703.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44703>
+- [Cars per Household in ZIP Code 44704 (Canton, OH): 24.7% Have No Car](cars-per-household-44704.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44704>
+- [Cars per Household in ZIP Code 44705 (Canton, OH): 8.6% Have No Car](cars-per-household-44705.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44705>
+- [Cars per Household in ZIP Code 44706 (Canton, OH): 5.5% Have No Car](cars-per-household-44706.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44706>
+- [Cars per Household in ZIP Code 44707 (Canton, OH): 20.4% Have No Car](cars-per-household-44707.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44707>
+- [Cars per Household in ZIP Code 44708 (Canton, OH): 5.0% Have No Car](cars-per-household-44708.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44708>
+- [Cars per Household in ZIP Code 44709 (Canton, OH): 11.0% Have No Car](cars-per-household-44709.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44709>
+- [Cars per Household in ZIP Code 44710 (Canton, OH): 12.7% Have No Car](cars-per-household-44710.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44710>
+- [Cars per Household in ZIP Code 44714 (Canton, OH): 8.5% Have No Car](cars-per-household-44714.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44714>
+- [Cars per Household in ZIP Code 44718 (Canton, OH): 2.9% Have No Car](cars-per-household-44718.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44718>
+- [Cars per Household in ZIP Code 44721 (Canton, OH): 3.3% Have No Car](cars-per-household-44721.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44721>
+- [Cars per Household in ZIP Code 44730 (East Canton, OH): 2.1% Have No Car](cars-per-household-44730.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44730>
+- [Cars per Household in ZIP Code 44804 (Arcadia, OH): 1.9% Have No Car](cars-per-household-44804.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44804>
+- [Cars per Household in ZIP Code 44805 (Ashland, OH): 7.5% Have No Car](cars-per-household-44805.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44805>
+- [Cars per Household in ZIP Code 44807 (Attica, OH): 3.2% Have No Car](cars-per-household-44807.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44807>
+- [Cars per Household in ZIP Code 44811 (Bellevue, OH): 6.8% Have No Car](cars-per-household-44811.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44811>
+- [Cars per Household in ZIP Code 44813 (Bellville, OH): 6.5% Have No Car](cars-per-household-44813.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44813>
+- [Cars per Household in ZIP Code 44814 (Berlin Heights, OH): 2.2% Have No Car](cars-per-household-44814.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44814>
+- [Cars per Household in ZIP Code 44817 (Bloomdale, OH): 3.2% Have No Car](cars-per-household-44817.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44817>
+- [Cars per Household in ZIP Code 44818 (Bloomville, OH): 0.6% Have No Car](cars-per-household-44818.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44818>
+- [Cars per Household in ZIP Code 44820 (Bucyrus, OH): 5.5% Have No Car](cars-per-household-44820.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44820>
+- [Cars per Household in ZIP Code 44822 (Butler, OH): 13.3% Have No Car](cars-per-household-44822.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44822>
+- [Cars per Household in ZIP Code 44824 (Castalia, OH): 2.5% Have No Car](cars-per-household-44824.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44824>
+- [Cars per Household in ZIP Code 44827 (Crestline, OH): 5.8% Have No Car](cars-per-household-44827.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44827>
+- [Cars per Household in ZIP Code 44830 (Fostoria, OH): 6.0% Have No Car](cars-per-household-44830.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44830>
+- [Cars per Household in ZIP Code 44833 (Galion, OH): 5.1% Have No Car](cars-per-household-44833.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44833>
+- [Cars per Household in ZIP Code 44836 (Green Springs, OH): 3.4% Have No Car](cars-per-household-44836.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44836>
+- [Cars per Household in ZIP Code 44837 (Greenwich, OH): 11.2% Have No Car](cars-per-household-44837.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44837>
+- [Cars per Household in ZIP Code 44839 (Huron, OH): 3.4% Have No Car](cars-per-household-44839.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44839>
+- [Cars per Household in ZIP Code 44840 (Jeromesville, OH): 4.1% Have No Car](cars-per-household-44840.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44840>
+- [Cars per Household in ZIP Code 44842 (Loudonville, OH): 8.4% Have No Car](cars-per-household-44842.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44842>
+- [Cars per Household in ZIP Code 44843 (Lucas, OH): 0.3% Have No Car](cars-per-household-44843.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44843>
+- [Cars per Household in ZIP Code 44846 (Milan, OH): 1.9% Have No Car](cars-per-household-44846.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44846>
+- [Cars per Household in ZIP Code 44847 (Monroeville, OH): 3.2% Have No Car](cars-per-household-44847.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44847>
+- [Cars per Household in ZIP Code 44849 (Nevada, OH): 2.3% Have No Car](cars-per-household-44849.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44849>
+- [Cars per Household in ZIP Code 44851 (New London, OH): 3.6% Have No Car](cars-per-household-44851.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44851>
+- [Cars per Household in ZIP Code 44853 (New Riegel, OH): 3.7% Have No Car](cars-per-household-44853.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44853>
+- [Cars per Household in ZIP Code 44854 (New Washington, OH): 1.4% Have No Car](cars-per-household-44854.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44854>
+- [Cars per Household in ZIP Code 44857 (Norwalk, OH): 5.0% Have No Car](cars-per-household-44857.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44857>
+- [Cars per Household in ZIP Code 44859 (Nova, OH): 2.0% Have No Car](cars-per-household-44859.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44859>
+- [Cars per Household in ZIP Code 44864 (Perrysville, OH): 1.1% Have No Car](cars-per-household-44864.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44864>
+- [Cars per Household in ZIP Code 44865 (Plymouth, OH): 9.0% Have No Car](cars-per-household-44865.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44865>
+- [Cars per Household in ZIP Code 44866 (Polk, OH): 7.9% Have No Car](cars-per-household-44866.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44866>
+- [Cars per Household in ZIP Code 44867 (Republic, OH): 1.7% Have No Car](cars-per-household-44867.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44867>
+- [Cars per Household in ZIP Code 44875 (Shelby, OH): 4.5% Have No Car](cars-per-household-44875.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44875>
+- [Cars per Household in ZIP Code 44878 (Shiloh, OH): 28.2% Have No Car](cars-per-household-44878.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44878>
+- [Cars per Household in ZIP Code 44880 (Sullivan, OH): 1.2% Have No Car](cars-per-household-44880.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44880>
+- [Cars per Household in ZIP Code 44882 (Sycamore, OH): 1.5% Have No Car](cars-per-household-44882.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44882>
+- [Cars per Household in ZIP Code 44883 (Tiffin, OH): 8.3% Have No Car](cars-per-household-44883.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44883>
+- [Cars per Household in ZIP Code 44889 (Wakeman, OH): 1.8% Have No Car](cars-per-household-44889.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44889>
+- [Cars per Household in ZIP Code 44890 (Willard, OH): 5.0% Have No Car](cars-per-household-44890.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44890>
+- [Cars per Household in ZIP Code 44902 (Mansfield, OH): 15.4% Have No Car](cars-per-household-44902.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44902>
+- [Cars per Household in ZIP Code 44903 (Mansfield, OH): 6.4% Have No Car](cars-per-household-44903.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44903>
+- [Cars per Household in ZIP Code 44904 (Mansfield, OH): 5.6% Have No Car](cars-per-household-44904.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44904>
+- [Cars per Household in ZIP Code 44905 (Mansfield, OH): 4.9% Have No Car](cars-per-household-44905.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44905>
+- [Cars per Household in ZIP Code 44906 (Mansfield, OH): 9.7% Have No Car](cars-per-household-44906.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44906>
+- [Cars per Household in ZIP Code 44907 (Mansfield, OH): 6.7% Have No Car](cars-per-household-44907.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/44907>
+- [Cars per Household in ZIP Code 45002 (Cleves, OH): 1.4% Have No Car](cars-per-household-45002.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45002>
+- [Cars per Household in ZIP Code 45005 (Franklin, OH): 5.0% Have No Car](cars-per-household-45005.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45005>
+- [Cars per Household in ZIP Code 45015 (Hamilton, OH): 5.3% Have No Car](cars-per-household-45015.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45015>
+- [Cars per Household in ZIP Code 45030 (Harrison, OH): 3.2% Have No Car](cars-per-household-45030.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45030>
+- [Cars per Household in ZIP Code 45039 (Maineville, OH): 1.5% Have No Car](cars-per-household-45039.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45039>
+- [Cars per Household in ZIP Code 45042 (Middletown, OH): 7.8% Have No Car](cars-per-household-45042.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45042>
+- [Cars per Household in ZIP Code 45050 (Monroe, OH): 3.1% Have No Car](cars-per-household-45050.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45050>
+- [Cars per Household in ZIP Code 45052 (North Bend, OH): 2.2% Have No Car](cars-per-household-45052.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45052>
+- [Cars per Household in ZIP Code 45053 (Okeana, OH): 5.7% Have No Car](cars-per-household-45053.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45053>
+- [Cars per Household in ZIP Code 45054 (Oregonia, OH): 2.4% Have No Car](cars-per-household-45054.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45054>
+- [Cars per Household in ZIP Code 45056 (Oxford, OH): 5.3% Have No Car](cars-per-household-45056.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45056>
+- [Cars per Household in ZIP Code 45064 (Somerville, OH): 0.0% Have No Car](cars-per-household-45064.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45064>
+- [Cars per Household in ZIP Code 45065 (South Lebanon, OH): 5.1% Have No Car](cars-per-household-45065.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45065>
+- [Cars per Household in ZIP Code 45066 (Springboro, OH): 2.7% Have No Car](cars-per-household-45066.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45066>
+- [Cars per Household in ZIP Code 45067 (Trenton, OH): 3.3% Have No Car](cars-per-household-45067.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45067>
+- [Cars per Household in ZIP Code 45068 (Waynesville, OH): 3.9% Have No Car](cars-per-household-45068.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45068>
+- [Cars per Household in ZIP Code 45101 (Aberdeen, OH): 8.9% Have No Car](cars-per-household-45101.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45101>
+- [Cars per Household in ZIP Code 45102 (Amelia, OH): 5.2% Have No Car](cars-per-household-45102.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45102>
+- [Cars per Household in ZIP Code 45106 (Bethel, OH): 6.8% Have No Car](cars-per-household-45106.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45106>
+- [Cars per Household in ZIP Code 45107 (Blanchester, OH): 2.1% Have No Car](cars-per-household-45107.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45107>
+- [Cars per Household in ZIP Code 45113 (Clarksville, OH): 2.8% Have No Car](cars-per-household-45113.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45113>
+- [Cars per Household in ZIP Code 45118 (Fayetteville, OH): 8.5% Have No Car](cars-per-household-45118.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45118>
+- [Cars per Household in ZIP Code 45120 (Felicity, OH): 6.5% Have No Car](cars-per-household-45120.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45120>
+- [Cars per Household in ZIP Code 45121 (Georgetown, OH): 9.9% Have No Car](cars-per-household-45121.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45121>
+- [Cars per Household in ZIP Code 45122 (Goshen, OH): 7.1% Have No Car](cars-per-household-45122.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45122>
+- [Cars per Household in ZIP Code 45123 (Greenfield, OH): 8.4% Have No Car](cars-per-household-45123.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45123>
+- [Cars per Household in ZIP Code 45130 (Hamersville, OH): 4.1% Have No Car](cars-per-household-45130.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45130>
+- [Cars per Household in ZIP Code 45133 (Hillsboro, OH): 7.7% Have No Car](cars-per-household-45133.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45133>
+- [Cars per Household in ZIP Code 45135 (Leesburg, OH): 1.5% Have No Car](cars-per-household-45135.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45135>
+- [Cars per Household in ZIP Code 45142 (Lynchburg, OH): 2.1% Have No Car](cars-per-household-45142.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45142>
+- [Cars per Household in ZIP Code 45144 (Manchester, OH): 7.2% Have No Car](cars-per-household-45144.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45144>
+- [Cars per Household in ZIP Code 45146 (Martinsville, OH): 4.5% Have No Car](cars-per-household-45146.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45146>
+- [Cars per Household in ZIP Code 45148 (Midland, OH): 7.1% Have No Car](cars-per-household-45148.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45148>
+- [Cars per Household in ZIP Code 45152 (Morrow, OH): 1.3% Have No Car](cars-per-household-45152.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45152>
+- [Cars per Household in ZIP Code 45153 (Moscow, OH): 1.1% Have No Car](cars-per-household-45153.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45153>
+- [Cars per Household in ZIP Code 45154 (Mount Orab, OH): 3.5% Have No Car](cars-per-household-45154.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45154>
+- [Cars per Household in ZIP Code 45157 (New Richmond, OH): 7.0% Have No Car](cars-per-household-45157.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45157>
+- [Cars per Household in ZIP Code 45159 (New Vienna, OH): 5.0% Have No Car](cars-per-household-45159.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45159>
+- [Cars per Household in ZIP Code 45162 (Pleasant Plain, OH): 7.8% Have No Car](cars-per-household-45162.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45162>
+- [Cars per Household in ZIP Code 45167 (Ripley, OH): 6.6% Have No Car](cars-per-household-45167.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45167>
+- [Cars per Household in ZIP Code 45168 (Russellville, OH): 0.3% Have No Car](cars-per-household-45168.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45168>
+- [Cars per Household in ZIP Code 45169 (Sabina, OH): 5.4% Have No Car](cars-per-household-45169.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45169>
+- [Cars per Household in ZIP Code 45171 (Sardinia, OH): 5.6% Have No Car](cars-per-household-45171.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45171>
+- [Cars per Household in ZIP Code 45174 (Terrace Park, OH): 0.0% Have No Car](cars-per-household-45174.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45174>
+- [Cars per Household in ZIP Code 45176 (Williamsburg, OH): 3.2% Have No Car](cars-per-household-45176.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45176>
+- [Cars per Household in ZIP Code 45177 (Wilmington, OH): 5.6% Have No Car](cars-per-household-45177.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45177>
+- [Cars per Household in ZIP Code 45202 (Cincinnati, OH): 18.3% Have No Car](cars-per-household-45202.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45202>
+- [Cars per Household in ZIP Code 45203 (Cincinnati, OH): 33.8% Have No Car](cars-per-household-45203.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45203>
+- [Cars per Household in ZIP Code 45204 (Cincinnati, OH): 12.2% Have No Car](cars-per-household-45204.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45204>
+- [Cars per Household in ZIP Code 45205 (Cincinnati, OH): 24.2% Have No Car](cars-per-household-45205.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45205>
+- [Cars per Household in ZIP Code 45206 (Cincinnati, OH): 20.6% Have No Car](cars-per-household-45206.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45206>
+- [Cars per Household in ZIP Code 45207 (Cincinnati, OH): 19.9% Have No Car](cars-per-household-45207.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45207>
+- [Cars per Household in ZIP Code 45208 (Cincinnati, OH): 4.9% Have No Car](cars-per-household-45208.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45208>
+- [Cars per Household in ZIP Code 45209 (Cincinnati, OH): 6.2% Have No Car](cars-per-household-45209.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45209>
+- [Cars per Household in ZIP Code 45212 (Cincinnati, OH): 10.7% Have No Car](cars-per-household-45212.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45212>
+- [Cars per Household in ZIP Code 45213 (Cincinnati, OH): 6.0% Have No Car](cars-per-household-45213.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45213>
+- [Cars per Household in ZIP Code 45214 (Cincinnati, OH): 28.4% Have No Car](cars-per-household-45214.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45214>
+- [Cars per Household in ZIP Code 45215 (Cincinnati, OH): 5.9% Have No Car](cars-per-household-45215.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45215>
+- [Cars per Household in ZIP Code 45216 (Cincinnati, OH): 15.9% Have No Car](cars-per-household-45216.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45216>
+- [Cars per Household in ZIP Code 45217 (Cincinnati, OH): 9.8% Have No Car](cars-per-household-45217.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45217>
+- [Cars per Household in ZIP Code 45218 (Cincinnati, OH): 8.0% Have No Car](cars-per-household-45218.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45218>
+- [Cars per Household in ZIP Code 45219 (Cincinnati, OH): 16.7% Have No Car](cars-per-household-45219.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45219>
+- [Cars per Household in ZIP Code 45220 (Cincinnati, OH): 16.5% Have No Car](cars-per-household-45220.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45220>
+- [Cars per Household in ZIP Code 45223 (Cincinnati, OH): 16.2% Have No Car](cars-per-household-45223.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45223>
+- [Cars per Household in ZIP Code 45224 (Cincinnati, OH): 12.7% Have No Car](cars-per-household-45224.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45224>
+- [Cars per Household in ZIP Code 45225 (Cincinnati, OH): 37.3% Have No Car](cars-per-household-45225.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45225>
+- [Cars per Household in ZIP Code 45226 (Cincinnati, OH): 1.4% Have No Car](cars-per-household-45226.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45226>
+- [Cars per Household in ZIP Code 45227 (Cincinnati, OH): 5.2% Have No Car](cars-per-household-45227.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45227>
+- [Cars per Household in ZIP Code 45229 (Cincinnati, OH): 31.6% Have No Car](cars-per-household-45229.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45229>
+- [Cars per Household in ZIP Code 45230 (Cincinnati, OH): 6.4% Have No Car](cars-per-household-45230.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45230>
+- [Cars per Household in ZIP Code 45232 (Cincinnati, OH): 31.1% Have No Car](cars-per-household-45232.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45232>
+- [Cars per Household in ZIP Code 45233 (Cincinnati, OH): 4.9% Have No Car](cars-per-household-45233.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45233>
+- [Cars per Household in ZIP Code 45236 (Cincinnati, OH): 5.6% Have No Car](cars-per-household-45236.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45236>
+- [Cars per Household in ZIP Code 45237 (Cincinnati, OH): 16.1% Have No Car](cars-per-household-45237.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45237>
+- [Cars per Household in ZIP Code 45239 (Cincinnati, OH): 4.7% Have No Car](cars-per-household-45239.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45239>
+- [Cars per Household in ZIP Code 45240 (Cincinnati, OH): 6.1% Have No Car](cars-per-household-45240.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45240>
+- [Cars per Household in ZIP Code 45241 (Cincinnati, OH): 3.8% Have No Car](cars-per-household-45241.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45241>
+- [Cars per Household in ZIP Code 45242 (Cincinnati, OH): 3.9% Have No Car](cars-per-household-45242.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45242>
+- [Cars per Household in ZIP Code 45243 (Cincinnati, OH): 1.3% Have No Car](cars-per-household-45243.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45243>
+- [Cars per Household in ZIP Code 45244 (Cincinnati, OH): 4.0% Have No Car](cars-per-household-45244.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45244>
+- [Cars per Household in ZIP Code 45245 (Cincinnati, OH): 3.7% Have No Car](cars-per-household-45245.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45245>
+- [Cars per Household in ZIP Code 45246 (Cincinnati, OH): 12.4% Have No Car](cars-per-household-45246.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45246>
+- [Cars per Household in ZIP Code 45247 (Cincinnati, OH): 5.1% Have No Car](cars-per-household-45247.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45247>
+- [Cars per Household in ZIP Code 45248 (Cincinnati, OH): 3.7% Have No Car](cars-per-household-45248.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45248>
+- [Cars per Household in ZIP Code 45249 (Cincinnati, OH): 5.7% Have No Car](cars-per-household-45249.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45249>
+- [Cars per Household in ZIP Code 45251 (Cincinnati, OH): 10.9% Have No Car](cars-per-household-45251.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45251>
+- [Cars per Household in ZIP Code 45252 (Cincinnati, OH): 2.9% Have No Car](cars-per-household-45252.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45252>
+- [Cars per Household in ZIP Code 45255 (Cincinnati, OH): 9.4% Have No Car](cars-per-household-45255.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45255>
+- [Cars per Household in ZIP Code 45302 (Anna, OH): 1.4% Have No Car](cars-per-household-45302.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45302>
+- [Cars per Household in ZIP Code 45303 (Ansonia, OH): 1.7% Have No Car](cars-per-household-45303.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45303>
+- [Cars per Household in ZIP Code 45304 (Arcanum, OH): 2.6% Have No Car](cars-per-household-45304.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45304>
+- [Cars per Household in ZIP Code 45305 (Bellbrook, OH): 1.6% Have No Car](cars-per-household-45305.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45305>
+- [Cars per Household in ZIP Code 45306 (Botkins, OH): 4.1% Have No Car](cars-per-household-45306.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45306>
+- [Cars per Household in ZIP Code 45308 (Bradford, OH): 5.5% Have No Car](cars-per-household-45308.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45308>
+- [Cars per Household in ZIP Code 45309 (Brookville, OH): 3.7% Have No Car](cars-per-household-45309.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45309>
+- [Cars per Household in ZIP Code 45311 (Camden, OH): 3.2% Have No Car](cars-per-household-45311.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45311>
+- [Cars per Household in ZIP Code 45314 (Cedarville, OH): 3.9% Have No Car](cars-per-household-45314.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45314>
+- [Cars per Household in ZIP Code 45315 (Clayton, OH): 1.5% Have No Car](cars-per-household-45315.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45315>
+- [Cars per Household in ZIP Code 45318 (Covington, OH): 4.1% Have No Car](cars-per-household-45318.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45318>
+- [Cars per Household in ZIP Code 45320 (Eaton, OH): 6.0% Have No Car](cars-per-household-45320.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45320>
+- [Cars per Household in ZIP Code 45322 (Englewood, OH): 4.2% Have No Car](cars-per-household-45322.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45322>
+- [Cars per Household in ZIP Code 45323 (Enon, OH): 2.6% Have No Car](cars-per-household-45323.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45323>
+- [Cars per Household in ZIP Code 45325 (Farmersville, OH): 3.4% Have No Car](cars-per-household-45325.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45325>
+- [Cars per Household in ZIP Code 45326 (Fletcher, OH): 0.6% Have No Car](cars-per-household-45326.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45326>
+- [Cars per Household in ZIP Code 45327 (Germantown, OH): 1.6% Have No Car](cars-per-household-45327.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45327>
+- [Cars per Household in ZIP Code 45331 (Greenville, OH): 7.4% Have No Car](cars-per-household-45331.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45331>
+- [Cars per Household in ZIP Code 45333 (Houston, OH): 0.0% Have No Car](cars-per-household-45333.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45333>
+- [Cars per Household in ZIP Code 45334 (Jackson Center, OH): 8.0% Have No Car](cars-per-household-45334.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45334>
+- [Cars per Household in ZIP Code 45335 (Jamestown, OH): 2.4% Have No Car](cars-per-household-45335.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45335>
+- [Cars per Household in ZIP Code 45337 (Laura, OH): 0.7% Have No Car](cars-per-household-45337.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45337>
+- [Cars per Household in ZIP Code 45338 (Lewisburg, OH): 2.7% Have No Car](cars-per-household-45338.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45338>
+- [Cars per Household in ZIP Code 45341 (Medway, OH): 1.3% Have No Car](cars-per-household-45341.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45341>
+- [Cars per Household in ZIP Code 45344 (New Carlisle, OH): 2.5% Have No Car](cars-per-household-45344.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45344>
+- [Cars per Household in ZIP Code 45345 (New Lebanon, OH): 2.1% Have No Car](cars-per-household-45345.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45345>
+- [Cars per Household in ZIP Code 45346 (New Madison, OH): 2.0% Have No Car](cars-per-household-45346.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45346>
+- [Cars per Household in ZIP Code 45347 (New Paris, OH): 3.6% Have No Car](cars-per-household-45347.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45347>
+- [Cars per Household in ZIP Code 45356 (Piqua, OH): 7.1% Have No Car](cars-per-household-45356.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45356>
+- [Cars per Household in ZIP Code 45359 (Pleasant Hill, OH): 1.6% Have No Car](cars-per-household-45359.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45359>
+- [Cars per Household in ZIP Code 45363 (Russia, OH): 0.0% Have No Car](cars-per-household-45363.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45363>
+- [Cars per Household in ZIP Code 45365 (Sidney, OH): 5.2% Have No Car](cars-per-household-45365.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45365>
+- [Cars per Household in ZIP Code 45368 (South Charleston, OH): 5.1% Have No Car](cars-per-household-45368.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45368>
+- [Cars per Household in ZIP Code 45369 (South Vienna, OH): 1.4% Have No Car](cars-per-household-45369.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45369>
+- [Cars per Household in ZIP Code 45370 (Spring Valley, OH): 7.3% Have No Car](cars-per-household-45370.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45370>
+- [Cars per Household in ZIP Code 45371 (Tipp City, OH): 2.6% Have No Car](cars-per-household-45371.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45371>
+- [Cars per Household in ZIP Code 45377 (Vandalia, OH): 4.5% Have No Car](cars-per-household-45377.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45377>
+- [Cars per Household in ZIP Code 45380 (Versailles, OH): 2.3% Have No Car](cars-per-household-45380.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45380>
+- [Cars per Household in ZIP Code 45381 (West Alexandria, OH): 2.5% Have No Car](cars-per-household-45381.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45381>
+- [Cars per Household in ZIP Code 45383 (West Milton, OH): 1.9% Have No Car](cars-per-household-45383.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45383>
+- [Cars per Household in ZIP Code 45387 (Yellow Springs, OH): 6.7% Have No Car](cars-per-household-45387.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45387>
+- [Cars per Household in ZIP Code 45390 (Union City, OH): 8.7% Have No Car](cars-per-household-45390.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45390>
+- [Cars per Household in ZIP Code 45402 (Dayton, OH): 25.1% Have No Car](cars-per-household-45402.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45402>
+- [Cars per Household in ZIP Code 45403 (Dayton, OH): 20.2% Have No Car](cars-per-household-45403.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45403>
+- [Cars per Household in ZIP Code 45404 (Dayton, OH): 18.8% Have No Car](cars-per-household-45404.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45404>
+- [Cars per Household in ZIP Code 45405 (Dayton, OH): 21.0% Have No Car](cars-per-household-45405.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45405>
+- [Cars per Household in ZIP Code 45406 (Dayton, OH): 16.1% Have No Car](cars-per-household-45406.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45406>
+- [Cars per Household in ZIP Code 45409 (Dayton, OH): 6.8% Have No Car](cars-per-household-45409.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45409>
+- [Cars per Household in ZIP Code 45410 (Dayton, OH): 13.4% Have No Car](cars-per-household-45410.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45410>
+- [Cars per Household in ZIP Code 45414 (Dayton, OH): 14.0% Have No Car](cars-per-household-45414.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45414>
+- [Cars per Household in ZIP Code 45415 (Dayton, OH): 5.2% Have No Car](cars-per-household-45415.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45415>
+- [Cars per Household in ZIP Code 45416 (Dayton, OH): 7.0% Have No Car](cars-per-household-45416.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45416>
+- [Cars per Household in ZIP Code 45417 (Dayton, OH): 17.0% Have No Car](cars-per-household-45417.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45417>
+- [Cars per Household in ZIP Code 45419 (Dayton, OH): 1.5% Have No Car](cars-per-household-45419.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45419>
+- [Cars per Household in ZIP Code 45420 (Dayton, OH): 7.5% Have No Car](cars-per-household-45420.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45420>
+- [Cars per Household in ZIP Code 45426 (Dayton, OH): 12.0% Have No Car](cars-per-household-45426.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45426>
+- [Cars per Household in ZIP Code 45429 (Dayton, OH): 5.6% Have No Car](cars-per-household-45429.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45429>
+- [Cars per Household in ZIP Code 45430 (Dayton, OH): 1.3% Have No Car](cars-per-household-45430.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45430>
+- [Cars per Household in ZIP Code 45431 (Dayton, OH): 3.6% Have No Car](cars-per-household-45431.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45431>
+- [Cars per Household in ZIP Code 45432 (Dayton, OH): 4.7% Have No Car](cars-per-household-45432.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45432>
+- [Cars per Household in ZIP Code 45434 (Dayton, OH): 1.1% Have No Car](cars-per-household-45434.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45434>
+- [Cars per Household in ZIP Code 45439 (Dayton, OH): 5.3% Have No Car](cars-per-household-45439.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45439>
+- [Cars per Household in ZIP Code 45440 (Dayton, OH): 6.7% Have No Car](cars-per-household-45440.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45440>
+- [Cars per Household in ZIP Code 45449 (Dayton, OH): 7.2% Have No Car](cars-per-household-45449.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45449>
+- [Cars per Household in ZIP Code 45459 (Dayton, OH): 5.8% Have No Car](cars-per-household-45459.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45459>
+- [Cars per Household in ZIP Code 45502 (Springfield, OH): 5.3% Have No Car](cars-per-household-45502.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45502>
+- [Cars per Household in ZIP Code 45503 (Springfield, OH): 9.0% Have No Car](cars-per-household-45503.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45503>
+- [Cars per Household in ZIP Code 45504 (Springfield, OH): 2.8% Have No Car](cars-per-household-45504.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45504>
+- [Cars per Household in ZIP Code 45505 (Springfield, OH): 12.0% Have No Car](cars-per-household-45505.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45505>
+- [Cars per Household in ZIP Code 45506 (Springfield, OH): 15.2% Have No Car](cars-per-household-45506.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45506>
+- [Cars per Household in ZIP Code 45612 (Bainbridge, OH): 7.7% Have No Car](cars-per-household-45612.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45612>
+- [Cars per Household in ZIP Code 45613 (Beaver, OH): 11.8% Have No Car](cars-per-household-45613.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45613>
+- [Cars per Household in ZIP Code 45614 (Bidwell, OH): 7.9% Have No Car](cars-per-household-45614.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45614>
+- [Cars per Household in ZIP Code 45619 (Chesapeake, OH): 4.0% Have No Car](cars-per-household-45619.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45619>
+- [Cars per Household in ZIP Code 45623 (Crown City, OH): 3.6% Have No Car](cars-per-household-45623.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45623>
+- [Cars per Household in ZIP Code 45628 (Frankfort, OH): 3.6% Have No Car](cars-per-household-45628.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45628>
+- [Cars per Household in ZIP Code 45629 (Franklin Furnace, OH): 0.0% Have No Car](cars-per-household-45629.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45629>
+- [Cars per Household in ZIP Code 45631 (Gallipolis, OH): 9.6% Have No Car](cars-per-household-45631.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45631>
+- [Cars per Household in ZIP Code 45634 (Hamden, OH): 10.3% Have No Car](cars-per-household-45634.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45634>
+- [Cars per Household in ZIP Code 45638 (Ironton, OH): 7.9% Have No Car](cars-per-household-45638.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45638>
+- [Cars per Household in ZIP Code 45640 (Jackson, OH): 7.7% Have No Car](cars-per-household-45640.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45640>
+- [Cars per Household in ZIP Code 45644 (Kingston, OH): 14.3% Have No Car](cars-per-household-45644.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45644>
+- [Cars per Household in ZIP Code 45645 (Kitts Hill, OH): 0.2% Have No Car](cars-per-household-45645.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45645>
+- [Cars per Household in ZIP Code 45647 (Londonderry, OH): 2.1% Have No Car](cars-per-household-45647.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45647>
+- [Cars per Household in ZIP Code 45648 (Lucasville, OH): 0.6% Have No Car](cars-per-household-45648.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45648>
+- [Cars per Household in ZIP Code 45651 (Mc Arthur, OH): 5.1% Have No Car](cars-per-household-45651.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45651>
+- [Cars per Household in ZIP Code 45652 (Mc Dermott, OH): 0.0% Have No Car](cars-per-household-45652.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45652>
+- [Cars per Household in ZIP Code 45653 (Minford, OH): 2.7% Have No Car](cars-per-household-45653.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45653>
+- [Cars per Household in ZIP Code 45656 (Oak Hill, OH): 7.0% Have No Car](cars-per-household-45656.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45656>
+- [Cars per Household in ZIP Code 45657 (Otway, OH): 8.6% Have No Car](cars-per-household-45657.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45657>
+- [Cars per Household in ZIP Code 45658 (Patriot, OH): 2.9% Have No Car](cars-per-household-45658.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45658>
+- [Cars per Household in ZIP Code 45659 (Pedro, OH): 4.9% Have No Car](cars-per-household-45659.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45659>
+- [Cars per Household in ZIP Code 45660 (Peebles, OH): 6.6% Have No Car](cars-per-household-45660.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45660>
+- [Cars per Household in ZIP Code 45661 (Piketon, OH): 5.8% Have No Car](cars-per-household-45661.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45661>
+- [Cars per Household in ZIP Code 45662 (Portsmouth, OH): 13.8% Have No Car](cars-per-household-45662.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45662>
+- [Cars per Household in ZIP Code 45663 (West Portsmouth, OH): 2.3% Have No Car](cars-per-household-45663.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45663>
+- [Cars per Household in ZIP Code 45669 (Proctorville, OH): 6.9% Have No Car](cars-per-household-45669.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45669>
+- [Cars per Household in ZIP Code 45672 (Ray, OH): 0.0% Have No Car](cars-per-household-45672.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45672>
+- [Cars per Household in ZIP Code 45679 (Seaman, OH): 2.0% Have No Car](cars-per-household-45679.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45679>
+- [Cars per Household in ZIP Code 45680 (South Point, OH): 9.8% Have No Car](cars-per-household-45680.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45680>
+- [Cars per Household in ZIP Code 45681 (South Salem, OH): 0.2% Have No Car](cars-per-household-45681.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45681>
+- [Cars per Household in ZIP Code 45682 (South Webster, OH): 5.4% Have No Car](cars-per-household-45682.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45682>
+- [Cars per Household in ZIP Code 45684 (Stout, OH): 4.5% Have No Car](cars-per-household-45684.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45684>
+- [Cars per Household in ZIP Code 45686 (Vinton, OH): 10.3% Have No Car](cars-per-household-45686.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45686>
+- [Cars per Household in ZIP Code 45690 (Waverly, OH): 5.3% Have No Car](cars-per-household-45690.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45690>
+- [Cars per Household in ZIP Code 45692 (Wellston, OH): 5.7% Have No Car](cars-per-household-45692.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45692>
+- [Cars per Household in ZIP Code 45693 (West Union, OH): 13.0% Have No Car](cars-per-household-45693.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45693>
+- [Cars per Household in ZIP Code 45694 (Wheelersburg, OH): 6.8% Have No Car](cars-per-household-45694.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45694>
+- [Cars per Household in ZIP Code 45697 (Winchester, OH): 4.5% Have No Car](cars-per-household-45697.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45697>
+- [Cars per Household in ZIP Code 45710 (Albany, OH): 2.4% Have No Car](cars-per-household-45710.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45710>
+- [Cars per Household in ZIP Code 45714 (Belpre, OH): 2.9% Have No Car](cars-per-household-45714.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45714>
+- [Cars per Household in ZIP Code 45715 (Beverly, OH): 2.5% Have No Car](cars-per-household-45715.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45715>
+- [Cars per Household in ZIP Code 45723 (Coolville, OH): 5.5% Have No Car](cars-per-household-45723.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45723>
+- [Cars per Household in ZIP Code 45724 (Cutler, OH): 0.9% Have No Car](cars-per-household-45724.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45724>
+- [Cars per Household in ZIP Code 45729 (Fleming, OH): 0.0% Have No Car](cars-per-household-45729.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45729>
+- [Cars per Household in ZIP Code 45732 (Glouster, OH): 7.8% Have No Car](cars-per-household-45732.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45732>
+- [Cars per Household in ZIP Code 45735 (Guysville, OH): 6.6% Have No Car](cars-per-household-45735.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45735>
+- [Cars per Household in ZIP Code 45742 (Little Hocking, OH): 1.3% Have No Car](cars-per-household-45742.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45742>
+- [Cars per Household in ZIP Code 45743 (Long Bottom, OH): 1.6% Have No Car](cars-per-household-45743.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45743>
+- [Cars per Household in ZIP Code 45744 (Lowell, OH): 2.1% Have No Car](cars-per-household-45744.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45744>
+- [Cars per Household in ZIP Code 45745 (Lower Salem, OH): 16.8% Have No Car](cars-per-household-45745.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45745>
+- [Cars per Household in ZIP Code 45750 (Marietta, OH): 7.7% Have No Car](cars-per-household-45750.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45750>
+- [Cars per Household in ZIP Code 45760 (Middleport, OH): 9.6% Have No Car](cars-per-household-45760.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45760>
+- [Cars per Household in ZIP Code 45761 (Millfield, OH): 1.6% Have No Car](cars-per-household-45761.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45761>
+- [Cars per Household in ZIP Code 45764 (Nelsonville, OH): 11.6% Have No Car](cars-per-household-45764.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45764>
+- [Cars per Household in ZIP Code 45766 (New Marshfield, OH): 13.6% Have No Car](cars-per-household-45766.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45766>
+- [Cars per Household in ZIP Code 45767 (New Matamoras, OH): 14.2% Have No Car](cars-per-household-45767.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45767>
+- [Cars per Household in ZIP Code 45768 (Newport, OH): 3.5% Have No Car](cars-per-household-45768.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45768>
+- [Cars per Household in ZIP Code 45769 (Pomeroy, OH): 6.8% Have No Car](cars-per-household-45769.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45769>
+- [Cars per Household in ZIP Code 45771 (Racine, OH): 4.4% Have No Car](cars-per-household-45771.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45771>
+- [Cars per Household in ZIP Code 45772 (Reedsville, OH): 7.2% Have No Car](cars-per-household-45772.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45772>
+- [Cars per Household in ZIP Code 45775 (Rutland, OH): 5.0% Have No Car](cars-per-household-45775.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45775>
+- [Cars per Household in ZIP Code 45780 (The Plains, OH): 9.0% Have No Car](cars-per-household-45780.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45780>
+- [Cars per Household in ZIP Code 45784 (Vincent, OH): 6.2% Have No Car](cars-per-household-45784.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45784>
+- [Cars per Household in ZIP Code 45786 (Waterford, OH): 2.5% Have No Car](cars-per-household-45786.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45786>
+- [Cars per Household in ZIP Code 45801 (Lima, OH): 14.4% Have No Car](cars-per-household-45801.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45801>
+- [Cars per Household in ZIP Code 45804 (Lima, OH): 11.3% Have No Car](cars-per-household-45804.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45804>
+- [Cars per Household in ZIP Code 45805 (Lima, OH): 5.0% Have No Car](cars-per-household-45805.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45805>
+- [Cars per Household in ZIP Code 45806 (Lima, OH): 4.1% Have No Car](cars-per-household-45806.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45806>
+- [Cars per Household in ZIP Code 45807 (Lima, OH): 3.3% Have No Car](cars-per-household-45807.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45807>
+- [Cars per Household in ZIP Code 45810 (Ada, OH): 1.4% Have No Car](cars-per-household-45810.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45810>
+- [Cars per Household in ZIP Code 45812 (Alger, OH): 13.3% Have No Car](cars-per-household-45812.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45812>
+- [Cars per Household in ZIP Code 45813 (Antwerp, OH): 3.8% Have No Car](cars-per-household-45813.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45813>
+- [Cars per Household in ZIP Code 45814 (Arlington, OH): 5.2% Have No Car](cars-per-household-45814.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45814>
+- [Cars per Household in ZIP Code 45817 (Bluffton, OH): 2.2% Have No Car](cars-per-household-45817.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45817>
+- [Cars per Household in ZIP Code 45822 (Celina, OH): 3.4% Have No Car](cars-per-household-45822.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45822>
+- [Cars per Household in ZIP Code 45827 (Cloverdale, OH): 0.4% Have No Car](cars-per-household-45827.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45827>
+- [Cars per Household in ZIP Code 45828 (Coldwater, OH): 5.3% Have No Car](cars-per-household-45828.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45828>
+- [Cars per Household in ZIP Code 45830 (Columbus Grove, OH): 1.9% Have No Car](cars-per-household-45830.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45830>
+- [Cars per Household in ZIP Code 45831 (Continental, OH): 3.6% Have No Car](cars-per-household-45831.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45831>
+- [Cars per Household in ZIP Code 45832 (Convoy, OH): 3.8% Have No Car](cars-per-household-45832.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45832>
+- [Cars per Household in ZIP Code 45833 (Delphos, OH): 5.0% Have No Car](cars-per-household-45833.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45833>
+- [Cars per Household in ZIP Code 45836 (Dunkirk, OH): 1.3% Have No Car](cars-per-household-45836.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45836>
+- [Cars per Household in ZIP Code 45843 (Forest, OH): 1.9% Have No Car](cars-per-household-45843.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45843>
+- [Cars per Household in ZIP Code 45844 (Fort Jennings, OH): 1.3% Have No Car](cars-per-household-45844.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45844>
+- [Cars per Household in ZIP Code 45845 (Fort Loramie, OH): 2.4% Have No Car](cars-per-household-45845.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45845>
+- [Cars per Household in ZIP Code 45846 (Fort Recovery, OH): 5.1% Have No Car](cars-per-household-45846.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45846>
+- [Cars per Household in ZIP Code 45850 (Harrod, OH): 1.6% Have No Car](cars-per-household-45850.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45850>
+- [Cars per Household in ZIP Code 45853 (Kalida, OH): 0.0% Have No Car](cars-per-household-45853.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45853>
+- [Cars per Household in ZIP Code 45856 (Leipsic, OH): 2.6% Have No Car](cars-per-household-45856.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45856>
+- [Cars per Household in ZIP Code 45858 (Mc Comb, OH): 1.7% Have No Car](cars-per-household-45858.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45858>
+- [Cars per Household in ZIP Code 45860 (Maria Stein, OH): 0.0% Have No Car](cars-per-household-45860.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45860>
+- [Cars per Household in ZIP Code 45862 (Mendon, OH): 0.8% Have No Car](cars-per-household-45862.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45862>
+- [Cars per Household in ZIP Code 45865 (Minster, OH): 2.7% Have No Car](cars-per-household-45865.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45865>
+- [Cars per Household in ZIP Code 45869 (New Bremen, OH): 4.5% Have No Car](cars-per-household-45869.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45869>
+- [Cars per Household in ZIP Code 45871 (New Knoxville, OH): 0.8% Have No Car](cars-per-household-45871.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45871>
+- [Cars per Household in ZIP Code 45872 (North Baltimore, OH): 2.1% Have No Car](cars-per-household-45872.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45872>
+- [Cars per Household in ZIP Code 45873 (Oakwood, OH): 1.3% Have No Car](cars-per-household-45873.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45873>
+- [Cars per Household in ZIP Code 45874 (Ohio City, OH): 2.8% Have No Car](cars-per-household-45874.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45874>
+- [Cars per Household in ZIP Code 45875 (Ottawa, OH): 2.8% Have No Car](cars-per-household-45875.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45875>
+- [Cars per Household in ZIP Code 45877 (Pandora, OH): 0.0% Have No Car](cars-per-household-45877.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45877>
+- [Cars per Household in ZIP Code 45879 (Paulding, OH): 4.4% Have No Car](cars-per-household-45879.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45879>
+- [Cars per Household in ZIP Code 45880 (Payne, OH): 5.2% Have No Car](cars-per-household-45880.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45880>
+- [Cars per Household in ZIP Code 45881 (Rawson, OH): 14.6% Have No Car](cars-per-household-45881.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45881>
+- [Cars per Household in ZIP Code 45882 (Rockford, OH): 9.7% Have No Car](cars-per-household-45882.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45882>
+- [Cars per Household in ZIP Code 45883 (Saint Henry, OH): 5.3% Have No Car](cars-per-household-45883.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45883>
+- [Cars per Household in ZIP Code 45885 (Saint Marys, OH): 4.5% Have No Car](cars-per-household-45885.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45885>
+- [Cars per Household in ZIP Code 45887 (Spencerville, OH): 7.3% Have No Car](cars-per-household-45887.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45887>
+- [Cars per Household in ZIP Code 45891 (Van Wert, OH): 4.4% Have No Car](cars-per-household-45891.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45891>
+- [Cars per Household in ZIP Code 45895 (Wapakoneta, OH): 4.2% Have No Car](cars-per-household-45895.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45895>
+- [Cars per Household in ZIP Code 45896 (Waynesfield, OH): 2.4% Have No Car](cars-per-household-45896.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/45896>
+- [Cars per Household in ZIP Code 46001 (Alexandria, IN): 10.0% Have No Car](cars-per-household-46001.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46001>
+- [Cars per Household in ZIP Code 46011 (Anderson, IN): 4.9% Have No Car](cars-per-household-46011.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46011>
+- [Cars per Household in ZIP Code 46012 (Anderson, IN): 3.6% Have No Car](cars-per-household-46012.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46012>
+- [Cars per Household in ZIP Code 46013 (Anderson, IN): 5.5% Have No Car](cars-per-household-46013.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46013>
+- [Cars per Household in ZIP Code 46016 (Anderson, IN): 15.9% Have No Car](cars-per-household-46016.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46016>
+- [Cars per Household in ZIP Code 46017 (Anderson, IN): 4.6% Have No Car](cars-per-household-46017.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46017>
+- [Cars per Household in ZIP Code 46030 (Arcadia, IN): 2.5% Have No Car](cars-per-household-46030.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46030>
+- [Cars per Household in ZIP Code 46031 (Atlanta, IN): 3.6% Have No Car](cars-per-household-46031.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46031>
+- [Cars per Household in ZIP Code 46034 (Cicero, IN): 1.8% Have No Car](cars-per-household-46034.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46034>
+- [Cars per Household in ZIP Code 46036 (Elwood, IN): 4.4% Have No Car](cars-per-household-46036.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46036>
+- [Cars per Household in ZIP Code 46040 (Fortville, IN): 2.2% Have No Car](cars-per-household-46040.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46040>
+- [Cars per Household in ZIP Code 46041 (Frankfort, IN): 4.1% Have No Car](cars-per-household-46041.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46041>
+- [Cars per Household in ZIP Code 46044 (Frankton, IN): 0.7% Have No Car](cars-per-household-46044.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46044>
+- [Cars per Household in ZIP Code 46048 (Ingalls, IN): 1.9% Have No Car](cars-per-household-46048.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46048>
+- [Cars per Household in ZIP Code 46050 (Kirklin, IN): 0.7% Have No Car](cars-per-household-46050.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46050>
+- [Cars per Household in ZIP Code 46051 (Lapel, IN): 4.3% Have No Car](cars-per-household-46051.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46051>
+- [Cars per Household in ZIP Code 46052 (Lebanon, IN): 3.7% Have No Car](cars-per-household-46052.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46052>
+- [Cars per Household in ZIP Code 46055 (Mccordsville, IN): 1.2% Have No Car](cars-per-household-46055.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46055>
+- [Cars per Household in ZIP Code 46056 (Markleville, IN): 3.6% Have No Car](cars-per-household-46056.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46056>
+- [Cars per Household in ZIP Code 46057 (Michigantown, IN): 1.9% Have No Car](cars-per-household-46057.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46057>
+- [Cars per Household in ZIP Code 46058 (Mulberry, IN): 7.7% Have No Car](cars-per-household-46058.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46058>
+- [Cars per Household in ZIP Code 46064 (Pendleton, IN): 1.3% Have No Car](cars-per-household-46064.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46064>
+- [Cars per Household in ZIP Code 46065 (Rossville, IN): 2.4% Have No Car](cars-per-household-46065.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46065>
+- [Cars per Household in ZIP Code 46068 (Sharpsville, IN): 0.3% Have No Car](cars-per-household-46068.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46068>
+- [Cars per Household in ZIP Code 46069 (Sheridan, IN): 2.4% Have No Car](cars-per-household-46069.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46069>
+- [Cars per Household in ZIP Code 46070 (Summitville, IN): 6.8% Have No Car](cars-per-household-46070.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46070>
+- [Cars per Household in ZIP Code 46071 (Thorntown, IN): 2.0% Have No Car](cars-per-household-46071.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46071>
+- [Cars per Household in ZIP Code 46072 (Tipton, IN): 3.2% Have No Car](cars-per-household-46072.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46072>
+- [Cars per Household in ZIP Code 46075 (Whitestown, IN): 0.4% Have No Car](cars-per-household-46075.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46075>
+- [Cars per Household in ZIP Code 46076 (Windfall, IN): 3.4% Have No Car](cars-per-household-46076.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46076>
+- [Cars per Household in ZIP Code 46104 (Arlington, IN): 0.0% Have No Car](cars-per-household-46104.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46104>
+- [Cars per Household in ZIP Code 46105 (Bainbridge, IN): 0.1% Have No Car](cars-per-household-46105.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46105>
+- [Cars per Household in ZIP Code 46106 (Bargersville, IN): 0.4% Have No Car](cars-per-household-46106.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46106>
+- [Cars per Household in ZIP Code 46107 (Beech Grove, IN): 5.4% Have No Car](cars-per-household-46107.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46107>
+- [Cars per Household in ZIP Code 46113 (Camby, IN): 3.3% Have No Car](cars-per-household-46113.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46113>
+- [Cars per Household in ZIP Code 46115 (Carthage, IN): 4.1% Have No Car](cars-per-household-46115.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46115>
+- [Cars per Household in ZIP Code 46118 (Clayton, IN): 3.5% Have No Car](cars-per-household-46118.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46118>
+- [Cars per Household in ZIP Code 46120 (Cloverdale, IN): 4.7% Have No Car](cars-per-household-46120.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46120>
+- [Cars per Household in ZIP Code 46121 (Coatesville, IN): 2.8% Have No Car](cars-per-household-46121.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46121>
+- [Cars per Household in ZIP Code 46122 (Danville, IN): 2.0% Have No Car](cars-per-household-46122.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46122>
+- [Cars per Household in ZIP Code 46124 (Edinburgh, IN): 3.6% Have No Car](cars-per-household-46124.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46124>
+- [Cars per Household in ZIP Code 46126 (Fairland, IN): 2.2% Have No Car](cars-per-household-46126.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46126>
+- [Cars per Household in ZIP Code 46128 (Fillmore, IN): 5.1% Have No Car](cars-per-household-46128.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46128>
+- [Cars per Household in ZIP Code 46130 (Fountaintown, IN): 0.0% Have No Car](cars-per-household-46130.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46130>
+- [Cars per Household in ZIP Code 46135 (Greencastle, IN): 4.1% Have No Car](cars-per-household-46135.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46135>
+- [Cars per Household in ZIP Code 46147 (Jamestown, IN): 0.0% Have No Car](cars-per-household-46147.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46147>
+- [Cars per Household in ZIP Code 46148 (Knightstown, IN): 4.8% Have No Car](cars-per-household-46148.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46148>
+- [Cars per Household in ZIP Code 46149 (Lizton, IN): 2.6% Have No Car](cars-per-household-46149.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46149>
+- [Cars per Household in ZIP Code 46157 (Monrovia, IN): 0.4% Have No Car](cars-per-household-46157.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46157>
+- [Cars per Household in ZIP Code 46158 (Mooresville, IN): 3.4% Have No Car](cars-per-household-46158.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46158>
+- [Cars per Household in ZIP Code 46160 (Morgantown, IN): 0.8% Have No Car](cars-per-household-46160.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46160>
+- [Cars per Household in ZIP Code 46161 (Morristown, IN): 4.9% Have No Car](cars-per-household-46161.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46161>
+- [Cars per Household in ZIP Code 46163 (New Palestine, IN): 2.0% Have No Car](cars-per-household-46163.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46163>
+- [Cars per Household in ZIP Code 46164 (Nineveh, IN): 1.0% Have No Car](cars-per-household-46164.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46164>
+- [Cars per Household in ZIP Code 46165 (North Salem, IN): 3.1% Have No Car](cars-per-household-46165.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46165>
+- [Cars per Household in ZIP Code 46166 (Paragon, IN): 4.2% Have No Car](cars-per-household-46166.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46166>
+- [Cars per Household in ZIP Code 46167 (Pittsboro, IN): 0.9% Have No Car](cars-per-household-46167.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46167>
+- [Cars per Household in ZIP Code 46171 (Reelsville, IN): 0.0% Have No Car](cars-per-household-46171.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46171>
+- [Cars per Household in ZIP Code 46172 (Roachdale, IN): 1.6% Have No Car](cars-per-household-46172.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46172>
+- [Cars per Household in ZIP Code 46173 (Rushville, IN): 5.9% Have No Car](cars-per-household-46173.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46173>
+- [Cars per Household in ZIP Code 46181 (Trafalgar, IN): 4.7% Have No Car](cars-per-household-46181.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46181>
+- [Cars per Household in ZIP Code 46182 (Waldron, IN): 1.6% Have No Car](cars-per-household-46182.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46182>
+- [Cars per Household in ZIP Code 46184 (Whiteland, IN): 1.4% Have No Car](cars-per-household-46184.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46184>
+- [Cars per Household in ZIP Code 46186 (Wilkinson, IN): 2.7% Have No Car](cars-per-household-46186.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46186>
+- [Cars per Household in ZIP Code 46202 (Indianapolis, IN): 14.9% Have No Car](cars-per-household-46202.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46202>
+- [Cars per Household in ZIP Code 46204 (Indianapolis, IN): 17.0% Have No Car](cars-per-household-46204.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46204>
+- [Cars per Household in ZIP Code 46208 (Indianapolis, IN): 8.7% Have No Car](cars-per-household-46208.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46208>
+- [Cars per Household in ZIP Code 46214 (Indianapolis, IN): 8.2% Have No Car](cars-per-household-46214.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46214>
+- [Cars per Household in ZIP Code 46216 (Indianapolis, IN): 16.0% Have No Car](cars-per-household-46216.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46216>
+- [Cars per Household in ZIP Code 46221 (Indianapolis, IN): 8.8% Have No Car](cars-per-household-46221.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46221>
+- [Cars per Household in ZIP Code 46225 (Indianapolis, IN): 11.7% Have No Car](cars-per-household-46225.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46225>
+- [Cars per Household in ZIP Code 46228 (Indianapolis, IN): 3.4% Have No Car](cars-per-household-46228.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46228>
+- [Cars per Household in ZIP Code 46231 (Indianapolis, IN): 4.5% Have No Car](cars-per-household-46231.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46231>
+- [Cars per Household in ZIP Code 46236 (Indianapolis, IN): 2.4% Have No Car](cars-per-household-46236.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46236>
+- [Cars per Household in ZIP Code 46240 (Indianapolis, IN): 5.0% Have No Car](cars-per-household-46240.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46240>
+- [Cars per Household in ZIP Code 46250 (Indianapolis, IN): 3.0% Have No Car](cars-per-household-46250.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46250>
+- [Cars per Household in ZIP Code 46256 (Indianapolis, IN): 3.0% Have No Car](cars-per-household-46256.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46256>
+- [Cars per Household in ZIP Code 46259 (Indianapolis, IN): 1.2% Have No Car](cars-per-household-46259.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46259>
+- [Cars per Household in ZIP Code 46268 (Indianapolis, IN): 6.7% Have No Car](cars-per-household-46268.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46268>
+- [Cars per Household in ZIP Code 46278 (Indianapolis, IN): 0.0% Have No Car](cars-per-household-46278.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46278>
+- [Cars per Household in ZIP Code 46280 (Indianapolis, IN): 2.6% Have No Car](cars-per-household-46280.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46280>
+- [Cars per Household in ZIP Code 46303 (Cedar Lake, IN): 2.4% Have No Car](cars-per-household-46303.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46303>
+- [Cars per Household in ZIP Code 46310 (Demotte, IN): 3.7% Have No Car](cars-per-household-46310.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46310>
+- [Cars per Household in ZIP Code 46311 (Dyer, IN): 2.8% Have No Car](cars-per-household-46311.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46311>
+- [Cars per Household in ZIP Code 46312 (East Chicago, IN): 16.7% Have No Car](cars-per-household-46312.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46312>
+- [Cars per Household in ZIP Code 46319 (Griffith, IN): 5.2% Have No Car](cars-per-household-46319.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46319>
+- [Cars per Household in ZIP Code 46320 (Hammond, IN): 20.8% Have No Car](cars-per-household-46320.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46320>
+- [Cars per Household in ZIP Code 46321 (Munster, IN): 4.4% Have No Car](cars-per-household-46321.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46321>
+- [Cars per Household in ZIP Code 46322 (Highland, IN): 5.3% Have No Car](cars-per-household-46322.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46322>
+- [Cars per Household in ZIP Code 46323 (Hammond, IN): 6.8% Have No Car](cars-per-household-46323.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46323>
+- [Cars per Household in ZIP Code 46324 (Hammond, IN): 5.3% Have No Car](cars-per-household-46324.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46324>
+- [Cars per Household in ZIP Code 46327 (Hammond, IN): 3.0% Have No Car](cars-per-household-46327.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46327>
+- [Cars per Household in ZIP Code 46340 (Hanna, IN): 1.7% Have No Car](cars-per-household-46340.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46340>
+- [Cars per Household in ZIP Code 46341 (Hebron, IN): 1.8% Have No Car](cars-per-household-46341.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46341>
+- [Cars per Household in ZIP Code 46346 (Kingsford Heights, IN): 5.0% Have No Car](cars-per-household-46346.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46346>
+- [Cars per Household in ZIP Code 46347 (Kouts, IN): 1.3% Have No Car](cars-per-household-46347.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46347>
+- [Cars per Household in ZIP Code 46349 (Lake Village, IN): 1.2% Have No Car](cars-per-household-46349.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46349>
+- [Cars per Household in ZIP Code 46356 (Lowell, IN): 2.4% Have No Car](cars-per-household-46356.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46356>
+- [Cars per Household in ZIP Code 46366 (North Judson, IN): 7.3% Have No Car](cars-per-household-46366.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46366>
+- [Cars per Household in ZIP Code 46371 (Rolling Prairie, IN): 1.7% Have No Car](cars-per-household-46371.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46371>
+- [Cars per Household in ZIP Code 46373 (Saint John, IN): 2.6% Have No Car](cars-per-household-46373.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46373>
+- [Cars per Household in ZIP Code 46375 (Schererville, IN): 2.6% Have No Car](cars-per-household-46375.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46375>
+- [Cars per Household in ZIP Code 46382 (Union Mills, IN): 1.0% Have No Car](cars-per-household-46382.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46382>
+- [Cars per Household in ZIP Code 46390 (Wanatah, IN): 2.4% Have No Car](cars-per-household-46390.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46390>
+- [Cars per Household in ZIP Code 46391 (Westville, IN): 1.2% Have No Car](cars-per-household-46391.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46391>
+- [Cars per Household in ZIP Code 46392 (Wheatfield, IN): 2.2% Have No Car](cars-per-household-46392.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46392>
+- [Cars per Household in ZIP Code 46394 (Whiting, IN): 7.0% Have No Car](cars-per-household-46394.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46394>
+- [Cars per Household in ZIP Code 46402 (Gary, IN): 20.5% Have No Car](cars-per-household-46402.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46402>
+- [Cars per Household in ZIP Code 46403 (Gary, IN): 10.8% Have No Car](cars-per-household-46403.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46403>
+- [Cars per Household in ZIP Code 46404 (Gary, IN): 10.5% Have No Car](cars-per-household-46404.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46404>
+- [Cars per Household in ZIP Code 46405 (Lake Station, IN): 7.6% Have No Car](cars-per-household-46405.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46405>
+- [Cars per Household in ZIP Code 46406 (Gary, IN): 11.8% Have No Car](cars-per-household-46406.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46406>
+- [Cars per Household in ZIP Code 46407 (Gary, IN): 25.4% Have No Car](cars-per-household-46407.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46407>
+- [Cars per Household in ZIP Code 46408 (Gary, IN): 9.0% Have No Car](cars-per-household-46408.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46408>
+- [Cars per Household in ZIP Code 46409 (Gary, IN): 11.7% Have No Car](cars-per-household-46409.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46409>
+- [Cars per Household in ZIP Code 46501 (Argos, IN): 4.3% Have No Car](cars-per-household-46501.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46501>
+- [Cars per Household in ZIP Code 46504 (Bourbon, IN): 8.8% Have No Car](cars-per-household-46504.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46504>
+- [Cars per Household in ZIP Code 46506 (Bremen, IN): 11.5% Have No Car](cars-per-household-46506.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46506>
+- [Cars per Household in ZIP Code 46507 (Bristol, IN): 10.3% Have No Car](cars-per-household-46507.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46507>
+- [Cars per Household in ZIP Code 46510 (Claypool, IN): 1.1% Have No Car](cars-per-household-46510.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46510>
+- [Cars per Household in ZIP Code 46511 (Culver, IN): 11.2% Have No Car](cars-per-household-46511.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46511>
+- [Cars per Household in ZIP Code 46517 (Elkhart, IN): 7.4% Have No Car](cars-per-household-46517.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46517>
+- [Cars per Household in ZIP Code 46524 (Etna Green, IN): 38.4% Have No Car](cars-per-household-46524.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46524>
+- [Cars per Household in ZIP Code 46528 (Goshen, IN): 9.5% Have No Car](cars-per-household-46528.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46528>
+- [Cars per Household in ZIP Code 46531 (Grovertown, IN): 3.2% Have No Car](cars-per-household-46531.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46531>
+- [Cars per Household in ZIP Code 46532 (Hamlet, IN): 3.0% Have No Car](cars-per-household-46532.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46532>
+- [Cars per Household in ZIP Code 46534 (Knox, IN): 5.4% Have No Car](cars-per-household-46534.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46534>
+- [Cars per Household in ZIP Code 46536 (Lakeville, IN): 5.5% Have No Car](cars-per-household-46536.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46536>
+- [Cars per Household in ZIP Code 46538 (Leesburg, IN): 2.2% Have No Car](cars-per-household-46538.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46538>
+- [Cars per Household in ZIP Code 46539 (Mentone, IN): 3.2% Have No Car](cars-per-household-46539.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46539>
+- [Cars per Household in ZIP Code 46540 (Middlebury, IN): 21.4% Have No Car](cars-per-household-46540.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46540>
+- [Cars per Household in ZIP Code 46542 (Milford, IN): 10.6% Have No Car](cars-per-household-46542.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46542>
+- [Cars per Household in ZIP Code 46543 (Millersburg, IN): 52.4% Have No Car](cars-per-household-46543.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46543>
+- [Cars per Household in ZIP Code 46545 (Mishawaka, IN): 6.1% Have No Car](cars-per-household-46545.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46545>
+- [Cars per Household in ZIP Code 46550 (Nappanee, IN): 17.6% Have No Car](cars-per-household-46550.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46550>
+- [Cars per Household in ZIP Code 46552 (New Carlisle, IN): 2.2% Have No Car](cars-per-household-46552.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46552>
+- [Cars per Household in ZIP Code 46553 (New Paris, IN): 13.8% Have No Car](cars-per-household-46553.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46553>
+- [Cars per Household in ZIP Code 46554 (North Liberty, IN): 6.6% Have No Car](cars-per-household-46554.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46554>
+- [Cars per Household in ZIP Code 46555 (North Webster, IN): 0.9% Have No Car](cars-per-household-46555.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46555>
+- [Cars per Household in ZIP Code 46561 (Osceola, IN): 3.9% Have No Car](cars-per-household-46561.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46561>
+- [Cars per Household in ZIP Code 46562 (Pierceton, IN): 2.7% Have No Car](cars-per-household-46562.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46562>
+- [Cars per Household in ZIP Code 46563 (Plymouth, IN): 4.2% Have No Car](cars-per-household-46563.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46563>
+- [Cars per Household in ZIP Code 46565 (Shipshewana, IN): 45.2% Have No Car](cars-per-household-46565.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46565>
+- [Cars per Household in ZIP Code 46567 (Syracuse, IN): 3.6% Have No Car](cars-per-household-46567.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46567>
+- [Cars per Household in ZIP Code 46571 (Topeka, IN): 51.2% Have No Car](cars-per-household-46571.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46571>
+- [Cars per Household in ZIP Code 46573 (Wakarusa, IN): 13.1% Have No Car](cars-per-household-46573.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46573>
+- [Cars per Household in ZIP Code 46574 (Walkerton, IN): 8.0% Have No Car](cars-per-household-46574.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46574>
+- [Cars per Household in ZIP Code 46580 (Warsaw, IN): 4.8% Have No Car](cars-per-household-46580.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46580>
+- [Cars per Household in ZIP Code 46582 (Warsaw, IN): 4.9% Have No Car](cars-per-household-46582.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46582>
+- [Cars per Household in ZIP Code 46590 (Winona Lake, IN): 1.0% Have No Car](cars-per-household-46590.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46590>
+- [Cars per Household in ZIP Code 46601 (South Bend, IN): 29.7% Have No Car](cars-per-household-46601.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46601>
+- [Cars per Household in ZIP Code 46613 (South Bend, IN): 8.2% Have No Car](cars-per-household-46613.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46613>
+- [Cars per Household in ZIP Code 46615 (South Bend, IN): 4.6% Have No Car](cars-per-household-46615.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46615>
+- [Cars per Household in ZIP Code 46616 (South Bend, IN): 14.4% Have No Car](cars-per-household-46616.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46616>
+- [Cars per Household in ZIP Code 46617 (South Bend, IN): 8.3% Have No Car](cars-per-household-46617.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46617>
+- [Cars per Household in ZIP Code 46619 (South Bend, IN): 8.7% Have No Car](cars-per-household-46619.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46619>
+- [Cars per Household in ZIP Code 46635 (South Bend, IN): 4.4% Have No Car](cars-per-household-46635.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46635>
+- [Cars per Household in ZIP Code 46637 (South Bend, IN): 3.8% Have No Car](cars-per-household-46637.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46637>
+- [Cars per Household in ZIP Code 46701 (Albion, IN): 2.7% Have No Car](cars-per-household-46701.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46701>
+- [Cars per Household in ZIP Code 46702 (Andrews, IN): 1.6% Have No Car](cars-per-household-46702.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46702>
+- [Cars per Household in ZIP Code 46703 (Angola, IN): 5.9% Have No Car](cars-per-household-46703.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46703>
+- [Cars per Household in ZIP Code 46705 (Ashley, IN): 1.8% Have No Car](cars-per-household-46705.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46705>
+- [Cars per Household in ZIP Code 46706 (Auburn, IN): 7.3% Have No Car](cars-per-household-46706.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46706>
+- [Cars per Household in ZIP Code 46710 (Avilla, IN): 2.1% Have No Car](cars-per-household-46710.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46710>
+- [Cars per Household in ZIP Code 46711 (Berne, IN): 17.7% Have No Car](cars-per-household-46711.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46711>
+- [Cars per Household in ZIP Code 46714 (Bluffton, IN): 5.7% Have No Car](cars-per-household-46714.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46714>
+- [Cars per Household in ZIP Code 46721 (Butler, IN): 6.3% Have No Car](cars-per-household-46721.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46721>
+- [Cars per Household in ZIP Code 46723 (Churubusco, IN): 2.7% Have No Car](cars-per-household-46723.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46723>
+- [Cars per Household in ZIP Code 46725 (Columbia City, IN): 3.5% Have No Car](cars-per-household-46725.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46725>
+- [Cars per Household in ZIP Code 46732 (Cromwell, IN): 6.0% Have No Car](cars-per-household-46732.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46732>
+- [Cars per Household in ZIP Code 46733 (Decatur, IN): 7.4% Have No Car](cars-per-household-46733.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46733>
+- [Cars per Household in ZIP Code 46737 (Fremont, IN): 7.2% Have No Car](cars-per-household-46737.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46737>
+- [Cars per Household in ZIP Code 46738 (Garrett, IN): 4.3% Have No Car](cars-per-household-46738.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46738>
+- [Cars per Household in ZIP Code 46740 (Geneva, IN): 28.2% Have No Car](cars-per-household-46740.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46740>
+- [Cars per Household in ZIP Code 46741 (Grabill, IN): 29.0% Have No Car](cars-per-household-46741.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46741>
+- [Cars per Household in ZIP Code 46742 (Hamilton, IN): 6.7% Have No Car](cars-per-household-46742.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46742>
+- [Cars per Household in ZIP Code 46743 (Harlan, IN): 11.2% Have No Car](cars-per-household-46743.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46743>
+- [Cars per Household in ZIP Code 46745 (Hoagland, IN): 0.0% Have No Car](cars-per-household-46745.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46745>
+- [Cars per Household in ZIP Code 46746 (Howe, IN): 8.5% Have No Car](cars-per-household-46746.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46746>
+- [Cars per Household in ZIP Code 46747 (Hudson, IN): 0.3% Have No Car](cars-per-household-46747.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46747>
+- [Cars per Household in ZIP Code 46748 (Huntertown, IN): 4.4% Have No Car](cars-per-household-46748.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46748>
+- [Cars per Household in ZIP Code 46755 (Kendallville, IN): 12.0% Have No Car](cars-per-household-46755.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46755>
+- [Cars per Household in ZIP Code 46761 (Lagrange, IN): 26.0% Have No Car](cars-per-household-46761.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46761>
+- [Cars per Household in ZIP Code 46763 (Laotto, IN): 5.5% Have No Car](cars-per-household-46763.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46763>
+- [Cars per Household in ZIP Code 46764 (Larwill, IN): 1.5% Have No Car](cars-per-household-46764.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46764>
+- [Cars per Household in ZIP Code 46765 (Leo, IN): 3.7% Have No Car](cars-per-household-46765.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46765>
+- [Cars per Household in ZIP Code 46767 (Ligonier, IN): 24.5% Have No Car](cars-per-household-46767.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46767>
+- [Cars per Household in ZIP Code 46770 (Markle, IN): 1.1% Have No Car](cars-per-household-46770.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46770>
+- [Cars per Household in ZIP Code 46772 (Monroe, IN): 32.0% Have No Car](cars-per-household-46772.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46772>
+- [Cars per Household in ZIP Code 46773 (Monroeville, IN): 1.0% Have No Car](cars-per-household-46773.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46773>
+- [Cars per Household in ZIP Code 46774 (New Haven, IN): 3.5% Have No Car](cars-per-household-46774.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46774>
+- [Cars per Household in ZIP Code 46776 (Orland, IN): 3.6% Have No Car](cars-per-household-46776.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46776>
+- [Cars per Household in ZIP Code 46777 (Ossian, IN): 3.2% Have No Car](cars-per-household-46777.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46777>
+- [Cars per Household in ZIP Code 46779 (Pleasant Lake, IN): 2.0% Have No Car](cars-per-household-46779.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46779>
+- [Cars per Household in ZIP Code 46783 (Roanoke, IN): 2.4% Have No Car](cars-per-household-46783.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46783>
+- [Cars per Household in ZIP Code 46784 (Rome City, IN): 2.4% Have No Car](cars-per-household-46784.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46784>
+- [Cars per Household in ZIP Code 46787 (South Whitley, IN): 9.2% Have No Car](cars-per-household-46787.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46787>
+- [Cars per Household in ZIP Code 46788 (Spencerville, IN): 15.0% Have No Car](cars-per-household-46788.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46788>
+- [Cars per Household in ZIP Code 46792 (Warren, IN): 2.7% Have No Car](cars-per-household-46792.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46792>
+- [Cars per Household in ZIP Code 46793 (Waterloo, IN): 1.6% Have No Car](cars-per-household-46793.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46793>
+- [Cars per Household in ZIP Code 46795 (Wolcottville, IN): 11.8% Have No Car](cars-per-household-46795.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46795>
+- [Cars per Household in ZIP Code 46797 (Woodburn, IN): 9.0% Have No Car](cars-per-household-46797.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46797>
+- [Cars per Household in ZIP Code 46802 (Fort Wayne, IN): 16.8% Have No Car](cars-per-household-46802.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46802>
+- [Cars per Household in ZIP Code 46803 (Fort Wayne, IN): 28.2% Have No Car](cars-per-household-46803.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46803>
+- [Cars per Household in ZIP Code 46805 (Fort Wayne, IN): 10.4% Have No Car](cars-per-household-46805.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46805>
+- [Cars per Household in ZIP Code 46806 (Fort Wayne, IN): 8.4% Have No Car](cars-per-household-46806.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46806>
+- [Cars per Household in ZIP Code 46807 (Fort Wayne, IN): 7.3% Have No Car](cars-per-household-46807.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46807>
+- [Cars per Household in ZIP Code 46808 (Fort Wayne, IN): 7.0% Have No Car](cars-per-household-46808.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46808>
+- [Cars per Household in ZIP Code 46809 (Fort Wayne, IN): 10.1% Have No Car](cars-per-household-46809.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46809>
+- [Cars per Household in ZIP Code 46814 (Fort Wayne, IN): 3.4% Have No Car](cars-per-household-46814.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46814>
+- [Cars per Household in ZIP Code 46816 (Fort Wayne, IN): 15.8% Have No Car](cars-per-household-46816.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46816>
+- [Cars per Household in ZIP Code 46818 (Fort Wayne, IN): 2.6% Have No Car](cars-per-household-46818.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46818>
+- [Cars per Household in ZIP Code 46819 (Fort Wayne, IN): 3.0% Have No Car](cars-per-household-46819.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46819>
+- [Cars per Household in ZIP Code 46910 (Akron, IN): 2.2% Have No Car](cars-per-household-46910.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46910>
+- [Cars per Household in ZIP Code 46911 (Amboy, IN): 1.1% Have No Car](cars-per-household-46911.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46911>
+- [Cars per Household in ZIP Code 46914 (Bunker Hill, IN): 4.3% Have No Car](cars-per-household-46914.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46914>
+- [Cars per Household in ZIP Code 46917 (Camden, IN): 8.5% Have No Car](cars-per-household-46917.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46917>
+- [Cars per Household in ZIP Code 46919 (Converse, IN): 0.4% Have No Car](cars-per-household-46919.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46919>
+- [Cars per Household in ZIP Code 46923 (Delphi, IN): 4.1% Have No Car](cars-per-household-46923.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46923>
+- [Cars per Household in ZIP Code 46926 (Denver, IN): 3.5% Have No Car](cars-per-household-46926.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46926>
+- [Cars per Household in ZIP Code 46928 (Fairmount, IN): 2.4% Have No Car](cars-per-household-46928.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46928>
+- [Cars per Household in ZIP Code 46929 (Flora, IN): 5.0% Have No Car](cars-per-household-46929.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46929>
+- [Cars per Household in ZIP Code 46932 (Galveston, IN): 2.6% Have No Car](cars-per-household-46932.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46932>
+- [Cars per Household in ZIP Code 46933 (Gas City, IN): 4.9% Have No Car](cars-per-household-46933.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46933>
+- [Cars per Household in ZIP Code 46936 (Greentown, IN): 1.9% Have No Car](cars-per-household-46936.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46936>
+- [Cars per Household in ZIP Code 46938 (Jonesboro, IN): 4.4% Have No Car](cars-per-household-46938.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46938>
+- [Cars per Household in ZIP Code 46939 (Kewanna, IN): 4.9% Have No Car](cars-per-household-46939.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46939>
+- [Cars per Household in ZIP Code 46940 (La Fontaine, IN): 0.8% Have No Car](cars-per-household-46940.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46940>
+- [Cars per Household in ZIP Code 46951 (Macy, IN): 3.5% Have No Car](cars-per-household-46951.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46951>
+- [Cars per Household in ZIP Code 46952 (Marion, IN): 8.1% Have No Car](cars-per-household-46952.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46952>
+- [Cars per Household in ZIP Code 46953 (Marion, IN): 8.3% Have No Car](cars-per-household-46953.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46953>
+- [Cars per Household in ZIP Code 46962 (North Manchester, IN): 4.1% Have No Car](cars-per-household-46962.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46962>
+- [Cars per Household in ZIP Code 46970 (Peru, IN): 6.4% Have No Car](cars-per-household-46970.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46970>
+- [Cars per Household in ZIP Code 46974 (Roann, IN): 1.7% Have No Car](cars-per-household-46974.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46974>
+- [Cars per Household in ZIP Code 46975 (Rochester, IN): 6.6% Have No Car](cars-per-household-46975.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46975>
+- [Cars per Household in ZIP Code 46978 (Royal Center, IN): 1.3% Have No Car](cars-per-household-46978.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46978>
+- [Cars per Household in ZIP Code 46979 (Russiaville, IN): 1.3% Have No Car](cars-per-household-46979.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46979>
+- [Cars per Household in ZIP Code 46982 (Silver Lake, IN): 0.8% Have No Car](cars-per-household-46982.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46982>
+- [Cars per Household in ZIP Code 46985 (Star City, IN): 1.7% Have No Car](cars-per-household-46985.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46985>
+- [Cars per Household in ZIP Code 46986 (Swayzee, IN): 0.8% Have No Car](cars-per-household-46986.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46986>
+- [Cars per Household in ZIP Code 46989 (Upland, IN): 3.6% Have No Car](cars-per-household-46989.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46989>
+- [Cars per Household in ZIP Code 46991 (Van Buren, IN): 2.1% Have No Car](cars-per-household-46991.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46991>
+- [Cars per Household in ZIP Code 46992 (Wabash, IN): 5.3% Have No Car](cars-per-household-46992.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46992>
+- [Cars per Household in ZIP Code 46994 (Walton, IN): 2.6% Have No Car](cars-per-household-46994.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46994>
+- [Cars per Household in ZIP Code 46996 (Winamac, IN): 6.5% Have No Car](cars-per-household-46996.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/46996>
+- [Cars per Household in ZIP Code 47001 (Aurora, IN): 4.6% Have No Car](cars-per-household-47001.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/47001>
+- [Cars per Household in ZIP Code 47003 (West College Corner, IN)](cars-per-household-47003.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/47003>
+- [Cars per Household in ZIP Code 47006 (Batesville, IN): 5.4% Have No Car](cars-per-household-47006.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/47006>
+- [Cars per Household in ZIP Code 47011 (Bennington, IN): 5.1% Have No Car](cars-per-household-47011.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/47011>
+- [Cars per Household in ZIP Code 47012 (Brookville, IN): 6.6% Have No Car](cars-per-household-47012.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/47012>
