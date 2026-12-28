@@ -1,0 +1,100 @@
+---
+title: "Age Distribution in ZIP Code 72042 (De Witt, AR): 22.6% Are 65 or Older"
+description: "In ZIP Code 72042 (De Witt, AR), 22.6% of residents are 65 or older. That is 5.3 percentage points above the U.S. share (17.2%). It also stands out on"
+---
+
+# Age Distribution in ZIP Code 72042 (De Witt, AR): 22.6% Are 65 or Older
+
+In ZIP Code 72042 (De Witt, AR), 22.6% of residents are 65 or older. That is 5.3 percentage points above the U.S. share (17.2%). It also stands out on…
+
+## Age Distribution in ZIP Code 72042 (De Witt, AR)
+
+In ZIP Code 72042 (De Witt, AR), 22.6% of residents are 65 or older. That is 5.3 percentage points above the U.S. share (17.2%).
+
+It also stands out on “65–74”: 14.7%, against 10.2% nationwide.
+
+ZIP 72042 has the 137th highest share of 425 Arkansas ZIP codes.
+
+## How it compares
+
+ZIP 72042 22.6% Arkansas County 20.1% Arkansas 17.6% United States 17.2%
+
+## The full picture in ZIP 72042
+
+The dark line marks the U.S. share.
+
+Under 18 22.1% 18–24 8.7% 25–34 8.7% 35–44 11.8% 45–54 10.6% 55–64 15.5% 65–74 14.7% 75–84 5.4% 85 and older 2.4% Group Residents Share Arkansas U.S.
+
+Under 18 1,105 22.1% 23.1% 22.0%
+
+18–24 436 8.7% 9.4% 9.1%
+
+25–34 434 8.7% 13.0% 13.7%
+
+35–44 591 11.8% 12.7% 13.2%
+
+45–54 528 10.6% 11.8% 12.2%
+
+55–64 773 15.5% 12.5% 12.7%
+
+65–74 735 14.7% 10.3% 10.2%
+
+75–84 270 5.4% 5.4% 5.1%
+
+85 and older 121 2.4% 1.8% 1.9%
+
+## Where ZIP 72042 falls among Arkansas ZIP codes
+
+Each bar counts Arkansas ZIP codes. The purple bar is where ZIP 72042 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 292 Arkansas ZIP codes with 1,000 or more residents, those with a higher share of vacant homes kept for seasonal use tend to have a higher share of residents 65 or older (correlation 0.51). ZIP 72042's share of vacant homes kept for seasonal use is 49.1%. Going by that alone, you would expect its share of residents 65 or older to be about 24.2%. It is 22.6%, close to what you would expect.
+
+↑ Share of residents 65 or older (6.8% to 44.1%) Share of vacant homes kept for seasonal use (0.0% to 80.2%) → Each dot is one of the Arkansas ZIP codes; 146 of 292 are drawn. The purple dot is ZIP 72042. Two things moving together does not mean one causes the other.
+
+## ZIP 72042's statistical twins
+
+We compared ZIP 72042 with 336 other Arkansas ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 71653.
+
+ZIP code Residents Share of residents 65 or older
+
+ZIP 72042 4,993 22.6%
+
+ZIP 71653 4,813 21.3%
+
+ZIP 72010 5,204 17.6%
+
+ZIP 71635 10,295 24.4%
+
+ZIP 71671 8,601 18.2%
+
+ZIP 71852 9,340 15.9%
+
+## What else is unusual about ZIP 72042
+
+Measure ZIP 72042 Against U.S. ZIP codes
+
+Share of homeowners with no mortgage 66.2% higher than about 95%
+
+Share of workers who work from home 3.0% lower than about 94%
+
+## Highest and lowest in Arkansas County
+
+ZIP code Share of residents 65 or older
+
+ZIP 72042 22.6%
+
+ZIP 72073 21.9%
+
+ZIP 72003 19.9%
+
+ZIP 72160 16.6%
+
+4 ZIP codes in Arkansas County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/72042](https://www.aptologia.com/us/studies/age-distribution/72042)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
