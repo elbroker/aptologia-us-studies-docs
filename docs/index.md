@@ -170642,3 +170642,982 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Bedrooms per Home in ZIP Code 01770 (Sherborn, MA)](bedrooms-per-home-01770.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01770>
 - [Bedrooms per Home in ZIP Code 01772 (Southborough, MA)](bedrooms-per-home-01772.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01772>
 - [Bedrooms per Home in ZIP Code 01773 (Lincoln, MA)](bedrooms-per-home-01773.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01773>
+- [Bedrooms per Home in ZIP Code 01775 (Stow, MA): 42.2% Have 4 or More Bedrooms](bedrooms-per-home-01775.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01775>
+- [Bedrooms per Home in ZIP Code 01776 (Sudbury, MA)](bedrooms-per-home-01776.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01776>
+- [Bedrooms per Home in ZIP Code 01778 (Wayland, MA)](bedrooms-per-home-01778.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01778>
+- [Bedrooms per Home in ZIP Code 01803 (Burlington, MA)](bedrooms-per-home-01803.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01803>
+- [Bedrooms per Home in ZIP Code 01824 (Chelmsford, MA)](bedrooms-per-home-01824.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01824>
+- [Bedrooms per Home in ZIP Code 01827 (Dunstable, MA)](bedrooms-per-home-01827.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01827>
+- [Bedrooms per Home in ZIP Code 01830 (Haverhill, MA)](bedrooms-per-home-01830.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01830>
+- [Bedrooms per Home in ZIP Code 01832 (Haverhill, MA)](bedrooms-per-home-01832.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01832>
+- [Bedrooms per Home in ZIP Code 01833 (Georgetown, MA)](bedrooms-per-home-01833.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01833>
+- [Bedrooms per Home in ZIP Code 01834 (Groveland, MA)](bedrooms-per-home-01834.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01834>
+- [Bedrooms per Home in ZIP Code 01835 (Haverhill, MA)](bedrooms-per-home-01835.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01835>
+- [Bedrooms per Home in ZIP Code 01840 (Lawrence, MA)](bedrooms-per-home-01840.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01840>
+- [Bedrooms per Home in ZIP Code 01850 (Lowell, MA)](bedrooms-per-home-01850.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01850>
+- [Bedrooms per Home in ZIP Code 01860 (Merrimac, MA)](bedrooms-per-home-01860.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01860>
+- [Bedrooms per Home in ZIP Code 01862 (North Billerica, MA)](bedrooms-per-home-01862.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01862>
+- [Bedrooms per Home in ZIP Code 01863 (North Chelmsford, MA)](bedrooms-per-home-01863.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01863>
+- [Bedrooms per Home in ZIP Code 01864 (North Reading, MA)](bedrooms-per-home-01864.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01864>
+- [Bedrooms per Home in ZIP Code 01867 (Reading, MA)](bedrooms-per-home-01867.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01867>
+- [Bedrooms per Home in ZIP Code 01879 (Tyngsboro, MA)](bedrooms-per-home-01879.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01879>
+- [Bedrooms per Home in ZIP Code 01886 (Westford, MA)](bedrooms-per-home-01886.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01886>
+- [Bedrooms per Home in ZIP Code 01887 (Wilmington, MA)](bedrooms-per-home-01887.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01887>
+- [Bedrooms per Home in ZIP Code 01890 (Winchester, MA)](bedrooms-per-home-01890.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01890>
+- [Bedrooms per Home in ZIP Code 01901 (Lynn, MA): 2.6% Have 4 or More Bedrooms](bedrooms-per-home-01901.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01901>
+- [Bedrooms per Home in ZIP Code 01904 (Lynn, MA): 22.3% Have 4 or More Bedrooms](bedrooms-per-home-01904.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01904>
+- [Bedrooms per Home in ZIP Code 01907 (Swampscott, MA)](bedrooms-per-home-01907.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01907>
+- [Bedrooms per Home in ZIP Code 01908 (Nahant, MA)](bedrooms-per-home-01908.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01908>
+- [Bedrooms per Home in ZIP Code 01913 (Amesbury, MA)](bedrooms-per-home-01913.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01913>
+- [Bedrooms per Home in ZIP Code 01921 (Boxford, MA)](bedrooms-per-home-01921.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01921>
+- [Bedrooms per Home in ZIP Code 01922 (Byfield, MA)](bedrooms-per-home-01922.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01922>
+- [Bedrooms per Home in ZIP Code 01929 (Essex, MA): 29.1% Have 4 or More Bedrooms](bedrooms-per-home-01929.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01929>
+- [Bedrooms per Home in ZIP Code 01938 (Ipswich, MA)](bedrooms-per-home-01938.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01938>
+- [Bedrooms per Home in ZIP Code 01940 (Lynnfield, MA)](bedrooms-per-home-01940.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01940>
+- [Bedrooms per Home in ZIP Code 01944 (Manchester, MA)](bedrooms-per-home-01944.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01944>
+- [Bedrooms per Home in ZIP Code 01945 (Marblehead, MA)](bedrooms-per-home-01945.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01945>
+- [Bedrooms per Home in ZIP Code 01949 (Middleton, MA)](bedrooms-per-home-01949.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01949>
+- [Bedrooms per Home in ZIP Code 01950 (Newburyport, MA)](bedrooms-per-home-01950.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01950>
+- [Bedrooms per Home in ZIP Code 01951 (Newbury, MA)](bedrooms-per-home-01951.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01951>
+- [Bedrooms per Home in ZIP Code 01952 (Salisbury, MA)](bedrooms-per-home-01952.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01952>
+- [Bedrooms per Home in ZIP Code 01966 (Rockport, MA)](bedrooms-per-home-01966.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01966>
+- [Bedrooms per Home in ZIP Code 01969 (Rowley, MA)](bedrooms-per-home-01969.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01969>
+- [Bedrooms per Home in ZIP Code 01982 (South Hamilton, MA)](bedrooms-per-home-01982.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01982>
+- [Bedrooms per Home in ZIP Code 01983 (Topsfield, MA)](bedrooms-per-home-01983.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01983>
+- [Bedrooms per Home in ZIP Code 01984 (Wenham, MA)](bedrooms-per-home-01984.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01984>
+- [Bedrooms per Home in ZIP Code 01985 (West Newbury, MA)](bedrooms-per-home-01985.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/01985>
+- [Bedrooms per Home in ZIP Code 02019 (Bellingham, MA)](bedrooms-per-home-02019.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02019>
+- [Bedrooms per Home in ZIP Code 02021 (Canton, MA)](bedrooms-per-home-02021.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02021>
+- [Bedrooms per Home in ZIP Code 02025 (Cohasset, MA)](bedrooms-per-home-02025.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02025>
+- [Bedrooms per Home in ZIP Code 02026 (Dedham, MA)](bedrooms-per-home-02026.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02026>
+- [Bedrooms per Home in ZIP Code 02030 (Dover, MA): 73.0% Have 4 or More Bedrooms](bedrooms-per-home-02030.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02030>
+- [Bedrooms per Home in ZIP Code 02032 (East Walpole, MA)](bedrooms-per-home-02032.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02032>
+- [Bedrooms per Home in ZIP Code 02035 (Foxboro, MA)](bedrooms-per-home-02035.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02035>
+- [Bedrooms per Home in ZIP Code 02043 (Hingham, MA)](bedrooms-per-home-02043.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02043>
+- [Bedrooms per Home in ZIP Code 02045 (Hull, MA): 30.7% Have 4 or More Bedrooms](bedrooms-per-home-02045.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02045>
+- [Bedrooms per Home in ZIP Code 02048 (Mansfield, MA)](bedrooms-per-home-02048.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02048>
+- [Bedrooms per Home in ZIP Code 02050 (Marshfield, MA)](bedrooms-per-home-02050.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02050>
+- [Bedrooms per Home in ZIP Code 02052 (Medfield, MA)](bedrooms-per-home-02052.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02052>
+- [Bedrooms per Home in ZIP Code 02053 (Medway, MA)](bedrooms-per-home-02053.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02053>
+- [Bedrooms per Home in ZIP Code 02054 (Millis, MA)](bedrooms-per-home-02054.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02054>
+- [Bedrooms per Home in ZIP Code 02056 (Norfolk, MA)](bedrooms-per-home-02056.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02056>
+- [Bedrooms per Home in ZIP Code 02061 (Norwell, MA)](bedrooms-per-home-02061.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02061>
+- [Bedrooms per Home in ZIP Code 02066 (Scituate, MA)](bedrooms-per-home-02066.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02066>
+- [Bedrooms per Home in ZIP Code 02067 (Sharon, MA)](bedrooms-per-home-02067.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02067>
+- [Bedrooms per Home in ZIP Code 02071 (South Walpole, MA)](bedrooms-per-home-02071.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02071>
+- [Bedrooms per Home in ZIP Code 02081 (Walpole, MA)](bedrooms-per-home-02081.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02081>
+- [Bedrooms per Home in ZIP Code 02090 (Westwood, MA)](bedrooms-per-home-02090.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02090>
+- [Bedrooms per Home in ZIP Code 02093 (Wrentham, MA)](bedrooms-per-home-02093.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02093>
+- [Bedrooms per Home in ZIP Code 02108 (Boston, MA): 7.9% Have 4 or More Bedrooms](bedrooms-per-home-02108.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02108>
+- [Bedrooms per Home in ZIP Code 02109 (Boston, MA): 1.6% Have 4 or More Bedrooms](bedrooms-per-home-02109.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02109>
+- [Bedrooms per Home in ZIP Code 02110 (Boston, MA): 2.1% Have 4 or More Bedrooms](bedrooms-per-home-02110.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02110>
+- [Bedrooms per Home in ZIP Code 02111 (Boston, MA): 1.3% Have 4 or More Bedrooms](bedrooms-per-home-02111.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02111>
+- [Bedrooms per Home in ZIP Code 02113 (Boston, MA): 4.7% Have 4 or More Bedrooms](bedrooms-per-home-02113.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02113>
+- [Bedrooms per Home in ZIP Code 02114 (Boston, MA): 1.5% Have 4 or More Bedrooms](bedrooms-per-home-02114.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02114>
+- [Bedrooms per Home in ZIP Code 02116 (Boston, MA): 3.6% Have 4 or More Bedrooms](bedrooms-per-home-02116.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02116>
+- [Bedrooms per Home in ZIP Code 02120 (Roxbury Crossing, MA)](bedrooms-per-home-02120.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02120>
+- [Bedrooms per Home in ZIP Code 02122 (Dorchester, MA)](bedrooms-per-home-02122.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02122>
+- [Bedrooms per Home in ZIP Code 02126 (Mattapan, MA)](bedrooms-per-home-02126.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02126>
+- [Bedrooms per Home in ZIP Code 02129 (Charlestown, MA)](bedrooms-per-home-02129.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02129>
+- [Bedrooms per Home in ZIP Code 02132 (West Roxbury, MA)](bedrooms-per-home-02132.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02132>
+- [Bedrooms per Home in ZIP Code 02134 (Allston, MA)](bedrooms-per-home-02134.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02134>
+- [Bedrooms per Home in ZIP Code 02140 (Cambridge, MA)](bedrooms-per-home-02140.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02140>
+- [Bedrooms per Home in ZIP Code 02141 (Cambridge, MA)](bedrooms-per-home-02141.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02141>
+- [Bedrooms per Home in ZIP Code 02142 (Cambridge, MA)](bedrooms-per-home-02142.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02142>
+- [Bedrooms per Home in ZIP Code 02143 (Somerville, MA)](bedrooms-per-home-02143.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02143>
+- [Bedrooms per Home in ZIP Code 02144 (Somerville, MA)](bedrooms-per-home-02144.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02144>
+- [Bedrooms per Home in ZIP Code 02152 (Winthrop, MA)](bedrooms-per-home-02152.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02152>
+- [Bedrooms per Home in ZIP Code 02163 (Boston, MA): 1.1% Have 4 or More Bedrooms](bedrooms-per-home-02163.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02163>
+- [Bedrooms per Home in ZIP Code 02170 (Quincy, MA)](bedrooms-per-home-02170.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02170>
+- [Bedrooms per Home in ZIP Code 02171 (Quincy, MA)](bedrooms-per-home-02171.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02171>
+- [Bedrooms per Home in ZIP Code 02180 (Stoneham, MA)](bedrooms-per-home-02180.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02180>
+- [Bedrooms per Home in ZIP Code 02188 (Weymouth, MA)](bedrooms-per-home-02188.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02188>
+- [Bedrooms per Home in ZIP Code 02189 (East Weymouth, MA)](bedrooms-per-home-02189.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02189>
+- [Bedrooms per Home in ZIP Code 02190 (South Weymouth, MA)](bedrooms-per-home-02190.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02190>
+- [Bedrooms per Home in ZIP Code 02191 (North Weymouth, MA)](bedrooms-per-home-02191.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02191>
+- [Bedrooms per Home in ZIP Code 02199 (Boston, MA): 0.0% Have 4 or More Bedrooms](bedrooms-per-home-02199.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02199>
+- [Bedrooms per Home in ZIP Code 02210 (Boston, MA): 0.7% Have 4 or More Bedrooms](bedrooms-per-home-02210.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02210>
+- [Bedrooms per Home in ZIP Code 02215 (Boston, MA): 1.5% Have 4 or More Bedrooms](bedrooms-per-home-02215.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02215>
+- [Bedrooms per Home in ZIP Code 02322 (Avon, MA): 30.2% Have 4 or More Bedrooms](bedrooms-per-home-02322.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02322>
+- [Bedrooms per Home in ZIP Code 02324 (Bridgewater, MA)](bedrooms-per-home-02324.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02324>
+- [Bedrooms per Home in ZIP Code 02330 (Carver, MA)](bedrooms-per-home-02330.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02330>
+- [Bedrooms per Home in ZIP Code 02332 (Duxbury, MA)](bedrooms-per-home-02332.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02332>
+- [Bedrooms per Home in ZIP Code 02333 (East Bridgewater, MA)](bedrooms-per-home-02333.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02333>
+- [Bedrooms per Home in ZIP Code 02338 (Halifax, MA)](bedrooms-per-home-02338.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02338>
+- [Bedrooms per Home in ZIP Code 02339 (Hanover, MA)](bedrooms-per-home-02339.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02339>
+- [Bedrooms per Home in ZIP Code 02341 (Hanson, MA)](bedrooms-per-home-02341.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02341>
+- [Bedrooms per Home in ZIP Code 02343 (Holbrook, MA)](bedrooms-per-home-02343.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02343>
+- [Bedrooms per Home in ZIP Code 02346 (Middleboro, MA)](bedrooms-per-home-02346.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02346>
+- [Bedrooms per Home in ZIP Code 02347 (Lakeville, MA)](bedrooms-per-home-02347.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02347>
+- [Bedrooms per Home in ZIP Code 02351 (Abington, MA)](bedrooms-per-home-02351.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02351>
+- [Bedrooms per Home in ZIP Code 02356 (North Easton, MA)](bedrooms-per-home-02356.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02356>
+- [Bedrooms per Home in ZIP Code 02359 (Pembroke, MA)](bedrooms-per-home-02359.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02359>
+- [Bedrooms per Home in ZIP Code 02364 (Kingston, MA)](bedrooms-per-home-02364.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02364>
+- [Bedrooms per Home in ZIP Code 02367 (Plympton, MA)](bedrooms-per-home-02367.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02367>
+- [Bedrooms per Home in ZIP Code 02370 (Rockland, MA)](bedrooms-per-home-02370.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02370>
+- [Bedrooms per Home in ZIP Code 02375 (South Easton, MA)](bedrooms-per-home-02375.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02375>
+- [Bedrooms per Home in ZIP Code 02379 (West Bridgewater, MA)](bedrooms-per-home-02379.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02379>
+- [Bedrooms per Home in ZIP Code 02382 (Whitman, MA)](bedrooms-per-home-02382.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02382>
+- [Bedrooms per Home in ZIP Code 02420 (Lexington, MA)](bedrooms-per-home-02420.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02420>
+- [Bedrooms per Home in ZIP Code 02421 (Lexington, MA)](bedrooms-per-home-02421.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02421>
+- [Bedrooms per Home in ZIP Code 02445 (Brookline, MA)](bedrooms-per-home-02445.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02445>
+- [Bedrooms per Home in ZIP Code 02451 (Waltham, MA)](bedrooms-per-home-02451.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02451>
+- [Bedrooms per Home in ZIP Code 02452 (Waltham, MA)](bedrooms-per-home-02452.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02452>
+- [Bedrooms per Home in ZIP Code 02458 (Newton, MA)](bedrooms-per-home-02458.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02458>
+- [Bedrooms per Home in ZIP Code 02459 (Newton Center, MA)](bedrooms-per-home-02459.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02459>
+- [Bedrooms per Home in ZIP Code 02460 (Newtonville, MA)](bedrooms-per-home-02460.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02460>
+- [Bedrooms per Home in ZIP Code 02461 (Newton Highlands, MA)](bedrooms-per-home-02461.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02461>
+- [Bedrooms per Home in ZIP Code 02462 (Newton Lower Falls, MA)](bedrooms-per-home-02462.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02462>
+- [Bedrooms per Home in ZIP Code 02464 (Newton Upper Falls, MA)](bedrooms-per-home-02464.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02464>
+- [Bedrooms per Home in ZIP Code 02465 (West Newton, MA)](bedrooms-per-home-02465.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02465>
+- [Bedrooms per Home in ZIP Code 02466 (Auburndale, MA)](bedrooms-per-home-02466.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02466>
+- [Bedrooms per Home in ZIP Code 02467 (Chestnut Hill, MA)](bedrooms-per-home-02467.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02467>
+- [Bedrooms per Home in ZIP Code 02468 (Waban, MA): 75.5% Have 4 or More Bedrooms](bedrooms-per-home-02468.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02468>
+- [Bedrooms per Home in ZIP Code 02476 (Arlington, MA)](bedrooms-per-home-02476.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02476>
+- [Bedrooms per Home in ZIP Code 02481 (Wellesley Hills, MA)](bedrooms-per-home-02481.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02481>
+- [Bedrooms per Home in ZIP Code 02482 (Wellesley, MA)](bedrooms-per-home-02482.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02482>
+- [Bedrooms per Home in ZIP Code 02492 (Needham, MA)](bedrooms-per-home-02492.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02492>
+- [Bedrooms per Home in ZIP Code 02493 (Weston, MA)](bedrooms-per-home-02493.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02493>
+- [Bedrooms per Home in ZIP Code 02494 (Needham Heights, MA)](bedrooms-per-home-02494.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02494>
+- [Bedrooms per Home in ZIP Code 02532 (Buzzards Bay, MA)](bedrooms-per-home-02532.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02532>
+- [Bedrooms per Home in ZIP Code 02534 (Cataumet, MA)](bedrooms-per-home-02534.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02534>
+- [Bedrooms per Home in ZIP Code 02535 (Chilmark, MA)](bedrooms-per-home-02535.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02535>
+- [Bedrooms per Home in ZIP Code 02536 (East Falmouth, MA)](bedrooms-per-home-02536.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02536>
+- [Bedrooms per Home in ZIP Code 02537 (East Sandwich, MA)](bedrooms-per-home-02537.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02537>
+- [Bedrooms per Home in ZIP Code 02538 (East Wareham, MA)](bedrooms-per-home-02538.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02538>
+- [Bedrooms per Home in ZIP Code 02539 (Edgartown, MA)](bedrooms-per-home-02539.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02539>
+- [Bedrooms per Home in ZIP Code 02540 (Falmouth, MA)](bedrooms-per-home-02540.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02540>
+- [Bedrooms per Home in ZIP Code 02543 (Woods Hole, MA)](bedrooms-per-home-02543.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02543>
+- [Bedrooms per Home in ZIP Code 02554 (Nantucket, MA)](bedrooms-per-home-02554.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02554>
+- [Bedrooms per Home in ZIP Code 02556 (North Falmouth, MA)](bedrooms-per-home-02556.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02556>
+- [Bedrooms per Home in ZIP Code 02557 (Oak Bluffs, MA)](bedrooms-per-home-02557.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02557>
+- [Bedrooms per Home in ZIP Code 02558 (Onset, MA): 12.6% Have 4 or More Bedrooms](bedrooms-per-home-02558.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02558>
+- [Bedrooms per Home in ZIP Code 02559 (Pocasset, MA)](bedrooms-per-home-02559.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02559>
+- [Bedrooms per Home in ZIP Code 02562 (Sagamore Beach, MA)](bedrooms-per-home-02562.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02562>
+- [Bedrooms per Home in ZIP Code 02563 (Sandwich, MA)](bedrooms-per-home-02563.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02563>
+- [Bedrooms per Home in ZIP Code 02564 (Siasconset, MA)](bedrooms-per-home-02564.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02564>
+- [Bedrooms per Home in ZIP Code 02568 (Vineyard Haven, MA)](bedrooms-per-home-02568.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02568>
+- [Bedrooms per Home in ZIP Code 02571 (Wareham, MA)](bedrooms-per-home-02571.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02571>
+- [Bedrooms per Home in ZIP Code 02575 (West Tisbury, MA)](bedrooms-per-home-02575.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02575>
+- [Bedrooms per Home in ZIP Code 02576 (West Wareham, MA)](bedrooms-per-home-02576.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02576>
+- [Bedrooms per Home in ZIP Code 02601 (Hyannis, MA)](bedrooms-per-home-02601.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02601>
+- [Bedrooms per Home in ZIP Code 02630 (Barnstable, MA)](bedrooms-per-home-02630.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02630>
+- [Bedrooms per Home in ZIP Code 02631 (Brewster, MA)](bedrooms-per-home-02631.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02631>
+- [Bedrooms per Home in ZIP Code 02632 (Centerville, MA)](bedrooms-per-home-02632.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02632>
+- [Bedrooms per Home in ZIP Code 02633 (Chatham, MA)](bedrooms-per-home-02633.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02633>
+- [Bedrooms per Home in ZIP Code 02635 (Cotuit, MA)](bedrooms-per-home-02635.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02635>
+- [Bedrooms per Home in ZIP Code 02638 (Dennis, MA)](bedrooms-per-home-02638.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02638>
+- [Bedrooms per Home in ZIP Code 02639 (Dennis Port, MA)](bedrooms-per-home-02639.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02639>
+- [Bedrooms per Home in ZIP Code 02642 (Eastham, MA)](bedrooms-per-home-02642.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02642>
+- [Bedrooms per Home in ZIP Code 02644 (Forestdale, MA)](bedrooms-per-home-02644.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02644>
+- [Bedrooms per Home in ZIP Code 02645 (Harwich, MA)](bedrooms-per-home-02645.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02645>
+- [Bedrooms per Home in ZIP Code 02646 (Harwich Port, MA)](bedrooms-per-home-02646.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02646>
+- [Bedrooms per Home in ZIP Code 02648 (Marstons Mills, MA)](bedrooms-per-home-02648.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02648>
+- [Bedrooms per Home in ZIP Code 02649 (Mashpee, MA)](bedrooms-per-home-02649.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02649>
+- [Bedrooms per Home in ZIP Code 02650 (North Chatham, MA)](bedrooms-per-home-02650.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02650>
+- [Bedrooms per Home in ZIP Code 02652 (North Truro, MA)](bedrooms-per-home-02652.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02652>
+- [Bedrooms per Home in ZIP Code 02653 (Orleans, MA)](bedrooms-per-home-02653.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02653>
+- [Bedrooms per Home in ZIP Code 02655 (Osterville, MA)](bedrooms-per-home-02655.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02655>
+- [Bedrooms per Home in ZIP Code 02657 (Provincetown, MA)](bedrooms-per-home-02657.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02657>
+- [Bedrooms per Home in ZIP Code 02659 (South Chatham, MA)](bedrooms-per-home-02659.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02659>
+- [Bedrooms per Home in ZIP Code 02660 (South Dennis, MA)](bedrooms-per-home-02660.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02660>
+- [Bedrooms per Home in ZIP Code 02664 (South Yarmouth, MA)](bedrooms-per-home-02664.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02664>
+- [Bedrooms per Home in ZIP Code 02666 (Truro, MA): 40.4% Have 4 or More Bedrooms](bedrooms-per-home-02666.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02666>
+- [Bedrooms per Home in ZIP Code 02667 (Wellfleet, MA)](bedrooms-per-home-02667.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02667>
+- [Bedrooms per Home in ZIP Code 02668 (West Barnstable, MA)](bedrooms-per-home-02668.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02668>
+- [Bedrooms per Home in ZIP Code 02670 (West Dennis, MA)](bedrooms-per-home-02670.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02670>
+- [Bedrooms per Home in ZIP Code 02671 (West Harwich, MA)](bedrooms-per-home-02671.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02671>
+- [Bedrooms per Home in ZIP Code 02673 (West Yarmouth, MA)](bedrooms-per-home-02673.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02673>
+- [Bedrooms per Home in ZIP Code 02675 (Yarmouth Port, MA)](bedrooms-per-home-02675.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02675>
+- [Bedrooms per Home in ZIP Code 02702 (Assonet, MA)](bedrooms-per-home-02702.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02702>
+- [Bedrooms per Home in ZIP Code 02715 (Dighton, MA)](bedrooms-per-home-02715.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02715>
+- [Bedrooms per Home in ZIP Code 02717 (East Freetown, MA)](bedrooms-per-home-02717.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02717>
+- [Bedrooms per Home in ZIP Code 02718 (East Taunton, MA)](bedrooms-per-home-02718.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02718>
+- [Bedrooms per Home in ZIP Code 02719 (Fairhaven, MA)](bedrooms-per-home-02719.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02719>
+- [Bedrooms per Home in ZIP Code 02721 (Fall River, MA)](bedrooms-per-home-02721.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02721>
+- [Bedrooms per Home in ZIP Code 02723 (Fall River, MA)](bedrooms-per-home-02723.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02723>
+- [Bedrooms per Home in ZIP Code 02724 (Fall River, MA)](bedrooms-per-home-02724.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02724>
+- [Bedrooms per Home in ZIP Code 02725 (Somerset, MA)](bedrooms-per-home-02725.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02725>
+- [Bedrooms per Home in ZIP Code 02726 (Somerset, MA)](bedrooms-per-home-02726.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02726>
+- [Bedrooms per Home in ZIP Code 02738 (Marion, MA)](bedrooms-per-home-02738.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02738>
+- [Bedrooms per Home in ZIP Code 02739 (Mattapoisett, MA)](bedrooms-per-home-02739.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02739>
+- [Bedrooms per Home in ZIP Code 02743 (Acushnet, MA)](bedrooms-per-home-02743.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02743>
+- [Bedrooms per Home in ZIP Code 02744 (New Bedford, MA)](bedrooms-per-home-02744.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02744>
+- [Bedrooms per Home in ZIP Code 02745 (New Bedford, MA)](bedrooms-per-home-02745.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02745>
+- [Bedrooms per Home in ZIP Code 02746 (New Bedford, MA)](bedrooms-per-home-02746.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02746>
+- [Bedrooms per Home in ZIP Code 02747 (North Dartmouth, MA)](bedrooms-per-home-02747.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02747>
+- [Bedrooms per Home in ZIP Code 02748 (South Dartmouth, MA)](bedrooms-per-home-02748.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02748>
+- [Bedrooms per Home in ZIP Code 02762 (Plainville, MA)](bedrooms-per-home-02762.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02762>
+- [Bedrooms per Home in ZIP Code 02763 (Attleboro Falls, MA)](bedrooms-per-home-02763.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02763>
+- [Bedrooms per Home in ZIP Code 02764 (North Dighton, MA)](bedrooms-per-home-02764.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02764>
+- [Bedrooms per Home in ZIP Code 02766 (Norton, MA)](bedrooms-per-home-02766.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02766>
+- [Bedrooms per Home in ZIP Code 02767 (Raynham, MA)](bedrooms-per-home-02767.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02767>
+- [Bedrooms per Home in ZIP Code 02769 (Rehoboth, MA)](bedrooms-per-home-02769.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02769>
+- [Bedrooms per Home in ZIP Code 02770 (Rochester, MA)](bedrooms-per-home-02770.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02770>
+- [Bedrooms per Home in ZIP Code 02771 (Seekonk, MA)](bedrooms-per-home-02771.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02771>
+- [Bedrooms per Home in ZIP Code 02777 (Swansea, MA)](bedrooms-per-home-02777.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02777>
+- [Bedrooms per Home in ZIP Code 02779 (Berkley, MA)](bedrooms-per-home-02779.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02779>
+- [Bedrooms per Home in ZIP Code 02790 (Westport, MA)](bedrooms-per-home-02790.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/02790>
+- [Bedrooms per Home in ZIP Code 03034 (Candia, NH)](bedrooms-per-home-03034.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03034>
+- [Bedrooms per Home in ZIP Code 03037 (Deerfield, NH)](bedrooms-per-home-03037.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03037>
+- [Bedrooms per Home in ZIP Code 03043 (Francestown, NH)](bedrooms-per-home-03043.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03043>
+- [Bedrooms per Home in ZIP Code 03044 (Fremont, NH)](bedrooms-per-home-03044.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03044>
+- [Bedrooms per Home in ZIP Code 03046 (Dunbarton, NH)](bedrooms-per-home-03046.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03046>
+- [Bedrooms per Home in ZIP Code 03047 (Greenfield, NH)](bedrooms-per-home-03047.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03047>
+- [Bedrooms per Home in ZIP Code 03048 (Greenville, NH)](bedrooms-per-home-03048.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03048>
+- [Bedrooms per Home in ZIP Code 03057 (Mont Vernon, NH)](bedrooms-per-home-03057.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03057>
+- [Bedrooms per Home in ZIP Code 03082 (Lyndeborough, NH)](bedrooms-per-home-03082.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03082>
+- [Bedrooms per Home in ZIP Code 03084 (Temple, NH)](bedrooms-per-home-03084.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03084>
+- [Bedrooms per Home in ZIP Code 03086 (Wilton, NH)](bedrooms-per-home-03086.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03086>
+- [Bedrooms per Home in ZIP Code 03101 (Manchester, NH)](bedrooms-per-home-03101.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03101>
+- [Bedrooms per Home in ZIP Code 03215 (Waterville Valley, NH)](bedrooms-per-home-03215.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03215>
+- [Bedrooms per Home in ZIP Code 03216 (Andover, NH)](bedrooms-per-home-03216.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03216>
+- [Bedrooms per Home in ZIP Code 03217 (Ashland, NH)](bedrooms-per-home-03217.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03217>
+- [Bedrooms per Home in ZIP Code 03221 (Bradford, NH)](bedrooms-per-home-03221.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03221>
+- [Bedrooms per Home in ZIP Code 03223 (Campton, NH)](bedrooms-per-home-03223.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03223>
+- [Bedrooms per Home in ZIP Code 03224 (Canterbury, NH)](bedrooms-per-home-03224.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03224>
+- [Bedrooms per Home in ZIP Code 03225 (Center Barnstead, NH)](bedrooms-per-home-03225.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03225>
+- [Bedrooms per Home in ZIP Code 03226 (Center Harbor, NH)](bedrooms-per-home-03226.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03226>
+- [Bedrooms per Home in ZIP Code 03227 (Center Sandwich, NH)](bedrooms-per-home-03227.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03227>
+- [Bedrooms per Home in ZIP Code 03230 (Danbury, NH)](bedrooms-per-home-03230.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03230>
+- [Bedrooms per Home in ZIP Code 03234 (Epsom, NH): 11.8% Have 4 or More Bedrooms](bedrooms-per-home-03234.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03234>
+- [Bedrooms per Home in ZIP Code 03237 (Gilmanton, NH)](bedrooms-per-home-03237.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03237>
+- [Bedrooms per Home in ZIP Code 03240 (Grafton, NH)](bedrooms-per-home-03240.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03240>
+- [Bedrooms per Home in ZIP Code 03241 (Hebron, NH)](bedrooms-per-home-03241.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03241>
+- [Bedrooms per Home in ZIP Code 03245 (Holderness, NH)](bedrooms-per-home-03245.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03245>
+- [Bedrooms per Home in ZIP Code 03251 (Lincoln, NH)](bedrooms-per-home-03251.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03251>
+- [Bedrooms per Home in ZIP Code 03255 (Newbury, NH)](bedrooms-per-home-03255.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03255>
+- [Bedrooms per Home in ZIP Code 03256 (New Hampton, NH)](bedrooms-per-home-03256.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03256>
+- [Bedrooms per Home in ZIP Code 03257 (New London, NH)](bedrooms-per-home-03257.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03257>
+- [Bedrooms per Home in ZIP Code 03258 (Chichester, NH)](bedrooms-per-home-03258.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03258>
+- [Bedrooms per Home in ZIP Code 03261 (Northwood, NH)](bedrooms-per-home-03261.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03261>
+- [Bedrooms per Home in ZIP Code 03262 (North Woodstock, NH)](bedrooms-per-home-03262.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03262>
+- [Bedrooms per Home in ZIP Code 03263 (Pittsfield, NH)](bedrooms-per-home-03263.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03263>
+- [Bedrooms per Home in ZIP Code 03266 (Rumney, NH)](bedrooms-per-home-03266.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03266>
+- [Bedrooms per Home in ZIP Code 03268 (Salisbury, NH)](bedrooms-per-home-03268.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03268>
+- [Bedrooms per Home in ZIP Code 03269 (Sanbornton, NH)](bedrooms-per-home-03269.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03269>
+- [Bedrooms per Home in ZIP Code 03278 (Warner, NH)](bedrooms-per-home-03278.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03278>
+- [Bedrooms per Home in ZIP Code 03280 (Washington, NH)](bedrooms-per-home-03280.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03280>
+- [Bedrooms per Home in ZIP Code 03285 (Thornton, NH)](bedrooms-per-home-03285.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03285>
+- [Bedrooms per Home in ZIP Code 03287 (Wilmot, NH)](bedrooms-per-home-03287.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03287>
+- [Bedrooms per Home in ZIP Code 03440 (Antrim, NH)](bedrooms-per-home-03440.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03440>
+- [Bedrooms per Home in ZIP Code 03442 (Bennington, NH)](bedrooms-per-home-03442.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03442>
+- [Bedrooms per Home in ZIP Code 03444 (Dublin, NH)](bedrooms-per-home-03444.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03444>
+- [Bedrooms per Home in ZIP Code 03447 (Fitzwilliam, NH)](bedrooms-per-home-03447.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03447>
+- [Bedrooms per Home in ZIP Code 03449 (Hancock, NH)](bedrooms-per-home-03449.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03449>
+- [Bedrooms per Home in ZIP Code 03450 (Harrisville, NH)](bedrooms-per-home-03450.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03450>
+- [Bedrooms per Home in ZIP Code 03451 (Hinsdale, NH)](bedrooms-per-home-03451.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03451>
+- [Bedrooms per Home in ZIP Code 03455 (Marlborough, NH)](bedrooms-per-home-03455.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03455>
+- [Bedrooms per Home in ZIP Code 03462 (Spofford, NH)](bedrooms-per-home-03462.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03462>
+- [Bedrooms per Home in ZIP Code 03464 (Stoddard, NH)](bedrooms-per-home-03464.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03464>
+- [Bedrooms per Home in ZIP Code 03465 (Troy, NH): 12.9% Have 4 or More Bedrooms](bedrooms-per-home-03465.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03465>
+- [Bedrooms per Home in ZIP Code 03466 (West Chesterfield, NH)](bedrooms-per-home-03466.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03466>
+- [Bedrooms per Home in ZIP Code 03467 (Westmoreland, NH)](bedrooms-per-home-03467.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03467>
+- [Bedrooms per Home in ZIP Code 03470 (Winchester, NH)](bedrooms-per-home-03470.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03470>
+- [Bedrooms per Home in ZIP Code 03574 (Bethlehem, NH)](bedrooms-per-home-03574.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03574>
+- [Bedrooms per Home in ZIP Code 03576 (Colebrook, NH)](bedrooms-per-home-03576.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03576>
+- [Bedrooms per Home in ZIP Code 03579 (Errol, ME): 8.5% Have 4 or More Bedrooms](bedrooms-per-home-03579.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03579>
+- [Bedrooms per Home in ZIP Code 03580 (Franconia, NH)](bedrooms-per-home-03580.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03580>
+- [Bedrooms per Home in ZIP Code 03581 (Gorham, NH)](bedrooms-per-home-03581.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03581>
+- [Bedrooms per Home in ZIP Code 03582 (Groveton, NH)](bedrooms-per-home-03582.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03582>
+- [Bedrooms per Home in ZIP Code 03583 (Jefferson, NH)](bedrooms-per-home-03583.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03583>
+- [Bedrooms per Home in ZIP Code 03584 (Lancaster, NH)](bedrooms-per-home-03584.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03584>
+- [Bedrooms per Home in ZIP Code 03585 (Lisbon, NH)](bedrooms-per-home-03585.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03585>
+- [Bedrooms per Home in ZIP Code 03588 (Milan, NH): 18.5% Have 4 or More Bedrooms](bedrooms-per-home-03588.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03588>
+- [Bedrooms per Home in ZIP Code 03590 (North Stratford, NH)](bedrooms-per-home-03590.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03590>
+- [Bedrooms per Home in ZIP Code 03592 (Pittsburg, NH)](bedrooms-per-home-03592.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03592>
+- [Bedrooms per Home in ZIP Code 03595 (Twin Mountain, NH)](bedrooms-per-home-03595.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03595>
+- [Bedrooms per Home in ZIP Code 03598 (Whitefield, NH)](bedrooms-per-home-03598.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03598>
+- [Bedrooms per Home in ZIP Code 03602 (Alstead, NH)](bedrooms-per-home-03602.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03602>
+- [Bedrooms per Home in ZIP Code 03605 (Lempster, NH)](bedrooms-per-home-03605.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03605>
+- [Bedrooms per Home in ZIP Code 03608 (Walpole, NH)](bedrooms-per-home-03608.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03608>
+- [Bedrooms per Home in ZIP Code 03740 (Bath, NH): 16.9% Have 4 or More Bedrooms](bedrooms-per-home-03740.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03740>
+- [Bedrooms per Home in ZIP Code 03741 (Canaan, NH)](bedrooms-per-home-03741.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03741>
+- [Bedrooms per Home in ZIP Code 03745 (Cornish, NH)](bedrooms-per-home-03745.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03745>
+- [Bedrooms per Home in ZIP Code 03748 (Enfield, NH)](bedrooms-per-home-03748.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03748>
+- [Bedrooms per Home in ZIP Code 03753 (Grantham, NH)](bedrooms-per-home-03753.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03753>
+- [Bedrooms per Home in ZIP Code 03768 (Lyme, NH): 26.2% Have 4 or More Bedrooms](bedrooms-per-home-03768.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03768>
+- [Bedrooms per Home in ZIP Code 03774 (North Haverhill, NH)](bedrooms-per-home-03774.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03774>
+- [Bedrooms per Home in ZIP Code 03777 (Orford, NH)](bedrooms-per-home-03777.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03777>
+- [Bedrooms per Home in ZIP Code 03781 (Plainfield, NH)](bedrooms-per-home-03781.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03781>
+- [Bedrooms per Home in ZIP Code 03782 (Sunapee, NH)](bedrooms-per-home-03782.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03782>
+- [Bedrooms per Home in ZIP Code 03784 (West Lebanon, NH)](bedrooms-per-home-03784.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03784>
+- [Bedrooms per Home in ZIP Code 03785 (Woodsville, NH)](bedrooms-per-home-03785.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03785>
+- [Bedrooms per Home in ZIP Code 03809 (Alton, NH): 18.9% Have 4 or More Bedrooms](bedrooms-per-home-03809.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03809>
+- [Bedrooms per Home in ZIP Code 03810 (Alton Bay, NH)](bedrooms-per-home-03810.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03810>
+- [Bedrooms per Home in ZIP Code 03812 (Bartlett, NH)](bedrooms-per-home-03812.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03812>
+- [Bedrooms per Home in ZIP Code 03813 (Center Conway, NH)](bedrooms-per-home-03813.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03813>
+- [Bedrooms per Home in ZIP Code 03814 (Center Ossipee, NH)](bedrooms-per-home-03814.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03814>
+- [Bedrooms per Home in ZIP Code 03816 (Center Tuftonboro, NH)](bedrooms-per-home-03816.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03816>
+- [Bedrooms per Home in ZIP Code 03818 (Conway, NH)](bedrooms-per-home-03818.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03818>
+- [Bedrooms per Home in ZIP Code 03819 (Danville, NH)](bedrooms-per-home-03819.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03819>
+- [Bedrooms per Home in ZIP Code 03823 (Madbury, NH)](bedrooms-per-home-03823.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03823>
+- [Bedrooms per Home in ZIP Code 03826 (East Hampstead, NH)](bedrooms-per-home-03826.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03826>
+- [Bedrooms per Home in ZIP Code 03827 (East Kingston, NH)](bedrooms-per-home-03827.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03827>
+- [Bedrooms per Home in ZIP Code 03830 (East Wakefield, NH)](bedrooms-per-home-03830.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03830>
+- [Bedrooms per Home in ZIP Code 03836 (Freedom, NH)](bedrooms-per-home-03836.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03836>
+- [Bedrooms per Home in ZIP Code 03837 (Gilmanton Iron Works, NH)](bedrooms-per-home-03837.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03837>
+- [Bedrooms per Home in ZIP Code 03838 (Glen, NH): 18.4% Have 4 or More Bedrooms](bedrooms-per-home-03838.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03838>
+- [Bedrooms per Home in ZIP Code 03839 (Rochester, NH)](bedrooms-per-home-03839.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03839>
+- [Bedrooms per Home in ZIP Code 03840 (Greenland, NH)](bedrooms-per-home-03840.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03840>
+- [Bedrooms per Home in ZIP Code 03844 (Hampton Falls, NH)](bedrooms-per-home-03844.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03844>
+- [Bedrooms per Home in ZIP Code 03845 (Intervale, NH)](bedrooms-per-home-03845.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03845>
+- [Bedrooms per Home in ZIP Code 03846 (Jackson, NH)](bedrooms-per-home-03846.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03846>
+- [Bedrooms per Home in ZIP Code 03849 (Madison, NH)](bedrooms-per-home-03849.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03849>
+- [Bedrooms per Home in ZIP Code 03851 (Milton, NH)](bedrooms-per-home-03851.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03851>
+- [Bedrooms per Home in ZIP Code 03853 (Mirror Lake, NH)](bedrooms-per-home-03853.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03853>
+- [Bedrooms per Home in ZIP Code 03855 (New Durham, NH)](bedrooms-per-home-03855.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03855>
+- [Bedrooms per Home in ZIP Code 03856 (Newfields, NH)](bedrooms-per-home-03856.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03856>
+- [Bedrooms per Home in ZIP Code 03858 (Newton, NH)](bedrooms-per-home-03858.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03858>
+- [Bedrooms per Home in ZIP Code 03860 (North Conway, NH)](bedrooms-per-home-03860.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03860>
+- [Bedrooms per Home in ZIP Code 03861 (Lee, NH): 39.1% Have 4 or More Bedrooms](bedrooms-per-home-03861.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03861>
+- [Bedrooms per Home in ZIP Code 03862 (North Hampton, NH)](bedrooms-per-home-03862.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03862>
+- [Bedrooms per Home in ZIP Code 03864 (Ossipee, NH)](bedrooms-per-home-03864.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03864>
+- [Bedrooms per Home in ZIP Code 03869 (Rollinsford, NH)](bedrooms-per-home-03869.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03869>
+- [Bedrooms per Home in ZIP Code 03872 (Sanbornville, NH)](bedrooms-per-home-03872.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03872>
+- [Bedrooms per Home in ZIP Code 03875 (Silver Lake, NH)](bedrooms-per-home-03875.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03875>
+- [Bedrooms per Home in ZIP Code 03882 (Effingham, NH)](bedrooms-per-home-03882.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03882>
+- [Bedrooms per Home in ZIP Code 03884 (Strafford, NH)](bedrooms-per-home-03884.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03884>
+- [Bedrooms per Home in ZIP Code 03886 (Tamworth, NH)](bedrooms-per-home-03886.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03886>
+- [Bedrooms per Home in ZIP Code 03887 (Union, NH): 10.6% Have 4 or More Bedrooms](bedrooms-per-home-03887.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03887>
+- [Bedrooms per Home in ZIP Code 03902 (Cape Neddick, ME)](bedrooms-per-home-03902.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03902>
+- [Bedrooms per Home in ZIP Code 03905 (Kittery Point, ME)](bedrooms-per-home-03905.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03905>
+- [Bedrooms per Home in ZIP Code 03907 (Ogunquit, ME)](bedrooms-per-home-03907.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/03907>
+- [Bedrooms per Home in ZIP Code 04001 (Acton, ME): 12.8% Have 4 or More Bedrooms](bedrooms-per-home-04001.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04001>
+- [Bedrooms per Home in ZIP Code 04008 (Bowdoinham, ME)](bedrooms-per-home-04008.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04008>
+- [Bedrooms per Home in ZIP Code 04010 (Brownfield, ME)](bedrooms-per-home-04010.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04010>
+- [Bedrooms per Home in ZIP Code 04015 (Casco, ME): 16.2% Have 4 or More Bedrooms](bedrooms-per-home-04015.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04015>
+- [Bedrooms per Home in ZIP Code 04017 (Chebeague Island, ME)](bedrooms-per-home-04017.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04017>
+- [Bedrooms per Home in ZIP Code 04020 (Cornish, ME)](bedrooms-per-home-04020.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04020>
+- [Bedrooms per Home in ZIP Code 04022 (Denmark, ME)](bedrooms-per-home-04022.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04022>
+- [Bedrooms per Home in ZIP Code 04029 (Sebago, ME)](bedrooms-per-home-04029.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04029>
+- [Bedrooms per Home in ZIP Code 04030 (East Waterboro, ME)](bedrooms-per-home-04030.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04030>
+- [Bedrooms per Home in ZIP Code 04037 (Fryeburg, ME)](bedrooms-per-home-04037.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04037>
+- [Bedrooms per Home in ZIP Code 04040 (Harrison, ME)](bedrooms-per-home-04040.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04040>
+- [Bedrooms per Home in ZIP Code 04041 (Hiram, ME): 14.6% Have 4 or More Bedrooms](bedrooms-per-home-04041.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04041>
+- [Bedrooms per Home in ZIP Code 04047 (Parsonsfield, ME)](bedrooms-per-home-04047.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04047>
+- [Bedrooms per Home in ZIP Code 04048 (Limerick, ME)](bedrooms-per-home-04048.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04048>
+- [Bedrooms per Home in ZIP Code 04049 (Limington, ME)](bedrooms-per-home-04049.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04049>
+- [Bedrooms per Home in ZIP Code 04051 (Lovell, ME)](bedrooms-per-home-04051.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04051>
+- [Bedrooms per Home in ZIP Code 04055 (Naples, ME): 9.7% Have 4 or More Bedrooms](bedrooms-per-home-04055.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04055>
+- [Bedrooms per Home in ZIP Code 04061 (North Waterboro, ME)](bedrooms-per-home-04061.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04061>
+- [Bedrooms per Home in ZIP Code 04063 (Ocean Park, ME)](bedrooms-per-home-04063.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04063>
+- [Bedrooms per Home in ZIP Code 04066 (Orrs Island, ME)](bedrooms-per-home-04066.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04066>
+- [Bedrooms per Home in ZIP Code 04068 (Porter, ME)](bedrooms-per-home-04068.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04068>
+- [Bedrooms per Home in ZIP Code 04069 (Pownal, ME)](bedrooms-per-home-04069.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04069>
+- [Bedrooms per Home in ZIP Code 04076 (Shapleigh, ME)](bedrooms-per-home-04076.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04076>
+- [Bedrooms per Home in ZIP Code 04079 (Harpswell, ME)](bedrooms-per-home-04079.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04079>
+- [Bedrooms per Home in ZIP Code 04085 (Steep Falls, ME)](bedrooms-per-home-04085.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04085>
+- [Bedrooms per Home in ZIP Code 04087 (Waterboro, ME)](bedrooms-per-home-04087.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04087>
+- [Bedrooms per Home in ZIP Code 04088 (Waterford, ME)](bedrooms-per-home-04088.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04088>
+- [Bedrooms per Home in ZIP Code 04095 (West Newfield, ME)](bedrooms-per-home-04095.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04095>
+- [Bedrooms per Home in ZIP Code 04097 (North Yarmouth, ME)](bedrooms-per-home-04097.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04097>
+- [Bedrooms per Home in ZIP Code 04108 (Peaks Island, ME)](bedrooms-per-home-04108.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04108>
+- [Bedrooms per Home in ZIP Code 04110 (Cumberland Foreside, ME)](bedrooms-per-home-04110.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04110>
+- [Bedrooms per Home in ZIP Code 04216 (Andover, ME)](bedrooms-per-home-04216.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04216>
+- [Bedrooms per Home in ZIP Code 04217 (Bethel, ME)](bedrooms-per-home-04217.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04217>
+- [Bedrooms per Home in ZIP Code 04219 (Bryant Pond, ME)](bedrooms-per-home-04219.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04219>
+- [Bedrooms per Home in ZIP Code 04220 (Buckfield, ME)](bedrooms-per-home-04220.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04220>
+- [Bedrooms per Home in ZIP Code 04222 (Durham, ME)](bedrooms-per-home-04222.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04222>
+- [Bedrooms per Home in ZIP Code 04224 (Dixfield, ME)](bedrooms-per-home-04224.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04224>
+- [Bedrooms per Home in ZIP Code 04236 (Greene, ME)](bedrooms-per-home-04236.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04236>
+- [Bedrooms per Home in ZIP Code 04239 (Jay, ME): 15.6% Have 4 or More Bedrooms](bedrooms-per-home-04239.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04239>
+- [Bedrooms per Home in ZIP Code 04253 (Livermore, ME)](bedrooms-per-home-04253.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04253>
+- [Bedrooms per Home in ZIP Code 04254 (Livermore Falls, ME)](bedrooms-per-home-04254.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04254>
+- [Bedrooms per Home in ZIP Code 04255 (Greenwood, ME)](bedrooms-per-home-04255.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04255>
+- [Bedrooms per Home in ZIP Code 04256 (Mechanic Falls, ME)](bedrooms-per-home-04256.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04256>
+- [Bedrooms per Home in ZIP Code 04257 (Mexico, ME)](bedrooms-per-home-04257.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04257>
+- [Bedrooms per Home in ZIP Code 04258 (Minot, ME): 24.5% Have 4 or More Bedrooms](bedrooms-per-home-04258.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04258>
+- [Bedrooms per Home in ZIP Code 04259 (Monmouth, ME)](bedrooms-per-home-04259.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04259>
+- [Bedrooms per Home in ZIP Code 04261 (Newry, ME): 13.8% Have 4 or More Bedrooms](bedrooms-per-home-04261.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04261>
+- [Bedrooms per Home in ZIP Code 04263 (Leeds, ME): 14.6% Have 4 or More Bedrooms](bedrooms-per-home-04263.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04263>
+- [Bedrooms per Home in ZIP Code 04275 (Roxbury, ME)](bedrooms-per-home-04275.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04275>
+- [Bedrooms per Home in ZIP Code 04284 (Wayne, ME): 22.2% Have 4 or More Bedrooms](bedrooms-per-home-04284.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04284>
+- [Bedrooms per Home in ZIP Code 04285 (Weld, ME): 17.2% Have 4 or More Bedrooms](bedrooms-per-home-04285.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04285>
+- [Bedrooms per Home in ZIP Code 04287 (Bowdoin, ME)](bedrooms-per-home-04287.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04287>
+- [Bedrooms per Home in ZIP Code 04289 (West Paris, ME)](bedrooms-per-home-04289.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04289>
+- [Bedrooms per Home in ZIP Code 04290 (Peru, ME): 14.3% Have 4 or More Bedrooms](bedrooms-per-home-04290.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04290>
+- [Bedrooms per Home in ZIP Code 04292 (Sumner, ME)](bedrooms-per-home-04292.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04292>
+- [Bedrooms per Home in ZIP Code 04294 (Wilton, ME)](bedrooms-per-home-04294.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04294>
+- [Bedrooms per Home in ZIP Code 04342 (Dresden, ME)](bedrooms-per-home-04342.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04342>
+- [Bedrooms per Home in ZIP Code 04344 (Farmingdale, ME)](bedrooms-per-home-04344.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04344>
+- [Bedrooms per Home in ZIP Code 04346 (Randolph, ME)](bedrooms-per-home-04346.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04346>
+- [Bedrooms per Home in ZIP Code 04347 (Hallowell, ME)](bedrooms-per-home-04347.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04347>
+- [Bedrooms per Home in ZIP Code 04348 (Jefferson, ME)](bedrooms-per-home-04348.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04348>
+- [Bedrooms per Home in ZIP Code 04349 (Kents Hill, ME)](bedrooms-per-home-04349.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04349>
+- [Bedrooms per Home in ZIP Code 04350 (Litchfield, ME)](bedrooms-per-home-04350.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04350>
+- [Bedrooms per Home in ZIP Code 04351 (Manchester, ME)](bedrooms-per-home-04351.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04351>
+- [Bedrooms per Home in ZIP Code 04352 (Mount Vernon, ME)](bedrooms-per-home-04352.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04352>
+- [Bedrooms per Home in ZIP Code 04353 (Whitefield, ME)](bedrooms-per-home-04353.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04353>
+- [Bedrooms per Home in ZIP Code 04354 (Palermo, ME)](bedrooms-per-home-04354.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04354>
+- [Bedrooms per Home in ZIP Code 04355 (Readfield, ME)](bedrooms-per-home-04355.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04355>
+- [Bedrooms per Home in ZIP Code 04357 (Richmond, ME)](bedrooms-per-home-04357.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04357>
+- [Bedrooms per Home in ZIP Code 04358 (South China, ME)](bedrooms-per-home-04358.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04358>
+- [Bedrooms per Home in ZIP Code 04363 (Windsor, ME)](bedrooms-per-home-04363.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04363>
+- [Bedrooms per Home in ZIP Code 04406 (Abbot, ME): 2.8% Have 4 or More Bedrooms](bedrooms-per-home-04406.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04406>
+- [Bedrooms per Home in ZIP Code 04410 (Bradford, ME)](bedrooms-per-home-04410.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04410>
+- [Bedrooms per Home in ZIP Code 04411 (Bradley, ME)](bedrooms-per-home-04411.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04411>
+- [Bedrooms per Home in ZIP Code 04414 (Brownville, ME)](bedrooms-per-home-04414.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04414>
+- [Bedrooms per Home in ZIP Code 04418 (Greenbush, ME)](bedrooms-per-home-04418.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04418>
+- [Bedrooms per Home in ZIP Code 04419 (Carmel, ME)](bedrooms-per-home-04419.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04419>
+- [Bedrooms per Home in ZIP Code 04421 (Castine, ME)](bedrooms-per-home-04421.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04421>
+- [Bedrooms per Home in ZIP Code 04422 (Charleston, ME)](bedrooms-per-home-04422.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04422>
+- [Bedrooms per Home in ZIP Code 04424 (Danforth, ME)](bedrooms-per-home-04424.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04424>
+- [Bedrooms per Home in ZIP Code 04427 (Corinth, ME)](bedrooms-per-home-04427.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04427>
+- [Bedrooms per Home in ZIP Code 04428 (Eddington, ME)](bedrooms-per-home-04428.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04428>
+- [Bedrooms per Home in ZIP Code 04430 (East Millinocket, ME)](bedrooms-per-home-04430.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04430>
+- [Bedrooms per Home in ZIP Code 04434 (Etna, ME): 26.1% Have 4 or More Bedrooms](bedrooms-per-home-04434.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04434>
+- [Bedrooms per Home in ZIP Code 04435 (Exeter, ME)](bedrooms-per-home-04435.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04435>
+- [Bedrooms per Home in ZIP Code 04438 (Frankfort, ME)](bedrooms-per-home-04438.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04438>
+- [Bedrooms per Home in ZIP Code 04441 (Greenville, ME)](bedrooms-per-home-04441.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04441>
+- [Bedrooms per Home in ZIP Code 04443 (Guilford, ME)](bedrooms-per-home-04443.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04443>
+- [Bedrooms per Home in ZIP Code 04448 (Howland, ME)](bedrooms-per-home-04448.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04448>
+- [Bedrooms per Home in ZIP Code 04449 (Hudson, ME): 6.6% Have 4 or More Bedrooms](bedrooms-per-home-04449.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04449>
+- [Bedrooms per Home in ZIP Code 04450 (Kenduskeag, ME)](bedrooms-per-home-04450.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04450>
+- [Bedrooms per Home in ZIP Code 04455 (Lee, ME): 14.9% Have 4 or More Bedrooms](bedrooms-per-home-04455.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04455>
+- [Bedrooms per Home in ZIP Code 04456 (Levant, ME)](bedrooms-per-home-04456.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04456>
+- [Bedrooms per Home in ZIP Code 04460 (Medway, ME)](bedrooms-per-home-04460.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04460>
+- [Bedrooms per Home in ZIP Code 04461 (Milford, ME)](bedrooms-per-home-04461.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04461>
+- [Bedrooms per Home in ZIP Code 04462 (Millinocket, ME)](bedrooms-per-home-04462.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04462>
+- [Bedrooms per Home in ZIP Code 04463 (Milo, ME): 11.5% Have 4 or More Bedrooms](bedrooms-per-home-04463.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04463>
+- [Bedrooms per Home in ZIP Code 04464 (Monson, ME)](bedrooms-per-home-04464.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04464>
+- [Bedrooms per Home in ZIP Code 04471 (Orient, ME)](bedrooms-per-home-04471.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04471>
+- [Bedrooms per Home in ZIP Code 04472 (Orland, ME)](bedrooms-per-home-04472.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04472>
+- [Bedrooms per Home in ZIP Code 04474 (Orrington, ME)](bedrooms-per-home-04474.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04474>
+- [Bedrooms per Home in ZIP Code 04476 (Penobscot, ME)](bedrooms-per-home-04476.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04476>
+- [Bedrooms per Home in ZIP Code 04478 (Rockwood, ME)](bedrooms-per-home-04478.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04478>
+- [Bedrooms per Home in ZIP Code 04479 (Sangerville, ME)](bedrooms-per-home-04479.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04479>
+- [Bedrooms per Home in ZIP Code 04487 (Springfield, ME)](bedrooms-per-home-04487.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04487>
+- [Bedrooms per Home in ZIP Code 04488 (Stetson, ME)](bedrooms-per-home-04488.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04488>
+- [Bedrooms per Home in ZIP Code 04493 (West Enfield, ME)](bedrooms-per-home-04493.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04493>
+- [Bedrooms per Home in ZIP Code 04496 (Winterport, ME)](bedrooms-per-home-04496.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04496>
+- [Bedrooms per Home in ZIP Code 04537 (Boothbay, ME)](bedrooms-per-home-04537.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04537>
+- [Bedrooms per Home in ZIP Code 04538 (Boothbay Harbor, ME)](bedrooms-per-home-04538.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04538>
+- [Bedrooms per Home in ZIP Code 04539 (Bristol, ME)](bedrooms-per-home-04539.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04539>
+- [Bedrooms per Home in ZIP Code 04543 (Damariscotta, ME)](bedrooms-per-home-04543.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04543>
+- [Bedrooms per Home in ZIP Code 04544 (East Boothbay, ME)](bedrooms-per-home-04544.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04544>
+- [Bedrooms per Home in ZIP Code 04547 (Friendship, ME)](bedrooms-per-home-04547.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04547>
+- [Bedrooms per Home in ZIP Code 04548 (Georgetown, ME)](bedrooms-per-home-04548.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04548>
+- [Bedrooms per Home in ZIP Code 04551 (Bremen, ME)](bedrooms-per-home-04551.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04551>
+- [Bedrooms per Home in ZIP Code 04553 (Newcastle, ME)](bedrooms-per-home-04553.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04553>
+- [Bedrooms per Home in ZIP Code 04554 (New Harbor, ME)](bedrooms-per-home-04554.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04554>
+- [Bedrooms per Home in ZIP Code 04555 (Nobleboro, ME)](bedrooms-per-home-04555.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04555>
+- [Bedrooms per Home in ZIP Code 04556 (Edgecomb, ME)](bedrooms-per-home-04556.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04556>
+- [Bedrooms per Home in ZIP Code 04562 (Phippsburg, ME)](bedrooms-per-home-04562.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04562>
+- [Bedrooms per Home in ZIP Code 04563 (Cushing, ME)](bedrooms-per-home-04563.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04563>
+- [Bedrooms per Home in ZIP Code 04564 (Round Pond, ME)](bedrooms-per-home-04564.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04564>
+- [Bedrooms per Home in ZIP Code 04568 (South Bristol, ME)](bedrooms-per-home-04568.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04568>
+- [Bedrooms per Home in ZIP Code 04574 (Washington, ME)](bedrooms-per-home-04574.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04574>
+- [Bedrooms per Home in ZIP Code 04576 (Southport, ME)](bedrooms-per-home-04576.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04576>
+- [Bedrooms per Home in ZIP Code 04579 (Woolwich, ME)](bedrooms-per-home-04579.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04579>
+- [Bedrooms per Home in ZIP Code 04606 (Addison, ME)](bedrooms-per-home-04606.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04606>
+- [Bedrooms per Home in ZIP Code 04607 (Gouldsboro, ME)](bedrooms-per-home-04607.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04607>
+- [Bedrooms per Home in ZIP Code 04614 (Blue Hill, ME)](bedrooms-per-home-04614.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04614>
+- [Bedrooms per Home in ZIP Code 04616 (Brooklin, ME)](bedrooms-per-home-04616.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04616>
+- [Bedrooms per Home in ZIP Code 04617 (Brooksville, ME)](bedrooms-per-home-04617.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04617>
+- [Bedrooms per Home in ZIP Code 04619 (Calais, ME)](bedrooms-per-home-04619.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04619>
+- [Bedrooms per Home in ZIP Code 04622 (Cherryfield, ME)](bedrooms-per-home-04622.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04622>
+- [Bedrooms per Home in ZIP Code 04623 (Columbia Falls, ME)](bedrooms-per-home-04623.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04623>
+- [Bedrooms per Home in ZIP Code 04627 (Deer Isle, ME)](bedrooms-per-home-04627.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04627>
+- [Bedrooms per Home in ZIP Code 04630 (East Machias, ME)](bedrooms-per-home-04630.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04630>
+- [Bedrooms per Home in ZIP Code 04631 (Eastport, ME)](bedrooms-per-home-04631.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04631>
+- [Bedrooms per Home in ZIP Code 04634 (Franklin, ME)](bedrooms-per-home-04634.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04634>
+- [Bedrooms per Home in ZIP Code 04640 (Hancock, ME)](bedrooms-per-home-04640.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04640>
+- [Bedrooms per Home in ZIP Code 04643 (Harrington, ME)](bedrooms-per-home-04643.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04643>
+- [Bedrooms per Home in ZIP Code 04649 (Jonesport, ME)](bedrooms-per-home-04649.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04649>
+- [Bedrooms per Home in ZIP Code 04652 (Lubec, ME): 22.7% Have 4 or More Bedrooms](bedrooms-per-home-04652.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04652>
+- [Bedrooms per Home in ZIP Code 04654 (Machias, ME)](bedrooms-per-home-04654.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04654>
+- [Bedrooms per Home in ZIP Code 04655 (Machiasport, ME)](bedrooms-per-home-04655.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04655>
+- [Bedrooms per Home in ZIP Code 04658 (Milbridge, ME)](bedrooms-per-home-04658.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04658>
+- [Bedrooms per Home in ZIP Code 04660 (Mount Desert, ME)](bedrooms-per-home-04660.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04660>
+- [Bedrooms per Home in ZIP Code 04662 (Northeast Harbor, ME)](bedrooms-per-home-04662.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04662>
+- [Bedrooms per Home in ZIP Code 04664 (Sullivan, ME)](bedrooms-per-home-04664.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04664>
+- [Bedrooms per Home in ZIP Code 04666 (Pembroke, ME)](bedrooms-per-home-04666.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04666>
+- [Bedrooms per Home in ZIP Code 04667 (Perry, ME): 25.6% Have 4 or More Bedrooms](bedrooms-per-home-04667.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04667>
+- [Bedrooms per Home in ZIP Code 04668 (Princeton, ME)](bedrooms-per-home-04668.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04668>
+- [Bedrooms per Home in ZIP Code 04676 (Sedgwick, ME)](bedrooms-per-home-04676.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04676>
+- [Bedrooms per Home in ZIP Code 04679 (Southwest Harbor, ME)](bedrooms-per-home-04679.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04679>
+- [Bedrooms per Home in ZIP Code 04680 (Steuben, ME)](bedrooms-per-home-04680.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04680>
+- [Bedrooms per Home in ZIP Code 04681 (Stonington, ME)](bedrooms-per-home-04681.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04681>
+- [Bedrooms per Home in ZIP Code 04684 (Surry, ME): 14.5% Have 4 or More Bedrooms](bedrooms-per-home-04684.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04684>
+- [Bedrooms per Home in ZIP Code 04694 (Baileyville, ME)](bedrooms-per-home-04694.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04694>
+- [Bedrooms per Home in ZIP Code 04732 (Ashland, ME)](bedrooms-per-home-04732.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04732>
+- [Bedrooms per Home in ZIP Code 04739 (Eagle Lake, ME)](bedrooms-per-home-04739.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04739>
+- [Bedrooms per Home in ZIP Code 04740 (Easton, ME)](bedrooms-per-home-04740.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04740>
+- [Bedrooms per Home in ZIP Code 04742 (Fort Fairfield, ME)](bedrooms-per-home-04742.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04742>
+- [Bedrooms per Home in ZIP Code 04747 (Island Falls, ME)](bedrooms-per-home-04747.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04747>
+- [Bedrooms per Home in ZIP Code 04750 (Limestone, ME)](bedrooms-per-home-04750.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04750>
+- [Bedrooms per Home in ZIP Code 04756 (Madawaska, ME)](bedrooms-per-home-04756.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04756>
+- [Bedrooms per Home in ZIP Code 04757 (Mapleton, ME)](bedrooms-per-home-04757.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04757>
+- [Bedrooms per Home in ZIP Code 04758 (Mars Hill, ME)](bedrooms-per-home-04758.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04758>
+- [Bedrooms per Home in ZIP Code 04763 (Oakfield, ME)](bedrooms-per-home-04763.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04763>
+- [Bedrooms per Home in ZIP Code 04765 (Patten, ME)](bedrooms-per-home-04765.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04765>
+- [Bedrooms per Home in ZIP Code 04773 (Saint David, ME)](bedrooms-per-home-04773.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04773>
+- [Bedrooms per Home in ZIP Code 04774 (Saint Francis, ME)](bedrooms-per-home-04774.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04774>
+- [Bedrooms per Home in ZIP Code 04779 (Sinclair, ME)](bedrooms-per-home-04779.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04779>
+- [Bedrooms per Home in ZIP Code 04783 (Stockholm, ME)](bedrooms-per-home-04783.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04783>
+- [Bedrooms per Home in ZIP Code 04785 (Van Buren, ME)](bedrooms-per-home-04785.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04785>
+- [Bedrooms per Home in ZIP Code 04786 (Washburn, ME)](bedrooms-per-home-04786.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04786>
+- [Bedrooms per Home in ZIP Code 04847 (Hope, ME): 19.9% Have 4 or More Bedrooms](bedrooms-per-home-04847.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04847>
+- [Bedrooms per Home in ZIP Code 04848 (Islesboro, ME)](bedrooms-per-home-04848.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04848>
+- [Bedrooms per Home in ZIP Code 04849 (Lincolnville, ME)](bedrooms-per-home-04849.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04849>
+- [Bedrooms per Home in ZIP Code 04853 (North Haven, ME)](bedrooms-per-home-04853.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04853>
+- [Bedrooms per Home in ZIP Code 04854 (Owls Head, ME)](bedrooms-per-home-04854.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04854>
+- [Bedrooms per Home in ZIP Code 04856 (Rockport, ME)](bedrooms-per-home-04856.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04856>
+- [Bedrooms per Home in ZIP Code 04858 (South Thomaston, ME)](bedrooms-per-home-04858.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04858>
+- [Bedrooms per Home in ZIP Code 04860 (Tenants Harbor, ME)](bedrooms-per-home-04860.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04860>
+- [Bedrooms per Home in ZIP Code 04861 (Thomaston, ME)](bedrooms-per-home-04861.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04861>
+- [Bedrooms per Home in ZIP Code 04862 (Union, ME): 20.6% Have 4 or More Bedrooms](bedrooms-per-home-04862.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04862>
+- [Bedrooms per Home in ZIP Code 04863 (Vinalhaven, ME)](bedrooms-per-home-04863.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04863>
+- [Bedrooms per Home in ZIP Code 04910 (Albion, ME)](bedrooms-per-home-04910.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04910>
+- [Bedrooms per Home in ZIP Code 04911 (Anson, ME): 16.0% Have 4 or More Bedrooms](bedrooms-per-home-04911.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04911>
+- [Bedrooms per Home in ZIP Code 04912 (Athens, ME)](bedrooms-per-home-04912.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04912>
+- [Bedrooms per Home in ZIP Code 04917 (Belgrade, ME)](bedrooms-per-home-04917.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04917>
+- [Bedrooms per Home in ZIP Code 04920 (Bingham, ME)](bedrooms-per-home-04920.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04920>
+- [Bedrooms per Home in ZIP Code 04921 (Brooks, ME)](bedrooms-per-home-04921.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04921>
+- [Bedrooms per Home in ZIP Code 04922 (Burnham, ME)](bedrooms-per-home-04922.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04922>
+- [Bedrooms per Home in ZIP Code 04924 (Canaan, ME)](bedrooms-per-home-04924.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04924>
+- [Bedrooms per Home in ZIP Code 04927 (Clinton, ME)](bedrooms-per-home-04927.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04927>
+- [Bedrooms per Home in ZIP Code 04928 (Corinna, ME)](bedrooms-per-home-04928.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04928>
+- [Bedrooms per Home in ZIP Code 04930 (Dexter, ME)](bedrooms-per-home-04930.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04930>
+- [Bedrooms per Home in ZIP Code 04932 (Dixmont, ME)](bedrooms-per-home-04932.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04932>
+- [Bedrooms per Home in ZIP Code 04936 (Eustis, ME): 7.5% Have 4 or More Bedrooms](bedrooms-per-home-04936.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04936>
+- [Bedrooms per Home in ZIP Code 04941 (Freedom, ME)](bedrooms-per-home-04941.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04941>
+- [Bedrooms per Home in ZIP Code 04942 (Harmony, ME)](bedrooms-per-home-04942.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04942>
+- [Bedrooms per Home in ZIP Code 04943 (Hartland, ME)](bedrooms-per-home-04943.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04943>
+- [Bedrooms per Home in ZIP Code 04945 (Jackman, ME)](bedrooms-per-home-04945.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04945>
+- [Bedrooms per Home in ZIP Code 04947 (Kingfield, ME)](bedrooms-per-home-04947.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04947>
+- [Bedrooms per Home in ZIP Code 04949 (Liberty, ME)](bedrooms-per-home-04949.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04949>
+- [Bedrooms per Home in ZIP Code 04952 (Morrill, ME)](bedrooms-per-home-04952.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04952>
+- [Bedrooms per Home in ZIP Code 04953 (Newport, ME)](bedrooms-per-home-04953.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04953>
+- [Bedrooms per Home in ZIP Code 04955 (New Sharon, ME)](bedrooms-per-home-04955.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04955>
+- [Bedrooms per Home in ZIP Code 04957 (Norridgewock, ME)](bedrooms-per-home-04957.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04957>
+- [Bedrooms per Home in ZIP Code 04958 (North Anson, ME)](bedrooms-per-home-04958.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04958>
+- [Bedrooms per Home in ZIP Code 04961 (New Portland, ME)](bedrooms-per-home-04961.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04961>
+- [Bedrooms per Home in ZIP Code 04964 (Oquossoc, ME)](bedrooms-per-home-04964.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04964>
+- [Bedrooms per Home in ZIP Code 04965 (Palmyra, ME)](bedrooms-per-home-04965.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04965>
+- [Bedrooms per Home in ZIP Code 04966 (Phillips, ME)](bedrooms-per-home-04966.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04966>
+- [Bedrooms per Home in ZIP Code 04967 (Pittsfield, ME)](bedrooms-per-home-04967.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04967>
+- [Bedrooms per Home in ZIP Code 04969 (Plymouth, ME)](bedrooms-per-home-04969.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04969>
+- [Bedrooms per Home in ZIP Code 04970 (Rangeley, ME)](bedrooms-per-home-04970.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04970>
+- [Bedrooms per Home in ZIP Code 04971 (Saint Albans, ME)](bedrooms-per-home-04971.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04971>
+- [Bedrooms per Home in ZIP Code 04973 (Searsmont, ME)](bedrooms-per-home-04973.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04973>
+- [Bedrooms per Home in ZIP Code 04974 (Searsport, ME)](bedrooms-per-home-04974.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04974>
+- [Bedrooms per Home in ZIP Code 04978 (Smithfield, ME)](bedrooms-per-home-04978.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04978>
+- [Bedrooms per Home in ZIP Code 04979 (Solon, ME): 9.3% Have 4 or More Bedrooms](bedrooms-per-home-04979.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04979>
+- [Bedrooms per Home in ZIP Code 04981 (Stockton Springs, ME)](bedrooms-per-home-04981.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04981>
+- [Bedrooms per Home in ZIP Code 04982 (Stratton, ME)](bedrooms-per-home-04982.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04982>
+- [Bedrooms per Home in ZIP Code 04983 (Strong, ME)](bedrooms-per-home-04983.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04983>
+- [Bedrooms per Home in ZIP Code 04986 (Thorndike, ME)](bedrooms-per-home-04986.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04986>
+- [Bedrooms per Home in ZIP Code 04987 (Troy, ME): 19.1% Have 4 or More Bedrooms](bedrooms-per-home-04987.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04987>
+- [Bedrooms per Home in ZIP Code 04988 (Unity, ME): 14.4% Have 4 or More Bedrooms](bedrooms-per-home-04988.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04988>
+- [Bedrooms per Home in ZIP Code 04989 (Vassalboro, ME)](bedrooms-per-home-04989.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/04989>
+- [Bedrooms per Home in ZIP Code 05035 (Bridgewater Corners, VT)](bedrooms-per-home-05035.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05035>
+- [Bedrooms per Home in ZIP Code 05036 (Brookfield, VT)](bedrooms-per-home-05036.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05036>
+- [Bedrooms per Home in ZIP Code 05037 (Brownsville, VT)](bedrooms-per-home-05037.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05037>
+- [Bedrooms per Home in ZIP Code 05038 (Chelsea, VT)](bedrooms-per-home-05038.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05038>
+- [Bedrooms per Home in ZIP Code 05039 (Corinth, VT)](bedrooms-per-home-05039.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05039>
+- [Bedrooms per Home in ZIP Code 05045 (Fairlee, VT)](bedrooms-per-home-05045.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05045>
+- [Bedrooms per Home in ZIP Code 05046 (Groton, VT)](bedrooms-per-home-05046.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05046>
+- [Bedrooms per Home in ZIP Code 05051 (Newbury, VT)](bedrooms-per-home-05051.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05051>
+- [Bedrooms per Home in ZIP Code 05056 (Plymouth, VT)](bedrooms-per-home-05056.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05056>
+- [Bedrooms per Home in ZIP Code 05059 (Quechee, VT)](bedrooms-per-home-05059.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05059>
+- [Bedrooms per Home in ZIP Code 05061 (Randolph Center, VT)](bedrooms-per-home-05061.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05061>
+- [Bedrooms per Home in ZIP Code 05065 (Sharon, VT)](bedrooms-per-home-05065.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05065>
+- [Bedrooms per Home in ZIP Code 05075 (Thetford Center, VT)](bedrooms-per-home-05075.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05075>
+- [Bedrooms per Home in ZIP Code 05077 (Tunbridge, VT)](bedrooms-per-home-05077.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05077>
+- [Bedrooms per Home in ZIP Code 05081 (Wells River, VT)](bedrooms-per-home-05081.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05081>
+- [Bedrooms per Home in ZIP Code 05148 (Londonderry, VT)](bedrooms-per-home-05148.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05148>
+- [Bedrooms per Home in ZIP Code 05151 (Perkinsville, VT)](bedrooms-per-home-05151.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05151>
+- [Bedrooms per Home in ZIP Code 05152 (Peru, VT): 28.1% Have 4 or More Bedrooms](bedrooms-per-home-05152.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05152>
+- [Bedrooms per Home in ZIP Code 05153 (Proctorsville, VT)](bedrooms-per-home-05153.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05153>
+- [Bedrooms per Home in ZIP Code 05155 (South Londonderry, VT)](bedrooms-per-home-05155.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05155>
+- [Bedrooms per Home in ZIP Code 05161 (Weston, VT)](bedrooms-per-home-05161.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05161>
+- [Bedrooms per Home in ZIP Code 05251 (Dorset, VT)](bedrooms-per-home-05251.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05251>
+- [Bedrooms per Home in ZIP Code 05340 (Bondville, VT)](bedrooms-per-home-05340.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05340>
+- [Bedrooms per Home in ZIP Code 05343 (Jamaica, VT)](bedrooms-per-home-05343.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05343>
+- [Bedrooms per Home in ZIP Code 05345 (Newfane, VT)](bedrooms-per-home-05345.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05345>
+- [Bedrooms per Home in ZIP Code 05350 (Readsboro, VT)](bedrooms-per-home-05350.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05350>
+- [Bedrooms per Home in ZIP Code 05353 (Townshend, VT)](bedrooms-per-home-05353.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05353>
+- [Bedrooms per Home in ZIP Code 05355 (Wardsboro, VT)](bedrooms-per-home-05355.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05355>
+- [Bedrooms per Home in ZIP Code 05356 (West Dover, VT)](bedrooms-per-home-05356.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05356>
+- [Bedrooms per Home in ZIP Code 05359 (West Townshend, VT)](bedrooms-per-home-05359.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05359>
+- [Bedrooms per Home in ZIP Code 05361 (Whitingham, VT)](bedrooms-per-home-05361.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05361>
+- [Bedrooms per Home in ZIP Code 05440 (Alburgh, VT)](bedrooms-per-home-05440.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05440>
+- [Bedrooms per Home in ZIP Code 05444 (Cambridge, VT)](bedrooms-per-home-05444.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05444>
+- [Bedrooms per Home in ZIP Code 05455 (Fairfield, VT)](bedrooms-per-home-05455.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05455>
+- [Bedrooms per Home in ZIP Code 05456 (Ferrisburgh, VT)](bedrooms-per-home-05456.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05456>
+- [Bedrooms per Home in ZIP Code 05457 (Franklin, VT)](bedrooms-per-home-05457.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05457>
+- [Bedrooms per Home in ZIP Code 05462 (Huntington, VT)](bedrooms-per-home-05462.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05462>
+- [Bedrooms per Home in ZIP Code 05471 (Montgomery Center, VT)](bedrooms-per-home-05471.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05471>
+- [Bedrooms per Home in ZIP Code 05473 (North Ferrisburgh, VT)](bedrooms-per-home-05473.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05473>
+- [Bedrooms per Home in ZIP Code 05474 (North Hero, VT)](bedrooms-per-home-05474.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05474>
+- [Bedrooms per Home in ZIP Code 05483 (Sheldon, VT)](bedrooms-per-home-05483.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05483>
+- [Bedrooms per Home in ZIP Code 05486 (South Hero, VT)](bedrooms-per-home-05486.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05486>
+- [Bedrooms per Home in ZIP Code 05487 (Starksboro, VT)](bedrooms-per-home-05487.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05487>
+- [Bedrooms per Home in ZIP Code 05494 (Westford, VT)](bedrooms-per-home-05494.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05494>
+- [Bedrooms per Home in ZIP Code 05647 (Cabot, VT): 17.5% Have 4 or More Bedrooms](bedrooms-per-home-05647.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05647>
+- [Bedrooms per Home in ZIP Code 05650 (East Calais, VT)](bedrooms-per-home-05650.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05650>
+- [Bedrooms per Home in ZIP Code 05651 (East Montpelier, VT)](bedrooms-per-home-05651.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05651>
+- [Bedrooms per Home in ZIP Code 05658 (Marshfield, VT)](bedrooms-per-home-05658.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05658>
+- [Bedrooms per Home in ZIP Code 05674 (Warren, VT)](bedrooms-per-home-05674.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05674>
+- [Bedrooms per Home in ZIP Code 05675 (Washington, VT)](bedrooms-per-home-05675.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05675>
+- [Bedrooms per Home in ZIP Code 05682 (Worcester, VT)](bedrooms-per-home-05682.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05682>
+- [Bedrooms per Home in ZIP Code 05732 (Bomoseen, VT)](bedrooms-per-home-05732.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05732>
+- [Bedrooms per Home in ZIP Code 05734 (Bridport, VT)](bedrooms-per-home-05734.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05734>
+- [Bedrooms per Home in ZIP Code 05738 (Cuttingsville, VT)](bedrooms-per-home-05738.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05738>
+- [Bedrooms per Home in ZIP Code 05739 (Danby, VT): 18.4% Have 4 or More Bedrooms](bedrooms-per-home-05739.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05739>
+- [Bedrooms per Home in ZIP Code 05751 (Killington, VT)](bedrooms-per-home-05751.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05751>
+- [Bedrooms per Home in ZIP Code 05758 (Mount Holly, VT)](bedrooms-per-home-05758.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05758>
+- [Bedrooms per Home in ZIP Code 05760 (Orwell, VT)](bedrooms-per-home-05760.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05760>
+- [Bedrooms per Home in ZIP Code 05761 (Pawlet, VT)](bedrooms-per-home-05761.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05761>
+- [Bedrooms per Home in ZIP Code 05765 (Proctor, VT)](bedrooms-per-home-05765.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05765>
+- [Bedrooms per Home in ZIP Code 05767 (Rochester, VT)](bedrooms-per-home-05767.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05767>
+- [Bedrooms per Home in ZIP Code 05769 (Salisbury, VT)](bedrooms-per-home-05769.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05769>
+- [Bedrooms per Home in ZIP Code 05770 (Shoreham, VT)](bedrooms-per-home-05770.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05770>
+- [Bedrooms per Home in ZIP Code 05772 (Stockbridge, VT)](bedrooms-per-home-05772.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05772>
+- [Bedrooms per Home in ZIP Code 05774 (Wells, VT): 12.7% Have 4 or More Bedrooms](bedrooms-per-home-05774.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05774>
+- [Bedrooms per Home in ZIP Code 05821 (Barnet, VT)](bedrooms-per-home-05821.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05821>
+- [Bedrooms per Home in ZIP Code 05824 (Concord, VT)](bedrooms-per-home-05824.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05824>
+- [Bedrooms per Home in ZIP Code 05829 (Derby, VT): 16.4% Have 4 or More Bedrooms](bedrooms-per-home-05829.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05829>
+- [Bedrooms per Home in ZIP Code 05830 (Derby Line, VT)](bedrooms-per-home-05830.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05830>
+- [Bedrooms per Home in ZIP Code 05832 (East Burke, VT)](bedrooms-per-home-05832.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05832>
+- [Bedrooms per Home in ZIP Code 05836 (East Hardwick, VT)](bedrooms-per-home-05836.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05836>
+- [Bedrooms per Home in ZIP Code 05841 (Greensboro, VT)](bedrooms-per-home-05841.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05841>
+- [Bedrooms per Home in ZIP Code 05845 (Irasburg, VT)](bedrooms-per-home-05845.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05845>
+- [Bedrooms per Home in ZIP Code 05846 (Island Pond, VT)](bedrooms-per-home-05846.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05846>
+- [Bedrooms per Home in ZIP Code 05847 (Lowell, VT)](bedrooms-per-home-05847.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05847>
+- [Bedrooms per Home in ZIP Code 05853 (Morgan, VT)](bedrooms-per-home-05853.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05853>
+- [Bedrooms per Home in ZIP Code 05857 (Newport Center, VT)](bedrooms-per-home-05857.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05857>
+- [Bedrooms per Home in ZIP Code 05871 (West Burke, VT)](bedrooms-per-home-05871.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05871>
+- [Bedrooms per Home in ZIP Code 05872 (West Charleston, VT)](bedrooms-per-home-05872.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05872>
+- [Bedrooms per Home in ZIP Code 05873 (West Danville, VT)](bedrooms-per-home-05873.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05873>
+- [Bedrooms per Home in ZIP Code 05903 (Canaan, VT)](bedrooms-per-home-05903.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05903>
+- [Bedrooms per Home in ZIP Code 05905 (Guildhall, VT)](bedrooms-per-home-05905.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05905>
+- [Bedrooms per Home in ZIP Code 05906 (Lunenburg, VT)](bedrooms-per-home-05906.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/05906>
+- [Bedrooms per Home in ZIP Code 06013 (Burlington, CT)](bedrooms-per-home-06013.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06013>
+- [Bedrooms per Home in ZIP Code 06016 (Broad Brook, CT)](bedrooms-per-home-06016.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06016>
+- [Bedrooms per Home in ZIP Code 06018 (Canaan, CT)](bedrooms-per-home-06018.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06018>
+- [Bedrooms per Home in ZIP Code 06019 (Canton, CT)](bedrooms-per-home-06019.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06019>
+- [Bedrooms per Home in ZIP Code 06021 (Colebrook, CT)](bedrooms-per-home-06021.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06021>
+- [Bedrooms per Home in ZIP Code 06023 (East Berlin, CT)](bedrooms-per-home-06023.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06023>
+- [Bedrooms per Home in ZIP Code 06026 (East Granby, CT)](bedrooms-per-home-06026.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06026>
+- [Bedrooms per Home in ZIP Code 06027 (East Hartland, CT)](bedrooms-per-home-06027.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06027>
+- [Bedrooms per Home in ZIP Code 06029 (Ellington, CT)](bedrooms-per-home-06029.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06029>
+- [Bedrooms per Home in ZIP Code 06031 (Falls Village, CT)](bedrooms-per-home-06031.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06031>
+- [Bedrooms per Home in ZIP Code 06035 (Granby, CT)](bedrooms-per-home-06035.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06035>
+- [Bedrooms per Home in ZIP Code 06039 (Lakeville, CT)](bedrooms-per-home-06039.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06039>
+- [Bedrooms per Home in ZIP Code 06043 (Bolton, CT)](bedrooms-per-home-06043.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06043>
+- [Bedrooms per Home in ZIP Code 06052 (New Britain, CT)](bedrooms-per-home-06052.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06052>
+- [Bedrooms per Home in ZIP Code 06057 (New Hartford, CT)](bedrooms-per-home-06057.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06057>
+- [Bedrooms per Home in ZIP Code 06058 (Norfolk, CT)](bedrooms-per-home-06058.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06058>
+- [Bedrooms per Home in ZIP Code 06060 (North Granby, CT)](bedrooms-per-home-06060.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06060>
+- [Bedrooms per Home in ZIP Code 06063 (Barkhamsted, CT)](bedrooms-per-home-06063.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06063>
+- [Bedrooms per Home in ZIP Code 06068 (Salisbury, CT)](bedrooms-per-home-06068.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06068>
+- [Bedrooms per Home in ZIP Code 06069 (Sharon, CT)](bedrooms-per-home-06069.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06069>
+- [Bedrooms per Home in ZIP Code 06070 (Simsbury, CT)](bedrooms-per-home-06070.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06070>
+- [Bedrooms per Home in ZIP Code 06071 (Somers, CT)](bedrooms-per-home-06071.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06071>
+- [Bedrooms per Home in ZIP Code 06073 (South Glastonbury, CT)](bedrooms-per-home-06073.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06073>
+- [Bedrooms per Home in ZIP Code 06076 (Stafford Springs, CT)](bedrooms-per-home-06076.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06076>
+- [Bedrooms per Home in ZIP Code 06078 (Suffield, CT)](bedrooms-per-home-06078.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06078>
+- [Bedrooms per Home in ZIP Code 06081 (Tariffville, CT)](bedrooms-per-home-06081.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06081>
+- [Bedrooms per Home in ZIP Code 06084 (Tolland, CT)](bedrooms-per-home-06084.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06084>
+- [Bedrooms per Home in ZIP Code 06085 (Unionville, CT)](bedrooms-per-home-06085.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06085>
+- [Bedrooms per Home in ZIP Code 06088 (East Windsor, CT)](bedrooms-per-home-06088.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06088>
+- [Bedrooms per Home in ZIP Code 06089 (Weatogue, CT)](bedrooms-per-home-06089.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06089>
+- [Bedrooms per Home in ZIP Code 06092 (West Simsbury, CT)](bedrooms-per-home-06092.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06092>
+- [Bedrooms per Home in ZIP Code 06093 (West Suffield, CT)](bedrooms-per-home-06093.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06093>
+- [Bedrooms per Home in ZIP Code 06096 (Windsor Locks, CT)](bedrooms-per-home-06096.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06096>
+- [Bedrooms per Home in ZIP Code 06098 (Winsted, CT)](bedrooms-per-home-06098.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06098>
+- [Bedrooms per Home in ZIP Code 06103 (Hartford, CT)](bedrooms-per-home-06103.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06103>
+- [Bedrooms per Home in ZIP Code 06110 (West Hartford, CT)](bedrooms-per-home-06110.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06110>
+- [Bedrooms per Home in ZIP Code 06117 (West Hartford, CT)](bedrooms-per-home-06117.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06117>
+- [Bedrooms per Home in ZIP Code 06119 (West Hartford, CT)](bedrooms-per-home-06119.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06119>
+- [Bedrooms per Home in ZIP Code 06120 (Hartford, CT)](bedrooms-per-home-06120.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06120>
+- [Bedrooms per Home in ZIP Code 06231 (Amston, CT)](bedrooms-per-home-06231.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06231>
+- [Bedrooms per Home in ZIP Code 06232 (Andover, CT)](bedrooms-per-home-06232.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06232>
+- [Bedrooms per Home in ZIP Code 06234 (Brooklyn, CT)](bedrooms-per-home-06234.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06234>
+- [Bedrooms per Home in ZIP Code 06235 (Chaplin, CT)](bedrooms-per-home-06235.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06235>
+- [Bedrooms per Home in ZIP Code 06237 (Columbia, CT)](bedrooms-per-home-06237.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06237>
+- [Bedrooms per Home in ZIP Code 06238 (Coventry, CT)](bedrooms-per-home-06238.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06238>
+- [Bedrooms per Home in ZIP Code 06239 (Danielson, CT)](bedrooms-per-home-06239.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06239>
+- [Bedrooms per Home in ZIP Code 06241 (Dayville, CT)](bedrooms-per-home-06241.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06241>
+- [Bedrooms per Home in ZIP Code 06242 (Eastford, CT)](bedrooms-per-home-06242.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06242>
+- [Bedrooms per Home in ZIP Code 06247 (Hampton, CT)](bedrooms-per-home-06247.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06247>
+- [Bedrooms per Home in ZIP Code 06248 (Hebron, CT)](bedrooms-per-home-06248.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06248>
+- [Bedrooms per Home in ZIP Code 06249 (Lebanon, CT)](bedrooms-per-home-06249.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06249>
+- [Bedrooms per Home in ZIP Code 06250 (Mansfield Center, CT)](bedrooms-per-home-06250.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06250>
+- [Bedrooms per Home in ZIP Code 06254 (North Franklin, CT)](bedrooms-per-home-06254.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06254>
+- [Bedrooms per Home in ZIP Code 06255 (North Grosvenordale, CT)](bedrooms-per-home-06255.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06255>
+- [Bedrooms per Home in ZIP Code 06256 (North Windham, CT)](bedrooms-per-home-06256.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06256>
+- [Bedrooms per Home in ZIP Code 06259 (Pomfret Center, CT)](bedrooms-per-home-06259.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06259>
+- [Bedrooms per Home in ZIP Code 06260 (Putnam, CT)](bedrooms-per-home-06260.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06260>
+- [Bedrooms per Home in ZIP Code 06268 (Storrs Mansfield, CT)](bedrooms-per-home-06268.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06268>
+- [Bedrooms per Home in ZIP Code 06277 (Thompson, CT)](bedrooms-per-home-06277.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06277>
+- [Bedrooms per Home in ZIP Code 06278 (Ashford, CT)](bedrooms-per-home-06278.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06278>
+- [Bedrooms per Home in ZIP Code 06279 (Willington, CT)](bedrooms-per-home-06279.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06279>
+- [Bedrooms per Home in ZIP Code 06280 (Windham, CT)](bedrooms-per-home-06280.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06280>
+- [Bedrooms per Home in ZIP Code 06281 (Woodstock, CT)](bedrooms-per-home-06281.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06281>
+- [Bedrooms per Home in ZIP Code 06282 (Woodstock Valley, CT)](bedrooms-per-home-06282.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06282>
+- [Bedrooms per Home in ZIP Code 06330 (Baltic, CT)](bedrooms-per-home-06330.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06330>
+- [Bedrooms per Home in ZIP Code 06331 (Canterbury, CT)](bedrooms-per-home-06331.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06331>
+- [Bedrooms per Home in ZIP Code 06333 (East Lyme, CT)](bedrooms-per-home-06333.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06333>
+- [Bedrooms per Home in ZIP Code 06334 (Bozrah, CT)](bedrooms-per-home-06334.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06334>
+- [Bedrooms per Home in ZIP Code 06335 (Gales Ferry, CT)](bedrooms-per-home-06335.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06335>
+- [Bedrooms per Home in ZIP Code 06339 (Ledyard, CT)](bedrooms-per-home-06339.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06339>
+- [Bedrooms per Home in ZIP Code 06351 (Jewett City, CT)](bedrooms-per-home-06351.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06351>
+- [Bedrooms per Home in ZIP Code 06354 (Moosup, CT)](bedrooms-per-home-06354.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06354>
+- [Bedrooms per Home in ZIP Code 06355 (Mystic, CT)](bedrooms-per-home-06355.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06355>
+- [Bedrooms per Home in ZIP Code 06357 (Niantic, CT)](bedrooms-per-home-06357.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06357>
+- [Bedrooms per Home in ZIP Code 06359 (North Stonington, CT)](bedrooms-per-home-06359.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06359>
+- [Bedrooms per Home in ZIP Code 06365 (Preston, CT)](bedrooms-per-home-06365.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06365>
+- [Bedrooms per Home in ZIP Code 06370 (Oakdale, CT)](bedrooms-per-home-06370.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06370>
+- [Bedrooms per Home in ZIP Code 06371 (Old Lyme, CT)](bedrooms-per-home-06371.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06371>
+- [Bedrooms per Home in ZIP Code 06374 (Plainfield, CT)](bedrooms-per-home-06374.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06374>
+- [Bedrooms per Home in ZIP Code 06375 (Quaker Hill, CT)](bedrooms-per-home-06375.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06375>
+- [Bedrooms per Home in ZIP Code 06377 (Sterling, CT)](bedrooms-per-home-06377.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06377>
+- [Bedrooms per Home in ZIP Code 06378 (Stonington, CT)](bedrooms-per-home-06378.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06378>
+- [Bedrooms per Home in ZIP Code 06379 (Pawcatuck, CT)](bedrooms-per-home-06379.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06379>
+- [Bedrooms per Home in ZIP Code 06380 (Taftville, CT)](bedrooms-per-home-06380.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06380>
+- [Bedrooms per Home in ZIP Code 06382 (Uncasville, CT)](bedrooms-per-home-06382.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06382>
+- [Bedrooms per Home in ZIP Code 06384 (Voluntown, CT)](bedrooms-per-home-06384.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06384>
+- [Bedrooms per Home in ZIP Code 06385 (Waterford, CT)](bedrooms-per-home-06385.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06385>
+- [Bedrooms per Home in ZIP Code 06403 (Beacon Falls, CT)](bedrooms-per-home-06403.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06403>
+- [Bedrooms per Home in ZIP Code 06412 (Chester, CT)](bedrooms-per-home-06412.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06412>
+- [Bedrooms per Home in ZIP Code 06413 (Clinton, CT)](bedrooms-per-home-06413.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06413>
+- [Bedrooms per Home in ZIP Code 06415 (Colchester, CT)](bedrooms-per-home-06415.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06415>
+- [Bedrooms per Home in ZIP Code 06416 (Cromwell, CT)](bedrooms-per-home-06416.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06416>
+- [Bedrooms per Home in ZIP Code 06417 (Deep River, CT)](bedrooms-per-home-06417.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06417>
+- [Bedrooms per Home in ZIP Code 06418 (Derby, CT): 7.5% Have 4 or More Bedrooms](bedrooms-per-home-06418.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06418>
+- [Bedrooms per Home in ZIP Code 06419 (Killingworth, CT)](bedrooms-per-home-06419.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06419>
+- [Bedrooms per Home in ZIP Code 06420 (Salem, CT): 25.7% Have 4 or More Bedrooms](bedrooms-per-home-06420.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06420>
+- [Bedrooms per Home in ZIP Code 06422 (Durham, CT)](bedrooms-per-home-06422.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06422>
+- [Bedrooms per Home in ZIP Code 06423 (East Haddam, CT)](bedrooms-per-home-06423.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06423>
+- [Bedrooms per Home in ZIP Code 06424 (East Hampton, CT)](bedrooms-per-home-06424.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06424>
+- [Bedrooms per Home in ZIP Code 06426 (Essex, CT): 19.0% Have 4 or More Bedrooms](bedrooms-per-home-06426.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06426>
+- [Bedrooms per Home in ZIP Code 06438 (Haddam, CT)](bedrooms-per-home-06438.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06438>
+- [Bedrooms per Home in ZIP Code 06441 (Higganum, CT)](bedrooms-per-home-06441.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06441>
+- [Bedrooms per Home in ZIP Code 06442 (Ivoryton, CT)](bedrooms-per-home-06442.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06442>
+- [Bedrooms per Home in ZIP Code 06447 (Marlborough, CT)](bedrooms-per-home-06447.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06447>
+- [Bedrooms per Home in ZIP Code 06455 (Middlefield, CT)](bedrooms-per-home-06455.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06455>
+- [Bedrooms per Home in ZIP Code 06461 (Milford, CT)](bedrooms-per-home-06461.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06461>
+- [Bedrooms per Home in ZIP Code 06469 (Moodus, CT)](bedrooms-per-home-06469.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06469>
+- [Bedrooms per Home in ZIP Code 06470 (Newtown, CT)](bedrooms-per-home-06470.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06470>
+- [Bedrooms per Home in ZIP Code 06471 (North Branford, CT)](bedrooms-per-home-06471.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06471>
+- [Bedrooms per Home in ZIP Code 06472 (Northford, CT)](bedrooms-per-home-06472.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06472>
+- [Bedrooms per Home in ZIP Code 06475 (Old Saybrook, CT)](bedrooms-per-home-06475.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06475>
+- [Bedrooms per Home in ZIP Code 06477 (Orange, CT)](bedrooms-per-home-06477.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06477>
+- [Bedrooms per Home in ZIP Code 06478 (Oxford, CT)](bedrooms-per-home-06478.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06478>
+- [Bedrooms per Home in ZIP Code 06479 (Plantsville, CT)](bedrooms-per-home-06479.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06479>
+- [Bedrooms per Home in ZIP Code 06480 (Portland, CT)](bedrooms-per-home-06480.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06480>
+- [Bedrooms per Home in ZIP Code 06481 (Rockfall, CT)](bedrooms-per-home-06481.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06481>
+- [Bedrooms per Home in ZIP Code 06482 (Sandy Hook, CT)](bedrooms-per-home-06482.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06482>
+- [Bedrooms per Home in ZIP Code 06483 (Seymour, CT)](bedrooms-per-home-06483.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06483>
+- [Bedrooms per Home in ZIP Code 06498 (Westbrook, CT)](bedrooms-per-home-06498.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06498>
+- [Bedrooms per Home in ZIP Code 06510 (New Haven, CT)](bedrooms-per-home-06510.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06510>
+- [Bedrooms per Home in ZIP Code 06517 (Hamden, CT)](bedrooms-per-home-06517.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06517>
+- [Bedrooms per Home in ZIP Code 06519 (New Haven, CT)](bedrooms-per-home-06519.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06519>
+- [Bedrooms per Home in ZIP Code 06524 (Bethany, CT)](bedrooms-per-home-06524.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06524>
+- [Bedrooms per Home in ZIP Code 06525 (New Haven, CT)](bedrooms-per-home-06525.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06525>
+- [Bedrooms per Home in ZIP Code 06607 (Bridgeport, CT)](bedrooms-per-home-06607.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06607>
+- [Bedrooms per Home in ZIP Code 06608 (Bridgeport, CT)](bedrooms-per-home-06608.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06608>
+- [Bedrooms per Home in ZIP Code 06612 (Easton, CT)](bedrooms-per-home-06612.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06612>
+- [Bedrooms per Home in ZIP Code 06615 (Stratford, CT)](bedrooms-per-home-06615.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06615>
+- [Bedrooms per Home in ZIP Code 06702 (Waterbury, CT)](bedrooms-per-home-06702.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06702>
+- [Bedrooms per Home in ZIP Code 06706 (Waterbury, CT)](bedrooms-per-home-06706.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06706>
+- [Bedrooms per Home in ZIP Code 06710 (Waterbury, CT)](bedrooms-per-home-06710.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06710>
+- [Bedrooms per Home in ZIP Code 06712 (Prospect, CT)](bedrooms-per-home-06712.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06712>
+- [Bedrooms per Home in ZIP Code 06716 (Wolcott, CT)](bedrooms-per-home-06716.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06716>
+- [Bedrooms per Home in ZIP Code 06750 (Bantam, CT): 9.7% Have 4 or More Bedrooms](bedrooms-per-home-06750.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06750>
+- [Bedrooms per Home in ZIP Code 06751 (Bethlehem, CT)](bedrooms-per-home-06751.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06751>
+- [Bedrooms per Home in ZIP Code 06752 (Bridgewater, CT)](bedrooms-per-home-06752.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06752>
+- [Bedrooms per Home in ZIP Code 06754 (Cornwall Bridge, CT)](bedrooms-per-home-06754.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06754>
+- [Bedrooms per Home in ZIP Code 06756 (Goshen, CT)](bedrooms-per-home-06756.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06756>
+- [Bedrooms per Home in ZIP Code 06757 (Kent, CT): 21.1% Have 4 or More Bedrooms](bedrooms-per-home-06757.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06757>
+- [Bedrooms per Home in ZIP Code 06759 (Litchfield, CT)](bedrooms-per-home-06759.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06759>
+- [Bedrooms per Home in ZIP Code 06762 (Middlebury, CT)](bedrooms-per-home-06762.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06762>
+- [Bedrooms per Home in ZIP Code 06763 (Morris, CT)](bedrooms-per-home-06763.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06763>
+- [Bedrooms per Home in ZIP Code 06777 (New Preston Marble Dale, CT)](bedrooms-per-home-06777.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06777>
+- [Bedrooms per Home in ZIP Code 06778 (Northfield, CT)](bedrooms-per-home-06778.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06778>
+- [Bedrooms per Home in ZIP Code 06779 (Oakville, CT)](bedrooms-per-home-06779.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06779>
+- [Bedrooms per Home in ZIP Code 06782 (Plymouth, CT)](bedrooms-per-home-06782.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06782>
+- [Bedrooms per Home in ZIP Code 06783 (Roxbury, CT)](bedrooms-per-home-06783.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06783>
+- [Bedrooms per Home in ZIP Code 06784 (Sherman, CT)](bedrooms-per-home-06784.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06784>
+- [Bedrooms per Home in ZIP Code 06786 (Terryville, CT)](bedrooms-per-home-06786.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06786>
+- [Bedrooms per Home in ZIP Code 06787 (Thomaston, CT)](bedrooms-per-home-06787.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06787>
+- [Bedrooms per Home in ZIP Code 06791 (Harwinton, CT)](bedrooms-per-home-06791.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06791>
+- [Bedrooms per Home in ZIP Code 06793 (Washington, CT)](bedrooms-per-home-06793.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06793>
+- [Bedrooms per Home in ZIP Code 06794 (Washington Depot, CT)](bedrooms-per-home-06794.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06794>
+- [Bedrooms per Home in ZIP Code 06795 (Watertown, CT)](bedrooms-per-home-06795.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06795>
+- [Bedrooms per Home in ZIP Code 06796 (West Cornwall, CT)](bedrooms-per-home-06796.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06796>
+- [Bedrooms per Home in ZIP Code 06798 (Woodbury, CT)](bedrooms-per-home-06798.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06798>
+- [Bedrooms per Home in ZIP Code 06807 (Cos Cob, CT)](bedrooms-per-home-06807.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06807>
+- [Bedrooms per Home in ZIP Code 06812 (New Fairfield, CT)](bedrooms-per-home-06812.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06812>
+- [Bedrooms per Home in ZIP Code 06831 (Greenwich, CT)](bedrooms-per-home-06831.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06831>
+- [Bedrooms per Home in ZIP Code 06853 (Norwalk, CT)](bedrooms-per-home-06853.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06853>
+- [Bedrooms per Home in ZIP Code 06855 (Norwalk, CT)](bedrooms-per-home-06855.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06855>
+- [Bedrooms per Home in ZIP Code 06870 (Old Greenwich, CT)](bedrooms-per-home-06870.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06870>
+- [Bedrooms per Home in ZIP Code 06878 (Riverside, CT)](bedrooms-per-home-06878.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06878>
+- [Bedrooms per Home in ZIP Code 06883 (Weston, CT)](bedrooms-per-home-06883.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06883>
+- [Bedrooms per Home in ZIP Code 06890 (Southport, CT)](bedrooms-per-home-06890.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06890>
+- [Bedrooms per Home in ZIP Code 06896 (Redding, CT)](bedrooms-per-home-06896.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06896>
+- [Bedrooms per Home in ZIP Code 06901 (Stamford, CT)](bedrooms-per-home-06901.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06901>
+- [Bedrooms per Home in ZIP Code 06903 (Stamford, CT)](bedrooms-per-home-06903.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06903>
+- [Bedrooms per Home in ZIP Code 06906 (Stamford, CT)](bedrooms-per-home-06906.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06906>
+- [Bedrooms per Home in ZIP Code 06907 (Stamford, CT)](bedrooms-per-home-06907.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/06907>
+- [Bedrooms per Home in ZIP Code 07001 (Avenel, NJ)](bedrooms-per-home-07001.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07001>
+- [Bedrooms per Home in ZIP Code 07004 (Fairfield, NJ)](bedrooms-per-home-07004.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07004>
+- [Bedrooms per Home in ZIP Code 07005 (Boonton, NJ)](bedrooms-per-home-07005.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07005>
+- [Bedrooms per Home in ZIP Code 07006 (Caldwell, NJ)](bedrooms-per-home-07006.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07006>
+- [Bedrooms per Home in ZIP Code 07008 (Carteret, NJ)](bedrooms-per-home-07008.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07008>
+- [Bedrooms per Home in ZIP Code 07009 (Cedar Grove, NJ)](bedrooms-per-home-07009.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07009>
+- [Bedrooms per Home in ZIP Code 07010 (Cliffside Park, NJ)](bedrooms-per-home-07010.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07010>
+- [Bedrooms per Home in ZIP Code 07012 (Clifton, NJ)](bedrooms-per-home-07012.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07012>
+- [Bedrooms per Home in ZIP Code 07013 (Clifton, NJ)](bedrooms-per-home-07013.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07013>
+- [Bedrooms per Home in ZIP Code 07014 (Clifton, NJ)](bedrooms-per-home-07014.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07014>
+- [Bedrooms per Home in ZIP Code 07016 (Cranford, NJ)](bedrooms-per-home-07016.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07016>
+- [Bedrooms per Home in ZIP Code 07018 (East Orange, NJ)](bedrooms-per-home-07018.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07018>
+- [Bedrooms per Home in ZIP Code 07020 (Edgewater, NJ)](bedrooms-per-home-07020.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07020>
+- [Bedrooms per Home in ZIP Code 07021 (Essex Fells, NJ)](bedrooms-per-home-07021.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07021>
+- [Bedrooms per Home in ZIP Code 07022 (Fairview, NJ)](bedrooms-per-home-07022.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07022>
+- [Bedrooms per Home in ZIP Code 07023 (Fanwood, NJ)](bedrooms-per-home-07023.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07023>
+- [Bedrooms per Home in ZIP Code 07027 (Garwood, NJ)](bedrooms-per-home-07027.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07027>
+- [Bedrooms per Home in ZIP Code 07028 (Glen Ridge, NJ)](bedrooms-per-home-07028.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07028>
+- [Bedrooms per Home in ZIP Code 07029 (Harrison, NJ)](bedrooms-per-home-07029.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07029>
+- [Bedrooms per Home in ZIP Code 07031 (North Arlington, NJ)](bedrooms-per-home-07031.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07031>
+- [Bedrooms per Home in ZIP Code 07033 (Kenilworth, NJ)](bedrooms-per-home-07033.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07033>
+- [Bedrooms per Home in ZIP Code 07034 (Lake Hiawatha, NJ)](bedrooms-per-home-07034.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07034>
+- [Bedrooms per Home in ZIP Code 07035 (Lincoln Park, NJ)](bedrooms-per-home-07035.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07035>
+- [Bedrooms per Home in ZIP Code 07039 (Livingston, NJ)](bedrooms-per-home-07039.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07039>
+- [Bedrooms per Home in ZIP Code 07040 (Maplewood, NJ)](bedrooms-per-home-07040.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07040>
+- [Bedrooms per Home in ZIP Code 07041 (Millburn, NJ)](bedrooms-per-home-07041.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07041>
+- [Bedrooms per Home in ZIP Code 07042 (Montclair, NJ)](bedrooms-per-home-07042.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07042>
+- [Bedrooms per Home in ZIP Code 07043 (Montclair, NJ)](bedrooms-per-home-07043.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07043>
+- [Bedrooms per Home in ZIP Code 07044 (Verona, NJ)](bedrooms-per-home-07044.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07044>
+- [Bedrooms per Home in ZIP Code 07045 (Montville, NJ)](bedrooms-per-home-07045.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07045>
+- [Bedrooms per Home in ZIP Code 07046 (Mountain Lakes, NJ)](bedrooms-per-home-07046.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07046>
+- [Bedrooms per Home in ZIP Code 07054 (Parsippany, NJ)](bedrooms-per-home-07054.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07054>
+- [Bedrooms per Home in ZIP Code 07057 (Wallington, NJ)](bedrooms-per-home-07057.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07057>
+- [Bedrooms per Home in ZIP Code 07058 (Pine Brook, NJ)](bedrooms-per-home-07058.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07058>
+- [Bedrooms per Home in ZIP Code 07059 (Warren, NJ)](bedrooms-per-home-07059.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07059>
+- [Bedrooms per Home in ZIP Code 07062 (Plainfield, NJ)](bedrooms-per-home-07062.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07062>
+- [Bedrooms per Home in ZIP Code 07063 (Plainfield, NJ)](bedrooms-per-home-07063.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07063>
+- [Bedrooms per Home in ZIP Code 07064 (Port Reading, NJ)](bedrooms-per-home-07064.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07064>
+- [Bedrooms per Home in ZIP Code 07065 (Rahway, NJ)](bedrooms-per-home-07065.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07065>
+- [Bedrooms per Home in ZIP Code 07066 (Clark, NJ): 31.3% Have 4 or More Bedrooms](bedrooms-per-home-07066.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07066>
+- [Bedrooms per Home in ZIP Code 07067 (Colonia, NJ)](bedrooms-per-home-07067.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07067>
+- [Bedrooms per Home in ZIP Code 07068 (Roseland, NJ)](bedrooms-per-home-07068.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07068>
+- [Bedrooms per Home in ZIP Code 07069 (Watchung, NJ)](bedrooms-per-home-07069.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07069>
+- [Bedrooms per Home in ZIP Code 07070 (Rutherford, NJ)](bedrooms-per-home-07070.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07070>
+- [Bedrooms per Home in ZIP Code 07071 (Lyndhurst, NJ)](bedrooms-per-home-07071.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07071>
+- [Bedrooms per Home in ZIP Code 07072 (Carlstadt, NJ)](bedrooms-per-home-07072.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07072>
+- [Bedrooms per Home in ZIP Code 07073 (East Rutherford, NJ)](bedrooms-per-home-07073.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07073>
+- [Bedrooms per Home in ZIP Code 07074 (Moonachie, NJ)](bedrooms-per-home-07074.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07074>
+- [Bedrooms per Home in ZIP Code 07075 (Wood Ridge, NJ)](bedrooms-per-home-07075.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07075>
+- [Bedrooms per Home in ZIP Code 07076 (Scotch Plains, NJ)](bedrooms-per-home-07076.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07076>
+- [Bedrooms per Home in ZIP Code 07077 (Sewaren, NJ)](bedrooms-per-home-07077.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07077>
+- [Bedrooms per Home in ZIP Code 07078 (Short Hills, NJ)](bedrooms-per-home-07078.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07078>
+- [Bedrooms per Home in ZIP Code 07079 (South Orange, NJ)](bedrooms-per-home-07079.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07079>
+- [Bedrooms per Home in ZIP Code 07080 (South Plainfield, NJ)](bedrooms-per-home-07080.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07080>
+- [Bedrooms per Home in ZIP Code 07081 (Springfield, NJ)](bedrooms-per-home-07081.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07081>
+- [Bedrooms per Home in ZIP Code 07082 (Towaco, NJ)](bedrooms-per-home-07082.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07082>
+- [Bedrooms per Home in ZIP Code 07086 (Weehawken, NJ)](bedrooms-per-home-07086.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07086>
+- [Bedrooms per Home in ZIP Code 07088 (Vauxhall, NJ)](bedrooms-per-home-07088.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07088>
+- [Bedrooms per Home in ZIP Code 07090 (Westfield, NJ)](bedrooms-per-home-07090.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07090>
+- [Bedrooms per Home in ZIP Code 07092 (Mountainside, NJ)](bedrooms-per-home-07092.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07092>
+- [Bedrooms per Home in ZIP Code 07094 (Secaucus, NJ)](bedrooms-per-home-07094.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07094>
+- [Bedrooms per Home in ZIP Code 07095 (Woodbridge, NJ)](bedrooms-per-home-07095.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07095>
+- [Bedrooms per Home in ZIP Code 07102 (Newark, NJ): 0.8% Have 4 or More Bedrooms](bedrooms-per-home-07102.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07102>
+- [Bedrooms per Home in ZIP Code 07108 (Newark, NJ)](bedrooms-per-home-07108.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07108>
+- [Bedrooms per Home in ZIP Code 07110 (Nutley, NJ)](bedrooms-per-home-07110.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07110>
+- [Bedrooms per Home in ZIP Code 07112 (Newark, NJ)](bedrooms-per-home-07112.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07112>
+- [Bedrooms per Home in ZIP Code 07114 (Newark, NJ): 4.4% Have 4 or More Bedrooms](bedrooms-per-home-07114.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07114>
+- [Bedrooms per Home in ZIP Code 07201 (Elizabeth, NJ)](bedrooms-per-home-07201.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07201>
+- [Bedrooms per Home in ZIP Code 07203 (Roselle, NJ)](bedrooms-per-home-07203.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07203>
+- [Bedrooms per Home in ZIP Code 07204 (Roselle Park, NJ)](bedrooms-per-home-07204.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07204>
+- [Bedrooms per Home in ZIP Code 07205 (Hillside, NJ)](bedrooms-per-home-07205.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07205>
+- [Bedrooms per Home in ZIP Code 07206 (Elizabethport, NJ)](bedrooms-per-home-07206.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07206>
+- [Bedrooms per Home in ZIP Code 07208 (Elizabeth, NJ)](bedrooms-per-home-07208.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07208>
+- [Bedrooms per Home in ZIP Code 07310 (Jersey City, NJ)](bedrooms-per-home-07310.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07310>
+- [Bedrooms per Home in ZIP Code 07311 (Jersey City, NJ)](bedrooms-per-home-07311.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07311>
+- [Bedrooms per Home in ZIP Code 07401 (Allendale, NJ)](bedrooms-per-home-07401.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07401>
+- [Bedrooms per Home in ZIP Code 07403 (Bloomingdale, NJ)](bedrooms-per-home-07403.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07403>
+- [Bedrooms per Home in ZIP Code 07405 (Butler, NJ)](bedrooms-per-home-07405.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07405>
+- [Bedrooms per Home in ZIP Code 07407 (Elmwood Park, NJ)](bedrooms-per-home-07407.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07407>
+- [Bedrooms per Home in ZIP Code 07416 (Franklin, NJ)](bedrooms-per-home-07416.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07416>
+- [Bedrooms per Home in ZIP Code 07417 (Franklin Lakes, NJ)](bedrooms-per-home-07417.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07417>
+- [Bedrooms per Home in ZIP Code 07418 (Glenwood, NJ)](bedrooms-per-home-07418.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07418>
+- [Bedrooms per Home in ZIP Code 07419 (Hamburg, NJ)](bedrooms-per-home-07419.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07419>
+- [Bedrooms per Home in ZIP Code 07420 (Haskell, NJ)](bedrooms-per-home-07420.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07420>
+- [Bedrooms per Home in ZIP Code 07421 (Hewitt, NJ)](bedrooms-per-home-07421.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07421>
+- [Bedrooms per Home in ZIP Code 07422 (Highland Lakes, NJ)](bedrooms-per-home-07422.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07422>
+- [Bedrooms per Home in ZIP Code 07423 (Ho Ho Kus, NJ)](bedrooms-per-home-07423.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07423>
+- [Bedrooms per Home in ZIP Code 07424 (Little Falls, NJ)](bedrooms-per-home-07424.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07424>
+- [Bedrooms per Home in ZIP Code 07430 (Mahwah, NJ)](bedrooms-per-home-07430.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07430>
+- [Bedrooms per Home in ZIP Code 07432 (Midland Park, NJ)](bedrooms-per-home-07432.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07432>
+- [Bedrooms per Home in ZIP Code 07435 (Newfoundland, NJ)](bedrooms-per-home-07435.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07435>
+- [Bedrooms per Home in ZIP Code 07436 (Oakland, NJ)](bedrooms-per-home-07436.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07436>
+- [Bedrooms per Home in ZIP Code 07438 (Oak Ridge, NJ)](bedrooms-per-home-07438.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07438>
+- [Bedrooms per Home in ZIP Code 07439 (Ogdensburg, NJ)](bedrooms-per-home-07439.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07439>
+- [Bedrooms per Home in ZIP Code 07440 (Pequannock, NJ)](bedrooms-per-home-07440.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07440>
+- [Bedrooms per Home in ZIP Code 07442 (Pompton Lakes, NJ)](bedrooms-per-home-07442.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07442>
+- [Bedrooms per Home in ZIP Code 07444 (Pompton Plains, NJ)](bedrooms-per-home-07444.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07444>
+- [Bedrooms per Home in ZIP Code 07446 (Ramsey, NJ)](bedrooms-per-home-07446.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07446>
+- [Bedrooms per Home in ZIP Code 07450 (Ridgewood, NJ)](bedrooms-per-home-07450.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07450>
+- [Bedrooms per Home in ZIP Code 07452 (Glen Rock, NJ)](bedrooms-per-home-07452.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07452>
+- [Bedrooms per Home in ZIP Code 07456 (Ringwood, NJ)](bedrooms-per-home-07456.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07456>
+- [Bedrooms per Home in ZIP Code 07457 (Riverdale, NJ)](bedrooms-per-home-07457.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07457>
+- [Bedrooms per Home in ZIP Code 07458 (Saddle River, NJ)](bedrooms-per-home-07458.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07458>
+- [Bedrooms per Home in ZIP Code 07460 (Stockholm, NJ)](bedrooms-per-home-07460.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07460>
+- [Bedrooms per Home in ZIP Code 07461 (Sussex, NJ)](bedrooms-per-home-07461.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07461>
+- [Bedrooms per Home in ZIP Code 07462 (Vernon, NJ)](bedrooms-per-home-07462.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07462>
+- [Bedrooms per Home in ZIP Code 07463 (Waldwick, NJ)](bedrooms-per-home-07463.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07463>
+- [Bedrooms per Home in ZIP Code 07465 (Wanaque, NJ)](bedrooms-per-home-07465.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07465>
+- [Bedrooms per Home in ZIP Code 07480 (West Milford, NJ)](bedrooms-per-home-07480.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07480>
+- [Bedrooms per Home in ZIP Code 07481 (Wyckoff, NJ)](bedrooms-per-home-07481.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07481>
+- [Bedrooms per Home in ZIP Code 07502 (Paterson, NJ)](bedrooms-per-home-07502.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07502>
+- [Bedrooms per Home in ZIP Code 07503 (Paterson, NJ)](bedrooms-per-home-07503.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07503>
+- [Bedrooms per Home in ZIP Code 07504 (Paterson, NJ)](bedrooms-per-home-07504.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07504>
+- [Bedrooms per Home in ZIP Code 07505 (Paterson, NJ)](bedrooms-per-home-07505.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07505>
+- [Bedrooms per Home in ZIP Code 07506 (Hawthorne, NJ)](bedrooms-per-home-07506.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07506>
+- [Bedrooms per Home in ZIP Code 07508 (Haledon, NJ)](bedrooms-per-home-07508.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07508>
+- [Bedrooms per Home in ZIP Code 07512 (Totowa, NJ)](bedrooms-per-home-07512.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07512>
+- [Bedrooms per Home in ZIP Code 07513 (Paterson, NJ)](bedrooms-per-home-07513.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07513>
+- [Bedrooms per Home in ZIP Code 07514 (Paterson, NJ)](bedrooms-per-home-07514.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07514>
+- [Bedrooms per Home in ZIP Code 07522 (Paterson, NJ)](bedrooms-per-home-07522.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07522>
+- [Bedrooms per Home in ZIP Code 07524 (Paterson, NJ)](bedrooms-per-home-07524.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07524>
+- [Bedrooms per Home in ZIP Code 07603 (Bogota, NJ)](bedrooms-per-home-07603.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07603>
+- [Bedrooms per Home in ZIP Code 07604 (Hasbrouck Heights, NJ)](bedrooms-per-home-07604.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07604>
+- [Bedrooms per Home in ZIP Code 07605 (Leonia, NJ)](bedrooms-per-home-07605.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07605>
+- [Bedrooms per Home in ZIP Code 07606 (South Hackensack, NJ)](bedrooms-per-home-07606.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07606>
+- [Bedrooms per Home in ZIP Code 07607 (Maywood, NJ)](bedrooms-per-home-07607.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07607>
+- [Bedrooms per Home in ZIP Code 07620 (Alpine, NJ)](bedrooms-per-home-07620.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07620>
+- [Bedrooms per Home in ZIP Code 07621 (Bergenfield, NJ)](bedrooms-per-home-07621.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07621>
+- [Bedrooms per Home in ZIP Code 07624 (Closter, NJ)](bedrooms-per-home-07624.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07624>
+- [Bedrooms per Home in ZIP Code 07626 (Cresskill, NJ)](bedrooms-per-home-07626.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07626>
+- [Bedrooms per Home in ZIP Code 07627 (Demarest, NJ)](bedrooms-per-home-07627.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07627>
+- [Bedrooms per Home in ZIP Code 07628 (Dumont, NJ)](bedrooms-per-home-07628.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07628>
+- [Bedrooms per Home in ZIP Code 07630 (Emerson, NJ)](bedrooms-per-home-07630.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07630>
+- [Bedrooms per Home in ZIP Code 07631 (Englewood, NJ)](bedrooms-per-home-07631.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07631>
+- [Bedrooms per Home in ZIP Code 07632 (Englewood Cliffs, NJ)](bedrooms-per-home-07632.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07632>
+- [Bedrooms per Home in ZIP Code 07640 (Harrington Park, NJ)](bedrooms-per-home-07640.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07640>
+- [Bedrooms per Home in ZIP Code 07641 (Haworth, NJ)](bedrooms-per-home-07641.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07641>
+- [Bedrooms per Home in ZIP Code 07642 (Hillsdale, NJ)](bedrooms-per-home-07642.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07642>
+- [Bedrooms per Home in ZIP Code 07643 (Little Ferry, NJ)](bedrooms-per-home-07643.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07643>
+- [Bedrooms per Home in ZIP Code 07644 (Lodi, NJ): 12.8% Have 4 or More Bedrooms](bedrooms-per-home-07644.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07644>
+- [Bedrooms per Home in ZIP Code 07645 (Montvale, NJ)](bedrooms-per-home-07645.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07645>
+- [Bedrooms per Home in ZIP Code 07646 (New Milford, NJ)](bedrooms-per-home-07646.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07646>
+- [Bedrooms per Home in ZIP Code 07647 (Northvale, NJ)](bedrooms-per-home-07647.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07647>
+- [Bedrooms per Home in ZIP Code 07648 (Norwood, NJ)](bedrooms-per-home-07648.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07648>
+- [Bedrooms per Home in ZIP Code 07649 (Oradell, NJ)](bedrooms-per-home-07649.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07649>
+- [Bedrooms per Home in ZIP Code 07650 (Palisades Park, NJ)](bedrooms-per-home-07650.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07650>
+- [Bedrooms per Home in ZIP Code 07652 (Paramus, NJ)](bedrooms-per-home-07652.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07652>
+- [Bedrooms per Home in ZIP Code 07656 (Park Ridge, NJ)](bedrooms-per-home-07656.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07656>
+- [Bedrooms per Home in ZIP Code 07657 (Ridgefield, NJ)](bedrooms-per-home-07657.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07657>
+- [Bedrooms per Home in ZIP Code 07660 (Ridgefield Park, NJ)](bedrooms-per-home-07660.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07660>
+- [Bedrooms per Home in ZIP Code 07661 (River Edge, NJ)](bedrooms-per-home-07661.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07661>
+- [Bedrooms per Home in ZIP Code 07662 (Rochelle Park, NJ)](bedrooms-per-home-07662.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07662>
+- [Bedrooms per Home in ZIP Code 07663 (Saddle Brook, NJ)](bedrooms-per-home-07663.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07663>
+- [Bedrooms per Home in ZIP Code 07670 (Tenafly, NJ)](bedrooms-per-home-07670.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07670>
+- [Bedrooms per Home in ZIP Code 07675 (Westwood, NJ)](bedrooms-per-home-07675.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07675>
+- [Bedrooms per Home in ZIP Code 07676 (Township Of Washington, NJ)](bedrooms-per-home-07676.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07676>

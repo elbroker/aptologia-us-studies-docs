@@ -1,0 +1,106 @@
+---
+title: "Bedrooms per Home in ZIP Code 04684 (Surry, ME): 14.5% Have 4 or More Bedrooms"
+description: "In ZIP Code 04684 (Surry, ME), 14.5% of homes have four or more bedrooms. That is 8.0 percentage points below the U.S. share (22.5%). It also stands o"
+---
+
+# Bedrooms per Home in ZIP Code 04684 (Surry, ME): 14.5% Have 4 or More Bedrooms
+
+In ZIP Code 04684 (Surry, ME), 14.5% of homes have four or more bedrooms. That is 8.0 percentage points below the U.S. share (22.5%). It also stands out on
+
+## Bedrooms per Home in ZIP Code 04684 (Surry, ME)
+
+In ZIP Code 04684 (Surry, ME), 14.5% of homes have four or more bedrooms. That is 8.0 percentage points below the U.S. share (22.5%).
+
+It also stands out on “3 bedrooms”: 56.4%, against 38.7% nationwide.
+
+ZIP 04684 has the 93rd lowest share of 313 Maine ZIP codes.
+
+## How it compares
+
+ZIP 04684 14.5% Hancock County 18.2% Maine 17.9% United States 22.5%
+
+## The full picture in ZIP 04684
+
+The dark line marks the U.S. share.
+
+Studio 1.6% 1 bedroom 6.5% 2 bedrooms 21.0% 3 bedrooms 56.4% 4 bedrooms 9.5% 5 or more 5.0% Group Homes Share Maine U.S.
+
+Studio 20 1.6% 2.5% 2.9%
+
+1 bedroom 80 6.5% 11.7% 10.9%
+
+2 bedrooms 257 21.0% 29.1% 25.0%
+
+3 bedrooms 691 56.4% 38.9% 38.7%
+
+4 bedrooms 117 9.5% 14.0% 17.5%
+
+5 or more 61 5.0% 3.9% 4.9%
+
+## Where ZIP 04684 falls among Maine ZIP codes
+
+Each bar counts Maine ZIP codes. The purple bar is where ZIP 04684 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 269 Maine ZIP codes with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with four or more bedrooms (correlation 0.53). ZIP 04684's median household income is $74,508. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 17.9%. It is 14.5%.
+
+↑ Share of homes with four or more bedrooms (6.6% to 39.2%) Median household income ($41,528 to $150,919) → Each dot is one of the Maine ZIP codes; 135 of 269 are drawn. The purple dot is ZIP 04684. Two things moving together does not mean one causes the other.
+
+## ZIP 04684's statistical twins
+
+We compared ZIP 04684 with 269 other Maine ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 04219.
+
+ZIP code Residents Share of homes with four or more bedrooms
+
+ZIP 04684 1,836 14.5%
+
+ZIP 04219 1,399 7.8%
+
+ZIP 04342 1,645 17.0%
+
+ZIP 04472 1,852 18.8%
+
+ZIP 04862 4,023 20.6%
+
+ZIP 04640 2,450 20.1%
+
+## What else is unusual about ZIP 04684
+
+Measure ZIP 04684 Against U.S. ZIP codes
+
+Share of households that moved in since 2020 9.3% lower than about 96%
+
+Share of homes heated with electricity 6.3% lower than about 95%
+
+## Highest and lowest in Hancock County
+
+ZIP code Share of homes with four or more bedrooms
+
+ZIP 04421 37.6%
+
+ZIP 04662 35.1%
+
+ZIP 04429 26.6%
+
+ZIP 04609 25.6%
+
+ZIP 04679 24.8%
+
+ZIP 04684 14.5%
+
+ZIP 04660 14.2%
+
+ZIP 04416 14.1%
+
+ZIP 04605 12.9%
+
+ZIP 04634 10.7%
+
+21 ZIP codes in Hancock County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/04684](https://www.aptologia.com/us/studies/bedrooms-per-home/04684)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
