@@ -1,0 +1,88 @@
+---
+title: "Age Distribution in Marienville, PA: 12.4% Are 65 or Older"
+description: "In Marienville, PA, 12.4% of residents are 65 or older. That is 4.8 percentage points below the U.S. share (17.2%). It also stands out on “25–34”: 34."
+---
+
+# Age Distribution in Marienville, PA: 12.4% Are 65 or Older
+
+In Marienville, PA, 12.4% of residents are 65 or older. That is 4.8 percentage points below the U.S. share (17.2%). It also stands out on “25–34”: 34.3%…
+
+## Age Distribution in Marienville, PA
+
+In Marienville, PA, 12.4% of residents are 65 or older. That is 4.8 percentage points below the U.S. share (17.2%).
+
+It also stands out on “25–34”: 34.3%, against 13.7% nationwide.
+
+Marienville has the 155th lowest share of 1,352 Pennsylvania cities and towns.
+
+## How it compares
+
+Marienville 12.4% Forest County 25.0% Pennsylvania 19.5% United States 17.2%
+
+## The full picture in Marienville
+
+The dark line marks the U.S. share.
+
+Under 18 0.8% 18–24 5.4% 25–34 34.3% 35–44 21.6% 45–54 14.0% 55–64 11.5% 65–74 8.6% 75–84 1.7% 85 and older 2.0% Group Residents Share Pennsylvania U.S.
+
+Under 18 26 0.8% 20.4% 22.0%
+
+18–24 172 5.4% 9.0% 9.1%
+
+25–34 1,085 34.3% 13.0% 13.7%
+
+35–44 684 21.6% 12.6% 13.2%
+
+45–54 442 14.0% 11.9% 12.2%
+
+55–64 363 11.5% 13.6% 12.7%
+
+65–74 272 8.6% 11.4% 10.2%
+
+75–84 55 1.7% 5.7% 5.1%
+
+85 and older 64 2.0% 2.4% 1.9%
+
+## Where Marienville falls among Pennsylvania cities and towns
+
+Each bar counts Pennsylvania cities and towns. The purple bar is where Marienville falls. The ends group the lowest and highest 1%.
+
+## Marienville's statistical twins
+
+We compared Marienville with 996 other Pennsylvania cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Shinglehouse.
+
+City or town Residents Share of residents 65 or older
+
+Marienville 3,163 12.4%
+
+Shinglehouse 1,076 17.7%
+
+East Brady 1,041 20.3%
+
+Avonmore 1,033 20.0%
+
+Gallitzin 1,435 20.3%
+
+Cressona 1,420 22.7%
+
+## What else is unusual about Marienville
+
+Measure Marienville Against U.S. cities and towns
+
+Share of homeowners spending 30% or more on housing 3.5% lower than about 99%
+
+Share of workers in management, science and arts 13.9% lower than about 99%
+
+Share of homeowners with no mortgage 69.3% higher than about 97%
+
+Share of households earning $200,000 or more 0.2% lower than about 96%
+
+Median home value $99,100 lower than about 95%
+
+Share of one-person households 43.9% higher than about 94%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/marienville-pa](https://www.aptologia.com/us/studies/age-distribution/marienville-pa)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
