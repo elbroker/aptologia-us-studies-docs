@@ -134661,3 +134661,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Age Distribution in ZIP Code 49642 (Idlewild, MI): 27.8% Are 65 or Older](age-distribution-49642.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49642>
 - [Age Distribution in ZIP Code 49643 (Interlochen, MI): 19.6% Are 65 or Older](age-distribution-49643.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49643>
 - [Age Distribution in ZIP Code 49644 (Irons, MI): 38.4% Are 65 or Older](age-distribution-49644.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49644>
+- [Age Distribution in ZIP Code 49645 (Kaleva, MI): 27.0% Are 65 or Older](age-distribution-49645.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49645>
+- [Age Distribution in ZIP Code 49646 (Kalkaska, MI): 23.8% Are 65 or Older](age-distribution-49646.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49646>
+- [Age Distribution in ZIP Code 49648 (Kewadin, MI): 37.4% Are 65 or Older](age-distribution-49648.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49648>
+- [Age Distribution in ZIP Code 49649 (Kingsley, MI): 17.1% Are 65 or Older](age-distribution-49649.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49649>
+- [Age Distribution in ZIP Code 49650 (Lake Ann, MI): 15.9% Are 65 or Older](age-distribution-49650.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49650>
+- [Age Distribution in ZIP Code 49651 (Lake City, MI): 24.2% Are 65 or Older](age-distribution-49651.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49651>
+- [Age Distribution in ZIP Code 49653 (Lake Leelanau, MI): 36.2% Are 65 or Older](age-distribution-49653.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49653>
+- [Age Distribution in ZIP Code 49654 (Leland, MI): 31.0% Are 65 or Older](age-distribution-49654.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49654>
+- [Age Distribution in ZIP Code 49655 (Leroy, MI): 20.5% Are 65 or Older](age-distribution-49655.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49655>
+- [Age Distribution in ZIP Code 49656 (Luther, MI): 27.2% Are 65 or Older](age-distribution-49656.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49656>
+- [Age Distribution in ZIP Code 49657 (Mc Bain, MI): 18.8% Are 65 or Older](age-distribution-49657.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49657>
+- [Age Distribution in ZIP Code 49659 (Mancelona, MI): 21.7% Are 65 or Older](age-distribution-49659.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49659>
+- [Age Distribution in ZIP Code 49660 (Manistee, MI): 27.5% Are 65 or Older](age-distribution-49660.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49660>
+- [Age Distribution in ZIP Code 49663 (Manton, MI): 16.9% Are 65 or Older](age-distribution-49663.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49663>
+- [Age Distribution in ZIP Code 49664 (Maple City, MI): 33.4% Are 65 or Older](age-distribution-49664.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49664>
+- [Age Distribution in ZIP Code 49665 (Marion, MI): 21.3% Are 65 or Older](age-distribution-49665.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49665>
+- [Age Distribution in ZIP Code 49667 (Merritt, MI): 21.7% Are 65 or Older](age-distribution-49667.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49667>
+- [Age Distribution in ZIP Code 49668 (Mesick, MI): 17.8% Are 65 or Older](age-distribution-49668.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49668>
+- [Age Distribution in ZIP Code 49670 (Northport, MI): 45.8% Are 65 or Older](age-distribution-49670.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49670>
+- [Age Distribution in ZIP Code 49675 (Onekama, MI): 37.8% Are 65 or Older](age-distribution-49675.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49675>
+- [Age Distribution in ZIP Code 49676 (Rapid City, MI): 27.1% Are 65 or Older](age-distribution-49676.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49676>
+- [Age Distribution in ZIP Code 49677 (Reed City, MI): 19.6% Are 65 or Older](age-distribution-49677.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49677>
+- [Age Distribution in ZIP Code 49679 (Sears, MI): 24.0% Are 65 or Older](age-distribution-49679.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49679>
+- [Age Distribution in ZIP Code 49680 (South Boardman, MI): 12.4% Are 65 or Older](age-distribution-49680.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49680>
+- [Age Distribution in ZIP Code 49682 (Suttons Bay, MI): 31.7% Are 65 or Older](age-distribution-49682.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49682>
+- [Age Distribution in ZIP Code 49683 (Thompsonville, MI): 27.9% Are 65 or Older](age-distribution-49683.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49683>
+- [Age Distribution in ZIP Code 49684 (Traverse City, MI): 27.8% Are 65 or Older](age-distribution-49684.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49684>
+- [Age Distribution in ZIP Code 49685 (Traverse City, MI): 16.1% Are 65 or Older](age-distribution-49685.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49685>
+- [Age Distribution in ZIP Code 49686 (Traverse City, MI): 26.6% Are 65 or Older](age-distribution-49686.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49686>
+- [Age Distribution in ZIP Code 49688 (Tustin, MI): 22.4% Are 65 or Older](age-distribution-49688.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49688>
+- [Age Distribution in ZIP Code 49689 (Wellston, MI): 23.1% Are 65 or Older](age-distribution-49689.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49689>
+- [Age Distribution in ZIP Code 49690 (Williamsburg, MI): 24.8% Are 65 or Older](age-distribution-49690.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49690>
+- [Age Distribution in ZIP Code 49696 (Traverse City, MI): 18.8% Are 65 or Older](age-distribution-49696.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49696>
+- [Age Distribution in ZIP Code 49701 (Mackinaw City, MI): 32.2% Are 65 or Older](age-distribution-49701.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49701>
+- [Age Distribution in ZIP Code 49705 (Afton, MI): 18.8% Are 65 or Older](age-distribution-49705.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49705>
+- [Age Distribution in ZIP Code 49706 (Alanson, MI): 20.4% Are 65 or Older](age-distribution-49706.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49706>
+- [Age Distribution in ZIP Code 49707 (Alpena, MI): 26.0% Are 65 or Older](age-distribution-49707.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49707>
+- [Age Distribution in ZIP Code 49709 (Atlanta, MI): 33.9% Are 65 or Older](age-distribution-49709.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49709>
+- [Age Distribution in ZIP Code 49712 (Boyne City, MI): 26.9% Are 65 or Older](age-distribution-49712.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49712>
+- [Age Distribution in ZIP Code 49713 (Boyne Falls, MI): 19.8% Are 65 or Older](age-distribution-49713.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49713>
+- [Age Distribution in ZIP Code 49715 (Brimley, MI): 23.5% Are 65 or Older](age-distribution-49715.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49715>
+- [Age Distribution in ZIP Code 49716 (Brutus, MI): 21.2% Are 65 or Older](age-distribution-49716.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49716>
+- [Age Distribution in ZIP Code 49718 (Carp Lake, MI): 22.0% Are 65 or Older](age-distribution-49718.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49718>
+- [Age Distribution in ZIP Code 49719 (Cedarville, MI): 44.1% Are 65 or Older](age-distribution-49719.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49719>
+- [Age Distribution in ZIP Code 49720 (Charlevoix, MI): 29.2% Are 65 or Older](age-distribution-49720.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49720>
+- [Age Distribution in ZIP Code 49721 (Cheboygan, MI): 28.5% Are 65 or Older](age-distribution-49721.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49721>
+- [Age Distribution in ZIP Code 49724 (Dafter, MI): 14.4% Are 65 or Older](age-distribution-49724.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49724>
+- [Age Distribution in ZIP Code 49725 (De Tour Village, MI)](age-distribution-49725.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49725>
+- [Age Distribution in ZIP Code 49726 (Drummond Island, MI)](age-distribution-49726.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49726>
+- [Age Distribution in ZIP Code 49727 (East Jordan, MI): 24.5% Are 65 or Older](age-distribution-49727.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49727>
+- [Age Distribution in ZIP Code 49729 (Ellsworth, MI): 21.0% Are 65 or Older](age-distribution-49729.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49729>
+- [Age Distribution in ZIP Code 49730 (Elmira, MI): 16.9% Are 65 or Older](age-distribution-49730.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49730>
+- [Age Distribution in ZIP Code 49733 (Frederic, MI): 27.9% Are 65 or Older](age-distribution-49733.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49733>
+- [Age Distribution in ZIP Code 49735 (Gaylord, MI): 22.0% Are 65 or Older](age-distribution-49735.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49735>
+- [Age Distribution in ZIP Code 49736 (Goetzville, MI): 31.0% Are 65 or Older](age-distribution-49736.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49736>
+- [Age Distribution in ZIP Code 49738 (Grayling, MI): 26.7% Are 65 or Older](age-distribution-49738.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49738>
+- [Age Distribution in ZIP Code 49740 (Harbor Springs, MI): 33.6% Are 65 or Older](age-distribution-49740.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49740>
+- [Age Distribution in ZIP Code 49743 (Hawks, MI): 28.0% Are 65 or Older](age-distribution-49743.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49743>
+- [Age Distribution in ZIP Code 49744 (Herron, MI): 15.4% Are 65 or Older](age-distribution-49744.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49744>
+- [Age Distribution in ZIP Code 49745 (Hessel, MI): 20.9% Are 65 or Older](age-distribution-49745.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49745>
+- [Age Distribution in ZIP Code 49746 (Hillman, MI): 31.2% Are 65 or Older](age-distribution-49746.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49746>
+- [Age Distribution in ZIP Code 49747 (Hubbard Lake, MI): 25.6% Are 65 or Older](age-distribution-49747.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49747>
+- [Age Distribution in ZIP Code 49749 (Indian River, MI): 38.4% Are 65 or Older](age-distribution-49749.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49749>
+- [Age Distribution in ZIP Code 49751 (Johannesburg, MI): 21.2% Are 65 or Older](age-distribution-49751.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49751>
+- [Age Distribution in ZIP Code 49752 (Kinross, MI): 12.8% Are 65 or Older](age-distribution-49752.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49752>
+- [Age Distribution in ZIP Code 49753 (Lachine, MI): 34.6% Are 65 or Older](age-distribution-49753.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49753>
+- [Age Distribution in ZIP Code 49755 (Levering, MI): 23.3% Are 65 or Older](age-distribution-49755.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49755>
+- [Age Distribution in ZIP Code 49756 (Lewiston, MI): 35.5% Are 65 or Older](age-distribution-49756.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49756>
+- [Age Distribution in ZIP Code 49757 (Mackinac Island, MI)](age-distribution-49757.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49757>
+- [Age Distribution in ZIP Code 49759 (Millersburg, MI): 43.8% Are 65 or Older](age-distribution-49759.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49759>
+- [Age Distribution in ZIP Code 49760 (Moran, MI): 29.7% Are 65 or Older](age-distribution-49760.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49760>
+- [Age Distribution in ZIP Code 49762 (Naubinway, MI): 49.6% Are 65 or Older](age-distribution-49762.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49762>
+- [Age Distribution in ZIP Code 49765 (Onaway, MI): 25.0% Are 65 or Older](age-distribution-49765.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49765>
+- [Age Distribution in ZIP Code 49766 (Ossineke, MI): 23.1% Are 65 or Older](age-distribution-49766.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49766>
+- [Age Distribution in ZIP Code 49769 (Pellston, MI): 13.7% Are 65 or Older](age-distribution-49769.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49769>
+- [Age Distribution in ZIP Code 49770 (Petoskey, MI): 24.1% Are 65 or Older](age-distribution-49770.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49770>
+- [Age Distribution in ZIP Code 49774 (Pickford, MI): 17.9% Are 65 or Older](age-distribution-49774.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49774>
+- [Age Distribution in ZIP Code 49776 (Posen, MI): 25.7% Are 65 or Older](age-distribution-49776.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49776>
+- [Age Distribution in ZIP Code 49777 (Presque Isle, MI): 38.0% Are 65 or Older](age-distribution-49777.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49777>
+- [Age Distribution in ZIP Code 49779 (Rogers City, MI): 33.4% Are 65 or Older](age-distribution-49779.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49779>
+- [Age Distribution in ZIP Code 49780 (Rudyard, MI): 20.8% Are 65 or Older](age-distribution-49780.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49780>
+- [Age Distribution in ZIP Code 49781 (Saint Ignace, MI): 22.9% Are 65 or Older](age-distribution-49781.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49781>
+- [Age Distribution in ZIP Code 49782 (Beaver Island, MI): 46.3% Are 65 or Older](age-distribution-49782.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49782>
+- [Age Distribution in ZIP Code 49783 (Sault Sainte Marie, MI)](age-distribution-49783.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49783>
+- [Age Distribution in ZIP Code 49784 (Kincheloe, MI): 5.2% Are 65 or Older](age-distribution-49784.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49784>
+- [Age Distribution in ZIP Code 49788 (Kincheloe, MI): 13.0% Are 65 or Older](age-distribution-49788.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49788>
+- [Age Distribution in ZIP Code 49795 (Vanderbilt, MI): 18.7% Are 65 or Older](age-distribution-49795.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49795>
+- [Age Distribution in ZIP Code 49799 (Wolverine, MI): 25.5% Are 65 or Older](age-distribution-49799.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49799>
+- [Age Distribution in ZIP Code 49801 (Iron Mountain, MI): 23.4% Are 65 or Older](age-distribution-49801.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49801>
+- [Age Distribution in ZIP Code 49802 (Kingsford, MI): 26.2% Are 65 or Older](age-distribution-49802.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49802>
+- [Age Distribution in ZIP Code 49806 (Au Train, MI): 37.7% Are 65 or Older](age-distribution-49806.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49806>
+- [Age Distribution in ZIP Code 49807 (Bark River, MI): 24.8% Are 65 or Older](age-distribution-49807.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49807>
+- [Age Distribution in ZIP Code 49812 (Carney, MI): 24.6% Are 65 or Older](age-distribution-49812.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49812>
+- [Age Distribution in ZIP Code 49814 (Champion, MI): 31.9% Are 65 or Older](age-distribution-49814.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49814>
+- [Age Distribution in ZIP Code 49816 (Chatham, MI): 42.2% Are 65 or Older](age-distribution-49816.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49816>
+- [Age Distribution in ZIP Code 49817 (Cooks, MI): 30.3% Are 65 or Older](age-distribution-49817.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49817>
+- [Age Distribution in ZIP Code 49818 (Cornell, MI): 26.4% Are 65 or Older](age-distribution-49818.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49818>
+- [Age Distribution in ZIP Code 49821 (Daggett, MI): 26.3% Are 65 or Older](age-distribution-49821.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49821>
+- [Age Distribution in ZIP Code 49827 (Engadine, MI): 23.4% Are 65 or Older](age-distribution-49827.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49827>
+- [Age Distribution in ZIP Code 49829 (Escanaba, MI): 24.6% Are 65 or Older](age-distribution-49829.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49829>
+- [Age Distribution in ZIP Code 49831 (Felch, MI): 30.7% Are 65 or Older](age-distribution-49831.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49831>
+- [Age Distribution in ZIP Code 49834 (Foster City, MI): 19.3% Are 65 or Older](age-distribution-49834.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49834>
+- [Age Distribution in ZIP Code 49835 (Garden, MI): 39.5% Are 65 or Older](age-distribution-49835.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49835>
+- [Age Distribution in ZIP Code 49836 (Germfask, MI): 37.5% Are 65 or Older](age-distribution-49836.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49836>
+- [Age Distribution in ZIP Code 49837 (Gladstone, MI): 24.0% Are 65 or Older](age-distribution-49837.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49837>
+- [Age Distribution in ZIP Code 49840 (Gulliver, MI): 29.6% Are 65 or Older](age-distribution-49840.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49840>
+- [Age Distribution in ZIP Code 49841 (Gwinn, MI): 21.6% Are 65 or Older](age-distribution-49841.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49841>
+- [Age Distribution in ZIP Code 49847 (Hermansville, MI): 24.9% Are 65 or Older](age-distribution-49847.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49847>
+- [Age Distribution in ZIP Code 49849 (Ishpeming, MI): 18.3% Are 65 or Older](age-distribution-49849.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49849>
+- [Age Distribution in ZIP Code 49853 (Mc Millan, MI): 35.4% Are 65 or Older](age-distribution-49853.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49853>
+- [Age Distribution in ZIP Code 49854 (Manistique, MI): 29.4% Are 65 or Older](age-distribution-49854.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49854>
+- [Age Distribution in ZIP Code 49858 (Menominee, MI): 27.4% Are 65 or Older](age-distribution-49858.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49858>
+- [Age Distribution in ZIP Code 49861 (Michigamme, MI): 41.3% Are 65 or Older](age-distribution-49861.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49861>
+- [Age Distribution in ZIP Code 49862 (Munising, MI): 23.8% Are 65 or Older](age-distribution-49862.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49862>
+- [Age Distribution in ZIP Code 49866 (Negaunee, MI): 18.8% Are 65 or Older](age-distribution-49866.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49866>
+- [Age Distribution in ZIP Code 49868 (Newberry, MI): 19.6% Are 65 or Older](age-distribution-49868.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49868>
+- [Age Distribution in ZIP Code 49870 (Norway, MI): 21.7% Are 65 or Older](age-distribution-49870.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49870>
+- [Age Distribution in ZIP Code 49874 (Powers, MI): 27.8% Are 65 or Older](age-distribution-49874.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49874>
+- [Age Distribution in ZIP Code 49876 (Quinnesec, MI): 15.7% Are 65 or Older](age-distribution-49876.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49876>
+- [Age Distribution in ZIP Code 49878 (Rapid River, MI): 31.9% Are 65 or Older](age-distribution-49878.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49878>
+- [Age Distribution in ZIP Code 49879 (Republic, MI): 31.9% Are 65 or Older](age-distribution-49879.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49879>
+- [Age Distribution in ZIP Code 49880 (Rock, MI): 33.7% Are 65 or Older](age-distribution-49880.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49880>
+- [Age Distribution in ZIP Code 49884 (Shingleton, MI): 24.8% Are 65 or Older](age-distribution-49884.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49884>
+- [Age Distribution in ZIP Code 49885 (Skandia, MI): 25.2% Are 65 or Older](age-distribution-49885.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49885>
+- [Age Distribution in ZIP Code 49887 (Stephenson, MI): 28.4% Are 65 or Older](age-distribution-49887.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49887>
+- [Age Distribution in ZIP Code 49891 (Trenary, MI): 23.0% Are 65 or Older](age-distribution-49891.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49891>
+- [Age Distribution in ZIP Code 49892 (Vulcan, MI): 29.1% Are 65 or Older](age-distribution-49892.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49892>
+- [Age Distribution in ZIP Code 49893 (Wallace, MI): 33.1% Are 65 or Older](age-distribution-49893.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49893>
+- [Age Distribution in ZIP Code 49894 (Wells, MI): 28.7% Are 65 or Older](age-distribution-49894.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49894>
+- [Age Distribution in ZIP Code 49895 (Wetmore, MI): 41.0% Are 65 or Older](age-distribution-49895.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49895>
+- [Age Distribution in ZIP Code 49896 (Wilson, MI): 18.6% Are 65 or Older](age-distribution-49896.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49896>
+- [Age Distribution in ZIP Code 49905 (Atlantic Mine, MI): 16.7% Are 65 or Older](age-distribution-49905.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49905>
+- [Age Distribution in ZIP Code 49908 (Baraga, MI): 13.2% Are 65 or Older](age-distribution-49908.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49908>
+- [Age Distribution in ZIP Code 49911 (Bessemer, MI): 21.3% Are 65 or Older](age-distribution-49911.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49911>
+- [Age Distribution in ZIP Code 49912 (Bruce Crossing, MI): 42.0% Are 65 or Older](age-distribution-49912.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49912>
+- [Age Distribution in ZIP Code 49913 (Calumet, MI): 20.0% Are 65 or Older](age-distribution-49913.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49913>
+- [Age Distribution in ZIP Code 49915 (Caspian, MI): 27.2% Are 65 or Older](age-distribution-49915.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49915>
+- [Age Distribution in ZIP Code 49916 (Chassell, MI): 22.8% Are 65 or Older](age-distribution-49916.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49916>
+- [Age Distribution in ZIP Code 49920 (Crystal Falls, MI): 35.2% Are 65 or Older](age-distribution-49920.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49920>
+- [Age Distribution in ZIP Code 49922 (Dollar Bay, MI): 19.6% Are 65 or Older](age-distribution-49922.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49922>
+- [Age Distribution in ZIP Code 49925 (Ewen, MI): 41.2% Are 65 or Older](age-distribution-49925.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49925>
+- [Age Distribution in ZIP Code 49930 (Hancock, MI): 18.2% Are 65 or Older](age-distribution-49930.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49930>
+- [Age Distribution in ZIP Code 49931 (Houghton, MI): 9.0% Are 65 or Older](age-distribution-49931.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49931>
+- [Age Distribution in ZIP Code 49934 (Hubbell, MI): 36.9% Are 65 or Older](age-distribution-49934.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49934>
+- [Age Distribution in ZIP Code 49935 (Iron River, MI): 27.9% Are 65 or Older](age-distribution-49935.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49935>
+- [Age Distribution in ZIP Code 49938 (Ironwood, MI): 29.7% Are 65 or Older](age-distribution-49938.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49938>
+- [Age Distribution in ZIP Code 49945 (Lake Linden, MI): 31.4% Are 65 or Older](age-distribution-49945.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49945>
+- [Age Distribution in ZIP Code 49946 (Lanse, MI): 27.9% Are 65 or Older](age-distribution-49946.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49946>
+- [Age Distribution in ZIP Code 49947 (Marenisco, MI): 43.8% Are 65 or Older](age-distribution-49947.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49947>
+- [Age Distribution in ZIP Code 49948 (Mass City, MI): 26.3% Are 65 or Older](age-distribution-49948.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49948>
+- [Age Distribution in ZIP Code 49950 (Mohawk, MI): 46.5% Are 65 or Older](age-distribution-49950.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49950>
+- [Age Distribution in ZIP Code 49953 (Ontonagon, MI): 36.9% Are 65 or Older](age-distribution-49953.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49953>
+- [Age Distribution in ZIP Code 49958 (Pelkie, MI): 21.4% Are 65 or Older](age-distribution-49958.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49958>
+- [Age Distribution in ZIP Code 49963 (South Range, MI): 21.7% Are 65 or Older](age-distribution-49963.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49963>
+- [Age Distribution in ZIP Code 49965 (Toivola, MI): 47.1% Are 65 or Older](age-distribution-49965.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49965>
+- [Age Distribution in ZIP Code 49968 (Wakefield, MI): 26.9% Are 65 or Older](age-distribution-49968.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49968>
+- [Age Distribution in ZIP Code 49969 (Watersmeet, MI): 44.9% Are 65 or Older](age-distribution-49969.md) — source: <https://www.aptologia.com/us/studies/age-distribution/49969>
+- [Age Distribution in ZIP Code 50001 (Ackworth, IA): 24.5% Are 65 or Older](age-distribution-50001.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50001>
+- [Age Distribution in ZIP Code 50002 (Adair, IA): 13.0% Are 65 or Older](age-distribution-50002.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50002>
+- [Age Distribution in ZIP Code 50005 (Albion, IA): 26.1% Are 65 or Older](age-distribution-50005.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50005>
+- [Age Distribution in ZIP Code 50006 (Alden, IA): 20.1% Are 65 or Older](age-distribution-50006.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50006>
+- [Age Distribution in ZIP Code 50008 (Allerton, IA): 23.0% Are 65 or Older](age-distribution-50008.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50008>
+- [Age Distribution in ZIP Code 50012 (Ames, IA): 0.0% Are 65 or Older](age-distribution-50012.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50012>
+- [Age Distribution in ZIP Code 50013 (Ames, IA): 0.0% Are 65 or Older](age-distribution-50013.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50013>
+- [Age Distribution in ZIP Code 50020 (Anita, IA): 25.4% Are 65 or Older](age-distribution-50020.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50020>
+- [Age Distribution in ZIP Code 50022 (Atlantic, IA): 22.4% Are 65 or Older](age-distribution-50022.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50022>
+- [Age Distribution in ZIP Code 50025 (Audubon, IA): 23.6% Are 65 or Older](age-distribution-50025.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50025>
+- [Age Distribution in ZIP Code 50028 (Baxter, IA): 18.5% Are 65 or Older](age-distribution-50028.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50028>
+- [Age Distribution in ZIP Code 50029 (Bayard, IA): 31.0% Are 65 or Older](age-distribution-50029.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50029>
+- [Age Distribution in ZIP Code 50032 (Berwick, IA): 20.1% Are 65 or Older](age-distribution-50032.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50032>
+- [Age Distribution in ZIP Code 50044 (Bussey, IA): 16.8% Are 65 or Older](age-distribution-50044.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50044>
+- [Age Distribution in ZIP Code 50046 (Cambridge, IA): 12.9% Are 65 or Older](age-distribution-50046.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50046>
+- [Age Distribution in ZIP Code 50047 (Carlisle, IA): 12.3% Are 65 or Older](age-distribution-50047.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50047>
+- [Age Distribution in ZIP Code 50048 (Casey, IA): 25.1% Are 65 or Older](age-distribution-50048.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50048>
+- [Age Distribution in ZIP Code 50049 (Chariton, IA): 20.8% Are 65 or Older](age-distribution-50049.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50049>
+- [Age Distribution in ZIP Code 50050 (Churdan, IA): 21.1% Are 65 or Older](age-distribution-50050.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50050>
+- [Age Distribution in ZIP Code 50054 (Colfax, IA): 16.6% Are 65 or Older](age-distribution-50054.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50054>
+- [Age Distribution in ZIP Code 50055 (Collins, IA): 13.9% Are 65 or Older](age-distribution-50055.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50055>
+- [Age Distribution in ZIP Code 50056 (Colo, IA): 24.1% Are 65 or Older](age-distribution-50056.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50056>
+- [Age Distribution in ZIP Code 50058 (Coon Rapids, IA): 16.5% Are 65 or Older](age-distribution-50058.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50058>
+- [Age Distribution in ZIP Code 50060 (Corydon, IA): 30.0% Are 65 or Older](age-distribution-50060.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50060>
+- [Age Distribution in ZIP Code 50061 (Cumming, IA): 18.7% Are 65 or Older](age-distribution-50061.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50061>
+- [Age Distribution in ZIP Code 50062 (Melcher Dallas, IA): 18.3% Are 65 or Older](age-distribution-50062.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50062>
+- [Age Distribution in ZIP Code 50063 (Dallas Center, IA): 20.6% Are 65 or Older](age-distribution-50063.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50063>
+- [Age Distribution in ZIP Code 50065 (Davis City, IA): 24.2% Are 65 or Older](age-distribution-50065.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50065>
+- [Age Distribution in ZIP Code 50069 (De Soto, IA): 13.7% Are 65 or Older](age-distribution-50069.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50069>
+- [Age Distribution in ZIP Code 50070 (Dexter, IA): 16.5% Are 65 or Older](age-distribution-50070.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50070>
+- [Age Distribution in ZIP Code 50071 (Dows, IA): 25.6% Are 65 or Older](age-distribution-50071.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50071>
+- [Age Distribution in ZIP Code 50072 (Earlham, IA): 15.1% Are 65 or Older](age-distribution-50072.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50072>
+- [Age Distribution in ZIP Code 50073 (Elkhart, IA): 19.0% Are 65 or Older](age-distribution-50073.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50073>
+- [Age Distribution in ZIP Code 50075 (Ellsworth, IA): 16.5% Are 65 or Older](age-distribution-50075.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50075>
+- [Age Distribution in ZIP Code 50076 (Exira, IA): 30.1% Are 65 or Older](age-distribution-50076.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50076>
+- [Age Distribution in ZIP Code 50105 (Gilbert, IA): 15.9% Are 65 or Older](age-distribution-50105.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50105>
+- [Age Distribution in ZIP Code 50106 (Gilman, IA): 15.9% Are 65 or Older](age-distribution-50106.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50106>
+- [Age Distribution in ZIP Code 50107 (Grand Junction, IA): 19.9% Are 65 or Older](age-distribution-50107.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50107>
+- [Age Distribution in ZIP Code 50109 (Granger, IA): 16.7% Are 65 or Older](age-distribution-50109.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50109>
+- [Age Distribution in ZIP Code 50115 (Guthrie Center, IA): 24.0% Are 65 or Older](age-distribution-50115.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50115>
+- [Age Distribution in ZIP Code 50118 (Hartford, IA): 16.4% Are 65 or Older](age-distribution-50118.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50118>
+- [Age Distribution in ZIP Code 50122 (Hubbard, IA): 35.3% Are 65 or Older](age-distribution-50122.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50122>
+- [Age Distribution in ZIP Code 50123 (Humeston, IA): 25.6% Are 65 or Older](age-distribution-50123.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50123>
+- [Age Distribution in ZIP Code 50124 (Huxley, IA): 11.9% Are 65 or Older](age-distribution-50124.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50124>
+- [Age Distribution in ZIP Code 50126 (Iowa Falls, IA): 25.2% Are 65 or Older](age-distribution-50126.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50126>
+- [Age Distribution in ZIP Code 50129 (Jefferson, IA): 29.3% Are 65 or Older](age-distribution-50129.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50129>
+- [Age Distribution in ZIP Code 50130 (Jewell, IA): 16.7% Are 65 or Older](age-distribution-50130.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50130>
+- [Age Distribution in ZIP Code 50133 (Kellerton, IA): 16.5% Are 65 or Older](age-distribution-50133.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50133>
+- [Age Distribution in ZIP Code 50134 (Kelley, IA): 20.6% Are 65 or Older](age-distribution-50134.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50134>
+- [Age Distribution in ZIP Code 50135 (Kellogg, IA): 17.4% Are 65 or Older](age-distribution-50135.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50135>
+- [Age Distribution in ZIP Code 50139 (Lacona, IA): 26.0% Are 65 or Older](age-distribution-50139.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50139>
+- [Age Distribution in ZIP Code 50140 (Lamoni, IA): 18.3% Are 65 or Older](age-distribution-50140.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50140>
+- [Age Distribution in ZIP Code 50141 (Laurel, IA): 22.7% Are 65 or Older](age-distribution-50141.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50141>
+- [Age Distribution in ZIP Code 50142 (Le Grand, IA): 28.6% Are 65 or Older](age-distribution-50142.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50142>
+- [Age Distribution in ZIP Code 50143 (Leighton, IA): 10.8% Are 65 or Older](age-distribution-50143.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50143>
+- [Age Distribution in ZIP Code 50144 (Leon, IA): 22.8% Are 65 or Older](age-distribution-50144.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50144>
+- [Age Distribution in ZIP Code 50146 (Linden, IA): 6.4% Are 65 or Older](age-distribution-50146.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50146>
+- [Age Distribution in ZIP Code 50149 (Lorimor, IA): 13.0% Are 65 or Older](age-distribution-50149.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50149>
+- [Age Distribution in ZIP Code 50150 (Lovilia, IA): 21.5% Are 65 or Older](age-distribution-50150.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50150>
+- [Age Distribution in ZIP Code 50151 (Lucas, IA): 14.6% Are 65 or Older](age-distribution-50151.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50151>
+- [Age Distribution in ZIP Code 50153 (Lynnville, IA): 27.4% Are 65 or Older](age-distribution-50153.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50153>
+- [Age Distribution in ZIP Code 50156 (Madrid, IA): 23.7% Are 65 or Older](age-distribution-50156.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50156>
+- [Age Distribution in ZIP Code 50160 (Martensdale, IA): 18.3% Are 65 or Older](age-distribution-50160.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50160>
+- [Age Distribution in ZIP Code 50161 (Maxwell, IA): 16.6% Are 65 or Older](age-distribution-50161.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50161>
+- [Age Distribution in ZIP Code 50162 (Melbourne, IA): 15.7% Are 65 or Older](age-distribution-50162.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50162>
+- [Age Distribution in ZIP Code 50163 (Melcher Dallas, IA): 18.4% Are 65 or Older](age-distribution-50163.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50163>
+- [Age Distribution in ZIP Code 50164 (Menlo, IA): 28.9% Are 65 or Older](age-distribution-50164.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50164>
+- [Age Distribution in ZIP Code 50166 (Milo, IA): 13.5% Are 65 or Older](age-distribution-50166.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50166>
+- [Age Distribution in ZIP Code 50167 (Minburn, IA): 20.6% Are 65 or Older](age-distribution-50167.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50167>
+- [Age Distribution in ZIP Code 50168 (Mingo, IA): 20.9% Are 65 or Older](age-distribution-50168.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50168>
+- [Age Distribution in ZIP Code 50169 (Mitchellville, IA): 12.0% Are 65 or Older](age-distribution-50169.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50169>
+- [Age Distribution in ZIP Code 50170 (Monroe, IA): 19.9% Are 65 or Older](age-distribution-50170.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50170>
+- [Age Distribution in ZIP Code 50171 (Montezuma, IA): 26.8% Are 65 or Older](age-distribution-50171.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50171>
+- [Age Distribution in ZIP Code 50173 (Montour, IA): 26.1% Are 65 or Older](age-distribution-50173.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50173>
+- [Age Distribution in ZIP Code 50174 (Murray, IA): 11.8% Are 65 or Older](age-distribution-50174.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50174>
+- [Age Distribution in ZIP Code 50201 (Nevada, IA): 19.5% Are 65 or Older](age-distribution-50201.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50201>
+- [Age Distribution in ZIP Code 50207 (New Sharon, IA): 17.3% Are 65 or Older](age-distribution-50207.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50207>
+- [Age Distribution in ZIP Code 50210 (New Virginia, IA): 22.7% Are 65 or Older](age-distribution-50210.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50210>
+- [Age Distribution in ZIP Code 50212 (Ogden, IA): 25.2% Are 65 or Older](age-distribution-50212.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50212>
+- [Age Distribution in ZIP Code 50213 (Osceola, IA): 20.2% Are 65 or Older](age-distribution-50213.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50213>
+- [Age Distribution in ZIP Code 50214 (Otley, IA): 18.4% Are 65 or Older](age-distribution-50214.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50214>
+- [Age Distribution in ZIP Code 50216 (Panora, IA): 27.6% Are 65 or Older](age-distribution-50216.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50216>
+- [Age Distribution in ZIP Code 50217 (Paton, IA): 12.8% Are 65 or Older](age-distribution-50217.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50217>
+- [Age Distribution in ZIP Code 50220 (Perry, IA): 16.6% Are 65 or Older](age-distribution-50220.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50220>
+- [Age Distribution in ZIP Code 50225 (Pleasantville, IA): 11.4% Are 65 or Older](age-distribution-50225.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50225>
+- [Age Distribution in ZIP Code 50226 (Polk City, IA): 15.0% Are 65 or Older](age-distribution-50226.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50226>
+- [Age Distribution in ZIP Code 50228 (Prairie City, IA): 20.1% Are 65 or Older](age-distribution-50228.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50228>
+- [Age Distribution in ZIP Code 50229 (Prole, IA): 13.8% Are 65 or Older](age-distribution-50229.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50229>
+- [Age Distribution in ZIP Code 50230 (Radcliffe, IA): 17.6% Are 65 or Older](age-distribution-50230.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50230>
+- [Age Distribution in ZIP Code 50232 (Reasnor, IA): 19.3% Are 65 or Older](age-distribution-50232.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50232>
+- [Age Distribution in ZIP Code 50233 (Redfield, IA): 17.8% Are 65 or Older](age-distribution-50233.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50233>
+- [Age Distribution in ZIP Code 50234 (Rhodes, IA): 22.0% Are 65 or Older](age-distribution-50234.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50234>
+- [Age Distribution in ZIP Code 50236 (Roland, IA): 15.3% Are 65 or Older](age-distribution-50236.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50236>
+- [Age Distribution in ZIP Code 50237 (Runnells, IA): 14.3% Are 65 or Older](age-distribution-50237.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50237>
+- [Age Distribution in ZIP Code 50238 (Russell, IA): 25.0% Are 65 or Older](age-distribution-50238.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50238>
+- [Age Distribution in ZIP Code 50240 (Saint Charles, IA): 18.9% Are 65 or Older](age-distribution-50240.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50240>
+- [Age Distribution in ZIP Code 50244 (Slater, IA): 12.1% Are 65 or Older](age-distribution-50244.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50244>
+- [Age Distribution in ZIP Code 50246 (Stanhope, IA): 25.4% Are 65 or Older](age-distribution-50246.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50246>
+- [Age Distribution in ZIP Code 50247 (State Center, IA): 21.4% Are 65 or Older](age-distribution-50247.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50247>
+- [Age Distribution in ZIP Code 50248 (Story City, IA): 19.5% Are 65 or Older](age-distribution-50248.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50248>
+- [Age Distribution in ZIP Code 50249 (Stratford, IA): 35.4% Are 65 or Older](age-distribution-50249.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50249>
+- [Age Distribution in ZIP Code 50250 (Stuart, IA): 26.3% Are 65 or Older](age-distribution-50250.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50250>
+- [Age Distribution in ZIP Code 50251 (Sully, IA): 21.1% Are 65 or Older](age-distribution-50251.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50251>
+- [Age Distribution in ZIP Code 50256 (Tracy, IA): 21.3% Are 65 or Older](age-distribution-50256.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50256>
+- [Age Distribution in ZIP Code 50257 (Truro, IA): 16.3% Are 65 or Older](age-distribution-50257.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50257>
+- [Age Distribution in ZIP Code 50258 (Union, IA): 28.6% Are 65 or Older](age-distribution-50258.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50258>
+- [Age Distribution in ZIP Code 50261 (Van Meter, IA): 11.7% Are 65 or Older](age-distribution-50261.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50261>
+- [Age Distribution in ZIP Code 50264 (Weldon, IA): 16.3% Are 65 or Older](age-distribution-50264.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50264>
+- [Age Distribution in ZIP Code 50268 (What Cheer, IA): 18.4% Are 65 or Older](age-distribution-50268.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50268>
+- [Age Distribution in ZIP Code 50271 (Williams, IA): 23.2% Are 65 or Older](age-distribution-50271.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50271>
+- [Age Distribution in ZIP Code 50273 (Winterset, IA): 20.0% Are 65 or Older](age-distribution-50273.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50273>
+- [Age Distribution in ZIP Code 50275 (Woodburn, IA): 29.2% Are 65 or Older](age-distribution-50275.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50275>
+- [Age Distribution in ZIP Code 50276 (Woodward, IA): 13.0% Are 65 or Older](age-distribution-50276.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50276>
+- [Age Distribution in ZIP Code 50277 (Yale, IA): 11.7% Are 65 or Older](age-distribution-50277.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50277>
+- [Age Distribution in ZIP Code 50278 (Zearing, IA): 18.7% Are 65 or Older](age-distribution-50278.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50278>
+- [Age Distribution in ZIP Code 50321 (Des Moines, IA): 14.9% Are 65 or Older](age-distribution-50321.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50321>
+- [Age Distribution in ZIP Code 50324 (Windsor Heights, IA)](age-distribution-50324.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50324>
+- [Age Distribution in ZIP Code 50421 (Belmond, IA): 27.9% Are 65 or Older](age-distribution-50421.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50421>
+- [Age Distribution in ZIP Code 50423 (Britt, IA): 27.4% Are 65 or Older](age-distribution-50423.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50423>
+- [Age Distribution in ZIP Code 50424 (Buffalo Center, IA): 26.2% Are 65 or Older](age-distribution-50424.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50424>
+- [Age Distribution in ZIP Code 50428 (Clear Lake, IA): 27.9% Are 65 or Older](age-distribution-50428.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50428>
+- [Age Distribution in ZIP Code 50430 (Corwith, IA): 14.2% Are 65 or Older](age-distribution-50430.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50430>
+- [Age Distribution in ZIP Code 50435 (Floyd, IA): 22.9% Are 65 or Older](age-distribution-50435.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50435>
+- [Age Distribution in ZIP Code 50436 (Forest City, IA): 17.8% Are 65 or Older](age-distribution-50436.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50436>
+- [Age Distribution in ZIP Code 50438 (Garner, IA): 29.5% Are 65 or Older](age-distribution-50438.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50438>
+- [Age Distribution in ZIP Code 50441 (Hampton, IA): 22.3% Are 65 or Older](age-distribution-50441.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50441>
+- [Age Distribution in ZIP Code 50447 (Kanawha, IA): 20.9% Are 65 or Older](age-distribution-50447.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50447>
+- [Age Distribution in ZIP Code 50448 (Kensett, IA): 27.3% Are 65 or Older](age-distribution-50448.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50448>
+- [Age Distribution in ZIP Code 50449 (Klemme, IA): 11.3% Are 65 or Older](age-distribution-50449.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50449>
+- [Age Distribution in ZIP Code 50450 (Lake Mills, IA): 23.9% Are 65 or Older](age-distribution-50450.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50450>
+- [Age Distribution in ZIP Code 50452 (Latimer, IA): 17.5% Are 65 or Older](age-distribution-50452.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50452>
+- [Age Distribution in ZIP Code 50453 (Leland, IA): 14.9% Are 65 or Older](age-distribution-50453.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50453>
+- [Age Distribution in ZIP Code 50456 (Manly, IA): 20.0% Are 65 or Older](age-distribution-50456.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50456>
+- [Age Distribution in ZIP Code 50458 (Nora Springs, IA): 25.5% Are 65 or Older](age-distribution-50458.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50458>
+- [Age Distribution in ZIP Code 50459 (Northwood, IA): 21.9% Are 65 or Older](age-distribution-50459.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50459>
+- [Age Distribution in ZIP Code 50460 (Orchard, IA): 8.1% Are 65 or Older](age-distribution-50460.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50460>
+- [Age Distribution in ZIP Code 50461 (Osage, IA): 22.6% Are 65 or Older](age-distribution-50461.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50461>
+- [Age Distribution in ZIP Code 50464 (Plymouth, IA): 17.0% Are 65 or Older](age-distribution-50464.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50464>
+- [Age Distribution in ZIP Code 50466 (Riceville, IA): 19.5% Are 65 or Older](age-distribution-50466.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50466>
+- [Age Distribution in ZIP Code 50468 (Rockford, IA): 17.9% Are 65 or Older](age-distribution-50468.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50468>
+- [Age Distribution in ZIP Code 50469 (Rockwell, IA): 25.4% Are 65 or Older](age-distribution-50469.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50469>
+- [Age Distribution in ZIP Code 50471 (Rudd, IA): 16.2% Are 65 or Older](age-distribution-50471.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50471>
+- [Age Distribution in ZIP Code 50472 (Saint Ansgar, IA): 21.4% Are 65 or Older](age-distribution-50472.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50472>
+- [Age Distribution in ZIP Code 50475 (Sheffield, IA): 25.2% Are 65 or Older](age-distribution-50475.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50475>
+- [Age Distribution in ZIP Code 50476 (Stacyville, IA): 26.8% Are 65 or Older](age-distribution-50476.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50476>
+- [Age Distribution in ZIP Code 50478 (Thompson, IA): 24.0% Are 65 or Older](age-distribution-50478.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50478>
+- [Age Distribution in ZIP Code 50479 (Thornton, IA): 21.2% Are 65 or Older](age-distribution-50479.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50479>
+- [Age Distribution in ZIP Code 50480 (Titonka, IA): 26.3% Are 65 or Older](age-distribution-50480.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50480>
+- [Age Distribution in ZIP Code 50482 (Ventura, IA): 22.2% Are 65 or Older](age-distribution-50482.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50482>
+- [Age Distribution in ZIP Code 50483 (Wesley, IA): 21.3% Are 65 or Older](age-distribution-50483.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50483>
+- [Age Distribution in ZIP Code 50510 (Albert City, IA): 29.5% Are 65 or Older](age-distribution-50510.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50510>
+- [Age Distribution in ZIP Code 50511 (Algona, IA): 25.1% Are 65 or Older](age-distribution-50511.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50511>
+- [Age Distribution in ZIP Code 50514 (Armstrong, IA): 31.0% Are 65 or Older](age-distribution-50514.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50514>
+- [Age Distribution in ZIP Code 50516 (Badger, IA): 25.1% Are 65 or Older](age-distribution-50516.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50516>
+- [Age Distribution in ZIP Code 50517 (Bancroft, IA): 25.9% Are 65 or Older](age-distribution-50517.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50517>
+- [Age Distribution in ZIP Code 50519 (Bode, IA): 21.6% Are 65 or Older](age-distribution-50519.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50519>
+- [Age Distribution in ZIP Code 50522 (Burt, IA): 26.0% Are 65 or Older](age-distribution-50522.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50522>
+- [Age Distribution in ZIP Code 50523 (Callender, IA): 15.2% Are 65 or Older](age-distribution-50523.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50523>
+- [Age Distribution in ZIP Code 50525 (Clarion, IA): 22.4% Are 65 or Older](age-distribution-50525.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50525>
+- [Age Distribution in ZIP Code 50529 (Dakota City, IA): 18.9% Are 65 or Older](age-distribution-50529.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50529>
+- [Age Distribution in ZIP Code 50530 (Dayton, IA): 22.1% Are 65 or Older](age-distribution-50530.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50530>
+- [Age Distribution in ZIP Code 50532 (Duncombe, IA): 16.5% Are 65 or Older](age-distribution-50532.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50532>
+- [Age Distribution in ZIP Code 50533 (Eagle Grove, IA): 18.5% Are 65 or Older](age-distribution-50533.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50533>
+- [Age Distribution in ZIP Code 50535 (Early, IA): 14.2% Are 65 or Older](age-distribution-50535.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50535>
+- [Age Distribution in ZIP Code 50536 (Emmetsburg, IA): 24.0% Are 65 or Older](age-distribution-50536.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50536>
+- [Age Distribution in ZIP Code 50538 (Farnhamville, IA): 18.6% Are 65 or Older](age-distribution-50538.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50538>
+- [Age Distribution in ZIP Code 50540 (Fonda, IA): 20.6% Are 65 or Older](age-distribution-50540.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50540>
+- [Age Distribution in ZIP Code 50541 (Gilmore City, IA): 18.9% Are 65 or Older](age-distribution-50541.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50541>
+- [Age Distribution in ZIP Code 50542 (Goldfield, IA): 28.8% Are 65 or Older](age-distribution-50542.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50542>
+- [Age Distribution in ZIP Code 50543 (Gowrie, IA): 22.3% Are 65 or Older](age-distribution-50543.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50543>
+- [Age Distribution in ZIP Code 50544 (Harcourt, IA): 26.9% Are 65 or Older](age-distribution-50544.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50544>
+- [Age Distribution in ZIP Code 50548 (Humboldt, IA): 23.3% Are 65 or Older](age-distribution-50548.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50548>
+- [Age Distribution in ZIP Code 50554 (Laurens, IA): 24.4% Are 65 or Older](age-distribution-50554.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50554>
+- [Age Distribution in ZIP Code 50557 (Lehigh, IA): 24.1% Are 65 or Older](age-distribution-50557.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50557>
+- [Age Distribution in ZIP Code 50558 (Livermore, IA): 12.4% Are 65 or Older](age-distribution-50558.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50558>
+- [Age Distribution in ZIP Code 50560 (Lu Verne, IA): 15.0% Are 65 or Older](age-distribution-50560.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50560>
+- [Age Distribution in ZIP Code 50561 (Lytton, IA): 12.5% Are 65 or Older](age-distribution-50561.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50561>
+- [Age Distribution in ZIP Code 50563 (Manson, IA): 24.1% Are 65 or Older](age-distribution-50563.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50563>
+- [Age Distribution in ZIP Code 50568 (Newell, IA): 18.9% Are 65 or Older](age-distribution-50568.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50568>
+- [Age Distribution in ZIP Code 50569 (Otho, IA): 25.0% Are 65 or Older](age-distribution-50569.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50569>
+- [Age Distribution in ZIP Code 50574 (Pocahontas, IA): 24.4% Are 65 or Older](age-distribution-50574.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50574>
+- [Age Distribution in ZIP Code 50575 (Pomeroy, IA): 30.3% Are 65 or Older](age-distribution-50575.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50575>
+- [Age Distribution in ZIP Code 50578 (Ringsted, IA): 21.0% Are 65 or Older](age-distribution-50578.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50578>
+- [Age Distribution in ZIP Code 50579 (Rockwell City, IA): 21.2% Are 65 or Older](age-distribution-50579.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50579>
+- [Age Distribution in ZIP Code 50581 (Rolfe, IA): 20.5% Are 65 or Older](age-distribution-50581.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50581>
+- [Age Distribution in ZIP Code 50583 (Sac City, IA): 29.5% Are 65 or Older](age-distribution-50583.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50583>
+- [Age Distribution in ZIP Code 50585 (Sioux Rapids, IA): 27.8% Are 65 or Older](age-distribution-50585.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50585>
+- [Age Distribution in ZIP Code 50590 (Swea City, IA): 29.8% Are 65 or Older](age-distribution-50590.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50590>
+- [Age Distribution in ZIP Code 50595 (Webster City, IA): 20.0% Are 65 or Older](age-distribution-50595.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50595>
+- [Age Distribution in ZIP Code 50597 (West Bend, IA): 19.9% Are 65 or Older](age-distribution-50597.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50597>
+- [Age Distribution in ZIP Code 50598 (Whittemore, IA): 15.8% Are 65 or Older](age-distribution-50598.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50598>
+- [Age Distribution in ZIP Code 50601 (Ackley, IA): 24.5% Are 65 or Older](age-distribution-50601.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50601>
+- [Age Distribution in ZIP Code 50602 (Allison, IA): 28.5% Are 65 or Older](age-distribution-50602.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50602>
+- [Age Distribution in ZIP Code 50603 (Alta Vista, IA): 20.0% Are 65 or Older](age-distribution-50603.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50603>
+- [Age Distribution in ZIP Code 50604 (Aplington, IA): 21.9% Are 65 or Older](age-distribution-50604.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50604>
+- [Age Distribution in ZIP Code 50606 (Arlington, IA): 21.4% Are 65 or Older](age-distribution-50606.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50606>
+- [Age Distribution in ZIP Code 50616 (Charles City, IA): 23.6% Are 65 or Older](age-distribution-50616.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50616>
+- [Age Distribution in ZIP Code 50619 (Clarksville, IA): 17.9% Are 65 or Older](age-distribution-50619.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50619>
+- [Age Distribution in ZIP Code 50621 (Conrad, IA): 28.9% Are 65 or Older](age-distribution-50621.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50621>
+- [Age Distribution in ZIP Code 50622 (Denver, IA): 20.1% Are 65 or Older](age-distribution-50622.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50622>
+- [Age Distribution in ZIP Code 50624 (Dike, IA): 19.0% Are 65 or Older](age-distribution-50624.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50624>
+- [Age Distribution in ZIP Code 50625 (Dumont, IA): 27.6% Are 65 or Older](age-distribution-50625.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50625>
+- [Age Distribution in ZIP Code 50626 (Dunkerton, IA): 23.9% Are 65 or Older](age-distribution-50626.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50626>
+- [Age Distribution in ZIP Code 50627 (Eldora, IA): 18.7% Are 65 or Older](age-distribution-50627.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50627>
+- [Age Distribution in ZIP Code 50628 (Elma, IA): 21.3% Are 65 or Older](age-distribution-50628.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50628>
+- [Age Distribution in ZIP Code 50629 (Fairbank, IA): 16.3% Are 65 or Older](age-distribution-50629.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50629>
+- [Age Distribution in ZIP Code 50630 (Fredericksburg, IA): 28.1% Are 65 or Older](age-distribution-50630.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50630>
+- [Age Distribution in ZIP Code 50632 (Garwin, IA): 22.9% Are 65 or Older](age-distribution-50632.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50632>
+- [Age Distribution in ZIP Code 50634 (Gilbertville, IA): 21.4% Are 65 or Older](age-distribution-50634.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50634>
+- [Age Distribution in ZIP Code 50635 (Gladbrook, IA): 23.6% Are 65 or Older](age-distribution-50635.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50635>
+- [Age Distribution in ZIP Code 50636 (Greene, IA): 33.2% Are 65 or Older](age-distribution-50636.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50636>
+- [Age Distribution in ZIP Code 50638 (Grundy Center, IA): 18.5% Are 65 or Older](age-distribution-50638.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50638>
+- [Age Distribution in ZIP Code 50641 (Hazleton, IA): 13.2% Are 65 or Older](age-distribution-50641.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50641>
+- [Age Distribution in ZIP Code 50642 (Holland, IA): 16.8% Are 65 or Older](age-distribution-50642.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50642>
+- [Age Distribution in ZIP Code 50643 (Hudson, IA): 14.3% Are 65 or Older](age-distribution-50643.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50643>
+- [Age Distribution in ZIP Code 50644 (Independence, IA): 21.5% Are 65 or Older](age-distribution-50644.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50644>
+- [Age Distribution in ZIP Code 50645 (Ionia, IA): 27.2% Are 65 or Older](age-distribution-50645.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50645>
+- [Age Distribution in ZIP Code 50647 (Janesville, IA): 19.8% Are 65 or Older](age-distribution-50647.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50647>
+- [Age Distribution in ZIP Code 50648 (Jesup, IA): 16.6% Are 65 or Older](age-distribution-50648.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50648>
+- [Age Distribution in ZIP Code 50650 (Lamont, IA): 23.1% Are 65 or Older](age-distribution-50650.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50650>
+- [Age Distribution in ZIP Code 50651 (La Porte City, IA): 22.5% Are 65 or Older](age-distribution-50651.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50651>
+- [Age Distribution in ZIP Code 50655 (Maynard, IA): 14.1% Are 65 or Older](age-distribution-50655.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50655>
+- [Age Distribution in ZIP Code 50658 (Nashua, IA): 21.8% Are 65 or Older](age-distribution-50658.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50658>
+- [Age Distribution in ZIP Code 50659 (New Hampton, IA): 19.4% Are 65 or Older](age-distribution-50659.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50659>
+- [Age Distribution in ZIP Code 50660 (New Hartford, IA): 18.0% Are 65 or Older](age-distribution-50660.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50660>
+- [Age Distribution in ZIP Code 50662 (Oelwein, IA): 22.9% Are 65 or Older](age-distribution-50662.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50662>
+- [Age Distribution in ZIP Code 50665 (Parkersburg, IA): 17.7% Are 65 or Older](age-distribution-50665.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50665>
+- [Age Distribution in ZIP Code 50666 (Plainfield, IA): 26.8% Are 65 or Older](age-distribution-50666.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50666>
+- [Age Distribution in ZIP Code 50667 (Raymond, IA): 17.5% Are 65 or Older](age-distribution-50667.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50667>
+- [Age Distribution in ZIP Code 50668 (Readlyn, IA): 18.8% Are 65 or Older](age-distribution-50668.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50668>
+- [Age Distribution in ZIP Code 50669 (Reinbeck, IA): 22.3% Are 65 or Older](age-distribution-50669.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50669>
+- [Age Distribution in ZIP Code 50670 (Shell Rock, IA): 20.3% Are 65 or Older](age-distribution-50670.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50670>
+- [Age Distribution in ZIP Code 50672 (Steamboat Rock, IA): 19.1% Are 65 or Older](age-distribution-50672.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50672>
+- [Age Distribution in ZIP Code 50674 (Sumner, IA): 25.3% Are 65 or Older](age-distribution-50674.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50674>
+- [Age Distribution in ZIP Code 50675 (Traer, IA): 26.4% Are 65 or Older](age-distribution-50675.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50675>
+- [Age Distribution in ZIP Code 50676 (Tripoli, IA): 19.7% Are 65 or Older](age-distribution-50676.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50676>
+- [Age Distribution in ZIP Code 50680 (Wellsburg, IA): 26.8% Are 65 or Older](age-distribution-50680.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50680>
+- [Age Distribution in ZIP Code 50682 (Winthrop, IA): 18.5% Are 65 or Older](age-distribution-50682.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50682>
+- [Age Distribution in ZIP Code 50707 (Evansdale, IA): 19.6% Are 65 or Older](age-distribution-50707.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50707>
+- [Age Distribution in ZIP Code 50801 (Creston, IA): 19.7% Are 65 or Older](age-distribution-50801.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50801>
+- [Age Distribution in ZIP Code 50830 (Afton, IA): 20.7% Are 65 or Older](age-distribution-50830.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50830>
+- [Age Distribution in ZIP Code 50833 (Bedford, IA): 23.2% Are 65 or Older](age-distribution-50833.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50833>
+- [Age Distribution in ZIP Code 50840 (Clearfield, IA): 36.8% Are 65 or Older](age-distribution-50840.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50840>
+- [Age Distribution in ZIP Code 50841 (Corning, IA): 27.0% Are 65 or Older](age-distribution-50841.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50841>
+- [Age Distribution in ZIP Code 50843 (Cumberland, IA): 18.9% Are 65 or Older](age-distribution-50843.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50843>
+- [Age Distribution in ZIP Code 50845 (Diagonal, IA): 28.3% Are 65 or Older](age-distribution-50845.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50845>
+- [Age Distribution in ZIP Code 50846 (Fontanelle, IA): 17.5% Are 65 or Older](age-distribution-50846.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50846>
+- [Age Distribution in ZIP Code 50849 (Greenfield, IA): 24.6% Are 65 or Older](age-distribution-50849.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50849>
+- [Age Distribution in ZIP Code 50851 (Lenox, IA): 21.1% Are 65 or Older](age-distribution-50851.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50851>
+- [Age Distribution in ZIP Code 50853 (Massena, IA): 25.0% Are 65 or Older](age-distribution-50853.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50853>
+- [Age Distribution in ZIP Code 50854 (Mount Ayr, IA): 21.7% Are 65 or Older](age-distribution-50854.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50854>
+- [Age Distribution in ZIP Code 50858 (Orient, IA): 25.1% Are 65 or Older](age-distribution-50858.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50858>
+- [Age Distribution in ZIP Code 50859 (Prescott, IA): 12.0% Are 65 or Older](age-distribution-50859.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50859>
+- [Age Distribution in ZIP Code 50864 (Villisca, IA): 31.0% Are 65 or Older](age-distribution-50864.md) — source: <https://www.aptologia.com/us/studies/age-distribution/50864>
+- [Age Distribution in ZIP Code 51001 (Akron, IA): 29.2% Are 65 or Older](age-distribution-51001.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51001>
+- [Age Distribution in ZIP Code 51002 (Alta, IA): 13.1% Are 65 or Older](age-distribution-51002.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51002>
+- [Age Distribution in ZIP Code 51003 (Alton, IA): 12.6% Are 65 or Older](age-distribution-51003.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51003>
+- [Age Distribution in ZIP Code 51004 (Anthon, IA): 27.9% Are 65 or Older](age-distribution-51004.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51004>
+- [Age Distribution in ZIP Code 51005 (Aurelia, IA): 24.0% Are 65 or Older](age-distribution-51005.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51005>
+- [Age Distribution in ZIP Code 51006 (Battle Creek, IA): 16.5% Are 65 or Older](age-distribution-51006.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51006>
+- [Age Distribution in ZIP Code 51007 (Bronson, IA): 16.5% Are 65 or Older](age-distribution-51007.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51007>
+- [Age Distribution in ZIP Code 51012 (Cherokee, IA): 23.4% Are 65 or Older](age-distribution-51012.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51012>
+- [Age Distribution in ZIP Code 51014 (Cleghorn, IA): 32.2% Are 65 or Older](age-distribution-51014.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51014>
+- [Age Distribution in ZIP Code 51016 (Correctionville, IA)](age-distribution-51016.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51016>
+- [Age Distribution in ZIP Code 51018 (Cushing, IA): 31.0% Are 65 or Older](age-distribution-51018.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51018>
+- [Age Distribution in ZIP Code 51020 (Galva, IA): 10.1% Are 65 or Older](age-distribution-51020.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51020>
+- [Age Distribution in ZIP Code 51022 (Granville, IA): 30.8% Are 65 or Older](age-distribution-51022.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51022>
+- [Age Distribution in ZIP Code 51023 (Hawarden, IA): 16.3% Are 65 or Older](age-distribution-51023.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51023>
+- [Age Distribution in ZIP Code 51024 (Hinton, IA): 18.8% Are 65 or Older](age-distribution-51024.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51024>
+- [Age Distribution in ZIP Code 51025 (Holstein, IA): 22.1% Are 65 or Older](age-distribution-51025.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51025>
+- [Age Distribution in ZIP Code 51026 (Hornick, IA): 18.9% Are 65 or Older](age-distribution-51026.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51026>
+- [Age Distribution in ZIP Code 51027 (Ireton, IA): 10.3% Are 65 or Older](age-distribution-51027.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51027>
+- [Age Distribution in ZIP Code 51028 (Kingsley, IA): 20.4% Are 65 or Older](age-distribution-51028.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51028>
+- [Age Distribution in ZIP Code 51030 (Lawton, IA): 25.2% Are 65 or Older](age-distribution-51030.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51030>
+- [Age Distribution in ZIP Code 51034 (Mapleton, IA): 26.5% Are 65 or Older](age-distribution-51034.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51034>
+- [Age Distribution in ZIP Code 51035 (Marcus, IA): 26.6% Are 65 or Older](age-distribution-51035.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51035>
+- [Age Distribution in ZIP Code 51038 (Merrill, IA): 17.3% Are 65 or Older](age-distribution-51038.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51038>
+- [Age Distribution in ZIP Code 51039 (Moville, IA): 22.6% Are 65 or Older](age-distribution-51039.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51039>
+- [Age Distribution in ZIP Code 51040 (Onawa, IA): 22.1% Are 65 or Older](age-distribution-51040.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51040>
+- [Age Distribution in ZIP Code 51041 (Orange City, IA): 16.9% Are 65 or Older](age-distribution-51041.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51041>
+- [Age Distribution in ZIP Code 51046 (Paullina, IA): 21.9% Are 65 or Older](age-distribution-51046.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51046>
+- [Age Distribution in ZIP Code 51047 (Peterson, IA): 22.9% Are 65 or Older](age-distribution-51047.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51047>
+- [Age Distribution in ZIP Code 51050 (Remsen, IA): 23.1% Are 65 or Older](age-distribution-51050.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51050>
+- [Age Distribution in ZIP Code 51052 (Salix, IA): 33.9% Are 65 or Older](age-distribution-51052.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51052>
+- [Age Distribution in ZIP Code 51053 (Schaller, IA): 15.3% Are 65 or Older](age-distribution-51053.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51053>
+- [Age Distribution in ZIP Code 51054 (Sergeant Bluff, IA): 13.1% Are 65 or Older](age-distribution-51054.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51054>
+- [Age Distribution in ZIP Code 51055 (Sloan, IA): 19.3% Are 65 or Older](age-distribution-51055.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51055>
+- [Age Distribution in ZIP Code 51058 (Sutherland, IA): 21.0% Are 65 or Older](age-distribution-51058.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51058>
+- [Age Distribution in ZIP Code 51060 (Ute, IA): 23.7% Are 65 or Older](age-distribution-51060.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51060>
+- [Age Distribution in ZIP Code 51062 (Westfield, IA): 11.1% Are 65 or Older](age-distribution-51062.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51062>
+- [Age Distribution in ZIP Code 51063 (Whiting, IA): 24.9% Are 65 or Older](age-distribution-51063.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51063>
+- [Age Distribution in ZIP Code 51101 (Sioux City, IA): 17.2% Are 65 or Older](age-distribution-51101.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51101>
+- [Age Distribution in ZIP Code 51108 (Sioux City, IA): 16.8% Are 65 or Older](age-distribution-51108.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51108>
+- [Age Distribution in ZIP Code 51109 (Sioux City, IA): 17.8% Are 65 or Older](age-distribution-51109.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51109>
+- [Age Distribution in ZIP Code 51201 (Sheldon, IA): 17.2% Are 65 or Older](age-distribution-51201.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51201>
+- [Age Distribution in ZIP Code 51231 (Archer, IA): 5.9% Are 65 or Older](age-distribution-51231.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51231>
+- [Age Distribution in ZIP Code 51232 (Ashton, IA): 33.0% Are 65 or Older](age-distribution-51232.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51232>
+- [Age Distribution in ZIP Code 51234 (Boyden, IA): 12.4% Are 65 or Older](age-distribution-51234.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51234>
+- [Age Distribution in ZIP Code 51235 (Doon, IA): 13.9% Are 65 or Older](age-distribution-51235.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51235>
+- [Age Distribution in ZIP Code 51237 (George, IA): 26.8% Are 65 or Older](age-distribution-51237.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51237>
+- [Age Distribution in ZIP Code 51238 (Hospers, IA): 18.2% Are 65 or Older](age-distribution-51238.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51238>
+- [Age Distribution in ZIP Code 51239 (Hull, IA): 15.8% Are 65 or Older](age-distribution-51239.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51239>
+- [Age Distribution in ZIP Code 51240 (Inwood, IA): 19.6% Are 65 or Older](age-distribution-51240.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51240>
+- [Age Distribution in ZIP Code 51241 (Larchwood, IA): 17.5% Are 65 or Older](age-distribution-51241.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51241>
+- [Age Distribution in ZIP Code 51243 (Little Rock, IA): 20.7% Are 65 or Older](age-distribution-51243.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51243>
+- [Age Distribution in ZIP Code 51245 (Primghar, IA): 15.7% Are 65 or Older](age-distribution-51245.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51245>
+- [Age Distribution in ZIP Code 51246 (Rock Rapids, IA): 17.1% Are 65 or Older](age-distribution-51246.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51246>
+- [Age Distribution in ZIP Code 51247 (Rock Valley, IA): 19.4% Are 65 or Older](age-distribution-51247.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51247>
+- [Age Distribution in ZIP Code 51248 (Sanborn, IA): 36.4% Are 65 or Older](age-distribution-51248.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51248>
+- [Age Distribution in ZIP Code 51249 (Sibley, IA): 20.3% Are 65 or Older](age-distribution-51249.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51249>
+- [Age Distribution in ZIP Code 51331 (Arnolds Park, IA): 49.1% Are 65 or Older](age-distribution-51331.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51331>
+- [Age Distribution in ZIP Code 51334 (Estherville, IA): 22.9% Are 65 or Older](age-distribution-51334.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51334>
+- [Age Distribution in ZIP Code 51338 (Everly, IA): 23.9% Are 65 or Older](age-distribution-51338.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51338>
+- [Age Distribution in ZIP Code 51342 (Graettinger, IA): 14.2% Are 65 or Older](age-distribution-51342.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51342>
+- [Age Distribution in ZIP Code 51346 (Hartley, IA): 23.8% Are 65 or Older](age-distribution-51346.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51346>
+- [Age Distribution in ZIP Code 51347 (Lake Park, IA): 24.2% Are 65 or Older](age-distribution-51347.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51347>
+- [Age Distribution in ZIP Code 51351 (Milford, IA): 27.0% Are 65 or Older](age-distribution-51351.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51351>
+- [Age Distribution in ZIP Code 51354 (Ocheyedan, IA): 27.9% Are 65 or Older](age-distribution-51354.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51354>
+- [Age Distribution in ZIP Code 51355 (Okoboji, IA): 39.6% Are 65 or Older](age-distribution-51355.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51355>
+- [Age Distribution in ZIP Code 51357 (Royal, IA): 12.9% Are 65 or Older](age-distribution-51357.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51357>
+- [Age Distribution in ZIP Code 51358 (Ruthven, IA): 26.8% Are 65 or Older](age-distribution-51358.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51358>
+- [Age Distribution in ZIP Code 51360 (Spirit Lake, IA): 27.0% Are 65 or Older](age-distribution-51360.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51360>
+- [Age Distribution in ZIP Code 51364 (Terril, IA): 14.8% Are 65 or Older](age-distribution-51364.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51364>
+- [Age Distribution in ZIP Code 51430 (Arcadia, IA): 13.2% Are 65 or Older](age-distribution-51430.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51430>
+- [Age Distribution in ZIP Code 51433 (Auburn, IA): 15.5% Are 65 or Older](age-distribution-51433.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51433>
+- [Age Distribution in ZIP Code 51436 (Breda, IA): 10.8% Are 65 or Older](age-distribution-51436.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51436>
+- [Age Distribution in ZIP Code 51439 (Charter Oak, IA): 35.3% Are 65 or Older](age-distribution-51439.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51439>
+- [Age Distribution in ZIP Code 51442 (Denison, IA): 14.3% Are 65 or Older](age-distribution-51442.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51442>
+- [Age Distribution in ZIP Code 51443 (Glidden, IA): 18.8% Are 65 or Older](age-distribution-51443.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51443>
+- [Age Distribution in ZIP Code 51445 (Ida Grove, IA): 24.5% Are 65 or Older](age-distribution-51445.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51445>
+- [Age Distribution in ZIP Code 51448 (Kiron, IA): 34.3% Are 65 or Older](age-distribution-51448.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51448>
+- [Age Distribution in ZIP Code 51449 (Lake City, IA): 29.5% Are 65 or Older](age-distribution-51449.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51449>
+- [Age Distribution in ZIP Code 51450 (Lake View, IA): 33.7% Are 65 or Older](age-distribution-51450.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51450>
+- [Age Distribution in ZIP Code 51453 (Lohrville, IA): 16.2% Are 65 or Older](age-distribution-51453.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51453>
+- [Age Distribution in ZIP Code 51454 (Manilla, IA): 21.1% Are 65 or Older](age-distribution-51454.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51454>
+- [Age Distribution in ZIP Code 51455 (Manning, IA): 21.3% Are 65 or Older](age-distribution-51455.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51455>
+- [Age Distribution in ZIP Code 51458 (Odebolt, IA): 21.6% Are 65 or Older](age-distribution-51458.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51458>
+- [Age Distribution in ZIP Code 51461 (Schleswig, IA): 20.0% Are 65 or Older](age-distribution-51461.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51461>
+- [Age Distribution in ZIP Code 51462 (Scranton, IA): 19.8% Are 65 or Older](age-distribution-51462.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51462>
+- [Age Distribution in ZIP Code 51465 (Vail, IA): 16.8% Are 65 or Older](age-distribution-51465.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51465>
+- [Age Distribution in ZIP Code 51466 (Wall Lake, IA): 30.0% Are 65 or Older](age-distribution-51466.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51466>
+- [Age Distribution in ZIP Code 51467 (Westside, IA): 19.8% Are 65 or Older](age-distribution-51467.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51467>
+- [Age Distribution in ZIP Code 51510 (Carter Lake, IA): 17.3% Are 65 or Older](age-distribution-51510.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51510>
+- [Age Distribution in ZIP Code 51521 (Avoca, IA): 26.5% Are 65 or Older](age-distribution-51521.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51521>
+- [Age Distribution in ZIP Code 51525 (Carson, IA): 26.6% Are 65 or Older](age-distribution-51525.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51525>
+- [Age Distribution in ZIP Code 51526 (Crescent, IA): 20.1% Are 65 or Older](age-distribution-51526.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51526>
+- [Age Distribution in ZIP Code 51528 (Dow City, IA): 23.3% Are 65 or Older](age-distribution-51528.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51528>
+- [Age Distribution in ZIP Code 51529 (Dunlap, IA): 30.0% Are 65 or Older](age-distribution-51529.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51529>
+- [Age Distribution in ZIP Code 51530 (Earling, IA): 23.1% Are 65 or Older](age-distribution-51530.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51530>
+- [Age Distribution in ZIP Code 51531 (Elk Horn, IA): 22.3% Are 65 or Older](age-distribution-51531.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51531>
+- [Age Distribution in ZIP Code 51532 (Elliott, IA): 24.1% Are 65 or Older](age-distribution-51532.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51532>
+- [Age Distribution in ZIP Code 51533 (Emerson, IA): 18.6% Are 65 or Older](age-distribution-51533.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51533>
+- [Age Distribution in ZIP Code 51534 (Glenwood, IA): 21.3% Are 65 or Older](age-distribution-51534.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51534>
+- [Age Distribution in ZIP Code 51535 (Griswold, IA): 26.3% Are 65 or Older](age-distribution-51535.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51535>
+- [Age Distribution in ZIP Code 51536 (Hancock, IA): 22.2% Are 65 or Older](age-distribution-51536.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51536>
+- [Age Distribution in ZIP Code 51537 (Harlan, IA): 23.4% Are 65 or Older](age-distribution-51537.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51537>
+- [Age Distribution in ZIP Code 51542 (Honey Creek, IA): 30.4% Are 65 or Older](age-distribution-51542.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51542>
+- [Age Distribution in ZIP Code 51544 (Lewis, IA): 20.8% Are 65 or Older](age-distribution-51544.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51544>
+- [Age Distribution in ZIP Code 51546 (Logan, IA): 16.5% Are 65 or Older](age-distribution-51546.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51546>
+- [Age Distribution in ZIP Code 51551 (Malvern, IA): 16.2% Are 65 or Older](age-distribution-51551.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51551>
+- [Age Distribution in ZIP Code 51553 (Minden, IA): 13.5% Are 65 or Older](age-distribution-51553.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51553>
+- [Age Distribution in ZIP Code 51555 (Missouri Valley, IA)](age-distribution-51555.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51555>
+- [Age Distribution in ZIP Code 51557 (Mondamin, IA): 19.2% Are 65 or Older](age-distribution-51557.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51557>
+- [Age Distribution in ZIP Code 51558 (Moorhead, IA): 16.8% Are 65 or Older](age-distribution-51558.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51558>
+- [Age Distribution in ZIP Code 51559 (Neola, IA): 18.0% Are 65 or Older](age-distribution-51559.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51559>
+- [Age Distribution in ZIP Code 51560 (Oakland, IA): 21.6% Are 65 or Older](age-distribution-51560.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51560>
+- [Age Distribution in ZIP Code 51561 (Pacific Junction, IA)](age-distribution-51561.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51561>
+- [Age Distribution in ZIP Code 51562 (Panama, IA): 19.4% Are 65 or Older](age-distribution-51562.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51562>
+- [Age Distribution in ZIP Code 51563 (Persia, IA): 24.0% Are 65 or Older](age-distribution-51563.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51563>
+- [Age Distribution in ZIP Code 51564 (Pisgah, IA): 15.8% Are 65 or Older](age-distribution-51564.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51564>
+- [Age Distribution in ZIP Code 51565 (Portsmouth, IA): 27.3% Are 65 or Older](age-distribution-51565.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51565>
+- [Age Distribution in ZIP Code 51566 (Red Oak, IA): 20.7% Are 65 or Older](age-distribution-51566.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51566>
+- [Age Distribution in ZIP Code 51570 (Shelby, IA): 18.9% Are 65 or Older](age-distribution-51570.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51570>
+- [Age Distribution in ZIP Code 51571 (Silver City, IA): 15.5% Are 65 or Older](age-distribution-51571.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51571>
+- [Age Distribution in ZIP Code 51573 (Stanton, IA): 28.8% Are 65 or Older](age-distribution-51573.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51573>
+- [Age Distribution in ZIP Code 51575 (Treynor, IA): 18.2% Are 65 or Older](age-distribution-51575.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51575>
+- [Age Distribution in ZIP Code 51576 (Underwood, IA): 15.0% Are 65 or Older](age-distribution-51576.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51576>
+- [Age Distribution in ZIP Code 51577 (Walnut, IA): 49.8% Are 65 or Older](age-distribution-51577.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51577>
+- [Age Distribution in ZIP Code 51579 (Woodbine, IA): 17.5% Are 65 or Older](age-distribution-51579.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51579>
+- [Age Distribution in ZIP Code 51601 (Shenandoah, IA): 26.0% Are 65 or Older](age-distribution-51601.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51601>
+- [Age Distribution in ZIP Code 51632 (Clarinda, IA): 23.9% Are 65 or Older](age-distribution-51632.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51632>
+- [Age Distribution in ZIP Code 51638 (Essex, IA): 24.4% Are 65 or Older](age-distribution-51638.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51638>
+- [Age Distribution in ZIP Code 51639 (Farragut, IA): 15.5% Are 65 or Older](age-distribution-51639.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51639>
+- [Age Distribution in ZIP Code 51640 (Hamburg, IA): 22.7% Are 65 or Older](age-distribution-51640.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51640>
+- [Age Distribution in ZIP Code 51646 (New Market, IA): 20.1% Are 65 or Older](age-distribution-51646.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51646>
+- [Age Distribution in ZIP Code 51652 (Sidney, IA): 22.5% Are 65 or Older](age-distribution-51652.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51652>
+- [Age Distribution in ZIP Code 51653 (Tabor, IA): 21.9% Are 65 or Older](age-distribution-51653.md) — source: <https://www.aptologia.com/us/studies/age-distribution/51653>
+- [Age Distribution in ZIP Code 52031 (Bellevue, IA): 21.8% Are 65 or Older](age-distribution-52031.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52031>
+- [Age Distribution in ZIP Code 52032 (Bernard, IA): 19.9% Are 65 or Older](age-distribution-52032.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52032>
+- [Age Distribution in ZIP Code 52033 (Cascade, IA): 21.3% Are 65 or Older](age-distribution-52033.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52033>
+- [Age Distribution in ZIP Code 52035 (Colesburg, IA): 21.0% Are 65 or Older](age-distribution-52035.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52035>
+- [Age Distribution in ZIP Code 52037 (Delmar, IA): 22.4% Are 65 or Older](age-distribution-52037.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52037>
+- [Age Distribution in ZIP Code 52039 (Durango, IA): 24.7% Are 65 or Older](age-distribution-52039.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52039>
+- [Age Distribution in ZIP Code 52040 (Dyersville, IA): 15.5% Are 65 or Older](age-distribution-52040.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52040>
+- [Age Distribution in ZIP Code 52041 (Earlville, IA): 18.3% Are 65 or Older](age-distribution-52041.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52041>
+- [Age Distribution in ZIP Code 52042 (Edgewood, IA): 24.7% Are 65 or Older](age-distribution-52042.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52042>
+- [Age Distribution in ZIP Code 52043 (Elkader, IA): 25.3% Are 65 or Older](age-distribution-52043.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52043>
+- [Age Distribution in ZIP Code 52045 (Epworth, IA): 13.8% Are 65 or Older](age-distribution-52045.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52045>
+- [Age Distribution in ZIP Code 52046 (Farley, IA): 13.6% Are 65 or Older](age-distribution-52046.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52046>
+- [Age Distribution in ZIP Code 52049 (Garnavillo, IA): 27.6% Are 65 or Older](age-distribution-52049.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52049>
+- [Age Distribution in ZIP Code 52052 (Guttenberg, IA): 28.3% Are 65 or Older](age-distribution-52052.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52052>
+- [Age Distribution in ZIP Code 52053 (Holy Cross, IA): 25.0% Are 65 or Older](age-distribution-52053.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52053>
+- [Age Distribution in ZIP Code 52054 (La Motte, IA): 29.7% Are 65 or Older](age-distribution-52054.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52054>
+- [Age Distribution in ZIP Code 52057 (Manchester, IA): 21.7% Are 65 or Older](age-distribution-52057.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52057>
+- [Age Distribution in ZIP Code 52060 (Maquoketa, IA): 23.2% Are 65 or Older](age-distribution-52060.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52060>
+- [Age Distribution in ZIP Code 52064 (Miles, IA): 16.5% Are 65 or Older](age-distribution-52064.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52064>
+- [Age Distribution in ZIP Code 52065 (New Vienna, IA): 18.0% Are 65 or Older](age-distribution-52065.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52065>
+- [Age Distribution in ZIP Code 52068 (Peosta, IA): 14.4% Are 65 or Older](age-distribution-52068.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52068>
+- [Age Distribution in ZIP Code 52069 (Preston, IA): 18.8% Are 65 or Older](age-distribution-52069.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52069>
+- [Age Distribution in ZIP Code 52070 (Sabula, IA): 30.0% Are 65 or Older](age-distribution-52070.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52070>
+- [Age Distribution in ZIP Code 52073 (Sherrill, IA): 19.0% Are 65 or Older](age-distribution-52073.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52073>
+- [Age Distribution in ZIP Code 52076 (Strawberry Point, IA)](age-distribution-52076.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52076>
+- [Age Distribution in ZIP Code 52078 (Worthington, IA): 12.6% Are 65 or Older](age-distribution-52078.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52078>
+- [Age Distribution in ZIP Code 52079 (Zwingle, IA): 19.4% Are 65 or Older](age-distribution-52079.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52079>
+- [Age Distribution in ZIP Code 52132 (Calmar, IA): 15.5% Are 65 or Older](age-distribution-52132.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52132>
+- [Age Distribution in ZIP Code 52133 (Castalia, IA): 15.8% Are 65 or Older](age-distribution-52133.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52133>
+- [Age Distribution in ZIP Code 52135 (Clermont, IA): 24.0% Are 65 or Older](age-distribution-52135.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52135>
+- [Age Distribution in ZIP Code 52136 (Cresco, IA): 23.2% Are 65 or Older](age-distribution-52136.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52136>
+- [Age Distribution in ZIP Code 52140 (Dorchester, IA): 24.9% Are 65 or Older](age-distribution-52140.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52140>
+- [Age Distribution in ZIP Code 52141 (Elgin, IA): 34.4% Are 65 or Older](age-distribution-52141.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52141>
+- [Age Distribution in ZIP Code 52142 (Fayette, IA): 17.2% Are 65 or Older](age-distribution-52142.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52142>
+- [Age Distribution in ZIP Code 52144 (Fort Atkinson, IA): 17.7% Are 65 or Older](age-distribution-52144.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52144>
+- [Age Distribution in ZIP Code 52146 (Harpers Ferry, IA): 45.3% Are 65 or Older](age-distribution-52146.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52146>
+- [Age Distribution in ZIP Code 52147 (Hawkeye, IA): 30.3% Are 65 or Older](age-distribution-52147.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52147>
+- [Age Distribution in ZIP Code 52151 (Lansing, IA): 30.9% Are 65 or Older](age-distribution-52151.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52151>
+- [Age Distribution in ZIP Code 52154 (Lawler, IA): 36.8% Are 65 or Older](age-distribution-52154.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52154>
+- [Age Distribution in ZIP Code 52155 (Lime Springs, IA): 20.3% Are 65 or Older](age-distribution-52155.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52155>
+- [Age Distribution in ZIP Code 52156 (Luana, IA): 11.1% Are 65 or Older](age-distribution-52156.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52156>
+- [Age Distribution in ZIP Code 52157 (Mc Gregor, IA): 34.3% Are 65 or Older](age-distribution-52157.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52157>
+- [Age Distribution in ZIP Code 52159 (Monona, IA): 22.0% Are 65 or Older](age-distribution-52159.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52159>
+- [Age Distribution in ZIP Code 52160 (New Albin, IA): 18.8% Are 65 or Older](age-distribution-52160.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52160>
+- [Age Distribution in ZIP Code 52161 (Ossian, IA): 20.5% Are 65 or Older](age-distribution-52161.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52161>
+- [Age Distribution in ZIP Code 52162 (Postville, IA): 13.9% Are 65 or Older](age-distribution-52162.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52162>
+- [Age Distribution in ZIP Code 52165 (Ridgeway, IA): 18.9% Are 65 or Older](age-distribution-52165.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52165>
+- [Age Distribution in ZIP Code 52170 (Waterville, IA): 27.4% Are 65 or Older](age-distribution-52170.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52170>
+- [Age Distribution in ZIP Code 52171 (Waucoma, IA): 22.1% Are 65 or Older](age-distribution-52171.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52171>
+- [Age Distribution in ZIP Code 52172 (Waukon, IA): 25.0% Are 65 or Older](age-distribution-52172.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52172>
+- [Age Distribution in ZIP Code 52175 (West Union, IA): 23.2% Are 65 or Older](age-distribution-52175.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52175>
+- [Age Distribution in ZIP Code 52201 (Ainsworth, IA): 19.1% Are 65 or Older](age-distribution-52201.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52201>
+- [Age Distribution in ZIP Code 52202 (Alburnett, IA): 22.1% Are 65 or Older](age-distribution-52202.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52202>
+- [Age Distribution in ZIP Code 52203 (Amana, IA): 20.6% Are 65 or Older](age-distribution-52203.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52203>
+- [Age Distribution in ZIP Code 52205 (Anamosa, IA): 20.1% Are 65 or Older](age-distribution-52205.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52205>
+- [Age Distribution in ZIP Code 52206 (Atkins, IA): 14.6% Are 65 or Older](age-distribution-52206.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52206>
+- [Age Distribution in ZIP Code 52208 (Belle Plaine, IA): 24.0% Are 65 or Older](age-distribution-52208.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52208>
+- [Age Distribution in ZIP Code 52209 (Blairstown, IA): 15.8% Are 65 or Older](age-distribution-52209.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52209>
+- [Age Distribution in ZIP Code 52210 (Brandon, IA): 18.1% Are 65 or Older](age-distribution-52210.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52210>
+- [Age Distribution in ZIP Code 52211 (Brooklyn, IA): 17.5% Are 65 or Older](age-distribution-52211.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52211>
+- [Age Distribution in ZIP Code 52212 (Center Junction, IA)](age-distribution-52212.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52212>
+- [Age Distribution in ZIP Code 52213 (Center Point, IA): 16.3% Are 65 or Older](age-distribution-52213.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52213>
+- [Age Distribution in ZIP Code 52214 (Central City, IA): 20.1% Are 65 or Older](age-distribution-52214.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52214>
+- [Age Distribution in ZIP Code 52215 (Chelsea, IA): 17.4% Are 65 or Older](age-distribution-52215.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52215>
+- [Age Distribution in ZIP Code 52216 (Clarence, IA): 19.7% Are 65 or Older](age-distribution-52216.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52216>
+- [Age Distribution in ZIP Code 52217 (Clutier, IA): 13.4% Are 65 or Older](age-distribution-52217.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52217>
+- [Age Distribution in ZIP Code 52218 (Coggon, IA): 18.0% Are 65 or Older](age-distribution-52218.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52218>
+- [Age Distribution in ZIP Code 52222 (Deep River, IA): 25.5% Are 65 or Older](age-distribution-52222.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52222>
+- [Age Distribution in ZIP Code 52223 (Delhi, IA): 32.4% Are 65 or Older](age-distribution-52223.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52223>
+- [Age Distribution in ZIP Code 52224 (Dysart, IA): 23.6% Are 65 or Older](age-distribution-52224.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52224>
+- [Age Distribution in ZIP Code 52227 (Ely, IA): 14.2% Are 65 or Older](age-distribution-52227.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52227>
+- [Age Distribution in ZIP Code 52228 (Fairfax, IA): 14.0% Are 65 or Older](age-distribution-52228.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52228>
+- [Age Distribution in ZIP Code 52229 (Garrison, IA): 14.9% Are 65 or Older](age-distribution-52229.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52229>
+- [Age Distribution in ZIP Code 52231 (Harper, IA): 21.3% Are 65 or Older](age-distribution-52231.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52231>
+- [Age Distribution in ZIP Code 52233 (Hiawatha, IA): 15.3% Are 65 or Older](age-distribution-52233.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52233>
+- [Age Distribution in ZIP Code 52235 (Hills, IA): 20.5% Are 65 or Older](age-distribution-52235.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52235>
+- [Age Distribution in ZIP Code 52236 (Homestead, IA): 27.3% Are 65 or Older](age-distribution-52236.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52236>
+- [Age Distribution in ZIP Code 52237 (Hopkinton, IA): 15.1% Are 65 or Older](age-distribution-52237.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52237>
+- [Age Distribution in ZIP Code 52242 (Iowa City, IA): 0.4% Are 65 or Older](age-distribution-52242.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52242>
+- [Age Distribution in ZIP Code 52247 (Kalona, IA): 18.1% Are 65 or Older](age-distribution-52247.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52247>
+- [Age Distribution in ZIP Code 52248 (Keota, IA): 32.4% Are 65 or Older](age-distribution-52248.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52248>
+- [Age Distribution in ZIP Code 52249 (Keystone, IA): 26.5% Are 65 or Older](age-distribution-52249.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52249>
+- [Age Distribution in ZIP Code 52251 (Ladora, IA): 13.2% Are 65 or Older](age-distribution-52251.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52251>
+- [Age Distribution in ZIP Code 52253 (Lisbon, IA): 21.6% Are 65 or Older](age-distribution-52253.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52253>
+- [Age Distribution in ZIP Code 52254 (Lost Nation, IA): 15.9% Are 65 or Older](age-distribution-52254.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52254>
+- [Age Distribution in ZIP Code 52255 (Lowden, IA): 23.9% Are 65 or Older](age-distribution-52255.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52255>
+- [Age Distribution in ZIP Code 52301 (Marengo, IA): 22.2% Are 65 or Older](age-distribution-52301.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52301>
+- [Age Distribution in ZIP Code 52305 (Martelle, IA): 7.6% Are 65 or Older](age-distribution-52305.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52305>
+- [Age Distribution in ZIP Code 52306 (Mechanicsville, IA): 18.8% Are 65 or Older](age-distribution-52306.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52306>
+- [Age Distribution in ZIP Code 52310 (Monticello, IA): 23.2% Are 65 or Older](age-distribution-52310.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52310>
+- [Age Distribution in ZIP Code 52314 (Mount Vernon, IA): 13.8% Are 65 or Older](age-distribution-52314.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52314>
+- [Age Distribution in ZIP Code 52315 (Newhall, IA): 21.1% Are 65 or Older](age-distribution-52315.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52315>
+- [Age Distribution in ZIP Code 52316 (North English, IA): 22.5% Are 65 or Older](age-distribution-52316.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52316>
+- [Age Distribution in ZIP Code 52318 (Norway, IA): 18.1% Are 65 or Older](age-distribution-52318.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52318>
+- [Age Distribution in ZIP Code 52320 (Olin, IA): 15.6% Are 65 or Older](age-distribution-52320.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52320>
+- [Age Distribution in ZIP Code 52322 (Oxford, IA): 12.8% Are 65 or Older](age-distribution-52322.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52322>
+- [Age Distribution in ZIP Code 52323 (Oxford Junction, IA)](age-distribution-52323.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52323>
+- [Age Distribution in ZIP Code 52324 (Palo, IA): 13.4% Are 65 or Older](age-distribution-52324.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52324>
+- [Age Distribution in ZIP Code 52326 (Quasqueton, IA): 19.9% Are 65 or Older](age-distribution-52326.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52326>
+- [Age Distribution in ZIP Code 52327 (Riverside, IA): 17.0% Are 65 or Older](age-distribution-52327.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52327>
+- [Age Distribution in ZIP Code 52328 (Robins, IA): 14.5% Are 65 or Older](age-distribution-52328.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52328>
+- [Age Distribution in ZIP Code 52329 (Rowley, IA): 29.7% Are 65 or Older](age-distribution-52329.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52329>
+- [Age Distribution in ZIP Code 52330 (Ryan, IA): 11.3% Are 65 or Older](age-distribution-52330.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52330>
+- [Age Distribution in ZIP Code 52332 (Shellsburg, IA): 19.2% Are 65 or Older](age-distribution-52332.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52332>
+- [Age Distribution in ZIP Code 52333 (Solon, IA): 19.9% Are 65 or Older](age-distribution-52333.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52333>
+- [Age Distribution in ZIP Code 52335 (South English, IA): 23.4% Are 65 or Older](age-distribution-52335.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52335>
+- [Age Distribution in ZIP Code 52336 (Springville, IA): 22.0% Are 65 or Older](age-distribution-52336.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52336>
+- [Age Distribution in ZIP Code 52337 (Stanwood, IA): 16.9% Are 65 or Older](age-distribution-52337.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52337>
+- [Age Distribution in ZIP Code 52338 (Swisher, IA): 17.8% Are 65 or Older](age-distribution-52338.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52338>
+- [Age Distribution in ZIP Code 52339 (Tama, IA): 18.5% Are 65 or Older](age-distribution-52339.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52339>
+- [Age Distribution in ZIP Code 52340 (Tiffin, IA): 9.9% Are 65 or Older](age-distribution-52340.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52340>
+- [Age Distribution in ZIP Code 52341 (Toddville, IA): 21.7% Are 65 or Older](age-distribution-52341.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52341>
+- [Age Distribution in ZIP Code 52342 (Toledo, IA): 22.6% Are 65 or Older](age-distribution-52342.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52342>
+- [Age Distribution in ZIP Code 52345 (Urbana, IA): 9.9% Are 65 or Older](age-distribution-52345.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52345>
+- [Age Distribution in ZIP Code 52346 (Van Horne, IA): 18.1% Are 65 or Older](age-distribution-52346.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52346>
+- [Age Distribution in ZIP Code 52347 (Victor, IA): 16.8% Are 65 or Older](age-distribution-52347.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52347>
+- [Age Distribution in ZIP Code 52349 (Vinton, IA): 21.6% Are 65 or Older](age-distribution-52349.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52349>
+- [Age Distribution in ZIP Code 52351 (Walford, IA): 9.6% Are 65 or Older](age-distribution-52351.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52351>
+- [Age Distribution in ZIP Code 52352 (Walker, IA): 19.1% Are 65 or Older](age-distribution-52352.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52352>
+- [Age Distribution in ZIP Code 52353 (Washington, IA): 20.5% Are 65 or Older](age-distribution-52353.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52353>
+- [Age Distribution in ZIP Code 52356 (Wellman, IA): 20.9% Are 65 or Older](age-distribution-52356.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52356>
+- [Age Distribution in ZIP Code 52358 (West Branch, IA): 21.5% Are 65 or Older](age-distribution-52358.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52358>
+- [Age Distribution in ZIP Code 52361 (Williamsburg, IA): 17.4% Are 65 or Older](age-distribution-52361.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52361>
+- [Age Distribution in ZIP Code 52362 (Wyoming, IA): 25.5% Are 65 or Older](age-distribution-52362.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52362>
+- [Age Distribution in ZIP Code 52401 (Cedar Rapids, IA): 10.4% Are 65 or Older](age-distribution-52401.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52401>
+- [Age Distribution in ZIP Code 52411 (Cedar Rapids, IA): 17.4% Are 65 or Older](age-distribution-52411.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52411>
+- [Age Distribution in ZIP Code 52530 (Agency, IA): 23.2% Are 65 or Older](age-distribution-52530.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52530>
+- [Age Distribution in ZIP Code 52531 (Albia, IA): 19.9% Are 65 or Older](age-distribution-52531.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52531>
+- [Age Distribution in ZIP Code 52533 (Batavia, IA): 17.2% Are 65 or Older](age-distribution-52533.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52533>
+- [Age Distribution in ZIP Code 52535 (Birmingham, IA): 24.6% Are 65 or Older](age-distribution-52535.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52535>
+- [Age Distribution in ZIP Code 52536 (Blakesburg, IA): 37.6% Are 65 or Older](age-distribution-52536.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52536>
+- [Age Distribution in ZIP Code 52537 (Bloomfield, IA): 19.0% Are 65 or Older](age-distribution-52537.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52537>
+- [Age Distribution in ZIP Code 52540 (Brighton, IA): 21.8% Are 65 or Older](age-distribution-52540.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52540>
+- [Age Distribution in ZIP Code 52542 (Cantril, IA): 20.2% Are 65 or Older](age-distribution-52542.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52542>
+- [Age Distribution in ZIP Code 52543 (Cedar, IA): 2.6% Are 65 or Older](age-distribution-52543.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52543>
+- [Age Distribution in ZIP Code 52544 (Centerville, IA): 23.5% Are 65 or Older](age-distribution-52544.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52544>
+- [Age Distribution in ZIP Code 52550 (Delta, IA): 16.7% Are 65 or Older](age-distribution-52550.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52550>
+- [Age Distribution in ZIP Code 52551 (Douds, IA): 18.3% Are 65 or Older](age-distribution-52551.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52551>
+- [Age Distribution in ZIP Code 52552 (Drakesville, IA): 16.3% Are 65 or Older](age-distribution-52552.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52552>
+- [Age Distribution in ZIP Code 52553 (Eddyville, IA): 18.8% Are 65 or Older](age-distribution-52553.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52553>
+- [Age Distribution in ZIP Code 52554 (Eldon, IA): 28.6% Are 65 or Older](age-distribution-52554.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52554>
+- [Age Distribution in ZIP Code 52557 (Fairfield, IA): 0.0% Are 65 or Older](age-distribution-52557.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52557>
+- [Age Distribution in ZIP Code 52561 (Fremont, IA): 10.9% Are 65 or Older](age-distribution-52561.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52561>
+- [Age Distribution in ZIP Code 52563 (Hedrick, IA): 14.3% Are 65 or Older](age-distribution-52563.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52563>
+- [Age Distribution in ZIP Code 52565 (Keosauqua, IA): 34.8% Are 65 or Older](age-distribution-52565.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52565>
+- [Age Distribution in ZIP Code 52567 (Libertyville, IA): 23.9% Are 65 or Older](age-distribution-52567.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52567>
+- [Age Distribution in ZIP Code 52569 (Melrose, IA): 38.0% Are 65 or Older](age-distribution-52569.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52569>
+- [Age Distribution in ZIP Code 52570 (Milton, IA): 11.2% Are 65 or Older](age-distribution-52570.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52570>
+- [Age Distribution in ZIP Code 52571 (Moravia, IA): 19.4% Are 65 or Older](age-distribution-52571.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52571>
+- [Age Distribution in ZIP Code 52572 (Moulton, IA): 14.8% Are 65 or Older](age-distribution-52572.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52572>
+- [Age Distribution in ZIP Code 52580 (Packwood, IA): 24.2% Are 65 or Older](age-distribution-52580.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52580>
+- [Age Distribution in ZIP Code 52585 (Richland, IA): 12.3% Are 65 or Older](age-distribution-52585.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52585>
+- [Age Distribution in ZIP Code 52586 (Rose Hill, IA): 18.7% Are 65 or Older](age-distribution-52586.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52586>
+- [Age Distribution in ZIP Code 52590 (Seymour, IA): 14.3% Are 65 or Older](age-distribution-52590.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52590>
+- [Age Distribution in ZIP Code 52591 (Sigourney, IA): 25.5% Are 65 or Older](age-distribution-52591.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52591>
+- [Age Distribution in ZIP Code 52594 (Unionville, IA): 20.6% Are 65 or Older](age-distribution-52594.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52594>
+- [Age Distribution in ZIP Code 52595 (University Park, IA): 6.4% Are 65 or Older](age-distribution-52595.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52595>
+- [Age Distribution in ZIP Code 52620 (Bonaparte, IA): 14.8% Are 65 or Older](age-distribution-52620.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52620>
+- [Age Distribution in ZIP Code 52621 (Crawfordsville, IA): 22.0% Are 65 or Older](age-distribution-52621.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52621>
+- [Age Distribution in ZIP Code 52623 (Danville, IA): 14.6% Are 65 or Older](age-distribution-52623.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52623>
+- [Age Distribution in ZIP Code 52624 (Denmark, IA): 8.2% Are 65 or Older](age-distribution-52624.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52624>
+- [Age Distribution in ZIP Code 52625 (Donnellson, IA): 22.5% Are 65 or Older](age-distribution-52625.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52625>
+- [Age Distribution in ZIP Code 52626 (Farmington, IA): 25.5% Are 65 or Older](age-distribution-52626.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52626>
+- [Age Distribution in ZIP Code 52635 (Lockridge, IA): 13.3% Are 65 or Older](age-distribution-52635.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52635>
+- [Age Distribution in ZIP Code 52637 (Mediapolis, IA): 20.2% Are 65 or Older](age-distribution-52637.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52637>
+- [Age Distribution in ZIP Code 52638 (Middletown, IA): 22.2% Are 65 or Older](age-distribution-52638.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52638>
+- [Age Distribution in ZIP Code 52639 (Montrose, IA): 24.5% Are 65 or Older](age-distribution-52639.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52639>
+- [Age Distribution in ZIP Code 52640 (Morning Sun, IA): 25.0% Are 65 or Older](age-distribution-52640.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52640>
+- [Age Distribution in ZIP Code 52645 (New London, IA): 20.9% Are 65 or Older](age-distribution-52645.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52645>
+- [Age Distribution in ZIP Code 52649 (Salem, IA): 23.2% Are 65 or Older](age-distribution-52649.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52649>
+- [Age Distribution in ZIP Code 52650 (Sperry, IA): 21.7% Are 65 or Older](age-distribution-52650.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52650>
+- [Age Distribution in ZIP Code 52653 (Wapello, IA): 24.5% Are 65 or Older](age-distribution-52653.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52653>
+- [Age Distribution in ZIP Code 52654 (Wayland, IA): 18.8% Are 65 or Older](age-distribution-52654.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52654>
+- [Age Distribution in ZIP Code 52655 (West Burlington, IA)](age-distribution-52655.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52655>
+- [Age Distribution in ZIP Code 52656 (West Point, IA): 28.4% Are 65 or Older](age-distribution-52656.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52656>
+- [Age Distribution in ZIP Code 52658 (Wever, IA): 29.0% Are 65 or Older](age-distribution-52658.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52658>
+- [Age Distribution in ZIP Code 52659 (Winfield, IA): 29.1% Are 65 or Older](age-distribution-52659.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52659>
+- [Age Distribution in ZIP Code 52720 (Atalissa, IA): 12.2% Are 65 or Older](age-distribution-52720.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52720>
+- [Age Distribution in ZIP Code 52721 (Bennett, IA): 23.2% Are 65 or Older](age-distribution-52721.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52721>
+- [Age Distribution in ZIP Code 52726 (Blue Grass, IA): 24.9% Are 65 or Older](age-distribution-52726.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52726>
+- [Age Distribution in ZIP Code 52728 (Buffalo, IA): 15.0% Are 65 or Older](age-distribution-52728.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52728>
+- [Age Distribution in ZIP Code 52729 (Calamus, IA): 26.4% Are 65 or Older](age-distribution-52729.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52729>
+- [Age Distribution in ZIP Code 52730 (Camanche, IA): 21.5% Are 65 or Older](age-distribution-52730.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52730>
+- [Age Distribution in ZIP Code 52731 (Charlotte, IA): 17.0% Are 65 or Older](age-distribution-52731.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52731>
+- [Age Distribution in ZIP Code 52738 (Columbus Junction, IA)](age-distribution-52738.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52738>
+- [Age Distribution in ZIP Code 52739 (Conesville, IA): 9.8% Are 65 or Older](age-distribution-52739.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52739>
+- [Age Distribution in ZIP Code 52742 (De Witt, IA): 17.7% Are 65 or Older](age-distribution-52742.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52742>
+- [Age Distribution in ZIP Code 52746 (Donahue, IA): 10.4% Are 65 or Older](age-distribution-52746.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52746>
+- [Age Distribution in ZIP Code 52747 (Durant, IA): 15.0% Are 65 or Older](age-distribution-52747.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52747>
+- [Age Distribution in ZIP Code 52748 (Eldridge, IA): 17.8% Are 65 or Older](age-distribution-52748.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52748>
+- [Age Distribution in ZIP Code 52749 (Fruitland, IA): 11.6% Are 65 or Older](age-distribution-52749.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52749>
+- [Age Distribution in ZIP Code 52750 (Goose Lake, IA): 17.1% Are 65 or Older](age-distribution-52750.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52750>
+- [Age Distribution in ZIP Code 52751 (Grand Mound, IA): 11.9% Are 65 or Older](age-distribution-52751.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52751>
+- [Age Distribution in ZIP Code 52753 (Le Claire, IA): 17.1% Are 65 or Older](age-distribution-52753.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52753>
+- [Age Distribution in ZIP Code 52754 (Letts, IA): 16.1% Are 65 or Older](age-distribution-52754.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52754>
+- [Age Distribution in ZIP Code 52755 (Lone Tree, IA): 19.9% Are 65 or Older](age-distribution-52755.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52755>
+- [Age Distribution in ZIP Code 52756 (Long Grove, IA): 16.9% Are 65 or Older](age-distribution-52756.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52756>
+- [Age Distribution in ZIP Code 52760 (Moscow, IA): 10.2% Are 65 or Older](age-distribution-52760.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52760>
+- [Age Distribution in ZIP Code 52766 (Nichols, IA): 13.6% Are 65 or Older](age-distribution-52766.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52766>
+- [Age Distribution in ZIP Code 52768 (Princeton, IA): 22.3% Are 65 or Older](age-distribution-52768.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52768>
+- [Age Distribution in ZIP Code 52769 (Stockton, IA): 20.6% Are 65 or Older](age-distribution-52769.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52769>
+- [Age Distribution in ZIP Code 52772 (Tipton, IA): 21.5% Are 65 or Older](age-distribution-52772.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52772>
+- [Age Distribution in ZIP Code 52773 (Walcott, IA): 22.0% Are 65 or Older](age-distribution-52773.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52773>
+- [Age Distribution in ZIP Code 52776 (West Liberty, IA): 13.9% Are 65 or Older](age-distribution-52776.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52776>
+- [Age Distribution in ZIP Code 52777 (Wheatland, IA): 20.0% Are 65 or Older](age-distribution-52777.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52777>
+- [Age Distribution in ZIP Code 52778 (Wilton, IA): 22.3% Are 65 or Older](age-distribution-52778.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52778>
+- [Age Distribution in ZIP Code 52801 (Davenport, IA): 7.6% Are 65 or Older](age-distribution-52801.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52801>
+- [Age Distribution in ZIP Code 52802 (Davenport, IA): 13.2% Are 65 or Older](age-distribution-52802.md) — source: <https://www.aptologia.com/us/studies/age-distribution/52802>
+- [Age Distribution in ZIP Code 53001 (Adell, WI): 21.9% Are 65 or Older](age-distribution-53001.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53001>
+- [Age Distribution in ZIP Code 53002 (Allenton, WI): 11.9% Are 65 or Older](age-distribution-53002.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53002>
+- [Age Distribution in ZIP Code 53004 (Belgium, WI): 22.0% Are 65 or Older](age-distribution-53004.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53004>
+- [Age Distribution in ZIP Code 53005 (Brookfield, WI): 21.4% Are 65 or Older](age-distribution-53005.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53005>
+- [Age Distribution in ZIP Code 53006 (Brownsville, WI): 13.6% Are 65 or Older](age-distribution-53006.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53006>
+- [Age Distribution in ZIP Code 53007 (Butler, WI): 18.6% Are 65 or Older](age-distribution-53007.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53007>
+- [Age Distribution in ZIP Code 53010 (Campbellsport, WI): 23.9% Are 65 or Older](age-distribution-53010.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53010>
+- [Age Distribution in ZIP Code 53011 (Cascade, WI): 18.9% Are 65 or Older](age-distribution-53011.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53011>
+- [Age Distribution in ZIP Code 53012 (Cedarburg, WI): 21.8% Are 65 or Older](age-distribution-53012.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53012>
+- [Age Distribution in ZIP Code 53013 (Cedar Grove, WI): 23.2% Are 65 or Older](age-distribution-53013.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53013>
+- [Age Distribution in ZIP Code 53014 (Chilton, WI): 19.9% Are 65 or Older](age-distribution-53014.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53014>
+- [Age Distribution in ZIP Code 53015 (Cleveland, WI): 16.2% Are 65 or Older](age-distribution-53015.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53015>
+- [Age Distribution in ZIP Code 53017 (Colgate, WI): 17.1% Are 65 or Older](age-distribution-53017.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53017>
+- [Age Distribution in ZIP Code 53018 (Delafield, WI): 21.3% Are 65 or Older](age-distribution-53018.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53018>
+- [Age Distribution in ZIP Code 53019 (Eden, WI): 16.1% Are 65 or Older](age-distribution-53019.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53019>
+- [Age Distribution in ZIP Code 53020 (Elkhart Lake, WI): 28.3% Are 65 or Older](age-distribution-53020.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53020>
+- [Age Distribution in ZIP Code 53021 (Fredonia, WI): 18.4% Are 65 or Older](age-distribution-53021.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53021>
+- [Age Distribution in ZIP Code 53022 (Germantown, WI): 18.1% Are 65 or Older](age-distribution-53022.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53022>
+- [Age Distribution in ZIP Code 53023 (Glenbeulah, WI): 17.9% Are 65 or Older](age-distribution-53023.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53023>
+- [Age Distribution in ZIP Code 53024 (Grafton, WI): 20.1% Are 65 or Older](age-distribution-53024.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53024>
+- [Age Distribution in ZIP Code 53027 (Hartford, WI): 19.3% Are 65 or Older](age-distribution-53027.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53027>
+- [Age Distribution in ZIP Code 53029 (Hartland, WI): 18.9% Are 65 or Older](age-distribution-53029.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53029>
+- [Age Distribution in ZIP Code 53032 (Horicon, WI): 19.7% Are 65 or Older](age-distribution-53032.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53032>
+- [Age Distribution in ZIP Code 53033 (Hubertus, WI): 24.1% Are 65 or Older](age-distribution-53033.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53033>
+- [Age Distribution in ZIP Code 53034 (Hustisford, WI): 20.5% Are 65 or Older](age-distribution-53034.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53034>
+- [Age Distribution in ZIP Code 53035 (Iron Ridge, WI): 17.0% Are 65 or Older](age-distribution-53035.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53035>
+- [Age Distribution in ZIP Code 53036 (Ixonia, WI): 20.5% Are 65 or Older](age-distribution-53036.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53036>
+- [Age Distribution in ZIP Code 53037 (Jackson, WI): 18.8% Are 65 or Older](age-distribution-53037.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53037>
+- [Age Distribution in ZIP Code 53038 (Johnson Creek, WI): 13.8% Are 65 or Older](age-distribution-53038.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53038>
+- [Age Distribution in ZIP Code 53039 (Juneau, WI): 22.4% Are 65 or Older](age-distribution-53039.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53039>
+- [Age Distribution in ZIP Code 53040 (Kewaskum, WI): 19.7% Are 65 or Older](age-distribution-53040.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53040>
+- [Age Distribution in ZIP Code 53042 (Kiel, WI): 20.2% Are 65 or Older](age-distribution-53042.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53042>
+- [Age Distribution in ZIP Code 53044 (Kohler, WI): 15.7% Are 65 or Older](age-distribution-53044.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53044>
+- [Age Distribution in ZIP Code 53045 (Brookfield, WI): 25.5% Are 65 or Older](age-distribution-53045.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53045>
+- [Age Distribution in ZIP Code 53046 (Lannon, WI): 20.4% Are 65 or Older](age-distribution-53046.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53046>
+- [Age Distribution in ZIP Code 53048 (Lomira, WI): 17.8% Are 65 or Older](age-distribution-53048.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53048>
+- [Age Distribution in ZIP Code 53049 (Malone, WI): 23.6% Are 65 or Older](age-distribution-53049.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53049>
+- [Age Distribution in ZIP Code 53050 (Mayville, WI): 21.6% Are 65 or Older](age-distribution-53050.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53050>
+- [Age Distribution in ZIP Code 53057 (Mount Calvary, WI): 30.1% Are 65 or Older](age-distribution-53057.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53057>
+- [Age Distribution in ZIP Code 53058 (Nashotah, WI): 21.9% Are 65 or Older](age-distribution-53058.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53058>
+- [Age Distribution in ZIP Code 53059 (Neosho, WI): 15.9% Are 65 or Older](age-distribution-53059.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53059>
+- [Age Distribution in ZIP Code 53061 (New Holstein, WI): 23.7% Are 65 or Older](age-distribution-53061.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53061>
+- [Age Distribution in ZIP Code 53063 (Newton, WI): 15.9% Are 65 or Older](age-distribution-53063.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53063>
+- [Age Distribution in ZIP Code 53065 (Oakfield, WI): 25.5% Are 65 or Older](age-distribution-53065.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53065>
+- [Age Distribution in ZIP Code 53069 (Okauchee, WI): 35.8% Are 65 or Older](age-distribution-53069.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53069>
+- [Age Distribution in ZIP Code 53070 (Oostburg, WI): 20.7% Are 65 or Older](age-distribution-53070.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53070>
+- [Age Distribution in ZIP Code 53073 (Plymouth, WI): 24.7% Are 65 or Older](age-distribution-53073.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53073>
+- [Age Distribution in ZIP Code 53074 (Port Washington, WI)](age-distribution-53074.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53074>
+- [Age Distribution in ZIP Code 53075 (Random Lake, WI): 20.6% Are 65 or Older](age-distribution-53075.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53075>
+- [Age Distribution in ZIP Code 53076 (Richfield, WI): 14.0% Are 65 or Older](age-distribution-53076.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53076>
+- [Age Distribution in ZIP Code 53078 (Rubicon, WI): 21.3% Are 65 or Older](age-distribution-53078.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53078>
+- [Age Distribution in ZIP Code 53079 (Saint Cloud, WI): 22.0% Are 65 or Older](age-distribution-53079.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53079>
+- [Age Distribution in ZIP Code 53080 (Saukville, WI): 17.5% Are 65 or Older](age-distribution-53080.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53080>
+- [Age Distribution in ZIP Code 53083 (Sheboygan, WI): 18.5% Are 65 or Older](age-distribution-53083.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53083>
+- [Age Distribution in ZIP Code 53085 (Sheboygan Falls, WI)](age-distribution-53085.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53085>
+- [Age Distribution in ZIP Code 53086 (Slinger, WI): 21.1% Are 65 or Older](age-distribution-53086.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53086>
+- [Age Distribution in ZIP Code 53089 (Sussex, WI): 16.2% Are 65 or Older](age-distribution-53089.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53089>
+- [Age Distribution in ZIP Code 53090 (West Bend, WI): 18.3% Are 65 or Older](age-distribution-53090.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53090>
+- [Age Distribution in ZIP Code 53091 (Theresa, WI): 14.5% Are 65 or Older](age-distribution-53091.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53091>
+- [Age Distribution in ZIP Code 53092 (Mequon, WI): 27.7% Are 65 or Older](age-distribution-53092.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53092>
+- [Age Distribution in ZIP Code 53093 (Waldo, WI): 19.0% Are 65 or Older](age-distribution-53093.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53093>
+- [Age Distribution in ZIP Code 53094 (Watertown, WI): 18.4% Are 65 or Older](age-distribution-53094.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53094>
+- [Age Distribution in ZIP Code 53097 (Mequon, WI): 16.8% Are 65 or Older](age-distribution-53097.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53097>
+- [Age Distribution in ZIP Code 53098 (Watertown, WI): 22.4% Are 65 or Older](age-distribution-53098.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53098>
+- [Age Distribution in ZIP Code 53103 (Big Bend, WI): 25.0% Are 65 or Older](age-distribution-53103.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53103>
+- [Age Distribution in ZIP Code 53104 (Bristol, WI): 18.4% Are 65 or Older](age-distribution-53104.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53104>
+- [Age Distribution in ZIP Code 53108 (Caledonia, WI): 20.6% Are 65 or Older](age-distribution-53108.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53108>
+- [Age Distribution in ZIP Code 53110 (Cudahy, WI): 20.7% Are 65 or Older](age-distribution-53110.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53110>
+- [Age Distribution in ZIP Code 53114 (Darien, WI): 18.6% Are 65 or Older](age-distribution-53114.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53114>
+- [Age Distribution in ZIP Code 53115 (Delavan, WI): 22.4% Are 65 or Older](age-distribution-53115.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53115>
+- [Age Distribution in ZIP Code 53118 (Dousman, WI): 23.8% Are 65 or Older](age-distribution-53118.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53118>
+- [Age Distribution in ZIP Code 53119 (Eagle, WI): 18.0% Are 65 or Older](age-distribution-53119.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53119>
+- [Age Distribution in ZIP Code 53120 (East Troy, WI): 20.6% Are 65 or Older](age-distribution-53120.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53120>
+- [Age Distribution in ZIP Code 53121 (Elkhorn, WI): 19.7% Are 65 or Older](age-distribution-53121.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53121>
+- [Age Distribution in ZIP Code 53122 (Elm Grove, WI): 23.4% Are 65 or Older](age-distribution-53122.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53122>
+- [Age Distribution in ZIP Code 53125 (Fontana, WI): 32.2% Are 65 or Older](age-distribution-53125.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53125>
+- [Age Distribution in ZIP Code 53126 (Franksville, WI): 20.2% Are 65 or Older](age-distribution-53126.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53126>
+- [Age Distribution in ZIP Code 53128 (Genoa City, WI): 16.0% Are 65 or Older](age-distribution-53128.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53128>
+- [Age Distribution in ZIP Code 53129 (Greendale, WI): 21.7% Are 65 or Older](age-distribution-53129.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53129>
+- [Age Distribution in ZIP Code 53130 (Hales Corners, WI): 22.8% Are 65 or Older](age-distribution-53130.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53130>
+- [Age Distribution in ZIP Code 53137 (Helenville, WI): 19.6% Are 65 or Older](age-distribution-53137.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53137>
+- [Age Distribution in ZIP Code 53139 (Kansasville, WI): 23.8% Are 65 or Older](age-distribution-53139.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53139>
+- [Age Distribution in ZIP Code 53143 (Kenosha, WI): 14.1% Are 65 or Older](age-distribution-53143.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53143>
+- [Age Distribution in ZIP Code 53146 (New Berlin, WI): 25.7% Are 65 or Older](age-distribution-53146.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53146>
+- [Age Distribution in ZIP Code 53147 (Lake Geneva, WI): 24.0% Are 65 or Older](age-distribution-53147.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53147>
+- [Age Distribution in ZIP Code 53149 (Mukwonago, WI): 17.9% Are 65 or Older](age-distribution-53149.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53149>
+- [Age Distribution in ZIP Code 53153 (North Prairie, WI): 17.5% Are 65 or Older](age-distribution-53153.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53153>
+- [Age Distribution in ZIP Code 53156 (Palmyra, WI): 17.4% Are 65 or Older](age-distribution-53156.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53156>
+- [Age Distribution in ZIP Code 53158 (Pleasant Prairie, WI)](age-distribution-53158.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53158>
+- [Age Distribution in ZIP Code 53168 (Salem, WI): 18.2% Are 65 or Older](age-distribution-53168.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53168>
+- [Age Distribution in ZIP Code 53170 (Silver Lake, WI): 16.1% Are 65 or Older](age-distribution-53170.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53170>
+- [Age Distribution in ZIP Code 53172 (South Milwaukee, WI)](age-distribution-53172.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53172>
+- [Age Distribution in ZIP Code 53177 (Sturtevant, WI): 13.3% Are 65 or Older](age-distribution-53177.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53177>
+- [Age Distribution in ZIP Code 53178 (Sullivan, WI): 20.5% Are 65 or Older](age-distribution-53178.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53178>
+- [Age Distribution in ZIP Code 53179 (Trevor, WI): 13.0% Are 65 or Older](age-distribution-53179.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53179>
+- [Age Distribution in ZIP Code 53181 (Twin Lakes, WI): 21.5% Are 65 or Older](age-distribution-53181.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53181>
+- [Age Distribution in ZIP Code 53182 (Union Grove, WI): 21.3% Are 65 or Older](age-distribution-53182.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53182>
+- [Age Distribution in ZIP Code 53183 (Wales, WI): 19.5% Are 65 or Older](age-distribution-53183.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53183>
+- [Age Distribution in ZIP Code 53184 (Walworth, WI): 19.3% Are 65 or Older](age-distribution-53184.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53184>
+- [Age Distribution in ZIP Code 53185 (Waterford, WI): 20.2% Are 65 or Older](age-distribution-53185.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53185>
+- [Age Distribution in ZIP Code 53190 (Whitewater, WI): 12.3% Are 65 or Older](age-distribution-53190.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53190>
+- [Age Distribution in ZIP Code 53191 (Williams Bay, WI): 28.9% Are 65 or Older](age-distribution-53191.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53191>
+- [Age Distribution in ZIP Code 53203 (Milwaukee, WI): 4.5% Are 65 or Older](age-distribution-53203.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53203>
+- [Age Distribution in ZIP Code 53205 (Milwaukee, WI): 9.9% Are 65 or Older](age-distribution-53205.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53205>
+- [Age Distribution in ZIP Code 53206 (Milwaukee, WI): 12.4% Are 65 or Older](age-distribution-53206.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53206>
+- [Age Distribution in ZIP Code 53210 (Milwaukee, WI): 11.3% Are 65 or Older](age-distribution-53210.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53210>
+- [Age Distribution in ZIP Code 53224 (Milwaukee, WI): 8.9% Are 65 or Older](age-distribution-53224.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53224>
+- [Age Distribution in ZIP Code 53226 (Milwaukee, WI): 19.1% Are 65 or Older](age-distribution-53226.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53226>
+- [Age Distribution in ZIP Code 53227 (Milwaukee, WI): 18.3% Are 65 or Older](age-distribution-53227.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53227>
+- [Age Distribution in ZIP Code 53228 (Milwaukee, WI): 23.1% Are 65 or Older](age-distribution-53228.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53228>
+- [Age Distribution in ZIP Code 53233 (Milwaukee, WI): 3.5% Are 65 or Older](age-distribution-53233.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53233>
+- [Age Distribution in ZIP Code 53235 (Saint Francis, WI): 25.6% Are 65 or Older](age-distribution-53235.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53235>
+- [Age Distribution in ZIP Code 53404 (Racine, WI): 9.8% Are 65 or Older](age-distribution-53404.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53404>
+- [Age Distribution in ZIP Code 53502 (Albany, WI): 22.4% Are 65 or Older](age-distribution-53502.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53502>
+- [Age Distribution in ZIP Code 53503 (Arena, WI): 19.9% Are 65 or Older](age-distribution-53503.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53503>
+- [Age Distribution in ZIP Code 53504 (Argyle, WI): 22.6% Are 65 or Older](age-distribution-53504.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53504>
+- [Age Distribution in ZIP Code 53506 (Avoca, WI): 19.6% Are 65 or Older](age-distribution-53506.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53506>
+- [Age Distribution in ZIP Code 53507 (Barneveld, WI): 16.7% Are 65 or Older](age-distribution-53507.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53507>
+- [Age Distribution in ZIP Code 53508 (Belleville, WI): 20.6% Are 65 or Older](age-distribution-53508.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53508>
+- [Age Distribution in ZIP Code 53510 (Belmont, WI): 21.4% Are 65 or Older](age-distribution-53510.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53510>
+- [Age Distribution in ZIP Code 53515 (Black Earth, WI): 31.0% Are 65 or Older](age-distribution-53515.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53515>
+- [Age Distribution in ZIP Code 53516 (Blanchardville, WI): 17.8% Are 65 or Older](age-distribution-53516.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53516>
+- [Age Distribution in ZIP Code 53517 (Blue Mounds, WI): 22.7% Are 65 or Older](age-distribution-53517.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53517>
+- [Age Distribution in ZIP Code 53518 (Blue River, WI): 23.2% Are 65 or Older](age-distribution-53518.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53518>
+- [Age Distribution in ZIP Code 53520 (Brodhead, WI): 19.8% Are 65 or Older](age-distribution-53520.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53520>
+- [Age Distribution in ZIP Code 53521 (Brooklyn, WI): 15.3% Are 65 or Older](age-distribution-53521.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53521>
+- [Age Distribution in ZIP Code 53522 (Browntown, WI): 21.0% Are 65 or Older](age-distribution-53522.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53522>
+- [Age Distribution in ZIP Code 53523 (Cambridge, WI): 21.3% Are 65 or Older](age-distribution-53523.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53523>
+- [Age Distribution in ZIP Code 53525 (Clinton, WI): 18.3% Are 65 or Older](age-distribution-53525.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53525>
+- [Age Distribution in ZIP Code 53527 (Cottage Grove, WI): 13.9% Are 65 or Older](age-distribution-53527.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53527>
+- [Age Distribution in ZIP Code 53528 (Cross Plains, WI): 19.4% Are 65 or Older](age-distribution-53528.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53528>
+- [Age Distribution in ZIP Code 53529 (Dane, WI): 14.7% Are 65 or Older](age-distribution-53529.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53529>
+- [Age Distribution in ZIP Code 53530 (Darlington, WI): 20.9% Are 65 or Older](age-distribution-53530.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53530>
+- [Age Distribution in ZIP Code 53531 (Deerfield, WI): 15.7% Are 65 or Older](age-distribution-53531.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53531>
+- [Age Distribution in ZIP Code 53532 (Deforest, WI): 15.8% Are 65 or Older](age-distribution-53532.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53532>
+- [Age Distribution in ZIP Code 53533 (Dodgeville, WI): 21.8% Are 65 or Older](age-distribution-53533.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53533>
+- [Age Distribution in ZIP Code 53534 (Edgerton, WI): 17.4% Are 65 or Older](age-distribution-53534.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53534>
+- [Age Distribution in ZIP Code 53536 (Evansville, WI): 15.8% Are 65 or Older](age-distribution-53536.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53536>
+- [Age Distribution in ZIP Code 53537 (Footville, WI): 22.9% Are 65 or Older](age-distribution-53537.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53537>
+- [Age Distribution in ZIP Code 53538 (Fort Atkinson, WI): 19.6% Are 65 or Older](age-distribution-53538.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53538>
+- [Age Distribution in ZIP Code 53541 (Gratiot, WI): 30.4% Are 65 or Older](age-distribution-53541.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53541>
+- [Age Distribution in ZIP Code 53543 (Highland, WI): 22.3% Are 65 or Older](age-distribution-53543.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53543>
+- [Age Distribution in ZIP Code 53544 (Hollandale, WI): 19.2% Are 65 or Older](age-distribution-53544.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53544>
+- [Age Distribution in ZIP Code 53548 (Janesville, WI): 19.7% Are 65 or Older](age-distribution-53548.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53548>
+- [Age Distribution in ZIP Code 53549 (Jefferson, WI): 19.6% Are 65 or Older](age-distribution-53549.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53549>
+- [Age Distribution in ZIP Code 53550 (Juda, WI): 16.1% Are 65 or Older](age-distribution-53550.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53550>
+- [Age Distribution in ZIP Code 53551 (Lake Mills, WI): 18.0% Are 65 or Older](age-distribution-53551.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53551>
+- [Age Distribution in ZIP Code 53553 (Linden, WI): 16.7% Are 65 or Older](age-distribution-53553.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53553>
+- [Age Distribution in ZIP Code 53554 (Livingston, WI): 19.1% Are 65 or Older](age-distribution-53554.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53554>
+- [Age Distribution in ZIP Code 53555 (Lodi, WI): 25.7% Are 65 or Older](age-distribution-53555.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53555>
+- [Age Distribution in ZIP Code 53556 (Lone Rock, WI): 20.5% Are 65 or Older](age-distribution-53556.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53556>
+- [Age Distribution in ZIP Code 53558 (Mc Farland, WI): 16.5% Are 65 or Older](age-distribution-53558.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53558>
+- [Age Distribution in ZIP Code 53559 (Marshall, WI): 13.9% Are 65 or Older](age-distribution-53559.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53559>
+- [Age Distribution in ZIP Code 53560 (Mazomanie, WI): 22.3% Are 65 or Older](age-distribution-53560.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53560>
+- [Age Distribution in ZIP Code 53561 (Merrimac, WI): 26.2% Are 65 or Older](age-distribution-53561.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53561>
+- [Age Distribution in ZIP Code 53563 (Milton, WI): 18.6% Are 65 or Older](age-distribution-53563.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53563>
+- [Age Distribution in ZIP Code 53565 (Mineral Point, WI): 20.3% Are 65 or Older](age-distribution-53565.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53565>
+- [Age Distribution in ZIP Code 53566 (Monroe, WI): 22.1% Are 65 or Older](age-distribution-53566.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53566>
+- [Age Distribution in ZIP Code 53569 (Montfort, WI): 22.6% Are 65 or Older](age-distribution-53569.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53569>
+- [Age Distribution in ZIP Code 53570 (Monticello, WI): 19.3% Are 65 or Older](age-distribution-53570.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53570>
+- [Age Distribution in ZIP Code 53572 (Mount Horeb, WI): 16.6% Are 65 or Older](age-distribution-53572.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53572>
+- [Age Distribution in ZIP Code 53573 (Muscoda, WI): 22.3% Are 65 or Older](age-distribution-53573.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53573>
+- [Age Distribution in ZIP Code 53574 (New Glarus, WI): 19.9% Are 65 or Older](age-distribution-53574.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53574>
+- [Age Distribution in ZIP Code 53575 (Oregon, WI): 14.1% Are 65 or Older](age-distribution-53575.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53575>
+- [Age Distribution in ZIP Code 53576 (Orfordville, WI): 24.6% Are 65 or Older](age-distribution-53576.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53576>
+- [Age Distribution in ZIP Code 53577 (Plain, WI): 17.5% Are 65 or Older](age-distribution-53577.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53577>
+- [Age Distribution in ZIP Code 53578 (Prairie Du Sac, WI): 17.7% Are 65 or Older](age-distribution-53578.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53578>
+- [Age Distribution in ZIP Code 53579 (Reeseville, WI): 13.1% Are 65 or Older](age-distribution-53579.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53579>
+- [Age Distribution in ZIP Code 53581 (Richland Center, WI)](age-distribution-53581.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53581>
+- [Age Distribution in ZIP Code 53582 (Ridgeway, WI): 20.5% Are 65 or Older](age-distribution-53582.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53582>
+- [Age Distribution in ZIP Code 53583 (Sauk City, WI): 19.2% Are 65 or Older](age-distribution-53583.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53583>
+- [Age Distribution in ZIP Code 53585 (Sharon, WI): 11.7% Are 65 or Older](age-distribution-53585.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53585>
+- [Age Distribution in ZIP Code 53586 (Shullsburg, WI): 21.5% Are 65 or Older](age-distribution-53586.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53586>
+- [Age Distribution in ZIP Code 53587 (South Wayne, WI): 17.5% Are 65 or Older](age-distribution-53587.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53587>
+- [Age Distribution in ZIP Code 53588 (Spring Green, WI): 26.9% Are 65 or Older](age-distribution-53588.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53588>
+- [Age Distribution in ZIP Code 53589 (Stoughton, WI): 21.4% Are 65 or Older](age-distribution-53589.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53589>
+- [Age Distribution in ZIP Code 53594 (Waterloo, WI): 17.7% Are 65 or Older](age-distribution-53594.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53594>
+- [Age Distribution in ZIP Code 53597 (Waunakee, WI): 19.1% Are 65 or Older](age-distribution-53597.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53597>
+- [Age Distribution in ZIP Code 53598 (Windsor, WI): 12.7% Are 65 or Older](age-distribution-53598.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53598>
+- [Age Distribution in ZIP Code 53706 (Madison, WI): 0.0% Are 65 or Older](age-distribution-53706.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53706>
+- [Age Distribution in ZIP Code 53713 (Madison, WI): 8.8% Are 65 or Older](age-distribution-53713.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53713>
+- [Age Distribution in ZIP Code 53714 (Madison, WI): 16.4% Are 65 or Older](age-distribution-53714.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53714>
+- [Age Distribution in ZIP Code 53715 (Madison, WI): 4.9% Are 65 or Older](age-distribution-53715.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53715>
+- [Age Distribution in ZIP Code 53716 (Madison, WI): 21.9% Are 65 or Older](age-distribution-53716.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53716>
+- [Age Distribution in ZIP Code 53717 (Madison, WI): 21.3% Are 65 or Older](age-distribution-53717.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53717>
+- [Age Distribution in ZIP Code 53718 (Madison, WI): 12.9% Are 65 or Older](age-distribution-53718.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53718>
+- [Age Distribution in ZIP Code 53726 (Madison, WI): 8.8% Are 65 or Older](age-distribution-53726.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53726>
+- [Age Distribution in ZIP Code 53801 (Bagley, WI): 20.5% Are 65 or Older](age-distribution-53801.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53801>
+- [Age Distribution in ZIP Code 53803 (Benton, WI): 19.3% Are 65 or Older](age-distribution-53803.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53803>
+- [Age Distribution in ZIP Code 53804 (Bloomington, WI): 14.0% Are 65 or Older](age-distribution-53804.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53804>
+- [Age Distribution in ZIP Code 53805 (Boscobel, WI): 17.4% Are 65 or Older](age-distribution-53805.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53805>
+- [Age Distribution in ZIP Code 53806 (Cassville, WI): 34.2% Are 65 or Older](age-distribution-53806.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53806>
+- [Age Distribution in ZIP Code 53807 (Cuba City, WI): 21.5% Are 65 or Older](age-distribution-53807.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53807>
+- [Age Distribution in ZIP Code 53808 (Dickeyville, WI): 25.1% Are 65 or Older](age-distribution-53808.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53808>
+- [Age Distribution in ZIP Code 53809 (Fennimore, WI): 14.9% Are 65 or Older](age-distribution-53809.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53809>
+- [Age Distribution in ZIP Code 53811 (Hazel Green, WI): 23.2% Are 65 or Older](age-distribution-53811.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53811>
+- [Age Distribution in ZIP Code 53813 (Lancaster, WI): 23.4% Are 65 or Older](age-distribution-53813.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53813>
+- [Age Distribution in ZIP Code 53816 (Mount Hope, WI): 14.6% Are 65 or Older](age-distribution-53816.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53816>
+- [Age Distribution in ZIP Code 53818 (Platteville, WI): 13.1% Are 65 or Older](age-distribution-53818.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53818>
+- [Age Distribution in ZIP Code 53820 (Potosi, WI): 24.1% Are 65 or Older](age-distribution-53820.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53820>
+- [Age Distribution in ZIP Code 53821 (Prairie Du Chien, WI)](age-distribution-53821.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53821>
+- [Age Distribution in ZIP Code 53826 (Wauzeka, WI): 17.5% Are 65 or Older](age-distribution-53826.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53826>
+- [Age Distribution in ZIP Code 53901 (Portage, WI): 18.0% Are 65 or Older](age-distribution-53901.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53901>
+- [Age Distribution in ZIP Code 53910 (Adams, WI): 28.4% Are 65 or Older](age-distribution-53910.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53910>
+- [Age Distribution in ZIP Code 53911 (Arlington, WI): 14.1% Are 65 or Older](age-distribution-53911.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53911>
+- [Age Distribution in ZIP Code 53913 (Baraboo, WI): 19.6% Are 65 or Older](age-distribution-53913.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53913>
+- [Age Distribution in ZIP Code 53916 (Beaver Dam, WI): 20.5% Are 65 or Older](age-distribution-53916.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53916>
+- [Age Distribution in ZIP Code 53919 (Brandon, WI): 15.8% Are 65 or Older](age-distribution-53919.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53919>
+- [Age Distribution in ZIP Code 53920 (Briggsville, WI): 26.9% Are 65 or Older](age-distribution-53920.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53920>
+- [Age Distribution in ZIP Code 53922 (Burnett, WI): 12.3% Are 65 or Older](age-distribution-53922.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53922>
+- [Age Distribution in ZIP Code 53923 (Cambria, WI): 22.8% Are 65 or Older](age-distribution-53923.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53923>
+- [Age Distribution in ZIP Code 53924 (Cazenovia, WI): 27.3% Are 65 or Older](age-distribution-53924.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53924>
+- [Age Distribution in ZIP Code 53925 (Columbus, WI): 16.5% Are 65 or Older](age-distribution-53925.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53925>
+- [Age Distribution in ZIP Code 53926 (Dalton, WI): 10.8% Are 65 or Older](age-distribution-53926.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53926>
+- [Age Distribution in ZIP Code 53929 (Elroy, WI): 19.8% Are 65 or Older](age-distribution-53929.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53929>
+- [Age Distribution in ZIP Code 53930 (Endeavor, WI): 24.9% Are 65 or Older](age-distribution-53930.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53930>
+- [Age Distribution in ZIP Code 53932 (Fall River, WI): 16.0% Are 65 or Older](age-distribution-53932.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53932>
+- [Age Distribution in ZIP Code 53933 (Fox Lake, WI): 17.7% Are 65 or Older](age-distribution-53933.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53933>
+- [Age Distribution in ZIP Code 53934 (Friendship, WI): 34.9% Are 65 or Older](age-distribution-53934.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53934>
+- [Age Distribution in ZIP Code 53936 (Grand Marsh, WI): 31.0% Are 65 or Older](age-distribution-53936.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53936>
+- [Age Distribution in ZIP Code 53937 (Hillpoint, WI): 13.7% Are 65 or Older](age-distribution-53937.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53937>
+- [Age Distribution in ZIP Code 53941 (La Valle, WI): 22.7% Are 65 or Older](age-distribution-53941.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53941>
+- [Age Distribution in ZIP Code 53943 (Loganville, WI): 12.1% Are 65 or Older](age-distribution-53943.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53943>
+- [Age Distribution in ZIP Code 53944 (Lyndon Station, WI): 19.6% Are 65 or Older](age-distribution-53944.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53944>
+- [Age Distribution in ZIP Code 53946 (Markesan, WI): 23.9% Are 65 or Older](age-distribution-53946.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53946>
+- [Age Distribution in ZIP Code 53948 (Mauston, WI): 21.6% Are 65 or Older](age-distribution-53948.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53948>
+- [Age Distribution in ZIP Code 53949 (Montello, WI): 29.5% Are 65 or Older](age-distribution-53949.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53949>
+- [Age Distribution in ZIP Code 53950 (New Lisbon, WI): 22.9% Are 65 or Older](age-distribution-53950.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53950>
+- [Age Distribution in ZIP Code 53951 (North Freedom, WI): 14.3% Are 65 or Older](age-distribution-53951.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53951>
+- [Age Distribution in ZIP Code 53952 (Oxford, WI): 22.1% Are 65 or Older](age-distribution-53952.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53952>
+- [Age Distribution in ZIP Code 53954 (Pardeeville, WI): 18.8% Are 65 or Older](age-distribution-53954.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53954>
+- [Age Distribution in ZIP Code 53955 (Poynette, WI): 18.3% Are 65 or Older](age-distribution-53955.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53955>
+- [Age Distribution in ZIP Code 53956 (Randolph, WI): 19.5% Are 65 or Older](age-distribution-53956.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53956>
+- [Age Distribution in ZIP Code 53959 (Reedsburg, WI): 21.3% Are 65 or Older](age-distribution-53959.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53959>
+- [Age Distribution in ZIP Code 53960 (Rio, WI): 18.4% Are 65 or Older](age-distribution-53960.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53960>
+- [Age Distribution in ZIP Code 53961 (Rock Springs, WI): 17.3% Are 65 or Older](age-distribution-53961.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53961>
+- [Age Distribution in ZIP Code 53963 (Waupun, WI): 14.2% Are 65 or Older](age-distribution-53963.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53963>
+- [Age Distribution in ZIP Code 53964 (Westfield, WI): 22.5% Are 65 or Older](age-distribution-53964.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53964>
+- [Age Distribution in ZIP Code 53965 (Wisconsin Dells, WI)](age-distribution-53965.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53965>
+- [Age Distribution in ZIP Code 53968 (Wonewoc, WI): 20.0% Are 65 or Older](age-distribution-53968.md) — source: <https://www.aptologia.com/us/studies/age-distribution/53968>
+- [Age Distribution in ZIP Code 54001 (Amery, WI): 26.3% Are 65 or Older](age-distribution-54001.md) — source: <https://www.aptologia.com/us/studies/age-distribution/54001>
+- [Age Distribution in ZIP Code 54002 (Baldwin, WI): 14.4% Are 65 or Older](age-distribution-54002.md) — source: <https://www.aptologia.com/us/studies/age-distribution/54002>
+- [Age Distribution in ZIP Code 54003 (Beldenville, WI): 24.5% Are 65 or Older](age-distribution-54003.md) — source: <https://www.aptologia.com/us/studies/age-distribution/54003>
+- [Age Distribution in ZIP Code 54004 (Clayton, WI): 22.7% Are 65 or Older](age-distribution-54004.md) — source: <https://www.aptologia.com/us/studies/age-distribution/54004>
+- [Age Distribution in ZIP Code 54005 (Clear Lake, WI): 13.6% Are 65 or Older](age-distribution-54005.md) — source: <https://www.aptologia.com/us/studies/age-distribution/54005>
+- [Age Distribution in ZIP Code 54006 (Cushing, WI): 23.8% Are 65 or Older](age-distribution-54006.md) — source: <https://www.aptologia.com/us/studies/age-distribution/54006>
+- [Age Distribution in ZIP Code 54007 (Deer Park, WI): 15.9% Are 65 or Older](age-distribution-54007.md) — source: <https://www.aptologia.com/us/studies/age-distribution/54007>
+- [Age Distribution in ZIP Code 54009 (Dresser, WI): 14.5% Are 65 or Older](age-distribution-54009.md) — source: <https://www.aptologia.com/us/studies/age-distribution/54009>

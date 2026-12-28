@@ -1,0 +1,100 @@
+---
+title: "Age Distribution in ZIP Code 51640 (Hamburg, IA): 22.7% Are 65 or Older"
+description: "In ZIP Code 51640 (Hamburg, IA), 22.7% of residents are 65 or older. That is 5.5 percentage points above the U.S. share (17.2%). It also stands out on"
+---
+
+# Age Distribution in ZIP Code 51640 (Hamburg, IA): 22.7% Are 65 or Older
+
+In ZIP Code 51640 (Hamburg, IA), 22.7% of residents are 65 or older. That is 5.5 percentage points above the U.S. share (17.2%). It also stands out on…
+
+## Age Distribution in ZIP Code 51640 (Hamburg, IA)
+
+In ZIP Code 51640 (Hamburg, IA), 22.7% of residents are 65 or older. That is 5.5 percentage points above the U.S. share (17.2%).
+
+It also stands out on “75–84”: 9.5%, against 5.1% nationwide.
+
+ZIP 51640 has the 204th highest share of 675 Iowa ZIP codes.
+
+## How it compares
+
+ZIP 51640 22.7% Fremont County 24.2% Iowa 18.1% United States 17.2%
+
+## The full picture in ZIP 51640
+
+The dark line marks the U.S. share.
+
+Under 18 25.0% 18–24 7.5% 25–34 9.9% 35–44 11.9% 45–54 11.3% 55–64 11.7% 65–74 11.7% 75–84 9.5% 85 and older 1.5% Group Residents Share Iowa U.S.
+
+Under 18 345 25.0% 22.9% 22.0%
+
+18–24 103 7.5% 10.0% 9.1%
+
+25–34 137 9.9% 12.5% 13.7%
+
+35–44 165 11.9% 12.6% 13.2%
+
+45–54 156 11.3% 11.3% 12.2%
+
+55–64 161 11.7% 12.6% 12.7%
+
+65–74 162 11.7% 10.6% 10.2%
+
+75–84 131 9.5% 5.2% 5.1%
+
+85 and older 21 1.5% 2.3% 1.9%
+
+## Where ZIP 51640 falls among Iowa ZIP codes
+
+Each bar counts Iowa ZIP codes. The purple bar is where ZIP 51640 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 460 Iowa ZIP codes with 1,000 or more residents, those with a higher share of homeowners with no mortgage tend to have a higher share of residents 65 or older (correlation 0.58). ZIP 51640's share of homeowners with no mortgage is 55.7%. Going by that alone, you would expect its share of residents 65 or older to be about 23.9%. It is 22.7%, close to what you would expect.
+
+↑ Share of residents 65 or older (8.2% to 35.3%) Share of homeowners with no mortgage (21.7% to 66.4%) → Each dot is one of the Iowa ZIP codes; 230 of 460 are drawn. The purple dot is ZIP 51640. Two things moving together does not mean one causes the other.
+
+## ZIP 51640's statistical twins
+
+We compared ZIP 51640 with 464 other Iowa ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 51034.
+
+ZIP code Residents Share of residents 65 or older
+
+ZIP 51640 1,381 22.7%
+
+ZIP 51034 1,674 26.5%
+
+ZIP 52654 1,884 18.8%
+
+ZIP 50554 1,653 24.4%
+
+ZIP 50115 2,809 24.0%
+
+ZIP 50585 1,080 27.8%
+
+## What else is unusual about ZIP 51640
+
+Measure ZIP 51640 Against U.S. ZIP codes
+
+Share of households without a car 0.3% lower than about 97%
+
+Median rent $729 lower than about 95%
+
+## Highest and lowest in Fremont County
+
+ZIP code Share of residents 65 or older
+
+ZIP 51640 22.7%
+
+ZIP 51652 22.5%
+
+ZIP 51653 21.9%
+
+ZIP 51639 15.5%
+
+4 ZIP codes in Fremont County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/51640](https://www.aptologia.com/us/studies/age-distribution/51640)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
