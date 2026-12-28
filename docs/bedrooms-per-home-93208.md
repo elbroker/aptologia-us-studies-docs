@@ -1,0 +1,74 @@
+---
+title: "Bedrooms per Home in ZIP Code 93208 (Camp Nelson, CA)"
+description: "In ZIP Code 93208 (Camp Nelson, CA), 0.0% of homes have four or more bedrooms, against 22.5% for the U.S. share. It is the lowest of the 27 ZIP codes…"
+---
+
+# Bedrooms per Home in ZIP Code 93208 (Camp Nelson, CA)
+
+In ZIP Code 93208 (Camp Nelson, CA), 0.0% of homes have four or more bedrooms, against 22.5% for the U.S. share. It is the lowest of the 27 ZIP codes…
+
+In ZIP Code 93208 (Camp Nelson, CA), 0.0% of homes have four or more bedrooms, against 22.5% for the U.S. share.
+
+It is the lowest of the 27 ZIP codes measured in Tulare County.
+
+It also stands out on “2 bedrooms”: 45.4%, against 25.0% nationwide.
+
+It is lower than in about 99% of U.S. ZIP codes.
+
+## How it compares
+
+ZIP 93208 0.0% Tulare County 21.0% California 22.1% United States 22.5%
+
+## The full picture in ZIP 93208
+
+The dark line marks the U.S. share.
+
+Studio 1.0% 1 bedroom 22.0% 2 bedrooms 45.4% 3 bedrooms 31.7% 4 bedrooms 0.0% 5 or more 0.0% Group Homes Share California U.S.
+
+Studio 5 1.0% 5.0% 2.9%
+
+1 bedroom 114 22.0% 13.2% 10.9%
+
+2 bedrooms 235 45.4% 26.9% 25.0%
+
+3 bedrooms 164 31.7% 32.8% 38.7%
+
+4 bedrooms 0 0.0% 17.6% 17.5%
+
+5 or more 0 0.0% 4.5% 4.9%
+
+## Where ZIP 93208 falls among California ZIP codes
+
+Each bar counts California ZIP codes. The purple bar is where ZIP 93208 falls. The ends group the lowest and highest 1%.
+
+## Highest and lowest in Tulare County
+
+ZIP code Share of homes with four or more bedrooms
+
+ZIP 93291 31.4%
+
+ZIP 93270 28.9%
+
+ZIP 93238 25.6%
+
+ZIP 93223 24.1%
+
+ZIP 93615 23.1%
+
+ZIP 93527 10.9%
+
+ZIP 93261 10.8%
+
+ZIP 93260 7.9%
+
+ZIP 93271 7.3%
+
+ZIP 93208 0.0%
+
+27 ZIP codes in Tulare County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/93208](https://www.aptologia.com/us/studies/bedrooms-per-home/93208)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

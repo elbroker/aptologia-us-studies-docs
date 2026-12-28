@@ -1,0 +1,74 @@
+---
+title: "Bedrooms per Home in ZIP Code 92321 (Cedar Glen, CA)"
+description: "In ZIP Code 92321 (Cedar Glen, CA), 30.7% of homes have four or more bedrooms. That is 8.2 percentage points above the U.S. share (22.5%). It also sta"
+---
+
+# Bedrooms per Home in ZIP Code 92321 (Cedar Glen, CA)
+
+In ZIP Code 92321 (Cedar Glen, CA), 30.7% of homes have four or more bedrooms. That is 8.2 percentage points above the U.S. share (22.5%). It also stands o
+
+In ZIP Code 92321 (Cedar Glen, CA), 30.7% of homes have four or more bedrooms. That is 8.2 percentage points above the U.S. share (22.5%). It also stands out…
+
+In ZIP Code 92321 (Cedar Glen, CA), 30.7% of homes have four or more bedrooms. That is 8.2 percentage points above the U.S. share (22.5%).
+
+It also stands out on “1 bedroom”: 6.3%, against 10.9% nationwide.
+
+ZIP 92321 has the 305th highest share of 1,405 California ZIP codes.
+
+## How it compares
+
+ZIP 92321 30.7% San Bernardino County 27.3% California 22.1% United States 22.5%
+
+## The full picture in ZIP 92321
+
+The dark line marks the U.S. share.
+
+Studio 0.0% 1 bedroom 6.3% 2 bedrooms 26.6% 3 bedrooms 36.4% 4 bedrooms 21.9% 5 or more 8.8% Group Homes Share California U.S.
+
+Studio 0 0.0% 5.0% 2.9%
+
+1 bedroom 71 6.3% 13.2% 10.9%
+
+2 bedrooms 299 26.6% 26.9% 25.0%
+
+3 bedrooms 409 36.4% 32.8% 38.7%
+
+4 bedrooms 246 21.9% 17.6% 17.5%
+
+5 or more 99 8.8% 4.5% 4.9%
+
+## Where ZIP 92321 falls among California ZIP codes
+
+Each bar counts California ZIP codes. The purple bar is where ZIP 92321 falls. The ends group the lowest and highest 1%.
+
+## Highest and lowest in San Bernardino County
+
+ZIP code Share of homes with four or more bedrooms
+
+ZIP 92344 58.2%
+
+ZIP 92377 57.8%
+
+ZIP 91784 56.0%
+
+ZIP 92336 53.7%
+
+ZIP 91739 49.2%
+
+ZIP 92284 6.1%
+
+ZIP 92242 6.0%
+
+ZIP 92386 5.1%
+
+ZIP 92285 4.5%
+
+ZIP 92401 1.8%
+
+72 ZIP codes in San Bernardino County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/92321](https://www.aptologia.com/us/studies/bedrooms-per-home/92321)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

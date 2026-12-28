@@ -1,0 +1,106 @@
+---
+title: "Bedrooms per Home in ZIP Code 91906 (Campo, CA): 16.1% Have 4 or More Bedrooms"
+description: "In ZIP Code 91906 (Campo, CA), 16.1% of homes have four or more bedrooms. That is 6.3 percentage points below the U.S. share (22.5%). It also stands o"
+---
+
+# Bedrooms per Home in ZIP Code 91906 (Campo, CA): 16.1% Have 4 or More Bedrooms
+
+In ZIP Code 91906 (Campo, CA), 16.1% of homes have four or more bedrooms. That is 6.3 percentage points below the U.S. share (22.5%). It also stands out on
+
+## Bedrooms per Home in ZIP Code 91906 (Campo, CA)
+
+In ZIP Code 91906 (Campo, CA), 16.1% of homes have four or more bedrooms. That is 6.3 percentage points below the U.S. share (22.5%).
+
+It also stands out on “5 or more”: 0.8%, against 4.9% nationwide.
+
+ZIP 91906 has the 602nd lowest share of 1,405 California ZIP codes.
+
+## How it compares
+
+ZIP 91906 16.1% San Diego County 22.5% California 22.1% United States 22.5%
+
+## The full picture in ZIP 91906
+
+The dark line marks the U.S. share.
+
+Studio 3.1% 1 bedroom 10.1% 2 bedrooms 26.0% 3 bedrooms 44.7% 4 bedrooms 15.3% 5 or more 0.8% Group Homes Share California U.S.
+
+Studio 40 3.1% 5.0% 2.9%
+
+1 bedroom 130 10.1% 13.2% 10.9%
+
+2 bedrooms 335 26.0% 26.9% 25.0%
+
+3 bedrooms 577 44.7% 32.8% 38.7%
+
+4 bedrooms 198 15.3% 17.6% 17.5%
+
+5 or more 10 0.8% 4.5% 4.9%
+
+## Where ZIP 91906 falls among California ZIP codes
+
+Each bar counts California ZIP codes. The purple bar is where ZIP 91906 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,390 California ZIP codes with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with four or more bedrooms (correlation 0.56). ZIP 91906's median household income is $62,500. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 14.0%. It is 16.1%, close to what you would expect.
+
+↑ Share of homes with four or more bedrooms (1.2% to 63.6%) Median household income ($37,222 to $243,552) → Each dot is one of the California ZIP codes; 232 of 1,390 are drawn. The purple dot is ZIP 91906. Two things moving together does not mean one causes the other.
+
+## ZIP 91906's statistical twins
+
+We compared ZIP 91906 with 1,418 other California ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 92545.
+
+ZIP code Residents Share of homes with four or more bedrooms
+
+ZIP 91906 3,325 16.1%
+
+ZIP 92545 45,982 20.2%
+
+ZIP 92536 2,970 14.1%
+
+ZIP 93675 3,374 8.1%
+
+ZIP 92308 42,709 23.0%
+
+ZIP 93552 42,639 41.0%
+
+## What else is unusual about ZIP 91906
+
+Measure ZIP 91906 Against U.S. ZIP codes
+
+Share of commuters who leave before 6 a.m. 40.1% higher than about 99%
+
+Share of homeowners spending 30% or more on housing 39.7% higher than about 98%
+
+## Highest and lowest in San Diego County
+
+ZIP code Share of homes with four or more bedrooms
+
+ZIP 92067 68.8%
+
+ZIP 91914 61.1%
+
+ZIP 91902 52.5%
+
+ZIP 92131 49.2%
+
+ZIP 92129 47.8%
+
+ZIP 91905 3.8%
+
+ZIP 92104 3.8%
+
+ZIP 92116 3.5%
+
+ZIP 92108 1.1%
+
+ZIP 92101 0.7%
+
+90 ZIP codes in San Diego County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/91906](https://www.aptologia.com/us/studies/bedrooms-per-home/91906)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
