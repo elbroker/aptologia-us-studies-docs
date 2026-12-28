@@ -1,0 +1,112 @@
+---
+title: "Age Distribution in ZIP Code 97119 (Gaston, OR): 20.1% Are 65 or Older"
+description: "In ZIP Code 97119 (Gaston, OR), 20.1% of residents are 65 or older. That is 2.9 percentage points above the U.S. share (17.2%). ZIP 97119 has the 142n"
+---
+
+# Age Distribution in ZIP Code 97119 (Gaston, OR): 20.1% Are 65 or Older
+
+In ZIP Code 97119 (Gaston, OR), 20.1% of residents are 65 or older. That is 2.9 percentage points above the U.S. share (17.2%). ZIP 97119 has the 142nd…
+
+## Age Distribution in ZIP Code 97119 (Gaston, OR)
+
+In ZIP Code 97119 (Gaston, OR), 20.1% of residents are 65 or older. That is 2.9 percentage points above the U.S. share (17.2%).
+
+ZIP 97119 has the 142nd lowest share of 330 Oregon ZIP codes.
+
+## How it compares
+
+ZIP 97119 20.1% Washington County 14.8% Oregon 19.1% United States 17.2%
+
+## The full picture in ZIP 97119
+
+The dark line marks the U.S. share.
+
+Under 18 19.9% 18–24 6.9% 25–34 10.1% 35–44 12.4% 45–54 15.4% 55–64 15.2% 65–74 13.8% 75–84 4.3% 85 and older 2.0% Group Residents Share Oregon U.S.
+
+Under 18 1,041 19.9% 19.9% 22.0%
+
+18–24 362 6.9% 8.5% 9.1%
+
+25–34 530 10.1% 14.0% 13.7%
+
+35–44 649 12.4% 14.1% 13.2%
+
+45–54 805 15.4% 12.3% 12.2%
+
+55–64 793 15.2% 12.2% 12.7%
+
+65–74 723 13.8% 11.5% 10.2%
+
+75–84 227 4.3% 5.5% 5.1%
+
+85 and older 103 2.0% 2.1% 1.9%
+
+## Where ZIP 97119 falls among Oregon ZIP codes
+
+Each bar counts Oregon ZIP codes. The purple bar is where ZIP 97119 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 277 Oregon ZIP codes with 1,000 or more residents, those with a higher share of adults who are veterans tend to have a higher share of residents 65 or older (correlation 0.60). ZIP 97119's share of adults who are veterans is 4.8%. Going by that alone, you would expect its share of residents 65 or older to be about 16.7%. It is 20.1%.
+
+↑ Share of residents 65 or older (9.5% to 44.7%) Share of adults who are veterans (2.0% to 18.4%) → Each dot is one of the Oregon ZIP codes; 139 of 277 are drawn. The purple dot is ZIP 97119. Two things moving together does not mean one causes the other.
+
+## ZIP 97119's statistical twins
+
+We compared ZIP 97119 with 276 other Oregon ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 97392.
+
+ZIP code Residents Share of residents 65 or older
+
+ZIP 97119 5,233 20.1%
+
+ZIP 97392 6,770 20.4%
+
+ZIP 97148 2,738 27.1%
+
+ZIP 97114 5,013 17.7%
+
+ZIP 97013 24,293 21.9%
+
+ZIP 97032 5,044 11.7%
+
+## What else is unusual about ZIP 97119
+
+Measure ZIP 97119 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 13.7% lower than about 99%
+
+Share of commuters who leave before 6 a.m. 34.1% higher than about 98%
+
+Share of remote workers aged 25 to 44 21.4% lower than about 98%
+
+## Highest and lowest in Washington County
+
+ZIP code Share of residents 65 or older
+
+ZIP 97224 26.4%
+
+ZIP 97133 21.5%
+
+ZIP 97225 21.3%
+
+ZIP 97119 20.1%
+
+ZIP 97106 16.8%
+
+ZIP 97229 11.7%
+
+ZIP 97006 11.4%
+
+ZIP 97140 11.1%
+
+ZIP 97117 10.6%
+
+ZIP 97109 8.1%
+
+21 ZIP codes in Washington County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/97119](https://www.aptologia.com/us/studies/age-distribution/97119)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

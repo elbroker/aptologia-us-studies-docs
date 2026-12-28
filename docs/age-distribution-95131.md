@@ -1,0 +1,120 @@
+---
+title: "Age Distribution in ZIP Code 95131 (San Jose, CA): 15.2% Are 65 or Older"
+description: "In ZIP Code 95131 (San Jose, CA), 15.2% of residents are 65 or older. That is 2.0 percentage points below the U.S. share (17.2%). It also stands out o"
+---
+
+# Age Distribution in ZIP Code 95131 (San Jose, CA): 15.2% Are 65 or Older
+
+In ZIP Code 95131 (San Jose, CA), 15.2% of residents are 65 or older. That is 2.0 percentage points below the U.S. share (17.2%). It also stands out on…
+
+## Age Distribution in ZIP Code 95131 (San Jose, CA)
+
+In ZIP Code 95131 (San Jose, CA), 15.2% of residents are 65 or older. That is 2.0 percentage points below the U.S. share (17.2%).
+
+It also stands out on “25–34”: 18.9%, against 13.7% nationwide.
+
+ZIP 95131 has the 638th lowest share of 1,531 California ZIP codes.
+
+## How it compares
+
+ZIP 95131 15.2% Santa Clara County 14.8% California 15.7% United States 17.2%
+
+## The full picture in ZIP 95131
+
+The dark line marks the U.S. share.
+
+Under 18 17.7% 18–24 8.0% 25–34 18.9% 35–44 16.2% 45–54 13.7% 55–64 10.3% 65–74 9.5% 75–84 4.7% 85 and older 1.0% Group Residents Share California U.S.
+
+Under 18 5,516 17.7% 22.0% 22.0%
+
+18–24 2,481 8.0% 9.1% 9.1%
+
+25–34 5,901 18.9% 14.8% 13.7%
+
+35–44 5,051 16.2% 13.9% 13.2%
+
+45–54 4,272 13.7% 12.5% 12.2%
+
+55–64 3,226 10.3% 12.1% 12.7%
+
+65–74 2,970 9.5% 9.2% 10.2%
+
+75–84 1,455 4.7% 4.6% 5.1%
+
+85 and older 307 1.0% 1.9% 1.9%
+
+## Where ZIP 95131 falls among California ZIP codes
+
+Each bar counts California ZIP codes. The purple bar is where ZIP 95131 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,272 California ZIP codes with 1,000 or more residents, those with a higher share of vacant homes kept for seasonal use tend to have a higher share of residents 65 or older (correlation 0.58). ZIP 95131's share of vacant homes kept for seasonal use is 18.1%. Going by that alone, you would expect its share of residents 65 or older to be about 17.2%. It is 15.2%, close to what you would expect.
+
+↑ Share of residents 65 or older (5.6% to 48.4%) Share of vacant homes kept for seasonal use (0.0% to 94.6%) → Each dot is one of the California ZIP codes; 255 of 1,272 are drawn. The purple dot is ZIP 95131. Two things moving together does not mean one causes the other.
+
+## ZIP 95131's statistical twins
+
+We compared ZIP 95131 with 1,418 other California ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 94536.
+
+ZIP code Residents Share of residents 65 or older
+
+ZIP 95131 31,179 15.2%
+
+ZIP 94536 70,619 14.7%
+
+ZIP 94560 46,903 13.1%
+
+ZIP 95119 10,841 13.9%
+
+ZIP 95035 78,810 13.9%
+
+ZIP 90278 42,423 13.9%
+
+## What else is unusual about ZIP 95131
+
+Measure ZIP 95131 Against U.S. ZIP codes
+
+Share of renters paying $2,000 or more 90.8% higher than about 99%
+
+Median home value $1,164,800 higher than about 99%
+
+Share of households earning $200,000 or more 42.2% higher than about 98%
+
+Income gap between owners and renters 1.04 times lower than about 97%
+
+Share of one-person households 12.9% lower than about 97%
+
+Share of households without internet 1.5% lower than about 95%
+
+## Highest and lowest in Santa Clara County
+
+ZIP code Share of residents 65 or older
+
+ZIP 95135 31.8%
+
+ZIP 95070 26.3%
+
+ZIP 94022 26.2%
+
+ZIP 94304 23.0%
+
+ZIP 95030 22.8%
+
+ZIP 95110 8.5%
+
+ZIP 94085 7.9%
+
+ZIP 94305 3.8%
+
+ZIP 95134 3.4%
+
+ZIP 95053 0.0%
+
+56 ZIP codes in Santa Clara County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/95131](https://www.aptologia.com/us/studies/age-distribution/95131)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

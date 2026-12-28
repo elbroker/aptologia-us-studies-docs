@@ -1,0 +1,106 @@
+---
+title: "Age Distribution in ZIP Code 96097 (Yreka, CA): 25.6% Are 65 or Older"
+description: "In ZIP Code 96097 (Yreka, CA), 25.6% of residents are 65 or older. That is 8.4 percentage points above the U.S. share (17.2%). It also stands out on “"
+---
+
+# Age Distribution in ZIP Code 96097 (Yreka, CA): 25.6% Are 65 or Older
+
+In ZIP Code 96097 (Yreka, CA), 25.6% of residents are 65 or older. That is 8.4 percentage points above the U.S. share (17.2%). It also stands out on “65–74
+
+In ZIP Code 96097 (Yreka, CA), 25.6% of residents are 65 or older. That is 8.4 percentage points above the U.S. share (17.2%). It also stands out on “65–74”…
+
+## Age Distribution in ZIP Code 96097 (Yreka, CA)
+
+In ZIP Code 96097 (Yreka, CA), 25.6% of residents are 65 or older. That is 8.4 percentage points above the U.S. share (17.2%).
+
+It also stands out on “65–74”: 15.3%, against 10.2% nationwide.
+
+ZIP 96097 has the 249th highest share of 1,531 California ZIP codes.
+
+## How it compares
+
+ZIP 96097 25.6% Siskiyou County 27.8% California 15.7% United States 17.2%
+
+## The full picture in ZIP 96097
+
+The dark line marks the U.S. share.
+
+Under 18 22.9% 18–24 7.2% 25–34 11.8% 35–44 11.5% 45–54 7.6% 55–64 13.4% 65–74 15.3% 75–84 7.6% 85 and older 2.6% Group Residents Share California U.S.
+
+Under 18 2,285 22.9% 22.0% 22.0%
+
+18–24 720 7.2% 9.1% 9.1%
+
+25–34 1,172 11.8% 14.8% 13.7%
+
+35–44 1,145 11.5% 13.9% 13.2%
+
+45–54 756 7.6% 12.5% 12.2%
+
+55–64 1,334 13.4% 12.1% 12.7%
+
+65–74 1,528 15.3% 9.2% 10.2%
+
+75–84 762 7.6% 4.6% 5.1%
+
+85 and older 262 2.6% 1.9% 1.9%
+
+## Where ZIP 96097 falls among California ZIP codes
+
+Each bar counts California ZIP codes. The purple bar is where ZIP 96097 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,272 California ZIP codes with 1,000 or more residents, those with a higher share of vacant homes kept for seasonal use tend to have a higher share of residents 65 or older (correlation 0.58). ZIP 96097's share of vacant homes kept for seasonal use is 25.8%. Going by that alone, you would expect its share of residents 65 or older to be about 18.7%. It is 25.6%.
+
+↑ Share of residents 65 or older (5.6% to 48.4%) Share of vacant homes kept for seasonal use (0.0% to 94.6%) → Each dot is one of the California ZIP codes; 255 of 1,272 are drawn. The purple dot is ZIP 96097. Two things moving together does not mean one causes the other.
+
+## ZIP 96097's statistical twins
+
+We compared ZIP 96097 with 1,418 other California ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 95531.
+
+ZIP code Residents Share of residents 65 or older
+
+ZIP 96097 9,964 25.6%
+
+ZIP 95531 22,291 19.1%
+
+ZIP 96001 33,817 21.5%
+
+ZIP 96080 31,554 21.3%
+
+ZIP 95932 7,701 19.0%
+
+ZIP 96094 6,656 24.3%
+
+## Highest and lowest in Siskiyou County
+
+ZIP code Share of residents 65 or older
+
+ZIP 96057 49.4%
+
+ZIP 96067 34.4%
+
+ZIP 96027 33.5%
+
+ZIP 96039 33.4%
+
+ZIP 96038 31.3%
+
+ZIP 96097 25.6%
+
+ZIP 96094 24.3%
+
+ZIP 96064 22.6%
+
+ZIP 96044 21.3%
+
+ZIP 96058 13.5%
+
+13 ZIP codes in Siskiyou County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/96097](https://www.aptologia.com/us/studies/age-distribution/96097)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

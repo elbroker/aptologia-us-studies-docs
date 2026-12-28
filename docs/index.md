@@ -143661,3 +143661,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Age Distribution in ZIP Code 92870 (Placentia, CA): 15.7% Are 65 or Older](age-distribution-92870.md) — source: <https://www.aptologia.com/us/studies/age-distribution/92870>
 - [Age Distribution in ZIP Code 92879 (Corona, CA): 12.7% Are 65 or Older](age-distribution-92879.md) — source: <https://www.aptologia.com/us/studies/age-distribution/92879>
 - [Age Distribution in ZIP Code 92881 (Corona, CA): 15.0% Are 65 or Older](age-distribution-92881.md) — source: <https://www.aptologia.com/us/studies/age-distribution/92881>
+- [Age Distribution in ZIP Code 92883 (Corona, CA): 15.6% Are 65 or Older](age-distribution-92883.md) — source: <https://www.aptologia.com/us/studies/age-distribution/92883>
+- [Age Distribution in ZIP Code 92886 (Yorba Linda, CA): 19.8% Are 65 or Older](age-distribution-92886.md) — source: <https://www.aptologia.com/us/studies/age-distribution/92886>
+- [Age Distribution in ZIP Code 92887 (Yorba Linda, CA): 22.8% Are 65 or Older](age-distribution-92887.md) — source: <https://www.aptologia.com/us/studies/age-distribution/92887>
+- [Age Distribution in ZIP Code 93001 (Ventura, CA): 18.4% Are 65 or Older](age-distribution-93001.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93001>
+- [Age Distribution in ZIP Code 93003 (Ventura, CA): 18.9% Are 65 or Older](age-distribution-93003.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93003>
+- [Age Distribution in ZIP Code 93004 (Ventura, CA): 18.4% Are 65 or Older](age-distribution-93004.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93004>
+- [Age Distribution in ZIP Code 93010 (Camarillo, CA): 22.3% Are 65 or Older](age-distribution-93010.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93010>
+- [Age Distribution in ZIP Code 93012 (Camarillo, CA): 24.3% Are 65 or Older](age-distribution-93012.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93012>
+- [Age Distribution in ZIP Code 93013 (Carpinteria, CA): 25.3% Are 65 or Older](age-distribution-93013.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93013>
+- [Age Distribution in ZIP Code 93015 (Fillmore, CA): 14.8% Are 65 or Older](age-distribution-93015.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93015>
+- [Age Distribution in ZIP Code 93021 (Moorpark, CA): 15.6% Are 65 or Older](age-distribution-93021.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93021>
+- [Age Distribution in ZIP Code 93022 (Oak View, CA): 22.2% Are 65 or Older](age-distribution-93022.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93022>
+- [Age Distribution in ZIP Code 93023 (Ojai, CA): 30.8% Are 65 or Older](age-distribution-93023.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93023>
+- [Age Distribution in ZIP Code 93030 (Oxnard, CA): 11.8% Are 65 or Older](age-distribution-93030.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93030>
+- [Age Distribution in ZIP Code 93035 (Oxnard, CA): 20.0% Are 65 or Older](age-distribution-93035.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93035>
+- [Age Distribution in ZIP Code 93036 (Oxnard, CA): 10.8% Are 65 or Older](age-distribution-93036.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93036>
+- [Age Distribution in ZIP Code 93040 (Piru, CA): 17.7% Are 65 or Older](age-distribution-93040.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93040>
+- [Age Distribution in ZIP Code 93041 (Port Hueneme, CA): 14.2% Are 65 or Older](age-distribution-93041.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93041>
+- [Age Distribution in ZIP Code 93060 (Santa Paula, CA): 14.6% Are 65 or Older](age-distribution-93060.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93060>
+- [Age Distribution in ZIP Code 93063 (Simi Valley, CA): 17.9% Are 65 or Older](age-distribution-93063.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93063>
+- [Age Distribution in ZIP Code 93066 (Somis, CA): 28.9% Are 65 or Older](age-distribution-93066.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93066>
+- [Age Distribution in ZIP Code 93067 (Summerland, CA): 20.7% Are 65 or Older](age-distribution-93067.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93067>
+- [Age Distribution in ZIP Code 93101 (Santa Barbara, CA): 13.1% Are 65 or Older](age-distribution-93101.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93101>
+- [Age Distribution in ZIP Code 93103 (Santa Barbara, CA): 19.5% Are 65 or Older](age-distribution-93103.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93103>
+- [Age Distribution in ZIP Code 93105 (Santa Barbara, CA): 29.1% Are 65 or Older](age-distribution-93105.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93105>
+- [Age Distribution in ZIP Code 93106 (Santa Barbara, CA): 0.0% Are 65 or Older](age-distribution-93106.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93106>
+- [Age Distribution in ZIP Code 93108 (Santa Barbara, CA): 36.5% Are 65 or Older](age-distribution-93108.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93108>
+- [Age Distribution in ZIP Code 93109 (Santa Barbara, CA): 25.2% Are 65 or Older](age-distribution-93109.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93109>
+- [Age Distribution in ZIP Code 93110 (Santa Barbara, CA): 24.3% Are 65 or Older](age-distribution-93110.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93110>
+- [Age Distribution in ZIP Code 93111 (Santa Barbara, CA): 23.7% Are 65 or Older](age-distribution-93111.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93111>
+- [Age Distribution in ZIP Code 93117 (Goleta, CA): 10.4% Are 65 or Older](age-distribution-93117.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93117>
+- [Age Distribution in ZIP Code 93201 (Alpaugh, CA): 9.6% Are 65 or Older](age-distribution-93201.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93201>
+- [Age Distribution in ZIP Code 93202 (Armona, CA): 7.2% Are 65 or Older](age-distribution-93202.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93202>
+- [Age Distribution in ZIP Code 93203 (Arvin, CA): 5.6% Are 65 or Older](age-distribution-93203.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93203>
+- [Age Distribution in ZIP Code 93204 (Avenal, CA): 5.0% Are 65 or Older](age-distribution-93204.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93204>
+- [Age Distribution in ZIP Code 93205 (Bodfish, CA): 33.5% Are 65 or Older](age-distribution-93205.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93205>
+- [Age Distribution in ZIP Code 93206 (Buttonwillow, CA): 8.0% Are 65 or Older](age-distribution-93206.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93206>
+- [Age Distribution in ZIP Code 93210 (Coalinga, CA): 10.7% Are 65 or Older](age-distribution-93210.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93210>
+- [Age Distribution in ZIP Code 93212 (Corcoran, CA): 8.6% Are 65 or Older](age-distribution-93212.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93212>
+- [Age Distribution in ZIP Code 93215 (Delano, CA): 10.4% Are 65 or Older](age-distribution-93215.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93215>
+- [Age Distribution in ZIP Code 93218 (Ducor, CA): 12.9% Are 65 or Older](age-distribution-93218.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93218>
+- [Age Distribution in ZIP Code 93219 (Earlimart, CA): 8.7% Are 65 or Older](age-distribution-93219.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93219>
+- [Age Distribution in ZIP Code 93221 (Exeter, CA): 14.4% Are 65 or Older](age-distribution-93221.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93221>
+- [Age Distribution in ZIP Code 93222 (Pine Mountain Club, CA)](age-distribution-93222.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93222>
+- [Age Distribution in ZIP Code 93223 (Farmersville, CA): 8.7% Are 65 or Older](age-distribution-93223.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93223>
+- [Age Distribution in ZIP Code 93225 (Frazier Park, CA): 14.4% Are 65 or Older](age-distribution-93225.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93225>
+- [Age Distribution in ZIP Code 93234 (Huron, CA): 4.5% Are 65 or Older](age-distribution-93234.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93234>
+- [Age Distribution in ZIP Code 93235 (Ivanhoe, CA): 11.9% Are 65 or Older](age-distribution-93235.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93235>
+- [Age Distribution in ZIP Code 93238 (Kernville, CA): 54.5% Are 65 or Older](age-distribution-93238.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93238>
+- [Age Distribution in ZIP Code 93239 (Kettleman City, CA): 13.1% Are 65 or Older](age-distribution-93239.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93239>
+- [Age Distribution in ZIP Code 93240 (Lake Isabella, CA): 24.1% Are 65 or Older](age-distribution-93240.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93240>
+- [Age Distribution in ZIP Code 93241 (Lamont, CA): 9.9% Are 65 or Older](age-distribution-93241.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93241>
+- [Age Distribution in ZIP Code 93242 (Laton, CA): 12.2% Are 65 or Older](age-distribution-93242.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93242>
+- [Age Distribution in ZIP Code 93243 (Lebec, CA): 24.1% Are 65 or Older](age-distribution-93243.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93243>
+- [Age Distribution in ZIP Code 93245 (Lemoore, CA): 9.4% Are 65 or Older](age-distribution-93245.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93245>
+- [Age Distribution in ZIP Code 93246 (Lemoore, CA): 0.0% Are 65 or Older](age-distribution-93246.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93246>
+- [Age Distribution in ZIP Code 93247 (Lindsay, CA): 10.9% Are 65 or Older](age-distribution-93247.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93247>
+- [Age Distribution in ZIP Code 93249 (Lost Hills, CA): 5.0% Are 65 or Older](age-distribution-93249.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93249>
+- [Age Distribution in ZIP Code 93250 (Mc Farland, CA): 7.3% Are 65 or Older](age-distribution-93250.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93250>
+- [Age Distribution in ZIP Code 93252 (Maricopa, CA): 22.6% Are 65 or Older](age-distribution-93252.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93252>
+- [Age Distribution in ZIP Code 93254 (New Cuyama, CA): 22.1% Are 65 or Older](age-distribution-93254.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93254>
+- [Age Distribution in ZIP Code 93256 (Pixley, CA): 7.8% Are 65 or Older](age-distribution-93256.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93256>
+- [Age Distribution in ZIP Code 93258 (Porterville, CA): 12.9% Are 65 or Older](age-distribution-93258.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93258>
+- [Age Distribution in ZIP Code 93261 (Richgrove, CA): 9.8% Are 65 or Older](age-distribution-93261.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93261>
+- [Age Distribution in ZIP Code 93263 (Shafter, CA): 7.8% Are 65 or Older](age-distribution-93263.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93263>
+- [Age Distribution in ZIP Code 93265 (Springville, CA): 27.6% Are 65 or Older](age-distribution-93265.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93265>
+- [Age Distribution in ZIP Code 93266 (Stratford, CA): 9.4% Are 65 or Older](age-distribution-93266.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93266>
+- [Age Distribution in ZIP Code 93267 (Strathmore, CA): 10.6% Are 65 or Older](age-distribution-93267.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93267>
+- [Age Distribution in ZIP Code 93268 (Taft, CA): 9.9% Are 65 or Older](age-distribution-93268.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93268>
+- [Age Distribution in ZIP Code 93270 (Terra Bella, CA): 17.9% Are 65 or Older](age-distribution-93270.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93270>
+- [Age Distribution in ZIP Code 93271 (Three Rivers, CA): 32.6% Are 65 or Older](age-distribution-93271.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93271>
+- [Age Distribution in ZIP Code 93272 (Tipton, CA): 4.5% Are 65 or Older](age-distribution-93272.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93272>
+- [Age Distribution in ZIP Code 93277 (Visalia, CA): 16.1% Are 65 or Older](age-distribution-93277.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93277>
+- [Age Distribution in ZIP Code 93280 (Wasco, CA): 6.7% Are 65 or Older](age-distribution-93280.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93280>
+- [Age Distribution in ZIP Code 93283 (Weldon, CA): 45.7% Are 65 or Older](age-distribution-93283.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93283>
+- [Age Distribution in ZIP Code 93285 (Wofford Heights, CA)](age-distribution-93285.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93285>
+- [Age Distribution in ZIP Code 93286 (Woodlake, CA): 12.4% Are 65 or Older](age-distribution-93286.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93286>
+- [Age Distribution in ZIP Code 93291 (Visalia, CA): 11.1% Are 65 or Older](age-distribution-93291.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93291>
+- [Age Distribution in ZIP Code 93292 (Visalia, CA): 13.3% Are 65 or Older](age-distribution-93292.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93292>
+- [Age Distribution in ZIP Code 93301 (Bakersfield, CA): 17.8% Are 65 or Older](age-distribution-93301.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93301>
+- [Age Distribution in ZIP Code 93304 (Bakersfield, CA): 10.7% Are 65 or Older](age-distribution-93304.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93304>
+- [Age Distribution in ZIP Code 93305 (Bakersfield, CA): 9.7% Are 65 or Older](age-distribution-93305.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93305>
+- [Age Distribution in ZIP Code 93308 (Bakersfield, CA): 15.1% Are 65 or Older](age-distribution-93308.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93308>
+- [Age Distribution in ZIP Code 93309 (Bakersfield, CA): 13.7% Are 65 or Older](age-distribution-93309.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93309>
+- [Age Distribution in ZIP Code 93311 (Bakersfield, CA): 11.8% Are 65 or Older](age-distribution-93311.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93311>
+- [Age Distribution in ZIP Code 93312 (Bakersfield, CA): 11.9% Are 65 or Older](age-distribution-93312.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93312>
+- [Age Distribution in ZIP Code 93313 (Bakersfield, CA): 8.9% Are 65 or Older](age-distribution-93313.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93313>
+- [Age Distribution in ZIP Code 93314 (Bakersfield, CA): 12.0% Are 65 or Older](age-distribution-93314.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93314>
+- [Age Distribution in ZIP Code 93401 (San Luis Obispo, CA)](age-distribution-93401.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93401>
+- [Age Distribution in ZIP Code 93402 (Los Osos, CA): 28.9% Are 65 or Older](age-distribution-93402.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93402>
+- [Age Distribution in ZIP Code 93405 (San Luis Obispo, CA)](age-distribution-93405.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93405>
+- [Age Distribution in ZIP Code 93409 (San Luis Obispo, CA)](age-distribution-93409.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93409>
+- [Age Distribution in ZIP Code 93410 (San Luis Obispo, CA): 0.0% Are 65 or Older](age-distribution-93410.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93410>
+- [Age Distribution in ZIP Code 93420 (Arroyo Grande, CA): 28.5% Are 65 or Older](age-distribution-93420.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93420>
+- [Age Distribution in ZIP Code 93422 (Atascadero, CA): 19.5% Are 65 or Older](age-distribution-93422.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93422>
+- [Age Distribution in ZIP Code 93424 (Avila Beach, CA): 36.0% Are 65 or Older](age-distribution-93424.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93424>
+- [Age Distribution in ZIP Code 93426 (Bradley, CA): 25.0% Are 65 or Older](age-distribution-93426.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93426>
+- [Age Distribution in ZIP Code 93427 (Buellton, CA): 17.5% Are 65 or Older](age-distribution-93427.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93427>
+- [Age Distribution in ZIP Code 93428 (Cambria, CA): 43.9% Are 65 or Older](age-distribution-93428.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93428>
+- [Age Distribution in ZIP Code 93430 (Cayucos, CA): 37.9% Are 65 or Older](age-distribution-93430.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93430>
+- [Age Distribution in ZIP Code 93432 (Creston, CA): 23.6% Are 65 or Older](age-distribution-93432.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93432>
+- [Age Distribution in ZIP Code 93433 (Grover Beach, CA): 17.8% Are 65 or Older](age-distribution-93433.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93433>
+- [Age Distribution in ZIP Code 93434 (Guadalupe, CA): 8.4% Are 65 or Older](age-distribution-93434.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93434>
+- [Age Distribution in ZIP Code 93436 (Lompoc, CA): 14.3% Are 65 or Older](age-distribution-93436.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93436>
+- [Age Distribution in ZIP Code 93437 (Lompoc, CA): 0.2% Are 65 or Older](age-distribution-93437.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93437>
+- [Age Distribution in ZIP Code 93440 (Los Alamos, CA): 37.7% Are 65 or Older](age-distribution-93440.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93440>
+- [Age Distribution in ZIP Code 93441 (Los Olivos, CA): 32.2% Are 65 or Older](age-distribution-93441.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93441>
+- [Age Distribution in ZIP Code 93442 (Morro Bay, CA): 32.6% Are 65 or Older](age-distribution-93442.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93442>
+- [Age Distribution in ZIP Code 93444 (Nipomo, CA): 23.8% Are 65 or Older](age-distribution-93444.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93444>
+- [Age Distribution in ZIP Code 93445 (Oceano, CA): 27.1% Are 65 or Older](age-distribution-93445.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93445>
+- [Age Distribution in ZIP Code 93446 (Paso Robles, CA): 21.8% Are 65 or Older](age-distribution-93446.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93446>
+- [Age Distribution in ZIP Code 93449 (Pismo Beach, CA): 32.7% Are 65 or Older](age-distribution-93449.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93449>
+- [Age Distribution in ZIP Code 93450 (San Ardo, CA): 10.3% Are 65 or Older](age-distribution-93450.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93450>
+- [Age Distribution in ZIP Code 93451 (San Miguel, CA): 12.4% Are 65 or Older](age-distribution-93451.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93451>
+- [Age Distribution in ZIP Code 93453 (Santa Margarita, CA)](age-distribution-93453.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93453>
+- [Age Distribution in ZIP Code 93454 (Santa Maria, CA): 13.4% Are 65 or Older](age-distribution-93454.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93454>
+- [Age Distribution in ZIP Code 93455 (Santa Maria, CA): 19.1% Are 65 or Older](age-distribution-93455.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93455>
+- [Age Distribution in ZIP Code 93458 (Santa Maria, CA): 8.5% Are 65 or Older](age-distribution-93458.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93458>
+- [Age Distribution in ZIP Code 93460 (Santa Ynez, CA): 23.2% Are 65 or Older](age-distribution-93460.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93460>
+- [Age Distribution in ZIP Code 93461 (Shandon, CA): 15.0% Are 65 or Older](age-distribution-93461.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93461>
+- [Age Distribution in ZIP Code 93463 (Solvang, CA): 32.3% Are 65 or Older](age-distribution-93463.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93463>
+- [Age Distribution in ZIP Code 93465 (Templeton, CA): 20.0% Are 65 or Older](age-distribution-93465.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93465>
+- [Age Distribution in ZIP Code 93501 (Mojave, CA): 11.0% Are 65 or Older](age-distribution-93501.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93501>
+- [Age Distribution in ZIP Code 93505 (California City, CA)](age-distribution-93505.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93505>
+- [Age Distribution in ZIP Code 93510 (Acton, CA): 21.3% Are 65 or Older](age-distribution-93510.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93510>
+- [Age Distribution in ZIP Code 93513 (Big Pine, CA): 19.5% Are 65 or Older](age-distribution-93513.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93513>
+- [Age Distribution in ZIP Code 93514 (Bishop, CA): 24.8% Are 65 or Older](age-distribution-93514.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93514>
+- [Age Distribution in ZIP Code 93516 (Boron, CA): 18.1% Are 65 or Older](age-distribution-93516.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93516>
+- [Age Distribution in ZIP Code 93518 (Caliente, CA): 30.5% Are 65 or Older](age-distribution-93518.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93518>
+- [Age Distribution in ZIP Code 93523 (Edwards, CA): 3.1% Are 65 or Older](age-distribution-93523.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93523>
+- [Age Distribution in ZIP Code 93526 (Independence, CA): 33.9% Are 65 or Older](age-distribution-93526.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93526>
+- [Age Distribution in ZIP Code 93527 (Inyokern, CA): 26.9% Are 65 or Older](age-distribution-93527.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93527>
+- [Age Distribution in ZIP Code 93531 (Keene, CA): 34.4% Are 65 or Older](age-distribution-93531.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93531>
+- [Age Distribution in ZIP Code 93532 (Lake Hughes, CA): 22.2% Are 65 or Older](age-distribution-93532.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93532>
+- [Age Distribution in ZIP Code 93534 (Lancaster, CA): 14.4% Are 65 or Older](age-distribution-93534.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93534>
+- [Age Distribution in ZIP Code 93541 (Lee Vining, CA): 15.4% Are 65 or Older](age-distribution-93541.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93541>
+- [Age Distribution in ZIP Code 93543 (Littlerock, CA): 13.5% Are 65 or Older](age-distribution-93543.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93543>
+- [Age Distribution in ZIP Code 93544 (Llano, CA): 21.6% Are 65 or Older](age-distribution-93544.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93544>
+- [Age Distribution in ZIP Code 93545 (Lone Pine, CA): 24.6% Are 65 or Older](age-distribution-93545.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93545>
+- [Age Distribution in ZIP Code 93546 (Mammoth Lakes, CA): 14.3% Are 65 or Older](age-distribution-93546.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93546>
+- [Age Distribution in ZIP Code 93551 (Palmdale, CA): 13.6% Are 65 or Older](age-distribution-93551.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93551>
+- [Age Distribution in ZIP Code 93552 (Palmdale, CA): 10.5% Are 65 or Older](age-distribution-93552.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93552>
+- [Age Distribution in ZIP Code 93553 (Pearblossom, CA): 41.6% Are 65 or Older](age-distribution-93553.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93553>
+- [Age Distribution in ZIP Code 93555 (Ridgecrest, CA): 14.3% Are 65 or Older](age-distribution-93555.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93555>
+- [Age Distribution in ZIP Code 93560 (Rosamond, CA): 10.8% Are 65 or Older](age-distribution-93560.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93560>
+- [Age Distribution in ZIP Code 93561 (Tehachapi, CA): 23.9% Are 65 or Older](age-distribution-93561.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93561>
+- [Age Distribution in ZIP Code 93562 (Trona, CA): 20.5% Are 65 or Older](age-distribution-93562.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93562>
+- [Age Distribution in ZIP Code 93581 (Tehachapi, CA): 2.7% Are 65 or Older](age-distribution-93581.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93581>
+- [Age Distribution in ZIP Code 93591 (Palmdale, CA): 10.2% Are 65 or Older](age-distribution-93591.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93591>
+- [Age Distribution in ZIP Code 93601 (Ahwahnee, CA): 42.7% Are 65 or Older](age-distribution-93601.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93601>
+- [Age Distribution in ZIP Code 93602 (Auberry, CA): 27.3% Are 65 or Older](age-distribution-93602.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93602>
+- [Age Distribution in ZIP Code 93604 (Bass Lake, CA): 25.9% Are 65 or Older](age-distribution-93604.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93604>
+- [Age Distribution in ZIP Code 93606 (Biola, CA): 13.3% Are 65 or Older](age-distribution-93606.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93606>
+- [Age Distribution in ZIP Code 93608 (Cantua Creek, CA): 16.3% Are 65 or Older](age-distribution-93608.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93608>
+- [Age Distribution in ZIP Code 93609 (Caruthers, CA): 10.3% Are 65 or Older](age-distribution-93609.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93609>
+- [Age Distribution in ZIP Code 93610 (Chowchilla, CA): 10.6% Are 65 or Older](age-distribution-93610.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93610>
+- [Age Distribution in ZIP Code 93611 (Clovis, CA): 17.8% Are 65 or Older](age-distribution-93611.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93611>
+- [Age Distribution in ZIP Code 93612 (Clovis, CA): 12.5% Are 65 or Older](age-distribution-93612.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93612>
+- [Age Distribution in ZIP Code 93614 (Coarsegold, CA): 27.4% Are 65 or Older](age-distribution-93614.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93614>
+- [Age Distribution in ZIP Code 93615 (Cutler, CA): 6.2% Are 65 or Older](age-distribution-93615.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93615>
+- [Age Distribution in ZIP Code 93616 (Del Rey, CA): 10.5% Are 65 or Older](age-distribution-93616.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93616>
+- [Age Distribution in ZIP Code 93618 (Dinuba, CA): 9.3% Are 65 or Older](age-distribution-93618.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93618>
+- [Age Distribution in ZIP Code 93619 (Clovis, CA): 13.6% Are 65 or Older](age-distribution-93619.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93619>
+- [Age Distribution in ZIP Code 93620 (Dos Palos, CA): 17.3% Are 65 or Older](age-distribution-93620.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93620>
+- [Age Distribution in ZIP Code 93622 (Firebaugh, CA): 11.9% Are 65 or Older](age-distribution-93622.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93622>
+- [Age Distribution in ZIP Code 93624 (Five Points, CA): 10.7% Are 65 or Older](age-distribution-93624.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93624>
+- [Age Distribution in ZIP Code 93625 (Fowler, CA): 13.5% Are 65 or Older](age-distribution-93625.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93625>
+- [Age Distribution in ZIP Code 93626 (Friant, CA): 9.0% Are 65 or Older](age-distribution-93626.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93626>
+- [Age Distribution in ZIP Code 93630 (Kerman, CA): 10.8% Are 65 or Older](age-distribution-93630.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93630>
+- [Age Distribution in ZIP Code 93631 (Kingsburg, CA): 19.1% Are 65 or Older](age-distribution-93631.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93631>
+- [Age Distribution in ZIP Code 93635 (Los Banos, CA): 11.2% Are 65 or Older](age-distribution-93635.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93635>
+- [Age Distribution in ZIP Code 93636 (Madera, CA): 18.4% Are 65 or Older](age-distribution-93636.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93636>
+- [Age Distribution in ZIP Code 93637 (Madera, CA): 11.5% Are 65 or Older](age-distribution-93637.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93637>
+- [Age Distribution in ZIP Code 93638 (Madera, CA): 9.5% Are 65 or Older](age-distribution-93638.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93638>
+- [Age Distribution in ZIP Code 93640 (Mendota, CA): 7.8% Are 65 or Older](age-distribution-93640.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93640>
+- [Age Distribution in ZIP Code 93643 (North Fork, CA): 41.4% Are 65 or Older](age-distribution-93643.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93643>
+- [Age Distribution in ZIP Code 93644 (Oakhurst, CA): 29.1% Are 65 or Older](age-distribution-93644.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93644>
+- [Age Distribution in ZIP Code 93645 (O Neals, CA): 14.3% Are 65 or Older](age-distribution-93645.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93645>
+- [Age Distribution in ZIP Code 93646 (Orange Cove, CA): 8.2% Are 65 or Older](age-distribution-93646.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93646>
+- [Age Distribution in ZIP Code 93647 (Orosi, CA): 10.8% Are 65 or Older](age-distribution-93647.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93647>
+- [Age Distribution in ZIP Code 93648 (Parlier, CA): 9.3% Are 65 or Older](age-distribution-93648.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93648>
+- [Age Distribution in ZIP Code 93650 (Fresno, CA): 12.7% Are 65 or Older](age-distribution-93650.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93650>
+- [Age Distribution in ZIP Code 93651 (Prather, CA): 23.2% Are 65 or Older](age-distribution-93651.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93651>
+- [Age Distribution in ZIP Code 93653 (Raymond, CA): 25.4% Are 65 or Older](age-distribution-93653.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93653>
+- [Age Distribution in ZIP Code 93654 (Reedley, CA): 11.1% Are 65 or Older](age-distribution-93654.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93654>
+- [Age Distribution in ZIP Code 93656 (Riverdale, CA): 7.1% Are 65 or Older](age-distribution-93656.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93656>
+- [Age Distribution in ZIP Code 93657 (Sanger, CA): 13.6% Are 65 or Older](age-distribution-93657.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93657>
+- [Age Distribution in ZIP Code 93660 (San Joaquin, CA): 8.1% Are 65 or Older](age-distribution-93660.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93660>
+- [Age Distribution in ZIP Code 93662 (Selma, CA): 12.8% Are 65 or Older](age-distribution-93662.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93662>
+- [Age Distribution in ZIP Code 93666 (Sultana, CA): 6.6% Are 65 or Older](age-distribution-93666.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93666>
+- [Age Distribution in ZIP Code 93667 (Tollhouse, CA): 18.8% Are 65 or Older](age-distribution-93667.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93667>
+- [Age Distribution in ZIP Code 93668 (Tranquillity, CA): 19.2% Are 65 or Older](age-distribution-93668.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93668>
+- [Age Distribution in ZIP Code 93675 (Yokuts, CA): 26.1% Are 65 or Older](age-distribution-93675.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93675>
+- [Age Distribution in ZIP Code 93701 (Fresno, CA): 10.3% Are 65 or Older](age-distribution-93701.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93701>
+- [Age Distribution in ZIP Code 93702 (Fresno, CA): 10.5% Are 65 or Older](age-distribution-93702.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93702>
+- [Age Distribution in ZIP Code 93703 (Fresno, CA): 10.4% Are 65 or Older](age-distribution-93703.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93703>
+- [Age Distribution in ZIP Code 93704 (Fresno, CA): 20.4% Are 65 or Older](age-distribution-93704.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93704>
+- [Age Distribution in ZIP Code 93705 (Fresno, CA): 12.1% Are 65 or Older](age-distribution-93705.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93705>
+- [Age Distribution in ZIP Code 93706 (Fresno, CA): 10.9% Are 65 or Older](age-distribution-93706.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93706>
+- [Age Distribution in ZIP Code 93710 (Fresno, CA): 15.7% Are 65 or Older](age-distribution-93710.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93710>
+- [Age Distribution in ZIP Code 93711 (Fresno, CA): 22.8% Are 65 or Older](age-distribution-93711.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93711>
+- [Age Distribution in ZIP Code 93720 (Fresno, CA): 16.7% Are 65 or Older](age-distribution-93720.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93720>
+- [Age Distribution in ZIP Code 93721 (Fresno, CA): 16.2% Are 65 or Older](age-distribution-93721.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93721>
+- [Age Distribution in ZIP Code 93723 (Fresno, CA): 11.2% Are 65 or Older](age-distribution-93723.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93723>
+- [Age Distribution in ZIP Code 93725 (Fresno, CA): 11.1% Are 65 or Older](age-distribution-93725.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93725>
+- [Age Distribution in ZIP Code 93726 (Fresno, CA): 10.7% Are 65 or Older](age-distribution-93726.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93726>
+- [Age Distribution in ZIP Code 93728 (Fresno, CA): 11.2% Are 65 or Older](age-distribution-93728.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93728>
+- [Age Distribution in ZIP Code 93730 (Fresno, CA): 18.0% Are 65 or Older](age-distribution-93730.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93730>
+- [Age Distribution in ZIP Code 93737 (Fresno, CA): 10.2% Are 65 or Older](age-distribution-93737.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93737>
+- [Age Distribution in ZIP Code 93740 (Fresno, CA): 0.0% Are 65 or Older](age-distribution-93740.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93740>
+- [Age Distribution in ZIP Code 93901 (Salinas, CA): 16.7% Are 65 or Older](age-distribution-93901.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93901>
+- [Age Distribution in ZIP Code 93905 (Salinas, CA): 7.6% Are 65 or Older](age-distribution-93905.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93905>
+- [Age Distribution in ZIP Code 93906 (Salinas, CA): 10.9% Are 65 or Older](age-distribution-93906.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93906>
+- [Age Distribution in ZIP Code 93907 (Salinas, CA): 15.8% Are 65 or Older](age-distribution-93907.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93907>
+- [Age Distribution in ZIP Code 93908 (Salinas, CA): 22.9% Are 65 or Older](age-distribution-93908.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93908>
+- [Age Distribution in ZIP Code 93920 (Big Sur, CA): 21.7% Are 65 or Older](age-distribution-93920.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93920>
+- [Age Distribution in ZIP Code 93921 (Carmel By The Sea, CA)](age-distribution-93921.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93921>
+- [Age Distribution in ZIP Code 93923 (Carmel, CA): 39.2% Are 65 or Older](age-distribution-93923.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93923>
+- [Age Distribution in ZIP Code 93924 (Carmel Valley, CA): 32.3% Are 65 or Older](age-distribution-93924.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93924>
+- [Age Distribution in ZIP Code 93925 (Chualar, CA): 16.7% Are 65 or Older](age-distribution-93925.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93925>
+- [Age Distribution in ZIP Code 93926 (Gonzales, CA): 6.8% Are 65 or Older](age-distribution-93926.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93926>
+- [Age Distribution in ZIP Code 93927 (Greenfield, CA): 8.9% Are 65 or Older](age-distribution-93927.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93927>
+- [Age Distribution in ZIP Code 93928 (Jolon, CA): 0.0% Are 65 or Older](age-distribution-93928.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93928>
+- [Age Distribution in ZIP Code 93930 (King City, CA): 10.4% Are 65 or Older](age-distribution-93930.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93930>
+- [Age Distribution in ZIP Code 93933 (Marina, CA): 14.2% Are 65 or Older](age-distribution-93933.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93933>
+- [Age Distribution in ZIP Code 93940 (Monterey, CA): 24.7% Are 65 or Older](age-distribution-93940.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93940>
+- [Age Distribution in ZIP Code 93944 (Monterey, CA): 0.5% Are 65 or Older](age-distribution-93944.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93944>
+- [Age Distribution in ZIP Code 93950 (Pacific Grove, CA): 30.6% Are 65 or Older](age-distribution-93950.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93950>
+- [Age Distribution in ZIP Code 93953 (Pebble Beach, CA): 47.4% Are 65 or Older](age-distribution-93953.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93953>
+- [Age Distribution in ZIP Code 93955 (Seaside, CA): 12.7% Are 65 or Older](age-distribution-93955.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93955>
+- [Age Distribution in ZIP Code 93960 (Soledad, CA): 6.5% Are 65 or Older](age-distribution-93960.md) — source: <https://www.aptologia.com/us/studies/age-distribution/93960>
+- [Age Distribution in ZIP Code 94002 (Belmont, CA): 13.9% Are 65 or Older](age-distribution-94002.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94002>
+- [Age Distribution in ZIP Code 94005 (Brisbane, CA): 17.0% Are 65 or Older](age-distribution-94005.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94005>
+- [Age Distribution in ZIP Code 94010 (Burlingame, CA): 17.8% Are 65 or Older](age-distribution-94010.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94010>
+- [Age Distribution in ZIP Code 94014 (Daly City, CA): 19.2% Are 65 or Older](age-distribution-94014.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94014>
+- [Age Distribution in ZIP Code 94015 (Daly City, CA): 20.7% Are 65 or Older](age-distribution-94015.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94015>
+- [Age Distribution in ZIP Code 94018 (El Granada, CA): 15.2% Are 65 or Older](age-distribution-94018.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94018>
+- [Age Distribution in ZIP Code 94019 (Half Moon Bay, CA): 23.9% Are 65 or Older](age-distribution-94019.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94019>
+- [Age Distribution in ZIP Code 94020 (La Honda, CA): 31.6% Are 65 or Older](age-distribution-94020.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94020>
+- [Age Distribution in ZIP Code 94022 (Los Altos, CA): 26.2% Are 65 or Older](age-distribution-94022.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94022>
+- [Age Distribution in ZIP Code 94024 (Los Altos, CA): 20.7% Are 65 or Older](age-distribution-94024.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94024>
+- [Age Distribution in ZIP Code 94025 (Menlo Park, CA): 16.3% Are 65 or Older](age-distribution-94025.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94025>
+- [Age Distribution in ZIP Code 94027 (Atherton, CA): 25.7% Are 65 or Older](age-distribution-94027.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94027>
+- [Age Distribution in ZIP Code 94028 (Portola Valley, CA): 39.7% Are 65 or Older](age-distribution-94028.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94028>
+- [Age Distribution in ZIP Code 94030 (Millbrae, CA): 20.3% Are 65 or Older](age-distribution-94030.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94030>
+- [Age Distribution in ZIP Code 94037 (Montara, CA): 31.7% Are 65 or Older](age-distribution-94037.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94037>
+- [Age Distribution in ZIP Code 94038 (Moss Beach, CA): 27.8% Are 65 or Older](age-distribution-94038.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94038>
+- [Age Distribution in ZIP Code 94040 (Mountain View, CA): 12.5% Are 65 or Older](age-distribution-94040.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94040>
+- [Age Distribution in ZIP Code 94041 (Mountain View, CA): 10.0% Are 65 or Older](age-distribution-94041.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94041>
+- [Age Distribution in ZIP Code 94043 (Mountain View, CA): 11.9% Are 65 or Older](age-distribution-94043.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94043>
+- [Age Distribution in ZIP Code 94044 (Pacifica, CA): 20.4% Are 65 or Older](age-distribution-94044.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94044>
+- [Age Distribution in ZIP Code 94060 (Pescadero, CA): 13.3% Are 65 or Older](age-distribution-94060.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94060>
+- [Age Distribution in ZIP Code 94061 (Redwood City, CA): 14.9% Are 65 or Older](age-distribution-94061.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94061>
+- [Age Distribution in ZIP Code 94062 (Redwood City, CA): 19.5% Are 65 or Older](age-distribution-94062.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94062>
+- [Age Distribution in ZIP Code 94063 (Redwood City, CA): 10.9% Are 65 or Older](age-distribution-94063.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94063>
+- [Age Distribution in ZIP Code 94065 (Redwood City, CA): 14.6% Are 65 or Older](age-distribution-94065.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94065>
+- [Age Distribution in ZIP Code 94066 (San Bruno, CA): 17.8% Are 65 or Older](age-distribution-94066.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94066>
+- [Age Distribution in ZIP Code 94070 (San Carlos, CA): 16.3% Are 65 or Older](age-distribution-94070.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94070>
+- [Age Distribution in ZIP Code 94080 (South San Francisco, CA)](age-distribution-94080.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94080>
+- [Age Distribution in ZIP Code 94085 (Sunnyvale, CA): 7.9% Are 65 or Older](age-distribution-94085.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94085>
+- [Age Distribution in ZIP Code 94086 (Sunnyvale, CA): 11.4% Are 65 or Older](age-distribution-94086.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94086>
+- [Age Distribution in ZIP Code 94087 (Sunnyvale, CA): 15.4% Are 65 or Older](age-distribution-94087.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94087>
+- [Age Distribution in ZIP Code 94089 (Sunnyvale, CA): 15.4% Are 65 or Older](age-distribution-94089.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94089>
+- [Age Distribution in ZIP Code 94102 (San Francisco, CA): 18.0% Are 65 or Older](age-distribution-94102.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94102>
+- [Age Distribution in ZIP Code 94103 (San Francisco, CA): 13.1% Are 65 or Older](age-distribution-94103.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94103>
+- [Age Distribution in ZIP Code 94105 (San Francisco, CA): 8.3% Are 65 or Older](age-distribution-94105.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94105>
+- [Age Distribution in ZIP Code 94107 (San Francisco, CA): 13.3% Are 65 or Older](age-distribution-94107.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94107>
+- [Age Distribution in ZIP Code 94108 (San Francisco, CA): 25.9% Are 65 or Older](age-distribution-94108.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94108>
+- [Age Distribution in ZIP Code 94109 (San Francisco, CA): 20.2% Are 65 or Older](age-distribution-94109.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94109>
+- [Age Distribution in ZIP Code 94111 (San Francisco, CA): 24.6% Are 65 or Older](age-distribution-94111.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94111>
+- [Age Distribution in ZIP Code 94114 (San Francisco, CA): 15.3% Are 65 or Older](age-distribution-94114.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94114>
+- [Age Distribution in ZIP Code 94115 (San Francisco, CA): 20.5% Are 65 or Older](age-distribution-94115.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94115>
+- [Age Distribution in ZIP Code 94116 (San Francisco, CA): 23.5% Are 65 or Older](age-distribution-94116.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94116>
+- [Age Distribution in ZIP Code 94117 (San Francisco, CA): 11.7% Are 65 or Older](age-distribution-94117.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94117>
+- [Age Distribution in ZIP Code 94118 (San Francisco, CA): 17.1% Are 65 or Older](age-distribution-94118.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94118>
+- [Age Distribution in ZIP Code 94121 (San Francisco, CA): 22.1% Are 65 or Older](age-distribution-94121.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94121>
+- [Age Distribution in ZIP Code 94122 (San Francisco, CA): 20.8% Are 65 or Older](age-distribution-94122.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94122>
+- [Age Distribution in ZIP Code 94123 (San Francisco, CA): 11.6% Are 65 or Older](age-distribution-94123.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94123>
+- [Age Distribution in ZIP Code 94124 (San Francisco, CA): 15.1% Are 65 or Older](age-distribution-94124.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94124>
+- [Age Distribution in ZIP Code 94127 (San Francisco, CA): 25.3% Are 65 or Older](age-distribution-94127.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94127>
+- [Age Distribution in ZIP Code 94129 (San Francisco, CA): 4.2% Are 65 or Older](age-distribution-94129.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94129>
+- [Age Distribution in ZIP Code 94130 (San Francisco, CA): 3.7% Are 65 or Older](age-distribution-94130.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94130>
+- [Age Distribution in ZIP Code 94131 (San Francisco, CA): 16.9% Are 65 or Older](age-distribution-94131.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94131>
+- [Age Distribution in ZIP Code 94132 (San Francisco, CA): 20.6% Are 65 or Older](age-distribution-94132.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94132>
+- [Age Distribution in ZIP Code 94133 (San Francisco, CA): 24.6% Are 65 or Older](age-distribution-94133.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94133>
+- [Age Distribution in ZIP Code 94134 (San Francisco, CA): 18.8% Are 65 or Older](age-distribution-94134.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94134>
+- [Age Distribution in ZIP Code 94158 (San Francisco, CA): 8.0% Are 65 or Older](age-distribution-94158.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94158>
+- [Age Distribution in ZIP Code 94301 (Palo Alto, CA): 21.5% Are 65 or Older](age-distribution-94301.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94301>
+- [Age Distribution in ZIP Code 94303 (Palo Alto, CA): 13.7% Are 65 or Older](age-distribution-94303.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94303>
+- [Age Distribution in ZIP Code 94304 (Palo Alto, CA): 23.0% Are 65 or Older](age-distribution-94304.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94304>
+- [Age Distribution in ZIP Code 94305 (Stanford, CA): 3.8% Are 65 or Older](age-distribution-94305.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94305>
+- [Age Distribution in ZIP Code 94306 (Palo Alto, CA): 18.5% Are 65 or Older](age-distribution-94306.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94306>
+- [Age Distribution in ZIP Code 94401 (San Mateo, CA): 16.6% Are 65 or Older](age-distribution-94401.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94401>
+- [Age Distribution in ZIP Code 94402 (San Mateo, CA): 19.9% Are 65 or Older](age-distribution-94402.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94402>
+- [Age Distribution in ZIP Code 94403 (San Mateo, CA): 16.3% Are 65 or Older](age-distribution-94403.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94403>
+- [Age Distribution in ZIP Code 94404 (San Mateo, CA): 17.8% Are 65 or Older](age-distribution-94404.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94404>
+- [Age Distribution in ZIP Code 94501 (Alameda, CA): 17.1% Are 65 or Older](age-distribution-94501.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94501>
+- [Age Distribution in ZIP Code 94502 (Alameda, CA): 21.6% Are 65 or Older](age-distribution-94502.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94502>
+- [Age Distribution in ZIP Code 94503 (American Canyon, CA)](age-distribution-94503.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94503>
+- [Age Distribution in ZIP Code 94505 (Discovery Bay, CA): 19.2% Are 65 or Older](age-distribution-94505.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94505>
+- [Age Distribution in ZIP Code 94506 (Danville, CA): 19.8% Are 65 or Older](age-distribution-94506.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94506>
+- [Age Distribution in ZIP Code 94507 (Alamo, CA): 24.9% Are 65 or Older](age-distribution-94507.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94507>
+- [Age Distribution in ZIP Code 94508 (Angwin, CA): 16.4% Are 65 or Older](age-distribution-94508.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94508>
+- [Age Distribution in ZIP Code 94510 (Benicia, CA): 23.7% Are 65 or Older](age-distribution-94510.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94510>
+- [Age Distribution in ZIP Code 94511 (Bethel Island, CA): 38.9% Are 65 or Older](age-distribution-94511.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94511>
+- [Age Distribution in ZIP Code 94514 (Byron, CA): 12.6% Are 65 or Older](age-distribution-94514.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94514>
+- [Age Distribution in ZIP Code 94515 (Calistoga, CA): 24.7% Are 65 or Older](age-distribution-94515.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94515>
+- [Age Distribution in ZIP Code 94517 (Clayton, CA): 16.5% Are 65 or Older](age-distribution-94517.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94517>
+- [Age Distribution in ZIP Code 94518 (Concord, CA): 19.8% Are 65 or Older](age-distribution-94518.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94518>
+- [Age Distribution in ZIP Code 94519 (Concord, CA): 16.0% Are 65 or Older](age-distribution-94519.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94519>
+- [Age Distribution in ZIP Code 94520 (Concord, CA): 11.0% Are 65 or Older](age-distribution-94520.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94520>
+- [Age Distribution in ZIP Code 94521 (Concord, CA): 19.2% Are 65 or Older](age-distribution-94521.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94521>
+- [Age Distribution in ZIP Code 94523 (Pleasant Hill, CA): 17.7% Are 65 or Older](age-distribution-94523.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94523>
+- [Age Distribution in ZIP Code 94525 (Crockett, CA): 24.6% Are 65 or Older](age-distribution-94525.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94525>
+- [Age Distribution in ZIP Code 94526 (Danville, CA): 20.6% Are 65 or Older](age-distribution-94526.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94526>
+- [Age Distribution in ZIP Code 94528 (Diablo, CA): 22.6% Are 65 or Older](age-distribution-94528.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94528>
+- [Age Distribution in ZIP Code 94530 (El Cerrito, CA): 20.7% Are 65 or Older](age-distribution-94530.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94530>
+- [Age Distribution in ZIP Code 94531 (Antioch, CA): 12.8% Are 65 or Older](age-distribution-94531.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94531>
+- [Age Distribution in ZIP Code 94534 (Fairfield, CA): 18.8% Are 65 or Older](age-distribution-94534.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94534>
+- [Age Distribution in ZIP Code 94535 (Travis Afb, CA): 0.2% Are 65 or Older](age-distribution-94535.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94535>
+- [Age Distribution in ZIP Code 94539 (Fremont, CA): 16.9% Are 65 or Older](age-distribution-94539.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94539>
+- [Age Distribution in ZIP Code 94542 (Hayward, CA): 17.2% Are 65 or Older](age-distribution-94542.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94542>
+- [Age Distribution in ZIP Code 94545 (Hayward, CA): 17.5% Are 65 or Older](age-distribution-94545.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94545>
+- [Age Distribution in ZIP Code 94546 (Castro Valley, CA): 18.5% Are 65 or Older](age-distribution-94546.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94546>
+- [Age Distribution in ZIP Code 94547 (Hercules, CA): 20.1% Are 65 or Older](age-distribution-94547.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94547>
+- [Age Distribution in ZIP Code 94548 (Knightsen, CA): 12.9% Are 65 or Older](age-distribution-94548.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94548>
+- [Age Distribution in ZIP Code 94549 (Lafayette, CA): 22.5% Are 65 or Older](age-distribution-94549.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94549>
+- [Age Distribution in ZIP Code 94550 (Livermore, CA): 17.5% Are 65 or Older](age-distribution-94550.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94550>
+- [Age Distribution in ZIP Code 94551 (Livermore, CA): 12.1% Are 65 or Older](age-distribution-94551.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94551>
+- [Age Distribution in ZIP Code 94552 (Castro Valley, CA): 22.4% Are 65 or Older](age-distribution-94552.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94552>
+- [Age Distribution in ZIP Code 94553 (Martinez, CA): 18.6% Are 65 or Older](age-distribution-94553.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94553>
+- [Age Distribution in ZIP Code 94555 (Fremont, CA): 13.2% Are 65 or Older](age-distribution-94555.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94555>
+- [Age Distribution in ZIP Code 94556 (Moraga, CA): 20.8% Are 65 or Older](age-distribution-94556.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94556>
+- [Age Distribution in ZIP Code 94558 (Napa, CA): 22.4% Are 65 or Older](age-distribution-94558.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94558>
+- [Age Distribution in ZIP Code 94559 (Napa, CA): 16.7% Are 65 or Older](age-distribution-94559.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94559>
+- [Age Distribution in ZIP Code 94560 (Newark, CA): 13.1% Are 65 or Older](age-distribution-94560.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94560>
+- [Age Distribution in ZIP Code 94561 (Oakley, CA): 11.5% Are 65 or Older](age-distribution-94561.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94561>
+- [Age Distribution in ZIP Code 94563 (Orinda, CA): 22.9% Are 65 or Older](age-distribution-94563.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94563>
+- [Age Distribution in ZIP Code 94564 (Pinole, CA): 23.8% Are 65 or Older](age-distribution-94564.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94564>
+- [Age Distribution in ZIP Code 94566 (Pleasanton, CA): 17.8% Are 65 or Older](age-distribution-94566.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94566>
+- [Age Distribution in ZIP Code 94567 (Pope Valley, CA): 22.0% Are 65 or Older](age-distribution-94567.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94567>
+- [Age Distribution in ZIP Code 94571 (Rio Vista, CA): 43.0% Are 65 or Older](age-distribution-94571.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94571>
+- [Age Distribution in ZIP Code 94572 (Rodeo, CA): 17.1% Are 65 or Older](age-distribution-94572.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94572>
+- [Age Distribution in ZIP Code 94574 (Saint Helena, CA): 31.8% Are 65 or Older](age-distribution-94574.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94574>
+- [Age Distribution in ZIP Code 94575 (Moraga, CA): 1.0% Are 65 or Older](age-distribution-94575.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94575>
+- [Age Distribution in ZIP Code 94577 (San Leandro, CA): 18.8% Are 65 or Older](age-distribution-94577.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94577>
+- [Age Distribution in ZIP Code 94578 (San Leandro, CA): 13.9% Are 65 or Older](age-distribution-94578.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94578>
+- [Age Distribution in ZIP Code 94579 (San Leandro, CA): 20.9% Are 65 or Older](age-distribution-94579.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94579>
+- [Age Distribution in ZIP Code 94580 (San Lorenzo, CA): 16.6% Are 65 or Older](age-distribution-94580.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94580>
+- [Age Distribution in ZIP Code 94582 (San Ramon, CA): 10.4% Are 65 or Older](age-distribution-94582.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94582>
+- [Age Distribution in ZIP Code 94583 (San Ramon, CA): 14.4% Are 65 or Older](age-distribution-94583.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94583>
+- [Age Distribution in ZIP Code 94585 (Suisun City, CA): 14.4% Are 65 or Older](age-distribution-94585.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94585>
+- [Age Distribution in ZIP Code 94586 (Sunol, CA): 21.5% Are 65 or Older](age-distribution-94586.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94586>
+- [Age Distribution in ZIP Code 94588 (Pleasanton, CA): 15.8% Are 65 or Older](age-distribution-94588.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94588>
+- [Age Distribution in ZIP Code 94589 (Vallejo, CA): 18.2% Are 65 or Older](age-distribution-94589.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94589>
+- [Age Distribution in ZIP Code 94590 (Vallejo, CA): 16.5% Are 65 or Older](age-distribution-94590.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94590>
+- [Age Distribution in ZIP Code 94591 (Vallejo, CA): 18.9% Are 65 or Older](age-distribution-94591.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94591>
+- [Age Distribution in ZIP Code 94592 (Vallejo, CA): 14.5% Are 65 or Older](age-distribution-94592.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94592>
+- [Age Distribution in ZIP Code 94595 (Walnut Creek, CA): 57.9% Are 65 or Older](age-distribution-94595.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94595>
+- [Age Distribution in ZIP Code 94596 (Walnut Creek, CA): 17.9% Are 65 or Older](age-distribution-94596.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94596>
+- [Age Distribution in ZIP Code 94597 (Walnut Creek, CA): 17.5% Are 65 or Older](age-distribution-94597.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94597>
+- [Age Distribution in ZIP Code 94598 (Walnut Creek, CA): 25.2% Are 65 or Older](age-distribution-94598.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94598>
+- [Age Distribution in ZIP Code 94599 (Yountville, CA): 51.5% Are 65 or Older](age-distribution-94599.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94599>
+- [Age Distribution in ZIP Code 94601 (Oakland, CA): 12.5% Are 65 or Older](age-distribution-94601.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94601>
+- [Age Distribution in ZIP Code 94602 (Oakland, CA): 18.7% Are 65 or Older](age-distribution-94602.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94602>
+- [Age Distribution in ZIP Code 94603 (Oakland, CA): 9.6% Are 65 or Older](age-distribution-94603.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94603>
+- [Age Distribution in ZIP Code 94605 (Oakland, CA): 15.9% Are 65 or Older](age-distribution-94605.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94605>
+- [Age Distribution in ZIP Code 94606 (Oakland, CA): 13.8% Are 65 or Older](age-distribution-94606.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94606>
+- [Age Distribution in ZIP Code 94607 (Oakland, CA): 13.4% Are 65 or Older](age-distribution-94607.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94607>
+- [Age Distribution in ZIP Code 94608 (Emeryville, CA): 10.5% Are 65 or Older](age-distribution-94608.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94608>
+- [Age Distribution in ZIP Code 94609 (Oakland, CA): 10.8% Are 65 or Older](age-distribution-94609.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94609>
+- [Age Distribution in ZIP Code 94610 (Oakland, CA): 17.5% Are 65 or Older](age-distribution-94610.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94610>
+- [Age Distribution in ZIP Code 94611 (Oakland, CA): 21.7% Are 65 or Older](age-distribution-94611.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94611>
+- [Age Distribution in ZIP Code 94612 (Oakland, CA): 18.4% Are 65 or Older](age-distribution-94612.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94612>
+- [Age Distribution in ZIP Code 94618 (Oakland, CA): 22.7% Are 65 or Older](age-distribution-94618.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94618>
+- [Age Distribution in ZIP Code 94619 (Oakland, CA): 16.4% Are 65 or Older](age-distribution-94619.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94619>
+- [Age Distribution in ZIP Code 94621 (Oakland, CA): 8.8% Are 65 or Older](age-distribution-94621.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94621>
+- [Age Distribution in ZIP Code 94702 (Berkeley, CA): 18.1% Are 65 or Older](age-distribution-94702.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94702>
+- [Age Distribution in ZIP Code 94703 (Berkeley, CA): 15.2% Are 65 or Older](age-distribution-94703.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94703>
+- [Age Distribution in ZIP Code 94704 (Berkeley, CA): 5.4% Are 65 or Older](age-distribution-94704.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94704>
+- [Age Distribution in ZIP Code 94705 (Berkeley, CA): 26.6% Are 65 or Older](age-distribution-94705.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94705>
+- [Age Distribution in ZIP Code 94706 (Albany, CA): 15.9% Are 65 or Older](age-distribution-94706.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94706>
+- [Age Distribution in ZIP Code 94707 (Berkeley, CA): 30.2% Are 65 or Older](age-distribution-94707.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94707>
+- [Age Distribution in ZIP Code 94708 (Berkeley, CA): 27.8% Are 65 or Older](age-distribution-94708.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94708>
+- [Age Distribution in ZIP Code 94709 (Berkeley, CA): 14.9% Are 65 or Older](age-distribution-94709.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94709>
+- [Age Distribution in ZIP Code 94710 (Berkeley, CA): 17.7% Are 65 or Older](age-distribution-94710.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94710>
+- [Age Distribution in ZIP Code 94720 (Berkeley, CA): 0.6% Are 65 or Older](age-distribution-94720.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94720>
+- [Age Distribution in ZIP Code 94801 (Richmond, CA): 12.3% Are 65 or Older](age-distribution-94801.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94801>
+- [Age Distribution in ZIP Code 94803 (El Sobrante, CA): 20.7% Are 65 or Older](age-distribution-94803.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94803>
+- [Age Distribution in ZIP Code 94804 (Richmond, CA): 13.2% Are 65 or Older](age-distribution-94804.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94804>
+- [Age Distribution in ZIP Code 94805 (Richmond, CA): 16.9% Are 65 or Older](age-distribution-94805.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94805>
+- [Age Distribution in ZIP Code 94806 (San Pablo, CA): 13.2% Are 65 or Older](age-distribution-94806.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94806>
+- [Age Distribution in ZIP Code 94901 (San Rafael, CA): 19.0% Are 65 or Older](age-distribution-94901.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94901>
+- [Age Distribution in ZIP Code 94903 (San Rafael, CA): 26.0% Are 65 or Older](age-distribution-94903.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94903>
+- [Age Distribution in ZIP Code 94904 (Greenbrae, CA): 27.5% Are 65 or Older](age-distribution-94904.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94904>
+- [Age Distribution in ZIP Code 94920 (Belvedere Tiburon, CA)](age-distribution-94920.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94920>
+- [Age Distribution in ZIP Code 94923 (Bodega Bay, CA): 27.4% Are 65 or Older](age-distribution-94923.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94923>
+- [Age Distribution in ZIP Code 94924 (Bolinas, CA): 44.8% Are 65 or Older](age-distribution-94924.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94924>
+- [Age Distribution in ZIP Code 94925 (Corte Madera, CA): 18.8% Are 65 or Older](age-distribution-94925.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94925>
+- [Age Distribution in ZIP Code 94928 (Rohnert Park, CA): 13.9% Are 65 or Older](age-distribution-94928.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94928>
+- [Age Distribution in ZIP Code 94930 (Fairfax, CA): 22.0% Are 65 or Older](age-distribution-94930.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94930>
+- [Age Distribution in ZIP Code 94931 (Cotati, CA): 18.2% Are 65 or Older](age-distribution-94931.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94931>
+- [Age Distribution in ZIP Code 94933 (Forest Knolls, CA): 40.9% Are 65 or Older](age-distribution-94933.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94933>
+- [Age Distribution in ZIP Code 94937 (Inverness, CA): 50.2% Are 65 or Older](age-distribution-94937.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94937>
+- [Age Distribution in ZIP Code 94939 (Larkspur, CA): 21.5% Are 65 or Older](age-distribution-94939.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94939>
+- [Age Distribution in ZIP Code 94941 (Mill Valley, CA): 20.9% Are 65 or Older](age-distribution-94941.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94941>
+- [Age Distribution in ZIP Code 94945 (Novato, CA): 24.1% Are 65 or Older](age-distribution-94945.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94945>
+- [Age Distribution in ZIP Code 94946 (Nicasio, CA): 30.1% Are 65 or Older](age-distribution-94946.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94946>
+- [Age Distribution in ZIP Code 94947 (Novato, CA): 24.5% Are 65 or Older](age-distribution-94947.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94947>
+- [Age Distribution in ZIP Code 94949 (Novato, CA): 26.6% Are 65 or Older](age-distribution-94949.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94949>
+- [Age Distribution in ZIP Code 94951 (Penngrove, CA): 27.9% Are 65 or Older](age-distribution-94951.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94951>
+- [Age Distribution in ZIP Code 94952 (Petaluma, CA): 22.7% Are 65 or Older](age-distribution-94952.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94952>
+- [Age Distribution in ZIP Code 94954 (Petaluma, CA): 21.5% Are 65 or Older](age-distribution-94954.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94954>
+- [Age Distribution in ZIP Code 94956 (Point Reyes Station, CA)](age-distribution-94956.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94956>
+- [Age Distribution in ZIP Code 94957 (Ross, CA): 18.4% Are 65 or Older](age-distribution-94957.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94957>
+- [Age Distribution in ZIP Code 94960 (San Anselmo, CA): 22.4% Are 65 or Older](age-distribution-94960.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94960>
+- [Age Distribution in ZIP Code 94963 (San Geronimo, CA): 24.8% Are 65 or Older](age-distribution-94963.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94963>
+- [Age Distribution in ZIP Code 94964 (San Quentin, CA): 24.1% Are 65 or Older](age-distribution-94964.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94964>
+- [Age Distribution in ZIP Code 94965 (Sausalito, CA): 28.4% Are 65 or Older](age-distribution-94965.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94965>
+- [Age Distribution in ZIP Code 94973 (Woodacre, CA): 32.8% Are 65 or Older](age-distribution-94973.md) — source: <https://www.aptologia.com/us/studies/age-distribution/94973>
+- [Age Distribution in ZIP Code 95002 (Alviso, CA): 13.4% Are 65 or Older](age-distribution-95002.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95002>
+- [Age Distribution in ZIP Code 95003 (Aptos, CA): 24.9% Are 65 or Older](age-distribution-95003.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95003>
+- [Age Distribution in ZIP Code 95004 (Aromas, CA): 18.7% Are 65 or Older](age-distribution-95004.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95004>
+- [Age Distribution in ZIP Code 95005 (Ben Lomond, CA): 20.6% Are 65 or Older](age-distribution-95005.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95005>
+- [Age Distribution in ZIP Code 95006 (Boulder Creek, CA): 23.4% Are 65 or Older](age-distribution-95006.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95006>
+- [Age Distribution in ZIP Code 95008 (Campbell, CA): 16.4% Are 65 or Older](age-distribution-95008.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95008>
+- [Age Distribution in ZIP Code 95010 (Capitola, CA): 26.7% Are 65 or Older](age-distribution-95010.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95010>
+- [Age Distribution in ZIP Code 95012 (Castroville, CA): 10.0% Are 65 or Older](age-distribution-95012.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95012>
+- [Age Distribution in ZIP Code 95014 (Cupertino, CA): 14.8% Are 65 or Older](age-distribution-95014.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95014>
+- [Age Distribution in ZIP Code 95017 (Davenport, CA): 15.7% Are 65 or Older](age-distribution-95017.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95017>
+- [Age Distribution in ZIP Code 95018 (Felton, CA): 22.7% Are 65 or Older](age-distribution-95018.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95018>
+- [Age Distribution in ZIP Code 95019 (Freedom, CA): 13.1% Are 65 or Older](age-distribution-95019.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95019>
+- [Age Distribution in ZIP Code 95023 (Hollister, CA): 12.7% Are 65 or Older](age-distribution-95023.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95023>
+- [Age Distribution in ZIP Code 95030 (Los Gatos, CA): 22.8% Are 65 or Older](age-distribution-95030.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95030>
+- [Age Distribution in ZIP Code 95032 (Los Gatos, CA): 20.6% Are 65 or Older](age-distribution-95032.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95032>
+- [Age Distribution in ZIP Code 95033 (Los Gatos, CA): 19.2% Are 65 or Older](age-distribution-95033.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95033>
+- [Age Distribution in ZIP Code 95037 (Morgan Hill, CA): 15.9% Are 65 or Older](age-distribution-95037.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95037>
+- [Age Distribution in ZIP Code 95039 (Moss Landing, CA): 34.1% Are 65 or Older](age-distribution-95039.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95039>
+- [Age Distribution in ZIP Code 95041 (Mount Hermon, CA): 19.4% Are 65 or Older](age-distribution-95041.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95041>
+- [Age Distribution in ZIP Code 95043 (Paicines, CA): 15.3% Are 65 or Older](age-distribution-95043.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95043>
+- [Age Distribution in ZIP Code 95045 (San Juan Bautista, CA)](age-distribution-95045.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95045>
+- [Age Distribution in ZIP Code 95046 (San Martin, CA): 20.0% Are 65 or Older](age-distribution-95046.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95046>
+- [Age Distribution in ZIP Code 95050 (Santa Clara, CA): 13.0% Are 65 or Older](age-distribution-95050.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95050>
+- [Age Distribution in ZIP Code 95051 (Santa Clara, CA): 11.8% Are 65 or Older](age-distribution-95051.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95051>
+- [Age Distribution in ZIP Code 95053 (Santa Clara, CA): 0.0% Are 65 or Older](age-distribution-95053.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95053>
+- [Age Distribution in ZIP Code 95054 (Santa Clara, CA): 9.2% Are 65 or Older](age-distribution-95054.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95054>
+- [Age Distribution in ZIP Code 95060 (Santa Cruz, CA): 18.0% Are 65 or Older](age-distribution-95060.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95060>
+- [Age Distribution in ZIP Code 95062 (Santa Cruz, CA): 20.9% Are 65 or Older](age-distribution-95062.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95062>
+- [Age Distribution in ZIP Code 95064 (Santa Cruz, CA): 0.6% Are 65 or Older](age-distribution-95064.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95064>
+- [Age Distribution in ZIP Code 95065 (Santa Cruz, CA): 22.6% Are 65 or Older](age-distribution-95065.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95065>
+- [Age Distribution in ZIP Code 95066 (Scotts Valley, CA): 22.6% Are 65 or Older](age-distribution-95066.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95066>
+- [Age Distribution in ZIP Code 95070 (Saratoga, CA): 26.3% Are 65 or Older](age-distribution-95070.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95070>
+- [Age Distribution in ZIP Code 95073 (Soquel, CA): 23.1% Are 65 or Older](age-distribution-95073.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95073>
+- [Age Distribution in ZIP Code 95075 (Tres Pinos, CA): 21.2% Are 65 or Older](age-distribution-95075.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95075>
+- [Age Distribution in ZIP Code 95110 (San Jose, CA): 8.5% Are 65 or Older](age-distribution-95110.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95110>
+- [Age Distribution in ZIP Code 95111 (San Jose, CA): 13.7% Are 65 or Older](age-distribution-95111.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95111>
+- [Age Distribution in ZIP Code 95112 (San Jose, CA): 11.4% Are 65 or Older](age-distribution-95112.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95112>
+- [Age Distribution in ZIP Code 95113 (San Jose, CA): 9.7% Are 65 or Older](age-distribution-95113.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95113>
+- [Age Distribution in ZIP Code 95116 (San Jose, CA): 14.9% Are 65 or Older](age-distribution-95116.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95116>
+- [Age Distribution in ZIP Code 95117 (San Jose, CA): 12.8% Are 65 or Older](age-distribution-95117.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95117>
+- [Age Distribution in ZIP Code 95118 (San Jose, CA): 13.8% Are 65 or Older](age-distribution-95118.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95118>
+- [Age Distribution in ZIP Code 95119 (San Jose, CA): 13.9% Are 65 or Older](age-distribution-95119.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95119>
+- [Age Distribution in ZIP Code 95120 (San Jose, CA): 20.4% Are 65 or Older](age-distribution-95120.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95120>
+- [Age Distribution in ZIP Code 95121 (San Jose, CA): 18.7% Are 65 or Older](age-distribution-95121.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95121>
+- [Age Distribution in ZIP Code 95122 (San Jose, CA): 14.0% Are 65 or Older](age-distribution-95122.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95122>
+- [Age Distribution in ZIP Code 95124 (San Jose, CA): 12.3% Are 65 or Older](age-distribution-95124.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95124>
+- [Age Distribution in ZIP Code 95125 (San Jose, CA): 17.8% Are 65 or Older](age-distribution-95125.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95125>
+- [Age Distribution in ZIP Code 95126 (San Jose, CA): 10.4% Are 65 or Older](age-distribution-95126.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95126>
+- [Age Distribution in ZIP Code 95127 (San Jose, CA): 15.4% Are 65 or Older](age-distribution-95127.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95127>
+- [Age Distribution in ZIP Code 95128 (San Jose, CA): 14.5% Are 65 or Older](age-distribution-95128.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95128>
+- [Age Distribution in ZIP Code 95129 (San Jose, CA): 14.1% Are 65 or Older](age-distribution-95129.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95129>
+- [Age Distribution in ZIP Code 95130 (San Jose, CA): 14.0% Are 65 or Older](age-distribution-95130.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95130>
+- [Age Distribution in ZIP Code 95131 (San Jose, CA): 15.2% Are 65 or Older](age-distribution-95131.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95131>
+- [Age Distribution in ZIP Code 95132 (San Jose, CA): 17.6% Are 65 or Older](age-distribution-95132.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95132>
+- [Age Distribution in ZIP Code 95133 (San Jose, CA): 17.3% Are 65 or Older](age-distribution-95133.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95133>
+- [Age Distribution in ZIP Code 95134 (San Jose, CA): 3.4% Are 65 or Older](age-distribution-95134.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95134>
+- [Age Distribution in ZIP Code 95135 (San Jose, CA): 31.8% Are 65 or Older](age-distribution-95135.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95135>
+- [Age Distribution in ZIP Code 95136 (San Jose, CA): 14.0% Are 65 or Older](age-distribution-95136.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95136>
+- [Age Distribution in ZIP Code 95138 (San Jose, CA): 11.9% Are 65 or Older](age-distribution-95138.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95138>
+- [Age Distribution in ZIP Code 95139 (San Jose, CA): 15.8% Are 65 or Older](age-distribution-95139.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95139>
+- [Age Distribution in ZIP Code 95148 (San Jose, CA): 17.8% Are 65 or Older](age-distribution-95148.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95148>
+- [Age Distribution in ZIP Code 95202 (Stockton, CA): 13.1% Are 65 or Older](age-distribution-95202.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95202>
+- [Age Distribution in ZIP Code 95203 (Stockton, CA): 13.2% Are 65 or Older](age-distribution-95203.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95203>
+- [Age Distribution in ZIP Code 95204 (Stockton, CA): 16.6% Are 65 or Older](age-distribution-95204.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95204>
+- [Age Distribution in ZIP Code 95205 (Stockton, CA): 9.4% Are 65 or Older](age-distribution-95205.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95205>
+- [Age Distribution in ZIP Code 95207 (Stockton, CA): 14.7% Are 65 or Older](age-distribution-95207.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95207>
+- [Age Distribution in ZIP Code 95209 (Stockton, CA): 15.5% Are 65 or Older](age-distribution-95209.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95209>
+- [Age Distribution in ZIP Code 95210 (Stockton, CA): 14.1% Are 65 or Older](age-distribution-95210.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95210>
+- [Age Distribution in ZIP Code 95211 (Stockton, CA): 0.0% Are 65 or Older](age-distribution-95211.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95211>
+- [Age Distribution in ZIP Code 95212 (Stockton, CA): 13.6% Are 65 or Older](age-distribution-95212.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95212>
+- [Age Distribution in ZIP Code 95215 (Stockton, CA): 14.6% Are 65 or Older](age-distribution-95215.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95215>
+- [Age Distribution in ZIP Code 95219 (Stockton, CA): 17.7% Are 65 or Older](age-distribution-95219.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95219>
+- [Age Distribution in ZIP Code 95220 (Acampo, CA): 15.0% Are 65 or Older](age-distribution-95220.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95220>
+- [Age Distribution in ZIP Code 95222 (Angels Camp, CA): 29.0% Are 65 or Older](age-distribution-95222.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95222>
+- [Age Distribution in ZIP Code 95223 (Arnold, CA): 45.9% Are 65 or Older](age-distribution-95223.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95223>
+- [Age Distribution in ZIP Code 95225 (Burson, CA): 30.4% Are 65 or Older](age-distribution-95225.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95225>
+- [Age Distribution in ZIP Code 95227 (Clements, CA): 18.0% Are 65 or Older](age-distribution-95227.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95227>
+- [Age Distribution in ZIP Code 95228 (Copperopolis, CA): 27.1% Are 65 or Older](age-distribution-95228.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95228>
+- [Age Distribution in ZIP Code 95231 (French Camp, CA): 10.2% Are 65 or Older](age-distribution-95231.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95231>
+- [Age Distribution in ZIP Code 95236 (Linden, CA): 16.9% Are 65 or Older](age-distribution-95236.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95236>
+- [Age Distribution in ZIP Code 95237 (Lockeford, CA): 27.3% Are 65 or Older](age-distribution-95237.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95237>
+- [Age Distribution in ZIP Code 95240 (Lodi, CA): 14.1% Are 65 or Older](age-distribution-95240.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95240>
+- [Age Distribution in ZIP Code 95242 (Lodi, CA): 20.7% Are 65 or Older](age-distribution-95242.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95242>
+- [Age Distribution in ZIP Code 95245 (Mokelumne Hill, CA): 21.6% Are 65 or Older](age-distribution-95245.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95245>
+- [Age Distribution in ZIP Code 95246 (Mountain Ranch, CA): 14.6% Are 65 or Older](age-distribution-95246.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95246>
+- [Age Distribution in ZIP Code 95247 (Murphys, CA): 39.7% Are 65 or Older](age-distribution-95247.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95247>
+- [Age Distribution in ZIP Code 95249 (San Andreas, CA): 36.3% Are 65 or Older](age-distribution-95249.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95249>
+- [Age Distribution in ZIP Code 95251 (Vallecito, CA): 19.3% Are 65 or Older](age-distribution-95251.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95251>
+- [Age Distribution in ZIP Code 95252 (Valley Springs, CA): 21.3% Are 65 or Older](age-distribution-95252.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95252>
+- [Age Distribution in ZIP Code 95253 (Victor, CA): 5.1% Are 65 or Older](age-distribution-95253.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95253>
+- [Age Distribution in ZIP Code 95255 (West Point, CA): 38.4% Are 65 or Older](age-distribution-95255.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95255>
+- [Age Distribution in ZIP Code 95257 (Wilseyville, CA): 56.9% Are 65 or Older](age-distribution-95257.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95257>
+- [Age Distribution in ZIP Code 95258 (Woodbridge, CA): 25.7% Are 65 or Older](age-distribution-95258.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95258>
+- [Age Distribution in ZIP Code 95301 (Atwater, CA): 12.0% Are 65 or Older](age-distribution-95301.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95301>
+- [Age Distribution in ZIP Code 95303 (Ballico, CA): 13.6% Are 65 or Older](age-distribution-95303.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95303>
+- [Age Distribution in ZIP Code 95304 (Tracy, CA): 11.7% Are 65 or Older](age-distribution-95304.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95304>
+- [Age Distribution in ZIP Code 95306 (Catheys Valley, CA): 42.5% Are 65 or Older](age-distribution-95306.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95306>
+- [Age Distribution in ZIP Code 95307 (Ceres, CA): 12.6% Are 65 or Older](age-distribution-95307.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95307>
+- [Age Distribution in ZIP Code 95310 (Columbia, CA): 44.3% Are 65 or Older](age-distribution-95310.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95310>
+- [Age Distribution in ZIP Code 95311 (Coulterville, CA): 25.9% Are 65 or Older](age-distribution-95311.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95311>
+- [Age Distribution in ZIP Code 95313 (Crows Landing, CA): 9.9% Are 65 or Older](age-distribution-95313.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95313>
+- [Age Distribution in ZIP Code 95315 (Delhi, CA): 8.1% Are 65 or Older](age-distribution-95315.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95315>
+- [Age Distribution in ZIP Code 95316 (Denair, CA): 10.7% Are 65 or Older](age-distribution-95316.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95316>
+- [Age Distribution in ZIP Code 95317 (El Nido, CA): 10.4% Are 65 or Older](age-distribution-95317.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95317>
+- [Age Distribution in ZIP Code 95318 (El Portal, CA): 12.4% Are 65 or Older](age-distribution-95318.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95318>
+- [Age Distribution in ZIP Code 95319 (Empire, CA): 8.3% Are 65 or Older](age-distribution-95319.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95319>
+- [Age Distribution in ZIP Code 95320 (Escalon, CA): 18.7% Are 65 or Older](age-distribution-95320.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95320>
+- [Age Distribution in ZIP Code 95321 (Groveland, CA): 39.9% Are 65 or Older](age-distribution-95321.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95321>
+- [Age Distribution in ZIP Code 95322 (Gustine, CA): 16.7% Are 65 or Older](age-distribution-95322.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95322>
+- [Age Distribution in ZIP Code 95323 (Hickman, CA): 12.1% Are 65 or Older](age-distribution-95323.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95323>
+- [Age Distribution in ZIP Code 95324 (Hilmar, CA): 18.8% Are 65 or Older](age-distribution-95324.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95324>
+- [Age Distribution in ZIP Code 95326 (Hughson, CA): 18.2% Are 65 or Older](age-distribution-95326.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95326>
+- [Age Distribution in ZIP Code 95327 (Jamestown, CA): 18.4% Are 65 or Older](age-distribution-95327.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95327>
+- [Age Distribution in ZIP Code 95328 (Keyes, CA): 13.9% Are 65 or Older](age-distribution-95328.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95328>
+- [Age Distribution in ZIP Code 95329 (La Grange, CA): 24.4% Are 65 or Older](age-distribution-95329.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95329>
+- [Age Distribution in ZIP Code 95330 (Lathrop, CA): 10.1% Are 65 or Older](age-distribution-95330.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95330>
+- [Age Distribution in ZIP Code 95333 (Le Grand, CA): 12.5% Are 65 or Older](age-distribution-95333.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95333>
+- [Age Distribution in ZIP Code 95334 (Livingston, CA): 10.2% Are 65 or Older](age-distribution-95334.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95334>
+- [Age Distribution in ZIP Code 95336 (Manteca, CA): 17.2% Are 65 or Older](age-distribution-95336.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95336>
+- [Age Distribution in ZIP Code 95337 (Manteca, CA): 10.7% Are 65 or Older](age-distribution-95337.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95337>
+- [Age Distribution in ZIP Code 95338 (Mariposa, CA): 34.1% Are 65 or Older](age-distribution-95338.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95338>
+- [Age Distribution in ZIP Code 95340 (Merced, CA): 14.7% Are 65 or Older](age-distribution-95340.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95340>
+- [Age Distribution in ZIP Code 95341 (Merced, CA): 8.2% Are 65 or Older](age-distribution-95341.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95341>
+- [Age Distribution in ZIP Code 95346 (Mi Wuk Village, CA): 37.4% Are 65 or Older](age-distribution-95346.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95346>
+- [Age Distribution in ZIP Code 95348 (Merced, CA): 10.2% Are 65 or Older](age-distribution-95348.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95348>
+- [Age Distribution in ZIP Code 95350 (Modesto, CA): 16.0% Are 65 or Older](age-distribution-95350.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95350>
+- [Age Distribution in ZIP Code 95351 (Modesto, CA): 9.2% Are 65 or Older](age-distribution-95351.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95351>
+- [Age Distribution in ZIP Code 95354 (Modesto, CA): 13.4% Are 65 or Older](age-distribution-95354.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95354>
+- [Age Distribution in ZIP Code 95355 (Modesto, CA): 16.7% Are 65 or Older](age-distribution-95355.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95355>
+- [Age Distribution in ZIP Code 95356 (Modesto, CA): 17.0% Are 65 or Older](age-distribution-95356.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95356>
+- [Age Distribution in ZIP Code 95357 (Modesto, CA): 13.0% Are 65 or Older](age-distribution-95357.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95357>
+- [Age Distribution in ZIP Code 95358 (Modesto, CA): 11.4% Are 65 or Older](age-distribution-95358.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95358>
+- [Age Distribution in ZIP Code 95360 (Newman, CA): 9.9% Are 65 or Older](age-distribution-95360.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95360>
+- [Age Distribution in ZIP Code 95361 (Oakdale, CA): 15.9% Are 65 or Older](age-distribution-95361.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95361>
+- [Age Distribution in ZIP Code 95363 (Patterson, CA): 10.5% Are 65 or Older](age-distribution-95363.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95363>
+- [Age Distribution in ZIP Code 95365 (Planada, CA): 15.1% Are 65 or Older](age-distribution-95365.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95365>
+- [Age Distribution in ZIP Code 95366 (Ripon, CA): 18.2% Are 65 or Older](age-distribution-95366.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95366>
+- [Age Distribution in ZIP Code 95367 (Riverbank, CA): 12.5% Are 65 or Older](age-distribution-95367.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95367>
+- [Age Distribution in ZIP Code 95368 (Salida, CA): 12.8% Are 65 or Older](age-distribution-95368.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95368>
+- [Age Distribution in ZIP Code 95369 (Snelling, CA): 19.1% Are 65 or Older](age-distribution-95369.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95369>
+- [Age Distribution in ZIP Code 95370 (Sonora, CA): 28.7% Are 65 or Older](age-distribution-95370.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95370>
+- [Age Distribution in ZIP Code 95372 (Soulsbyville, CA): 13.7% Are 65 or Older](age-distribution-95372.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95372>
+- [Age Distribution in ZIP Code 95374 (Stevinson, CA): 10.5% Are 65 or Older](age-distribution-95374.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95374>
+- [Age Distribution in ZIP Code 95376 (Tracy, CA): 11.9% Are 65 or Older](age-distribution-95376.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95376>
+- [Age Distribution in ZIP Code 95377 (Tracy, CA): 11.1% Are 65 or Older](age-distribution-95377.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95377>
+- [Age Distribution in ZIP Code 95379 (Tuolumne, CA): 35.5% Are 65 or Older](age-distribution-95379.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95379>
+- [Age Distribution in ZIP Code 95380 (Turlock, CA): 12.0% Are 65 or Older](age-distribution-95380.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95380>
+- [Age Distribution in ZIP Code 95382 (Turlock, CA): 18.4% Are 65 or Older](age-distribution-95382.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95382>
+- [Age Distribution in ZIP Code 95383 (Twain Harte, CA): 29.9% Are 65 or Older](age-distribution-95383.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95383>
+- [Age Distribution in ZIP Code 95385 (Vernalis, CA): 12.3% Are 65 or Older](age-distribution-95385.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95385>
+- [Age Distribution in ZIP Code 95386 (Waterford, CA): 9.9% Are 65 or Older](age-distribution-95386.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95386>
+- [Age Distribution in ZIP Code 95387 (Westley, CA): 4.7% Are 65 or Older](age-distribution-95387.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95387>
+- [Age Distribution in ZIP Code 95388 (Winton, CA): 10.6% Are 65 or Older](age-distribution-95388.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95388>
+- [Age Distribution in ZIP Code 95389 (Yosemite National Park, CA)](age-distribution-95389.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95389>
+- [Age Distribution in ZIP Code 95391 (Tracy, CA): 6.5% Are 65 or Older](age-distribution-95391.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95391>
+- [Age Distribution in ZIP Code 95401 (Santa Rosa, CA): 17.3% Are 65 or Older](age-distribution-95401.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95401>
+- [Age Distribution in ZIP Code 95403 (Santa Rosa, CA): 17.6% Are 65 or Older](age-distribution-95403.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95403>
+- [Age Distribution in ZIP Code 95404 (Santa Rosa, CA): 21.3% Are 65 or Older](age-distribution-95404.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95404>
+- [Age Distribution in ZIP Code 95405 (Santa Rosa, CA): 22.7% Are 65 or Older](age-distribution-95405.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95405>
+- [Age Distribution in ZIP Code 95407 (Santa Rosa, CA): 10.8% Are 65 or Older](age-distribution-95407.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95407>
+- [Age Distribution in ZIP Code 95409 (Santa Rosa, CA): 34.2% Are 65 or Older](age-distribution-95409.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95409>
+- [Age Distribution in ZIP Code 95410 (Albion, CA): 34.2% Are 65 or Older](age-distribution-95410.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95410>
+- [Age Distribution in ZIP Code 95415 (Boonville, CA): 36.7% Are 65 or Older](age-distribution-95415.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95415>
+- [Age Distribution in ZIP Code 95421 (Cazadero, CA): 37.1% Are 65 or Older](age-distribution-95421.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95421>
+- [Age Distribution in ZIP Code 95422 (Clearlake, CA): 17.5% Are 65 or Older](age-distribution-95422.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95422>
+- [Age Distribution in ZIP Code 95423 (Clearlake Oaks, CA): 38.9% Are 65 or Older](age-distribution-95423.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95423>
+- [Age Distribution in ZIP Code 95425 (Cloverdale, CA): 23.9% Are 65 or Older](age-distribution-95425.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95425>
+- [Age Distribution in ZIP Code 95426 (Cobb, CA): 40.8% Are 65 or Older](age-distribution-95426.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95426>
+- [Age Distribution in ZIP Code 95427 (Comptche, CA): 38.6% Are 65 or Older](age-distribution-95427.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95427>
+- [Age Distribution in ZIP Code 95428 (Covelo, CA): 21.6% Are 65 or Older](age-distribution-95428.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95428>
+- [Age Distribution in ZIP Code 95432 (Elk, CA): 31.1% Are 65 or Older](age-distribution-95432.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95432>
+- [Age Distribution in ZIP Code 95436 (Forestville, CA): 22.3% Are 65 or Older](age-distribution-95436.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95436>
+- [Age Distribution in ZIP Code 95437 (Fort Bragg, CA): 28.6% Are 65 or Older](age-distribution-95437.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95437>
+- [Age Distribution in ZIP Code 95441 (Geyserville, CA): 34.7% Are 65 or Older](age-distribution-95441.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95441>
+- [Age Distribution in ZIP Code 95442 (Glen Ellen, CA): 25.5% Are 65 or Older](age-distribution-95442.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95442>
+- [Age Distribution in ZIP Code 95444 (Graton, CA): 24.8% Are 65 or Older](age-distribution-95444.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95444>
+- [Age Distribution in ZIP Code 95445 (Gualala, CA): 17.1% Are 65 or Older](age-distribution-95445.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95445>
+- [Age Distribution in ZIP Code 95446 (Guerneville, CA): 28.4% Are 65 or Older](age-distribution-95446.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95446>
+- [Age Distribution in ZIP Code 95448 (Healdsburg, CA): 25.1% Are 65 or Older](age-distribution-95448.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95448>
+- [Age Distribution in ZIP Code 95449 (Hopland, CA): 17.0% Are 65 or Older](age-distribution-95449.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95449>
+- [Age Distribution in ZIP Code 95451 (Kelseyville, CA): 25.8% Are 65 or Older](age-distribution-95451.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95451>
+- [Age Distribution in ZIP Code 95452 (Kenwood, CA): 25.2% Are 65 or Older](age-distribution-95452.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95452>
+- [Age Distribution in ZIP Code 95453 (Lakeport, CA): 26.4% Are 65 or Older](age-distribution-95453.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95453>
+- [Age Distribution in ZIP Code 95454 (Laytonville, CA): 35.9% Are 65 or Older](age-distribution-95454.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95454>
+- [Age Distribution in ZIP Code 95456 (Little River, CA): 41.9% Are 65 or Older](age-distribution-95456.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95456>
+- [Age Distribution in ZIP Code 95457 (Lower Lake, CA): 24.1% Are 65 or Older](age-distribution-95457.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95457>
+- [Age Distribution in ZIP Code 95458 (Lucerne, CA): 23.6% Are 65 or Older](age-distribution-95458.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95458>
+- [Age Distribution in ZIP Code 95459 (Manchester, CA): 24.7% Are 65 or Older](age-distribution-95459.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95459>
+- [Age Distribution in ZIP Code 95460 (Mendocino, CA): 54.9% Are 65 or Older](age-distribution-95460.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95460>
+- [Age Distribution in ZIP Code 95461 (Middletown, CA): 17.0% Are 65 or Older](age-distribution-95461.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95461>
+- [Age Distribution in ZIP Code 95462 (Monte Rio, CA): 43.5% Are 65 or Older](age-distribution-95462.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95462>
+- [Age Distribution in ZIP Code 95464 (Nice, CA): 19.6% Are 65 or Older](age-distribution-95464.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95464>
+- [Age Distribution in ZIP Code 95465 (Occidental, CA): 39.0% Are 65 or Older](age-distribution-95465.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95465>
+- [Age Distribution in ZIP Code 95466 (Philo, CA): 34.1% Are 65 or Older](age-distribution-95466.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95466>
+- [Age Distribution in ZIP Code 95467 (Hidden Valley Lake, CA)](age-distribution-95467.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95467>
+- [Age Distribution in ZIP Code 95468 (Point Arena, CA): 29.9% Are 65 or Older](age-distribution-95468.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95468>
+- [Age Distribution in ZIP Code 95469 (Potter Valley, CA): 33.9% Are 65 or Older](age-distribution-95469.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95469>
+- [Age Distribution in ZIP Code 95470 (Redwood Valley, CA): 17.6% Are 65 or Older](age-distribution-95470.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95470>
+- [Age Distribution in ZIP Code 95472 (Sebastopol, CA): 30.7% Are 65 or Older](age-distribution-95472.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95472>
+- [Age Distribution in ZIP Code 95476 (Sonoma, CA): 30.2% Are 65 or Older](age-distribution-95476.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95476>
+- [Age Distribution in ZIP Code 95482 (Ukiah, CA): 19.1% Are 65 or Older](age-distribution-95482.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95482>
+- [Age Distribution in ZIP Code 95485 (Upper Lake, CA): 17.4% Are 65 or Older](age-distribution-95485.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95485>
+- [Age Distribution in ZIP Code 95490 (Willits, CA): 26.2% Are 65 or Older](age-distribution-95490.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95490>
+- [Age Distribution in ZIP Code 95492 (Windsor, CA): 16.9% Are 65 or Older](age-distribution-95492.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95492>
+- [Age Distribution in ZIP Code 95497 (The Sea Ranch, CA): 71.6% Are 65 or Older](age-distribution-95497.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95497>
+- [Age Distribution in ZIP Code 95501 (Eureka, CA): 17.6% Are 65 or Older](age-distribution-95501.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95501>
+- [Age Distribution in ZIP Code 95503 (Eureka, CA): 22.7% Are 65 or Older](age-distribution-95503.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95503>
+- [Age Distribution in ZIP Code 95519 (Mckinleyville, CA): 20.2% Are 65 or Older](age-distribution-95519.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95519>
+- [Age Distribution in ZIP Code 95521 (Arcata, CA): 14.7% Are 65 or Older](age-distribution-95521.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95521>
+- [Age Distribution in ZIP Code 95524 (Bayside, CA): 26.4% Are 65 or Older](age-distribution-95524.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95524>
+- [Age Distribution in ZIP Code 95525 (Blue Lake, CA): 36.0% Are 65 or Older](age-distribution-95525.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95525>
+- [Age Distribution in ZIP Code 95526 (Bridgeville, CA): 17.9% Are 65 or Older](age-distribution-95526.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95526>
+- [Age Distribution in ZIP Code 95527 (Burnt Ranch, CA): 40.0% Are 65 or Older](age-distribution-95527.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95527>
+- [Age Distribution in ZIP Code 95528 (Carlotta, CA): 31.6% Are 65 or Older](age-distribution-95528.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95528>
+- [Age Distribution in ZIP Code 95531 (Crescent City, CA): 19.1% Are 65 or Older](age-distribution-95531.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95531>
+- [Age Distribution in ZIP Code 95536 (Ferndale, CA): 31.8% Are 65 or Older](age-distribution-95536.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95536>
+- [Age Distribution in ZIP Code 95537 (Fields Landing, CA): 3.4% Are 65 or Older](age-distribution-95537.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95537>
+- [Age Distribution in ZIP Code 95538 (Fort Dick, CA): 44.0% Are 65 or Older](age-distribution-95538.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95538>
+- [Age Distribution in ZIP Code 95540 (Fortuna, CA): 17.0% Are 65 or Older](age-distribution-95540.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95540>
+- [Age Distribution in ZIP Code 95542 (Garberville, CA): 31.9% Are 65 or Older](age-distribution-95542.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95542>
+- [Age Distribution in ZIP Code 95543 (Gasquet, CA): 23.5% Are 65 or Older](age-distribution-95543.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95543>
+- [Age Distribution in ZIP Code 95546 (Hoopa, CA): 20.2% Are 65 or Older](age-distribution-95546.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95546>
+- [Age Distribution in ZIP Code 95547 (Hydesville, CA): 27.0% Are 65 or Older](age-distribution-95547.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95547>
+- [Age Distribution in ZIP Code 95548 (Klamath, CA): 17.2% Are 65 or Older](age-distribution-95548.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95548>
+- [Age Distribution in ZIP Code 95549 (Kneeland, CA): 14.9% Are 65 or Older](age-distribution-95549.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95549>
+- [Age Distribution in ZIP Code 95551 (Loleta, CA): 14.7% Are 65 or Older](age-distribution-95551.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95551>
+- [Age Distribution in ZIP Code 95552 (Mad River, CA): 26.6% Are 65 or Older](age-distribution-95552.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95552>
+- [Age Distribution in ZIP Code 95553 (Miranda, CA): 17.6% Are 65 or Older](age-distribution-95553.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95553>
+- [Age Distribution in ZIP Code 95556 (Orleans, CA): 5.6% Are 65 or Older](age-distribution-95556.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95556>
+- [Age Distribution in ZIP Code 95560 (Redway, CA): 13.9% Are 65 or Older](age-distribution-95560.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95560>
+- [Age Distribution in ZIP Code 95562 (Rio Dell, CA): 15.7% Are 65 or Older](age-distribution-95562.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95562>
+- [Age Distribution in ZIP Code 95563 (Salyer, CA): 11.1% Are 65 or Older](age-distribution-95563.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95563>
+- [Age Distribution in ZIP Code 95565 (Scotia, CA): 15.6% Are 65 or Older](age-distribution-95565.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95565>
+- [Age Distribution in ZIP Code 95567 (Smith River, CA): 21.3% Are 65 or Older](age-distribution-95567.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95567>
+- [Age Distribution in ZIP Code 95570 (Trinidad, CA): 22.5% Are 65 or Older](age-distribution-95570.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95570>
+- [Age Distribution in ZIP Code 95573 (Willow Creek, CA): 36.8% Are 65 or Older](age-distribution-95573.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95573>
+- [Age Distribution in ZIP Code 95585 (Leggett, CA): 30.5% Are 65 or Older](age-distribution-95585.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95585>
+- [Age Distribution in ZIP Code 95589 (Whitethorn, CA): 38.6% Are 65 or Older](age-distribution-95589.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95589>
+- [Age Distribution in ZIP Code 95602 (Auburn, CA): 32.6% Are 65 or Older](age-distribution-95602.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95602>
+- [Age Distribution in ZIP Code 95603 (Auburn, CA): 26.5% Are 65 or Older](age-distribution-95603.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95603>
+- [Age Distribution in ZIP Code 95605 (West Sacramento, CA)](age-distribution-95605.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95605>
+- [Age Distribution in ZIP Code 95608 (Carmichael, CA): 22.6% Are 65 or Older](age-distribution-95608.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95608>
+- [Age Distribution in ZIP Code 95610 (Citrus Heights, CA): 17.4% Are 65 or Older](age-distribution-95610.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95610>
+- [Age Distribution in ZIP Code 95612 (Clarksburg, CA): 16.0% Are 65 or Older](age-distribution-95612.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95612>
+- [Age Distribution in ZIP Code 95614 (Cool, CA): 28.2% Are 65 or Older](age-distribution-95614.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95614>
+- [Age Distribution in ZIP Code 95615 (Courtland, CA): 26.4% Are 65 or Older](age-distribution-95615.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95615>
+- [Age Distribution in ZIP Code 95616 (Davis, CA): 12.0% Are 65 or Older](age-distribution-95616.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95616>
+- [Age Distribution in ZIP Code 95618 (Davis, CA): 14.4% Are 65 or Older](age-distribution-95618.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95618>
+- [Age Distribution in ZIP Code 95619 (Diamond Springs, CA)](age-distribution-95619.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95619>
+- [Age Distribution in ZIP Code 95620 (Dixon, CA): 14.3% Are 65 or Older](age-distribution-95620.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95620>
+- [Age Distribution in ZIP Code 95621 (Citrus Heights, CA): 18.9% Are 65 or Older](age-distribution-95621.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95621>
+- [Age Distribution in ZIP Code 95623 (El Dorado, CA): 22.2% Are 65 or Older](age-distribution-95623.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95623>
+- [Age Distribution in ZIP Code 95626 (Elverta, CA): 20.2% Are 65 or Older](age-distribution-95626.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95626>
+- [Age Distribution in ZIP Code 95627 (Esparto, CA): 16.1% Are 65 or Older](age-distribution-95627.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95627>
+- [Age Distribution in ZIP Code 95628 (Fair Oaks, CA): 22.3% Are 65 or Older](age-distribution-95628.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95628>
+- [Age Distribution in ZIP Code 95629 (Fiddletown, CA): 24.7% Are 65 or Older](age-distribution-95629.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95629>
+- [Age Distribution in ZIP Code 95631 (Foresthill, CA): 22.5% Are 65 or Older](age-distribution-95631.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95631>
+- [Age Distribution in ZIP Code 95632 (Galt, CA): 14.9% Are 65 or Older](age-distribution-95632.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95632>
+- [Age Distribution in ZIP Code 95633 (Garden Valley, CA): 22.4% Are 65 or Older](age-distribution-95633.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95633>
+- [Age Distribution in ZIP Code 95634 (Georgetown, CA): 43.0% Are 65 or Older](age-distribution-95634.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95634>
+- [Age Distribution in ZIP Code 95635 (Greenwood, CA): 24.7% Are 65 or Older](age-distribution-95635.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95635>
+- [Age Distribution in ZIP Code 95636 (Grizzly Flats, CA): 10.5% Are 65 or Older](age-distribution-95636.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95636>
+- [Age Distribution in ZIP Code 95638 (Herald, CA): 22.6% Are 65 or Older](age-distribution-95638.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95638>
+- [Age Distribution in ZIP Code 95640 (Ione, CA): 19.2% Are 65 or Older](age-distribution-95640.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95640>
+- [Age Distribution in ZIP Code 95641 (Isleton, CA): 21.0% Are 65 or Older](age-distribution-95641.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95641>
+- [Age Distribution in ZIP Code 95642 (Jackson, CA): 35.9% Are 65 or Older](age-distribution-95642.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95642>
+- [Age Distribution in ZIP Code 95645 (Knights Landing, CA)](age-distribution-95645.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95645>
+- [Age Distribution in ZIP Code 95648 (Lincoln, CA): 26.5% Are 65 or Older](age-distribution-95648.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95648>
+- [Age Distribution in ZIP Code 95650 (Loomis, CA): 19.2% Are 65 or Older](age-distribution-95650.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95650>
+- [Age Distribution in ZIP Code 95651 (Lotus, CA): 10.2% Are 65 or Older](age-distribution-95651.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95651>
+- [Age Distribution in ZIP Code 95652 (Mcclellan, CA): 1.3% Are 65 or Older](age-distribution-95652.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95652>
+- [Age Distribution in ZIP Code 95653 (Madison, CA): 39.5% Are 65 or Older](age-distribution-95653.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95653>
+- [Age Distribution in ZIP Code 95655 (Mather, CA): 11.4% Are 65 or Older](age-distribution-95655.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95655>
+- [Age Distribution in ZIP Code 95658 (Newcastle, CA): 27.6% Are 65 or Older](age-distribution-95658.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95658>
+- [Age Distribution in ZIP Code 95659 (Nicolaus, CA): 14.7% Are 65 or Older](age-distribution-95659.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95659>
+- [Age Distribution in ZIP Code 95660 (North Highlands, CA)](age-distribution-95660.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95660>
+- [Age Distribution in ZIP Code 95661 (Roseville, CA): 22.1% Are 65 or Older](age-distribution-95661.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95661>
+- [Age Distribution in ZIP Code 95662 (Orangevale, CA): 20.2% Are 65 or Older](age-distribution-95662.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95662>
+- [Age Distribution in ZIP Code 95663 (Penryn, CA): 24.3% Are 65 or Older](age-distribution-95663.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95663>
+- [Age Distribution in ZIP Code 95664 (Pilot Hill, CA): 36.2% Are 65 or Older](age-distribution-95664.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95664>
+- [Age Distribution in ZIP Code 95665 (Pine Grove, CA): 26.0% Are 65 or Older](age-distribution-95665.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95665>
+- [Age Distribution in ZIP Code 95666 (Pioneer, CA): 31.2% Are 65 or Older](age-distribution-95666.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95666>
+- [Age Distribution in ZIP Code 95667 (Placerville, CA): 27.7% Are 65 or Older](age-distribution-95667.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95667>
+- [Age Distribution in ZIP Code 95668 (Pleasant Grove, CA): 32.8% Are 65 or Older](age-distribution-95668.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95668>
+- [Age Distribution in ZIP Code 95669 (Plymouth, CA): 28.4% Are 65 or Older](age-distribution-95669.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95669>
+- [Age Distribution in ZIP Code 95670 (Rancho Cordova, CA): 15.7% Are 65 or Older](age-distribution-95670.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95670>
+- [Age Distribution in ZIP Code 95671 (Represa, CA): 5.1% Are 65 or Older](age-distribution-95671.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95671>
+- [Age Distribution in ZIP Code 95672 (Rescue, CA): 21.1% Are 65 or Older](age-distribution-95672.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95672>
+- [Age Distribution in ZIP Code 95673 (Rio Linda, CA): 15.4% Are 65 or Older](age-distribution-95673.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95673>
+- [Age Distribution in ZIP Code 95674 (Rio Oso, CA): 22.0% Are 65 or Older](age-distribution-95674.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95674>
+- [Age Distribution in ZIP Code 95677 (Rocklin, CA): 16.7% Are 65 or Older](age-distribution-95677.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95677>
+- [Age Distribution in ZIP Code 95678 (Roseville, CA): 14.2% Are 65 or Older](age-distribution-95678.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95678>
+- [Age Distribution in ZIP Code 95681 (Sheridan, CA): 4.0% Are 65 or Older](age-distribution-95681.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95681>
+- [Age Distribution in ZIP Code 95682 (Shingle Springs, CA)](age-distribution-95682.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95682>
+- [Age Distribution in ZIP Code 95683 (Sloughhouse, CA): 33.7% Are 65 or Older](age-distribution-95683.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95683>
+- [Age Distribution in ZIP Code 95684 (Somerset, CA): 31.7% Are 65 or Older](age-distribution-95684.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95684>
+- [Age Distribution in ZIP Code 95685 (Sutter Creek, CA): 37.7% Are 65 or Older](age-distribution-95685.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95685>
+- [Age Distribution in ZIP Code 95686 (Thornton, CA): 13.4% Are 65 or Older](age-distribution-95686.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95686>
+- [Age Distribution in ZIP Code 95688 (Vacaville, CA): 16.9% Are 65 or Older](age-distribution-95688.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95688>
+- [Age Distribution in ZIP Code 95689 (Volcano, CA): 28.9% Are 65 or Older](age-distribution-95689.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95689>
+- [Age Distribution in ZIP Code 95690 (Walnut Grove, CA): 14.1% Are 65 or Older](age-distribution-95690.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95690>
+- [Age Distribution in ZIP Code 95691 (West Sacramento, CA)](age-distribution-95691.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95691>
+- [Age Distribution in ZIP Code 95692 (Wheatland, CA): 15.8% Are 65 or Older](age-distribution-95692.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95692>
+- [Age Distribution in ZIP Code 95693 (Wilton, CA): 22.8% Are 65 or Older](age-distribution-95693.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95693>
+- [Age Distribution in ZIP Code 95694 (Winters, CA): 14.9% Are 65 or Older](age-distribution-95694.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95694>
+- [Age Distribution in ZIP Code 95695 (Woodland, CA): 16.7% Are 65 or Older](age-distribution-95695.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95695>
+- [Age Distribution in ZIP Code 95697 (Yolo, CA): 0.0% Are 65 or Older](age-distribution-95697.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95697>
+- [Age Distribution in ZIP Code 95701 (Alta, CA): 24.7% Are 65 or Older](age-distribution-95701.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95701>
+- [Age Distribution in ZIP Code 95703 (Applegate, CA): 26.1% Are 65 or Older](age-distribution-95703.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95703>
+- [Age Distribution in ZIP Code 95709 (Camino, CA): 27.8% Are 65 or Older](age-distribution-95709.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95709>
+- [Age Distribution in ZIP Code 95713 (Colfax, CA): 25.3% Are 65 or Older](age-distribution-95713.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95713>
+- [Age Distribution in ZIP Code 95722 (Meadow Vista, CA): 37.2% Are 65 or Older](age-distribution-95722.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95722>
+- [Age Distribution in ZIP Code 95726 (Pollock Pines, CA): 22.5% Are 65 or Older](age-distribution-95726.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95726>
+- [Age Distribution in ZIP Code 95728 (Soda Springs, CA): 24.0% Are 65 or Older](age-distribution-95728.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95728>
+- [Age Distribution in ZIP Code 95742 (Rancho Cordova, CA): 10.7% Are 65 or Older](age-distribution-95742.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95742>
+- [Age Distribution in ZIP Code 95746 (Granite Bay, CA): 22.0% Are 65 or Older](age-distribution-95746.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95746>
+- [Age Distribution in ZIP Code 95757 (Elk Grove, CA): 12.0% Are 65 or Older](age-distribution-95757.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95757>
+- [Age Distribution in ZIP Code 95758 (Elk Grove, CA): 14.2% Are 65 or Older](age-distribution-95758.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95758>
+- [Age Distribution in ZIP Code 95762 (El Dorado Hills, CA)](age-distribution-95762.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95762>
+- [Age Distribution in ZIP Code 95765 (Rocklin, CA): 12.7% Are 65 or Older](age-distribution-95765.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95765>
+- [Age Distribution in ZIP Code 95776 (Woodland, CA): 10.7% Are 65 or Older](age-distribution-95776.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95776>
+- [Age Distribution in ZIP Code 95811 (Sacramento, CA): 9.7% Are 65 or Older](age-distribution-95811.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95811>
+- [Age Distribution in ZIP Code 95814 (Sacramento, CA): 16.1% Are 65 or Older](age-distribution-95814.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95814>
+- [Age Distribution in ZIP Code 95815 (Sacramento, CA): 10.8% Are 65 or Older](age-distribution-95815.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95815>
+- [Age Distribution in ZIP Code 95816 (Sacramento, CA): 15.6% Are 65 or Older](age-distribution-95816.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95816>
+- [Age Distribution in ZIP Code 95817 (Sacramento, CA): 13.1% Are 65 or Older](age-distribution-95817.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95817>
+- [Age Distribution in ZIP Code 95818 (Sacramento, CA): 17.2% Are 65 or Older](age-distribution-95818.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95818>
+- [Age Distribution in ZIP Code 95819 (Sacramento, CA): 17.4% Are 65 or Older](age-distribution-95819.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95819>
+- [Age Distribution in ZIP Code 95820 (Sacramento, CA): 14.2% Are 65 or Older](age-distribution-95820.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95820>
+- [Age Distribution in ZIP Code 95821 (Sacramento, CA): 17.0% Are 65 or Older](age-distribution-95821.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95821>
+- [Age Distribution in ZIP Code 95822 (Sacramento, CA): 16.8% Are 65 or Older](age-distribution-95822.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95822>
+- [Age Distribution in ZIP Code 95824 (Sacramento, CA): 9.9% Are 65 or Older](age-distribution-95824.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95824>
+- [Age Distribution in ZIP Code 95825 (Sacramento, CA): 15.3% Are 65 or Older](age-distribution-95825.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95825>
+- [Age Distribution in ZIP Code 95826 (Sacramento, CA): 15.4% Are 65 or Older](age-distribution-95826.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95826>
+- [Age Distribution in ZIP Code 95827 (Sacramento, CA): 12.5% Are 65 or Older](age-distribution-95827.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95827>
+- [Age Distribution in ZIP Code 95828 (Sacramento, CA): 14.7% Are 65 or Older](age-distribution-95828.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95828>
+- [Age Distribution in ZIP Code 95829 (Sacramento, CA): 14.1% Are 65 or Older](age-distribution-95829.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95829>
+- [Age Distribution in ZIP Code 95830 (Sacramento, CA): 24.6% Are 65 or Older](age-distribution-95830.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95830>
+- [Age Distribution in ZIP Code 95831 (Sacramento, CA): 23.7% Are 65 or Older](age-distribution-95831.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95831>
+- [Age Distribution in ZIP Code 95832 (Sacramento, CA): 10.2% Are 65 or Older](age-distribution-95832.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95832>
+- [Age Distribution in ZIP Code 95833 (Sacramento, CA): 10.0% Are 65 or Older](age-distribution-95833.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95833>
+- [Age Distribution in ZIP Code 95834 (Sacramento, CA): 12.1% Are 65 or Older](age-distribution-95834.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95834>
+- [Age Distribution in ZIP Code 95835 (Sacramento, CA): 14.3% Are 65 or Older](age-distribution-95835.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95835>
+- [Age Distribution in ZIP Code 95838 (Sacramento, CA): 9.7% Are 65 or Older](age-distribution-95838.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95838>
+- [Age Distribution in ZIP Code 95841 (Sacramento, CA): 14.4% Are 65 or Older](age-distribution-95841.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95841>
+- [Age Distribution in ZIP Code 95842 (Sacramento, CA): 12.1% Are 65 or Older](age-distribution-95842.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95842>
+- [Age Distribution in ZIP Code 95843 (Antelope, CA): 12.2% Are 65 or Older](age-distribution-95843.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95843>
+- [Age Distribution in ZIP Code 95864 (Sacramento, CA): 23.0% Are 65 or Older](age-distribution-95864.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95864>
+- [Age Distribution in ZIP Code 95901 (Marysville, CA): 13.4% Are 65 or Older](age-distribution-95901.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95901>
+- [Age Distribution in ZIP Code 95903 (Beale Afb, CA): 0.0% Are 65 or Older](age-distribution-95903.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95903>
+- [Age Distribution in ZIP Code 95912 (Arbuckle, CA): 13.2% Are 65 or Older](age-distribution-95912.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95912>
+- [Age Distribution in ZIP Code 95916 (Berry Creek, CA): 31.9% Are 65 or Older](age-distribution-95916.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95916>
+- [Age Distribution in ZIP Code 95917 (Biggs, CA): 13.6% Are 65 or Older](age-distribution-95917.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95917>
+- [Age Distribution in ZIP Code 95918 (Browns Valley, CA): 41.0% Are 65 or Older](age-distribution-95918.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95918>
+- [Age Distribution in ZIP Code 95919 (Brownsville, CA): 17.5% Are 65 or Older](age-distribution-95919.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95919>
+- [Age Distribution in ZIP Code 95926 (Chico, CA): 14.0% Are 65 or Older](age-distribution-95926.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95926>
+- [Age Distribution in ZIP Code 95928 (Chico, CA): 16.3% Are 65 or Older](age-distribution-95928.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95928>
+- [Age Distribution in ZIP Code 95932 (Colusa, CA): 19.0% Are 65 or Older](age-distribution-95932.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95932>
+- [Age Distribution in ZIP Code 95935 (Dobbins, CA): 23.4% Are 65 or Older](age-distribution-95935.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95935>
+- [Age Distribution in ZIP Code 95937 (Dunnigan, CA): 52.8% Are 65 or Older](age-distribution-95937.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95937>
+- [Age Distribution in ZIP Code 95938 (Durham, CA): 24.2% Are 65 or Older](age-distribution-95938.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95938>
+- [Age Distribution in ZIP Code 95942 (Forest Ranch, CA): 21.9% Are 65 or Older](age-distribution-95942.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95942>
+- [Age Distribution in ZIP Code 95943 (Glenn, CA): 22.2% Are 65 or Older](age-distribution-95943.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95943>
+- [Age Distribution in ZIP Code 95945 (Grass Valley, CA): 31.4% Are 65 or Older](age-distribution-95945.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95945>
+- [Age Distribution in ZIP Code 95946 (Penn Valley, CA): 37.0% Are 65 or Older](age-distribution-95946.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95946>
+- [Age Distribution in ZIP Code 95947 (Greenville, CA): 25.6% Are 65 or Older](age-distribution-95947.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95947>
+- [Age Distribution in ZIP Code 95948 (Gridley, CA): 14.3% Are 65 or Older](age-distribution-95948.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95948>
+- [Age Distribution in ZIP Code 95949 (Grass Valley, CA): 31.1% Are 65 or Older](age-distribution-95949.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95949>
+- [Age Distribution in ZIP Code 95951 (Hamilton City, CA): 14.5% Are 65 or Older](age-distribution-95951.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95951>
+- [Age Distribution in ZIP Code 95953 (Live Oak, CA): 16.8% Are 65 or Older](age-distribution-95953.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95953>
+- [Age Distribution in ZIP Code 95954 (Magalia, CA): 23.4% Are 65 or Older](age-distribution-95954.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95954>
+- [Age Distribution in ZIP Code 95955 (Maxwell, CA): 18.7% Are 65 or Older](age-distribution-95955.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95955>
+- [Age Distribution in ZIP Code 95957 (Meridian, CA): 10.9% Are 65 or Older](age-distribution-95957.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95957>
+- [Age Distribution in ZIP Code 95959 (Nevada City, CA): 33.1% Are 65 or Older](age-distribution-95959.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95959>
+- [Age Distribution in ZIP Code 95960 (North San Juan, CA): 10.6% Are 65 or Older](age-distribution-95960.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95960>
+- [Age Distribution in ZIP Code 95961 (Olivehurst, CA): 9.9% Are 65 or Older](age-distribution-95961.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95961>
+- [Age Distribution in ZIP Code 95962 (Oregon House, CA): 38.3% Are 65 or Older](age-distribution-95962.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95962>
+- [Age Distribution in ZIP Code 95963 (Orland, CA): 16.8% Are 65 or Older](age-distribution-95963.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95963>
+- [Age Distribution in ZIP Code 95965 (Oroville, CA): 16.2% Are 65 or Older](age-distribution-95965.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95965>
+- [Age Distribution in ZIP Code 95966 (Oroville, CA): 24.3% Are 65 or Older](age-distribution-95966.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95966>
+- [Age Distribution in ZIP Code 95968 (Palermo, CA): 18.9% Are 65 or Older](age-distribution-95968.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95968>
+- [Age Distribution in ZIP Code 95969 (Paradise, CA): 39.9% Are 65 or Older](age-distribution-95969.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95969>
+- [Age Distribution in ZIP Code 95971 (Quincy, CA): 22.4% Are 65 or Older](age-distribution-95971.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95971>
+- [Age Distribution in ZIP Code 95973 (Chico, CA): 16.4% Are 65 or Older](age-distribution-95973.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95973>
+- [Age Distribution in ZIP Code 95975 (Rough And Ready, CA)](age-distribution-95975.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95975>
+- [Age Distribution in ZIP Code 95977 (Smartsville, CA): 19.7% Are 65 or Older](age-distribution-95977.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95977>
+- [Age Distribution in ZIP Code 95979 (Stonyford, CA): 47.1% Are 65 or Older](age-distribution-95979.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95979>
+- [Age Distribution in ZIP Code 95982 (Sutter, CA): 22.5% Are 65 or Older](age-distribution-95982.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95982>
+- [Age Distribution in ZIP Code 95987 (Williams, CA): 10.1% Are 65 or Older](age-distribution-95987.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95987>
+- [Age Distribution in ZIP Code 95988 (Willows, CA): 17.8% Are 65 or Older](age-distribution-95988.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95988>
+- [Age Distribution in ZIP Code 95991 (Yuba City, CA): 13.6% Are 65 or Older](age-distribution-95991.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95991>
+- [Age Distribution in ZIP Code 95993 (Yuba City, CA): 18.7% Are 65 or Older](age-distribution-95993.md) — source: <https://www.aptologia.com/us/studies/age-distribution/95993>
+- [Age Distribution in ZIP Code 96001 (Redding, CA): 21.5% Are 65 or Older](age-distribution-96001.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96001>
+- [Age Distribution in ZIP Code 96002 (Redding, CA): 19.6% Are 65 or Older](age-distribution-96002.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96002>
+- [Age Distribution in ZIP Code 96003 (Redding, CA): 20.8% Are 65 or Older](age-distribution-96003.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96003>
+- [Age Distribution in ZIP Code 96006 (Adin, CA): 35.5% Are 65 or Older](age-distribution-96006.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96006>
+- [Age Distribution in ZIP Code 96007 (Anderson, CA): 20.0% Are 65 or Older](age-distribution-96007.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96007>
+- [Age Distribution in ZIP Code 96008 (Bella Vista, CA): 27.5% Are 65 or Older](age-distribution-96008.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96008>
+- [Age Distribution in ZIP Code 96013 (Burney, CA): 31.0% Are 65 or Older](age-distribution-96013.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96013>
+- [Age Distribution in ZIP Code 96019 (Shasta Lake, CA): 20.5% Are 65 or Older](age-distribution-96019.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96019>
+- [Age Distribution in ZIP Code 96020 (Chester, CA): 47.4% Are 65 or Older](age-distribution-96020.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96020>
+- [Age Distribution in ZIP Code 96021 (Corning, CA): 15.3% Are 65 or Older](age-distribution-96021.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96021>
+- [Age Distribution in ZIP Code 96022 (Cottonwood, CA): 18.3% Are 65 or Older](age-distribution-96022.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96022>
+- [Age Distribution in ZIP Code 96023 (Dorris, CA): 28.1% Are 65 or Older](age-distribution-96023.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96023>
+- [Age Distribution in ZIP Code 96024 (Douglas City, CA): 22.6% Are 65 or Older](age-distribution-96024.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96024>
+- [Age Distribution in ZIP Code 96025 (Dunsmuir, CA): 29.0% Are 65 or Older](age-distribution-96025.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96025>
+- [Age Distribution in ZIP Code 96027 (Etna, CA): 33.5% Are 65 or Older](age-distribution-96027.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96027>
+- [Age Distribution in ZIP Code 96028 (Fall River Mills, CA)](age-distribution-96028.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96028>
+- [Age Distribution in ZIP Code 96032 (Fort Jones, CA): 27.7% Are 65 or Older](age-distribution-96032.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96032>
+- [Age Distribution in ZIP Code 96035 (Gerber, CA): 24.6% Are 65 or Older](age-distribution-96035.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96035>
+- [Age Distribution in ZIP Code 96038 (Grenada, CA): 31.3% Are 65 or Older](age-distribution-96038.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96038>
+- [Age Distribution in ZIP Code 96039 (Happy Camp, CA): 33.4% Are 65 or Older](age-distribution-96039.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96039>
+- [Age Distribution in ZIP Code 96041 (Hayfork, CA): 35.7% Are 65 or Older](age-distribution-96041.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96041>
+- [Age Distribution in ZIP Code 96044 (Hornbrook, CA): 21.3% Are 65 or Older](age-distribution-96044.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96044>
+- [Age Distribution in ZIP Code 96047 (Igo, CA): 22.9% Are 65 or Older](age-distribution-96047.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96047>
+- [Age Distribution in ZIP Code 96048 (Junction City, CA): 19.4% Are 65 or Older](age-distribution-96048.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96048>
+- [Age Distribution in ZIP Code 96051 (Lakehead, CA): 31.8% Are 65 or Older](age-distribution-96051.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96051>
+- [Age Distribution in ZIP Code 96052 (Lewiston, CA): 17.0% Are 65 or Older](age-distribution-96052.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96052>
+- [Age Distribution in ZIP Code 96055 (Los Molinos, CA): 20.1% Are 65 or Older](age-distribution-96055.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96055>
+- [Age Distribution in ZIP Code 96056 (Mcarthur, CA): 28.5% Are 65 or Older](age-distribution-96056.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96056>
+- [Age Distribution in ZIP Code 96057 (Mccloud, CA): 49.4% Are 65 or Older](age-distribution-96057.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96057>
+- [Age Distribution in ZIP Code 96058 (Macdoel, CA): 13.5% Are 65 or Older](age-distribution-96058.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96058>
+- [Age Distribution in ZIP Code 96059 (Manton, CA): 31.6% Are 65 or Older](age-distribution-96059.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96059>
+- [Age Distribution in ZIP Code 96062 (Millville, CA): 22.0% Are 65 or Older](age-distribution-96062.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96062>
+- [Age Distribution in ZIP Code 96064 (Montague, CA): 22.6% Are 65 or Older](age-distribution-96064.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96064>
+- [Age Distribution in ZIP Code 96067 (Mount Shasta, CA): 34.4% Are 65 or Older](age-distribution-96067.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96067>
+- [Age Distribution in ZIP Code 96069 (Oak Run, CA): 26.4% Are 65 or Older](age-distribution-96069.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96069>
+- [Age Distribution in ZIP Code 96073 (Palo Cedro, CA): 23.3% Are 65 or Older](age-distribution-96073.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96073>
+- [Age Distribution in ZIP Code 96080 (Red Bluff, CA): 21.3% Are 65 or Older](age-distribution-96080.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96080>
+- [Age Distribution in ZIP Code 96084 (Round Mountain, CA): 23.2% Are 65 or Older](age-distribution-96084.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96084>
+- [Age Distribution in ZIP Code 96087 (Shasta, CA): 21.2% Are 65 or Older](age-distribution-96087.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96087>
+- [Age Distribution in ZIP Code 96088 (Shingletown, CA): 36.1% Are 65 or Older](age-distribution-96088.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96088>
+- [Age Distribution in ZIP Code 96091 (Trinity Center, CA): 47.6% Are 65 or Older](age-distribution-96091.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96091>
+- [Age Distribution in ZIP Code 96093 (Weaverville, CA): 39.2% Are 65 or Older](age-distribution-96093.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96093>
+- [Age Distribution in ZIP Code 96094 (Weed, CA): 24.3% Are 65 or Older](age-distribution-96094.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96094>
+- [Age Distribution in ZIP Code 96096 (Whitmore, CA): 40.6% Are 65 or Older](age-distribution-96096.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96096>
+- [Age Distribution in ZIP Code 96097 (Yreka, CA): 25.6% Are 65 or Older](age-distribution-96097.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96097>
+- [Age Distribution in ZIP Code 96101 (Alturas, CA): 28.5% Are 65 or Older](age-distribution-96101.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96101>
+- [Age Distribution in ZIP Code 96103 (Blairsden Graeagle, CA)](age-distribution-96103.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96103>
+- [Age Distribution in ZIP Code 96104 (Cedarville, CA): 38.6% Are 65 or Older](age-distribution-96104.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96104>
+- [Age Distribution in ZIP Code 96105 (Chilcoot, CA): 21.3% Are 65 or Older](age-distribution-96105.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96105>
+- [Age Distribution in ZIP Code 96107 (Coleville, CA): 31.1% Are 65 or Older](age-distribution-96107.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96107>
+- [Age Distribution in ZIP Code 96109 (Doyle, CA): 28.6% Are 65 or Older](age-distribution-96109.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96109>
+- [Age Distribution in ZIP Code 96113 (Herlong, CA): 5.2% Are 65 or Older](age-distribution-96113.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96113>
+- [Age Distribution in ZIP Code 96114 (Janesville, CA): 22.5% Are 65 or Older](age-distribution-96114.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96114>
+- [Age Distribution in ZIP Code 96118 (Loyalton, CA): 35.5% Are 65 or Older](age-distribution-96118.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96118>
+- [Age Distribution in ZIP Code 96120 (Markleeville, CA): 22.5% Are 65 or Older](age-distribution-96120.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96120>
+- [Age Distribution in ZIP Code 96122 (Portola, CA): 28.8% Are 65 or Older](age-distribution-96122.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96122>
+- [Age Distribution in ZIP Code 96128 (Standish, CA): 11.6% Are 65 or Older](age-distribution-96128.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96128>
+- [Age Distribution in ZIP Code 96130 (Susanville, CA): 15.3% Are 65 or Older](age-distribution-96130.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96130>
+- [Age Distribution in ZIP Code 96134 (Tulelake, CA): 19.0% Are 65 or Older](age-distribution-96134.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96134>
+- [Age Distribution in ZIP Code 96137 (Westwood, CA): 32.2% Are 65 or Older](age-distribution-96137.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96137>
+- [Age Distribution in ZIP Code 96140 (Carnelian Bay, CA): 26.9% Are 65 or Older](age-distribution-96140.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96140>
+- [Age Distribution in ZIP Code 96141 (Homewood, CA): 22.7% Are 65 or Older](age-distribution-96141.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96141>
+- [Age Distribution in ZIP Code 96142 (Tahoma, CA): 21.1% Are 65 or Older](age-distribution-96142.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96142>
+- [Age Distribution in ZIP Code 96143 (Kings Beach, CA): 16.6% Are 65 or Older](age-distribution-96143.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96143>
+- [Age Distribution in ZIP Code 96145 (Tahoe City, CA): 18.5% Are 65 or Older](age-distribution-96145.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96145>
+- [Age Distribution in ZIP Code 96146 (Olympic Valley, CA): 24.8% Are 65 or Older](age-distribution-96146.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96146>
+- [Age Distribution in ZIP Code 96148 (Tahoe Vista, CA): 40.4% Are 65 or Older](age-distribution-96148.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96148>
+- [Age Distribution in ZIP Code 96150 (South Lake Tahoe, CA)](age-distribution-96150.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96150>
+- [Age Distribution in ZIP Code 96161 (Truckee, CA): 16.2% Are 65 or Older](age-distribution-96161.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96161>
+- [Age Distribution in ZIP Code 96764 (Laupahoehoe, HI): 26.6% Are 65 or Older](age-distribution-96764.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96764>
+- [Age Distribution in ZIP Code 96765 (Lawai, HI): 25.5% Are 65 or Older](age-distribution-96765.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96765>
+- [Age Distribution in ZIP Code 96770 (Maunaloa, HI): 25.0% Are 65 or Older](age-distribution-96770.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96770>
+- [Age Distribution in ZIP Code 96853 (Jbphh, HI): 0.0% Are 65 or Older](age-distribution-96853.md) — source: <https://www.aptologia.com/us/studies/age-distribution/96853>
+- [Age Distribution in ZIP Code 97002 (Aurora, OR): 21.8% Are 65 or Older](age-distribution-97002.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97002>
+- [Age Distribution in ZIP Code 97004 (Beavercreek, OR): 19.6% Are 65 or Older](age-distribution-97004.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97004>
+- [Age Distribution in ZIP Code 97009 (Boring, OR): 23.1% Are 65 or Older](age-distribution-97009.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97009>
+- [Age Distribution in ZIP Code 97011 (Brightwood, OR): 31.6% Are 65 or Older](age-distribution-97011.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97011>
+- [Age Distribution in ZIP Code 97014 (Cascade Locks, OR): 24.2% Are 65 or Older](age-distribution-97014.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97014>
+- [Age Distribution in ZIP Code 97016 (Clatskanie, OR): 24.6% Are 65 or Older](age-distribution-97016.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97016>
+- [Age Distribution in ZIP Code 97017 (Colton, OR): 16.9% Are 65 or Older](age-distribution-97017.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97017>
+- [Age Distribution in ZIP Code 97018 (Columbia City, OR): 18.5% Are 65 or Older](age-distribution-97018.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97018>
+- [Age Distribution in ZIP Code 97019 (Corbett, OR): 15.3% Are 65 or Older](age-distribution-97019.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97019>
+- [Age Distribution in ZIP Code 97020 (Donald, OR): 15.2% Are 65 or Older](age-distribution-97020.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97020>
+- [Age Distribution in ZIP Code 97021 (Dufur, OR): 23.8% Are 65 or Older](age-distribution-97021.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97021>
+- [Age Distribution in ZIP Code 97022 (Eagle Creek, OR): 27.7% Are 65 or Older](age-distribution-97022.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97022>
+- [Age Distribution in ZIP Code 97023 (Estacada, OR): 21.7% Are 65 or Older](age-distribution-97023.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97023>
+- [Age Distribution in ZIP Code 97024 (Fairview, OR): 15.5% Are 65 or Older](age-distribution-97024.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97024>
+- [Age Distribution in ZIP Code 97026 (Gervais, OR): 9.6% Are 65 or Older](age-distribution-97026.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97026>
+- [Age Distribution in ZIP Code 97027 (Gladstone, OR): 18.8% Are 65 or Older](age-distribution-97027.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97027>
+- [Age Distribution in ZIP Code 97031 (Hood River, OR): 16.7% Are 65 or Older](age-distribution-97031.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97031>
+- [Age Distribution in ZIP Code 97032 (Hubbard, OR): 11.7% Are 65 or Older](age-distribution-97032.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97032>
+- [Age Distribution in ZIP Code 97034 (Lake Oswego, OR): 25.6% Are 65 or Older](age-distribution-97034.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97034>
+- [Age Distribution in ZIP Code 97037 (Maupin, OR): 32.7% Are 65 or Older](age-distribution-97037.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97037>
+- [Age Distribution in ZIP Code 97038 (Molalla, OR): 14.0% Are 65 or Older](age-distribution-97038.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97038>
+- [Age Distribution in ZIP Code 97040 (Mosier, OR): 12.7% Are 65 or Older](age-distribution-97040.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97040>
+- [Age Distribution in ZIP Code 97041 (Mount Hood Parkdale, OR)](age-distribution-97041.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97041>
+- [Age Distribution in ZIP Code 97042 (Mulino, OR): 20.6% Are 65 or Older](age-distribution-97042.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97042>
+- [Age Distribution in ZIP Code 97048 (Rainier, OR): 24.3% Are 65 or Older](age-distribution-97048.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97048>
+- [Age Distribution in ZIP Code 97049 (Rhododendron, OR): 28.4% Are 65 or Older](age-distribution-97049.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97049>
+- [Age Distribution in ZIP Code 97051 (Saint Helens, OR): 17.7% Are 65 or Older](age-distribution-97051.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97051>
+- [Age Distribution in ZIP Code 97053 (Warren, OR): 26.7% Are 65 or Older](age-distribution-97053.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97053>
+- [Age Distribution in ZIP Code 97054 (Deer Island, OR): 26.0% Are 65 or Older](age-distribution-97054.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97054>
+- [Age Distribution in ZIP Code 97055 (Sandy, OR): 14.7% Are 65 or Older](age-distribution-97055.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97055>
+- [Age Distribution in ZIP Code 97056 (Scappoose, OR): 17.9% Are 65 or Older](age-distribution-97056.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97056>
+- [Age Distribution in ZIP Code 97058 (The Dalles, OR): 20.7% Are 65 or Older](age-distribution-97058.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97058>
+- [Age Distribution in ZIP Code 97063 (Tygh Valley, OR): 38.8% Are 65 or Older](age-distribution-97063.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97063>
+- [Age Distribution in ZIP Code 97064 (Vernonia, OR): 20.0% Are 65 or Older](age-distribution-97064.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97064>
+- [Age Distribution in ZIP Code 97065 (Wasco, OR): 20.9% Are 65 or Older](age-distribution-97065.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97065>
+- [Age Distribution in ZIP Code 97067 (Welches, OR): 27.2% Are 65 or Older](age-distribution-97067.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97067>
+- [Age Distribution in ZIP Code 97089 (Damascus, OR): 20.4% Are 65 or Older](age-distribution-97089.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97089>
+- [Age Distribution in ZIP Code 97101 (Amity, OR): 15.2% Are 65 or Older](age-distribution-97101.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97101>
+- [Age Distribution in ZIP Code 97103 (Astoria, OR): 21.7% Are 65 or Older](age-distribution-97103.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97103>
+- [Age Distribution in ZIP Code 97106 (Banks, OR): 16.8% Are 65 or Older](age-distribution-97106.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97106>
+- [Age Distribution in ZIP Code 97107 (Bay City, OR): 22.6% Are 65 or Older](age-distribution-97107.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97107>
+- [Age Distribution in ZIP Code 97109 (Buxton, OR): 8.1% Are 65 or Older](age-distribution-97109.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97109>
+- [Age Distribution in ZIP Code 97110 (Cannon Beach, OR): 36.4% Are 65 or Older](age-distribution-97110.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97110>
+- [Age Distribution in ZIP Code 97111 (Carlton, OR): 18.3% Are 65 or Older](age-distribution-97111.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97111>
+- [Age Distribution in ZIP Code 97112 (Cloverdale, OR): 22.5% Are 65 or Older](age-distribution-97112.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97112>
+- [Age Distribution in ZIP Code 97113 (Cornelius, OR): 13.9% Are 65 or Older](age-distribution-97113.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97113>
+- [Age Distribution in ZIP Code 97114 (Dayton, OR): 17.7% Are 65 or Older](age-distribution-97114.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97114>
+- [Age Distribution in ZIP Code 97115 (Dundee, OR): 18.6% Are 65 or Older](age-distribution-97115.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97115>
+- [Age Distribution in ZIP Code 97117 (Gales Creek, OR): 10.6% Are 65 or Older](age-distribution-97117.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97117>
+- [Age Distribution in ZIP Code 97118 (Garibaldi, OR): 38.8% Are 65 or Older](age-distribution-97118.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97118>
+- [Age Distribution in ZIP Code 97119 (Gaston, OR): 20.1% Are 65 or Older](age-distribution-97119.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97119>
+- [Age Distribution in ZIP Code 97121 (Hammond, OR): 23.3% Are 65 or Older](age-distribution-97121.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97121>
+- [Age Distribution in ZIP Code 97122 (Hebo, OR): 29.1% Are 65 or Older](age-distribution-97122.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97122>
+- [Age Distribution in ZIP Code 97127 (Lafayette, OR): 13.9% Are 65 or Older](age-distribution-97127.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97127>
+- [Age Distribution in ZIP Code 97130 (Manzanita, OR): 58.2% Are 65 or Older](age-distribution-97130.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97130>
+- [Age Distribution in ZIP Code 97131 (Nehalem, OR): 41.7% Are 65 or Older](age-distribution-97131.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97131>
+- [Age Distribution in ZIP Code 97133 (North Plains, OR): 21.5% Are 65 or Older](age-distribution-97133.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97133>
+- [Age Distribution in ZIP Code 97135 (Pacific City, OR): 38.2% Are 65 or Older](age-distribution-97135.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97135>
+- [Age Distribution in ZIP Code 97136 (Rockaway Beach, OR): 37.4% Are 65 or Older](age-distribution-97136.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97136>
+- [Age Distribution in ZIP Code 97137 (Saint Paul, OR): 15.9% Are 65 or Older](age-distribution-97137.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97137>
+- [Age Distribution in ZIP Code 97138 (Seaside, OR): 27.0% Are 65 or Older](age-distribution-97138.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97138>
+- [Age Distribution in ZIP Code 97141 (Tillamook, OR): 20.0% Are 65 or Older](age-distribution-97141.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97141>
+- [Age Distribution in ZIP Code 97146 (Warrenton, OR): 24.3% Are 65 or Older](age-distribution-97146.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97146>
+- [Age Distribution in ZIP Code 97148 (Yamhill, OR): 27.1% Are 65 or Older](age-distribution-97148.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97148>
+- [Age Distribution in ZIP Code 97149 (Neskowin, OR): 26.9% Are 65 or Older](age-distribution-97149.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97149>
+- [Age Distribution in ZIP Code 97201 (Portland, OR): 16.3% Are 65 or Older](age-distribution-97201.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97201>
+- [Age Distribution in ZIP Code 97204 (Portland, OR): 19.4% Are 65 or Older](age-distribution-97204.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97204>
+- [Age Distribution in ZIP Code 97205 (Portland, OR): 18.3% Are 65 or Older](age-distribution-97205.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97205>
+- [Age Distribution in ZIP Code 97210 (Portland, OR): 16.3% Are 65 or Older](age-distribution-97210.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97210>
+- [Age Distribution in ZIP Code 97215 (Portland, OR): 14.5% Are 65 or Older](age-distribution-97215.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97215>
+- [Age Distribution in ZIP Code 97216 (Portland, OR): 17.6% Are 65 or Older](age-distribution-97216.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97216>
+- [Age Distribution in ZIP Code 97218 (Portland, OR): 10.0% Are 65 or Older](age-distribution-97218.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97218>
+- [Age Distribution in ZIP Code 97221 (Portland, OR): 20.0% Are 65 or Older](age-distribution-97221.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97221>
+- [Age Distribution in ZIP Code 97227 (Portland, OR): 10.6% Are 65 or Older](age-distribution-97227.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97227>
+- [Age Distribution in ZIP Code 97231 (Portland, OR): 25.9% Are 65 or Older](age-distribution-97231.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97231>
+- [Age Distribution in ZIP Code 97232 (Portland, OR): 13.9% Are 65 or Older](age-distribution-97232.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97232>
+- [Age Distribution in ZIP Code 97239 (Portland, OR): 20.4% Are 65 or Older](age-distribution-97239.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97239>
+- [Age Distribution in ZIP Code 97310 (Salem, OR): 0.0% Are 65 or Older](age-distribution-97310.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97310>
+- [Age Distribution in ZIP Code 97324 (Alsea, OR): 24.4% Are 65 or Older](age-distribution-97324.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97324>
+- [Age Distribution in ZIP Code 97325 (Aumsville, OR): 15.2% Are 65 or Older](age-distribution-97325.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97325>
+- [Age Distribution in ZIP Code 97326 (Blodgett, OR): 23.8% Are 65 or Older](age-distribution-97326.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97326>
+- [Age Distribution in ZIP Code 97327 (Brownsville, OR): 24.7% Are 65 or Older](age-distribution-97327.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97327>
+- [Age Distribution in ZIP Code 97331 (Corvallis, OR): 0.0% Are 65 or Older](age-distribution-97331.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97331>
+- [Age Distribution in ZIP Code 97341 (Depoe Bay, OR): 39.4% Are 65 or Older](age-distribution-97341.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97341>
+- [Age Distribution in ZIP Code 97344 (Falls City, OR): 14.1% Are 65 or Older](age-distribution-97344.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97344>
+- [Age Distribution in ZIP Code 97346 (Gates, OR): 29.4% Are 65 or Older](age-distribution-97346.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97346>
+- [Age Distribution in ZIP Code 97347 (Grand Ronde, OR): 23.5% Are 65 or Older](age-distribution-97347.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97347>
+- [Age Distribution in ZIP Code 97348 (Halsey, OR): 11.3% Are 65 or Older](age-distribution-97348.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97348>
+- [Age Distribution in ZIP Code 97351 (Independence, OR): 11.3% Are 65 or Older](age-distribution-97351.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97351>
+- [Age Distribution in ZIP Code 97352 (Jefferson, OR): 14.5% Are 65 or Older](age-distribution-97352.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97352>
+- [Age Distribution in ZIP Code 97358 (Lyons, OR): 34.0% Are 65 or Older](age-distribution-97358.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97358>
+- [Age Distribution in ZIP Code 97360 (Mill City, OR): 15.2% Are 65 or Older](age-distribution-97360.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97360>
+- [Age Distribution in ZIP Code 97361 (Monmouth, OR): 16.3% Are 65 or Older](age-distribution-97361.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97361>
+- [Age Distribution in ZIP Code 97362 (Mount Angel, OR): 16.7% Are 65 or Older](age-distribution-97362.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97362>
+- [Age Distribution in ZIP Code 97364 (Neotsu, OR): 15.5% Are 65 or Older](age-distribution-97364.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97364>
+- [Age Distribution in ZIP Code 97365 (Newport, OR): 30.2% Are 65 or Older](age-distribution-97365.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97365>
+- [Age Distribution in ZIP Code 97366 (South Beach, OR): 31.9% Are 65 or Older](age-distribution-97366.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97366>
+- [Age Distribution in ZIP Code 97367 (Lincoln City, OR): 30.8% Are 65 or Older](age-distribution-97367.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97367>
+- [Age Distribution in ZIP Code 97368 (Otis, OR): 29.6% Are 65 or Older](age-distribution-97368.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97368>
+- [Age Distribution in ZIP Code 97370 (Philomath, OR): 24.1% Are 65 or Older](age-distribution-97370.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97370>
+- [Age Distribution in ZIP Code 97371 (Rickreall, OR): 38.5% Are 65 or Older](age-distribution-97371.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97371>
+- [Age Distribution in ZIP Code 97374 (Scio, OR): 23.3% Are 65 or Older](age-distribution-97374.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97374>
+- [Age Distribution in ZIP Code 97375 (Scotts Mills, OR): 11.1% Are 65 or Older](age-distribution-97375.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97375>
+- [Age Distribution in ZIP Code 97376 (Seal Rock, OR): 26.5% Are 65 or Older](age-distribution-97376.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97376>
+- [Age Distribution in ZIP Code 97377 (Shedd, OR): 27.0% Are 65 or Older](age-distribution-97377.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97377>
+- [Age Distribution in ZIP Code 97378 (Sheridan, OR): 15.8% Are 65 or Older](age-distribution-97378.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97378>
+- [Age Distribution in ZIP Code 97380 (Siletz, OR): 20.3% Are 65 or Older](age-distribution-97380.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97380>
+- [Age Distribution in ZIP Code 97381 (Silverton, OR): 19.0% Are 65 or Older](age-distribution-97381.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97381>
+- [Age Distribution in ZIP Code 97383 (Stayton, OR): 20.3% Are 65 or Older](age-distribution-97383.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97383>
+- [Age Distribution in ZIP Code 97385 (Sublimity, OR): 27.9% Are 65 or Older](age-distribution-97385.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97385>
+- [Age Distribution in ZIP Code 97386 (Sweet Home, OR): 23.0% Are 65 or Older](age-distribution-97386.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97386>
+- [Age Distribution in ZIP Code 97388 (Gleneden Beach, OR): 35.7% Are 65 or Older](age-distribution-97388.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97388>
+- [Age Distribution in ZIP Code 97389 (Tangent, OR): 11.6% Are 65 or Older](age-distribution-97389.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97389>
+- [Age Distribution in ZIP Code 97390 (Tidewater, OR): 72.8% Are 65 or Older](age-distribution-97390.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97390>
+- [Age Distribution in ZIP Code 97391 (Toledo, OR): 19.6% Are 65 or Older](age-distribution-97391.md) — source: <https://www.aptologia.com/us/studies/age-distribution/97391>
