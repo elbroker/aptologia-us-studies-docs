@@ -1,0 +1,46 @@
+---
+title: "Bedrooms per Home in ZIP Code 70645 (Hackberry, LA)"
+description: "In ZIP Code 70645 (Hackberry, LA), 10.2% of homes have four or more bedrooms. That is less than half the U.S. share (22.5%). It also stands out on “3…"
+---
+
+# Bedrooms per Home in ZIP Code 70645 (Hackberry, LA)
+
+In ZIP Code 70645 (Hackberry, LA), 10.2% of homes have four or more bedrooms. That is less than half the U.S. share (22.5%). It also stands out on “3…
+
+In ZIP Code 70645 (Hackberry, LA), 10.2% of homes have four or more bedrooms. That is less than half the U.S. share (22.5%).
+
+It also stands out on “3 bedrooms”: 66.1%, against 38.7% nationwide.
+
+ZIP 70645 has the 57th lowest share of 388 Louisiana ZIP codes.
+
+## How it compares
+
+ZIP 70645 10.2% Cameron Parish 17.2% Louisiana 18.3% United States 22.5%
+
+## The full picture in ZIP 70645
+
+The dark line marks the U.S. share.
+
+Studio 0.0% 1 bedroom 0.7% 2 bedrooms 23.0% 3 bedrooms 66.1% 4 bedrooms 2.5% 5 or more 7.7% Group Homes Share Louisiana U.S.
+
+Studio 0 0.0% 2.0% 2.9%
+
+1 bedroom 5 0.7% 8.8% 10.9%
+
+2 bedrooms 175 23.0% 22.9% 25.0%
+
+3 bedrooms 504 66.1% 48.0% 38.7%
+
+4 bedrooms 19 2.5% 15.9% 17.5%
+
+5 or more 59 7.7% 2.4% 4.9%
+
+## Where ZIP 70645 falls among Louisiana ZIP codes
+
+Each bar counts Louisiana ZIP codes. The purple bar is where ZIP 70645 falls. The ends group the lowest and highest 1%.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/70645](https://www.aptologia.com/us/studies/bedrooms-per-home/70645)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
