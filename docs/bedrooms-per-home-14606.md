@@ -1,0 +1,98 @@
+---
+title: "Bedrooms per Home in ZIP Code 14606 (Rochester, NY)"
+description: "In ZIP Code 14606 (Rochester, NY), 9.4% of homes have four or more bedrooms. That is less than half the U.S. share (22.5%). It also stands out on “3…"
+---
+
+# Bedrooms per Home in ZIP Code 14606 (Rochester, NY)
+
+In ZIP Code 14606 (Rochester, NY), 9.4% of homes have four or more bedrooms. That is less than half the U.S. share (22.5%). It also stands out on “3…
+
+In ZIP Code 14606 (Rochester, NY), 9.4% of homes have four or more bedrooms. That is less than half the U.S. share (22.5%).
+
+It also stands out on “3 bedrooms”: 55.0%, against 38.7% nationwide.
+
+It is lower than in about 90% of U.S. ZIP codes.
+
+ZIP 14606 has the 147th lowest share of 1,344 New York ZIP codes.
+
+## How it compares
+
+ZIP 14606 9.4% Monroe County 21.6% New York 17.9% United States 22.5%
+
+## The full picture in ZIP 14606
+
+The dark line marks the U.S. share.
+
+Studio 2.6% 1 bedroom 9.7% 2 bedrooms 23.3% 3 bedrooms 55.0% 4 bedrooms 7.6% 5 or more 1.8% Group Homes Share New York U.S.
+
+Studio 308 2.6% 5.4% 2.9%
+
+1 bedroom 1,131 9.7% 19.0% 10.9%
+
+2 bedrooms 2,708 23.3% 26.6% 25.0%
+
+3 bedrooms 6,407 55.0% 31.1% 38.7%
+
+4 bedrooms 882 7.6% 13.5% 17.5%
+
+5 or more 209 1.8% 4.4% 4.9%
+
+## Where ZIP 14606 falls among New York ZIP codes
+
+Each bar counts New York ZIP codes. The purple bar is where ZIP 14606 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,280 New York ZIP codes with 1,000 or more residents, those with a higher share of households that rent tend to have a lower share of homes with four or more bedrooms (correlation -0.60). ZIP 14606's share of households that rent is 38.2%. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 19.9%. It is 9.4%.
+
+↑ Share of homes with four or more bedrooms (1.1% to 61.7%) Share of households that rent (2.1% to 92.8%) → Each dot is one of the New York ZIP codes; 256 of 1,280 are drawn. The purple dot is ZIP 14606. Two things moving together does not mean one causes the other.
+
+## ZIP 14606's statistical twins
+
+We compared ZIP 14606 with 1,295 other New York ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 14304.
+
+ZIP code Residents Share of homes with four or more bedrooms
+
+ZIP 14606 25,538 9.4%
+
+ZIP 14304 29,208 14.4%
+
+ZIP 13502 34,037 14.1%
+
+ZIP 14609 40,274 13.0%
+
+ZIP 14701 38,461 16.0%
+
+ZIP 13207 12,290 23.9%
+
+## Highest and lowest in Monroe County
+
+ZIP code Share of homes with four or more bedrooms
+
+ZIP 14534 54.2%
+
+ZIP 14543 45.0%
+
+ZIP 14450 41.5%
+
+ZIP 14526 39.9%
+
+ZIP 14472 38.3%
+
+ZIP 14615 10.5%
+
+ZIP 14620 10.0%
+
+ZIP 14606 9.4%
+
+ZIP 14607 6.4%
+
+ZIP 14604 0.4%
+
+38 ZIP codes in Monroe County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/14606](https://www.aptologia.com/us/studies/bedrooms-per-home/14606)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
