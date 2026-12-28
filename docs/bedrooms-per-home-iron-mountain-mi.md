@@ -1,0 +1,94 @@
+---
+title: "Bedrooms per Home in Iron Mountain, MI: 14.3% Have 4 or More Bedrooms"
+description: "In Iron Mountain, MI, 14.3% of homes have four or more bedrooms. That is 8.1 percentage points below the U.S. share (22.5%). It also stands out on “4…"
+---
+
+# Bedrooms per Home in Iron Mountain, MI: 14.3% Have 4 or More Bedrooms
+
+In Iron Mountain, MI, 14.3% of homes have four or more bedrooms. That is 8.1 percentage points below the U.S. share (22.5%). It also stands out on “4…
+
+## Bedrooms per Home in Iron Mountain, MI
+
+In Iron Mountain, MI, 14.3% of homes have four or more bedrooms. That is 8.1 percentage points below the U.S. share (22.5%).
+
+It also stands out on “4 bedrooms”: 12.3%, against 17.5% nationwide.
+
+Iron Mountain has the 148th lowest share of 445 Michigan cities and towns.
+
+## How it compares
+
+Iron Mountain 14.3% Dickinson County 17.7% Michigan 21.5% United States 22.5%
+
+## The full picture in Iron Mountain
+
+The dark line marks the U.S. share.
+
+Studio 2.4% 1 bedroom 10.6% 2 bedrooms 28.6% 3 bedrooms 44.1% 4 bedrooms 12.3% 5 or more 2.1% Group Homes Share Michigan U.S.
+
+Studio 89 2.4% 1.6% 2.9%
+
+1 bedroom 397 10.6% 8.9% 10.9%
+
+2 bedrooms 1,068 28.6% 24.6% 25.0%
+
+3 bedrooms 1,647 44.1% 43.5% 38.7%
+
+4 bedrooms 458 12.3% 17.3% 17.5%
+
+5 or more 78 2.1% 4.1% 4.9%
+
+## Where Iron Mountain falls among Michigan cities and towns
+
+Each bar counts Michigan cities and towns. The purple bar is where Iron Mountain falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 443 Michigan cities and towns with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with four or more bedrooms (correlation 0.72). Iron Mountain's median household income is $59,405. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 16.9%. It is 14.3%, close to what you would expect.
+
+↑ Share of homes with four or more bedrooms (4.9% to 54.5%) Median household income ($31,969 to $189,942) → Each dot is one of the Michigan cities and towns; 222 of 443 are drawn. The purple dot is Iron Mountain. Two things moving together does not mean one causes the other.
+
+## Iron Mountain's statistical twins
+
+We compared Iron Mountain with 443 other Michigan cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Owosso.
+
+City or town Residents Share of homes with four or more bedrooms
+
+Iron Mountain 7,518 14.3%
+
+Owosso 14,632 13.5%
+
+Pinconning 1,448 27.5%
+
+Burton 29,500 15.6%
+
+Coldwater 13,671 18.4%
+
+Newberry 1,329 16.1%
+
+## What else is unusual about Iron Mountain
+
+Measure Iron Mountain Against U.S. cities and towns
+
+Share of remote workers aged 25 to 44 23.6% lower than about 97%
+
+Median rent $744 lower than about 94%
+
+## Highest and lowest in Dickinson County
+
+City or town Share of homes with four or more bedrooms
+
+Quinnesec 30.9%
+
+Norway 23.8%
+
+Kingsford 15.4%
+
+Iron Mountain 14.3%
+
+4 cities and towns in Dickinson County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/iron-mountain-mi](https://www.aptologia.com/us/studies/bedrooms-per-home/iron-mountain-mi)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
