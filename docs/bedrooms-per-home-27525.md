@@ -1,0 +1,94 @@
+---
+title: "Bedrooms per Home in ZIP Code 27525 (Franklinton, NC)"
+description: "In ZIP Code 27525 (Franklinton, NC), 21.4% of homes have four or more bedrooms. That is about the same as the U.S. share (22.5%). It also stands out o"
+---
+
+# Bedrooms per Home in ZIP Code 27525 (Franklinton, NC)
+
+In ZIP Code 27525 (Franklinton, NC), 21.4% of homes have four or more bedrooms. That is about the same as the U.S. share (22.5%). It also stands out on “3…
+
+In ZIP Code 27525 (Franklinton, NC), 21.4% of homes have four or more bedrooms. That is about the same as the U.S. share (22.5%).
+
+It also stands out on “3 bedrooms”: 61.6%, against 38.7% nationwide.
+
+ZIP 27525 has the 203rd highest share of 688 North Carolina ZIP codes.
+
+## How it compares
+
+ZIP 27525 21.4% Franklin County 22.1% North Carolina 21.0% United States 22.5%
+
+## The full picture in ZIP 27525
+
+The dark line marks the U.S. share.
+
+Studio 0.1% 1 bedroom 1.0% 2 bedrooms 15.9% 3 bedrooms 61.6% 4 bedrooms 16.9% 5 or more 4.6% Group Homes Share North Carolina U.S.
+
+Studio 9 0.1% 1.9% 2.9%
+
+1 bedroom 72 1.0% 7.1% 10.9%
+
+2 bedrooms 1,156 15.9% 23.8% 25.0%
+
+3 bedrooms 4,488 61.6% 46.2% 38.7%
+
+4 bedrooms 1,228 16.9% 16.4% 17.5%
+
+5 or more 333 4.6% 4.6% 4.9%
+
+## Where ZIP 27525 falls among North Carolina ZIP codes
+
+Each bar counts North Carolina ZIP codes. The purple bar is where ZIP 27525 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 674 North Carolina ZIP codes with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with four or more bedrooms (correlation 0.72). ZIP 27525's median household income is $73,036. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 19.8%. It is 21.4%, close to what you would expect.
+
+↑ Share of homes with four or more bedrooms (4.7% to 56.9%) Median household income ($33,718 to $156,496) → Each dot is one of the North Carolina ZIP codes; 225 of 674 are drawn. The purple dot is ZIP 27525. Two things moving together does not mean one causes the other.
+
+## ZIP 27525's statistical twins
+
+We compared ZIP 27525 with 690 other North Carolina ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 27597.
+
+ZIP code Residents Share of homes with four or more bedrooms
+
+ZIP 27525 17,110 21.4%
+
+ZIP 27597 30,184 20.4%
+
+ZIP 27504 17,079 16.1%
+
+ZIP 27302 35,418 20.7%
+
+ZIP 27546 21,419 24.4%
+
+ZIP 28097 8,303 14.2%
+
+## What else is unusual about ZIP 27525
+
+Measure ZIP 27525 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 72.4% higher than about 99%
+
+Share of homes built since 2010 31.4% higher than about 97%
+
+## Highest and lowest in Franklin County
+
+ZIP code Share of homes with four or more bedrooms
+
+ZIP 27596 29.6%
+
+ZIP 27525 21.4%
+
+ZIP 27549 18.1%
+
+ZIP 27508 12.5%
+
+ZIP 27816 12.3%
+
+5 ZIP codes in Franklin County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/27525](https://www.aptologia.com/us/studies/bedrooms-per-home/27525)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
