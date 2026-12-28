@@ -1,0 +1,118 @@
+---
+title: "Age Distribution in ZIP Code 07421 (Hewitt, NJ): 14.0% Are 65 or Older"
+description: "In ZIP Code 07421 (Hewitt, NJ), 14.0% of residents are 65 or older. That is 3.2 percentage points below the U.S. share (17.2%). It also stands out on…"
+---
+
+# Age Distribution in ZIP Code 07421 (Hewitt, NJ): 14.0% Are 65 or Older
+
+In ZIP Code 07421 (Hewitt, NJ), 14.0% of residents are 65 or older. That is 3.2 percentage points below the U.S. share (17.2%). It also stands out on…
+
+## Age Distribution in ZIP Code 07421 (Hewitt, NJ)
+
+In ZIP Code 07421 (Hewitt, NJ), 14.0% of residents are 65 or older. That is 3.2 percentage points below the U.S. share (17.2%).
+
+It also stands out on “45–54”: 19.2%, against 12.2% nationwide.
+
+ZIP 07421 has the 107th lowest share of 548 New Jersey ZIP codes.
+
+## How it compares
+
+ZIP 07421 14.0% Passaic County 15.9% New Jersey 17.2% United States 17.2%
+
+## The full picture in ZIP 07421
+
+The dark line marks the U.S. share.
+
+Under 18 19.5% 18–24 5.2% 25–34 10.9% 35–44 13.1% 45–54 19.2% 55–64 18.1% 65–74 10.8% 75–84 2.6% 85 and older 0.6% Group Residents Share New Jersey U.S.
+
+Under 18 1,359 19.5% 21.8% 22.0%
+
+18–24 362 5.2% 8.4% 9.1%
+
+25–34 760 10.9% 12.9% 13.7%
+
+35–44 911 13.1% 13.3% 13.2%
+
+45–54 1,340 19.2% 12.9% 12.2%
+
+55–64 1,265 18.1% 13.5% 12.7%
+
+65–74 757 10.8% 10.0% 10.2%
+
+75–84 180 2.6% 5.1% 5.1%
+
+85 and older 43 0.6% 2.1% 1.9%
+
+## Where ZIP 07421 falls among New Jersey ZIP codes
+
+Each bar counts New Jersey ZIP codes. The purple bar is where ZIP 07421 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 367 New Jersey ZIP codes with 1,000 or more residents, those with a higher share of vacant homes kept for seasonal use tend to have a higher share of residents 65 or older (correlation 0.61). ZIP 07421's share of vacant homes kept for seasonal use is 25.7%. Going by that alone, you would expect its share of residents 65 or older to be about 19.7%. It is 14.0%.
+
+↑ Share of residents 65 or older (6.3% to 47.5%) Share of vacant homes kept for seasonal use (0.0% to 96.9%) → Each dot is one of the New Jersey ZIP codes; 184 of 367 are drawn. The purple dot is ZIP 07421. Two things moving together does not mean one causes the other.
+
+## ZIP 07421's statistical twins
+
+We compared ZIP 07421 with 528 other New Jersey ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 07737.
+
+ZIP code Residents Share of residents 65 or older
+
+ZIP 07421 6,977 14.0%
+
+ZIP 07737 3,945 15.6%
+
+ZIP 07718 6,658 13.1%
+
+ZIP 07422 5,280 22.8%
+
+ZIP 08886 6,435 14.1%
+
+ZIP 07419 9,693 22.8%
+
+## What else is unusual about ZIP 07421
+
+Measure ZIP 07421 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 75.5% higher than about 99%
+
+Share of commuters traveling an hour or more 39.2% higher than about 99%
+
+Unemployment rate 12.4% higher than about 96%
+
+Share of households earning $200,000 or more 34.6% higher than about 96%
+
+Share of renters paying $2,000 or more 67.4% higher than about 94%
+
+## Highest and lowest in Passaic County
+
+ZIP code Share of residents 65 or older
+
+ZIP 07465 27.5%
+
+ZIP 07013 26.1%
+
+ZIP 07480 24.2%
+
+ZIP 07435 21.6%
+
+ZIP 07506 20.6%
+
+ZIP 07501 12.1%
+
+ZIP 07502 11.9%
+
+ZIP 07055 10.4%
+
+ZIP 07503 9.9%
+
+ZIP 07522 8.9%
+
+27 ZIP codes in Passaic County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/07421](https://www.aptologia.com/us/studies/age-distribution/07421)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

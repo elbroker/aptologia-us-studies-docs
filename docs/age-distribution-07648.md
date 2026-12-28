@@ -1,0 +1,116 @@
+---
+title: "Age Distribution in ZIP Code 07648 (Norwood, NJ): 22.6% Are 65 or Older"
+description: "In ZIP Code 07648 (Norwood, NJ), 22.6% of residents are 65 or older. That is 5.4 percentage points above the U.S. share (17.2%). It also stands out on"
+---
+
+# Age Distribution in ZIP Code 07648 (Norwood, NJ): 22.6% Are 65 or Older
+
+In ZIP Code 07648 (Norwood, NJ), 22.6% of residents are 65 or older. That is 5.4 percentage points above the U.S. share (17.2%). It also stands out on…
+
+## Age Distribution in ZIP Code 07648 (Norwood, NJ)
+
+In ZIP Code 07648 (Norwood, NJ), 22.6% of residents are 65 or older. That is 5.4 percentage points above the U.S. share (17.2%).
+
+It also stands out on “75–84”: 10.4%, against 5.1% nationwide.
+
+ZIP 07648 has the 109th highest share of 548 New Jersey ZIP codes.
+
+## How it compares
+
+ZIP 07648 22.6% Bergen County 18.2% New Jersey 17.2% United States 17.2%
+
+## The full picture in ZIP 07648
+
+The dark line marks the U.S. share.
+
+Under 18 22.7% 18–24 7.0% 25–34 6.6% 35–44 11.1% 45–54 16.6% 55–64 13.3% 65–74 8.5% 75–84 10.4% 85 and older 3.8% Group Residents Share New Jersey U.S.
+
+Under 18 1,297 22.7% 21.8% 22.0%
+
+18–24 399 7.0% 8.4% 9.1%
+
+25–34 380 6.6% 12.9% 13.7%
+
+35–44 636 11.1% 13.3% 13.2%
+
+45–54 952 16.6% 12.9% 12.2%
+
+55–64 764 13.3% 13.5% 12.7%
+
+65–74 486 8.5% 10.0% 10.2%
+
+75–84 595 10.4% 5.1% 5.1%
+
+85 and older 215 3.8% 2.1% 1.9%
+
+## Where ZIP 07648 falls among New Jersey ZIP codes
+
+Each bar counts New Jersey ZIP codes. The purple bar is where ZIP 07648 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 522 New Jersey ZIP codes with 1,000 or more residents, those with a higher share of homeowners with no mortgage tend to have a higher share of residents 65 or older (correlation 0.47). ZIP 07648's share of homeowners with no mortgage is 36.9%. Going by that alone, you would expect its share of residents 65 or older to be about 18.9%. It is 22.6%.
+
+↑ Share of residents 65 or older (7.8% to 45.7%) Share of homeowners with no mortgage (21.9% to 61.4%) → Each dot is one of the New Jersey ZIP codes; 174 of 522 are drawn. The purple dot is ZIP 07648. Two things moving together does not mean one causes the other.
+
+## ZIP 07648's statistical twins
+
+We compared ZIP 07648 with 528 other New Jersey ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 07045.
+
+ZIP code Residents Share of residents 65 or older
+
+ZIP 07648 5,724 22.6%
+
+ZIP 07045 10,561 22.0%
+
+ZIP 07446 14,805 15.3%
+
+ZIP 07630 7,305 25.1%
+
+ZIP 07076 24,843 17.3%
+
+ZIP 07676 9,323 22.4%
+
+## What else is unusual about ZIP 07648
+
+Measure ZIP 07648 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 74.1% higher than about 99%
+
+Median household income $178,311 higher than about 99%
+
+Share of homes with four or more bedrooms 47.5% higher than about 96%
+
+Share of adults with a bachelor's degree 60.6% higher than about 94%
+
+## Highest and lowest in Bergen County
+
+ZIP code Share of residents 65 or older
+
+ZIP 07620 31.5%
+
+ZIP 07652 26.2%
+
+ZIP 07630 25.1%
+
+ZIP 07024 25.1%
+
+ZIP 07607 23.7%
+
+ZIP 07450 13.9%
+
+ZIP 07073 13.9%
+
+ZIP 07644 13.6%
+
+ZIP 07452 12.4%
+
+ZIP 07022 11.5%
+
+65 ZIP codes in Bergen County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/07648](https://www.aptologia.com/us/studies/age-distribution/07648)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
