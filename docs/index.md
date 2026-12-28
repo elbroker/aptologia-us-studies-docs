@@ -125775,3 +125775,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Age Distribution in ZIP Code 15106 (Carnegie, PA): 23.9% Are 65 or Older](age-distribution-15106.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15106>
 - [Age Distribution in ZIP Code 15110 (Duquesne, PA): 17.0% Are 65 or Older](age-distribution-15110.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15110>
 - [Age Distribution in ZIP Code 15112 (East Pittsburgh, PA)](age-distribution-15112.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15112>
+- [Age Distribution in ZIP Code 15116 (Glenshaw, PA): 25.4% Are 65 or Older](age-distribution-15116.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15116>
+- [Age Distribution in ZIP Code 15120 (Homestead, PA): 21.2% Are 65 or Older](age-distribution-15120.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15120>
+- [Age Distribution in ZIP Code 15122 (West Mifflin, PA): 20.8% Are 65 or Older](age-distribution-15122.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15122>
+- [Age Distribution in ZIP Code 15126 (Imperial, PA): 15.5% Are 65 or Older](age-distribution-15126.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15126>
+- [Age Distribution in ZIP Code 15129 (South Park, PA): 21.5% Are 65 or Older](age-distribution-15129.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15129>
+- [Age Distribution in ZIP Code 15131 (Mckeesport, PA): 34.0% Are 65 or Older](age-distribution-15131.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15131>
+- [Age Distribution in ZIP Code 15132 (Mckeesport, PA): 21.3% Are 65 or Older](age-distribution-15132.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15132>
+- [Age Distribution in ZIP Code 15133 (Mckeesport, PA): 21.0% Are 65 or Older](age-distribution-15133.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15133>
+- [Age Distribution in ZIP Code 15135 (Mckeesport, PA): 18.8% Are 65 or Older](age-distribution-15135.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15135>
+- [Age Distribution in ZIP Code 15136 (Mc Kees Rocks, PA): 21.5% Are 65 or Older](age-distribution-15136.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15136>
+- [Age Distribution in ZIP Code 15137 (North Versailles, PA)](age-distribution-15137.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15137>
+- [Age Distribution in ZIP Code 15139 (Oakmont, PA): 24.4% Are 65 or Older](age-distribution-15139.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15139>
+- [Age Distribution in ZIP Code 15140 (Pitcairn, PA): 17.6% Are 65 or Older](age-distribution-15140.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15140>
+- [Age Distribution in ZIP Code 15142 (Presto, PA): 21.2% Are 65 or Older](age-distribution-15142.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15142>
+- [Age Distribution in ZIP Code 15143 (Sewickley, PA): 23.1% Are 65 or Older](age-distribution-15143.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15143>
+- [Age Distribution in ZIP Code 15144 (Springdale, PA): 27.8% Are 65 or Older](age-distribution-15144.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15144>
+- [Age Distribution in ZIP Code 15145 (Turtle Creek, PA): 27.8% Are 65 or Older](age-distribution-15145.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15145>
+- [Age Distribution in ZIP Code 15146 (Monroeville, PA): 23.3% Are 65 or Older](age-distribution-15146.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15146>
+- [Age Distribution in ZIP Code 15147 (Verona, PA): 29.5% Are 65 or Older](age-distribution-15147.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15147>
+- [Age Distribution in ZIP Code 15148 (Wilmerding, PA): 14.2% Are 65 or Older](age-distribution-15148.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15148>
+- [Age Distribution in ZIP Code 15201 (Pittsburgh, PA): 15.6% Are 65 or Older](age-distribution-15201.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15201>
+- [Age Distribution in ZIP Code 15202 (Pittsburgh, PA): 18.5% Are 65 or Older](age-distribution-15202.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15202>
+- [Age Distribution in ZIP Code 15203 (Pittsburgh, PA): 14.0% Are 65 or Older](age-distribution-15203.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15203>
+- [Age Distribution in ZIP Code 15204 (Pittsburgh, PA): 13.0% Are 65 or Older](age-distribution-15204.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15204>
+- [Age Distribution in ZIP Code 15205 (Pittsburgh, PA): 17.8% Are 65 or Older](age-distribution-15205.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15205>
+- [Age Distribution in ZIP Code 15206 (Pittsburgh, PA): 15.0% Are 65 or Older](age-distribution-15206.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15206>
+- [Age Distribution in ZIP Code 15207 (Pittsburgh, PA): 21.9% Are 65 or Older](age-distribution-15207.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15207>
+- [Age Distribution in ZIP Code 15208 (Pittsburgh, PA): 19.5% Are 65 or Older](age-distribution-15208.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15208>
+- [Age Distribution in ZIP Code 15209 (Pittsburgh, PA): 19.5% Are 65 or Older](age-distribution-15209.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15209>
+- [Age Distribution in ZIP Code 15210 (Pittsburgh, PA): 15.2% Are 65 or Older](age-distribution-15210.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15210>
+- [Age Distribution in ZIP Code 15211 (Pittsburgh, PA): 20.3% Are 65 or Older](age-distribution-15211.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15211>
+- [Age Distribution in ZIP Code 15212 (Pittsburgh, PA): 16.2% Are 65 or Older](age-distribution-15212.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15212>
+- [Age Distribution in ZIP Code 15213 (Pittsburgh, PA): 8.0% Are 65 or Older](age-distribution-15213.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15213>
+- [Age Distribution in ZIP Code 15214 (Pittsburgh, PA): 18.3% Are 65 or Older](age-distribution-15214.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15214>
+- [Age Distribution in ZIP Code 15215 (Pittsburgh, PA): 19.5% Are 65 or Older](age-distribution-15215.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15215>
+- [Age Distribution in ZIP Code 15216 (Pittsburgh, PA): 18.8% Are 65 or Older](age-distribution-15216.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15216>
+- [Age Distribution in ZIP Code 15217 (Pittsburgh, PA): 19.5% Are 65 or Older](age-distribution-15217.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15217>
+- [Age Distribution in ZIP Code 15218 (Pittsburgh, PA): 19.0% Are 65 or Older](age-distribution-15218.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15218>
+- [Age Distribution in ZIP Code 15219 (Pittsburgh, PA): 16.5% Are 65 or Older](age-distribution-15219.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15219>
+- [Age Distribution in ZIP Code 15220 (Pittsburgh, PA): 19.1% Are 65 or Older](age-distribution-15220.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15220>
+- [Age Distribution in ZIP Code 15221 (Pittsburgh, PA): 20.2% Are 65 or Older](age-distribution-15221.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15221>
+- [Age Distribution in ZIP Code 15222 (Pittsburgh, PA): 11.9% Are 65 or Older](age-distribution-15222.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15222>
+- [Age Distribution in ZIP Code 15223 (Pittsburgh, PA): 19.3% Are 65 or Older](age-distribution-15223.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15223>
+- [Age Distribution in ZIP Code 15224 (Pittsburgh, PA): 16.8% Are 65 or Older](age-distribution-15224.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15224>
+- [Age Distribution in ZIP Code 15225 (Pittsburgh, PA): 22.8% Are 65 or Older](age-distribution-15225.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15225>
+- [Age Distribution in ZIP Code 15226 (Pittsburgh, PA): 20.2% Are 65 or Older](age-distribution-15226.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15226>
+- [Age Distribution in ZIP Code 15227 (Pittsburgh, PA): 20.7% Are 65 or Older](age-distribution-15227.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15227>
+- [Age Distribution in ZIP Code 15228 (Pittsburgh, PA): 16.0% Are 65 or Older](age-distribution-15228.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15228>
+- [Age Distribution in ZIP Code 15229 (Pittsburgh, PA): 16.5% Are 65 or Older](age-distribution-15229.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15229>
+- [Age Distribution in ZIP Code 15232 (Pittsburgh, PA): 13.6% Are 65 or Older](age-distribution-15232.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15232>
+- [Age Distribution in ZIP Code 15233 (Pittsburgh, PA): 12.1% Are 65 or Older](age-distribution-15233.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15233>
+- [Age Distribution in ZIP Code 15234 (Pittsburgh, PA): 19.7% Are 65 or Older](age-distribution-15234.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15234>
+- [Age Distribution in ZIP Code 15236 (Pittsburgh, PA): 23.4% Are 65 or Older](age-distribution-15236.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15236>
+- [Age Distribution in ZIP Code 15238 (Pittsburgh, PA): 27.2% Are 65 or Older](age-distribution-15238.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15238>
+- [Age Distribution in ZIP Code 15239 (Pittsburgh, PA): 21.9% Are 65 or Older](age-distribution-15239.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15239>
+- [Age Distribution in ZIP Code 15241 (Pittsburgh, PA): 20.1% Are 65 or Older](age-distribution-15241.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15241>
+- [Age Distribution in ZIP Code 15243 (Pittsburgh, PA): 32.7% Are 65 or Older](age-distribution-15243.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15243>
+- [Age Distribution in ZIP Code 15282 (Pittsburgh, PA): 0.7% Are 65 or Older](age-distribution-15282.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15282>
+- [Age Distribution in ZIP Code 15311 (Amity, PA): 35.1% Are 65 or Older](age-distribution-15311.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15311>
+- [Age Distribution in ZIP Code 15312 (Avella, PA): 19.3% Are 65 or Older](age-distribution-15312.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15312>
+- [Age Distribution in ZIP Code 15314 (Bentleyville, PA): 17.8% Are 65 or Older](age-distribution-15314.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15314>
+- [Age Distribution in ZIP Code 15315 (Bobtown, PA): 11.7% Are 65 or Older](age-distribution-15315.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15315>
+- [Age Distribution in ZIP Code 15320 (Carmichaels, PA): 30.1% Are 65 or Older](age-distribution-15320.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15320>
+- [Age Distribution in ZIP Code 15321 (Cecil, PA): 14.5% Are 65 or Older](age-distribution-15321.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15321>
+- [Age Distribution in ZIP Code 15322 (Clarksville, PA): 18.4% Are 65 or Older](age-distribution-15322.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15322>
+- [Age Distribution in ZIP Code 15323 (Claysville, PA): 21.9% Are 65 or Older](age-distribution-15323.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15323>
+- [Age Distribution in ZIP Code 15324 (Cokeburg, PA): 28.4% Are 65 or Older](age-distribution-15324.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15324>
+- [Age Distribution in ZIP Code 15327 (Dilliner, PA): 23.2% Are 65 or Older](age-distribution-15327.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15327>
+- [Age Distribution in ZIP Code 15329 (Prosperity, PA): 21.5% Are 65 or Older](age-distribution-15329.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15329>
+- [Age Distribution in ZIP Code 15330 (Eighty Four, PA): 28.1% Are 65 or Older](age-distribution-15330.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15330>
+- [Age Distribution in ZIP Code 15331 (Ellsworth, PA): 13.7% Are 65 or Older](age-distribution-15331.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15331>
+- [Age Distribution in ZIP Code 15332 (Finleyville, PA): 27.8% Are 65 or Older](age-distribution-15332.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15332>
+- [Age Distribution in ZIP Code 15333 (Fredericktown, PA): 13.1% Are 65 or Older](age-distribution-15333.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15333>
+- [Age Distribution in ZIP Code 15338 (Greensboro, PA): 19.8% Are 65 or Older](age-distribution-15338.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15338>
+- [Age Distribution in ZIP Code 15340 (Hickory, PA): 26.0% Are 65 or Older](age-distribution-15340.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15340>
+- [Age Distribution in ZIP Code 15341 (Holbrook, PA): 15.8% Are 65 or Older](age-distribution-15341.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15341>
+- [Age Distribution in ZIP Code 15342 (Houston, PA): 22.2% Are 65 or Older](age-distribution-15342.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15342>
+- [Age Distribution in ZIP Code 15344 (Jefferson, PA): 18.6% Are 65 or Older](age-distribution-15344.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15344>
+- [Age Distribution in ZIP Code 15345 (Marianna, PA): 19.3% Are 65 or Older](age-distribution-15345.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15345>
+- [Age Distribution in ZIP Code 15346 (Mather, PA): 23.6% Are 65 or Older](age-distribution-15346.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15346>
+- [Age Distribution in ZIP Code 15349 (Mount Morris, PA): 20.3% Are 65 or Older](age-distribution-15349.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15349>
+- [Age Distribution in ZIP Code 15351 (Nemacolin, PA): 11.5% Are 65 or Older](age-distribution-15351.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15351>
+- [Age Distribution in ZIP Code 15352 (New Freeport, PA): 16.2% Are 65 or Older](age-distribution-15352.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15352>
+- [Age Distribution in ZIP Code 15357 (Rices Landing, PA): 28.1% Are 65 or Older](age-distribution-15357.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15357>
+- [Age Distribution in ZIP Code 15358 (Richeyville, PA): 18.5% Are 65 or Older](age-distribution-15358.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15358>
+- [Age Distribution in ZIP Code 15360 (Scenery Hill, PA): 24.2% Are 65 or Older](age-distribution-15360.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15360>
+- [Age Distribution in ZIP Code 15362 (Spraggs, PA): 17.1% Are 65 or Older](age-distribution-15362.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15362>
+- [Age Distribution in ZIP Code 15363 (Strabane, PA): 28.3% Are 65 or Older](age-distribution-15363.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15363>
+- [Age Distribution in ZIP Code 15364 (Sycamore, PA): 22.0% Are 65 or Older](age-distribution-15364.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15364>
+- [Age Distribution in ZIP Code 15366 (Van Voorhis, PA): 58.9% Are 65 or Older](age-distribution-15366.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15366>
+- [Age Distribution in ZIP Code 15367 (Venetia, PA): 12.0% Are 65 or Older](age-distribution-15367.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15367>
+- [Age Distribution in ZIP Code 15370 (Waynesburg, PA): 19.5% Are 65 or Older](age-distribution-15370.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15370>
+- [Age Distribution in ZIP Code 15376 (West Alexander, PA): 21.9% Are 65 or Older](age-distribution-15376.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15376>
+- [Age Distribution in ZIP Code 15377 (West Finley, PA): 17.3% Are 65 or Older](age-distribution-15377.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15377>
+- [Age Distribution in ZIP Code 15380 (Wind Ridge, PA): 15.8% Are 65 or Older](age-distribution-15380.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15380>
+- [Age Distribution in ZIP Code 15401 (Uniontown, PA): 23.4% Are 65 or Older](age-distribution-15401.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15401>
+- [Age Distribution in ZIP Code 15410 (Adah, PA): 13.2% Are 65 or Older](age-distribution-15410.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15410>
+- [Age Distribution in ZIP Code 15411 (Addison, PA): 21.0% Are 65 or Older](age-distribution-15411.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15411>
+- [Age Distribution in ZIP Code 15413 (Allison, PA): 23.4% Are 65 or Older](age-distribution-15413.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15413>
+- [Age Distribution in ZIP Code 15416 (Brownfield, PA): 20.3% Are 65 or Older](age-distribution-15416.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15416>
+- [Age Distribution in ZIP Code 15417 (Brownsville, PA): 20.2% Are 65 or Older](age-distribution-15417.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15417>
+- [Age Distribution in ZIP Code 15419 (California, PA): 14.0% Are 65 or Older](age-distribution-15419.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15419>
+- [Age Distribution in ZIP Code 15423 (Coal Center, PA): 21.5% Are 65 or Older](age-distribution-15423.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15423>
+- [Age Distribution in ZIP Code 15424 (Confluence, PA): 25.8% Are 65 or Older](age-distribution-15424.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15424>
+- [Age Distribution in ZIP Code 15425 (Connellsville, PA): 22.8% Are 65 or Older](age-distribution-15425.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15425>
+- [Age Distribution in ZIP Code 15427 (Daisytown, PA): 29.4% Are 65 or Older](age-distribution-15427.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15427>
+- [Age Distribution in ZIP Code 15428 (Dawson, PA): 17.1% Are 65 or Older](age-distribution-15428.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15428>
+- [Age Distribution in ZIP Code 15429 (Denbo, PA): 17.8% Are 65 or Older](age-distribution-15429.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15429>
+- [Age Distribution in ZIP Code 15431 (Dunbar, PA): 17.5% Are 65 or Older](age-distribution-15431.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15431>
+- [Age Distribution in ZIP Code 15433 (East Millsboro, PA): 46.0% Are 65 or Older](age-distribution-15433.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15433>
+- [Age Distribution in ZIP Code 15436 (Fairchance, PA): 28.7% Are 65 or Older](age-distribution-15436.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15436>
+- [Age Distribution in ZIP Code 15437 (Farmington, PA): 21.9% Are 65 or Older](age-distribution-15437.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15437>
+- [Age Distribution in ZIP Code 15438 (Fayette City, PA): 23.0% Are 65 or Older](age-distribution-15438.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15438>
+- [Age Distribution in ZIP Code 15442 (Grindstone, PA): 22.1% Are 65 or Older](age-distribution-15442.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15442>
+- [Age Distribution in ZIP Code 15444 (Hiller, PA): 10.2% Are 65 or Older](age-distribution-15444.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15444>
+- [Age Distribution in ZIP Code 15445 (Hopwood, PA): 34.8% Are 65 or Older](age-distribution-15445.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15445>
+- [Age Distribution in ZIP Code 15449 (Keisterville, PA): 22.3% Are 65 or Older](age-distribution-15449.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15449>
+- [Age Distribution in ZIP Code 15450 (La Belle, PA): 5.7% Are 65 or Older](age-distribution-15450.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15450>
+- [Age Distribution in ZIP Code 15451 (Lake Lynn, PA): 14.4% Are 65 or Older](age-distribution-15451.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15451>
+- [Age Distribution in ZIP Code 15456 (Lemont Furnace, PA): 26.0% Are 65 or Older](age-distribution-15456.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15456>
+- [Age Distribution in ZIP Code 15458 (Mc Clellandtown, PA)](age-distribution-15458.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15458>
+- [Age Distribution in ZIP Code 15459 (Markleysburg, PA): 18.6% Are 65 or Older](age-distribution-15459.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15459>
+- [Age Distribution in ZIP Code 15461 (Masontown, PA): 17.8% Are 65 or Older](age-distribution-15461.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15461>
+- [Age Distribution in ZIP Code 15464 (Mill Run, PA): 14.8% Are 65 or Older](age-distribution-15464.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15464>
+- [Age Distribution in ZIP Code 15465 (Mount Braddock, PA): 38.2% Are 65 or Older](age-distribution-15465.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15465>
+- [Age Distribution in ZIP Code 15468 (New Salem, PA): 25.4% Are 65 or Older](age-distribution-15468.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15468>
+- [Age Distribution in ZIP Code 15469 (Normalville, PA): 37.7% Are 65 or Older](age-distribution-15469.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15469>
+- [Age Distribution in ZIP Code 15470 (Ohiopyle, PA): 30.9% Are 65 or Older](age-distribution-15470.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15470>
+- [Age Distribution in ZIP Code 15473 (Perryopolis, PA): 31.3% Are 65 or Older](age-distribution-15473.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15473>
+- [Age Distribution in ZIP Code 15474 (Point Marion, PA): 16.7% Are 65 or Older](age-distribution-15474.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15474>
+- [Age Distribution in ZIP Code 15475 (Republic, PA): 21.0% Are 65 or Older](age-distribution-15475.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15475>
+- [Age Distribution in ZIP Code 15477 (Roscoe, PA): 15.6% Are 65 or Older](age-distribution-15477.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15477>
+- [Age Distribution in ZIP Code 15478 (Smithfield, PA): 20.4% Are 65 or Older](age-distribution-15478.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15478>
+- [Age Distribution in ZIP Code 15479 (Smithton, PA): 17.5% Are 65 or Older](age-distribution-15479.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15479>
+- [Age Distribution in ZIP Code 15480 (Smock, PA): 27.3% Are 65 or Older](age-distribution-15480.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15480>
+- [Age Distribution in ZIP Code 15484 (Uledi, PA): 2.1% Are 65 or Older](age-distribution-15484.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15484>
+- [Age Distribution in ZIP Code 15486 (Vanderbilt, PA): 22.3% Are 65 or Older](age-distribution-15486.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15486>
+- [Age Distribution in ZIP Code 15490 (White, PA): 29.6% Are 65 or Older](age-distribution-15490.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15490>
+- [Age Distribution in ZIP Code 15501 (Somerset, PA): 24.5% Are 65 or Older](age-distribution-15501.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15501>
+- [Age Distribution in ZIP Code 15510 (Somerset, PA): 5.5% Are 65 or Older](age-distribution-15510.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15510>
+- [Age Distribution in ZIP Code 15521 (Alum Bank, PA): 27.2% Are 65 or Older](age-distribution-15521.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15521>
+- [Age Distribution in ZIP Code 15522 (Bedford, PA): 26.0% Are 65 or Older](age-distribution-15522.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15522>
+- [Age Distribution in ZIP Code 15530 (Berlin, PA): 26.8% Are 65 or Older](age-distribution-15530.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15530>
+- [Age Distribution in ZIP Code 15531 (Boswell, PA): 21.0% Are 65 or Older](age-distribution-15531.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15531>
+- [Age Distribution in ZIP Code 15533 (Breezewood, PA): 15.1% Are 65 or Older](age-distribution-15533.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15533>
+- [Age Distribution in ZIP Code 15534 (Buffalo Mills, PA): 36.2% Are 65 or Older](age-distribution-15534.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15534>
+- [Age Distribution in ZIP Code 15535 (Clearville, PA): 21.5% Are 65 or Older](age-distribution-15535.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15535>
+- [Age Distribution in ZIP Code 15537 (Everett, PA): 24.6% Are 65 or Older](age-distribution-15537.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15537>
+- [Age Distribution in ZIP Code 15538 (Fairhope, PA): 23.4% Are 65 or Older](age-distribution-15538.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15538>
+- [Age Distribution in ZIP Code 15541 (Friedens, PA): 21.6% Are 65 or Older](age-distribution-15541.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15541>
+- [Age Distribution in ZIP Code 15542 (Garrett, PA): 20.0% Are 65 or Older](age-distribution-15542.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15542>
+- [Age Distribution in ZIP Code 15545 (Hyndman, PA): 22.1% Are 65 or Older](age-distribution-15545.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15545>
+- [Age Distribution in ZIP Code 15547 (Jennerstown, PA): 20.2% Are 65 or Older](age-distribution-15547.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15547>
+- [Age Distribution in ZIP Code 15550 (Manns Choice, PA): 21.8% Are 65 or Older](age-distribution-15550.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15550>
+- [Age Distribution in ZIP Code 15551 (Markleton, PA): 29.2% Are 65 or Older](age-distribution-15551.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15551>
+- [Age Distribution in ZIP Code 15552 (Meyersdale, PA): 22.7% Are 65 or Older](age-distribution-15552.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15552>
+- [Age Distribution in ZIP Code 15554 (New Paris, PA): 31.7% Are 65 or Older](age-distribution-15554.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15554>
+- [Age Distribution in ZIP Code 15557 (Rockwood, PA): 23.4% Are 65 or Older](age-distribution-15557.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15557>
+- [Age Distribution in ZIP Code 15558 (Salisbury, PA): 15.3% Are 65 or Older](age-distribution-15558.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15558>
+- [Age Distribution in ZIP Code 15559 (Schellsburg, PA): 22.3% Are 65 or Older](age-distribution-15559.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15559>
+- [Age Distribution in ZIP Code 15563 (Stoystown, PA): 24.2% Are 65 or Older](age-distribution-15563.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15563>
+- [Age Distribution in ZIP Code 15610 (Acme, PA): 21.6% Are 65 or Older](age-distribution-15610.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15610>
+- [Age Distribution in ZIP Code 15613 (Apollo, PA): 28.6% Are 65 or Older](age-distribution-15613.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15613>
+- [Age Distribution in ZIP Code 15618 (Avonmore, PA): 31.6% Are 65 or Older](age-distribution-15618.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15618>
+- [Age Distribution in ZIP Code 15620 (Bradenville, PA): 18.1% Are 65 or Older](age-distribution-15620.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15620>
+- [Age Distribution in ZIP Code 15622 (Champion, PA): 56.2% Are 65 or Older](age-distribution-15622.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15622>
+- [Age Distribution in ZIP Code 15623 (Claridge, PA): 16.3% Are 65 or Older](age-distribution-15623.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15623>
+- [Age Distribution in ZIP Code 15626 (Delmont, PA): 33.5% Are 65 or Older](age-distribution-15626.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15626>
+- [Age Distribution in ZIP Code 15627 (Derry, PA): 24.9% Are 65 or Older](age-distribution-15627.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15627>
+- [Age Distribution in ZIP Code 15629 (East Vandergrift, PA)](age-distribution-15629.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15629>
+- [Age Distribution in ZIP Code 15631 (Everson, PA): 16.1% Are 65 or Older](age-distribution-15631.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15631>
+- [Age Distribution in ZIP Code 15632 (Export, PA): 23.6% Are 65 or Older](age-distribution-15632.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15632>
+- [Age Distribution in ZIP Code 15633 (Forbes Road, PA): 22.6% Are 65 or Older](age-distribution-15633.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15633>
+- [Age Distribution in ZIP Code 15636 (Harrison City, PA): 16.7% Are 65 or Older](age-distribution-15636.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15636>
+- [Age Distribution in ZIP Code 15637 (Herminie, PA): 23.8% Are 65 or Older](age-distribution-15637.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15637>
+- [Age Distribution in ZIP Code 15639 (Hunker, PA): 18.4% Are 65 or Older](age-distribution-15639.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15639>
+- [Age Distribution in ZIP Code 15644 (Jeannette, PA): 24.6% Are 65 or Older](age-distribution-15644.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15644>
+- [Age Distribution in ZIP Code 15650 (Latrobe, PA): 24.9% Are 65 or Older](age-distribution-15650.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15650>
+- [Age Distribution in ZIP Code 15656 (Leechburg, PA): 23.0% Are 65 or Older](age-distribution-15656.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15656>
+- [Age Distribution in ZIP Code 15658 (Ligonier, PA): 32.1% Are 65 or Older](age-distribution-15658.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15658>
+- [Age Distribution in ZIP Code 15661 (Loyalhanna, PA): 21.1% Are 65 or Older](age-distribution-15661.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15661>
+- [Age Distribution in ZIP Code 15662 (Luxor, PA): 3.4% Are 65 or Older](age-distribution-15662.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15662>
+- [Age Distribution in ZIP Code 15665 (Manor, PA): 15.5% Are 65 or Older](age-distribution-15665.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15665>
+- [Age Distribution in ZIP Code 15666 (Mount Pleasant, PA): 23.7% Are 65 or Older](age-distribution-15666.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15666>
+- [Age Distribution in ZIP Code 15668 (Murrysville, PA): 31.6% Are 65 or Older](age-distribution-15668.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15668>
+- [Age Distribution in ZIP Code 15670 (New Alexandria, PA): 19.2% Are 65 or Older](age-distribution-15670.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15670>
+- [Age Distribution in ZIP Code 15671 (New Derry, PA): 14.6% Are 65 or Older](age-distribution-15671.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15671>
+- [Age Distribution in ZIP Code 15672 (New Stanton, PA): 22.0% Are 65 or Older](age-distribution-15672.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15672>
+- [Age Distribution in ZIP Code 15673 (North Apollo, PA): 28.2% Are 65 or Older](age-distribution-15673.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15673>
+- [Age Distribution in ZIP Code 15675 (Penn, PA): 12.9% Are 65 or Older](age-distribution-15675.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15675>
+- [Age Distribution in ZIP Code 15676 (Pleasant Unity, PA): 34.9% Are 65 or Older](age-distribution-15676.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15676>
+- [Age Distribution in ZIP Code 15677 (Rector, PA): 42.8% Are 65 or Older](age-distribution-15677.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15677>
+- [Age Distribution in ZIP Code 15679 (Ruffs Dale, PA): 32.7% Are 65 or Older](age-distribution-15679.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15679>
+- [Age Distribution in ZIP Code 15681 (Saltsburg, PA): 21.5% Are 65 or Older](age-distribution-15681.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15681>
+- [Age Distribution in ZIP Code 15683 (Scottdale, PA): 25.2% Are 65 or Older](age-distribution-15683.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15683>
+- [Age Distribution in ZIP Code 15686 (Spring Church, PA): 27.8% Are 65 or Older](age-distribution-15686.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15686>
+- [Age Distribution in ZIP Code 15687 (Stahlstown, PA): 28.7% Are 65 or Older](age-distribution-15687.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15687>
+- [Age Distribution in ZIP Code 15688 (Tarrs, PA): 22.5% Are 65 or Older](age-distribution-15688.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15688>
+- [Age Distribution in ZIP Code 15690 (Vandergrift, PA): 19.3% Are 65 or Older](age-distribution-15690.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15690>
+- [Age Distribution in ZIP Code 15692 (Westmoreland City, PA)](age-distribution-15692.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15692>
+- [Age Distribution in ZIP Code 15697 (Youngwood, PA): 25.1% Are 65 or Older](age-distribution-15697.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15697>
+- [Age Distribution in ZIP Code 15698 (Yukon, PA): 10.9% Are 65 or Older](age-distribution-15698.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15698>
+- [Age Distribution in ZIP Code 15701 (Indiana, PA): 21.9% Are 65 or Older](age-distribution-15701.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15701>
+- [Age Distribution in ZIP Code 15705 (Indiana, PA): 0.0% Are 65 or Older](age-distribution-15705.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15705>
+- [Age Distribution in ZIP Code 15714 (Northern Cambria, PA)](age-distribution-15714.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15714>
+- [Age Distribution in ZIP Code 15715 (Big Run, PA): 16.2% Are 65 or Older](age-distribution-15715.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15715>
+- [Age Distribution in ZIP Code 15717 (Blairsville, PA): 23.3% Are 65 or Older](age-distribution-15717.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15717>
+- [Age Distribution in ZIP Code 15722 (Carrolltown, PA): 24.6% Are 65 or Older](age-distribution-15722.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15722>
+- [Age Distribution in ZIP Code 15724 (Cherry Tree, PA): 22.8% Are 65 or Older](age-distribution-15724.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15724>
+- [Age Distribution in ZIP Code 15725 (Clarksburg, PA): 27.4% Are 65 or Older](age-distribution-15725.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15725>
+- [Age Distribution in ZIP Code 15728 (Clymer, PA): 19.4% Are 65 or Older](age-distribution-15728.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15728>
+- [Age Distribution in ZIP Code 15729 (Commodore, PA): 23.6% Are 65 or Older](age-distribution-15729.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15729>
+- [Age Distribution in ZIP Code 15732 (Creekside, PA): 18.1% Are 65 or Older](age-distribution-15732.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15732>
+- [Age Distribution in ZIP Code 15742 (Glen Campbell, PA): 20.7% Are 65 or Older](age-distribution-15742.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15742>
+- [Age Distribution in ZIP Code 15747 (Home, PA): 20.0% Are 65 or Older](age-distribution-15747.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15747>
+- [Age Distribution in ZIP Code 15748 (Homer City, PA): 22.0% Are 65 or Older](age-distribution-15748.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15748>
+- [Age Distribution in ZIP Code 15757 (Mahaffey, PA): 30.7% Are 65 or Older](age-distribution-15757.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15757>
+- [Age Distribution in ZIP Code 15759 (Marion Center, PA): 19.5% Are 65 or Older](age-distribution-15759.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15759>
+- [Age Distribution in ZIP Code 15762 (Nicktown, PA): 21.0% Are 65 or Older](age-distribution-15762.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15762>
+- [Age Distribution in ZIP Code 15765 (Penn Run, PA): 24.0% Are 65 or Older](age-distribution-15765.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15765>
+- [Age Distribution in ZIP Code 15767 (Punxsutawney, PA): 23.7% Are 65 or Older](age-distribution-15767.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15767>
+- [Age Distribution in ZIP Code 15771 (Rochester Mills, PA)](age-distribution-15771.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15771>
+- [Age Distribution in ZIP Code 15772 (Rossiter, PA): 17.2% Are 65 or Older](age-distribution-15772.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15772>
+- [Age Distribution in ZIP Code 15774 (Shelocta, PA): 22.5% Are 65 or Older](age-distribution-15774.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15774>
+- [Age Distribution in ZIP Code 15775 (Spangler, PA): 23.0% Are 65 or Older](age-distribution-15775.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15775>
+- [Age Distribution in ZIP Code 15779 (Torrance, PA): 2.9% Are 65 or Older](age-distribution-15779.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15779>
+- [Age Distribution in ZIP Code 15801 (Du Bois, PA): 24.2% Are 65 or Older](age-distribution-15801.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15801>
+- [Age Distribution in ZIP Code 15823 (Brockport, PA): 26.7% Are 65 or Older](age-distribution-15823.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15823>
+- [Age Distribution in ZIP Code 15824 (Brockway, PA): 20.0% Are 65 or Older](age-distribution-15824.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15824>
+- [Age Distribution in ZIP Code 15825 (Brookville, PA): 23.8% Are 65 or Older](age-distribution-15825.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15825>
+- [Age Distribution in ZIP Code 15829 (Corsica, PA): 21.7% Are 65 or Older](age-distribution-15829.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15829>
+- [Age Distribution in ZIP Code 15834 (Emporium, PA): 28.4% Are 65 or Older](age-distribution-15834.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15834>
+- [Age Distribution in ZIP Code 15840 (Falls Creek, PA): 22.3% Are 65 or Older](age-distribution-15840.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15840>
+- [Age Distribution in ZIP Code 15845 (Johnsonburg, PA): 22.2% Are 65 or Older](age-distribution-15845.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15845>
+- [Age Distribution in ZIP Code 15846 (Kersey, PA): 22.4% Are 65 or Older](age-distribution-15846.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15846>
+- [Age Distribution in ZIP Code 15848 (Luthersburg, PA): 21.6% Are 65 or Older](age-distribution-15848.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15848>
+- [Age Distribution in ZIP Code 15849 (Penfield, PA): 26.3% Are 65 or Older](age-distribution-15849.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15849>
+- [Age Distribution in ZIP Code 15851 (Reynoldsville, PA): 16.9% Are 65 or Older](age-distribution-15851.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15851>
+- [Age Distribution in ZIP Code 15853 (Ridgway, PA): 21.2% Are 65 or Older](age-distribution-15853.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15853>
+- [Age Distribution in ZIP Code 15856 (Rockton, PA): 26.2% Are 65 or Older](age-distribution-15856.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15856>
+- [Age Distribution in ZIP Code 15857 (Saint Marys, PA): 26.4% Are 65 or Older](age-distribution-15857.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15857>
+- [Age Distribution in ZIP Code 15860 (Sigel, PA): 28.2% Are 65 or Older](age-distribution-15860.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15860>
+- [Age Distribution in ZIP Code 15864 (Summerville, PA): 24.9% Are 65 or Older](age-distribution-15864.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15864>
+- [Age Distribution in ZIP Code 15865 (Sykesville, PA): 22.8% Are 65 or Older](age-distribution-15865.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15865>
+- [Age Distribution in ZIP Code 15868 (Weedville, PA): 21.5% Are 65 or Older](age-distribution-15868.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15868>
+- [Age Distribution in ZIP Code 15870 (Wilcox, PA): 26.3% Are 65 or Older](age-distribution-15870.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15870>
+- [Age Distribution in ZIP Code 15901 (Johnstown, PA): 23.2% Are 65 or Older](age-distribution-15901.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15901>
+- [Age Distribution in ZIP Code 15902 (Johnstown, PA): 21.0% Are 65 or Older](age-distribution-15902.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15902>
+- [Age Distribution in ZIP Code 15904 (Johnstown, PA): 26.9% Are 65 or Older](age-distribution-15904.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15904>
+- [Age Distribution in ZIP Code 15905 (Johnstown, PA): 26.8% Are 65 or Older](age-distribution-15905.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15905>
+- [Age Distribution in ZIP Code 15906 (Johnstown, PA): 21.5% Are 65 or Older](age-distribution-15906.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15906>
+- [Age Distribution in ZIP Code 15909 (Johnstown, PA): 24.5% Are 65 or Older](age-distribution-15909.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15909>
+- [Age Distribution in ZIP Code 15920 (Armagh, PA): 38.3% Are 65 or Older](age-distribution-15920.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15920>
+- [Age Distribution in ZIP Code 15923 (Bolivar, PA): 21.5% Are 65 or Older](age-distribution-15923.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15923>
+- [Age Distribution in ZIP Code 15924 (Cairnbrook, PA): 20.4% Are 65 or Older](age-distribution-15924.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15924>
+- [Age Distribution in ZIP Code 15926 (Central City, PA): 24.5% Are 65 or Older](age-distribution-15926.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15926>
+- [Age Distribution in ZIP Code 15927 (Colver, PA): 15.6% Are 65 or Older](age-distribution-15927.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15927>
+- [Age Distribution in ZIP Code 15928 (Davidsville, PA): 35.4% Are 65 or Older](age-distribution-15928.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15928>
+- [Age Distribution in ZIP Code 15931 (Ebensburg, PA): 33.4% Are 65 or Older](age-distribution-15931.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15931>
+- [Age Distribution in ZIP Code 15935 (Hollsopple, PA): 24.1% Are 65 or Older](age-distribution-15935.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15935>
+- [Age Distribution in ZIP Code 15936 (Hooversville, PA): 25.9% Are 65 or Older](age-distribution-15936.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15936>
+- [Age Distribution in ZIP Code 15937 (Jerome, PA): 37.9% Are 65 or Older](age-distribution-15937.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15937>
+- [Age Distribution in ZIP Code 15938 (Lilly, PA): 23.2% Are 65 or Older](age-distribution-15938.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15938>
+- [Age Distribution in ZIP Code 15940 (Loretto, PA): 10.7% Are 65 or Older](age-distribution-15940.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15940>
+- [Age Distribution in ZIP Code 15942 (Mineral Point, PA): 18.6% Are 65 or Older](age-distribution-15942.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15942>
+- [Age Distribution in ZIP Code 15943 (Nanty Glo, PA): 23.0% Are 65 or Older](age-distribution-15943.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15943>
+- [Age Distribution in ZIP Code 15944 (New Florence, PA): 23.8% Are 65 or Older](age-distribution-15944.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15944>
+- [Age Distribution in ZIP Code 15946 (Portage, PA): 28.3% Are 65 or Older](age-distribution-15946.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15946>
+- [Age Distribution in ZIP Code 15949 (Robinson, PA): 18.3% Are 65 or Older](age-distribution-15949.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15949>
+- [Age Distribution in ZIP Code 15951 (Saint Michael, PA): 29.1% Are 65 or Older](age-distribution-15951.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15951>
+- [Age Distribution in ZIP Code 15952 (Salix, PA): 19.9% Are 65 or Older](age-distribution-15952.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15952>
+- [Age Distribution in ZIP Code 15954 (Seward, PA): 28.8% Are 65 or Older](age-distribution-15954.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15954>
+- [Age Distribution in ZIP Code 15955 (Sidman, PA): 24.7% Are 65 or Older](age-distribution-15955.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15955>
+- [Age Distribution in ZIP Code 15956 (South Fork, PA): 24.8% Are 65 or Older](age-distribution-15956.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15956>
+- [Age Distribution in ZIP Code 15958 (Summerhill, PA): 20.4% Are 65 or Older](age-distribution-15958.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15958>
+- [Age Distribution in ZIP Code 15961 (Vintondale, PA): 20.3% Are 65 or Older](age-distribution-15961.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15961>
+- [Age Distribution in ZIP Code 15963 (Windber, PA): 24.8% Are 65 or Older](age-distribution-15963.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15963>
+- [Age Distribution in ZIP Code 16002 (Butler, PA): 24.9% Are 65 or Older](age-distribution-16002.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16002>
+- [Age Distribution in ZIP Code 16020 (Boyers, PA): 20.3% Are 65 or Older](age-distribution-16020.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16020>
+- [Age Distribution in ZIP Code 16023 (Cabot, PA): 27.7% Are 65 or Older](age-distribution-16023.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16023>
+- [Age Distribution in ZIP Code 16025 (Chicora, PA): 26.8% Are 65 or Older](age-distribution-16025.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16025>
+- [Age Distribution in ZIP Code 16028 (East Brady, PA): 21.7% Are 65 or Older](age-distribution-16028.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16028>
+- [Age Distribution in ZIP Code 16029 (East Butler, PA): 8.3% Are 65 or Older](age-distribution-16029.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16029>
+- [Age Distribution in ZIP Code 16033 (Evans City, PA): 15.8% Are 65 or Older](age-distribution-16033.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16033>
+- [Age Distribution in ZIP Code 16034 (Fenelton, PA): 23.6% Are 65 or Older](age-distribution-16034.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16034>
+- [Age Distribution in ZIP Code 16037 (Harmony, PA): 26.3% Are 65 or Older](age-distribution-16037.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16037>
+- [Age Distribution in ZIP Code 16038 (Harrisville, PA): 24.1% Are 65 or Older](age-distribution-16038.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16038>
+- [Age Distribution in ZIP Code 16040 (Hilliards, PA): 12.9% Are 65 or Older](age-distribution-16040.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16040>
+- [Age Distribution in ZIP Code 16041 (Karns City, PA): 23.9% Are 65 or Older](age-distribution-16041.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16041>
+- [Age Distribution in ZIP Code 16045 (Lyndora, PA): 19.4% Are 65 or Older](age-distribution-16045.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16045>
+- [Age Distribution in ZIP Code 16046 (Mars, PA): 14.9% Are 65 or Older](age-distribution-16046.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16046>
+- [Age Distribution in ZIP Code 16049 (Parker, PA): 26.1% Are 65 or Older](age-distribution-16049.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16049>
+- [Age Distribution in ZIP Code 16050 (Petrolia, PA): 21.7% Are 65 or Older](age-distribution-16050.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16050>
+- [Age Distribution in ZIP Code 16051 (Portersville, PA): 19.7% Are 65 or Older](age-distribution-16051.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16051>
+- [Age Distribution in ZIP Code 16052 (Prospect, PA): 21.0% Are 65 or Older](age-distribution-16052.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16052>
+- [Age Distribution in ZIP Code 16053 (Renfrew, PA): 34.1% Are 65 or Older](age-distribution-16053.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16053>
+- [Age Distribution in ZIP Code 16055 (Sarver, PA): 27.2% Are 65 or Older](age-distribution-16055.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16055>
+- [Age Distribution in ZIP Code 16056 (Saxonburg, PA): 24.4% Are 65 or Older](age-distribution-16056.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16056>
+- [Age Distribution in ZIP Code 16057 (Slippery Rock, PA): 13.9% Are 65 or Older](age-distribution-16057.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16057>
+- [Age Distribution in ZIP Code 16059 (Valencia, PA): 21.5% Are 65 or Older](age-distribution-16059.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16059>
+- [Age Distribution in ZIP Code 16061 (West Sunbury, PA): 18.5% Are 65 or Older](age-distribution-16061.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16061>
+- [Age Distribution in ZIP Code 16063 (Zelienople, PA): 23.0% Are 65 or Older](age-distribution-16063.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16063>
+- [Age Distribution in ZIP Code 16101 (New Castle, PA): 22.7% Are 65 or Older](age-distribution-16101.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16101>
+- [Age Distribution in ZIP Code 16102 (New Castle, PA): 22.0% Are 65 or Older](age-distribution-16102.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16102>
+- [Age Distribution in ZIP Code 16105 (New Castle, PA): 26.5% Are 65 or Older](age-distribution-16105.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16105>
+- [Age Distribution in ZIP Code 16111 (Atlantic, PA): 20.3% Are 65 or Older](age-distribution-16111.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16111>
+- [Age Distribution in ZIP Code 16112 (Bessemer, PA): 15.2% Are 65 or Older](age-distribution-16112.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16112>
+- [Age Distribution in ZIP Code 16114 (Clarks Mills, PA): 24.9% Are 65 or Older](age-distribution-16114.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16114>
+- [Age Distribution in ZIP Code 16115 (Darlington, PA): 23.4% Are 65 or Older](age-distribution-16115.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16115>
+- [Age Distribution in ZIP Code 16116 (Edinburg, PA): 35.8% Are 65 or Older](age-distribution-16116.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16116>
+- [Age Distribution in ZIP Code 16117 (Ellwood City, PA): 23.5% Are 65 or Older](age-distribution-16117.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16117>
+- [Age Distribution in ZIP Code 16120 (Enon Valley, PA): 27.6% Are 65 or Older](age-distribution-16120.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16120>
+- [Age Distribution in ZIP Code 16121 (Farrell, PA): 23.3% Are 65 or Older](age-distribution-16121.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16121>
+- [Age Distribution in ZIP Code 16123 (Fombell, PA): 17.2% Are 65 or Older](age-distribution-16123.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16123>
+- [Age Distribution in ZIP Code 16124 (Fredonia, PA): 23.3% Are 65 or Older](age-distribution-16124.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16124>
+- [Age Distribution in ZIP Code 16125 (Greenville, PA): 25.2% Are 65 or Older](age-distribution-16125.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16125>
+- [Age Distribution in ZIP Code 16127 (Grove City, PA): 18.5% Are 65 or Older](age-distribution-16127.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16127>
+- [Age Distribution in ZIP Code 16130 (Hadley, PA): 29.3% Are 65 or Older](age-distribution-16130.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16130>
+- [Age Distribution in ZIP Code 16131 (Hartstown, PA): 25.5% Are 65 or Older](age-distribution-16131.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16131>
+- [Age Distribution in ZIP Code 16133 (Jackson Center, PA): 21.0% Are 65 or Older](age-distribution-16133.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16133>
+- [Age Distribution in ZIP Code 16134 (Jamestown, PA): 27.2% Are 65 or Older](age-distribution-16134.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16134>
+- [Age Distribution in ZIP Code 16136 (Koppel, PA): 16.4% Are 65 or Older](age-distribution-16136.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16136>
+- [Age Distribution in ZIP Code 16137 (Mercer, PA): 20.3% Are 65 or Older](age-distribution-16137.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16137>
+- [Age Distribution in ZIP Code 16141 (New Galilee, PA): 22.0% Are 65 or Older](age-distribution-16141.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16141>
+- [Age Distribution in ZIP Code 16142 (New Wilmington, PA): 20.2% Are 65 or Older](age-distribution-16142.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16142>
+- [Age Distribution in ZIP Code 16143 (Pulaski, PA): 22.5% Are 65 or Older](age-distribution-16143.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16143>
+- [Age Distribution in ZIP Code 16145 (Sandy Lake, PA): 24.6% Are 65 or Older](age-distribution-16145.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16145>
+- [Age Distribution in ZIP Code 16146 (Sharon, PA): 18.3% Are 65 or Older](age-distribution-16146.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16146>
+- [Age Distribution in ZIP Code 16148 (Hermitage, PA): 28.4% Are 65 or Older](age-distribution-16148.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16148>
+- [Age Distribution in ZIP Code 16150 (Sharpsville, PA): 23.7% Are 65 or Older](age-distribution-16150.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16150>
+- [Age Distribution in ZIP Code 16153 (Stoneboro, PA): 20.8% Are 65 or Older](age-distribution-16153.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16153>
+- [Age Distribution in ZIP Code 16154 (Transfer, PA): 26.1% Are 65 or Older](age-distribution-16154.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16154>
+- [Age Distribution in ZIP Code 16156 (Volant, PA): 17.8% Are 65 or Older](age-distribution-16156.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16156>
+- [Age Distribution in ZIP Code 16157 (Wampum, PA): 24.8% Are 65 or Older](age-distribution-16157.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16157>
+- [Age Distribution in ZIP Code 16159 (West Middlesex, PA): 30.3% Are 65 or Older](age-distribution-16159.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16159>
+- [Age Distribution in ZIP Code 16160 (West Pittsburg, PA): 27.0% Are 65 or Older](age-distribution-16160.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16160>
+- [Age Distribution in ZIP Code 16161 (Wheatland, PA): 19.9% Are 65 or Older](age-distribution-16161.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16161>
+- [Age Distribution in ZIP Code 16172 (New Wilmington, PA): 0.0% Are 65 or Older](age-distribution-16172.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16172>
+- [Age Distribution in ZIP Code 16201 (Kittanning, PA): 26.5% Are 65 or Older](age-distribution-16201.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16201>
+- [Age Distribution in ZIP Code 16210 (Adrian, PA): 24.7% Are 65 or Older](age-distribution-16210.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16210>
+- [Age Distribution in ZIP Code 16214 (Clarion, PA): 12.5% Are 65 or Older](age-distribution-16214.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16214>
+- [Age Distribution in ZIP Code 16218 (Cowansville, PA): 21.1% Are 65 or Older](age-distribution-16218.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16218>
+- [Age Distribution in ZIP Code 16222 (Dayton, PA): 11.6% Are 65 or Older](age-distribution-16222.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16222>
+- [Age Distribution in ZIP Code 16224 (Fairmount City, PA): 31.5% Are 65 or Older](age-distribution-16224.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16224>
+- [Age Distribution in ZIP Code 16226 (Ford City, PA): 24.1% Are 65 or Older](age-distribution-16226.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16226>
+- [Age Distribution in ZIP Code 16229 (Freeport, PA): 20.9% Are 65 or Older](age-distribution-16229.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16229>
+- [Age Distribution in ZIP Code 16230 (Hawthorn, PA): 18.0% Are 65 or Older](age-distribution-16230.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16230>
+- [Age Distribution in ZIP Code 16232 (Knox, PA): 19.8% Are 65 or Older](age-distribution-16232.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16232>
+- [Age Distribution in ZIP Code 16233 (Leeper, PA): 29.8% Are 65 or Older](age-distribution-16233.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16233>
+- [Age Distribution in ZIP Code 16235 (Lucinda, PA): 19.1% Are 65 or Older](age-distribution-16235.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16235>
+- [Age Distribution in ZIP Code 16239 (Marienville, PA): 18.0% Are 65 or Older](age-distribution-16239.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16239>
+- [Age Distribution in ZIP Code 16240 (Mayport, PA): 20.7% Are 65 or Older](age-distribution-16240.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16240>
+- [Age Distribution in ZIP Code 16242 (New Bethlehem, PA): 21.5% Are 65 or Older](age-distribution-16242.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16242>
+- [Age Distribution in ZIP Code 16248 (Rimersburg, PA): 26.2% Are 65 or Older](age-distribution-16248.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16248>
+- [Age Distribution in ZIP Code 16249 (Rural Valley, PA): 21.7% Are 65 or Older](age-distribution-16249.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16249>
+- [Age Distribution in ZIP Code 16254 (Shippenville, PA): 23.8% Are 65 or Older](age-distribution-16254.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16254>
+- [Age Distribution in ZIP Code 16255 (Sligo, PA): 20.0% Are 65 or Older](age-distribution-16255.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16255>
+- [Age Distribution in ZIP Code 16256 (Smicksburg, PA): 10.4% Are 65 or Older](age-distribution-16256.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16256>
+- [Age Distribution in ZIP Code 16258 (Strattanville, PA): 24.6% Are 65 or Older](age-distribution-16258.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16258>
+- [Age Distribution in ZIP Code 16259 (Templeton, PA): 20.5% Are 65 or Older](age-distribution-16259.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16259>
+- [Age Distribution in ZIP Code 16262 (Worthington, PA): 26.4% Are 65 or Older](age-distribution-16262.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16262>
+- [Age Distribution in ZIP Code 16301 (Oil City, PA): 22.4% Are 65 or Older](age-distribution-16301.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16301>
+- [Age Distribution in ZIP Code 16313 (Clarendon, PA): 22.1% Are 65 or Older](age-distribution-16313.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16313>
+- [Age Distribution in ZIP Code 16314 (Cochranton, PA): 23.6% Are 65 or Older](age-distribution-16314.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16314>
+- [Age Distribution in ZIP Code 16316 (Conneaut Lake, PA): 24.6% Are 65 or Older](age-distribution-16316.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16316>
+- [Age Distribution in ZIP Code 16317 (Cooperstown, PA): 29.0% Are 65 or Older](age-distribution-16317.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16317>
+- [Age Distribution in ZIP Code 16319 (Cranberry, PA): 35.7% Are 65 or Older](age-distribution-16319.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16319>
+- [Age Distribution in ZIP Code 16323 (Franklin, PA): 26.6% Are 65 or Older](age-distribution-16323.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16323>
+- [Age Distribution in ZIP Code 16327 (Guys Mills, PA): 19.8% Are 65 or Older](age-distribution-16327.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16327>
+- [Age Distribution in ZIP Code 16335 (Meadville, PA): 22.4% Are 65 or Older](age-distribution-16335.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16335>
+- [Age Distribution in ZIP Code 16340 (Pittsfield, PA): 29.3% Are 65 or Older](age-distribution-16340.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16340>
+- [Age Distribution in ZIP Code 16341 (Pleasantville, PA): 23.6% Are 65 or Older](age-distribution-16341.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16341>
+- [Age Distribution in ZIP Code 16342 (Polk, PA): 27.7% Are 65 or Older](age-distribution-16342.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16342>
+- [Age Distribution in ZIP Code 16343 (Reno, PA): 10.0% Are 65 or Older](age-distribution-16343.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16343>
+- [Age Distribution in ZIP Code 16345 (Russell, PA): 23.7% Are 65 or Older](age-distribution-16345.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16345>
+- [Age Distribution in ZIP Code 16346 (Seneca, PA): 27.6% Are 65 or Older](age-distribution-16346.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16346>
+- [Age Distribution in ZIP Code 16347 (Sheffield, PA): 23.0% Are 65 or Older](age-distribution-16347.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16347>
+- [Age Distribution in ZIP Code 16350 (Sugar Grove, PA): 19.3% Are 65 or Older](age-distribution-16350.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16350>
+- [Age Distribution in ZIP Code 16351 (Tidioute, PA): 30.8% Are 65 or Older](age-distribution-16351.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16351>
+- [Age Distribution in ZIP Code 16353 (Tionesta, PA): 30.8% Are 65 or Older](age-distribution-16353.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16353>
+- [Age Distribution in ZIP Code 16354 (Titusville, PA): 24.9% Are 65 or Older](age-distribution-16354.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16354>
+- [Age Distribution in ZIP Code 16360 (Townville, PA): 18.9% Are 65 or Older](age-distribution-16360.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16360>
+- [Age Distribution in ZIP Code 16362 (Utica, PA): 25.9% Are 65 or Older](age-distribution-16362.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16362>
+- [Age Distribution in ZIP Code 16364 (Venus, PA): 25.5% Are 65 or Older](age-distribution-16364.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16364>
+- [Age Distribution in ZIP Code 16365 (Warren, PA): 25.3% Are 65 or Older](age-distribution-16365.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16365>
+- [Age Distribution in ZIP Code 16371 (Youngsville, PA): 23.4% Are 65 or Older](age-distribution-16371.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16371>
+- [Age Distribution in ZIP Code 16372 (Clintonville, PA): 19.0% Are 65 or Older](age-distribution-16372.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16372>
+- [Age Distribution in ZIP Code 16373 (Emlenton, PA): 21.5% Are 65 or Older](age-distribution-16373.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16373>
+- [Age Distribution in ZIP Code 16374 (Kennerdell, PA): 28.8% Are 65 or Older](age-distribution-16374.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16374>
+- [Age Distribution in ZIP Code 16401 (Albion, PA): 24.2% Are 65 or Older](age-distribution-16401.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16401>
+- [Age Distribution in ZIP Code 16402 (Bear Lake, PA): 34.8% Are 65 or Older](age-distribution-16402.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16402>
+- [Age Distribution in ZIP Code 16403 (Cambridge Springs, PA)](age-distribution-16403.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16403>
+- [Age Distribution in ZIP Code 16404 (Centerville, PA): 22.2% Are 65 or Older](age-distribution-16404.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16404>
+- [Age Distribution in ZIP Code 16405 (Columbus, PA): 26.5% Are 65 or Older](age-distribution-16405.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16405>
+- [Age Distribution in ZIP Code 16406 (Conneautville, PA): 25.8% Are 65 or Older](age-distribution-16406.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16406>
+- [Age Distribution in ZIP Code 16407 (Corry, PA): 22.8% Are 65 or Older](age-distribution-16407.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16407>
+- [Age Distribution in ZIP Code 16410 (Cranesville, PA): 17.9% Are 65 or Older](age-distribution-16410.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16410>
+- [Age Distribution in ZIP Code 16411 (East Springfield, PA)](age-distribution-16411.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16411>
+- [Age Distribution in ZIP Code 16412 (Edinboro, PA): 17.6% Are 65 or Older](age-distribution-16412.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16412>
+- [Age Distribution in ZIP Code 16415 (Fairview, PA): 20.5% Are 65 or Older](age-distribution-16415.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16415>
+- [Age Distribution in ZIP Code 16417 (Girard, PA): 19.4% Are 65 or Older](age-distribution-16417.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16417>
+- [Age Distribution in ZIP Code 16420 (Grand Valley, PA): 25.4% Are 65 or Older](age-distribution-16420.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16420>
+- [Age Distribution in ZIP Code 16421 (Harborcreek, PA): 29.0% Are 65 or Older](age-distribution-16421.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16421>
+- [Age Distribution in ZIP Code 16423 (Lake City, PA): 18.7% Are 65 or Older](age-distribution-16423.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16423>
+- [Age Distribution in ZIP Code 16424 (Linesville, PA): 28.1% Are 65 or Older](age-distribution-16424.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16424>
+- [Age Distribution in ZIP Code 16426 (Mc Kean, PA): 23.9% Are 65 or Older](age-distribution-16426.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16426>
+- [Age Distribution in ZIP Code 16428 (North East, PA): 19.2% Are 65 or Older](age-distribution-16428.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16428>
+- [Age Distribution in ZIP Code 16433 (Saegertown, PA): 23.2% Are 65 or Older](age-distribution-16433.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16433>
+- [Age Distribution in ZIP Code 16434 (Spartansburg, PA): 11.5% Are 65 or Older](age-distribution-16434.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16434>
+- [Age Distribution in ZIP Code 16435 (Springboro, PA): 21.0% Are 65 or Older](age-distribution-16435.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16435>
+- [Age Distribution in ZIP Code 16436 (Spring Creek, PA): 34.7% Are 65 or Older](age-distribution-16436.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16436>
+- [Age Distribution in ZIP Code 16438 (Union City, PA): 21.6% Are 65 or Older](age-distribution-16438.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16438>
+- [Age Distribution in ZIP Code 16440 (Venango, PA): 25.3% Are 65 or Older](age-distribution-16440.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16440>
+- [Age Distribution in ZIP Code 16441 (Waterford, PA): 21.4% Are 65 or Older](age-distribution-16441.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16441>
+- [Age Distribution in ZIP Code 16442 (Wattsburg, PA): 21.6% Are 65 or Older](age-distribution-16442.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16442>
+- [Age Distribution in ZIP Code 16443 (West Springfield, PA)](age-distribution-16443.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16443>
+- [Age Distribution in ZIP Code 16444 (Edinboro, PA): 0.0% Are 65 or Older](age-distribution-16444.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16444>
+- [Age Distribution in ZIP Code 16475 (Albion, PA): 8.3% Are 65 or Older](age-distribution-16475.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16475>
+- [Age Distribution in ZIP Code 16501 (Erie, PA): 23.7% Are 65 or Older](age-distribution-16501.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16501>
+- [Age Distribution in ZIP Code 16502 (Erie, PA): 15.7% Are 65 or Older](age-distribution-16502.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16502>
+- [Age Distribution in ZIP Code 16503 (Erie, PA): 9.8% Are 65 or Older](age-distribution-16503.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16503>
+- [Age Distribution in ZIP Code 16504 (Erie, PA): 19.1% Are 65 or Older](age-distribution-16504.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16504>
+- [Age Distribution in ZIP Code 16505 (Erie, PA): 28.2% Are 65 or Older](age-distribution-16505.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16505>
+- [Age Distribution in ZIP Code 16506 (Erie, PA): 22.8% Are 65 or Older](age-distribution-16506.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16506>
+- [Age Distribution in ZIP Code 16507 (Erie, PA): 15.0% Are 65 or Older](age-distribution-16507.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16507>
+- [Age Distribution in ZIP Code 16508 (Erie, PA): 18.0% Are 65 or Older](age-distribution-16508.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16508>
+- [Age Distribution in ZIP Code 16509 (Erie, PA): 24.0% Are 65 or Older](age-distribution-16509.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16509>
+- [Age Distribution in ZIP Code 16510 (Erie, PA): 19.9% Are 65 or Older](age-distribution-16510.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16510>
+- [Age Distribution in ZIP Code 16511 (Erie, PA): 18.8% Are 65 or Older](age-distribution-16511.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16511>
+- [Age Distribution in ZIP Code 16546 (Erie, PA): 0.0% Are 65 or Older](age-distribution-16546.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16546>
+- [Age Distribution in ZIP Code 16563 (Erie, PA): 0.0% Are 65 or Older](age-distribution-16563.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16563>
+- [Age Distribution in ZIP Code 16601 (Altoona, PA): 18.3% Are 65 or Older](age-distribution-16601.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16601>
+- [Age Distribution in ZIP Code 16602 (Altoona, PA): 21.0% Are 65 or Older](age-distribution-16602.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16602>
+- [Age Distribution in ZIP Code 16611 (Alexandria, PA): 17.5% Are 65 or Older](age-distribution-16611.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16611>
+- [Age Distribution in ZIP Code 16613 (Ashville, PA): 24.5% Are 65 or Older](age-distribution-16613.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16613>
+- [Age Distribution in ZIP Code 16617 (Bellwood, PA): 18.3% Are 65 or Older](age-distribution-16617.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16617>
+- [Age Distribution in ZIP Code 16621 (Broad Top, PA): 24.0% Are 65 or Older](age-distribution-16621.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16621>
+- [Age Distribution in ZIP Code 16625 (Claysburg, PA): 21.2% Are 65 or Older](age-distribution-16625.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16625>
+- [Age Distribution in ZIP Code 16627 (Coalport, PA): 22.9% Are 65 or Older](age-distribution-16627.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16627>
+- [Age Distribution in ZIP Code 16630 (Cresson, PA): 23.3% Are 65 or Older](age-distribution-16630.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16630>
+- [Age Distribution in ZIP Code 16635 (Duncansville, PA): 26.3% Are 65 or Older](age-distribution-16635.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16635>
+- [Age Distribution in ZIP Code 16636 (Dysart, PA): 19.8% Are 65 or Older](age-distribution-16636.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16636>
+- [Age Distribution in ZIP Code 16637 (East Freedom, PA): 31.7% Are 65 or Older](age-distribution-16637.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16637>
+- [Age Distribution in ZIP Code 16639 (Fallentimber, PA): 22.8% Are 65 or Older](age-distribution-16639.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16639>
+- [Age Distribution in ZIP Code 16640 (Flinton, PA): 24.0% Are 65 or Older](age-distribution-16640.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16640>
+- [Age Distribution in ZIP Code 16641 (Gallitzin, PA): 19.5% Are 65 or Older](age-distribution-16641.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16641>
+- [Age Distribution in ZIP Code 16646 (Hastings, PA): 30.4% Are 65 or Older](age-distribution-16646.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16646>
+- [Age Distribution in ZIP Code 16647 (Hesston, PA): 21.6% Are 65 or Older](age-distribution-16647.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16647>
+- [Age Distribution in ZIP Code 16648 (Hollidaysburg, PA): 24.6% Are 65 or Older](age-distribution-16648.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16648>
+- [Age Distribution in ZIP Code 16650 (Hopewell, PA): 16.4% Are 65 or Older](age-distribution-16650.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16650>
+- [Age Distribution in ZIP Code 16651 (Houtzdale, PA): 12.5% Are 65 or Older](age-distribution-16651.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16651>
+- [Age Distribution in ZIP Code 16652 (Huntingdon, PA): 22.2% Are 65 or Older](age-distribution-16652.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16652>
+- [Age Distribution in ZIP Code 16654 (Huntingdon, PA): 4.5% Are 65 or Older](age-distribution-16654.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16654>
+- [Age Distribution in ZIP Code 16655 (Imler, PA): 22.5% Are 65 or Older](age-distribution-16655.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16655>
+- [Age Distribution in ZIP Code 16656 (Irvona, PA): 20.4% Are 65 or Older](age-distribution-16656.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16656>
+- [Age Distribution in ZIP Code 16657 (James Creek, PA): 33.3% Are 65 or Older](age-distribution-16657.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16657>
+- [Age Distribution in ZIP Code 16661 (Madera, PA): 20.3% Are 65 or Older](age-distribution-16661.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16661>
+- [Age Distribution in ZIP Code 16662 (Martinsburg, PA): 25.0% Are 65 or Older](age-distribution-16662.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16662>
+- [Age Distribution in ZIP Code 16664 (New Enterprise, PA): 14.7% Are 65 or Older](age-distribution-16664.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16664>
+- [Age Distribution in ZIP Code 16666 (Osceola Mills, PA): 22.8% Are 65 or Older](age-distribution-16666.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16666>
+- [Age Distribution in ZIP Code 16667 (Osterburg, PA): 25.5% Are 65 or Older](age-distribution-16667.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16667>
+- [Age Distribution in ZIP Code 16668 (Patton, PA): 24.0% Are 65 or Older](age-distribution-16668.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16668>
+- [Age Distribution in ZIP Code 16669 (Petersburg, PA): 22.3% Are 65 or Older](age-distribution-16669.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16669>
+- [Age Distribution in ZIP Code 16673 (Roaring Spring, PA): 20.5% Are 65 or Older](age-distribution-16673.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16673>
+- [Age Distribution in ZIP Code 16674 (Robertsdale, PA): 22.6% Are 65 or Older](age-distribution-16674.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16674>
+- [Age Distribution in ZIP Code 16678 (Saxton, PA): 26.6% Are 65 or Older](age-distribution-16678.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16678>
+- [Age Distribution in ZIP Code 16679 (Six Mile Run, PA): 36.9% Are 65 or Older](age-distribution-16679.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16679>
+- [Age Distribution in ZIP Code 16686 (Tyrone, PA): 21.8% Are 65 or Older](age-distribution-16686.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16686>
+- [Age Distribution in ZIP Code 16692 (Westover, PA): 13.9% Are 65 or Older](age-distribution-16692.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16692>
+- [Age Distribution in ZIP Code 16693 (Williamsburg, PA): 17.1% Are 65 or Older](age-distribution-16693.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16693>
+- [Age Distribution in ZIP Code 16695 (Woodbury, PA): 17.3% Are 65 or Older](age-distribution-16695.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16695>
+- [Age Distribution in ZIP Code 16701 (Bradford, PA): 19.0% Are 65 or Older](age-distribution-16701.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16701>
+- [Age Distribution in ZIP Code 16720 (Austin, PA): 27.9% Are 65 or Older](age-distribution-16720.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16720>
+- [Age Distribution in ZIP Code 16726 (Cyclone, PA): 12.3% Are 65 or Older](age-distribution-16726.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16726>
+- [Age Distribution in ZIP Code 16729 (Duke Center, PA): 18.9% Are 65 or Older](age-distribution-16729.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16729>
+- [Age Distribution in ZIP Code 16731 (Eldred, PA): 25.3% Are 65 or Older](age-distribution-16731.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16731>
+- [Age Distribution in ZIP Code 16735 (Kane, PA): 23.0% Are 65 or Older](age-distribution-16735.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16735>
+- [Age Distribution in ZIP Code 16738 (Lewis Run, PA): 11.2% Are 65 or Older](age-distribution-16738.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16738>
+- [Age Distribution in ZIP Code 16740 (Mount Jewett, PA): 22.1% Are 65 or Older](age-distribution-16740.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16740>
+- [Age Distribution in ZIP Code 16743 (Port Allegany, PA): 18.6% Are 65 or Older](age-distribution-16743.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16743>
+- [Age Distribution in ZIP Code 16745 (Rixford, PA): 37.3% Are 65 or Older](age-distribution-16745.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16745>
+- [Age Distribution in ZIP Code 16746 (Roulette, PA): 31.0% Are 65 or Older](age-distribution-16746.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16746>
+- [Age Distribution in ZIP Code 16748 (Shinglehouse, PA): 21.0% Are 65 or Older](age-distribution-16748.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16748>
+- [Age Distribution in ZIP Code 16749 (Smethport, PA): 30.3% Are 65 or Older](age-distribution-16749.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16749>
+- [Age Distribution in ZIP Code 16802 (University Park, PA): 0.0% Are 65 or Older](age-distribution-16802.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16802>
+- [Age Distribution in ZIP Code 16803 (State College, PA): 14.3% Are 65 or Older](age-distribution-16803.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16803>
+- [Age Distribution in ZIP Code 16820 (Aaronsburg, PA): 12.4% Are 65 or Older](age-distribution-16820.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16820>
+- [Age Distribution in ZIP Code 16822 (Beech Creek, PA): 19.5% Are 65 or Older](age-distribution-16822.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16822>
+- [Age Distribution in ZIP Code 16823 (Bellefonte, PA): 19.8% Are 65 or Older](age-distribution-16823.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16823>
+- [Age Distribution in ZIP Code 16827 (Boalsburg, PA): 22.3% Are 65 or Older](age-distribution-16827.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16827>
+- [Age Distribution in ZIP Code 16828 (Centre Hall, PA): 25.6% Are 65 or Older](age-distribution-16828.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16828>
+- [Age Distribution in ZIP Code 16829 (Clarence, PA): 16.5% Are 65 or Older](age-distribution-16829.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16829>
+- [Age Distribution in ZIP Code 16830 (Clearfield, PA): 22.8% Are 65 or Older](age-distribution-16830.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16830>
+- [Age Distribution in ZIP Code 16833 (Curwensville, PA): 21.7% Are 65 or Older](age-distribution-16833.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16833>
+- [Age Distribution in ZIP Code 16834 (Drifting, PA): 6.3% Are 65 or Older](age-distribution-16834.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16834>
+- [Age Distribution in ZIP Code 16836 (Frenchville, PA): 27.5% Are 65 or Older](age-distribution-16836.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16836>
+- [Age Distribution in ZIP Code 16838 (Grampian, PA): 20.6% Are 65 or Older](age-distribution-16838.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16838>
+- [Age Distribution in ZIP Code 16841 (Howard, PA): 18.0% Are 65 or Older](age-distribution-16841.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16841>
+- [Age Distribution in ZIP Code 16844 (Julian, PA): 19.5% Are 65 or Older](age-distribution-16844.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16844>
+- [Age Distribution in ZIP Code 16845 (Karthaus, PA): 21.7% Are 65 or Older](age-distribution-16845.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16845>
+- [Age Distribution in ZIP Code 16851 (Lemont, PA): 7.4% Are 65 or Older](age-distribution-16851.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16851>
+- [Age Distribution in ZIP Code 16854 (Millheim, PA): 17.1% Are 65 or Older](age-distribution-16854.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16854>
+- [Age Distribution in ZIP Code 16858 (Morrisdale, PA): 23.3% Are 65 or Older](age-distribution-16858.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16858>
+- [Age Distribution in ZIP Code 16859 (Moshannon, PA): 24.8% Are 65 or Older](age-distribution-16859.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16859>
+- [Age Distribution in ZIP Code 16863 (Olanta, PA): 27.0% Are 65 or Older](age-distribution-16863.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16863>
+- [Age Distribution in ZIP Code 16865 (Pennsylvania Furnace, PA)](age-distribution-16865.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16865>
+- [Age Distribution in ZIP Code 16866 (Philipsburg, PA): 21.2% Are 65 or Older](age-distribution-16866.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16866>
+- [Age Distribution in ZIP Code 16868 (Pine Grove Mills, PA)](age-distribution-16868.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16868>
+- [Age Distribution in ZIP Code 16870 (Port Matilda, PA): 14.9% Are 65 or Older](age-distribution-16870.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16870>
+- [Age Distribution in ZIP Code 16872 (Rebersburg, PA): 16.7% Are 65 or Older](age-distribution-16872.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16872>
+- [Age Distribution in ZIP Code 16874 (Snow Shoe, PA): 18.6% Are 65 or Older](age-distribution-16874.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16874>
+- [Age Distribution in ZIP Code 16875 (Spring Mills, PA): 20.5% Are 65 or Older](age-distribution-16875.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16875>
+- [Age Distribution in ZIP Code 16877 (Warriors Mark, PA): 29.0% Are 65 or Older](age-distribution-16877.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16877>
+- [Age Distribution in ZIP Code 16878 (West Decatur, PA): 19.9% Are 65 or Older](age-distribution-16878.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16878>
+- [Age Distribution in ZIP Code 16881 (Woodland, PA): 20.1% Are 65 or Older](age-distribution-16881.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16881>
+- [Age Distribution in ZIP Code 16901 (Wellsboro, PA): 29.1% Are 65 or Older](age-distribution-16901.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16901>
+- [Age Distribution in ZIP Code 16912 (Blossburg, PA): 10.4% Are 65 or Older](age-distribution-16912.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16912>
+- [Age Distribution in ZIP Code 16914 (Columbia Cross Roads, PA)](age-distribution-16914.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16914>
+- [Age Distribution in ZIP Code 16915 (Coudersport, PA): 27.0% Are 65 or Older](age-distribution-16915.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16915>
+- [Age Distribution in ZIP Code 16917 (Covington, PA): 25.3% Are 65 or Older](age-distribution-16917.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16917>
+- [Age Distribution in ZIP Code 16920 (Elkland, PA): 21.6% Are 65 or Older](age-distribution-16920.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16920>
+- [Age Distribution in ZIP Code 16921 (Gaines, PA): 28.8% Are 65 or Older](age-distribution-16921.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16921>
+- [Age Distribution in ZIP Code 16922 (Galeton, PA): 33.3% Are 65 or Older](age-distribution-16922.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16922>
+- [Age Distribution in ZIP Code 16923 (Genesee, PA): 27.7% Are 65 or Older](age-distribution-16923.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16923>
+- [Age Distribution in ZIP Code 16925 (Gillett, PA): 23.5% Are 65 or Older](age-distribution-16925.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16925>
+- [Age Distribution in ZIP Code 16926 (Granville Summit, PA)](age-distribution-16926.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16926>
+- [Age Distribution in ZIP Code 16927 (Harrison Valley, PA)](age-distribution-16927.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16927>
+- [Age Distribution in ZIP Code 16928 (Knoxville, PA): 19.3% Are 65 or Older](age-distribution-16928.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16928>
+- [Age Distribution in ZIP Code 16929 (Lawrenceville, PA): 18.0% Are 65 or Older](age-distribution-16929.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16929>
+- [Age Distribution in ZIP Code 16930 (Liberty, PA): 22.9% Are 65 or Older](age-distribution-16930.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16930>
+- [Age Distribution in ZIP Code 16932 (Mainesburg, PA): 18.5% Are 65 or Older](age-distribution-16932.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16932>
+- [Age Distribution in ZIP Code 16933 (Mansfield, PA): 21.5% Are 65 or Older](age-distribution-16933.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16933>
+- [Age Distribution in ZIP Code 16935 (Middlebury Center, PA)](age-distribution-16935.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16935>
+- [Age Distribution in ZIP Code 16936 (Millerton, PA): 23.9% Are 65 or Older](age-distribution-16936.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16936>
+- [Age Distribution in ZIP Code 16938 (Morris, PA): 20.2% Are 65 or Older](age-distribution-16938.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16938>
+- [Age Distribution in ZIP Code 16942 (Osceola, PA): 16.0% Are 65 or Older](age-distribution-16942.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16942>
+- [Age Distribution in ZIP Code 16946 (Tioga, PA): 24.0% Are 65 or Older](age-distribution-16946.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16946>
+- [Age Distribution in ZIP Code 16947 (Troy, PA): 23.0% Are 65 or Older](age-distribution-16947.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16947>
+- [Age Distribution in ZIP Code 16948 (Ulysses, PA): 18.9% Are 65 or Older](age-distribution-16948.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16948>
+- [Age Distribution in ZIP Code 16950 (Westfield, PA): 24.5% Are 65 or Older](age-distribution-16950.md) — source: <https://www.aptologia.com/us/studies/age-distribution/16950>
+- [Age Distribution in ZIP Code 17003 (Annville, PA): 18.7% Are 65 or Older](age-distribution-17003.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17003>
+- [Age Distribution in ZIP Code 17004 (Belleville, PA): 21.1% Are 65 or Older](age-distribution-17004.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17004>
+- [Age Distribution in ZIP Code 17006 (Blain, PA): 14.6% Are 65 or Older](age-distribution-17006.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17006>
+- [Age Distribution in ZIP Code 17007 (Boiling Springs, PA)](age-distribution-17007.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17007>
+- [Age Distribution in ZIP Code 17009 (Burnham, PA): 15.7% Are 65 or Older](age-distribution-17009.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17009>
+- [Age Distribution in ZIP Code 17015 (Carlisle, PA): 23.0% Are 65 or Older](age-distribution-17015.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17015>
+- [Age Distribution in ZIP Code 17016 (Cornwall, PA): 51.2% Are 65 or Older](age-distribution-17016.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17016>
+- [Age Distribution in ZIP Code 17017 (Dalmatia, PA): 24.9% Are 65 or Older](age-distribution-17017.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17017>
+- [Age Distribution in ZIP Code 17018 (Dauphin, PA): 29.8% Are 65 or Older](age-distribution-17018.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17018>
+- [Age Distribution in ZIP Code 17019 (Dillsburg, PA): 19.0% Are 65 or Older](age-distribution-17019.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17019>
+- [Age Distribution in ZIP Code 17020 (Duncannon, PA): 23.6% Are 65 or Older](age-distribution-17020.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17020>
+- [Age Distribution in ZIP Code 17021 (East Waterford, PA): 32.0% Are 65 or Older](age-distribution-17021.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17021>
+- [Age Distribution in ZIP Code 17022 (Elizabethtown, PA): 23.5% Are 65 or Older](age-distribution-17022.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17022>
+- [Age Distribution in ZIP Code 17023 (Elizabethville, PA): 18.4% Are 65 or Older](age-distribution-17023.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17023>
+- [Age Distribution in ZIP Code 17024 (Elliottsburg, PA): 20.8% Are 65 or Older](age-distribution-17024.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17024>
+- [Age Distribution in ZIP Code 17025 (Enola, PA): 17.0% Are 65 or Older](age-distribution-17025.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17025>
+- [Age Distribution in ZIP Code 17026 (Fredericksburg, PA): 18.2% Are 65 or Older](age-distribution-17026.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17026>
+- [Age Distribution in ZIP Code 17027 (Grantham, PA): 2.6% Are 65 or Older](age-distribution-17027.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17027>
+- [Age Distribution in ZIP Code 17028 (Grantville, PA): 20.1% Are 65 or Older](age-distribution-17028.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17028>
+- [Age Distribution in ZIP Code 17030 (Gratz, PA): 27.0% Are 65 or Older](age-distribution-17030.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17030>
+- [Age Distribution in ZIP Code 17032 (Halifax, PA): 24.0% Are 65 or Older](age-distribution-17032.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17032>
+- [Age Distribution in ZIP Code 17033 (Hershey, PA): 19.9% Are 65 or Older](age-distribution-17033.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17033>
+- [Age Distribution in ZIP Code 17034 (Highspire, PA): 14.0% Are 65 or Older](age-distribution-17034.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17034>
+- [Age Distribution in ZIP Code 17035 (Honey Grove, PA): 29.6% Are 65 or Older](age-distribution-17035.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17035>
+- [Age Distribution in ZIP Code 17036 (Hummelstown, PA): 16.9% Are 65 or Older](age-distribution-17036.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17036>
+- [Age Distribution in ZIP Code 17037 (Ickesburg, PA): 9.8% Are 65 or Older](age-distribution-17037.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17037>
+- [Age Distribution in ZIP Code 17038 (Jonestown, PA): 15.1% Are 65 or Older](age-distribution-17038.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17038>
+- [Age Distribution in ZIP Code 17040 (Landisburg, PA): 19.6% Are 65 or Older](age-distribution-17040.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17040>
+- [Age Distribution in ZIP Code 17043 (Lemoyne, PA): 17.9% Are 65 or Older](age-distribution-17043.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17043>
+- [Age Distribution in ZIP Code 17044 (Lewistown, PA): 22.9% Are 65 or Older](age-distribution-17044.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17044>
+- [Age Distribution in ZIP Code 17045 (Liverpool, PA): 18.7% Are 65 or Older](age-distribution-17045.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17045>
+- [Age Distribution in ZIP Code 17046 (Lebanon, PA): 18.5% Are 65 or Older](age-distribution-17046.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17046>
+- [Age Distribution in ZIP Code 17047 (Loysville, PA): 15.4% Are 65 or Older](age-distribution-17047.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17047>
+- [Age Distribution in ZIP Code 17048 (Lykens, PA): 18.4% Are 65 or Older](age-distribution-17048.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17048>
+- [Age Distribution in ZIP Code 17049 (Mc Alisterville, PA)](age-distribution-17049.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17049>
+- [Age Distribution in ZIP Code 17051 (Mc Veytown, PA): 26.0% Are 65 or Older](age-distribution-17051.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17051>
+- [Age Distribution in ZIP Code 17052 (Mapleton Depot, PA): 20.6% Are 65 or Older](age-distribution-17052.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17052>
+- [Age Distribution in ZIP Code 17053 (Marysville, PA): 19.5% Are 65 or Older](age-distribution-17053.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17053>
+- [Age Distribution in ZIP Code 17057 (Middletown, PA): 18.3% Are 65 or Older](age-distribution-17057.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17057>
+- [Age Distribution in ZIP Code 17058 (Mifflin, PA): 22.6% Are 65 or Older](age-distribution-17058.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17058>
+- [Age Distribution in ZIP Code 17059 (Mifflintown, PA): 22.7% Are 65 or Older](age-distribution-17059.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17059>
+- [Age Distribution in ZIP Code 17060 (Mill Creek, PA): 12.7% Are 65 or Older](age-distribution-17060.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17060>
+- [Age Distribution in ZIP Code 17061 (Millersburg, PA): 25.4% Are 65 or Older](age-distribution-17061.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17061>
+- [Age Distribution in ZIP Code 17062 (Millerstown, PA): 18.8% Are 65 or Older](age-distribution-17062.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17062>
+- [Age Distribution in ZIP Code 17063 (Milroy, PA): 18.2% Are 65 or Older](age-distribution-17063.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17063>
+- [Age Distribution in ZIP Code 17064 (Mount Gretna, PA): 39.0% Are 65 or Older](age-distribution-17064.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17064>
+- [Age Distribution in ZIP Code 17065 (Mount Holly Springs, PA)](age-distribution-17065.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17065>
+- [Age Distribution in ZIP Code 17066 (Mount Union, PA): 18.7% Are 65 or Older](age-distribution-17066.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17066>
+- [Age Distribution in ZIP Code 17067 (Myerstown, PA): 24.4% Are 65 or Older](age-distribution-17067.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17067>
+- [Age Distribution in ZIP Code 17068 (New Bloomfield, PA): 24.0% Are 65 or Older](age-distribution-17068.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17068>
+- [Age Distribution in ZIP Code 17070 (New Cumberland, PA): 15.9% Are 65 or Older](age-distribution-17070.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17070>
+- [Age Distribution in ZIP Code 17073 (Newmanstown, PA): 15.9% Are 65 or Older](age-distribution-17073.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17073>
+- [Age Distribution in ZIP Code 17074 (Newport, PA): 17.4% Are 65 or Older](age-distribution-17074.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17074>
+- [Age Distribution in ZIP Code 17078 (Palmyra, PA): 20.8% Are 65 or Older](age-distribution-17078.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17078>
+- [Age Distribution in ZIP Code 17082 (Port Royal, PA): 17.1% Are 65 or Older](age-distribution-17082.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17082>
+- [Age Distribution in ZIP Code 17084 (Reedsville, PA): 18.6% Are 65 or Older](age-distribution-17084.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17084>
+- [Age Distribution in ZIP Code 17086 (Richfield, PA): 22.5% Are 65 or Older](age-distribution-17086.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17086>
+- [Age Distribution in ZIP Code 17087 (Richland, PA): 20.5% Are 65 or Older](age-distribution-17087.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17087>
+- [Age Distribution in ZIP Code 17090 (Shermans Dale, PA): 24.4% Are 65 or Older](age-distribution-17090.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17090>
+- [Age Distribution in ZIP Code 17093 (Summerdale, PA): 15.4% Are 65 or Older](age-distribution-17093.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17093>
+- [Age Distribution in ZIP Code 17094 (Thompsontown, PA): 20.5% Are 65 or Older](age-distribution-17094.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17094>
+- [Age Distribution in ZIP Code 17097 (Wiconisco, PA): 18.4% Are 65 or Older](age-distribution-17097.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17097>
+- [Age Distribution in ZIP Code 17098 (Williamstown, PA): 17.6% Are 65 or Older](age-distribution-17098.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17098>
+- [Age Distribution in ZIP Code 17099 (Yeagertown, PA): 43.4% Are 65 or Older](age-distribution-17099.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17099>
+- [Age Distribution in ZIP Code 17101 (Harrisburg, PA): 18.8% Are 65 or Older](age-distribution-17101.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17101>
+- [Age Distribution in ZIP Code 17102 (Harrisburg, PA): 15.1% Are 65 or Older](age-distribution-17102.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17102>
+- [Age Distribution in ZIP Code 17103 (Harrisburg, PA): 8.6% Are 65 or Older](age-distribution-17103.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17103>
+- [Age Distribution in ZIP Code 17104 (Harrisburg, PA): 13.8% Are 65 or Older](age-distribution-17104.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17104>
+- [Age Distribution in ZIP Code 17109 (Harrisburg, PA): 16.9% Are 65 or Older](age-distribution-17109.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17109>
+- [Age Distribution in ZIP Code 17110 (Harrisburg, PA): 18.4% Are 65 or Older](age-distribution-17110.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17110>
+- [Age Distribution in ZIP Code 17113 (Harrisburg, PA): 12.1% Are 65 or Older](age-distribution-17113.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17113>
+- [Age Distribution in ZIP Code 17201 (Chambersburg, PA): 21.8% Are 65 or Older](age-distribution-17201.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17201>
+- [Age Distribution in ZIP Code 17202 (Chambersburg, PA): 17.7% Are 65 or Older](age-distribution-17202.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17202>
+- [Age Distribution in ZIP Code 17212 (Big Cove Tannery, PA)](age-distribution-17212.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17212>
+- [Age Distribution in ZIP Code 17213 (Blairs Mills, PA): 29.7% Are 65 or Older](age-distribution-17213.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17213>
+- [Age Distribution in ZIP Code 17214 (Blue Ridge Summit, PA)](age-distribution-17214.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17214>
+- [Age Distribution in ZIP Code 17222 (Fayetteville, PA): 29.8% Are 65 or Older](age-distribution-17222.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17222>
+- [Age Distribution in ZIP Code 17224 (Fort Loudon, PA): 28.6% Are 65 or Older](age-distribution-17224.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17224>
+- [Age Distribution in ZIP Code 17225 (Greencastle, PA): 17.4% Are 65 or Older](age-distribution-17225.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17225>
+- [Age Distribution in ZIP Code 17228 (Harrisonville, PA): 16.4% Are 65 or Older](age-distribution-17228.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17228>
+- [Age Distribution in ZIP Code 17229 (Hustontown, PA): 20.4% Are 65 or Older](age-distribution-17229.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17229>
+- [Age Distribution in ZIP Code 17233 (Mc Connellsburg, PA)](age-distribution-17233.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17233>
+- [Age Distribution in ZIP Code 17235 (Marion, PA): 18.6% Are 65 or Older](age-distribution-17235.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17235>
+- [Age Distribution in ZIP Code 17236 (Mercersburg, PA): 18.6% Are 65 or Older](age-distribution-17236.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17236>
+- [Age Distribution in ZIP Code 17237 (Mont Alto, PA): 12.7% Are 65 or Older](age-distribution-17237.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17237>
+- [Age Distribution in ZIP Code 17238 (Needmore, PA): 29.2% Are 65 or Older](age-distribution-17238.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17238>
+- [Age Distribution in ZIP Code 17240 (Newburg, PA): 18.0% Are 65 or Older](age-distribution-17240.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17240>
+- [Age Distribution in ZIP Code 17241 (Newville, PA): 18.4% Are 65 or Older](age-distribution-17241.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17241>
+- [Age Distribution in ZIP Code 17243 (Orbisonia, PA): 29.7% Are 65 or Older](age-distribution-17243.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17243>
+- [Age Distribution in ZIP Code 17244 (Orrstown, PA): 17.9% Are 65 or Older](age-distribution-17244.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17244>
+- [Age Distribution in ZIP Code 17246 (Pleasant Hall, PA): 3.1% Are 65 or Older](age-distribution-17246.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17246>
+- [Age Distribution in ZIP Code 17247 (Quincy, PA): 97.0% Are 65 or Older](age-distribution-17247.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17247>
+- [Age Distribution in ZIP Code 17252 (Saint Thomas, PA): 15.2% Are 65 or Older](age-distribution-17252.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17252>
+- [Age Distribution in ZIP Code 17255 (Shade Gap, PA): 34.7% Are 65 or Older](age-distribution-17255.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17255>
+- [Age Distribution in ZIP Code 17257 (Shippensburg, PA): 16.8% Are 65 or Older](age-distribution-17257.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17257>
+- [Age Distribution in ZIP Code 17260 (Shirleysburg, PA): 34.5% Are 65 or Older](age-distribution-17260.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17260>
+- [Age Distribution in ZIP Code 17262 (Spring Run, PA): 23.8% Are 65 or Older](age-distribution-17262.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17262>
+- [Age Distribution in ZIP Code 17263 (State Line, PA): 0.0% Are 65 or Older](age-distribution-17263.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17263>
+- [Age Distribution in ZIP Code 17264 (Three Springs, PA): 26.0% Are 65 or Older](age-distribution-17264.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17264>
+- [Age Distribution in ZIP Code 17267 (Warfordsburg, PA): 19.5% Are 65 or Older](age-distribution-17267.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17267>
+- [Age Distribution in ZIP Code 17268 (Waynesboro, PA): 18.8% Are 65 or Older](age-distribution-17268.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17268>
+- [Age Distribution in ZIP Code 17271 (Willow Hill, PA): 12.7% Are 65 or Older](age-distribution-17271.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17271>
+- [Age Distribution in ZIP Code 17301 (Abbottstown, PA): 19.8% Are 65 or Older](age-distribution-17301.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17301>
+- [Age Distribution in ZIP Code 17302 (Airville, PA): 23.6% Are 65 or Older](age-distribution-17302.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17302>
+- [Age Distribution in ZIP Code 17304 (Aspers, PA): 16.9% Are 65 or Older](age-distribution-17304.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17304>
+- [Age Distribution in ZIP Code 17306 (Bendersville, PA): 19.7% Are 65 or Older](age-distribution-17306.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17306>
+- [Age Distribution in ZIP Code 17307 (Biglerville, PA): 24.4% Are 65 or Older](age-distribution-17307.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17307>
+- [Age Distribution in ZIP Code 17309 (Brogue, PA): 35.0% Are 65 or Older](age-distribution-17309.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17309>
+- [Age Distribution in ZIP Code 17313 (Dallastown, PA): 16.9% Are 65 or Older](age-distribution-17313.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17313>
+- [Age Distribution in ZIP Code 17314 (Delta, PA): 16.8% Are 65 or Older](age-distribution-17314.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17314>
+- [Age Distribution in ZIP Code 17315 (Dover, PA): 24.5% Are 65 or Older](age-distribution-17315.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17315>
+- [Age Distribution in ZIP Code 17316 (East Berlin, PA): 24.5% Are 65 or Older](age-distribution-17316.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17316>
+- [Age Distribution in ZIP Code 17319 (Etters, PA): 14.2% Are 65 or Older](age-distribution-17319.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17319>
+- [Age Distribution in ZIP Code 17320 (Fairfield, PA): 21.5% Are 65 or Older](age-distribution-17320.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17320>
+- [Age Distribution in ZIP Code 17321 (Fawn Grove, PA): 18.8% Are 65 or Older](age-distribution-17321.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17321>
+- [Age Distribution in ZIP Code 17322 (Felton, PA): 20.0% Are 65 or Older](age-distribution-17322.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17322>
+- [Age Distribution in ZIP Code 17324 (Gardners, PA): 23.1% Are 65 or Older](age-distribution-17324.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17324>
+- [Age Distribution in ZIP Code 17325 (Gettysburg, PA): 22.2% Are 65 or Older](age-distribution-17325.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17325>
+- [Age Distribution in ZIP Code 17327 (Glen Rock, PA): 18.9% Are 65 or Older](age-distribution-17327.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17327>
+- [Age Distribution in ZIP Code 17329 (Glenville, PA): 21.1% Are 65 or Older](age-distribution-17329.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17329>
+- [Age Distribution in ZIP Code 17339 (Lewisberry, PA): 25.6% Are 65 or Older](age-distribution-17339.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17339>
+- [Age Distribution in ZIP Code 17340 (Littlestown, PA): 18.3% Are 65 or Older](age-distribution-17340.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17340>
+- [Age Distribution in ZIP Code 17342 (Loganville, PA): 10.7% Are 65 or Older](age-distribution-17342.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17342>
+- [Age Distribution in ZIP Code 17344 (Mc Sherrystown, PA): 17.3% Are 65 or Older](age-distribution-17344.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17344>
+- [Age Distribution in ZIP Code 17345 (Manchester, PA): 17.1% Are 65 or Older](age-distribution-17345.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17345>
+- [Age Distribution in ZIP Code 17347 (Mount Wolf, PA): 17.5% Are 65 or Older](age-distribution-17347.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17347>
+- [Age Distribution in ZIP Code 17349 (New Freedom, PA): 23.4% Are 65 or Older](age-distribution-17349.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17349>
+- [Age Distribution in ZIP Code 17350 (New Oxford, PA): 24.1% Are 65 or Older](age-distribution-17350.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17350>
+- [Age Distribution in ZIP Code 17352 (New Park, PA): 13.3% Are 65 or Older](age-distribution-17352.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17352>
+- [Age Distribution in ZIP Code 17353 (Orrtanna, PA): 23.6% Are 65 or Older](age-distribution-17353.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17353>
+- [Age Distribution in ZIP Code 17356 (Red Lion, PA): 18.3% Are 65 or Older](age-distribution-17356.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17356>
+- [Age Distribution in ZIP Code 17360 (Seven Valleys, PA): 17.3% Are 65 or Older](age-distribution-17360.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17360>
+- [Age Distribution in ZIP Code 17361 (Shrewsbury, PA): 27.4% Are 65 or Older](age-distribution-17361.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17361>
+- [Age Distribution in ZIP Code 17362 (Spring Grove, PA): 22.3% Are 65 or Older](age-distribution-17362.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17362>
+- [Age Distribution in ZIP Code 17363 (Stewartstown, PA): 22.3% Are 65 or Older](age-distribution-17363.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17363>
+- [Age Distribution in ZIP Code 17364 (Thomasville, PA): 14.9% Are 65 or Older](age-distribution-17364.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17364>
+- [Age Distribution in ZIP Code 17365 (Wellsville, PA): 22.8% Are 65 or Older](age-distribution-17365.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17365>
+- [Age Distribution in ZIP Code 17366 (Windsor, PA): 11.2% Are 65 or Older](age-distribution-17366.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17366>
+- [Age Distribution in ZIP Code 17368 (Wrightsville, PA): 17.6% Are 65 or Older](age-distribution-17368.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17368>
+- [Age Distribution in ZIP Code 17370 (York Haven, PA): 14.9% Are 65 or Older](age-distribution-17370.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17370>
+- [Age Distribution in ZIP Code 17372 (York Springs, PA): 17.5% Are 65 or Older](age-distribution-17372.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17372>
+- [Age Distribution in ZIP Code 17401 (York, PA): 12.0% Are 65 or Older](age-distribution-17401.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17401>
+- [Age Distribution in ZIP Code 17406 (York, PA): 17.6% Are 65 or Older](age-distribution-17406.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17406>
+- [Age Distribution in ZIP Code 17407 (York, PA): 12.6% Are 65 or Older](age-distribution-17407.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17407>
+- [Age Distribution in ZIP Code 17408 (York, PA): 21.6% Are 65 or Older](age-distribution-17408.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17408>
+- [Age Distribution in ZIP Code 17501 (Akron, PA): 22.8% Are 65 or Older](age-distribution-17501.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17501>
+- [Age Distribution in ZIP Code 17502 (Bainbridge, PA): 13.6% Are 65 or Older](age-distribution-17502.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17502>
+- [Age Distribution in ZIP Code 17505 (Bird In Hand, PA): 5.1% Are 65 or Older](age-distribution-17505.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17505>
+- [Age Distribution in ZIP Code 17508 (Brownstown, PA): 11.2% Are 65 or Older](age-distribution-17508.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17508>
+- [Age Distribution in ZIP Code 17509 (Christiana, PA): 15.9% Are 65 or Older](age-distribution-17509.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17509>
+- [Age Distribution in ZIP Code 17512 (Columbia, PA): 24.6% Are 65 or Older](age-distribution-17512.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17512>
+- [Age Distribution in ZIP Code 17516 (Conestoga, PA): 16.0% Are 65 or Older](age-distribution-17516.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17516>
+- [Age Distribution in ZIP Code 17517 (Denver, PA): 17.5% Are 65 or Older](age-distribution-17517.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17517>
+- [Age Distribution in ZIP Code 17518 (Drumore, PA): 13.0% Are 65 or Older](age-distribution-17518.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17518>
+- [Age Distribution in ZIP Code 17519 (East Earl, PA): 24.3% Are 65 or Older](age-distribution-17519.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17519>
+- [Age Distribution in ZIP Code 17520 (East Petersburg, PA)](age-distribution-17520.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17520>
+- [Age Distribution in ZIP Code 17527 (Gap, PA): 15.3% Are 65 or Older](age-distribution-17527.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17527>
+- [Age Distribution in ZIP Code 17529 (Gordonville, PA): 17.0% Are 65 or Older](age-distribution-17529.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17529>
+- [Age Distribution in ZIP Code 17532 (Holtwood, PA): 15.5% Are 65 or Older](age-distribution-17532.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17532>
+- [Age Distribution in ZIP Code 17535 (Kinzers, PA): 8.0% Are 65 or Older](age-distribution-17535.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17535>
+- [Age Distribution in ZIP Code 17536 (Kirkwood, PA): 17.4% Are 65 or Older](age-distribution-17536.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17536>
+- [Age Distribution in ZIP Code 17538 (Landisville, PA): 22.4% Are 65 or Older](age-distribution-17538.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17538>
+- [Age Distribution in ZIP Code 17540 (Leola, PA): 17.8% Are 65 or Older](age-distribution-17540.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17540>
+- [Age Distribution in ZIP Code 17545 (Manheim, PA): 22.6% Are 65 or Older](age-distribution-17545.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17545>
+- [Age Distribution in ZIP Code 17547 (Marietta, PA): 15.7% Are 65 or Older](age-distribution-17547.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17547>
+- [Age Distribution in ZIP Code 17551 (Millersville, PA): 15.3% Are 65 or Older](age-distribution-17551.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17551>
+- [Age Distribution in ZIP Code 17552 (Mount Joy, PA): 21.1% Are 65 or Older](age-distribution-17552.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17552>
+- [Age Distribution in ZIP Code 17554 (Mountville, PA): 16.3% Are 65 or Older](age-distribution-17554.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17554>
+- [Age Distribution in ZIP Code 17555 (Narvon, PA): 12.9% Are 65 or Older](age-distribution-17555.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17555>
+- [Age Distribution in ZIP Code 17557 (New Holland, PA): 20.7% Are 65 or Older](age-distribution-17557.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17557>
+- [Age Distribution in ZIP Code 17560 (New Providence, PA): 21.9% Are 65 or Older](age-distribution-17560.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17560>
+- [Age Distribution in ZIP Code 17562 (Paradise, PA): 13.3% Are 65 or Older](age-distribution-17562.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17562>
+- [Age Distribution in ZIP Code 17563 (Peach Bottom, PA): 15.1% Are 65 or Older](age-distribution-17563.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17563>
+- [Age Distribution in ZIP Code 17565 (Pequea, PA): 14.5% Are 65 or Older](age-distribution-17565.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17565>
+- [Age Distribution in ZIP Code 17566 (Quarryville, PA): 18.6% Are 65 or Older](age-distribution-17566.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17566>
+- [Age Distribution in ZIP Code 17569 (Reinholds, PA): 15.6% Are 65 or Older](age-distribution-17569.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17569>
+- [Age Distribution in ZIP Code 17572 (Ronks, PA): 18.2% Are 65 or Older](age-distribution-17572.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17572>
+- [Age Distribution in ZIP Code 17578 (Stevens, PA): 17.5% Are 65 or Older](age-distribution-17578.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17578>
+- [Age Distribution in ZIP Code 17579 (Strasburg, PA): 21.7% Are 65 or Older](age-distribution-17579.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17579>
+- [Age Distribution in ZIP Code 17582 (Washington Boro, PA)](age-distribution-17582.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17582>
+- [Age Distribution in ZIP Code 17584 (Willow Street, PA): 28.2% Are 65 or Older](age-distribution-17584.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17584>
+- [Age Distribution in ZIP Code 17702 (Williamsport, PA): 20.5% Are 65 or Older](age-distribution-17702.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17702>
+- [Age Distribution in ZIP Code 17721 (Avis, PA): 23.7% Are 65 or Older](age-distribution-17721.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17721>
+- [Age Distribution in ZIP Code 17724 (Canton, PA): 20.8% Are 65 or Older](age-distribution-17724.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17724>
+- [Age Distribution in ZIP Code 17728 (Cogan Station, PA): 24.4% Are 65 or Older](age-distribution-17728.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17728>
+- [Age Distribution in ZIP Code 17737 (Hughesville, PA): 22.8% Are 65 or Older](age-distribution-17737.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17737>
+- [Age Distribution in ZIP Code 17740 (Jersey Shore, PA): 18.6% Are 65 or Older](age-distribution-17740.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17740>
+- [Age Distribution in ZIP Code 17744 (Linden, PA): 25.7% Are 65 or Older](age-distribution-17744.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17744>
+- [Age Distribution in ZIP Code 17745 (Lock Haven, PA): 20.8% Are 65 or Older](age-distribution-17745.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17745>
+- [Age Distribution in ZIP Code 17747 (Loganton, PA): 13.9% Are 65 or Older](age-distribution-17747.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17747>
+- [Age Distribution in ZIP Code 17751 (Mill Hall, PA): 18.2% Are 65 or Older](age-distribution-17751.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17751>
+- [Age Distribution in ZIP Code 17752 (Montgomery, PA): 20.4% Are 65 or Older](age-distribution-17752.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17752>
+- [Age Distribution in ZIP Code 17754 (Montoursville, PA): 26.2% Are 65 or Older](age-distribution-17754.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17754>
+- [Age Distribution in ZIP Code 17756 (Muncy, PA): 16.4% Are 65 or Older](age-distribution-17756.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17756>
+- [Age Distribution in ZIP Code 17758 (Muncy Valley, PA): 29.8% Are 65 or Older](age-distribution-17758.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17758>
+- [Age Distribution in ZIP Code 17760 (North Bend, PA): 25.7% Are 65 or Older](age-distribution-17760.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17760>
+- [Age Distribution in ZIP Code 17762 (Picture Rocks, PA): 22.3% Are 65 or Older](age-distribution-17762.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17762>
+- [Age Distribution in ZIP Code 17764 (Renovo, PA): 29.8% Are 65 or Older](age-distribution-17764.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17764>
+- [Age Distribution in ZIP Code 17765 (Roaring Branch, PA): 22.2% Are 65 or Older](age-distribution-17765.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17765>
+- [Age Distribution in ZIP Code 17771 (Trout Run, PA): 24.3% Are 65 or Older](age-distribution-17771.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17771>
+- [Age Distribution in ZIP Code 17772 (Turbotville, PA): 23.7% Are 65 or Older](age-distribution-17772.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17772>
+- [Age Distribution in ZIP Code 17774 (Unityville, PA): 21.5% Are 65 or Older](age-distribution-17774.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17774>
+- [Age Distribution in ZIP Code 17777 (Watsontown, PA): 19.3% Are 65 or Older](age-distribution-17777.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17777>
+- [Age Distribution in ZIP Code 17801 (Sunbury, PA): 22.6% Are 65 or Older](age-distribution-17801.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17801>
+- [Age Distribution in ZIP Code 17810 (Allenwood, PA): 7.8% Are 65 or Older](age-distribution-17810.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17810>
+- [Age Distribution in ZIP Code 17812 (Beaver Springs, PA): 24.0% Are 65 or Older](age-distribution-17812.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17812>
+- [Age Distribution in ZIP Code 17813 (Beavertown, PA): 20.2% Are 65 or Older](age-distribution-17813.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17813>
+- [Age Distribution in ZIP Code 17814 (Benton, PA): 25.6% Are 65 or Older](age-distribution-17814.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17814>
+- [Age Distribution in ZIP Code 17815 (Bloomsburg, PA): 17.5% Are 65 or Older](age-distribution-17815.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17815>
+- [Age Distribution in ZIP Code 17820 (Catawissa, PA): 24.3% Are 65 or Older](age-distribution-17820.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17820>
+- [Age Distribution in ZIP Code 17821 (Danville, PA): 22.2% Are 65 or Older](age-distribution-17821.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17821>
+- [Age Distribution in ZIP Code 17823 (Dornsife, PA): 23.1% Are 65 or Older](age-distribution-17823.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17823>
+- [Age Distribution in ZIP Code 17824 (Elysburg, PA): 26.0% Are 65 or Older](age-distribution-17824.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17824>
+- [Age Distribution in ZIP Code 17827 (Freeburg, PA): 31.4% Are 65 or Older](age-distribution-17827.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17827>
+- [Age Distribution in ZIP Code 17830 (Herndon, PA): 23.3% Are 65 or Older](age-distribution-17830.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17830>
+- [Age Distribution in ZIP Code 17832 (Marion Heights, PA): 19.9% Are 65 or Older](age-distribution-17832.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17832>
+- [Age Distribution in ZIP Code 17834 (Kulpmont, PA): 32.2% Are 65 or Older](age-distribution-17834.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17834>
+- [Age Distribution in ZIP Code 17837 (Lewisburg, PA): 21.9% Are 65 or Older](age-distribution-17837.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17837>
+- [Age Distribution in ZIP Code 17841 (Mc Clure, PA): 21.6% Are 65 or Older](age-distribution-17841.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17841>
+- [Age Distribution in ZIP Code 17842 (Middleburg, PA): 17.7% Are 65 or Older](age-distribution-17842.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17842>
+- [Age Distribution in ZIP Code 17844 (Mifflinburg, PA): 18.2% Are 65 or Older](age-distribution-17844.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17844>
+- [Age Distribution in ZIP Code 17845 (Millmont, PA): 23.6% Are 65 or Older](age-distribution-17845.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17845>
+- [Age Distribution in ZIP Code 17846 (Millville, PA): 23.4% Are 65 or Older](age-distribution-17846.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17846>
+- [Age Distribution in ZIP Code 17847 (Milton, PA): 20.5% Are 65 or Older](age-distribution-17847.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17847>
+- [Age Distribution in ZIP Code 17850 (Montandon, PA): 20.3% Are 65 or Older](age-distribution-17850.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17850>
+- [Age Distribution in ZIP Code 17851 (Mount Carmel, PA): 23.1% Are 65 or Older](age-distribution-17851.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17851>
+- [Age Distribution in ZIP Code 17853 (Mount Pleasant Mills, PA)](age-distribution-17853.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17853>
+- [Age Distribution in ZIP Code 17855 (New Berlin, PA): 20.0% Are 65 or Older](age-distribution-17855.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17855>
+- [Age Distribution in ZIP Code 17856 (New Columbia, PA): 17.1% Are 65 or Older](age-distribution-17856.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17856>
+- [Age Distribution in ZIP Code 17857 (Northumberland, PA): 26.3% Are 65 or Older](age-distribution-17857.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17857>
+- [Age Distribution in ZIP Code 17859 (Orangeville, PA): 25.8% Are 65 or Older](age-distribution-17859.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17859>
+- [Age Distribution in ZIP Code 17860 (Paxinos, PA): 21.8% Are 65 or Older](age-distribution-17860.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17860>
+- [Age Distribution in ZIP Code 17862 (Penns Creek, PA): 15.1% Are 65 or Older](age-distribution-17862.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17862>
+- [Age Distribution in ZIP Code 17864 (Port Trevorton, PA): 16.6% Are 65 or Older](age-distribution-17864.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17864>
+- [Age Distribution in ZIP Code 17866 (Coal Township, PA): 19.8% Are 65 or Older](age-distribution-17866.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17866>
+- [Age Distribution in ZIP Code 17868 (Riverside, PA): 18.8% Are 65 or Older](age-distribution-17868.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17868>
+- [Age Distribution in ZIP Code 17870 (Selinsgrove, PA): 25.0% Are 65 or Older](age-distribution-17870.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17870>
+- [Age Distribution in ZIP Code 17872 (Shamokin, PA): 18.9% Are 65 or Older](age-distribution-17872.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17872>
+- [Age Distribution in ZIP Code 17876 (Shamokin Dam, PA): 20.4% Are 65 or Older](age-distribution-17876.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17876>
+- [Age Distribution in ZIP Code 17878 (Stillwater, PA): 27.6% Are 65 or Older](age-distribution-17878.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17878>
+- [Age Distribution in ZIP Code 17881 (Trevorton, PA): 21.4% Are 65 or Older](age-distribution-17881.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17881>
+- [Age Distribution in ZIP Code 17886 (West Milton, PA): 57.3% Are 65 or Older](age-distribution-17886.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17886>
+- [Age Distribution in ZIP Code 17887 (White Deer, PA): 11.8% Are 65 or Older](age-distribution-17887.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17887>
+- [Age Distribution in ZIP Code 17889 (Winfield, PA): 15.7% Are 65 or Older](age-distribution-17889.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17889>
+- [Age Distribution in ZIP Code 17901 (Pottsville, PA): 22.9% Are 65 or Older](age-distribution-17901.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17901>
+- [Age Distribution in ZIP Code 17921 (Ashland, PA): 17.2% Are 65 or Older](age-distribution-17921.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17921>
+- [Age Distribution in ZIP Code 17922 (Auburn, PA): 24.0% Are 65 or Older](age-distribution-17922.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17922>
+- [Age Distribution in ZIP Code 17929 (Cressona, PA): 22.5% Are 65 or Older](age-distribution-17929.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17929>
+- [Age Distribution in ZIP Code 17931 (Frackville, PA): 15.8% Are 65 or Older](age-distribution-17931.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17931>
+- [Age Distribution in ZIP Code 17935 (Girardville, PA): 25.7% Are 65 or Older](age-distribution-17935.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17935>
+- [Age Distribution in ZIP Code 17936 (Gordon, PA): 19.6% Are 65 or Older](age-distribution-17936.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17936>
+- [Age Distribution in ZIP Code 17938 (Hegins, PA): 20.3% Are 65 or Older](age-distribution-17938.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17938>
+- [Age Distribution in ZIP Code 17941 (Klingerstown, PA): 24.3% Are 65 or Older](age-distribution-17941.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17941>
+- [Age Distribution in ZIP Code 17948 (Mahanoy City, PA): 16.8% Are 65 or Older](age-distribution-17948.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17948>
+- [Age Distribution in ZIP Code 17954 (Minersville, PA): 14.9% Are 65 or Older](age-distribution-17954.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17954>
+- [Age Distribution in ZIP Code 17959 (New Philadelphia, PA)](age-distribution-17959.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17959>
+- [Age Distribution in ZIP Code 17960 (New Ringgold, PA): 32.9% Are 65 or Older](age-distribution-17960.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17960>
+- [Age Distribution in ZIP Code 17961 (Orwigsburg, PA): 19.8% Are 65 or Older](age-distribution-17961.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17961>
+- [Age Distribution in ZIP Code 17963 (Pine Grove, PA): 26.0% Are 65 or Older](age-distribution-17963.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17963>
+- [Age Distribution in ZIP Code 17964 (Pitman, PA): 18.0% Are 65 or Older](age-distribution-17964.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17964>
+- [Age Distribution in ZIP Code 17965 (Port Carbon, PA): 22.3% Are 65 or Older](age-distribution-17965.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17965>
+- [Age Distribution in ZIP Code 17967 (Ringtown, PA): 24.8% Are 65 or Older](age-distribution-17967.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17967>
+- [Age Distribution in ZIP Code 17970 (Saint Clair, PA): 20.8% Are 65 or Older](age-distribution-17970.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17970>
+- [Age Distribution in ZIP Code 17972 (Schuylkill Haven, PA)](age-distribution-17972.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17972>
+- [Age Distribution in ZIP Code 17976 (Shenandoah, PA): 19.0% Are 65 or Older](age-distribution-17976.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17976>
+- [Age Distribution in ZIP Code 17978 (Spring Glen, PA): 16.9% Are 65 or Older](age-distribution-17978.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17978>
+- [Age Distribution in ZIP Code 17980 (Tower City, PA): 24.7% Are 65 or Older](age-distribution-17980.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17980>
+- [Age Distribution in ZIP Code 17981 (Tremont, PA): 23.4% Are 65 or Older](age-distribution-17981.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17981>
+- [Age Distribution in ZIP Code 17983 (Valley View, PA): 16.1% Are 65 or Older](age-distribution-17983.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17983>
+- [Age Distribution in ZIP Code 17985 (Zion Grove, PA): 27.4% Are 65 or Older](age-distribution-17985.md) — source: <https://www.aptologia.com/us/studies/age-distribution/17985>
+- [Age Distribution in ZIP Code 18011 (Alburtis, PA): 21.1% Are 65 or Older](age-distribution-18011.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18011>
+- [Age Distribution in ZIP Code 18013 (Bangor, PA): 20.2% Are 65 or Older](age-distribution-18013.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18013>
+- [Age Distribution in ZIP Code 18014 (Bath, PA): 21.8% Are 65 or Older](age-distribution-18014.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18014>
+- [Age Distribution in ZIP Code 18018 (Bethlehem, PA): 18.6% Are 65 or Older](age-distribution-18018.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18018>
+- [Age Distribution in ZIP Code 18020 (Bethlehem, PA): 21.7% Are 65 or Older](age-distribution-18020.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18020>
+- [Age Distribution in ZIP Code 18031 (Breinigsville, PA): 15.2% Are 65 or Older](age-distribution-18031.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18031>
+- [Age Distribution in ZIP Code 18032 (Catasauqua, PA): 15.6% Are 65 or Older](age-distribution-18032.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18032>
+- [Age Distribution in ZIP Code 18034 (Center Valley, PA): 19.0% Are 65 or Older](age-distribution-18034.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18034>
+- [Age Distribution in ZIP Code 18036 (Coopersburg, PA): 22.1% Are 65 or Older](age-distribution-18036.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18036>
+- [Age Distribution in ZIP Code 18037 (Coplay, PA): 18.7% Are 65 or Older](age-distribution-18037.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18037>
+- [Age Distribution in ZIP Code 18038 (Danielsville, PA): 19.8% Are 65 or Older](age-distribution-18038.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18038>
+- [Age Distribution in ZIP Code 18040 (Easton, PA): 20.9% Are 65 or Older](age-distribution-18040.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18040>
+- [Age Distribution in ZIP Code 18041 (East Greenville, PA)](age-distribution-18041.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18041>
+- [Age Distribution in ZIP Code 18045 (Easton, PA): 23.0% Are 65 or Older](age-distribution-18045.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18045>
+- [Age Distribution in ZIP Code 18049 (Emmaus, PA): 19.2% Are 65 or Older](age-distribution-18049.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18049>
+- [Age Distribution in ZIP Code 18051 (Fogelsville, PA): 17.7% Are 65 or Older](age-distribution-18051.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18051>
+- [Age Distribution in ZIP Code 18052 (Whitehall, PA): 17.9% Are 65 or Older](age-distribution-18052.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18052>
+- [Age Distribution in ZIP Code 18053 (Germansville, PA): 22.6% Are 65 or Older](age-distribution-18053.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18053>
+- [Age Distribution in ZIP Code 18054 (Green Lane, PA): 19.0% Are 65 or Older](age-distribution-18054.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18054>
+- [Age Distribution in ZIP Code 18055 (Hellertown, PA): 26.2% Are 65 or Older](age-distribution-18055.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18055>
+- [Age Distribution in ZIP Code 18056 (Hereford, PA): 12.0% Are 65 or Older](age-distribution-18056.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18056>
+- [Age Distribution in ZIP Code 18058 (Kunkletown, PA): 22.8% Are 65 or Older](age-distribution-18058.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18058>
+- [Age Distribution in ZIP Code 18059 (Laurys Station, PA): 20.2% Are 65 or Older](age-distribution-18059.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18059>
+- [Age Distribution in ZIP Code 18062 (Macungie, PA): 20.2% Are 65 or Older](age-distribution-18062.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18062>
+- [Age Distribution in ZIP Code 18063 (Martins Creek, PA): 28.9% Are 65 or Older](age-distribution-18063.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18063>
+- [Age Distribution in ZIP Code 18064 (Nazareth, PA): 21.6% Are 65 or Older](age-distribution-18064.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18064>
+- [Age Distribution in ZIP Code 18065 (Neffs, PA): 31.0% Are 65 or Older](age-distribution-18065.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18065>
+- [Age Distribution in ZIP Code 18066 (New Tripoli, PA): 18.5% Are 65 or Older](age-distribution-18066.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18066>
+- [Age Distribution in ZIP Code 18067 (Northampton, PA): 21.2% Are 65 or Older](age-distribution-18067.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18067>
+- [Age Distribution in ZIP Code 18069 (Orefield, PA): 21.0% Are 65 or Older](age-distribution-18069.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18069>
+- [Age Distribution in ZIP Code 18071 (Palmerton, PA): 24.3% Are 65 or Older](age-distribution-18071.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18071>
+- [Age Distribution in ZIP Code 18072 (Pen Argyl, PA): 24.8% Are 65 or Older](age-distribution-18072.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18072>
+- [Age Distribution in ZIP Code 18073 (Pennsburg, PA): 16.7% Are 65 or Older](age-distribution-18073.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18073>
+- [Age Distribution in ZIP Code 18074 (Perkiomenville, PA): 19.6% Are 65 or Older](age-distribution-18074.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18074>
+- [Age Distribution in ZIP Code 18076 (Red Hill, PA): 22.5% Are 65 or Older](age-distribution-18076.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18076>
+- [Age Distribution in ZIP Code 18077 (Riegelsville, PA): 26.8% Are 65 or Older](age-distribution-18077.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18077>
+- [Age Distribution in ZIP Code 18078 (Schnecksville, PA): 17.9% Are 65 or Older](age-distribution-18078.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18078>
+- [Age Distribution in ZIP Code 18080 (Slatington, PA): 20.3% Are 65 or Older](age-distribution-18080.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18080>
+- [Age Distribution in ZIP Code 18085 (Tatamy, PA): 12.3% Are 65 or Older](age-distribution-18085.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18085>
+- [Age Distribution in ZIP Code 18087 (Trexlertown, PA): 11.5% Are 65 or Older](age-distribution-18087.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18087>
+- [Age Distribution in ZIP Code 18088 (Walnutport, PA): 24.3% Are 65 or Older](age-distribution-18088.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18088>
+- [Age Distribution in ZIP Code 18091 (Wind Gap, PA): 19.1% Are 65 or Older](age-distribution-18091.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18091>
+- [Age Distribution in ZIP Code 18092 (Zionsville, PA): 25.1% Are 65 or Older](age-distribution-18092.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18092>
+- [Age Distribution in ZIP Code 18101 (Allentown, PA): 5.4% Are 65 or Older](age-distribution-18101.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18101>
+- [Age Distribution in ZIP Code 18106 (Allentown, PA): 24.0% Are 65 or Older](age-distribution-18106.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18106>
+- [Age Distribution in ZIP Code 18109 (Allentown, PA): 14.7% Are 65 or Older](age-distribution-18109.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18109>
+- [Age Distribution in ZIP Code 18201 (Hazleton, PA): 15.3% Are 65 or Older](age-distribution-18201.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18201>
+- [Age Distribution in ZIP Code 18202 (Hazleton, PA): 21.6% Are 65 or Older](age-distribution-18202.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18202>
+- [Age Distribution in ZIP Code 18210 (Albrightsville, PA): 26.5% Are 65 or Older](age-distribution-18210.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18210>
+- [Age Distribution in ZIP Code 18211 (Andreas, PA): 29.7% Are 65 or Older](age-distribution-18211.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18211>
+- [Age Distribution in ZIP Code 18214 (Barnesville, PA): 21.0% Are 65 or Older](age-distribution-18214.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18214>
+- [Age Distribution in ZIP Code 18216 (Beaver Meadows, PA): 26.3% Are 65 or Older](age-distribution-18216.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18216>
+- [Age Distribution in ZIP Code 18218 (Coaldale, PA): 16.3% Are 65 or Older](age-distribution-18218.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18218>
+- [Age Distribution in ZIP Code 18219 (Conyngham, PA): 22.5% Are 65 or Older](age-distribution-18219.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18219>
+- [Age Distribution in ZIP Code 18222 (Drums, PA): 21.2% Are 65 or Older](age-distribution-18222.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18222>
+- [Age Distribution in ZIP Code 18224 (Freeland, PA): 20.6% Are 65 or Older](age-distribution-18224.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18224>
+- [Age Distribution in ZIP Code 18229 (Jim Thorpe, PA): 25.8% Are 65 or Older](age-distribution-18229.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18229>
+- [Age Distribution in ZIP Code 18232 (Lansford, PA): 17.1% Are 65 or Older](age-distribution-18232.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18232>
+- [Age Distribution in ZIP Code 18234 (Lattimer Mines, PA): 61.4% Are 65 or Older](age-distribution-18234.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18234>
+- [Age Distribution in ZIP Code 18235 (Lehighton, PA): 20.3% Are 65 or Older](age-distribution-18235.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18235>
+- [Age Distribution in ZIP Code 18237 (Mcadoo, PA): 13.8% Are 65 or Older](age-distribution-18237.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18237>
+- [Age Distribution in ZIP Code 18240 (Nesquehoning, PA): 21.1% Are 65 or Older](age-distribution-18240.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18240>
+- [Age Distribution in ZIP Code 18248 (Sheppton, PA): 16.7% Are 65 or Older](age-distribution-18248.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18248>
+- [Age Distribution in ZIP Code 18249 (Sugarloaf, PA): 26.4% Are 65 or Older](age-distribution-18249.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18249>
+- [Age Distribution in ZIP Code 18250 (Summit Hill, PA): 17.0% Are 65 or Older](age-distribution-18250.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18250>
+- [Age Distribution in ZIP Code 18252 (Tamaqua, PA): 19.1% Are 65 or Older](age-distribution-18252.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18252>
+- [Age Distribution in ZIP Code 18254 (Tresckow, PA): 15.8% Are 65 or Older](age-distribution-18254.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18254>
+- [Age Distribution in ZIP Code 18255 (Weatherly, PA): 26.9% Are 65 or Older](age-distribution-18255.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18255>
+- [Age Distribution in ZIP Code 18301 (East Stroudsburg, PA)](age-distribution-18301.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18301>
+- [Age Distribution in ZIP Code 18302 (East Stroudsburg, PA)](age-distribution-18302.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18302>
+- [Age Distribution in ZIP Code 18321 (Bartonsville, PA): 17.1% Are 65 or Older](age-distribution-18321.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18321>
+- [Age Distribution in ZIP Code 18322 (Brodheadsville, PA): 18.1% Are 65 or Older](age-distribution-18322.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18322>
+- [Age Distribution in ZIP Code 18324 (Bushkill, PA): 16.6% Are 65 or Older](age-distribution-18324.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18324>
+- [Age Distribution in ZIP Code 18325 (Canadensis, PA): 25.1% Are 65 or Older](age-distribution-18325.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18325>
+- [Age Distribution in ZIP Code 18326 (Cresco, PA): 19.5% Are 65 or Older](age-distribution-18326.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18326>
+- [Age Distribution in ZIP Code 18327 (Delaware Water Gap, PA)](age-distribution-18327.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18327>
+- [Age Distribution in ZIP Code 18328 (Dingmans Ferry, PA): 21.7% Are 65 or Older](age-distribution-18328.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18328>
+- [Age Distribution in ZIP Code 18330 (Effort, PA): 14.7% Are 65 or Older](age-distribution-18330.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18330>
+- [Age Distribution in ZIP Code 18331 (Gilbert, PA): 47.6% Are 65 or Older](age-distribution-18331.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18331>
+- [Age Distribution in ZIP Code 18332 (Henryville, PA): 14.3% Are 65 or Older](age-distribution-18332.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18332>
+- [Age Distribution in ZIP Code 18334 (Long Pond, PA): 16.5% Are 65 or Older](age-distribution-18334.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18334>
+- [Age Distribution in ZIP Code 18335 (Marshalls Creek, PA): 5.1% Are 65 or Older](age-distribution-18335.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18335>
+- [Age Distribution in ZIP Code 18336 (Matamoras, PA): 28.4% Are 65 or Older](age-distribution-18336.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18336>
+- [Age Distribution in ZIP Code 18337 (Milford, PA): 21.6% Are 65 or Older](age-distribution-18337.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18337>
+- [Age Distribution in ZIP Code 18342 (Mountainhome, PA): 9.9% Are 65 or Older](age-distribution-18342.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18342>
+- [Age Distribution in ZIP Code 18343 (Mount Bethel, PA): 24.3% Are 65 or Older](age-distribution-18343.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18343>
+- [Age Distribution in ZIP Code 18344 (Mount Pocono, PA): 25.5% Are 65 or Older](age-distribution-18344.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18344>
+- [Age Distribution in ZIP Code 18346 (Pocono Summit, PA): 16.6% Are 65 or Older](age-distribution-18346.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18346>
+- [Age Distribution in ZIP Code 18347 (Pocono Lake, PA): 34.0% Are 65 or Older](age-distribution-18347.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18347>
+- [Age Distribution in ZIP Code 18350 (Pocono Pines, PA): 25.8% Are 65 or Older](age-distribution-18350.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18350>
+- [Age Distribution in ZIP Code 18351 (Portland, PA): 13.7% Are 65 or Older](age-distribution-18351.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18351>
+- [Age Distribution in ZIP Code 18353 (Saylorsburg, PA): 27.3% Are 65 or Older](age-distribution-18353.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18353>
+- [Age Distribution in ZIP Code 18354 (Sciota, PA): 19.5% Are 65 or Older](age-distribution-18354.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18354>
+- [Age Distribution in ZIP Code 18355 (Scotrun, PA): 17.5% Are 65 or Older](age-distribution-18355.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18355>
+- [Age Distribution in ZIP Code 18360 (Stroudsburg, PA): 21.7% Are 65 or Older](age-distribution-18360.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18360>
+- [Age Distribution in ZIP Code 18370 (Swiftwater, PA): 7.0% Are 65 or Older](age-distribution-18370.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18370>
+- [Age Distribution in ZIP Code 18371 (Tamiment, PA): 21.2% Are 65 or Older](age-distribution-18371.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18371>
+- [Age Distribution in ZIP Code 18372 (Tannersville, PA): 17.1% Are 65 or Older](age-distribution-18372.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18372>
+- [Age Distribution in ZIP Code 18403 (Archbald, PA): 19.9% Are 65 or Older](age-distribution-18403.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18403>
+- [Age Distribution in ZIP Code 18405 (Beach Lake, PA): 26.8% Are 65 or Older](age-distribution-18405.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18405>
+- [Age Distribution in ZIP Code 18407 (Carbondale, PA): 19.7% Are 65 or Older](age-distribution-18407.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18407>
+- [Age Distribution in ZIP Code 18411 (Clarks Summit, PA): 23.1% Are 65 or Older](age-distribution-18411.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18411>
+- [Age Distribution in ZIP Code 18414 (Dalton, PA): 23.5% Are 65 or Older](age-distribution-18414.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18414>
+- [Age Distribution in ZIP Code 18415 (Damascus, PA): 29.9% Are 65 or Older](age-distribution-18415.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18415>
+- [Age Distribution in ZIP Code 18417 (Equinunk, PA): 27.0% Are 65 or Older](age-distribution-18417.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18417>
+- [Age Distribution in ZIP Code 18419 (Factoryville, PA): 20.1% Are 65 or Older](age-distribution-18419.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18419>
+- [Age Distribution in ZIP Code 18421 (Forest City, PA): 20.9% Are 65 or Older](age-distribution-18421.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18421>
+- [Age Distribution in ZIP Code 18424 (Gouldsboro, PA): 22.4% Are 65 or Older](age-distribution-18424.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18424>
+- [Age Distribution in ZIP Code 18425 (Greeley, PA): 31.2% Are 65 or Older](age-distribution-18425.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18425>
+- [Age Distribution in ZIP Code 18426 (Greentown, PA): 27.6% Are 65 or Older](age-distribution-18426.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18426>
+- [Age Distribution in ZIP Code 18428 (Hawley, PA): 31.9% Are 65 or Older](age-distribution-18428.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18428>
+- [Age Distribution in ZIP Code 18431 (Honesdale, PA): 24.7% Are 65 or Older](age-distribution-18431.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18431>
+- [Age Distribution in ZIP Code 18433 (Jermyn, PA): 18.1% Are 65 or Older](age-distribution-18433.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18433>
+- [Age Distribution in ZIP Code 18434 (Jessup, PA): 16.0% Are 65 or Older](age-distribution-18434.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18434>
+- [Age Distribution in ZIP Code 18435 (Lackawaxen, PA): 55.9% Are 65 or Older](age-distribution-18435.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18435>
+- [Age Distribution in ZIP Code 18436 (Lake Ariel, PA): 26.7% Are 65 or Older](age-distribution-18436.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18436>
+- [Age Distribution in ZIP Code 18438 (Lakeville, PA): 32.1% Are 65 or Older](age-distribution-18438.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18438>
+- [Age Distribution in ZIP Code 18444 (Moscow, PA): 22.8% Are 65 or Older](age-distribution-18444.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18444>
+- [Age Distribution in ZIP Code 18445 (Newfoundland, PA): 22.2% Are 65 or Older](age-distribution-18445.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18445>
+- [Age Distribution in ZIP Code 18446 (Nicholson, PA): 24.8% Are 65 or Older](age-distribution-18446.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18446>
+- [Age Distribution in ZIP Code 18447 (Olyphant, PA): 20.8% Are 65 or Older](age-distribution-18447.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18447>
+- [Age Distribution in ZIP Code 18452 (Peckville, PA): 29.8% Are 65 or Older](age-distribution-18452.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18452>
+- [Age Distribution in ZIP Code 18453 (Pleasant Mount, PA): 28.0% Are 65 or Older](age-distribution-18453.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18453>
+- [Age Distribution in ZIP Code 18458 (Shohola, PA): 19.6% Are 65 or Older](age-distribution-18458.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18458>
+- [Age Distribution in ZIP Code 18462 (Starrucca, PA): 22.7% Are 65 or Older](age-distribution-18462.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18462>
+- [Age Distribution in ZIP Code 18464 (Tafton, PA): 25.1% Are 65 or Older](age-distribution-18464.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18464>
+- [Age Distribution in ZIP Code 18465 (Thompson, PA): 25.0% Are 65 or Older](age-distribution-18465.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18465>
+- [Age Distribution in ZIP Code 18466 (Tobyhanna, PA): 17.7% Are 65 or Older](age-distribution-18466.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18466>
+- [Age Distribution in ZIP Code 18469 (Tyler Hill, PA): 35.5% Are 65 or Older](age-distribution-18469.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18469>
+- [Age Distribution in ZIP Code 18470 (Union Dale, PA): 30.7% Are 65 or Older](age-distribution-18470.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18470>
+- [Age Distribution in ZIP Code 18471 (Waverly, PA): 23.5% Are 65 or Older](age-distribution-18471.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18471>
+- [Age Distribution in ZIP Code 18472 (Waymart, PA): 15.4% Are 65 or Older](age-distribution-18472.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18472>
+- [Age Distribution in ZIP Code 18473 (White Mills, PA): 21.1% Are 65 or Older](age-distribution-18473.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18473>
+- [Age Distribution in ZIP Code 18503 (Scranton, PA): 26.6% Are 65 or Older](age-distribution-18503.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18503>
+- [Age Distribution in ZIP Code 18504 (Scranton, PA): 19.2% Are 65 or Older](age-distribution-18504.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18504>
+- [Age Distribution in ZIP Code 18505 (Scranton, PA): 19.4% Are 65 or Older](age-distribution-18505.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18505>
+- [Age Distribution in ZIP Code 18507 (Moosic, PA): 22.3% Are 65 or Older](age-distribution-18507.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18507>
+- [Age Distribution in ZIP Code 18508 (Scranton, PA): 20.3% Are 65 or Older](age-distribution-18508.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18508>
+- [Age Distribution in ZIP Code 18509 (Scranton, PA): 17.6% Are 65 or Older](age-distribution-18509.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18509>
+- [Age Distribution in ZIP Code 18510 (Scranton, PA): 17.9% Are 65 or Older](age-distribution-18510.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18510>
+- [Age Distribution in ZIP Code 18512 (Scranton, PA): 21.3% Are 65 or Older](age-distribution-18512.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18512>
+- [Age Distribution in ZIP Code 18517 (Taylor, PA): 17.1% Are 65 or Older](age-distribution-18517.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18517>
+- [Age Distribution in ZIP Code 18518 (Old Forge, PA): 24.5% Are 65 or Older](age-distribution-18518.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18518>
+- [Age Distribution in ZIP Code 18519 (Scranton, PA): 20.9% Are 65 or Older](age-distribution-18519.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18519>
+- [Age Distribution in ZIP Code 18602 (Bear Creek, PA): 15.6% Are 65 or Older](age-distribution-18602.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18602>
+- [Age Distribution in ZIP Code 18603 (Berwick, PA): 22.0% Are 65 or Older](age-distribution-18603.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18603>
+- [Age Distribution in ZIP Code 18610 (Blakeslee, PA): 23.1% Are 65 or Older](age-distribution-18610.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18610>
+- [Age Distribution in ZIP Code 18612 (Dallas, PA): 21.0% Are 65 or Older](age-distribution-18612.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18612>
+- [Age Distribution in ZIP Code 18614 (Dushore, PA): 31.7% Are 65 or Older](age-distribution-18614.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18614>
+- [Age Distribution in ZIP Code 18615 (Falls, PA): 26.0% Are 65 or Older](age-distribution-18615.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18615>
+- [Age Distribution in ZIP Code 18616 (Forksville, PA): 40.3% Are 65 or Older](age-distribution-18616.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18616>
+- [Age Distribution in ZIP Code 18617 (Glen Lyon, PA): 18.1% Are 65 or Older](age-distribution-18617.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18617>
+- [Age Distribution in ZIP Code 18618 (Harveys Lake, PA): 25.7% Are 65 or Older](age-distribution-18618.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18618>
+- [Age Distribution in ZIP Code 18621 (Hunlock Creek, PA): 23.3% Are 65 or Older](age-distribution-18621.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18621>
+- [Age Distribution in ZIP Code 18623 (Laceyville, PA): 21.2% Are 65 or Older](age-distribution-18623.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18623>
+- [Age Distribution in ZIP Code 18626 (Laporte, PA): 52.7% Are 65 or Older](age-distribution-18626.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18626>
+- [Age Distribution in ZIP Code 18629 (Mehoopany, PA): 32.5% Are 65 or Older](age-distribution-18629.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18629>
+- [Age Distribution in ZIP Code 18630 (Meshoppen, PA): 21.2% Are 65 or Older](age-distribution-18630.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18630>
+- [Age Distribution in ZIP Code 18631 (Mifflinville, PA): 24.9% Are 65 or Older](age-distribution-18631.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18631>
+- [Age Distribution in ZIP Code 18634 (Nanticoke, PA): 17.8% Are 65 or Older](age-distribution-18634.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18634>
+- [Age Distribution in ZIP Code 18635 (Nescopeck, PA): 22.4% Are 65 or Older](age-distribution-18635.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18635>
+- [Age Distribution in ZIP Code 18636 (Noxen, PA): 23.9% Are 65 or Older](age-distribution-18636.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18636>
+- [Age Distribution in ZIP Code 18640 (Pittston, PA): 21.6% Are 65 or Older](age-distribution-18640.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18640>
+- [Age Distribution in ZIP Code 18641 (Pittston, PA): 19.9% Are 65 or Older](age-distribution-18641.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18641>
+- [Age Distribution in ZIP Code 18642 (Duryea, PA): 20.1% Are 65 or Older](age-distribution-18642.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18642>
+- [Age Distribution in ZIP Code 18643 (Pittston, PA): 23.9% Are 65 or Older](age-distribution-18643.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18643>
+- [Age Distribution in ZIP Code 18644 (Wyoming, PA): 25.0% Are 65 or Older](age-distribution-18644.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18644>
+- [Age Distribution in ZIP Code 18651 (Plymouth, PA): 17.4% Are 65 or Older](age-distribution-18651.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18651>
+- [Age Distribution in ZIP Code 18655 (Shickshinny, PA): 24.8% Are 65 or Older](age-distribution-18655.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18655>
+- [Age Distribution in ZIP Code 18656 (Sweet Valley, PA): 23.1% Are 65 or Older](age-distribution-18656.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18656>
+- [Age Distribution in ZIP Code 18657 (Tunkhannock, PA): 23.5% Are 65 or Older](age-distribution-18657.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18657>
+- [Age Distribution in ZIP Code 18660 (Wapwallopen, PA): 21.6% Are 65 or Older](age-distribution-18660.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18660>
+- [Age Distribution in ZIP Code 18661 (White Haven, PA): 26.6% Are 65 or Older](age-distribution-18661.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18661>
+- [Age Distribution in ZIP Code 18701 (Wilkes Barre, PA): 16.0% Are 65 or Older](age-distribution-18701.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18701>
+- [Age Distribution in ZIP Code 18704 (Kingston, PA): 19.8% Are 65 or Older](age-distribution-18704.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18704>
+- [Age Distribution in ZIP Code 18705 (Wilkes Barre, PA): 17.5% Are 65 or Older](age-distribution-18705.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18705>
+- [Age Distribution in ZIP Code 18706 (Wilkes Barre, PA): 19.1% Are 65 or Older](age-distribution-18706.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18706>
+- [Age Distribution in ZIP Code 18707 (Mountain Top, PA): 18.0% Are 65 or Older](age-distribution-18707.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18707>
+- [Age Distribution in ZIP Code 18708 (Shavertown, PA): 24.2% Are 65 or Older](age-distribution-18708.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18708>
+- [Age Distribution in ZIP Code 18709 (Luzerne, PA): 25.4% Are 65 or Older](age-distribution-18709.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18709>
+- [Age Distribution in ZIP Code 18801 (Montrose, PA): 25.8% Are 65 or Older](age-distribution-18801.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18801>
+- [Age Distribution in ZIP Code 18810 (Athens, PA): 23.6% Are 65 or Older](age-distribution-18810.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18810>
+- [Age Distribution in ZIP Code 18812 (Brackney, PA): 27.5% Are 65 or Older](age-distribution-18812.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18812>
+- [Age Distribution in ZIP Code 18818 (Friendsville, PA): 19.9% Are 65 or Older](age-distribution-18818.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18818>
+- [Age Distribution in ZIP Code 18821 (Great Bend, PA): 25.0% Are 65 or Older](age-distribution-18821.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18821>
+- [Age Distribution in ZIP Code 18822 (Hallstead, PA): 22.0% Are 65 or Older](age-distribution-18822.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18822>
+- [Age Distribution in ZIP Code 18824 (Hop Bottom, PA): 29.0% Are 65 or Older](age-distribution-18824.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18824>
+- [Age Distribution in ZIP Code 18826 (Kingsley, PA): 22.6% Are 65 or Older](age-distribution-18826.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18826>
+- [Age Distribution in ZIP Code 18829 (Le Raysville, PA): 15.3% Are 65 or Older](age-distribution-18829.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18829>
+- [Age Distribution in ZIP Code 18830 (Little Meadows, PA): 33.2% Are 65 or Older](age-distribution-18830.md) — source: <https://www.aptologia.com/us/studies/age-distribution/18830>

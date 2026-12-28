@@ -1,0 +1,110 @@
+---
+title: "Age Distribution in ZIP Code 15824 (Brockway, PA): 20.0% Are 65 or Older"
+description: "In ZIP Code 15824 (Brockway, PA), 20.0% of residents are 65 or older. That is 2.8 percentage points above the U.S. share (17.2%). ZIP 15824 has the 57"
+---
+
+# Age Distribution in ZIP Code 15824 (Brockway, PA): 20.0% Are 65 or Older
+
+In ZIP Code 15824 (Brockway, PA), 20.0% of residents are 65 or older. That is 2.8 percentage points above the U.S. share (17.2%). ZIP 15824 has the 575th…
+
+## Age Distribution in ZIP Code 15824 (Brockway, PA)
+
+In ZIP Code 15824 (Brockway, PA), 20.0% of residents are 65 or older. That is 2.8 percentage points above the U.S. share (17.2%).
+
+ZIP 15824 has the 575th lowest share of 1,339 Pennsylvania ZIP codes.
+
+## How it compares
+
+ZIP 15824 20.0% Jefferson County 22.2% Pennsylvania 19.5% United States 17.2%
+
+## The full picture in ZIP 15824
+
+The dark line marks the U.S. share.
+
+Under 18 21.2% 18–24 6.0% 25–34 12.4% 35–44 13.0% 45–54 13.6% 55–64 13.8% 65–74 10.3% 75–84 6.8% 85 and older 2.8% Group Residents Share Pennsylvania U.S.
+
+Under 18 1,086 21.2% 20.4% 22.0%
+
+18–24 305 6.0% 9.0% 9.1%
+
+25–34 635 12.4% 13.0% 13.7%
+
+35–44 666 13.0% 12.6% 13.2%
+
+45–54 695 13.6% 11.9% 12.2%
+
+55–64 705 13.8% 13.6% 12.7%
+
+65–74 529 10.3% 11.4% 10.2%
+
+75–84 350 6.8% 5.7% 5.1%
+
+85 and older 144 2.8% 2.4% 1.9%
+
+## Where ZIP 15824 falls among Pennsylvania ZIP codes
+
+Each bar counts Pennsylvania ZIP codes. The purple bar is where ZIP 15824 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,155 Pennsylvania ZIP codes with 1,000 or more residents, those with a higher share of adults who are veterans tend to have a higher share of residents 65 or older (correlation 0.47). ZIP 15824's share of adults who are veterans is 9.5%. Going by that alone, you would expect its share of residents 65 or older to be about 23.2%. It is 20.0%.
+
+↑ Share of residents 65 or older (5.7% to 34.0%) Share of adults who are veterans (1.3% to 14.9%) → Each dot is one of the Pennsylvania ZIP codes; 231 of 1,155 are drawn. The purple dot is ZIP 15824. Two things moving together does not mean one causes the other.
+
+## ZIP 15824's statistical twins
+
+We compared ZIP 15824 with 1,154 other Pennsylvania ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 16153.
+
+ZIP code Residents Share of residents 65 or older
+
+ZIP 15824 5,115 20.0%
+
+ZIP 16153 2,234 20.8%
+
+ZIP 16686 13,427 21.8%
+
+ZIP 17724 4,693 20.8%
+
+ZIP 16232 4,025 19.8%
+
+ZIP 16641 2,348 19.5%
+
+## What else is unusual about ZIP 15824
+
+Measure ZIP 15824 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 31.5% lower than about 96%
+
+Median rent $733 lower than about 95%
+
+## Highest and lowest in Jefferson County
+
+ZIP code Share of residents 65 or older
+
+ZIP 15860 28.2%
+
+ZIP 15864 24.9%
+
+ZIP 15825 23.8%
+
+ZIP 15767 23.7%
+
+ZIP 15865 22.8%
+
+ZIP 15829 21.7%
+
+ZIP 16240 20.7%
+
+ZIP 15824 20.0%
+
+ZIP 15851 16.9%
+
+ZIP 15715 16.2%
+
+11 ZIP codes in Jefferson County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/15824](https://www.aptologia.com/us/studies/age-distribution/15824)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

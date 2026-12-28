@@ -1,0 +1,102 @@
+---
+title: "Age Distribution in ZIP Code 17859 (Orangeville, PA): 25.8% Are 65 or Older"
+description: "In ZIP Code 17859 (Orangeville, PA), 25.8% of residents are 65 or older. That is 8.6 percentage points above the U.S. share (17.2%). It also stands ou"
+---
+
+# Age Distribution in ZIP Code 17859 (Orangeville, PA): 25.8% Are 65 or Older
+
+In ZIP Code 17859 (Orangeville, PA), 25.8% of residents are 65 or older. That is 8.6 percentage points above the U.S. share (17.2%). It also stands out on…
+
+## Age Distribution in ZIP Code 17859 (Orangeville, PA)
+
+In ZIP Code 17859 (Orangeville, PA), 25.8% of residents are 65 or older. That is 8.6 percentage points above the U.S. share (17.2%).
+
+It also stands out on “25–34”: 8.7%, against 13.7% nationwide.
+
+ZIP 17859 has the 231st highest share of 1,339 Pennsylvania ZIP codes.
+
+## How it compares
+
+ZIP 17859 25.8% Columbia County 20.3% Pennsylvania 19.5% United States 17.2%
+
+## The full picture in ZIP 17859
+
+The dark line marks the U.S. share.
+
+Under 18 19.9% 18–24 6.3% 25–34 8.7% 35–44 11.3% 45–54 12.7% 55–64 15.2% 65–74 14.4% 75–84 8.1% 85 and older 3.3% Group Residents Share Pennsylvania U.S.
+
+Under 18 538 19.9% 20.4% 22.0%
+
+18–24 171 6.3% 9.0% 9.1%
+
+25–34 235 8.7% 13.0% 13.7%
+
+35–44 305 11.3% 12.6% 13.2%
+
+45–54 344 12.7% 11.9% 12.2%
+
+55–64 410 15.2% 13.6% 12.7%
+
+65–74 390 14.4% 11.4% 10.2%
+
+75–84 220 8.1% 5.7% 5.1%
+
+85 and older 88 3.3% 2.4% 1.9%
+
+## Where ZIP 17859 falls among Pennsylvania ZIP codes
+
+Each bar counts Pennsylvania ZIP codes. The purple bar is where ZIP 17859 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,155 Pennsylvania ZIP codes with 1,000 or more residents, those with a higher share of adults who are veterans tend to have a higher share of residents 65 or older (correlation 0.47). ZIP 17859's share of adults who are veterans is 10.7%. Going by that alone, you would expect its share of residents 65 or older to be about 24.4%. It is 25.8%, close to what you would expect.
+
+↑ Share of residents 65 or older (5.7% to 34.0%) Share of adults who are veterans (1.3% to 14.9%) → Each dot is one of the Pennsylvania ZIP codes; 231 of 1,155 are drawn. The purple dot is ZIP 17859. Two things moving together does not mean one causes the other.
+
+## ZIP 17859's statistical twins
+
+We compared ZIP 17859 with 1,154 other Pennsylvania ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 17754.
+
+ZIP code Residents Share of residents 65 or older
+
+ZIP 17859 2,701 25.8%
+
+ZIP 17754 12,061 26.2%
+
+ZIP 16901 10,242 29.1%
+
+ZIP 15332 7,678 27.8%
+
+ZIP 17846 3,621 23.4%
+
+ZIP 15052 2,873 21.0%
+
+## Highest and lowest in Columbia County
+
+ZIP code Share of residents 65 or older
+
+ZIP 17878 27.6%
+
+ZIP 17824 26.0%
+
+ZIP 17859 25.8%
+
+ZIP 17814 25.6%
+
+ZIP 18631 24.9%
+
+ZIP 17820 24.3%
+
+ZIP 17846 23.4%
+
+ZIP 18603 22.0%
+
+ZIP 17815 17.5%
+
+9 ZIP codes in Columbia County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/17859](https://www.aptologia.com/us/studies/age-distribution/17859)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

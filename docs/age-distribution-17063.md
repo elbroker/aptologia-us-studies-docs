@@ -1,0 +1,114 @@
+---
+title: "Age Distribution in ZIP Code 17063 (Milroy, PA): 18.2% Are 65 or Older"
+description: "In ZIP Code 17063 (Milroy, PA), 18.2% of residents are 65 or older. That is 1.0 percentage points above the U.S. share (17.2%). ZIP 17063 has the 409t"
+---
+
+# Age Distribution in ZIP Code 17063 (Milroy, PA): 18.2% Are 65 or Older
+
+In ZIP Code 17063 (Milroy, PA), 18.2% of residents are 65 or older. That is 1.0 percentage points above the U.S. share (17.2%). ZIP 17063 has the 409th…
+
+## Age Distribution in ZIP Code 17063 (Milroy, PA)
+
+In ZIP Code 17063 (Milroy, PA), 18.2% of residents are 65 or older. That is 1.0 percentage points above the U.S. share (17.2%).
+
+ZIP 17063 has the 409th lowest share of 1,339 Pennsylvania ZIP codes.
+
+## How it compares
+
+ZIP 17063 18.2% Mifflin County 22.0% Pennsylvania 19.5% United States 17.2%
+
+## The full picture in ZIP 17063
+
+The dark line marks the U.S. share.
+
+Under 18 25.6% 18–24 8.6% 25–34 11.5% 35–44 12.2% 45–54 13.5% 55–64 10.5% 65–74 11.6% 75–84 5.0% 85 and older 1.6% Group Residents Share Pennsylvania U.S.
+
+Under 18 812 25.6% 20.4% 22.0%
+
+18–24 272 8.6% 9.0% 9.1%
+
+25–34 365 11.5% 13.0% 13.7%
+
+35–44 389 12.2% 12.6% 13.2%
+
+45–54 428 13.5% 11.9% 12.2%
+
+55–64 332 10.5% 13.6% 12.7%
+
+65–74 368 11.6% 11.4% 10.2%
+
+75–84 160 5.0% 5.7% 5.1%
+
+85 and older 51 1.6% 2.4% 1.9%
+
+## Where ZIP 17063 falls among Pennsylvania ZIP codes
+
+Each bar counts Pennsylvania ZIP codes. The purple bar is where ZIP 17063 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,155 Pennsylvania ZIP codes with 1,000 or more residents, those with a higher share of adults who are veterans tend to have a higher share of residents 65 or older (correlation 0.47). ZIP 17063's share of adults who are veterans is 9.7%. Going by that alone, you would expect its share of residents 65 or older to be about 23.4%. It is 18.2%.
+
+↑ Share of residents 65 or older (5.7% to 34.0%) Share of adults who are veterans (1.3% to 14.9%) → Each dot is one of the Pennsylvania ZIP codes; 231 of 1,155 are drawn. The purple dot is ZIP 17063. Two things moving together does not mean one causes the other.
+
+## ZIP 17063's statistical twins
+
+We compared ZIP 17063 with 1,154 other Pennsylvania ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 17853.
+
+ZIP code Residents Share of residents 65 or older
+
+ZIP 17063 3,177 18.2%
+
+ZIP 17853 2,993 16.0%
+
+ZIP 16948 1,570 18.9%
+
+ZIP 17845 2,058 23.6%
+
+ZIP 16404 3,446 22.2%
+
+ZIP 17094 2,424 20.5%
+
+## What else is unusual about ZIP 17063
+
+Measure ZIP 17063 Against U.S. ZIP codes
+
+Share of workers who work from home 0.8% lower than about 99%
+
+Share of households that moved in since 2020 8.5% lower than about 98%
+
+Share of renters spending 30% or more on rent 30.1% lower than about 97%
+
+Share of residents without health insurance 22.0% higher than about 97%
+
+Share of households earning $200,000 or more 1.4% lower than about 95%
+
+Share of workers in management, science and arts 21.2% lower than about 95%
+
+## Highest and lowest in Mifflin County
+
+ZIP code Share of residents 65 or older
+
+ZIP 17099 43.4%
+
+ZIP 17051 26.0%
+
+ZIP 17044 22.9%
+
+ZIP 17841 21.6%
+
+ZIP 17004 21.1%
+
+ZIP 17084 18.6%
+
+ZIP 17063 18.2%
+
+ZIP 17009 15.7%
+
+8 ZIP codes in Mifflin County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/17063](https://www.aptologia.com/us/studies/age-distribution/17063)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
