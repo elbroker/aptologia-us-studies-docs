@@ -1,0 +1,112 @@
+---
+title: "Age Distribution in ZIP Code 28133 (Peachland, NC): 20.0% Are 65 or Older"
+description: "In ZIP Code 28133 (Peachland, NC), 20.0% of residents are 65 or older. That is 2.8 percentage points above the U.S. share (17.2%). It also stands out "
+---
+
+# Age Distribution in ZIP Code 28133 (Peachland, NC): 20.0% Are 65 or Older
+
+In ZIP Code 28133 (Peachland, NC), 20.0% of residents are 65 or older. That is 2.8 percentage points above the U.S. share (17.2%). It also stands out on…
+
+## Age Distribution in ZIP Code 28133 (Peachland, NC)
+
+In ZIP Code 28133 (Peachland, NC), 20.0% of residents are 65 or older. That is 2.8 percentage points above the U.S. share (17.2%).
+
+It also stands out on “Under 18”: 12.8%, against 22.0% nationwide.
+
+ZIP 28133 has the 339th highest share of 740 North Carolina ZIP codes.
+
+## How it compares
+
+ZIP 28133 20.0% Anson County 19.7% North Carolina 17.2% United States 17.2%
+
+## The full picture in ZIP 28133
+
+The dark line marks the U.S. share.
+
+Under 18 12.8% 18–24 3.7% 25–34 18.7% 35–44 14.3% 45–54 13.2% 55–64 17.4% 65–74 12.2% 75–84 6.5% 85 and older 1.3% Group Residents Share North Carolina U.S.
+
+Under 18 263 12.8% 21.8% 22.0%
+
+18–24 76 3.7% 9.5% 9.1%
+
+25–34 386 18.7% 13.4% 13.7%
+
+35–44 294 14.3% 12.8% 13.2%
+
+45–54 271 13.2% 12.6% 12.2%
+
+55–64 358 17.4% 12.8% 12.7%
+
+65–74 252 12.2% 10.3% 10.2%
+
+75–84 133 6.5% 5.1% 5.1%
+
+85 and older 27 1.3% 1.7% 1.9%
+
+## Where ZIP 28133 falls among North Carolina ZIP codes
+
+Each bar counts North Carolina ZIP codes. The purple bar is where ZIP 28133 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 679 North Carolina ZIP codes with 1,000 or more residents, those with a higher share of households that rent tend to have a lower share of residents 65 or older (correlation -0.40). ZIP 28133's share of households that rent is 26.6%. Going by that alone, you would expect its share of residents 65 or older to be about 20.4%. It is 20.0%, close to what you would expect.
+
+↑ Share of residents 65 or older (5.6% to 42.9%) Share of households that rent (4.7% to 71.6%) → Each dot is one of the North Carolina ZIP codes; 227 of 679 are drawn. The purple dot is ZIP 28133. Two things moving together does not mean one causes the other.
+
+## ZIP 28133's statistical twins
+
+We compared ZIP 28133 with 690 other North Carolina ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 27882.
+
+ZIP code Residents Share of residents 65 or older
+
+ZIP 28133 2,060 20.0%
+
+ZIP 27882 8,358 22.9%
+
+ZIP 28170 10,103 20.9%
+
+ZIP 28623 1,814 23.6%
+
+ZIP 28634 5,353 16.6%
+
+ZIP 28021 13,865 21.6%
+
+## What else is unusual about ZIP 28133
+
+Measure ZIP 28133 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 20.7% lower than about 99%
+
+Income gap between owners and renters 0.68 times lower than about 99%
+
+Share of households earning $200,000 or more 0.1% lower than about 99%
+
+Share of one-person households 50.3% higher than about 99%
+
+Share of commuters who leave before 6 a.m. 31.7% higher than about 97%
+
+Median rent $700 lower than about 97%
+
+## Highest and lowest in Anson County
+
+ZIP code Share of residents 65 or older
+
+ZIP 28007 30.3%
+
+ZIP 28119 22.6%
+
+ZIP 28170 20.9%
+
+ZIP 28091 20.6%
+
+ZIP 28133 20.0%
+
+ZIP 28135 13.8%
+
+6 ZIP codes in Anson County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/28133](https://www.aptologia.com/us/studies/age-distribution/28133)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
