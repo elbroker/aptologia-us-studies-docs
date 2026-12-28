@@ -1,0 +1,112 @@
+---
+title: "The Age of Remote Workers in ZIP Code 93463 (Solvang, CA): 22.4% Are 25 to 44"
+description: "In ZIP Code 93463 (Solvang, CA), 22.4% of people who work from home are 25 to 44. That is less than half the U.S. share (47.3%). It also stands out on"
+---
+
+# The Age of Remote Workers in ZIP Code 93463 (Solvang, CA): 22.4% Are 25 to 44
+
+In ZIP Code 93463 (Solvang, CA), 22.4% of people who work from home are 25 to 44. That is less than half the U.S. share (47.3%). It also stands out on “65…
+
+## The Age of Remote Workers in ZIP Code 93463 (Solvang, CA)
+
+In ZIP Code 93463 (Solvang, CA), 22.4% of people who work from home are 25 to 44. That is less than half the U.S. share (47.3%).
+
+It also stands out on “65 and older”: 23.3%, against 7.6% nationwide.
+
+It is the lowest of the 15 ZIP codes measured in Santa Barbara County.
+
+ZIP 93463 has the 15th lowest share of 1,026 California ZIP codes.
+
+It is lower than in about 96% of U.S. ZIP codes.
+
+## How it compares
+
+ZIP 93463 22.4% Santa Barbara County 42.4% California 49.3% United States 47.3%
+
+## The full picture in ZIP 93463
+
+The dark line marks the U.S. share.
+
+16–24 1.2% 25–44 22.4% 45–54 27.2% 55–59 16.0% 60–64 9.8% 65 and older 23.3% Group People Share California U.S.
+
+16–24 9 1.2% 5.7% 6.4%
+
+25–44 169 22.4% 49.3% 47.3%
+
+45–54 205 27.2% 20.8% 21.5%
+
+55–59 121 16.0% 9.1% 9.5%
+
+60–64 74 9.8% 7.3% 7.8%
+
+65 and older 176 23.3% 7.9% 7.6%
+
+## Where ZIP 93463 falls among California ZIP codes
+
+Each bar counts California ZIP codes. The purple bar is where ZIP 93463 falls. The ends group the lowest and highest 1%.
+
+## ZIP 93463 breaks a California pattern
+
+Across 1,255 California ZIP codes with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of remote workers aged 25 to 44 (correlation 0.49). ZIP 93463's share of households that rent is 40.3%. Going by that alone, you would expect its share of remote workers aged 25 to 44 to be about 45.2%. It is 22.4%, much lower than expected.
+
+↑ Share of remote workers aged 25 to 44 (4.2% to 80.3%) Share of households that rent (7.5% to 92.4%) → Each dot is one of the California ZIP codes; 251 of 1,255 are drawn. The purple dot is ZIP 93463. Two things moving together does not mean one causes the other.
+
+## ZIP 93463's statistical twins
+
+We compared ZIP 93463 with 1,418 other California ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 95476.
+
+ZIP code Residents Share of remote workers aged 25 to 44
+
+ZIP 93463 8,130 22.4%
+
+ZIP 95476 35,196 23.0%
+
+ZIP 95472 28,747 25.8%
+
+ZIP 94952 33,785 33.7%
+
+ZIP 94574 7,457 24.5%
+
+ZIP 93420 31,345 35.9%
+
+## What else is unusual about ZIP 93463
+
+Measure ZIP 93463 Against U.S. ZIP codes
+
+Median home value $1,114,500 higher than about 98%
+
+Share of homeowners spending 30% or more on housing 34.8% higher than about 95%
+
+Share of residents 65 or older 32.3% higher than about 94%
+
+## Highest and lowest in Santa Barbara County
+
+ZIP code Share of remote workers aged 25 to 44
+
+ZIP 93427 65.5%
+
+ZIP 93101 50.7%
+
+ZIP 93109 49.1%
+
+ZIP 93013 49.0%
+
+ZIP 93436 45.3%
+
+ZIP 93111 41.1%
+
+ZIP 93110 41.0%
+
+ZIP 93454 34.2%
+
+ZIP 93108 22.7%
+
+ZIP 93463 22.4%
+
+15 ZIP codes in Santa Barbara County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-of-remote-workers/93463](https://www.aptologia.com/us/studies/age-of-remote-workers/93463)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
