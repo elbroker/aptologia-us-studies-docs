@@ -1,0 +1,114 @@
+---
+title: "Age Distribution in ZIP Code 91355 (Valencia, CA): 19.7% Are 65 or Older"
+description: "In ZIP Code 91355 (Valencia, CA), 19.7% of residents are 65 or older. That is 2.5 percentage points above the U.S. share (17.2%). ZIP 91355 has the 53"
+---
+
+# Age Distribution in ZIP Code 91355 (Valencia, CA): 19.7% Are 65 or Older
+
+In ZIP Code 91355 (Valencia, CA), 19.7% of residents are 65 or older. That is 2.5 percentage points above the U.S. share (17.2%). ZIP 91355 has the 537th…
+
+## Age Distribution in ZIP Code 91355 (Valencia, CA)
+
+In ZIP Code 91355 (Valencia, CA), 19.7% of residents are 65 or older. That is 2.5 percentage points above the U.S. share (17.2%).
+
+ZIP 91355 has the 537th highest share of 1,531 California ZIP codes.
+
+## How it compares
+
+ZIP 91355 19.7% Los Angeles County 15.2% California 15.7% United States 17.2%
+
+## The full picture in ZIP 91355
+
+The dark line marks the U.S. share.
+
+Under 18 18.4% 18–24 8.0% 25–34 13.1% 35–44 13.4% 45–54 12.4% 55–64 15.0% 65–74 10.6% 75–84 6.1% 85 and older 2.9% Group Residents Share California U.S.
+
+Under 18 5,357 18.4% 22.0% 22.0%
+
+18–24 2,342 8.0% 9.1% 9.1%
+
+25–34 3,805 13.1% 14.8% 13.7%
+
+35–44 3,914 13.4% 13.9% 13.2%
+
+45–54 3,610 12.4% 12.5% 12.2%
+
+55–64 4,363 15.0% 12.1% 12.7%
+
+65–74 3,097 10.6% 9.2% 10.2%
+
+75–84 1,777 6.1% 4.6% 5.1%
+
+85 and older 858 2.9% 1.9% 1.9%
+
+## Where ZIP 91355 falls among California ZIP codes
+
+Each bar counts California ZIP codes. The purple bar is where ZIP 91355 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,272 California ZIP codes with 1,000 or more residents, those with a higher share of vacant homes kept for seasonal use tend to have a higher share of residents 65 or older (correlation 0.58). ZIP 91355's share of vacant homes kept for seasonal use is 1.5%. Going by that alone, you would expect its share of residents 65 or older to be about 13.9%. It is 19.7%.
+
+↑ Share of residents 65 or older (5.6% to 48.4%) Share of vacant homes kept for seasonal use (0.0% to 94.6%) → Each dot is one of the California ZIP codes; 255 of 1,272 are drawn. The purple dot is ZIP 91355. Two things moving together does not mean one causes the other.
+
+## ZIP 91355's statistical twins
+
+We compared ZIP 91355 with 1,418 other California ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 94521.
+
+ZIP code Residents Share of residents 65 or older
+
+ZIP 91355 29,123 19.7%
+
+ZIP 94521 41,909 19.2%
+
+ZIP 90815 43,023 14.6%
+
+ZIP 93012 35,791 24.3%
+
+ZIP 90732 23,067 24.1%
+
+ZIP 91750 32,692 24.1%
+
+## What else is unusual about ZIP 91355
+
+Measure ZIP 91355 Against U.S. ZIP codes
+
+Share of renters paying $2,000 or more 87.8% higher than about 99%
+
+Share of homeowners spending 30% or more on housing 38.3% higher than about 98%
+
+Share of homeowners with no mortgage 23.1% lower than about 98%
+
+Median home value $806,200 higher than about 95%
+
+## Highest and lowest in Los Angeles County
+
+ZIP code Share of residents 65 or older
+
+ZIP 90073 57.4%
+
+ZIP 93553 41.6%
+
+ZIP 90067 37.9%
+
+ZIP 90210 30.9%
+
+ZIP 90265 28.5%
+
+ZIP 90071 0.0%
+
+ZIP 90089 0.0%
+
+ZIP 90263 0.0%
+
+ZIP 90639 0.0%
+
+ZIP 91330 0.0%
+
+281 ZIP codes in Los Angeles County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/91355](https://www.aptologia.com/us/studies/age-distribution/91355)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
