@@ -1,0 +1,108 @@
+---
+title: "The Age of Remote Workers in ZIP Code 55322 (Cologne, MN): 28.9% Are 25 to 44"
+description: "In ZIP Code 55322 (Cologne, MN), 28.9% of people who work from home are 25 to 44. That is 18.4 percentage points below the U.S. share (47.3%). ZIP 553"
+---
+
+# The Age of Remote Workers in ZIP Code 55322 (Cologne, MN): 28.9% Are 25 to 44
+
+In ZIP Code 55322 (Cologne, MN), 28.9% of people who work from home are 25 to 44. That is 18.4 percentage points below the U.S. share (47.3%). ZIP 55322 ha
+
+In ZIP Code 55322 (Cologne, MN), 28.9% of people who work from home are 25 to 44. That is 18.4 percentage points below the U.S. share (47.3%). ZIP 55322 has…
+
+## The Age of Remote Workers in ZIP Code 55322 (Cologne, MN)
+
+In ZIP Code 55322 (Cologne, MN), 28.9% of people who work from home are 25 to 44. That is 18.4 percentage points below the U.S. share (47.3%).
+
+ZIP 55322 has the 4th lowest share of 196 Minnesota ZIP codes.
+
+It also stands out on “55–59”: 41.1%, against 9.5% nationwide.
+
+It is lower than in about 92% of U.S. ZIP codes.
+
+## How it compares
+
+ZIP 55322 28.9% Carver County 44.3% Minnesota 47.0% United States 47.3%
+
+## The full picture in ZIP 55322
+
+The dark line marks the U.S. share.
+
+16–24 1.3% 25–44 28.9% 45–54 18.2% 55–59 41.1% 60–64 4.2% 65 and older 6.2% Group People Share Minnesota U.S.
+
+16–24 8 1.3% 6.3% 6.4%
+
+25–44 178 28.9% 47.0% 47.3%
+
+45–54 112 18.2% 21.7% 21.5%
+
+55–59 253 41.1% 10.1% 9.5%
+
+60–64 26 4.2% 8.3% 7.8%
+
+65 and older 38 6.2% 6.7% 7.6%
+
+## Where ZIP 55322 falls among Minnesota ZIP codes
+
+Each bar counts Minnesota ZIP codes. The purple bar is where ZIP 55322 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 417 Minnesota ZIP codes with 1,000 or more residents, those with a higher share of homes in buildings with 10 or more units tend to have a higher share of remote workers aged 25 to 44 (correlation 0.47). ZIP 55322's share of homes in buildings with 10 or more units is 2.1%. Going by that alone, you would expect its share of remote workers aged 25 to 44 to be about 38.1%. It is 28.9%.
+
+↑ Share of remote workers aged 25 to 44 (13.2% to 71.4%) Share of homes in buildings with 10 or more units (0.0% to 85.2%) → Each dot is one of the Minnesota ZIP codes; 209 of 417 are drawn. The purple dot is ZIP 55322. Two things moving together does not mean one causes the other.
+
+## ZIP 55322's statistical twins
+
+We compared ZIP 55322 with 564 other Minnesota ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 55315.
+
+ZIP code Residents Share of remote workers aged 25 to 44
+
+ZIP 55322 3,775 28.9%
+
+ZIP 55315 7,147 47.1%
+
+ZIP 55360 3,341 60.1%
+
+ZIP 55003 3,905 53.2%
+
+ZIP 55372 34,772 37.9%
+
+ZIP 55387 15,030 55.1%
+
+## What else is unusual about ZIP 55322
+
+Measure ZIP 55322 Against U.S. ZIP codes
+
+Income gap between owners and renters 4.33 times higher than about 99%
+
+Share of homes with nine or more rooms 34.3% higher than about 97%
+
+Share of homes built since 2010 26.8% higher than about 95%
+
+Share of workers who work from home 27.9% higher than about 95%
+
+## Highest and lowest in Carver County
+
+ZIP code Share of remote workers aged 25 to 44
+
+ZIP 55387 55.1%
+
+ZIP 55386 48.8%
+
+ZIP 55318 47.4%
+
+ZIP 55315 47.1%
+
+ZIP 55317 44.0%
+
+ZIP 55322 28.9%
+
+ZIP 55388 19.2%
+
+7 ZIP codes in Carver County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-of-remote-workers/55322](https://www.aptologia.com/us/studies/age-of-remote-workers/55322)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
