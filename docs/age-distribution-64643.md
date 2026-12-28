@@ -1,0 +1,100 @@
+---
+title: "Age Distribution in ZIP Code 64643 (Hale, MO): 25.4% Are 65 or Older"
+description: "In ZIP Code 64643 (Hale, MO), 25.4% of residents are 65 or older. That is 8.2 percentage points above the U.S. share (17.2%). It also stands out on “2"
+---
+
+# Age Distribution in ZIP Code 64643 (Hale, MO): 25.4% Are 65 or Older
+
+In ZIP Code 64643 (Hale, MO), 25.4% of residents are 65 or older. That is 8.2 percentage points above the U.S. share (17.2%). It also stands out on “25–34”
+
+## Age Distribution in ZIP Code 64643 (Hale, MO)
+
+In ZIP Code 64643 (Hale, MO), 25.4% of residents are 65 or older. That is 8.2 percentage points above the U.S. share (17.2%).
+
+It also stands out on “25–34”: 6.2%, against 13.7% nationwide.
+
+ZIP 64643 has the 125th highest share of 774 Missouri ZIP codes.
+
+## How it compares
+
+ZIP 64643 25.4% Carroll County 22.3% Missouri 17.9% United States 17.2%
+
+## The full picture in ZIP 64643
+
+The dark line marks the U.S. share.
+
+Under 18 17.6% 18–24 14.0% 25–34 6.2% 35–44 10.0% 45–54 10.6% 55–64 16.4% 65–74 15.2% 75–84 4.6% 85 and older 5.6% Group Residents Share Missouri U.S.
+
+Under 18 191 17.6% 22.3% 22.0%
+
+18–24 152 14.0% 9.1% 9.1%
+
+25–34 67 6.2% 13.2% 13.7%
+
+35–44 109 10.0% 12.8% 13.2%
+
+45–54 115 10.6% 11.6% 12.2%
+
+55–64 178 16.4% 13.0% 12.7%
+
+65–74 165 15.2% 10.6% 10.2%
+
+75–84 50 4.6% 5.3% 5.1%
+
+85 and older 61 5.6% 2.0% 1.9%
+
+## Where ZIP 64643 falls among Missouri ZIP codes
+
+Each bar counts Missouri ZIP codes. The purple bar is where ZIP 64643 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 489 Missouri ZIP codes with 1,000 or more residents, those with a higher share of vacant homes kept for seasonal use tend to have a higher share of residents 65 or older (correlation 0.50). ZIP 64643's share of vacant homes kept for seasonal use is 13.1%. Going by that alone, you would expect its share of residents 65 or older to be about 18.7%. It is 25.4%.
+
+↑ Share of residents 65 or older (7.4% to 46.8%) Share of vacant homes kept for seasonal use (0.0% to 97.0%) → Each dot is one of the Missouri ZIP codes; 245 of 489 are drawn. The purple dot is ZIP 64643. Two things moving together does not mean one causes the other.
+
+## ZIP 64643's statistical twins
+
+We compared ZIP 64643 with 620 other Missouri ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 64624.
+
+ZIP code Residents Share of residents 65 or older
+
+ZIP 64643 1,088 25.4%
+
+ZIP 64624 1,489 28.3%
+
+ZIP 65351 2,122 21.1%
+
+ZIP 65625 7,473 27.8%
+
+ZIP 64673 2,497 19.8%
+
+ZIP 64456 1,367 27.0%
+
+## What else is unusual about ZIP 64643
+
+Measure ZIP 64643 Against U.S. ZIP codes
+
+Share of homeowners spending 30% or more on housing 10.1% lower than about 97%
+
+Share of households without internet 20.0% higher than about 95%
+
+## Highest and lowest in Carroll County
+
+ZIP code Share of residents 65 or older
+
+ZIP 64643 25.4%
+
+ZIP 64633 21.4%
+
+ZIP 64622 20.8%
+
+ZIP 64668 19.9%
+
+4 ZIP codes in Carroll County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/64643](https://www.aptologia.com/us/studies/age-distribution/64643)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
