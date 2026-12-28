@@ -1,0 +1,92 @@
+---
+title: "Age Distribution in Delta, UT: 13.9% Are 65 or Older"
+description: "In Delta, UT, 13.9% of residents are 65 or older. That is 3.3 percentage points below the U.S. share (17.2%). It also stands out on “Under 18”: 29.7%…"
+---
+
+# Age Distribution in Delta, UT: 13.9% Are 65 or Older
+
+In Delta, UT, 13.9% of residents are 65 or older. That is 3.3 percentage points below the U.S. share (17.2%). It also stands out on “Under 18”: 29.7%…
+
+## Age Distribution in Delta, UT
+
+In Delta, UT, 13.9% of residents are 65 or older. That is 3.3 percentage points below the U.S. share (17.2%).
+
+It also stands out on “Under 18”: 29.7%, against 22.0% nationwide.
+
+Delta has the 99th highest share of 225 Utah cities and towns.
+
+## How it compares
+
+Delta 13.9% Millard County 17.1% Utah 11.9% United States 17.2%
+
+## The full picture in Delta
+
+The dark line marks the U.S. share.
+
+Under 18 29.7% 18–24 8.9% 25–34 14.8% 35–44 10.0% 45–54 6.7% 55–64 16.0% 65–74 8.9% 75–84 3.4% 85 and older 1.6% Group Residents Share Utah U.S.
+
+Under 18 1,102 29.7% 27.8% 22.0%
+
+18–24 330 8.9% 11.6% 9.1%
+
+25–34 547 14.8% 14.8% 13.7%
+
+35–44 370 10.0% 13.8% 13.2%
+
+45–54 249 6.7% 11.0% 12.2%
+
+55–64 593 16.0% 9.1% 12.7%
+
+65–74 330 8.9% 7.3% 10.2%
+
+75–84 126 3.4% 3.4% 5.1%
+
+85 and older 58 1.6% 1.2% 1.9%
+
+## Where Delta falls among Utah cities and towns
+
+Each bar counts Utah cities and towns. The purple bar is where Delta falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 174 Utah cities and towns with 1,000 or more residents, those with a higher share of homeowners with no mortgage tend to have a higher share of residents 65 or older (correlation 0.52). Delta's share of homeowners with no mortgage is 33.1%. Going by that alone, you would expect its share of residents 65 or older to be about 12.8%. It is 13.9%, close to what you would expect.
+
+↑ Share of residents 65 or older (2.9% to 31.9%) Share of homeowners with no mortgage (12.6% to 67.4%) → Each dot is one of the Utah cities and towns. The purple dot is Delta. Two things moving together does not mean one causes the other.
+
+## Delta's statistical twins
+
+We compared Delta with 174 other Utah cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Payson.
+
+City or town Residents Share of residents 65 or older
+
+Delta 3,705 13.9%
+
+Payson 23,039 10.3%
+
+Roosevelt 7,078 8.6%
+
+Taylorsville 58,678 13.5%
+
+Tremonton 11,477 8.3%
+
+West Valley City 138,437 9.0%
+
+## Highest and lowest in Millard County
+
+City or town Share of residents 65 or older
+
+Oak City 27.0%
+
+Delta 13.9%
+
+Fillmore 13.8%
+
+Hinckley 5.6%
+
+4 cities and towns in Millard County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/delta-ut](https://www.aptologia.com/us/studies/age-distribution/delta-ut)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
