@@ -1,0 +1,104 @@
+---
+title: "Age Distribution in ZIP Code 45346 (New Madison, OH): 26.8% Are 65 or Older"
+description: "In ZIP Code 45346 (New Madison, OH), 26.8% of residents are 65 or older. That is 9.6 percentage points above the U.S. share (17.2%). It also stands ou"
+---
+
+# Age Distribution in ZIP Code 45346 (New Madison, OH): 26.8% Are 65 or Older
+
+In ZIP Code 45346 (New Madison, OH), 26.8% of residents are 65 or older. That is 9.6 percentage points above the U.S. share (17.2%). It also stands out on…
+
+## Age Distribution in ZIP Code 45346 (New Madison, OH)
+
+In ZIP Code 45346 (New Madison, OH), 26.8% of residents are 65 or older. That is 9.6 percentage points above the U.S. share (17.2%).
+
+It also stands out on “75–84”: 10.2%, against 5.1% nationwide.
+
+ZIP 45346 has the 81st highest share of 1,014 Ohio ZIP codes.
+
+## How it compares
+
+ZIP 45346 26.8% Darke County 20.5% Ohio 18.3% United States 17.2%
+
+## The full picture in ZIP 45346
+
+The dark line marks the U.S. share.
+
+Under 18 20.1% 18–24 3.3% 25–34 6.1% 35–44 16.3% 45–54 10.4% 55–64 17.0% 65–74 16.1% 75–84 10.2% 85 and older 0.5% Group Residents Share Ohio U.S.
+
+Under 18 334 20.1% 22.0% 22.0%
+
+18–24 55 3.3% 8.9% 9.1%
+
+25–34 102 6.1% 13.2% 13.7%
+
+35–44 271 16.3% 12.5% 13.2%
+
+45–54 173 10.4% 12.0% 12.2%
+
+55–64 282 17.0% 13.2% 12.7%
+
+65–74 268 16.1% 10.9% 10.2%
+
+75–84 169 10.2% 5.2% 5.1%
+
+85 and older 9 0.5% 2.1% 1.9%
+
+## Where ZIP 45346 falls among Ohio ZIP codes
+
+Each bar counts Ohio ZIP codes. The purple bar is where ZIP 45346 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 924 Ohio ZIP codes with 1,000 or more residents, those with a higher share of households that moved in since 2020 tend to have a lower share of residents 65 or older (correlation -0.43). ZIP 45346's share of households that moved in since 2020 is 11.7%. Going by that alone, you would expect its share of residents 65 or older to be about 21.0%. It is 26.8%.
+
+↑ Share of residents 65 or older (7.4% to 33.1%) Share of households that moved in since 2020 (4.2% to 46.7%) → Each dot is one of the Ohio ZIP codes; 231 of 924 are drawn. The purple dot is ZIP 45346. Two things moving together does not mean one causes the other.
+
+## ZIP 45346's statistical twins
+
+We compared ZIP 45346 with 927 other Ohio ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 44410.
+
+ZIP code Residents Share of residents 65 or older
+
+ZIP 45346 1,663 26.8%
+
+ZIP 44410 15,992 27.4%
+
+ZIP 45383 6,912 21.3%
+
+ZIP 45344 16,979 20.0%
+
+ZIP 44057 19,445 20.9%
+
+ZIP 44255 7,318 21.0%
+
+## Highest and lowest in Darke County
+
+ZIP code Share of residents 65 or older
+
+ZIP 45362 37.4%
+
+ZIP 45346 26.8%
+
+ZIP 45348 22.9%
+
+ZIP 45331 22.7%
+
+ZIP 45380 19.6%
+
+ZIP 45332 18.9%
+
+ZIP 45304 17.4%
+
+ZIP 45308 15.0%
+
+ZIP 45328 14.2%
+
+ZIP 45303 13.5%
+
+12 ZIP codes in Darke County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/45346](https://www.aptologia.com/us/studies/age-distribution/45346)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

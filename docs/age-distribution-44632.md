@@ -1,0 +1,112 @@
+---
+title: "Age Distribution in ZIP Code 44632 (Hartville, OH): 21.5% Are 65 or Older"
+description: "In ZIP Code 44632 (Hartville, OH), 21.5% of residents are 65 or older. That is 4.3 percentage points above the U.S. share (17.2%). It also stands out "
+---
+
+# Age Distribution in ZIP Code 44632 (Hartville, OH): 21.5% Are 65 or Older
+
+In ZIP Code 44632 (Hartville, OH), 21.5% of residents are 65 or older. That is 4.3 percentage points above the U.S. share (17.2%). It also stands out on…
+
+## Age Distribution in ZIP Code 44632 (Hartville, OH)
+
+In ZIP Code 44632 (Hartville, OH), 21.5% of residents are 65 or older. That is 4.3 percentage points above the U.S. share (17.2%).
+
+It also stands out on “Under 18”: 28.6%, against 22.0% nationwide.
+
+ZIP 44632 has the 312th highest share of 1,014 Ohio ZIP codes.
+
+## How it compares
+
+ZIP 44632 21.5% Stark County 20.5% Ohio 18.3% United States 17.2%
+
+## The full picture in ZIP 44632
+
+The dark line marks the U.S. share.
+
+Under 18 28.6% 18–24 5.8% 25–34 10.0% 35–44 11.2% 45–54 12.3% 55–64 10.5% 65–74 10.0% 75–84 7.3% 85 and older 4.2% Group Residents Share Ohio U.S.
+
+Under 18 3,098 28.6% 22.0% 22.0%
+
+18–24 627 5.8% 8.9% 9.1%
+
+25–34 1,086 10.0% 13.2% 13.7%
+
+35–44 1,208 11.2% 12.5% 13.2%
+
+45–54 1,332 12.3% 12.0% 12.2%
+
+55–64 1,140 10.5% 13.2% 12.7%
+
+65–74 1,081 10.0% 10.9% 10.2%
+
+75–84 789 7.3% 5.2% 5.1%
+
+85 and older 454 4.2% 2.1% 1.9%
+
+## Where ZIP 44632 falls among Ohio ZIP codes
+
+Each bar counts Ohio ZIP codes. The purple bar is where ZIP 44632 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 924 Ohio ZIP codes with 1,000 or more residents, those with a higher share of households that moved in since 2020 tend to have a lower share of residents 65 or older (correlation -0.43). ZIP 44632's share of households that moved in since 2020 is 17.5%. Going by that alone, you would expect its share of residents 65 or older to be about 19.4%. It is 21.5%, close to what you would expect.
+
+↑ Share of residents 65 or older (7.4% to 33.1%) Share of households that moved in since 2020 (4.2% to 46.7%) → Each dot is one of the Ohio ZIP codes; 231 of 924 are drawn. The purple dot is ZIP 44632. Two things moving together does not mean one causes the other.
+
+## ZIP 44632's statistical twins
+
+We compared ZIP 44632 with 927 other Ohio ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 44081.
+
+ZIP code Residents Share of residents 65 or older
+
+ZIP 44632 10,815 21.5%
+
+ZIP 44081 6,971 17.1%
+
+ZIP 44001 21,448 21.7%
+
+ZIP 43528 16,207 18.2%
+
+ZIP 44278 18,424 23.9%
+
+ZIP 44212 45,889 17.9%
+
+## What else is unusual about ZIP 44632
+
+Measure ZIP 44632 Against U.S. ZIP codes
+
+Share of homes with nine or more rooms 27.4% higher than about 94%
+
+Share of remote workers aged 25 to 44 63.8% higher than about 94%
+
+## Highest and lowest in Stark County
+
+ZIP code Share of residents 65 or older
+
+ZIP 44702 27.1%
+
+ZIP 44718 24.1%
+
+ZIP 44720 23.4%
+
+ZIP 44709 23.4%
+
+ZIP 44614 23.3%
+
+ZIP 44666 12.2%
+
+ZIP 44704 11.8%
+
+ZIP 44608 11.6%
+
+ZIP 44703 11.3%
+
+ZIP 44652 2.3%
+
+28 ZIP codes in Stark County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/44632](https://www.aptologia.com/us/studies/age-distribution/44632)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

@@ -132661,3 +132661,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Age Distribution in ZIP Code 43526 (Hicksville, OH): 14.0% Are 65 or Older](age-distribution-43526.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43526>
 - [Age Distribution in ZIP Code 43527 (Holgate, OH): 26.9% Are 65 or Older](age-distribution-43527.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43527>
 - [Age Distribution in ZIP Code 43528 (Holland, OH): 18.2% Are 65 or Older](age-distribution-43528.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43528>
+- [Age Distribution in ZIP Code 43532 (Liberty Center, OH): 19.2% Are 65 or Older](age-distribution-43532.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43532>
+- [Age Distribution in ZIP Code 43533 (Lyons, OH): 18.5% Are 65 or Older](age-distribution-43533.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43533>
+- [Age Distribution in ZIP Code 43534 (Mc Clure, OH): 17.5% Are 65 or Older](age-distribution-43534.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43534>
+- [Age Distribution in ZIP Code 43535 (Malinta, OH): 24.5% Are 65 or Older](age-distribution-43535.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43535>
+- [Age Distribution in ZIP Code 43537 (Maumee, OH): 20.4% Are 65 or Older](age-distribution-43537.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43537>
+- [Age Distribution in ZIP Code 43540 (Metamora, OH): 13.8% Are 65 or Older](age-distribution-43540.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43540>
+- [Age Distribution in ZIP Code 43542 (Monclova, OH): 17.6% Are 65 or Older](age-distribution-43542.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43542>
+- [Age Distribution in ZIP Code 43543 (Montpelier, OH): 19.2% Are 65 or Older](age-distribution-43543.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43543>
+- [Age Distribution in ZIP Code 43545 (Napoleon, OH): 20.5% Are 65 or Older](age-distribution-43545.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43545>
+- [Age Distribution in ZIP Code 43547 (Neapolis, OH): 16.1% Are 65 or Older](age-distribution-43547.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43547>
+- [Age Distribution in ZIP Code 43548 (New Bavaria, OH): 10.1% Are 65 or Older](age-distribution-43548.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43548>
+- [Age Distribution in ZIP Code 43549 (Ney, OH): 17.2% Are 65 or Older](age-distribution-43549.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43549>
+- [Age Distribution in ZIP Code 43554 (Pioneer, OH): 22.3% Are 65 or Older](age-distribution-43554.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43554>
+- [Age Distribution in ZIP Code 43556 (Sherwood, OH): 20.8% Are 65 or Older](age-distribution-43556.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43556>
+- [Age Distribution in ZIP Code 43557 (Stryker, OH): 13.4% Are 65 or Older](age-distribution-43557.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43557>
+- [Age Distribution in ZIP Code 43558 (Swanton, OH): 21.9% Are 65 or Older](age-distribution-43558.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43558>
+- [Age Distribution in ZIP Code 43566 (Waterville, OH): 21.5% Are 65 or Older](age-distribution-43566.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43566>
+- [Age Distribution in ZIP Code 43567 (Wauseon, OH): 18.3% Are 65 or Older](age-distribution-43567.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43567>
+- [Age Distribution in ZIP Code 43569 (Weston, OH): 14.1% Are 65 or Older](age-distribution-43569.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43569>
+- [Age Distribution in ZIP Code 43570 (West Unity, OH): 19.9% Are 65 or Older](age-distribution-43570.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43570>
+- [Age Distribution in ZIP Code 43571 (Whitehouse, OH): 18.9% Are 65 or Older](age-distribution-43571.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43571>
+- [Age Distribution in ZIP Code 43604 (Toledo, OH): 11.4% Are 65 or Older](age-distribution-43604.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43604>
+- [Age Distribution in ZIP Code 43605 (Toledo, OH): 8.8% Are 65 or Older](age-distribution-43605.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43605>
+- [Age Distribution in ZIP Code 43606 (Toledo, OH): 14.5% Are 65 or Older](age-distribution-43606.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43606>
+- [Age Distribution in ZIP Code 43607 (Toledo, OH): 15.6% Are 65 or Older](age-distribution-43607.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43607>
+- [Age Distribution in ZIP Code 43608 (Toledo, OH): 14.8% Are 65 or Older](age-distribution-43608.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43608>
+- [Age Distribution in ZIP Code 43609 (Toledo, OH): 13.7% Are 65 or Older](age-distribution-43609.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43609>
+- [Age Distribution in ZIP Code 43610 (Toledo, OH): 19.1% Are 65 or Older](age-distribution-43610.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43610>
+- [Age Distribution in ZIP Code 43611 (Toledo, OH): 18.2% Are 65 or Older](age-distribution-43611.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43611>
+- [Age Distribution in ZIP Code 43612 (Toledo, OH): 12.0% Are 65 or Older](age-distribution-43612.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43612>
+- [Age Distribution in ZIP Code 43613 (Toledo, OH): 15.4% Are 65 or Older](age-distribution-43613.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43613>
+- [Age Distribution in ZIP Code 43614 (Toledo, OH): 20.0% Are 65 or Older](age-distribution-43614.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43614>
+- [Age Distribution in ZIP Code 43616 (Oregon, OH): 22.9% Are 65 or Older](age-distribution-43616.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43616>
+- [Age Distribution in ZIP Code 43617 (Toledo, OH): 19.0% Are 65 or Older](age-distribution-43617.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43617>
+- [Age Distribution in ZIP Code 43619 (Northwood, OH): 17.0% Are 65 or Older](age-distribution-43619.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43619>
+- [Age Distribution in ZIP Code 43620 (Toledo, OH): 15.2% Are 65 or Older](age-distribution-43620.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43620>
+- [Age Distribution in ZIP Code 43623 (Toledo, OH): 24.3% Are 65 or Older](age-distribution-43623.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43623>
+- [Age Distribution in ZIP Code 43713 (Barnesville, OH): 19.6% Are 65 or Older](age-distribution-43713.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43713>
+- [Age Distribution in ZIP Code 43716 (Beallsville, OH): 26.7% Are 65 or Older](age-distribution-43716.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43716>
+- [Age Distribution in ZIP Code 43718 (Belmont, OH): 19.6% Are 65 or Older](age-distribution-43718.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43718>
+- [Age Distribution in ZIP Code 43719 (Bethesda, OH): 19.4% Are 65 or Older](age-distribution-43719.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43719>
+- [Age Distribution in ZIP Code 43720 (Blue Rock, OH): 25.2% Are 65 or Older](age-distribution-43720.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43720>
+- [Age Distribution in ZIP Code 43722 (Buffalo, OH): 11.2% Are 65 or Older](age-distribution-43722.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43722>
+- [Age Distribution in ZIP Code 43723 (Byesville, OH): 16.3% Are 65 or Older](age-distribution-43723.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43723>
+- [Age Distribution in ZIP Code 43724 (Caldwell, OH): 24.2% Are 65 or Older](age-distribution-43724.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43724>
+- [Age Distribution in ZIP Code 43725 (Cambridge, OH): 21.6% Are 65 or Older](age-distribution-43725.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43725>
+- [Age Distribution in ZIP Code 43727 (Chandlersville, OH): 26.6% Are 65 or Older](age-distribution-43727.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43727>
+- [Age Distribution in ZIP Code 43728 (Chesterhill, OH): 21.0% Are 65 or Older](age-distribution-43728.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43728>
+- [Age Distribution in ZIP Code 43730 (Corning, OH): 15.5% Are 65 or Older](age-distribution-43730.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43730>
+- [Age Distribution in ZIP Code 43731 (Crooksville, OH): 12.5% Are 65 or Older](age-distribution-43731.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43731>
+- [Age Distribution in ZIP Code 43732 (Cumberland, OH): 20.8% Are 65 or Older](age-distribution-43732.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43732>
+- [Age Distribution in ZIP Code 43734 (Duncan Falls, OH): 26.4% Are 65 or Older](age-distribution-43734.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43734>
+- [Age Distribution in ZIP Code 43735 (East Fultonham, OH): 2.1% Are 65 or Older](age-distribution-43735.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43735>
+- [Age Distribution in ZIP Code 43739 (Glenford, OH): 17.8% Are 65 or Older](age-distribution-43739.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43739>
+- [Age Distribution in ZIP Code 43746 (Hopewell, OH): 21.4% Are 65 or Older](age-distribution-43746.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43746>
+- [Age Distribution in ZIP Code 43747 (Jerusalem, OH): 19.8% Are 65 or Older](age-distribution-43747.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43747>
+- [Age Distribution in ZIP Code 43748 (Junction City, OH): 12.7% Are 65 or Older](age-distribution-43748.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43748>
+- [Age Distribution in ZIP Code 43749 (Kimbolton, OH): 18.7% Are 65 or Older](age-distribution-43749.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43749>
+- [Age Distribution in ZIP Code 43754 (Lewisville, OH): 14.9% Are 65 or Older](age-distribution-43754.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43754>
+- [Age Distribution in ZIP Code 43755 (Lore City, OH): 24.5% Are 65 or Older](age-distribution-43755.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43755>
+- [Age Distribution in ZIP Code 43756 (Mcconnelsville, OH): 22.9% Are 65 or Older](age-distribution-43756.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43756>
+- [Age Distribution in ZIP Code 43758 (Malta, OH): 17.1% Are 65 or Older](age-distribution-43758.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43758>
+- [Age Distribution in ZIP Code 43760 (Mount Perry, OH): 11.3% Are 65 or Older](age-distribution-43760.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43760>
+- [Age Distribution in ZIP Code 43762 (New Concord, OH): 16.8% Are 65 or Older](age-distribution-43762.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43762>
+- [Age Distribution in ZIP Code 43764 (New Lexington, OH): 18.7% Are 65 or Older](age-distribution-43764.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43764>
+- [Age Distribution in ZIP Code 43766 (New Straitsville, OH)](age-distribution-43766.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43766>
+- [Age Distribution in ZIP Code 43767 (Norwich, OH): 13.5% Are 65 or Older](age-distribution-43767.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43767>
+- [Age Distribution in ZIP Code 43771 (Philo, OH): 27.8% Are 65 or Older](age-distribution-43771.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43771>
+- [Age Distribution in ZIP Code 43772 (Pleasant City, OH): 19.0% Are 65 or Older](age-distribution-43772.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43772>
+- [Age Distribution in ZIP Code 43773 (Quaker City, OH): 25.2% Are 65 or Older](age-distribution-43773.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43773>
+- [Age Distribution in ZIP Code 43777 (Roseville, OH): 17.5% Are 65 or Older](age-distribution-43777.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43777>
+- [Age Distribution in ZIP Code 43778 (Salesville, OH): 29.2% Are 65 or Older](age-distribution-43778.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43778>
+- [Age Distribution in ZIP Code 43779 (Sarahsville, OH): 26.6% Are 65 or Older](age-distribution-43779.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43779>
+- [Age Distribution in ZIP Code 43780 (Senecaville, OH): 24.7% Are 65 or Older](age-distribution-43780.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43780>
+- [Age Distribution in ZIP Code 43782 (Shawnee, OH): 34.0% Are 65 or Older](age-distribution-43782.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43782>
+- [Age Distribution in ZIP Code 43783 (Somerset, OH): 17.6% Are 65 or Older](age-distribution-43783.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43783>
+- [Age Distribution in ZIP Code 43787 (Stockport, OH): 20.7% Are 65 or Older](age-distribution-43787.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43787>
+- [Age Distribution in ZIP Code 43788 (Summerfield, OH): 49.7% Are 65 or Older](age-distribution-43788.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43788>
+- [Age Distribution in ZIP Code 43793 (Woodsfield, OH): 24.0% Are 65 or Older](age-distribution-43793.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43793>
+- [Age Distribution in ZIP Code 43802 (Adamsville, OH): 12.9% Are 65 or Older](age-distribution-43802.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43802>
+- [Age Distribution in ZIP Code 43804 (Baltic, OH): 12.5% Are 65 or Older](age-distribution-43804.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43804>
+- [Age Distribution in ZIP Code 43812 (Coshocton, OH): 20.5% Are 65 or Older](age-distribution-43812.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43812>
+- [Age Distribution in ZIP Code 43821 (Dresden, OH): 22.6% Are 65 or Older](age-distribution-43821.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43821>
+- [Age Distribution in ZIP Code 43822 (Frazeysburg, OH): 21.4% Are 65 or Older](age-distribution-43822.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43822>
+- [Age Distribution in ZIP Code 43824 (Fresno, OH): 16.4% Are 65 or Older](age-distribution-43824.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43824>
+- [Age Distribution in ZIP Code 43830 (Nashport, OH): 13.3% Are 65 or Older](age-distribution-43830.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43830>
+- [Age Distribution in ZIP Code 43832 (Newcomerstown, OH): 17.8% Are 65 or Older](age-distribution-43832.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43832>
+- [Age Distribution in ZIP Code 43837 (Port Washington, OH)](age-distribution-43837.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43837>
+- [Age Distribution in ZIP Code 43840 (Stone Creek, OH): 17.5% Are 65 or Older](age-distribution-43840.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43840>
+- [Age Distribution in ZIP Code 43843 (Walhonding, OH): 27.8% Are 65 or Older](age-distribution-43843.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43843>
+- [Age Distribution in ZIP Code 43844 (Warsaw, OH): 20.2% Are 65 or Older](age-distribution-43844.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43844>
+- [Age Distribution in ZIP Code 43845 (West Lafayette, OH): 20.9% Are 65 or Older](age-distribution-43845.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43845>
+- [Age Distribution in ZIP Code 43901 (Adena, OH): 25.8% Are 65 or Older](age-distribution-43901.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43901>
+- [Age Distribution in ZIP Code 43903 (Amsterdam, OH): 23.8% Are 65 or Older](age-distribution-43903.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43903>
+- [Age Distribution in ZIP Code 43906 (Bellaire, OH): 24.3% Are 65 or Older](age-distribution-43906.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43906>
+- [Age Distribution in ZIP Code 43907 (Cadiz, OH): 25.2% Are 65 or Older](age-distribution-43907.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43907>
+- [Age Distribution in ZIP Code 43908 (Bergholz, OH): 25.3% Are 65 or Older](age-distribution-43908.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43908>
+- [Age Distribution in ZIP Code 43910 (Bloomingdale, OH): 27.7% Are 65 or Older](age-distribution-43910.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43910>
+- [Age Distribution in ZIP Code 43912 (Bridgeport, OH): 21.9% Are 65 or Older](age-distribution-43912.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43912>
+- [Age Distribution in ZIP Code 43913 (Brilliant, OH): 16.3% Are 65 or Older](age-distribution-43913.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43913>
+- [Age Distribution in ZIP Code 43915 (Clarington, OH): 17.6% Are 65 or Older](age-distribution-43915.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43915>
+- [Age Distribution in ZIP Code 43917 (Dillonvale, OH): 28.0% Are 65 or Older](age-distribution-43917.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43917>
+- [Age Distribution in ZIP Code 43920 (East Liverpool, OH): 22.7% Are 65 or Older](age-distribution-43920.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43920>
+- [Age Distribution in ZIP Code 43930 (Hammondsville, OH): 23.4% Are 65 or Older](age-distribution-43930.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43930>
+- [Age Distribution in ZIP Code 43932 (Irondale, OH): 10.4% Are 65 or Older](age-distribution-43932.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43932>
+- [Age Distribution in ZIP Code 43933 (Jacobsburg, OH): 25.6% Are 65 or Older](age-distribution-43933.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43933>
+- [Age Distribution in ZIP Code 43935 (Martins Ferry, OH): 19.0% Are 65 or Older](age-distribution-43935.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43935>
+- [Age Distribution in ZIP Code 43938 (Mingo Junction, OH): 21.7% Are 65 or Older](age-distribution-43938.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43938>
+- [Age Distribution in ZIP Code 43942 (Powhatan Point, OH): 26.2% Are 65 or Older](age-distribution-43942.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43942>
+- [Age Distribution in ZIP Code 43943 (Rayland, OH): 20.9% Are 65 or Older](age-distribution-43943.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43943>
+- [Age Distribution in ZIP Code 43944 (Richmond, OH): 27.7% Are 65 or Older](age-distribution-43944.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43944>
+- [Age Distribution in ZIP Code 43945 (Salineville, OH): 19.2% Are 65 or Older](age-distribution-43945.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43945>
+- [Age Distribution in ZIP Code 43946 (Sardis, OH): 27.5% Are 65 or Older](age-distribution-43946.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43946>
+- [Age Distribution in ZIP Code 43947 (Shadyside, OH): 22.3% Are 65 or Older](age-distribution-43947.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43947>
+- [Age Distribution in ZIP Code 43948 (Smithfield, OH): 17.7% Are 65 or Older](age-distribution-43948.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43948>
+- [Age Distribution in ZIP Code 43950 (Saint Clairsville, OH)](age-distribution-43950.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43950>
+- [Age Distribution in ZIP Code 43952 (Steubenville, OH): 16.9% Are 65 or Older](age-distribution-43952.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43952>
+- [Age Distribution in ZIP Code 43953 (Steubenville, OH): 26.9% Are 65 or Older](age-distribution-43953.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43953>
+- [Age Distribution in ZIP Code 43963 (Tiltonsville, OH): 20.2% Are 65 or Older](age-distribution-43963.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43963>
+- [Age Distribution in ZIP Code 43964 (Toronto, OH): 24.7% Are 65 or Older](age-distribution-43964.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43964>
+- [Age Distribution in ZIP Code 43968 (Wellsville, OH): 20.9% Are 65 or Older](age-distribution-43968.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43968>
+- [Age Distribution in ZIP Code 43971 (Yorkville, OH): 30.2% Are 65 or Older](age-distribution-43971.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43971>
+- [Age Distribution in ZIP Code 43973 (Freeport, OH): 11.5% Are 65 or Older](age-distribution-43973.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43973>
+- [Age Distribution in ZIP Code 43976 (Hopedale, OH): 29.6% Are 65 or Older](age-distribution-43976.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43976>
+- [Age Distribution in ZIP Code 43977 (Flushing, OH): 15.6% Are 65 or Older](age-distribution-43977.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43977>
+- [Age Distribution in ZIP Code 43983 (Piedmont, OH): 21.5% Are 65 or Older](age-distribution-43983.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43983>
+- [Age Distribution in ZIP Code 43986 (Jewett, OH): 20.8% Are 65 or Older](age-distribution-43986.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43986>
+- [Age Distribution in ZIP Code 43988 (Scio, OH): 22.5% Are 65 or Older](age-distribution-43988.md) — source: <https://www.aptologia.com/us/studies/age-distribution/43988>
+- [Age Distribution in ZIP Code 44001 (Amherst, OH): 21.7% Are 65 or Older](age-distribution-44001.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44001>
+- [Age Distribution in ZIP Code 44003 (Andover, OH): 19.8% Are 65 or Older](age-distribution-44003.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44003>
+- [Age Distribution in ZIP Code 44004 (Ashtabula, OH): 21.8% Are 65 or Older](age-distribution-44004.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44004>
+- [Age Distribution in ZIP Code 44010 (Austinburg, OH): 21.1% Are 65 or Older](age-distribution-44010.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44010>
+- [Age Distribution in ZIP Code 44011 (Avon, OH): 17.2% Are 65 or Older](age-distribution-44011.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44011>
+- [Age Distribution in ZIP Code 44012 (Avon Lake, OH): 21.1% Are 65 or Older](age-distribution-44012.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44012>
+- [Age Distribution in ZIP Code 44017 (Berea, OH): 17.8% Are 65 or Older](age-distribution-44017.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44017>
+- [Age Distribution in ZIP Code 44021 (Burton, OH): 18.4% Are 65 or Older](age-distribution-44021.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44021>
+- [Age Distribution in ZIP Code 44022 (Chagrin Falls, OH): 26.9% Are 65 or Older](age-distribution-44022.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44022>
+- [Age Distribution in ZIP Code 44023 (Chagrin Falls, OH): 23.4% Are 65 or Older](age-distribution-44023.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44023>
+- [Age Distribution in ZIP Code 44024 (Chardon, OH): 24.1% Are 65 or Older](age-distribution-44024.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44024>
+- [Age Distribution in ZIP Code 44026 (Chesterland, OH): 26.2% Are 65 or Older](age-distribution-44026.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44026>
+- [Age Distribution in ZIP Code 44028 (Columbia Station, OH)](age-distribution-44028.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44028>
+- [Age Distribution in ZIP Code 44030 (Conneaut, OH): 18.0% Are 65 or Older](age-distribution-44030.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44030>
+- [Age Distribution in ZIP Code 44032 (Dorset, OH): 8.4% Are 65 or Older](age-distribution-44032.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44032>
+- [Age Distribution in ZIP Code 44040 (Gates Mills, OH): 30.8% Are 65 or Older](age-distribution-44040.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44040>
+- [Age Distribution in ZIP Code 44041 (Geneva, OH): 25.5% Are 65 or Older](age-distribution-44041.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44041>
+- [Age Distribution in ZIP Code 44044 (Grafton, OH): 20.4% Are 65 or Older](age-distribution-44044.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44044>
+- [Age Distribution in ZIP Code 44045 (Grand River, OH): 19.3% Are 65 or Older](age-distribution-44045.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44045>
+- [Age Distribution in ZIP Code 44046 (Huntsburg, OH): 23.5% Are 65 or Older](age-distribution-44046.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44046>
+- [Age Distribution in ZIP Code 44047 (Jefferson, OH): 23.6% Are 65 or Older](age-distribution-44047.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44047>
+- [Age Distribution in ZIP Code 44048 (Kingsville, OH): 24.4% Are 65 or Older](age-distribution-44048.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44048>
+- [Age Distribution in ZIP Code 44050 (Lagrange, OH): 19.1% Are 65 or Older](age-distribution-44050.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44050>
+- [Age Distribution in ZIP Code 44052 (Lorain, OH): 16.5% Are 65 or Older](age-distribution-44052.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44052>
+- [Age Distribution in ZIP Code 44053 (Lorain, OH): 20.2% Are 65 or Older](age-distribution-44053.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44053>
+- [Age Distribution in ZIP Code 44054 (Sheffield Lake, OH): 21.7% Are 65 or Older](age-distribution-44054.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44054>
+- [Age Distribution in ZIP Code 44055 (Lorain, OH): 16.3% Are 65 or Older](age-distribution-44055.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44055>
+- [Age Distribution in ZIP Code 44056 (Macedonia, OH): 21.3% Are 65 or Older](age-distribution-44056.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44056>
+- [Age Distribution in ZIP Code 44057 (Madison, OH): 20.9% Are 65 or Older](age-distribution-44057.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44057>
+- [Age Distribution in ZIP Code 44062 (Middlefield, OH): 12.9% Are 65 or Older](age-distribution-44062.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44062>
+- [Age Distribution in ZIP Code 44064 (Montville, OH): 24.5% Are 65 or Older](age-distribution-44064.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44064>
+- [Age Distribution in ZIP Code 44065 (Newbury, OH): 26.3% Are 65 or Older](age-distribution-44065.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44065>
+- [Age Distribution in ZIP Code 44067 (Northfield, OH): 23.4% Are 65 or Older](age-distribution-44067.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44067>
+- [Age Distribution in ZIP Code 44070 (North Olmsted, OH): 21.6% Are 65 or Older](age-distribution-44070.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44070>
+- [Age Distribution in ZIP Code 44072 (Novelty, OH): 21.8% Are 65 or Older](age-distribution-44072.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44072>
+- [Age Distribution in ZIP Code 44074 (Oberlin, OH): 23.5% Are 65 or Older](age-distribution-44074.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44074>
+- [Age Distribution in ZIP Code 44076 (Orwell, OH): 14.8% Are 65 or Older](age-distribution-44076.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44076>
+- [Age Distribution in ZIP Code 44081 (Perry, OH): 17.1% Are 65 or Older](age-distribution-44081.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44081>
+- [Age Distribution in ZIP Code 44082 (Pierpont, OH): 10.3% Are 65 or Older](age-distribution-44082.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44082>
+- [Age Distribution in ZIP Code 44084 (Rock Creek, OH): 13.0% Are 65 or Older](age-distribution-44084.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44084>
+- [Age Distribution in ZIP Code 44085 (Rome, OH): 17.9% Are 65 or Older](age-distribution-44085.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44085>
+- [Age Distribution in ZIP Code 44086 (Thompson, OH): 25.8% Are 65 or Older](age-distribution-44086.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44086>
+- [Age Distribution in ZIP Code 44087 (Twinsburg, OH): 20.0% Are 65 or Older](age-distribution-44087.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44087>
+- [Age Distribution in ZIP Code 44089 (Vermilion, OH): 27.2% Are 65 or Older](age-distribution-44089.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44089>
+- [Age Distribution in ZIP Code 44090 (Wellington, OH): 21.7% Are 65 or Older](age-distribution-44090.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44090>
+- [Age Distribution in ZIP Code 44092 (Wickliffe, OH): 20.1% Are 65 or Older](age-distribution-44092.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44092>
+- [Age Distribution in ZIP Code 44093 (Williamsfield, OH): 14.8% Are 65 or Older](age-distribution-44093.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44093>
+- [Age Distribution in ZIP Code 44095 (Eastlake, OH): 21.7% Are 65 or Older](age-distribution-44095.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44095>
+- [Age Distribution in ZIP Code 44099 (Windsor, OH): 8.2% Are 65 or Older](age-distribution-44099.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44099>
+- [Age Distribution in ZIP Code 44101 (Cleveland, OH): 1.7% Are 65 or Older](age-distribution-44101.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44101>
+- [Age Distribution in ZIP Code 44103 (Cleveland, OH): 19.3% Are 65 or Older](age-distribution-44103.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44103>
+- [Age Distribution in ZIP Code 44104 (Cleveland, OH): 17.1% Are 65 or Older](age-distribution-44104.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44104>
+- [Age Distribution in ZIP Code 44105 (Cleveland, OH): 18.1% Are 65 or Older](age-distribution-44105.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44105>
+- [Age Distribution in ZIP Code 44106 (Cleveland, OH): 17.7% Are 65 or Older](age-distribution-44106.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44106>
+- [Age Distribution in ZIP Code 44108 (Cleveland, OH): 21.3% Are 65 or Older](age-distribution-44108.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44108>
+- [Age Distribution in ZIP Code 44110 (Cleveland, OH): 19.7% Are 65 or Older](age-distribution-44110.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44110>
+- [Age Distribution in ZIP Code 44112 (Cleveland, OH): 26.8% Are 65 or Older](age-distribution-44112.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44112>
+- [Age Distribution in ZIP Code 44113 (Cleveland, OH): 8.9% Are 65 or Older](age-distribution-44113.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44113>
+- [Age Distribution in ZIP Code 44114 (Cleveland, OH): 9.5% Are 65 or Older](age-distribution-44114.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44114>
+- [Age Distribution in ZIP Code 44115 (Cleveland, OH): 5.1% Are 65 or Older](age-distribution-44115.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44115>
+- [Age Distribution in ZIP Code 44116 (Rocky River, OH): 24.5% Are 65 or Older](age-distribution-44116.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44116>
+- [Age Distribution in ZIP Code 44117 (Euclid, OH): 21.7% Are 65 or Older](age-distribution-44117.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44117>
+- [Age Distribution in ZIP Code 44119 (Cleveland, OH): 17.9% Are 65 or Older](age-distribution-44119.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44119>
+- [Age Distribution in ZIP Code 44121 (Cleveland, OH): 18.5% Are 65 or Older](age-distribution-44121.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44121>
+- [Age Distribution in ZIP Code 44123 (Euclid, OH): 13.5% Are 65 or Older](age-distribution-44123.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44123>
+- [Age Distribution in ZIP Code 44125 (Cleveland, OH): 15.9% Are 65 or Older](age-distribution-44125.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44125>
+- [Age Distribution in ZIP Code 44126 (Cleveland, OH): 20.7% Are 65 or Older](age-distribution-44126.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44126>
+- [Age Distribution in ZIP Code 44127 (Cleveland, OH): 15.1% Are 65 or Older](age-distribution-44127.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44127>
+- [Age Distribution in ZIP Code 44128 (Cleveland, OH): 22.9% Are 65 or Older](age-distribution-44128.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44128>
+- [Age Distribution in ZIP Code 44129 (Cleveland, OH): 18.9% Are 65 or Older](age-distribution-44129.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44129>
+- [Age Distribution in ZIP Code 44131 (Independence, OH): 25.4% Are 65 or Older](age-distribution-44131.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44131>
+- [Age Distribution in ZIP Code 44132 (Euclid, OH): 15.1% Are 65 or Older](age-distribution-44132.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44132>
+- [Age Distribution in ZIP Code 44133 (North Royalton, OH): 22.1% Are 65 or Older](age-distribution-44133.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44133>
+- [Age Distribution in ZIP Code 44135 (Cleveland, OH): 14.2% Are 65 or Older](age-distribution-44135.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44135>
+- [Age Distribution in ZIP Code 44136 (Strongsville, OH): 24.3% Are 65 or Older](age-distribution-44136.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44136>
+- [Age Distribution in ZIP Code 44137 (Maple Heights, OH): 16.4% Are 65 or Older](age-distribution-44137.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44137>
+- [Age Distribution in ZIP Code 44138 (Olmsted Falls, OH): 20.4% Are 65 or Older](age-distribution-44138.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44138>
+- [Age Distribution in ZIP Code 44139 (Solon, OH): 22.6% Are 65 or Older](age-distribution-44139.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44139>
+- [Age Distribution in ZIP Code 44140 (Bay Village, OH): 19.5% Are 65 or Older](age-distribution-44140.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44140>
+- [Age Distribution in ZIP Code 44141 (Brecksville, OH): 25.6% Are 65 or Older](age-distribution-44141.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44141>
+- [Age Distribution in ZIP Code 44142 (Brookpark, OH): 21.3% Are 65 or Older](age-distribution-44142.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44142>
+- [Age Distribution in ZIP Code 44143 (Cleveland, OH): 27.1% Are 65 or Older](age-distribution-44143.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44143>
+- [Age Distribution in ZIP Code 44144 (Cleveland, OH): 21.6% Are 65 or Older](age-distribution-44144.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44144>
+- [Age Distribution in ZIP Code 44146 (Bedford, OH): 21.9% Are 65 or Older](age-distribution-44146.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44146>
+- [Age Distribution in ZIP Code 44147 (Broadview Heights, OH)](age-distribution-44147.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44147>
+- [Age Distribution in ZIP Code 44149 (Strongsville, OH): 23.9% Are 65 or Older](age-distribution-44149.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44149>
+- [Age Distribution in ZIP Code 44201 (Atwater, OH): 18.7% Are 65 or Older](age-distribution-44201.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44201>
+- [Age Distribution in ZIP Code 44202 (Aurora, OH): 23.7% Are 65 or Older](age-distribution-44202.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44202>
+- [Age Distribution in ZIP Code 44214 (Burbank, OH): 21.3% Are 65 or Older](age-distribution-44214.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44214>
+- [Age Distribution in ZIP Code 44215 (Chippewa Lake, OH): 16.8% Are 65 or Older](age-distribution-44215.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44215>
+- [Age Distribution in ZIP Code 44216 (Clinton, OH): 20.8% Are 65 or Older](age-distribution-44216.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44216>
+- [Age Distribution in ZIP Code 44217 (Creston, OH): 17.7% Are 65 or Older](age-distribution-44217.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44217>
+- [Age Distribution in ZIP Code 44221 (Cuyahoga Falls, OH): 17.1% Are 65 or Older](age-distribution-44221.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44221>
+- [Age Distribution in ZIP Code 44223 (Cuyahoga Falls, OH): 23.7% Are 65 or Older](age-distribution-44223.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44223>
+- [Age Distribution in ZIP Code 44230 (Doylestown, OH): 21.3% Are 65 or Older](age-distribution-44230.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44230>
+- [Age Distribution in ZIP Code 44231 (Garrettsville, OH): 17.8% Are 65 or Older](age-distribution-44231.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44231>
+- [Age Distribution in ZIP Code 44233 (Hinckley, OH): 21.2% Are 65 or Older](age-distribution-44233.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44233>
+- [Age Distribution in ZIP Code 44234 (Hiram, OH): 21.1% Are 65 or Older](age-distribution-44234.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44234>
+- [Age Distribution in ZIP Code 44235 (Homerville, OH): 15.0% Are 65 or Older](age-distribution-44235.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44235>
+- [Age Distribution in ZIP Code 44236 (Hudson, OH): 19.7% Are 65 or Older](age-distribution-44236.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44236>
+- [Age Distribution in ZIP Code 44241 (Streetsboro, OH): 17.1% Are 65 or Older](age-distribution-44241.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44241>
+- [Age Distribution in ZIP Code 44243 (Kent, OH): 0.0% Are 65 or Older](age-distribution-44243.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44243>
+- [Age Distribution in ZIP Code 44250 (Lakemore, OH): 16.4% Are 65 or Older](age-distribution-44250.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44250>
+- [Age Distribution in ZIP Code 44251 (Westfield Center, OH)](age-distribution-44251.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44251>
+- [Age Distribution in ZIP Code 44253 (Litchfield, OH): 21.0% Are 65 or Older](age-distribution-44253.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44253>
+- [Age Distribution in ZIP Code 44254 (Lodi, OH): 18.5% Are 65 or Older](age-distribution-44254.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44254>
+- [Age Distribution in ZIP Code 44255 (Mantua, OH): 21.0% Are 65 or Older](age-distribution-44255.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44255>
+- [Age Distribution in ZIP Code 44260 (Mogadore, OH): 25.5% Are 65 or Older](age-distribution-44260.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44260>
+- [Age Distribution in ZIP Code 44262 (Munroe Falls, OH): 31.7% Are 65 or Older](age-distribution-44262.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44262>
+- [Age Distribution in ZIP Code 44264 (Peninsula, OH): 18.6% Are 65 or Older](age-distribution-44264.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44264>
+- [Age Distribution in ZIP Code 44266 (Ravenna, OH): 18.7% Are 65 or Older](age-distribution-44266.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44266>
+- [Age Distribution in ZIP Code 44270 (Rittman, OH): 20.1% Are 65 or Older](age-distribution-44270.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44270>
+- [Age Distribution in ZIP Code 44272 (Rootstown, OH): 14.4% Are 65 or Older](age-distribution-44272.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44272>
+- [Age Distribution in ZIP Code 44273 (Seville, OH): 22.7% Are 65 or Older](age-distribution-44273.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44273>
+- [Age Distribution in ZIP Code 44275 (Spencer, OH): 22.0% Are 65 or Older](age-distribution-44275.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44275>
+- [Age Distribution in ZIP Code 44276 (Sterling, OH): 20.9% Are 65 or Older](age-distribution-44276.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44276>
+- [Age Distribution in ZIP Code 44278 (Tallmadge, OH): 23.9% Are 65 or Older](age-distribution-44278.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44278>
+- [Age Distribution in ZIP Code 44280 (Valley City, OH): 20.1% Are 65 or Older](age-distribution-44280.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44280>
+- [Age Distribution in ZIP Code 44286 (Richfield, OH): 28.1% Are 65 or Older](age-distribution-44286.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44286>
+- [Age Distribution in ZIP Code 44287 (West Salem, OH): 19.1% Are 65 or Older](age-distribution-44287.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44287>
+- [Age Distribution in ZIP Code 44288 (Windham, OH): 15.6% Are 65 or Older](age-distribution-44288.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44288>
+- [Age Distribution in ZIP Code 44301 (Akron, OH): 14.8% Are 65 or Older](age-distribution-44301.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44301>
+- [Age Distribution in ZIP Code 44302 (Akron, OH): 13.2% Are 65 or Older](age-distribution-44302.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44302>
+- [Age Distribution in ZIP Code 44303 (Akron, OH): 22.2% Are 65 or Older](age-distribution-44303.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44303>
+- [Age Distribution in ZIP Code 44304 (Akron, OH): 7.5% Are 65 or Older](age-distribution-44304.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44304>
+- [Age Distribution in ZIP Code 44305 (Akron, OH): 16.3% Are 65 or Older](age-distribution-44305.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44305>
+- [Age Distribution in ZIP Code 44306 (Akron, OH): 13.2% Are 65 or Older](age-distribution-44306.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44306>
+- [Age Distribution in ZIP Code 44307 (Akron, OH): 17.0% Are 65 or Older](age-distribution-44307.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44307>
+- [Age Distribution in ZIP Code 44308 (Akron, OH): 8.0% Are 65 or Older](age-distribution-44308.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44308>
+- [Age Distribution in ZIP Code 44310 (Akron, OH): 12.9% Are 65 or Older](age-distribution-44310.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44310>
+- [Age Distribution in ZIP Code 44311 (Akron, OH): 7.7% Are 65 or Older](age-distribution-44311.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44311>
+- [Age Distribution in ZIP Code 44312 (Akron, OH): 22.1% Are 65 or Older](age-distribution-44312.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44312>
+- [Age Distribution in ZIP Code 44313 (Akron, OH): 20.5% Are 65 or Older](age-distribution-44313.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44313>
+- [Age Distribution in ZIP Code 44314 (Akron, OH): 15.3% Are 65 or Older](age-distribution-44314.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44314>
+- [Age Distribution in ZIP Code 44319 (Akron, OH): 24.4% Are 65 or Older](age-distribution-44319.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44319>
+- [Age Distribution in ZIP Code 44320 (Akron, OH): 18.7% Are 65 or Older](age-distribution-44320.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44320>
+- [Age Distribution in ZIP Code 44321 (Akron, OH): 19.5% Are 65 or Older](age-distribution-44321.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44321>
+- [Age Distribution in ZIP Code 44325 (Akron, OH): 0.0% Are 65 or Older](age-distribution-44325.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44325>
+- [Age Distribution in ZIP Code 44333 (Akron, OH): 22.6% Are 65 or Older](age-distribution-44333.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44333>
+- [Age Distribution in ZIP Code 44401 (Berlin Center, OH): 23.8% Are 65 or Older](age-distribution-44401.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44401>
+- [Age Distribution in ZIP Code 44402 (Bristolville, OH): 16.8% Are 65 or Older](age-distribution-44402.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44402>
+- [Age Distribution in ZIP Code 44403 (Brookfield, OH): 32.3% Are 65 or Older](age-distribution-44403.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44403>
+- [Age Distribution in ZIP Code 44404 (Burghill, OH): 27.4% Are 65 or Older](age-distribution-44404.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44404>
+- [Age Distribution in ZIP Code 44405 (Campbell, OH): 18.4% Are 65 or Older](age-distribution-44405.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44405>
+- [Age Distribution in ZIP Code 44406 (Canfield, OH): 27.0% Are 65 or Older](age-distribution-44406.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44406>
+- [Age Distribution in ZIP Code 44408 (Columbiana, OH): 28.2% Are 65 or Older](age-distribution-44408.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44408>
+- [Age Distribution in ZIP Code 44410 (Cortland, OH): 27.4% Are 65 or Older](age-distribution-44410.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44410>
+- [Age Distribution in ZIP Code 44411 (Deerfield, OH): 15.8% Are 65 or Older](age-distribution-44411.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44411>
+- [Age Distribution in ZIP Code 44412 (Diamond, OH): 16.2% Are 65 or Older](age-distribution-44412.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44412>
+- [Age Distribution in ZIP Code 44413 (East Palestine, OH): 19.8% Are 65 or Older](age-distribution-44413.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44413>
+- [Age Distribution in ZIP Code 44417 (Farmdale, OH): 32.3% Are 65 or Older](age-distribution-44417.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44417>
+- [Age Distribution in ZIP Code 44418 (Fowler, OH): 28.8% Are 65 or Older](age-distribution-44418.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44418>
+- [Age Distribution in ZIP Code 44420 (Girard, OH): 18.1% Are 65 or Older](age-distribution-44420.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44420>
+- [Age Distribution in ZIP Code 44423 (Hanoverton, OH): 25.8% Are 65 or Older](age-distribution-44423.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44423>
+- [Age Distribution in ZIP Code 44425 (Hubbard, OH): 25.0% Are 65 or Older](age-distribution-44425.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44425>
+- [Age Distribution in ZIP Code 44427 (Kensington, OH): 9.3% Are 65 or Older](age-distribution-44427.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44427>
+- [Age Distribution in ZIP Code 44428 (Kinsman, OH): 28.6% Are 65 or Older](age-distribution-44428.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44428>
+- [Age Distribution in ZIP Code 44429 (Lake Milton, OH): 21.6% Are 65 or Older](age-distribution-44429.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44429>
+- [Age Distribution in ZIP Code 44430 (Leavittsburg, OH): 17.0% Are 65 or Older](age-distribution-44430.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44430>
+- [Age Distribution in ZIP Code 44431 (Leetonia, OH): 24.6% Are 65 or Older](age-distribution-44431.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44431>
+- [Age Distribution in ZIP Code 44432 (Lisbon, OH): 18.3% Are 65 or Older](age-distribution-44432.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44432>
+- [Age Distribution in ZIP Code 44436 (Lowellville, OH): 29.0% Are 65 or Older](age-distribution-44436.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44436>
+- [Age Distribution in ZIP Code 44437 (Mc Donald, OH): 20.8% Are 65 or Older](age-distribution-44437.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44437>
+- [Age Distribution in ZIP Code 44438 (Masury, OH): 21.3% Are 65 or Older](age-distribution-44438.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44438>
+- [Age Distribution in ZIP Code 44440 (Mineral Ridge, OH): 27.8% Are 65 or Older](age-distribution-44440.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44440>
+- [Age Distribution in ZIP Code 44441 (Negley, OH): 11.6% Are 65 or Older](age-distribution-44441.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44441>
+- [Age Distribution in ZIP Code 44442 (New Middletown, OH): 24.9% Are 65 or Older](age-distribution-44442.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44442>
+- [Age Distribution in ZIP Code 44443 (New Springfield, OH)](age-distribution-44443.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44443>
+- [Age Distribution in ZIP Code 44444 (Newton Falls, OH): 25.4% Are 65 or Older](age-distribution-44444.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44444>
+- [Age Distribution in ZIP Code 44445 (New Waterford, OH): 16.9% Are 65 or Older](age-distribution-44445.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44445>
+- [Age Distribution in ZIP Code 44446 (Niles, OH): 23.5% Are 65 or Older](age-distribution-44446.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44446>
+- [Age Distribution in ZIP Code 44449 (North Benton, OH): 26.8% Are 65 or Older](age-distribution-44449.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44449>
+- [Age Distribution in ZIP Code 44450 (North Bloomfield, OH)](age-distribution-44450.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44450>
+- [Age Distribution in ZIP Code 44451 (North Jackson, OH): 22.8% Are 65 or Older](age-distribution-44451.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44451>
+- [Age Distribution in ZIP Code 44452 (North Lima, OH): 32.0% Are 65 or Older](age-distribution-44452.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44452>
+- [Age Distribution in ZIP Code 44454 (Petersburg, OH): 21.6% Are 65 or Older](age-distribution-44454.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44454>
+- [Age Distribution in ZIP Code 44455 (Rogers, OH): 12.6% Are 65 or Older](age-distribution-44455.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44455>
+- [Age Distribution in ZIP Code 44460 (Salem, OH): 23.1% Are 65 or Older](age-distribution-44460.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44460>
+- [Age Distribution in ZIP Code 44470 (Southington, OH): 20.8% Are 65 or Older](age-distribution-44470.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44470>
+- [Age Distribution in ZIP Code 44471 (Struthers, OH): 21.5% Are 65 or Older](age-distribution-44471.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44471>
+- [Age Distribution in ZIP Code 44473 (Vienna, OH): 27.1% Are 65 or Older](age-distribution-44473.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44473>
+- [Age Distribution in ZIP Code 44481 (Warren, OH): 23.7% Are 65 or Older](age-distribution-44481.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44481>
+- [Age Distribution in ZIP Code 44483 (Warren, OH): 22.5% Are 65 or Older](age-distribution-44483.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44483>
+- [Age Distribution in ZIP Code 44484 (Warren, OH): 20.8% Are 65 or Older](age-distribution-44484.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44484>
+- [Age Distribution in ZIP Code 44485 (Warren, OH): 17.4% Are 65 or Older](age-distribution-44485.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44485>
+- [Age Distribution in ZIP Code 44490 (Washingtonville, OH)](age-distribution-44490.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44490>
+- [Age Distribution in ZIP Code 44491 (West Farmington, OH)](age-distribution-44491.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44491>
+- [Age Distribution in ZIP Code 44502 (Youngstown, OH): 13.3% Are 65 or Older](age-distribution-44502.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44502>
+- [Age Distribution in ZIP Code 44503 (Youngstown, OH): 15.4% Are 65 or Older](age-distribution-44503.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44503>
+- [Age Distribution in ZIP Code 44504 (Youngstown, OH): 22.3% Are 65 or Older](age-distribution-44504.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44504>
+- [Age Distribution in ZIP Code 44505 (Youngstown, OH): 18.7% Are 65 or Older](age-distribution-44505.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44505>
+- [Age Distribution in ZIP Code 44506 (Youngstown, OH): 10.4% Are 65 or Older](age-distribution-44506.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44506>
+- [Age Distribution in ZIP Code 44507 (Youngstown, OH): 15.8% Are 65 or Older](age-distribution-44507.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44507>
+- [Age Distribution in ZIP Code 44509 (Youngstown, OH): 18.8% Are 65 or Older](age-distribution-44509.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44509>
+- [Age Distribution in ZIP Code 44510 (Youngstown, OH): 16.6% Are 65 or Older](age-distribution-44510.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44510>
+- [Age Distribution in ZIP Code 44511 (Youngstown, OH): 20.8% Are 65 or Older](age-distribution-44511.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44511>
+- [Age Distribution in ZIP Code 44512 (Youngstown, OH): 23.0% Are 65 or Older](age-distribution-44512.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44512>
+- [Age Distribution in ZIP Code 44514 (Youngstown, OH): 25.4% Are 65 or Older](age-distribution-44514.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44514>
+- [Age Distribution in ZIP Code 44515 (Youngstown, OH): 23.8% Are 65 or Older](age-distribution-44515.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44515>
+- [Age Distribution in ZIP Code 44606 (Apple Creek, OH): 12.6% Are 65 or Older](age-distribution-44606.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44606>
+- [Age Distribution in ZIP Code 44608 (Beach City, OH): 11.6% Are 65 or Older](age-distribution-44608.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44608>
+- [Age Distribution in ZIP Code 44609 (Beloit, OH): 23.1% Are 65 or Older](age-distribution-44609.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44609>
+- [Age Distribution in ZIP Code 44611 (Big Prairie, OH): 19.0% Are 65 or Older](age-distribution-44611.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44611>
+- [Age Distribution in ZIP Code 44612 (Bolivar, OH): 18.6% Are 65 or Older](age-distribution-44612.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44612>
+- [Age Distribution in ZIP Code 44613 (Brewster, OH): 21.5% Are 65 or Older](age-distribution-44613.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44613>
+- [Age Distribution in ZIP Code 44614 (Canal Fulton, OH): 23.3% Are 65 or Older](age-distribution-44614.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44614>
+- [Age Distribution in ZIP Code 44615 (Carrollton, OH): 23.7% Are 65 or Older](age-distribution-44615.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44615>
+- [Age Distribution in ZIP Code 44618 (Dalton, OH): 15.7% Are 65 or Older](age-distribution-44618.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44618>
+- [Age Distribution in ZIP Code 44620 (Dellroy, OH): 23.8% Are 65 or Older](age-distribution-44620.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44620>
+- [Age Distribution in ZIP Code 44621 (Dennison, OH): 16.3% Are 65 or Older](age-distribution-44621.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44621>
+- [Age Distribution in ZIP Code 44622 (Dover, OH): 22.3% Are 65 or Older](age-distribution-44622.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44622>
+- [Age Distribution in ZIP Code 44624 (Dundee, OH): 6.0% Are 65 or Older](age-distribution-44624.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44624>
+- [Age Distribution in ZIP Code 44625 (East Rochester, OH): 16.7% Are 65 or Older](age-distribution-44625.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44625>
+- [Age Distribution in ZIP Code 44626 (East Sparta, OH): 22.5% Are 65 or Older](age-distribution-44626.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44626>
+- [Age Distribution in ZIP Code 44627 (Fredericksburg, OH): 7.8% Are 65 or Older](age-distribution-44627.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44627>
+- [Age Distribution in ZIP Code 44628 (Glenmont, OH): 22.4% Are 65 or Older](age-distribution-44628.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44628>
+- [Age Distribution in ZIP Code 44629 (Gnadenhutten, OH): 15.0% Are 65 or Older](age-distribution-44629.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44629>
+- [Age Distribution in ZIP Code 44632 (Hartville, OH): 21.5% Are 65 or Older](age-distribution-44632.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44632>
+- [Age Distribution in ZIP Code 44633 (Holmesville, OH): 18.9% Are 65 or Older](age-distribution-44633.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44633>
+- [Age Distribution in ZIP Code 44634 (Homeworth, OH): 28.9% Are 65 or Older](age-distribution-44634.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44634>
+- [Age Distribution in ZIP Code 44637 (Killbuck, OH): 19.0% Are 65 or Older](age-distribution-44637.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44637>
+- [Age Distribution in ZIP Code 44638 (Lakeville, OH): 17.8% Are 65 or Older](age-distribution-44638.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44638>
+- [Age Distribution in ZIP Code 44641 (Louisville, OH): 20.5% Are 65 or Older](age-distribution-44641.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44641>
+- [Age Distribution in ZIP Code 44643 (Magnolia, OH): 18.6% Are 65 or Older](age-distribution-44643.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44643>
+- [Age Distribution in ZIP Code 44644 (Malvern, OH): 30.7% Are 65 or Older](age-distribution-44644.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44644>
+- [Age Distribution in ZIP Code 44645 (Marshallville, OH): 22.0% Are 65 or Older](age-distribution-44645.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44645>
+- [Age Distribution in ZIP Code 44647 (Massillon, OH): 21.7% Are 65 or Older](age-distribution-44647.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44647>
+- [Age Distribution in ZIP Code 44651 (Mechanicstown, OH): 11.2% Are 65 or Older](age-distribution-44651.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44651>
+- [Age Distribution in ZIP Code 44652 (Middlebranch, OH): 2.3% Are 65 or Older](age-distribution-44652.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44652>
+- [Age Distribution in ZIP Code 44653 (Midvale, OH): 10.5% Are 65 or Older](age-distribution-44653.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44653>
+- [Age Distribution in ZIP Code 44654 (Millersburg, OH): 14.2% Are 65 or Older](age-distribution-44654.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44654>
+- [Age Distribution in ZIP Code 44656 (Mineral City, OH): 25.2% Are 65 or Older](age-distribution-44656.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44656>
+- [Age Distribution in ZIP Code 44657 (Minerva, OH): 20.1% Are 65 or Older](age-distribution-44657.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44657>
+- [Age Distribution in ZIP Code 44662 (Navarre, OH): 23.1% Are 65 or Older](age-distribution-44662.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44662>
+- [Age Distribution in ZIP Code 44663 (New Philadelphia, OH)](age-distribution-44663.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44663>
+- [Age Distribution in ZIP Code 44666 (North Lawrence, OH): 12.2% Are 65 or Older](age-distribution-44666.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44666>
+- [Age Distribution in ZIP Code 44667 (Orrville, OH): 17.5% Are 65 or Older](age-distribution-44667.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44667>
+- [Age Distribution in ZIP Code 44669 (Paris, OH): 18.1% Are 65 or Older](age-distribution-44669.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44669>
+- [Age Distribution in ZIP Code 44672 (Sebring, OH): 32.9% Are 65 or Older](age-distribution-44672.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44672>
+- [Age Distribution in ZIP Code 44675 (Sherrodsville, OH): 18.8% Are 65 or Older](age-distribution-44675.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44675>
+- [Age Distribution in ZIP Code 44676 (Shreve, OH): 15.3% Are 65 or Older](age-distribution-44676.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44676>
+- [Age Distribution in ZIP Code 44677 (Smithville, OH): 23.7% Are 65 or Older](age-distribution-44677.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44677>
+- [Age Distribution in ZIP Code 44680 (Strasburg, OH): 30.2% Are 65 or Older](age-distribution-44680.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44680>
+- [Age Distribution in ZIP Code 44681 (Sugarcreek, OH): 11.1% Are 65 or Older](age-distribution-44681.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44681>
+- [Age Distribution in ZIP Code 44682 (Tuscarawas, OH): 10.0% Are 65 or Older](age-distribution-44682.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44682>
+- [Age Distribution in ZIP Code 44683 (Uhrichsville, OH): 16.7% Are 65 or Older](age-distribution-44683.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44683>
+- [Age Distribution in ZIP Code 44685 (Uniontown, OH): 22.1% Are 65 or Older](age-distribution-44685.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44685>
+- [Age Distribution in ZIP Code 44688 (Waynesburg, OH): 21.3% Are 65 or Older](age-distribution-44688.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44688>
+- [Age Distribution in ZIP Code 44695 (Bowerston, OH): 25.4% Are 65 or Older](age-distribution-44695.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44695>
+- [Age Distribution in ZIP Code 44699 (Tippecanoe, OH): 22.3% Are 65 or Older](age-distribution-44699.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44699>
+- [Age Distribution in ZIP Code 44702 (Canton, OH): 27.1% Are 65 or Older](age-distribution-44702.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44702>
+- [Age Distribution in ZIP Code 44703 (Canton, OH): 11.3% Are 65 or Older](age-distribution-44703.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44703>
+- [Age Distribution in ZIP Code 44704 (Canton, OH): 11.8% Are 65 or Older](age-distribution-44704.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44704>
+- [Age Distribution in ZIP Code 44705 (Canton, OH): 15.2% Are 65 or Older](age-distribution-44705.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44705>
+- [Age Distribution in ZIP Code 44706 (Canton, OH): 19.7% Are 65 or Older](age-distribution-44706.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44706>
+- [Age Distribution in ZIP Code 44707 (Canton, OH): 14.6% Are 65 or Older](age-distribution-44707.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44707>
+- [Age Distribution in ZIP Code 44708 (Canton, OH): 23.3% Are 65 or Older](age-distribution-44708.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44708>
+- [Age Distribution in ZIP Code 44709 (Canton, OH): 23.4% Are 65 or Older](age-distribution-44709.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44709>
+- [Age Distribution in ZIP Code 44710 (Canton, OH): 16.2% Are 65 or Older](age-distribution-44710.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44710>
+- [Age Distribution in ZIP Code 44714 (Canton, OH): 18.2% Are 65 or Older](age-distribution-44714.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44714>
+- [Age Distribution in ZIP Code 44718 (Canton, OH): 24.1% Are 65 or Older](age-distribution-44718.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44718>
+- [Age Distribution in ZIP Code 44721 (Canton, OH): 21.2% Are 65 or Older](age-distribution-44721.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44721>
+- [Age Distribution in ZIP Code 44730 (East Canton, OH): 20.6% Are 65 or Older](age-distribution-44730.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44730>
+- [Age Distribution in ZIP Code 44802 (Alvada, OH): 21.4% Are 65 or Older](age-distribution-44802.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44802>
+- [Age Distribution in ZIP Code 44804 (Arcadia, OH): 14.8% Are 65 or Older](age-distribution-44804.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44804>
+- [Age Distribution in ZIP Code 44805 (Ashland, OH): 18.9% Are 65 or Older](age-distribution-44805.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44805>
+- [Age Distribution in ZIP Code 44807 (Attica, OH): 23.2% Are 65 or Older](age-distribution-44807.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44807>
+- [Age Distribution in ZIP Code 44811 (Bellevue, OH): 19.4% Are 65 or Older](age-distribution-44811.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44811>
+- [Age Distribution in ZIP Code 44813 (Bellville, OH): 22.0% Are 65 or Older](age-distribution-44813.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44813>
+- [Age Distribution in ZIP Code 44814 (Berlin Heights, OH): 28.4% Are 65 or Older](age-distribution-44814.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44814>
+- [Age Distribution in ZIP Code 44815 (Bettsville, OH): 23.2% Are 65 or Older](age-distribution-44815.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44815>
+- [Age Distribution in ZIP Code 44817 (Bloomdale, OH): 11.1% Are 65 or Older](age-distribution-44817.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44817>
+- [Age Distribution in ZIP Code 44818 (Bloomville, OH): 18.4% Are 65 or Older](age-distribution-44818.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44818>
+- [Age Distribution in ZIP Code 44820 (Bucyrus, OH): 23.2% Are 65 or Older](age-distribution-44820.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44820>
+- [Age Distribution in ZIP Code 44822 (Butler, OH): 11.9% Are 65 or Older](age-distribution-44822.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44822>
+- [Age Distribution in ZIP Code 44824 (Castalia, OH): 18.1% Are 65 or Older](age-distribution-44824.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44824>
+- [Age Distribution in ZIP Code 44826 (Collins, OH): 34.7% Are 65 or Older](age-distribution-44826.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44826>
+- [Age Distribution in ZIP Code 44827 (Crestline, OH): 21.3% Are 65 or Older](age-distribution-44827.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44827>
+- [Age Distribution in ZIP Code 44830 (Fostoria, OH): 19.8% Are 65 or Older](age-distribution-44830.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44830>
+- [Age Distribution in ZIP Code 44833 (Galion, OH): 21.3% Are 65 or Older](age-distribution-44833.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44833>
+- [Age Distribution in ZIP Code 44836 (Green Springs, OH): 16.9% Are 65 or Older](age-distribution-44836.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44836>
+- [Age Distribution in ZIP Code 44837 (Greenwich, OH): 18.9% Are 65 or Older](age-distribution-44837.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44837>
+- [Age Distribution in ZIP Code 44839 (Huron, OH): 32.9% Are 65 or Older](age-distribution-44839.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44839>
+- [Age Distribution in ZIP Code 44840 (Jeromesville, OH): 19.9% Are 65 or Older](age-distribution-44840.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44840>
+- [Age Distribution in ZIP Code 44842 (Loudonville, OH): 20.2% Are 65 or Older](age-distribution-44842.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44842>
+- [Age Distribution in ZIP Code 44843 (Lucas, OH): 26.9% Are 65 or Older](age-distribution-44843.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44843>
+- [Age Distribution in ZIP Code 44844 (Mc Cutchenville, OH)](age-distribution-44844.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44844>
+- [Age Distribution in ZIP Code 44846 (Milan, OH): 25.3% Are 65 or Older](age-distribution-44846.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44846>
+- [Age Distribution in ZIP Code 44847 (Monroeville, OH): 19.4% Are 65 or Older](age-distribution-44847.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44847>
+- [Age Distribution in ZIP Code 44849 (Nevada, OH): 19.1% Are 65 or Older](age-distribution-44849.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44849>
+- [Age Distribution in ZIP Code 44851 (New London, OH): 18.4% Are 65 or Older](age-distribution-44851.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44851>
+- [Age Distribution in ZIP Code 44853 (New Riegel, OH): 19.4% Are 65 or Older](age-distribution-44853.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44853>
+- [Age Distribution in ZIP Code 44854 (New Washington, OH): 14.0% Are 65 or Older](age-distribution-44854.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44854>
+- [Age Distribution in ZIP Code 44855 (North Fairfield, OH)](age-distribution-44855.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44855>
+- [Age Distribution in ZIP Code 44857 (Norwalk, OH): 18.9% Are 65 or Older](age-distribution-44857.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44857>
+- [Age Distribution in ZIP Code 44859 (Nova, OH): 21.1% Are 65 or Older](age-distribution-44859.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44859>
+- [Age Distribution in ZIP Code 44864 (Perrysville, OH): 18.6% Are 65 or Older](age-distribution-44864.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44864>
+- [Age Distribution in ZIP Code 44865 (Plymouth, OH): 18.8% Are 65 or Older](age-distribution-44865.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44865>
+- [Age Distribution in ZIP Code 44866 (Polk, OH): 14.9% Are 65 or Older](age-distribution-44866.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44866>
+- [Age Distribution in ZIP Code 44867 (Republic, OH): 15.1% Are 65 or Older](age-distribution-44867.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44867>
+- [Age Distribution in ZIP Code 44875 (Shelby, OH): 20.5% Are 65 or Older](age-distribution-44875.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44875>
+- [Age Distribution in ZIP Code 44878 (Shiloh, OH): 13.8% Are 65 or Older](age-distribution-44878.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44878>
+- [Age Distribution in ZIP Code 44880 (Sullivan, OH): 25.4% Are 65 or Older](age-distribution-44880.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44880>
+- [Age Distribution in ZIP Code 44882 (Sycamore, OH): 29.5% Are 65 or Older](age-distribution-44882.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44882>
+- [Age Distribution in ZIP Code 44883 (Tiffin, OH): 20.4% Are 65 or Older](age-distribution-44883.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44883>
+- [Age Distribution in ZIP Code 44887 (Tiro, OH): 9.1% Are 65 or Older](age-distribution-44887.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44887>
+- [Age Distribution in ZIP Code 44889 (Wakeman, OH): 19.5% Are 65 or Older](age-distribution-44889.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44889>
+- [Age Distribution in ZIP Code 44890 (Willard, OH): 20.9% Are 65 or Older](age-distribution-44890.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44890>
+- [Age Distribution in ZIP Code 44902 (Mansfield, OH): 8.8% Are 65 or Older](age-distribution-44902.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44902>
+- [Age Distribution in ZIP Code 44903 (Mansfield, OH): 19.4% Are 65 or Older](age-distribution-44903.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44903>
+- [Age Distribution in ZIP Code 44904 (Mansfield, OH): 21.1% Are 65 or Older](age-distribution-44904.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44904>
+- [Age Distribution in ZIP Code 44905 (Mansfield, OH): 17.2% Are 65 or Older](age-distribution-44905.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44905>
+- [Age Distribution in ZIP Code 44906 (Mansfield, OH): 23.8% Are 65 or Older](age-distribution-44906.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44906>
+- [Age Distribution in ZIP Code 44907 (Mansfield, OH): 22.8% Are 65 or Older](age-distribution-44907.md) — source: <https://www.aptologia.com/us/studies/age-distribution/44907>
+- [Age Distribution in ZIP Code 45001 (Addyston, OH): 12.4% Are 65 or Older](age-distribution-45001.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45001>
+- [Age Distribution in ZIP Code 45002 (Cleves, OH): 16.5% Are 65 or Older](age-distribution-45002.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45002>
+- [Age Distribution in ZIP Code 45003 (College Corner, OH): 16.7% Are 65 or Older](age-distribution-45003.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45003>
+- [Age Distribution in ZIP Code 45005 (Franklin, OH): 16.6% Are 65 or Older](age-distribution-45005.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45005>
+- [Age Distribution in ZIP Code 45015 (Hamilton, OH): 15.6% Are 65 or Older](age-distribution-45015.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45015>
+- [Age Distribution in ZIP Code 45030 (Harrison, OH): 18.2% Are 65 or Older](age-distribution-45030.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45030>
+- [Age Distribution in ZIP Code 45032 (Harveysburg, OH): 16.3% Are 65 or Older](age-distribution-45032.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45032>
+- [Age Distribution in ZIP Code 45034 (Kings Mills, OH): 10.1% Are 65 or Older](age-distribution-45034.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45034>
+- [Age Distribution in ZIP Code 45039 (Maineville, OH): 17.2% Are 65 or Older](age-distribution-45039.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45039>
+- [Age Distribution in ZIP Code 45042 (Middletown, OH): 20.0% Are 65 or Older](age-distribution-45042.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45042>
+- [Age Distribution in ZIP Code 45050 (Monroe, OH): 14.2% Are 65 or Older](age-distribution-45050.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45050>
+- [Age Distribution in ZIP Code 45052 (North Bend, OH): 24.3% Are 65 or Older](age-distribution-45052.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45052>
+- [Age Distribution in ZIP Code 45053 (Okeana, OH): 17.8% Are 65 or Older](age-distribution-45053.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45053>
+- [Age Distribution in ZIP Code 45054 (Oregonia, OH): 23.6% Are 65 or Older](age-distribution-45054.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45054>
+- [Age Distribution in ZIP Code 45056 (Oxford, OH): 11.7% Are 65 or Older](age-distribution-45056.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45056>
+- [Age Distribution in ZIP Code 45062 (Seven Mile, OH): 31.3% Are 65 or Older](age-distribution-45062.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45062>
+- [Age Distribution in ZIP Code 45064 (Somerville, OH): 17.4% Are 65 or Older](age-distribution-45064.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45064>
+- [Age Distribution in ZIP Code 45065 (South Lebanon, OH): 8.6% Are 65 or Older](age-distribution-45065.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45065>
+- [Age Distribution in ZIP Code 45066 (Springboro, OH): 16.1% Are 65 or Older](age-distribution-45066.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45066>
+- [Age Distribution in ZIP Code 45067 (Trenton, OH): 16.3% Are 65 or Older](age-distribution-45067.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45067>
+- [Age Distribution in ZIP Code 45068 (Waynesville, OH): 20.3% Are 65 or Older](age-distribution-45068.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45068>
+- [Age Distribution in ZIP Code 45101 (Aberdeen, OH): 22.6% Are 65 or Older](age-distribution-45101.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45101>
+- [Age Distribution in ZIP Code 45102 (Amelia, OH): 13.1% Are 65 or Older](age-distribution-45102.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45102>
+- [Age Distribution in ZIP Code 45106 (Bethel, OH): 16.9% Are 65 or Older](age-distribution-45106.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45106>
+- [Age Distribution in ZIP Code 45107 (Blanchester, OH): 17.2% Are 65 or Older](age-distribution-45107.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45107>
+- [Age Distribution in ZIP Code 45113 (Clarksville, OH): 16.4% Are 65 or Older](age-distribution-45113.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45113>
+- [Age Distribution in ZIP Code 45118 (Fayetteville, OH): 17.1% Are 65 or Older](age-distribution-45118.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45118>
+- [Age Distribution in ZIP Code 45120 (Felicity, OH): 20.4% Are 65 or Older](age-distribution-45120.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45120>
+- [Age Distribution in ZIP Code 45121 (Georgetown, OH): 22.2% Are 65 or Older](age-distribution-45121.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45121>
+- [Age Distribution in ZIP Code 45122 (Goshen, OH): 20.0% Are 65 or Older](age-distribution-45122.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45122>
+- [Age Distribution in ZIP Code 45123 (Greenfield, OH): 15.6% Are 65 or Older](age-distribution-45123.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45123>
+- [Age Distribution in ZIP Code 45130 (Hamersville, OH): 20.5% Are 65 or Older](age-distribution-45130.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45130>
+- [Age Distribution in ZIP Code 45133 (Hillsboro, OH): 22.6% Are 65 or Older](age-distribution-45133.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45133>
+- [Age Distribution in ZIP Code 45135 (Leesburg, OH): 10.6% Are 65 or Older](age-distribution-45135.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45135>
+- [Age Distribution in ZIP Code 45142 (Lynchburg, OH): 21.1% Are 65 or Older](age-distribution-45142.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45142>
+- [Age Distribution in ZIP Code 45144 (Manchester, OH): 15.4% Are 65 or Older](age-distribution-45144.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45144>
+- [Age Distribution in ZIP Code 45146 (Martinsville, OH): 9.1% Are 65 or Older](age-distribution-45146.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45146>
+- [Age Distribution in ZIP Code 45148 (Midland, OH): 13.0% Are 65 or Older](age-distribution-45148.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45148>
+- [Age Distribution in ZIP Code 45152 (Morrow, OH): 13.5% Are 65 or Older](age-distribution-45152.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45152>
+- [Age Distribution in ZIP Code 45153 (Moscow, OH): 19.3% Are 65 or Older](age-distribution-45153.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45153>
+- [Age Distribution in ZIP Code 45154 (Mount Orab, OH): 13.4% Are 65 or Older](age-distribution-45154.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45154>
+- [Age Distribution in ZIP Code 45155 (Mowrystown, OH): 12.9% Are 65 or Older](age-distribution-45155.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45155>
+- [Age Distribution in ZIP Code 45157 (New Richmond, OH): 16.2% Are 65 or Older](age-distribution-45157.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45157>
+- [Age Distribution in ZIP Code 45158 (Newtonsville, OH): 18.7% Are 65 or Older](age-distribution-45158.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45158>
+- [Age Distribution in ZIP Code 45159 (New Vienna, OH): 14.6% Are 65 or Older](age-distribution-45159.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45159>
+- [Age Distribution in ZIP Code 45160 (Owensville, OH): 14.6% Are 65 or Older](age-distribution-45160.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45160>
+- [Age Distribution in ZIP Code 45162 (Pleasant Plain, OH): 19.9% Are 65 or Older](age-distribution-45162.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45162>
+- [Age Distribution in ZIP Code 45167 (Ripley, OH): 23.8% Are 65 or Older](age-distribution-45167.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45167>
+- [Age Distribution in ZIP Code 45168 (Russellville, OH): 22.0% Are 65 or Older](age-distribution-45168.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45168>
+- [Age Distribution in ZIP Code 45169 (Sabina, OH): 23.2% Are 65 or Older](age-distribution-45169.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45169>
+- [Age Distribution in ZIP Code 45171 (Sardinia, OH): 18.6% Are 65 or Older](age-distribution-45171.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45171>
+- [Age Distribution in ZIP Code 45174 (Terrace Park, OH): 12.6% Are 65 or Older](age-distribution-45174.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45174>
+- [Age Distribution in ZIP Code 45176 (Williamsburg, OH): 18.9% Are 65 or Older](age-distribution-45176.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45176>
+- [Age Distribution in ZIP Code 45177 (Wilmington, OH): 19.3% Are 65 or Older](age-distribution-45177.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45177>
+- [Age Distribution in ZIP Code 45202 (Cincinnati, OH): 10.4% Are 65 or Older](age-distribution-45202.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45202>
+- [Age Distribution in ZIP Code 45203 (Cincinnati, OH): 8.3% Are 65 or Older](age-distribution-45203.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45203>
+- [Age Distribution in ZIP Code 45204 (Cincinnati, OH): 9.0% Are 65 or Older](age-distribution-45204.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45204>
+- [Age Distribution in ZIP Code 45205 (Cincinnati, OH): 14.2% Are 65 or Older](age-distribution-45205.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45205>
+- [Age Distribution in ZIP Code 45206 (Cincinnati, OH): 17.8% Are 65 or Older](age-distribution-45206.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45206>
+- [Age Distribution in ZIP Code 45207 (Cincinnati, OH): 11.1% Are 65 or Older](age-distribution-45207.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45207>
+- [Age Distribution in ZIP Code 45208 (Cincinnati, OH): 16.5% Are 65 or Older](age-distribution-45208.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45208>
+- [Age Distribution in ZIP Code 45209 (Cincinnati, OH): 9.6% Are 65 or Older](age-distribution-45209.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45209>
+- [Age Distribution in ZIP Code 45212 (Cincinnati, OH): 13.1% Are 65 or Older](age-distribution-45212.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45212>
+- [Age Distribution in ZIP Code 45213 (Cincinnati, OH): 17.0% Are 65 or Older](age-distribution-45213.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45213>
+- [Age Distribution in ZIP Code 45214 (Cincinnati, OH): 11.9% Are 65 or Older](age-distribution-45214.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45214>
+- [Age Distribution in ZIP Code 45215 (Cincinnati, OH): 16.5% Are 65 or Older](age-distribution-45215.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45215>
+- [Age Distribution in ZIP Code 45216 (Cincinnati, OH): 14.9% Are 65 or Older](age-distribution-45216.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45216>
+- [Age Distribution in ZIP Code 45217 (Cincinnati, OH): 11.9% Are 65 or Older](age-distribution-45217.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45217>
+- [Age Distribution in ZIP Code 45218 (Cincinnati, OH): 22.8% Are 65 or Older](age-distribution-45218.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45218>
+- [Age Distribution in ZIP Code 45219 (Cincinnati, OH): 5.2% Are 65 or Older](age-distribution-45219.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45219>
+- [Age Distribution in ZIP Code 45220 (Cincinnati, OH): 12.6% Are 65 or Older](age-distribution-45220.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45220>
+- [Age Distribution in ZIP Code 45223 (Cincinnati, OH): 9.2% Are 65 or Older](age-distribution-45223.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45223>
+- [Age Distribution in ZIP Code 45224 (Cincinnati, OH): 21.7% Are 65 or Older](age-distribution-45224.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45224>
+- [Age Distribution in ZIP Code 45225 (Cincinnati, OH): 9.4% Are 65 or Older](age-distribution-45225.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45225>
+- [Age Distribution in ZIP Code 45226 (Cincinnati, OH): 13.4% Are 65 or Older](age-distribution-45226.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45226>
+- [Age Distribution in ZIP Code 45227 (Cincinnati, OH): 16.3% Are 65 or Older](age-distribution-45227.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45227>
+- [Age Distribution in ZIP Code 45229 (Cincinnati, OH): 20.7% Are 65 or Older](age-distribution-45229.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45229>
+- [Age Distribution in ZIP Code 45230 (Cincinnati, OH): 16.0% Are 65 or Older](age-distribution-45230.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45230>
+- [Age Distribution in ZIP Code 45232 (Cincinnati, OH): 6.6% Are 65 or Older](age-distribution-45232.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45232>
+- [Age Distribution in ZIP Code 45233 (Cincinnati, OH): 18.5% Are 65 or Older](age-distribution-45233.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45233>
+- [Age Distribution in ZIP Code 45236 (Cincinnati, OH): 21.8% Are 65 or Older](age-distribution-45236.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45236>
+- [Age Distribution in ZIP Code 45237 (Cincinnati, OH): 19.6% Are 65 or Older](age-distribution-45237.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45237>
+- [Age Distribution in ZIP Code 45239 (Cincinnati, OH): 12.9% Are 65 or Older](age-distribution-45239.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45239>
+- [Age Distribution in ZIP Code 45240 (Cincinnati, OH): 14.9% Are 65 or Older](age-distribution-45240.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45240>
+- [Age Distribution in ZIP Code 45241 (Cincinnati, OH): 25.8% Are 65 or Older](age-distribution-45241.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45241>
+- [Age Distribution in ZIP Code 45242 (Cincinnati, OH): 18.8% Are 65 or Older](age-distribution-45242.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45242>
+- [Age Distribution in ZIP Code 45243 (Cincinnati, OH): 22.9% Are 65 or Older](age-distribution-45243.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45243>
+- [Age Distribution in ZIP Code 45244 (Cincinnati, OH): 16.2% Are 65 or Older](age-distribution-45244.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45244>
+- [Age Distribution in ZIP Code 45245 (Cincinnati, OH): 22.1% Are 65 or Older](age-distribution-45245.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45245>
+- [Age Distribution in ZIP Code 45246 (Cincinnati, OH): 20.4% Are 65 or Older](age-distribution-45246.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45246>
+- [Age Distribution in ZIP Code 45247 (Cincinnati, OH): 23.3% Are 65 or Older](age-distribution-45247.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45247>
+- [Age Distribution in ZIP Code 45248 (Cincinnati, OH): 22.9% Are 65 or Older](age-distribution-45248.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45248>
+- [Age Distribution in ZIP Code 45249 (Cincinnati, OH): 21.8% Are 65 or Older](age-distribution-45249.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45249>
+- [Age Distribution in ZIP Code 45251 (Cincinnati, OH): 16.3% Are 65 or Older](age-distribution-45251.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45251>
+- [Age Distribution in ZIP Code 45252 (Cincinnati, OH): 23.8% Are 65 or Older](age-distribution-45252.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45252>
+- [Age Distribution in ZIP Code 45255 (Cincinnati, OH): 22.9% Are 65 or Older](age-distribution-45255.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45255>
+- [Age Distribution in ZIP Code 45302 (Anna, OH): 13.3% Are 65 or Older](age-distribution-45302.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45302>
+- [Age Distribution in ZIP Code 45303 (Ansonia, OH): 13.5% Are 65 or Older](age-distribution-45303.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45303>
+- [Age Distribution in ZIP Code 45304 (Arcanum, OH): 17.4% Are 65 or Older](age-distribution-45304.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45304>
+- [Age Distribution in ZIP Code 45305 (Bellbrook, OH): 18.1% Are 65 or Older](age-distribution-45305.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45305>
+- [Age Distribution in ZIP Code 45306 (Botkins, OH): 15.6% Are 65 or Older](age-distribution-45306.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45306>
+- [Age Distribution in ZIP Code 45308 (Bradford, OH): 15.0% Are 65 or Older](age-distribution-45308.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45308>
+- [Age Distribution in ZIP Code 45309 (Brookville, OH): 25.9% Are 65 or Older](age-distribution-45309.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45309>
+- [Age Distribution in ZIP Code 45311 (Camden, OH): 18.9% Are 65 or Older](age-distribution-45311.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45311>
+- [Age Distribution in ZIP Code 45312 (Casstown, OH): 34.8% Are 65 or Older](age-distribution-45312.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45312>
+- [Age Distribution in ZIP Code 45314 (Cedarville, OH): 10.3% Are 65 or Older](age-distribution-45314.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45314>
+- [Age Distribution in ZIP Code 45315 (Clayton, OH): 28.5% Are 65 or Older](age-distribution-45315.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45315>
+- [Age Distribution in ZIP Code 45317 (Conover, OH): 19.8% Are 65 or Older](age-distribution-45317.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45317>
+- [Age Distribution in ZIP Code 45318 (Covington, OH): 23.6% Are 65 or Older](age-distribution-45318.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45318>
+- [Age Distribution in ZIP Code 45320 (Eaton, OH): 21.6% Are 65 or Older](age-distribution-45320.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45320>
+- [Age Distribution in ZIP Code 45321 (Eldorado, OH): 12.5% Are 65 or Older](age-distribution-45321.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45321>
+- [Age Distribution in ZIP Code 45322 (Englewood, OH): 24.1% Are 65 or Older](age-distribution-45322.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45322>
+- [Age Distribution in ZIP Code 45323 (Enon, OH): 21.0% Are 65 or Older](age-distribution-45323.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45323>
+- [Age Distribution in ZIP Code 45325 (Farmersville, OH): 22.9% Are 65 or Older](age-distribution-45325.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45325>
+- [Age Distribution in ZIP Code 45326 (Fletcher, OH): 11.6% Are 65 or Older](age-distribution-45326.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45326>
+- [Age Distribution in ZIP Code 45327 (Germantown, OH): 19.6% Are 65 or Older](age-distribution-45327.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45327>
+- [Age Distribution in ZIP Code 45328 (Gettysburg, OH): 14.2% Are 65 or Older](age-distribution-45328.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45328>
+- [Age Distribution in ZIP Code 45330 (Gratis, OH): 22.1% Are 65 or Older](age-distribution-45330.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45330>
+- [Age Distribution in ZIP Code 45331 (Greenville, OH): 22.7% Are 65 or Older](age-distribution-45331.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45331>
+- [Age Distribution in ZIP Code 45332 (Hollansburg, OH): 18.9% Are 65 or Older](age-distribution-45332.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45332>
+- [Age Distribution in ZIP Code 45333 (Houston, OH): 13.8% Are 65 or Older](age-distribution-45333.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45333>
+- [Age Distribution in ZIP Code 45334 (Jackson Center, OH): 18.0% Are 65 or Older](age-distribution-45334.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45334>
+- [Age Distribution in ZIP Code 45335 (Jamestown, OH): 17.8% Are 65 or Older](age-distribution-45335.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45335>
+- [Age Distribution in ZIP Code 45337 (Laura, OH): 18.6% Are 65 or Older](age-distribution-45337.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45337>
+- [Age Distribution in ZIP Code 45338 (Lewisburg, OH): 18.4% Are 65 or Older](age-distribution-45338.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45338>
+- [Age Distribution in ZIP Code 45339 (Ludlow Falls, OH): 24.3% Are 65 or Older](age-distribution-45339.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45339>
+- [Age Distribution in ZIP Code 45340 (Maplewood, OH): 20.8% Are 65 or Older](age-distribution-45340.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45340>
+- [Age Distribution in ZIP Code 45341 (Medway, OH): 26.5% Are 65 or Older](age-distribution-45341.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45341>
+- [Age Distribution in ZIP Code 45344 (New Carlisle, OH): 20.0% Are 65 or Older](age-distribution-45344.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45344>
+- [Age Distribution in ZIP Code 45345 (New Lebanon, OH): 21.5% Are 65 or Older](age-distribution-45345.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45345>
+- [Age Distribution in ZIP Code 45346 (New Madison, OH): 26.8% Are 65 or Older](age-distribution-45346.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45346>
+- [Age Distribution in ZIP Code 45347 (New Paris, OH): 23.6% Are 65 or Older](age-distribution-45347.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45347>
+- [Age Distribution in ZIP Code 45348 (New Weston, OH): 22.9% Are 65 or Older](age-distribution-45348.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45348>
+- [Age Distribution in ZIP Code 45354 (Phillipsburg, OH): 40.1% Are 65 or Older](age-distribution-45354.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45354>
+- [Age Distribution in ZIP Code 45356 (Piqua, OH): 18.0% Are 65 or Older](age-distribution-45356.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45356>
+- [Age Distribution in ZIP Code 45359 (Pleasant Hill, OH): 15.8% Are 65 or Older](age-distribution-45359.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45359>
+- [Age Distribution in ZIP Code 45362 (Rossburg, OH): 37.4% Are 65 or Older](age-distribution-45362.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45362>
+- [Age Distribution in ZIP Code 45363 (Russia, OH): 15.8% Are 65 or Older](age-distribution-45363.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45363>
+- [Age Distribution in ZIP Code 45365 (Sidney, OH): 19.4% Are 65 or Older](age-distribution-45365.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45365>
+- [Age Distribution in ZIP Code 45368 (South Charleston, OH)](age-distribution-45368.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45368>
+- [Age Distribution in ZIP Code 45369 (South Vienna, OH): 23.8% Are 65 or Older](age-distribution-45369.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45369>
+- [Age Distribution in ZIP Code 45370 (Spring Valley, OH): 24.8% Are 65 or Older](age-distribution-45370.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45370>
+- [Age Distribution in ZIP Code 45371 (Tipp City, OH): 19.5% Are 65 or Older](age-distribution-45371.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45371>
+- [Age Distribution in ZIP Code 45377 (Vandalia, OH): 18.6% Are 65 or Older](age-distribution-45377.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45377>
+- [Age Distribution in ZIP Code 45378 (Verona, OH): 16.0% Are 65 or Older](age-distribution-45378.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45378>
+- [Age Distribution in ZIP Code 45380 (Versailles, OH): 19.6% Are 65 or Older](age-distribution-45380.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45380>
+- [Age Distribution in ZIP Code 45381 (West Alexandria, OH)](age-distribution-45381.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45381>
+- [Age Distribution in ZIP Code 45382 (West Manchester, OH)](age-distribution-45382.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45382>
+- [Age Distribution in ZIP Code 45383 (West Milton, OH): 21.3% Are 65 or Older](age-distribution-45383.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45383>
+- [Age Distribution in ZIP Code 45384 (Wilberforce, OH): 7.7% Are 65 or Older](age-distribution-45384.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45384>
+- [Age Distribution in ZIP Code 45387 (Yellow Springs, OH): 31.5% Are 65 or Older](age-distribution-45387.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45387>
+- [Age Distribution in ZIP Code 45388 (Yorkshire, OH): 18.9% Are 65 or Older](age-distribution-45388.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45388>
+- [Age Distribution in ZIP Code 45389 (Christiansburg, OH): 12.7% Are 65 or Older](age-distribution-45389.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45389>
+- [Age Distribution in ZIP Code 45390 (Union City, OH): 19.3% Are 65 or Older](age-distribution-45390.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45390>
+- [Age Distribution in ZIP Code 45402 (Dayton, OH): 12.5% Are 65 or Older](age-distribution-45402.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45402>
+- [Age Distribution in ZIP Code 45403 (Dayton, OH): 10.2% Are 65 or Older](age-distribution-45403.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45403>
+- [Age Distribution in ZIP Code 45404 (Dayton, OH): 15.7% Are 65 or Older](age-distribution-45404.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45404>
+- [Age Distribution in ZIP Code 45405 (Dayton, OH): 17.4% Are 65 or Older](age-distribution-45405.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45405>
+- [Age Distribution in ZIP Code 45406 (Dayton, OH): 17.9% Are 65 or Older](age-distribution-45406.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45406>
+- [Age Distribution in ZIP Code 45409 (Dayton, OH): 7.9% Are 65 or Older](age-distribution-45409.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45409>
+- [Age Distribution in ZIP Code 45410 (Dayton, OH): 12.7% Are 65 or Older](age-distribution-45410.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45410>
+- [Age Distribution in ZIP Code 45414 (Dayton, OH): 20.9% Are 65 or Older](age-distribution-45414.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45414>
+- [Age Distribution in ZIP Code 45415 (Dayton, OH): 23.5% Are 65 or Older](age-distribution-45415.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45415>
+- [Age Distribution in ZIP Code 45416 (Dayton, OH): 17.8% Are 65 or Older](age-distribution-45416.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45416>
+- [Age Distribution in ZIP Code 45417 (Dayton, OH): 17.1% Are 65 or Older](age-distribution-45417.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45417>
+- [Age Distribution in ZIP Code 45419 (Dayton, OH): 12.5% Are 65 or Older](age-distribution-45419.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45419>
+- [Age Distribution in ZIP Code 45420 (Dayton, OH): 15.7% Are 65 or Older](age-distribution-45420.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45420>
+- [Age Distribution in ZIP Code 45426 (Dayton, OH): 24.2% Are 65 or Older](age-distribution-45426.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45426>
+- [Age Distribution in ZIP Code 45429 (Dayton, OH): 23.7% Are 65 or Older](age-distribution-45429.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45429>
+- [Age Distribution in ZIP Code 45430 (Dayton, OH): 23.2% Are 65 or Older](age-distribution-45430.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45430>
+- [Age Distribution in ZIP Code 45431 (Dayton, OH): 16.4% Are 65 or Older](age-distribution-45431.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45431>
+- [Age Distribution in ZIP Code 45432 (Dayton, OH): 19.0% Are 65 or Older](age-distribution-45432.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45432>
+- [Age Distribution in ZIP Code 45433 (Dayton, OH): 1.9% Are 65 or Older](age-distribution-45433.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45433>
+- [Age Distribution in ZIP Code 45434 (Dayton, OH): 20.0% Are 65 or Older](age-distribution-45434.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45434>
+- [Age Distribution in ZIP Code 45439 (Dayton, OH): 14.2% Are 65 or Older](age-distribution-45439.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45439>
+- [Age Distribution in ZIP Code 45440 (Dayton, OH): 20.8% Are 65 or Older](age-distribution-45440.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45440>
+- [Age Distribution in ZIP Code 45449 (Dayton, OH): 16.2% Are 65 or Older](age-distribution-45449.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45449>
+- [Age Distribution in ZIP Code 45459 (Dayton, OH): 29.9% Are 65 or Older](age-distribution-45459.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45459>
+- [Age Distribution in ZIP Code 45502 (Springfield, OH): 21.6% Are 65 or Older](age-distribution-45502.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45502>
+- [Age Distribution in ZIP Code 45503 (Springfield, OH): 21.4% Are 65 or Older](age-distribution-45503.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45503>
+- [Age Distribution in ZIP Code 45504 (Springfield, OH): 21.1% Are 65 or Older](age-distribution-45504.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45504>
+- [Age Distribution in ZIP Code 45505 (Springfield, OH): 15.2% Are 65 or Older](age-distribution-45505.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45505>
+- [Age Distribution in ZIP Code 45506 (Springfield, OH): 18.5% Are 65 or Older](age-distribution-45506.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45506>
+- [Age Distribution in ZIP Code 45612 (Bainbridge, OH): 21.2% Are 65 or Older](age-distribution-45612.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45612>
+- [Age Distribution in ZIP Code 45613 (Beaver, OH): 18.4% Are 65 or Older](age-distribution-45613.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45613>
+- [Age Distribution in ZIP Code 45614 (Bidwell, OH): 16.1% Are 65 or Older](age-distribution-45614.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45614>
+- [Age Distribution in ZIP Code 45616 (Blue Creek, OH): 27.7% Are 65 or Older](age-distribution-45616.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45616>
+- [Age Distribution in ZIP Code 45619 (Chesapeake, OH): 19.4% Are 65 or Older](age-distribution-45619.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45619>
+- [Age Distribution in ZIP Code 45620 (Cheshire, OH): 25.5% Are 65 or Older](age-distribution-45620.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45620>
+- [Age Distribution in ZIP Code 45621 (Coalton, OH): 7.7% Are 65 or Older](age-distribution-45621.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45621>
+- [Age Distribution in ZIP Code 45622 (Creola, OH): 32.7% Are 65 or Older](age-distribution-45622.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45622>
+- [Age Distribution in ZIP Code 45623 (Crown City, OH): 22.4% Are 65 or Older](age-distribution-45623.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45623>
+- [Age Distribution in ZIP Code 45628 (Frankfort, OH): 14.0% Are 65 or Older](age-distribution-45628.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45628>
+- [Age Distribution in ZIP Code 45629 (Franklin Furnace, OH)](age-distribution-45629.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45629>
+- [Age Distribution in ZIP Code 45631 (Gallipolis, OH): 23.2% Are 65 or Older](age-distribution-45631.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45631>
+- [Age Distribution in ZIP Code 45634 (Hamden, OH): 19.3% Are 65 or Older](age-distribution-45634.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45634>
+- [Age Distribution in ZIP Code 45638 (Ironton, OH): 18.4% Are 65 or Older](age-distribution-45638.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45638>
+- [Age Distribution in ZIP Code 45640 (Jackson, OH): 19.8% Are 65 or Older](age-distribution-45640.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45640>
+- [Age Distribution in ZIP Code 45644 (Kingston, OH): 16.4% Are 65 or Older](age-distribution-45644.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45644>
+- [Age Distribution in ZIP Code 45645 (Kitts Hill, OH): 11.9% Are 65 or Older](age-distribution-45645.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45645>
+- [Age Distribution in ZIP Code 45647 (Londonderry, OH): 27.6% Are 65 or Older](age-distribution-45647.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45647>
+- [Age Distribution in ZIP Code 45648 (Lucasville, OH): 16.2% Are 65 or Older](age-distribution-45648.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45648>
+- [Age Distribution in ZIP Code 45651 (Mc Arthur, OH): 13.9% Are 65 or Older](age-distribution-45651.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45651>
+- [Age Distribution in ZIP Code 45652 (Mc Dermott, OH): 26.4% Are 65 or Older](age-distribution-45652.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45652>
+- [Age Distribution in ZIP Code 45653 (Minford, OH): 16.1% Are 65 or Older](age-distribution-45653.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45653>
+- [Age Distribution in ZIP Code 45654 (New Plymouth, OH): 32.4% Are 65 or Older](age-distribution-45654.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45654>
+- [Age Distribution in ZIP Code 45656 (Oak Hill, OH): 16.0% Are 65 or Older](age-distribution-45656.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45656>
+- [Age Distribution in ZIP Code 45657 (Otway, OH): 16.8% Are 65 or Older](age-distribution-45657.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45657>
+- [Age Distribution in ZIP Code 45658 (Patriot, OH): 13.2% Are 65 or Older](age-distribution-45658.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45658>
+- [Age Distribution in ZIP Code 45659 (Pedro, OH): 14.8% Are 65 or Older](age-distribution-45659.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45659>
+- [Age Distribution in ZIP Code 45660 (Peebles, OH): 21.3% Are 65 or Older](age-distribution-45660.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45660>
+- [Age Distribution in ZIP Code 45661 (Piketon, OH): 16.1% Are 65 or Older](age-distribution-45661.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45661>
+- [Age Distribution in ZIP Code 45662 (Portsmouth, OH): 19.9% Are 65 or Older](age-distribution-45662.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45662>
+- [Age Distribution in ZIP Code 45663 (West Portsmouth, OH)](age-distribution-45663.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45663>
+- [Age Distribution in ZIP Code 45669 (Proctorville, OH): 22.0% Are 65 or Older](age-distribution-45669.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45669>
+- [Age Distribution in ZIP Code 45672 (Ray, OH): 15.5% Are 65 or Older](age-distribution-45672.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45672>
+- [Age Distribution in ZIP Code 45674 (Rio Grande, OH): 5.7% Are 65 or Older](age-distribution-45674.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45674>
+- [Age Distribution in ZIP Code 45678 (Scottown, OH): 13.1% Are 65 or Older](age-distribution-45678.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45678>
+- [Age Distribution in ZIP Code 45679 (Seaman, OH): 15.2% Are 65 or Older](age-distribution-45679.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45679>
+- [Age Distribution in ZIP Code 45680 (South Point, OH): 21.2% Are 65 or Older](age-distribution-45680.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45680>
+- [Age Distribution in ZIP Code 45681 (South Salem, OH): 33.4% Are 65 or Older](age-distribution-45681.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45681>
+- [Age Distribution in ZIP Code 45682 (South Webster, OH): 20.9% Are 65 or Older](age-distribution-45682.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45682>
+- [Age Distribution in ZIP Code 45684 (Stout, OH): 23.7% Are 65 or Older](age-distribution-45684.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45684>
+- [Age Distribution in ZIP Code 45685 (Thurman, OH): 9.8% Are 65 or Older](age-distribution-45685.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45685>
+- [Age Distribution in ZIP Code 45686 (Vinton, OH): 19.5% Are 65 or Older](age-distribution-45686.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45686>
+- [Age Distribution in ZIP Code 45690 (Waverly, OH): 21.8% Are 65 or Older](age-distribution-45690.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45690>
+- [Age Distribution in ZIP Code 45692 (Wellston, OH): 17.5% Are 65 or Older](age-distribution-45692.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45692>
+- [Age Distribution in ZIP Code 45693 (West Union, OH): 17.5% Are 65 or Older](age-distribution-45693.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45693>
+- [Age Distribution in ZIP Code 45694 (Wheelersburg, OH): 20.4% Are 65 or Older](age-distribution-45694.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45694>
+- [Age Distribution in ZIP Code 45695 (Wilkesville, OH): 27.6% Are 65 or Older](age-distribution-45695.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45695>
+- [Age Distribution in ZIP Code 45696 (Willow Wood, OH): 14.3% Are 65 or Older](age-distribution-45696.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45696>
+- [Age Distribution in ZIP Code 45697 (Winchester, OH): 16.5% Are 65 or Older](age-distribution-45697.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45697>
+- [Age Distribution in ZIP Code 45699 (Lucasville, OH): 0.7% Are 65 or Older](age-distribution-45699.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45699>
+- [Age Distribution in ZIP Code 45710 (Albany, OH): 21.8% Are 65 or Older](age-distribution-45710.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45710>
+- [Age Distribution in ZIP Code 45711 (Amesville, OH): 17.5% Are 65 or Older](age-distribution-45711.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45711>
+- [Age Distribution in ZIP Code 45714 (Belpre, OH): 22.3% Are 65 or Older](age-distribution-45714.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45714>
+- [Age Distribution in ZIP Code 45715 (Beverly, OH): 17.5% Are 65 or Older](age-distribution-45715.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45715>
+- [Age Distribution in ZIP Code 45719 (Chauncey, OH): 17.6% Are 65 or Older](age-distribution-45719.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45719>
+- [Age Distribution in ZIP Code 45723 (Coolville, OH): 19.0% Are 65 or Older](age-distribution-45723.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45723>
+- [Age Distribution in ZIP Code 45724 (Cutler, OH): 20.9% Are 65 or Older](age-distribution-45724.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45724>
+- [Age Distribution in ZIP Code 45727 (Dexter City, OH): 53.3% Are 65 or Older](age-distribution-45727.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45727>
+- [Age Distribution in ZIP Code 45729 (Fleming, OH): 12.6% Are 65 or Older](age-distribution-45729.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45729>
+- [Age Distribution in ZIP Code 45732 (Glouster, OH): 20.1% Are 65 or Older](age-distribution-45732.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45732>
+- [Age Distribution in ZIP Code 45735 (Guysville, OH): 24.3% Are 65 or Older](age-distribution-45735.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45735>
+- [Age Distribution in ZIP Code 45741 (Langsville, OH): 24.8% Are 65 or Older](age-distribution-45741.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45741>
+- [Age Distribution in ZIP Code 45742 (Little Hocking, OH): 18.6% Are 65 or Older](age-distribution-45742.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45742>
+- [Age Distribution in ZIP Code 45743 (Long Bottom, OH): 18.0% Are 65 or Older](age-distribution-45743.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45743>
+- [Age Distribution in ZIP Code 45744 (Lowell, OH): 29.8% Are 65 or Older](age-distribution-45744.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45744>
+- [Age Distribution in ZIP Code 45745 (Lower Salem, OH): 37.0% Are 65 or Older](age-distribution-45745.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45745>
+- [Age Distribution in ZIP Code 45750 (Marietta, OH): 23.3% Are 65 or Older](age-distribution-45750.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45750>
+- [Age Distribution in ZIP Code 45760 (Middleport, OH): 15.1% Are 65 or Older](age-distribution-45760.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45760>
+- [Age Distribution in ZIP Code 45761 (Millfield, OH): 23.2% Are 65 or Older](age-distribution-45761.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45761>
+- [Age Distribution in ZIP Code 45764 (Nelsonville, OH): 14.5% Are 65 or Older](age-distribution-45764.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45764>
+- [Age Distribution in ZIP Code 45766 (New Marshfield, OH): 35.7% Are 65 or Older](age-distribution-45766.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45766>
+- [Age Distribution in ZIP Code 45767 (New Matamoras, OH): 21.6% Are 65 or Older](age-distribution-45767.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45767>
+- [Age Distribution in ZIP Code 45768 (Newport, OH): 13.6% Are 65 or Older](age-distribution-45768.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45768>
+- [Age Distribution in ZIP Code 45769 (Pomeroy, OH): 19.3% Are 65 or Older](age-distribution-45769.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45769>
+- [Age Distribution in ZIP Code 45770 (Portland, OH): 43.1% Are 65 or Older](age-distribution-45770.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45770>
+- [Age Distribution in ZIP Code 45771 (Racine, OH): 18.7% Are 65 or Older](age-distribution-45771.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45771>
+- [Age Distribution in ZIP Code 45772 (Reedsville, OH): 22.9% Are 65 or Older](age-distribution-45772.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45772>
+- [Age Distribution in ZIP Code 45773 (Reno, OH): 17.0% Are 65 or Older](age-distribution-45773.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45773>
+- [Age Distribution in ZIP Code 45775 (Rutland, OH): 22.6% Are 65 or Older](age-distribution-45775.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45775>
+- [Age Distribution in ZIP Code 45776 (Shade, OH): 26.7% Are 65 or Older](age-distribution-45776.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45776>
+- [Age Distribution in ZIP Code 45778 (Stewart, OH): 21.2% Are 65 or Older](age-distribution-45778.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45778>
+- [Age Distribution in ZIP Code 45779 (Syracuse, OH): 32.6% Are 65 or Older](age-distribution-45779.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45779>
+- [Age Distribution in ZIP Code 45780 (The Plains, OH): 36.3% Are 65 or Older](age-distribution-45780.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45780>
+- [Age Distribution in ZIP Code 45784 (Vincent, OH): 23.8% Are 65 or Older](age-distribution-45784.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45784>
+- [Age Distribution in ZIP Code 45786 (Waterford, OH): 27.2% Are 65 or Older](age-distribution-45786.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45786>
+- [Age Distribution in ZIP Code 45788 (Whipple, OH): 8.7% Are 65 or Older](age-distribution-45788.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45788>
+- [Age Distribution in ZIP Code 45801 (Lima, OH): 16.0% Are 65 or Older](age-distribution-45801.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45801>
+- [Age Distribution in ZIP Code 45804 (Lima, OH): 19.4% Are 65 or Older](age-distribution-45804.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45804>
+- [Age Distribution in ZIP Code 45805 (Lima, OH): 17.9% Are 65 or Older](age-distribution-45805.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45805>
+- [Age Distribution in ZIP Code 45806 (Lima, OH): 22.9% Are 65 or Older](age-distribution-45806.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45806>
+- [Age Distribution in ZIP Code 45807 (Lima, OH): 21.8% Are 65 or Older](age-distribution-45807.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45807>
+- [Age Distribution in ZIP Code 45810 (Ada, OH): 11.2% Are 65 or Older](age-distribution-45810.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45810>
+- [Age Distribution in ZIP Code 45812 (Alger, OH): 14.3% Are 65 or Older](age-distribution-45812.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45812>
+- [Age Distribution in ZIP Code 45813 (Antwerp, OH): 18.4% Are 65 or Older](age-distribution-45813.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45813>
+- [Age Distribution in ZIP Code 45814 (Arlington, OH): 18.5% Are 65 or Older](age-distribution-45814.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45814>
+- [Age Distribution in ZIP Code 45817 (Bluffton, OH): 25.3% Are 65 or Older](age-distribution-45817.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45817>
+- [Age Distribution in ZIP Code 45820 (Cairo, OH): 15.7% Are 65 or Older](age-distribution-45820.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45820>
+- [Age Distribution in ZIP Code 45821 (Cecil, OH): 12.8% Are 65 or Older](age-distribution-45821.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45821>
+- [Age Distribution in ZIP Code 45822 (Celina, OH): 21.7% Are 65 or Older](age-distribution-45822.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45822>
+- [Age Distribution in ZIP Code 45827 (Cloverdale, OH): 18.8% Are 65 or Older](age-distribution-45827.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45827>
+- [Age Distribution in ZIP Code 45828 (Coldwater, OH): 15.9% Are 65 or Older](age-distribution-45828.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45828>
+- [Age Distribution in ZIP Code 45830 (Columbus Grove, OH): 20.6% Are 65 or Older](age-distribution-45830.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45830>
+- [Age Distribution in ZIP Code 45831 (Continental, OH): 26.0% Are 65 or Older](age-distribution-45831.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45831>
+- [Age Distribution in ZIP Code 45832 (Convoy, OH): 22.2% Are 65 or Older](age-distribution-45832.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45832>
+- [Age Distribution in ZIP Code 45833 (Delphos, OH): 21.9% Are 65 or Older](age-distribution-45833.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45833>
+- [Age Distribution in ZIP Code 45836 (Dunkirk, OH): 16.0% Are 65 or Older](age-distribution-45836.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45836>
+- [Age Distribution in ZIP Code 45841 (Jenera, OH): 13.9% Are 65 or Older](age-distribution-45841.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45841>
+- [Age Distribution in ZIP Code 45843 (Forest, OH): 13.1% Are 65 or Older](age-distribution-45843.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45843>
+- [Age Distribution in ZIP Code 45844 (Fort Jennings, OH): 19.9% Are 65 or Older](age-distribution-45844.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45844>
+- [Age Distribution in ZIP Code 45845 (Fort Loramie, OH): 15.0% Are 65 or Older](age-distribution-45845.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45845>
+- [Age Distribution in ZIP Code 45846 (Fort Recovery, OH): 18.8% Are 65 or Older](age-distribution-45846.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45846>
+- [Age Distribution in ZIP Code 45849 (Grover Hill, OH): 15.9% Are 65 or Older](age-distribution-45849.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45849>
+- [Age Distribution in ZIP Code 45850 (Harrod, OH): 16.9% Are 65 or Older](age-distribution-45850.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45850>
+- [Age Distribution in ZIP Code 45851 (Haviland, OH): 21.8% Are 65 or Older](age-distribution-45851.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45851>
+- [Age Distribution in ZIP Code 45853 (Kalida, OH): 17.2% Are 65 or Older](age-distribution-45853.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45853>
+- [Age Distribution in ZIP Code 45856 (Leipsic, OH): 17.8% Are 65 or Older](age-distribution-45856.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45856>
+- [Age Distribution in ZIP Code 45858 (Mc Comb, OH): 18.7% Are 65 or Older](age-distribution-45858.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45858>
+- [Age Distribution in ZIP Code 45860 (Maria Stein, OH): 12.3% Are 65 or Older](age-distribution-45860.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45860>
+- [Age Distribution in ZIP Code 45862 (Mendon, OH): 25.4% Are 65 or Older](age-distribution-45862.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45862>
+- [Age Distribution in ZIP Code 45863 (Middle Point, OH): 10.7% Are 65 or Older](age-distribution-45863.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45863>
+- [Age Distribution in ZIP Code 45865 (Minster, OH): 19.2% Are 65 or Older](age-distribution-45865.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45865>
+- [Age Distribution in ZIP Code 45867 (Mount Blanchard, OH)](age-distribution-45867.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45867>
+- [Age Distribution in ZIP Code 45868 (Mount Cory, OH): 8.7% Are 65 or Older](age-distribution-45868.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45868>
+- [Age Distribution in ZIP Code 45869 (New Bremen, OH): 20.0% Are 65 or Older](age-distribution-45869.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45869>
+- [Age Distribution in ZIP Code 45871 (New Knoxville, OH): 16.8% Are 65 or Older](age-distribution-45871.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45871>
+- [Age Distribution in ZIP Code 45872 (North Baltimore, OH)](age-distribution-45872.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45872>
+- [Age Distribution in ZIP Code 45873 (Oakwood, OH): 14.5% Are 65 or Older](age-distribution-45873.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45873>
+- [Age Distribution in ZIP Code 45874 (Ohio City, OH): 22.7% Are 65 or Older](age-distribution-45874.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45874>
+- [Age Distribution in ZIP Code 45875 (Ottawa, OH): 16.0% Are 65 or Older](age-distribution-45875.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45875>
+- [Age Distribution in ZIP Code 45876 (Ottoville, OH): 23.8% Are 65 or Older](age-distribution-45876.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45876>
+- [Age Distribution in ZIP Code 45877 (Pandora, OH): 17.9% Are 65 or Older](age-distribution-45877.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45877>
+- [Age Distribution in ZIP Code 45879 (Paulding, OH): 21.4% Are 65 or Older](age-distribution-45879.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45879>
+- [Age Distribution in ZIP Code 45880 (Payne, OH): 16.8% Are 65 or Older](age-distribution-45880.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45880>
+- [Age Distribution in ZIP Code 45881 (Rawson, OH): 24.1% Are 65 or Older](age-distribution-45881.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45881>
+- [Age Distribution in ZIP Code 45882 (Rockford, OH): 20.3% Are 65 or Older](age-distribution-45882.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45882>
+- [Age Distribution in ZIP Code 45883 (Saint Henry, OH): 12.5% Are 65 or Older](age-distribution-45883.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45883>
+- [Age Distribution in ZIP Code 45885 (Saint Marys, OH): 19.7% Are 65 or Older](age-distribution-45885.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45885>
+- [Age Distribution in ZIP Code 45887 (Spencerville, OH): 16.6% Are 65 or Older](age-distribution-45887.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45887>
+- [Age Distribution in ZIP Code 45889 (Van Buren, OH): 10.7% Are 65 or Older](age-distribution-45889.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45889>
+- [Age Distribution in ZIP Code 45890 (Vanlue, OH): 9.7% Are 65 or Older](age-distribution-45890.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45890>
+- [Age Distribution in ZIP Code 45891 (Van Wert, OH): 20.6% Are 65 or Older](age-distribution-45891.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45891>
+- [Age Distribution in ZIP Code 45894 (Venedocia, OH): 25.2% Are 65 or Older](age-distribution-45894.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45894>
+- [Age Distribution in ZIP Code 45895 (Wapakoneta, OH): 20.5% Are 65 or Older](age-distribution-45895.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45895>
+- [Age Distribution in ZIP Code 45896 (Waynesfield, OH): 16.0% Are 65 or Older](age-distribution-45896.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45896>
+- [Age Distribution in ZIP Code 45898 (Willshire, OH): 22.5% Are 65 or Older](age-distribution-45898.md) — source: <https://www.aptologia.com/us/studies/age-distribution/45898>
+- [Age Distribution in ZIP Code 46001 (Alexandria, IN): 15.2% Are 65 or Older](age-distribution-46001.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46001>
+- [Age Distribution in ZIP Code 46011 (Anderson, IN): 24.5% Are 65 or Older](age-distribution-46011.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46011>
+- [Age Distribution in ZIP Code 46012 (Anderson, IN): 23.1% Are 65 or Older](age-distribution-46012.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46012>
+- [Age Distribution in ZIP Code 46013 (Anderson, IN): 22.5% Are 65 or Older](age-distribution-46013.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46013>
+- [Age Distribution in ZIP Code 46016 (Anderson, IN): 10.8% Are 65 or Older](age-distribution-46016.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46016>
+- [Age Distribution in ZIP Code 46017 (Anderson, IN): 21.2% Are 65 or Older](age-distribution-46017.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46017>
+- [Age Distribution in ZIP Code 46030 (Arcadia, IN): 14.6% Are 65 or Older](age-distribution-46030.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46030>
+- [Age Distribution in ZIP Code 46031 (Atlanta, IN): 13.9% Are 65 or Older](age-distribution-46031.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46031>
+- [Age Distribution in ZIP Code 46034 (Cicero, IN): 16.3% Are 65 or Older](age-distribution-46034.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46034>
+- [Age Distribution in ZIP Code 46035 (Colfax, IN): 10.3% Are 65 or Older](age-distribution-46035.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46035>
+- [Age Distribution in ZIP Code 46036 (Elwood, IN): 19.6% Are 65 or Older](age-distribution-46036.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46036>
+- [Age Distribution in ZIP Code 46039 (Forest, IN): 11.5% Are 65 or Older](age-distribution-46039.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46039>
+- [Age Distribution in ZIP Code 46040 (Fortville, IN): 8.3% Are 65 or Older](age-distribution-46040.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46040>
+- [Age Distribution in ZIP Code 46041 (Frankfort, IN): 15.9% Are 65 or Older](age-distribution-46041.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46041>
+- [Age Distribution in ZIP Code 46044 (Frankton, IN): 16.4% Are 65 or Older](age-distribution-46044.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46044>
+- [Age Distribution in ZIP Code 46048 (Ingalls, IN): 9.7% Are 65 or Older](age-distribution-46048.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46048>
+- [Age Distribution in ZIP Code 46049 (Kempton, IN): 24.9% Are 65 or Older](age-distribution-46049.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46049>
+- [Age Distribution in ZIP Code 46050 (Kirklin, IN): 18.3% Are 65 or Older](age-distribution-46050.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46050>
+- [Age Distribution in ZIP Code 46051 (Lapel, IN): 13.9% Are 65 or Older](age-distribution-46051.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46051>
+- [Age Distribution in ZIP Code 46052 (Lebanon, IN): 17.7% Are 65 or Older](age-distribution-46052.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46052>
+- [Age Distribution in ZIP Code 46055 (Mccordsville, IN): 12.7% Are 65 or Older](age-distribution-46055.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46055>
+- [Age Distribution in ZIP Code 46056 (Markleville, IN): 19.9% Are 65 or Older](age-distribution-46056.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46056>
+- [Age Distribution in ZIP Code 46057 (Michigantown, IN): 26.9% Are 65 or Older](age-distribution-46057.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46057>
+- [Age Distribution in ZIP Code 46058 (Mulberry, IN): 28.0% Are 65 or Older](age-distribution-46058.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46058>
+- [Age Distribution in ZIP Code 46064 (Pendleton, IN): 16.0% Are 65 or Older](age-distribution-46064.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46064>
+- [Age Distribution in ZIP Code 46065 (Rossville, IN): 12.0% Are 65 or Older](age-distribution-46065.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46065>
+- [Age Distribution in ZIP Code 46068 (Sharpsville, IN): 18.7% Are 65 or Older](age-distribution-46068.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46068>
+- [Age Distribution in ZIP Code 46069 (Sheridan, IN): 19.8% Are 65 or Older](age-distribution-46069.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46069>
+- [Age Distribution in ZIP Code 46070 (Summitville, IN): 18.1% Are 65 or Older](age-distribution-46070.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46070>
+- [Age Distribution in ZIP Code 46071 (Thorntown, IN): 19.5% Are 65 or Older](age-distribution-46071.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46071>
+- [Age Distribution in ZIP Code 46072 (Tipton, IN): 23.5% Are 65 or Older](age-distribution-46072.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46072>
+- [Age Distribution in ZIP Code 46075 (Whitestown, IN): 10.1% Are 65 or Older](age-distribution-46075.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46075>
+- [Age Distribution in ZIP Code 46076 (Windfall, IN): 19.4% Are 65 or Older](age-distribution-46076.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46076>
+- [Age Distribution in ZIP Code 46104 (Arlington, IN): 23.4% Are 65 or Older](age-distribution-46104.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46104>
+- [Age Distribution in ZIP Code 46105 (Bainbridge, IN): 17.7% Are 65 or Older](age-distribution-46105.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46105>
+- [Age Distribution in ZIP Code 46106 (Bargersville, IN): 9.0% Are 65 or Older](age-distribution-46106.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46106>
+- [Age Distribution in ZIP Code 46107 (Beech Grove, IN): 16.9% Are 65 or Older](age-distribution-46107.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46107>
+- [Age Distribution in ZIP Code 46110 (Boggstown, IN): 12.4% Are 65 or Older](age-distribution-46110.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46110>
+- [Age Distribution in ZIP Code 46113 (Camby, IN): 11.5% Are 65 or Older](age-distribution-46113.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46113>
+- [Age Distribution in ZIP Code 46115 (Carthage, IN): 18.4% Are 65 or Older](age-distribution-46115.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46115>
+- [Age Distribution in ZIP Code 46117 (Charlottesville, IN)](age-distribution-46117.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46117>
+- [Age Distribution in ZIP Code 46118 (Clayton, IN): 17.9% Are 65 or Older](age-distribution-46118.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46118>
+- [Age Distribution in ZIP Code 46120 (Cloverdale, IN): 20.4% Are 65 or Older](age-distribution-46120.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46120>
+- [Age Distribution in ZIP Code 46121 (Coatesville, IN): 12.7% Are 65 or Older](age-distribution-46121.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46121>
+- [Age Distribution in ZIP Code 46122 (Danville, IN): 18.0% Are 65 or Older](age-distribution-46122.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46122>
+- [Age Distribution in ZIP Code 46124 (Edinburgh, IN): 18.3% Are 65 or Older](age-distribution-46124.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46124>
+- [Age Distribution in ZIP Code 46126 (Fairland, IN): 21.7% Are 65 or Older](age-distribution-46126.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46126>
+- [Age Distribution in ZIP Code 46128 (Fillmore, IN): 18.7% Are 65 or Older](age-distribution-46128.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46128>
+- [Age Distribution in ZIP Code 46130 (Fountaintown, IN): 12.7% Are 65 or Older](age-distribution-46130.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46130>
+- [Age Distribution in ZIP Code 46133 (Glenwood, IN): 28.0% Are 65 or Older](age-distribution-46133.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46133>
+- [Age Distribution in ZIP Code 46135 (Greencastle, IN): 17.9% Are 65 or Older](age-distribution-46135.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46135>
+- [Age Distribution in ZIP Code 46147 (Jamestown, IN): 17.7% Are 65 or Older](age-distribution-46147.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46147>
+- [Age Distribution in ZIP Code 46148 (Knightstown, IN): 17.8% Are 65 or Older](age-distribution-46148.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46148>
+- [Age Distribution in ZIP Code 46149 (Lizton, IN): 15.4% Are 65 or Older](age-distribution-46149.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46149>
+- [Age Distribution in ZIP Code 46150 (Manilla, IN): 24.6% Are 65 or Older](age-distribution-46150.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46150>
+- [Age Distribution in ZIP Code 46156 (Milroy, IN): 24.3% Are 65 or Older](age-distribution-46156.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46156>
+- [Age Distribution in ZIP Code 46157 (Monrovia, IN): 10.8% Are 65 or Older](age-distribution-46157.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46157>
+- [Age Distribution in ZIP Code 46158 (Mooresville, IN): 21.1% Are 65 or Older](age-distribution-46158.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46158>
+- [Age Distribution in ZIP Code 46160 (Morgantown, IN): 19.2% Are 65 or Older](age-distribution-46160.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46160>
+- [Age Distribution in ZIP Code 46161 (Morristown, IN): 26.1% Are 65 or Older](age-distribution-46161.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46161>
+- [Age Distribution in ZIP Code 46163 (New Palestine, IN): 16.7% Are 65 or Older](age-distribution-46163.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46163>
+- [Age Distribution in ZIP Code 46164 (Nineveh, IN): 23.2% Are 65 or Older](age-distribution-46164.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46164>
+- [Age Distribution in ZIP Code 46165 (North Salem, IN): 15.7% Are 65 or Older](age-distribution-46165.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46165>
+- [Age Distribution in ZIP Code 46166 (Paragon, IN): 18.9% Are 65 or Older](age-distribution-46166.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46166>
+- [Age Distribution in ZIP Code 46167 (Pittsboro, IN): 15.6% Are 65 or Older](age-distribution-46167.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46167>
+- [Age Distribution in ZIP Code 46171 (Reelsville, IN): 12.2% Are 65 or Older](age-distribution-46171.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46171>
+- [Age Distribution in ZIP Code 46172 (Roachdale, IN): 18.9% Are 65 or Older](age-distribution-46172.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46172>
+- [Age Distribution in ZIP Code 46173 (Rushville, IN): 17.6% Are 65 or Older](age-distribution-46173.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46173>
+- [Age Distribution in ZIP Code 46180 (Stilesville, IN): 22.7% Are 65 or Older](age-distribution-46180.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46180>
+- [Age Distribution in ZIP Code 46181 (Trafalgar, IN): 16.8% Are 65 or Older](age-distribution-46181.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46181>
+- [Age Distribution in ZIP Code 46182 (Waldron, IN): 22.2% Are 65 or Older](age-distribution-46182.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46182>
+- [Age Distribution in ZIP Code 46184 (Whiteland, IN): 13.2% Are 65 or Older](age-distribution-46184.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46184>
+- [Age Distribution in ZIP Code 46186 (Wilkinson, IN): 40.6% Are 65 or Older](age-distribution-46186.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46186>
+- [Age Distribution in ZIP Code 46202 (Indianapolis, IN): 10.0% Are 65 or Older](age-distribution-46202.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46202>
+- [Age Distribution in ZIP Code 46204 (Indianapolis, IN): 3.9% Are 65 or Older](age-distribution-46204.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46204>
+- [Age Distribution in ZIP Code 46208 (Indianapolis, IN): 13.2% Are 65 or Older](age-distribution-46208.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46208>
+- [Age Distribution in ZIP Code 46214 (Indianapolis, IN): 14.7% Are 65 or Older](age-distribution-46214.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46214>
+- [Age Distribution in ZIP Code 46216 (Indianapolis, IN): 27.8% Are 65 or Older](age-distribution-46216.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46216>
+- [Age Distribution in ZIP Code 46221 (Indianapolis, IN): 11.4% Are 65 or Older](age-distribution-46221.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46221>
+- [Age Distribution in ZIP Code 46225 (Indianapolis, IN): 9.2% Are 65 or Older](age-distribution-46225.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46225>
+- [Age Distribution in ZIP Code 46228 (Indianapolis, IN): 18.6% Are 65 or Older](age-distribution-46228.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46228>
+- [Age Distribution in ZIP Code 46231 (Indianapolis, IN): 13.0% Are 65 or Older](age-distribution-46231.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46231>
+- [Age Distribution in ZIP Code 46236 (Indianapolis, IN): 16.7% Are 65 or Older](age-distribution-46236.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46236>
+- [Age Distribution in ZIP Code 46240 (Indianapolis, IN): 18.1% Are 65 or Older](age-distribution-46240.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46240>
+- [Age Distribution in ZIP Code 46250 (Indianapolis, IN): 16.3% Are 65 or Older](age-distribution-46250.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46250>
+- [Age Distribution in ZIP Code 46256 (Indianapolis, IN): 19.3% Are 65 or Older](age-distribution-46256.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46256>
+- [Age Distribution in ZIP Code 46259 (Indianapolis, IN): 11.8% Are 65 or Older](age-distribution-46259.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46259>
+- [Age Distribution in ZIP Code 46268 (Indianapolis, IN): 16.2% Are 65 or Older](age-distribution-46268.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46268>
+- [Age Distribution in ZIP Code 46278 (Indianapolis, IN): 16.2% Are 65 or Older](age-distribution-46278.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46278>
+- [Age Distribution in ZIP Code 46280 (Indianapolis, IN): 19.4% Are 65 or Older](age-distribution-46280.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46280>
+- [Age Distribution in ZIP Code 46301 (Beverly Shores, IN): 54.2% Are 65 or Older](age-distribution-46301.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46301>
+- [Age Distribution in ZIP Code 46303 (Cedar Lake, IN): 15.8% Are 65 or Older](age-distribution-46303.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46303>
+- [Age Distribution in ZIP Code 46310 (Demotte, IN): 22.9% Are 65 or Older](age-distribution-46310.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46310>
+- [Age Distribution in ZIP Code 46311 (Dyer, IN): 22.9% Are 65 or Older](age-distribution-46311.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46311>
+- [Age Distribution in ZIP Code 46312 (East Chicago, IN): 14.1% Are 65 or Older](age-distribution-46312.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46312>
+- [Age Distribution in ZIP Code 46319 (Griffith, IN): 18.2% Are 65 or Older](age-distribution-46319.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46319>
+- [Age Distribution in ZIP Code 46320 (Hammond, IN): 13.0% Are 65 or Older](age-distribution-46320.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46320>
+- [Age Distribution in ZIP Code 46321 (Munster, IN): 20.7% Are 65 or Older](age-distribution-46321.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46321>
+- [Age Distribution in ZIP Code 46322 (Highland, IN): 21.5% Are 65 or Older](age-distribution-46322.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46322>
+- [Age Distribution in ZIP Code 46323 (Hammond, IN): 13.7% Are 65 or Older](age-distribution-46323.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46323>
+- [Age Distribution in ZIP Code 46324 (Hammond, IN): 12.8% Are 65 or Older](age-distribution-46324.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46324>
+- [Age Distribution in ZIP Code 46327 (Hammond, IN): 13.2% Are 65 or Older](age-distribution-46327.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46327>
+- [Age Distribution in ZIP Code 46340 (Hanna, IN): 19.2% Are 65 or Older](age-distribution-46340.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46340>
+- [Age Distribution in ZIP Code 46341 (Hebron, IN): 17.7% Are 65 or Older](age-distribution-46341.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46341>
+- [Age Distribution in ZIP Code 46346 (Kingsford Heights, IN)](age-distribution-46346.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46346>
+- [Age Distribution in ZIP Code 46347 (Kouts, IN): 18.4% Are 65 or Older](age-distribution-46347.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46347>
+- [Age Distribution in ZIP Code 46348 (La Crosse, IN): 18.1% Are 65 or Older](age-distribution-46348.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46348>
+- [Age Distribution in ZIP Code 46349 (Lake Village, IN): 17.7% Are 65 or Older](age-distribution-46349.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46349>
+- [Age Distribution in ZIP Code 46356 (Lowell, IN): 18.7% Are 65 or Older](age-distribution-46356.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46356>
+- [Age Distribution in ZIP Code 46365 (Mill Creek, IN): 22.4% Are 65 or Older](age-distribution-46365.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46365>
+- [Age Distribution in ZIP Code 46366 (North Judson, IN): 19.1% Are 65 or Older](age-distribution-46366.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46366>
+- [Age Distribution in ZIP Code 46371 (Rolling Prairie, IN)](age-distribution-46371.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46371>
+- [Age Distribution in ZIP Code 46373 (Saint John, IN): 20.5% Are 65 or Older](age-distribution-46373.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46373>
+- [Age Distribution in ZIP Code 46374 (San Pierre, IN): 20.3% Are 65 or Older](age-distribution-46374.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46374>
+- [Age Distribution in ZIP Code 46375 (Schererville, IN): 22.9% Are 65 or Older](age-distribution-46375.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46375>
+- [Age Distribution in ZIP Code 46382 (Union Mills, IN): 20.0% Are 65 or Older](age-distribution-46382.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46382>
+- [Age Distribution in ZIP Code 46390 (Wanatah, IN): 19.7% Are 65 or Older](age-distribution-46390.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46390>
+- [Age Distribution in ZIP Code 46391 (Westville, IN): 12.7% Are 65 or Older](age-distribution-46391.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46391>
+- [Age Distribution in ZIP Code 46392 (Wheatfield, IN): 15.0% Are 65 or Older](age-distribution-46392.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46392>
+- [Age Distribution in ZIP Code 46394 (Whiting, IN): 18.6% Are 65 or Older](age-distribution-46394.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46394>
+- [Age Distribution in ZIP Code 46402 (Gary, IN): 17.8% Are 65 or Older](age-distribution-46402.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46402>
+- [Age Distribution in ZIP Code 46403 (Gary, IN): 21.4% Are 65 or Older](age-distribution-46403.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46403>
+- [Age Distribution in ZIP Code 46404 (Gary, IN): 21.1% Are 65 or Older](age-distribution-46404.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46404>
+- [Age Distribution in ZIP Code 46405 (Lake Station, IN): 13.6% Are 65 or Older](age-distribution-46405.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46405>
+- [Age Distribution in ZIP Code 46406 (Gary, IN): 13.1% Are 65 or Older](age-distribution-46406.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46406>
+- [Age Distribution in ZIP Code 46407 (Gary, IN): 22.1% Are 65 or Older](age-distribution-46407.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46407>
+- [Age Distribution in ZIP Code 46408 (Gary, IN): 17.0% Are 65 or Older](age-distribution-46408.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46408>
+- [Age Distribution in ZIP Code 46409 (Gary, IN): 13.5% Are 65 or Older](age-distribution-46409.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46409>
+- [Age Distribution in ZIP Code 46501 (Argos, IN): 14.8% Are 65 or Older](age-distribution-46501.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46501>
+- [Age Distribution in ZIP Code 46504 (Bourbon, IN): 12.9% Are 65 or Older](age-distribution-46504.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46504>
+- [Age Distribution in ZIP Code 46506 (Bremen, IN): 16.7% Are 65 or Older](age-distribution-46506.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46506>
+- [Age Distribution in ZIP Code 46507 (Bristol, IN): 18.0% Are 65 or Older](age-distribution-46507.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46507>
+- [Age Distribution in ZIP Code 46510 (Claypool, IN): 19.2% Are 65 or Older](age-distribution-46510.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46510>
+- [Age Distribution in ZIP Code 46511 (Culver, IN): 26.6% Are 65 or Older](age-distribution-46511.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46511>
+- [Age Distribution in ZIP Code 46517 (Elkhart, IN): 15.5% Are 65 or Older](age-distribution-46517.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46517>
+- [Age Distribution in ZIP Code 46524 (Etna Green, IN): 14.9% Are 65 or Older](age-distribution-46524.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46524>
+- [Age Distribution in ZIP Code 46528 (Goshen, IN): 12.2% Are 65 or Older](age-distribution-46528.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46528>
+- [Age Distribution in ZIP Code 46531 (Grovertown, IN): 32.1% Are 65 or Older](age-distribution-46531.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46531>
+- [Age Distribution in ZIP Code 46532 (Hamlet, IN): 12.5% Are 65 or Older](age-distribution-46532.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46532>
+- [Age Distribution in ZIP Code 46534 (Knox, IN): 19.7% Are 65 or Older](age-distribution-46534.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46534>
+- [Age Distribution in ZIP Code 46536 (Lakeville, IN): 20.4% Are 65 or Older](age-distribution-46536.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46536>
+- [Age Distribution in ZIP Code 46538 (Leesburg, IN): 22.6% Are 65 or Older](age-distribution-46538.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46538>
+- [Age Distribution in ZIP Code 46539 (Mentone, IN): 16.7% Are 65 or Older](age-distribution-46539.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46539>
+- [Age Distribution in ZIP Code 46540 (Middlebury, IN): 13.6% Are 65 or Older](age-distribution-46540.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46540>
+- [Age Distribution in ZIP Code 46542 (Milford, IN): 14.2% Are 65 or Older](age-distribution-46542.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46542>
+- [Age Distribution in ZIP Code 46543 (Millersburg, IN): 5.0% Are 65 or Older](age-distribution-46543.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46543>
+- [Age Distribution in ZIP Code 46545 (Mishawaka, IN): 20.7% Are 65 or Older](age-distribution-46545.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46545>
+- [Age Distribution in ZIP Code 46550 (Nappanee, IN): 13.5% Are 65 or Older](age-distribution-46550.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46550>
+- [Age Distribution in ZIP Code 46552 (New Carlisle, IN): 18.1% Are 65 or Older](age-distribution-46552.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46552>
+- [Age Distribution in ZIP Code 46553 (New Paris, IN): 15.8% Are 65 or Older](age-distribution-46553.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46553>
+- [Age Distribution in ZIP Code 46554 (North Liberty, IN): 16.7% Are 65 or Older](age-distribution-46554.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46554>
+- [Age Distribution in ZIP Code 46555 (North Webster, IN): 30.0% Are 65 or Older](age-distribution-46555.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46555>
+- [Age Distribution in ZIP Code 46556 (Notre Dame, IN): 3.7% Are 65 or Older](age-distribution-46556.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46556>
+- [Age Distribution in ZIP Code 46561 (Osceola, IN): 15.8% Are 65 or Older](age-distribution-46561.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46561>
+- [Age Distribution in ZIP Code 46562 (Pierceton, IN): 21.2% Are 65 or Older](age-distribution-46562.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46562>
+- [Age Distribution in ZIP Code 46563 (Plymouth, IN): 20.6% Are 65 or Older](age-distribution-46563.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46563>
+- [Age Distribution in ZIP Code 46565 (Shipshewana, IN): 12.0% Are 65 or Older](age-distribution-46565.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46565>
+- [Age Distribution in ZIP Code 46567 (Syracuse, IN): 23.2% Are 65 or Older](age-distribution-46567.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46567>
+- [Age Distribution in ZIP Code 46570 (Tippecanoe, IN): 15.7% Are 65 or Older](age-distribution-46570.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46570>
+- [Age Distribution in ZIP Code 46571 (Topeka, IN): 9.0% Are 65 or Older](age-distribution-46571.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46571>
+- [Age Distribution in ZIP Code 46573 (Wakarusa, IN): 20.1% Are 65 or Older](age-distribution-46573.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46573>
+- [Age Distribution in ZIP Code 46574 (Walkerton, IN): 22.6% Are 65 or Older](age-distribution-46574.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46574>
+- [Age Distribution in ZIP Code 46580 (Warsaw, IN): 16.2% Are 65 or Older](age-distribution-46580.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46580>
+- [Age Distribution in ZIP Code 46582 (Warsaw, IN): 15.5% Are 65 or Older](age-distribution-46582.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46582>
+- [Age Distribution in ZIP Code 46590 (Winona Lake, IN): 15.5% Are 65 or Older](age-distribution-46590.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46590>
+- [Age Distribution in ZIP Code 46601 (South Bend, IN): 15.8% Are 65 or Older](age-distribution-46601.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46601>
+- [Age Distribution in ZIP Code 46613 (South Bend, IN): 9.8% Are 65 or Older](age-distribution-46613.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46613>
+- [Age Distribution in ZIP Code 46615 (South Bend, IN): 15.0% Are 65 or Older](age-distribution-46615.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46615>
+- [Age Distribution in ZIP Code 46616 (South Bend, IN): 13.5% Are 65 or Older](age-distribution-46616.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46616>
+- [Age Distribution in ZIP Code 46617 (South Bend, IN): 20.7% Are 65 or Older](age-distribution-46617.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46617>
+- [Age Distribution in ZIP Code 46619 (South Bend, IN): 15.7% Are 65 or Older](age-distribution-46619.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46619>
+- [Age Distribution in ZIP Code 46635 (South Bend, IN): 24.7% Are 65 or Older](age-distribution-46635.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46635>
+- [Age Distribution in ZIP Code 46637 (South Bend, IN): 19.5% Are 65 or Older](age-distribution-46637.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46637>
+- [Age Distribution in ZIP Code 46701 (Albion, IN): 18.3% Are 65 or Older](age-distribution-46701.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46701>
+- [Age Distribution in ZIP Code 46702 (Andrews, IN): 20.1% Are 65 or Older](age-distribution-46702.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46702>
+- [Age Distribution in ZIP Code 46703 (Angola, IN): 19.8% Are 65 or Older](age-distribution-46703.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46703>
+- [Age Distribution in ZIP Code 46705 (Ashley, IN): 17.6% Are 65 or Older](age-distribution-46705.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46705>
+- [Age Distribution in ZIP Code 46706 (Auburn, IN): 17.9% Are 65 or Older](age-distribution-46706.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46706>
+- [Age Distribution in ZIP Code 46710 (Avilla, IN): 18.7% Are 65 or Older](age-distribution-46710.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46710>
+- [Age Distribution in ZIP Code 46711 (Berne, IN): 13.0% Are 65 or Older](age-distribution-46711.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46711>
+- [Age Distribution in ZIP Code 46714 (Bluffton, IN): 17.4% Are 65 or Older](age-distribution-46714.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46714>
+- [Age Distribution in ZIP Code 46721 (Butler, IN): 16.9% Are 65 or Older](age-distribution-46721.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46721>
+- [Age Distribution in ZIP Code 46723 (Churubusco, IN): 20.2% Are 65 or Older](age-distribution-46723.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46723>
+- [Age Distribution in ZIP Code 46725 (Columbia City, IN): 19.3% Are 65 or Older](age-distribution-46725.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46725>
+- [Age Distribution in ZIP Code 46730 (Corunna, IN): 15.9% Are 65 or Older](age-distribution-46730.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46730>
+- [Age Distribution in ZIP Code 46731 (Craigville, IN): 13.9% Are 65 or Older](age-distribution-46731.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46731>
+- [Age Distribution in ZIP Code 46732 (Cromwell, IN): 19.7% Are 65 or Older](age-distribution-46732.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46732>
+- [Age Distribution in ZIP Code 46733 (Decatur, IN): 19.4% Are 65 or Older](age-distribution-46733.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46733>
+- [Age Distribution in ZIP Code 46737 (Fremont, IN): 26.6% Are 65 or Older](age-distribution-46737.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46737>
+- [Age Distribution in ZIP Code 46738 (Garrett, IN): 18.1% Are 65 or Older](age-distribution-46738.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46738>
+- [Age Distribution in ZIP Code 46740 (Geneva, IN): 12.7% Are 65 or Older](age-distribution-46740.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46740>
+- [Age Distribution in ZIP Code 46741 (Grabill, IN): 15.4% Are 65 or Older](age-distribution-46741.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46741>
+- [Age Distribution in ZIP Code 46742 (Hamilton, IN): 26.4% Are 65 or Older](age-distribution-46742.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46742>
+- [Age Distribution in ZIP Code 46743 (Harlan, IN): 19.9% Are 65 or Older](age-distribution-46743.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46743>
+- [Age Distribution in ZIP Code 46745 (Hoagland, IN): 19.5% Are 65 or Older](age-distribution-46745.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46745>
+- [Age Distribution in ZIP Code 46746 (Howe, IN): 11.9% Are 65 or Older](age-distribution-46746.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46746>
+- [Age Distribution in ZIP Code 46747 (Hudson, IN): 18.8% Are 65 or Older](age-distribution-46747.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46747>
+- [Age Distribution in ZIP Code 46748 (Huntertown, IN): 9.7% Are 65 or Older](age-distribution-46748.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46748>
+- [Age Distribution in ZIP Code 46755 (Kendallville, IN): 17.5% Are 65 or Older](age-distribution-46755.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46755>
+- [Age Distribution in ZIP Code 46760 (Kimmell, IN): 26.2% Are 65 or Older](age-distribution-46760.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46760>
+- [Age Distribution in ZIP Code 46761 (Lagrange, IN): 17.9% Are 65 or Older](age-distribution-46761.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46761>
+- [Age Distribution in ZIP Code 46763 (Laotto, IN): 20.0% Are 65 or Older](age-distribution-46763.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46763>
+- [Age Distribution in ZIP Code 46764 (Larwill, IN): 24.1% Are 65 or Older](age-distribution-46764.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46764>
+- [Age Distribution in ZIP Code 46765 (Leo, IN): 17.0% Are 65 or Older](age-distribution-46765.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46765>
+- [Age Distribution in ZIP Code 46766 (Liberty Center, IN): 6.9% Are 65 or Older](age-distribution-46766.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46766>
+- [Age Distribution in ZIP Code 46767 (Ligonier, IN): 9.8% Are 65 or Older](age-distribution-46767.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46767>
+- [Age Distribution in ZIP Code 46770 (Markle, IN): 24.4% Are 65 or Older](age-distribution-46770.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46770>
+- [Age Distribution in ZIP Code 46772 (Monroe, IN): 11.8% Are 65 or Older](age-distribution-46772.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46772>
+- [Age Distribution in ZIP Code 46773 (Monroeville, IN): 16.6% Are 65 or Older](age-distribution-46773.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46773>
+- [Age Distribution in ZIP Code 46774 (New Haven, IN): 19.7% Are 65 or Older](age-distribution-46774.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46774>
+- [Age Distribution in ZIP Code 46776 (Orland, IN): 27.7% Are 65 or Older](age-distribution-46776.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46776>
+- [Age Distribution in ZIP Code 46777 (Ossian, IN): 24.2% Are 65 or Older](age-distribution-46777.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46777>
+- [Age Distribution in ZIP Code 46779 (Pleasant Lake, IN): 16.3% Are 65 or Older](age-distribution-46779.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46779>
+- [Age Distribution in ZIP Code 46781 (Poneto, IN): 20.5% Are 65 or Older](age-distribution-46781.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46781>
+- [Age Distribution in ZIP Code 46783 (Roanoke, IN): 18.5% Are 65 or Older](age-distribution-46783.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46783>
+- [Age Distribution in ZIP Code 46784 (Rome City, IN): 32.0% Are 65 or Older](age-distribution-46784.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46784>
+- [Age Distribution in ZIP Code 46785 (Saint Joe, IN): 15.5% Are 65 or Older](age-distribution-46785.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46785>
+- [Age Distribution in ZIP Code 46787 (South Whitley, IN): 14.6% Are 65 or Older](age-distribution-46787.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46787>
+- [Age Distribution in ZIP Code 46788 (Spencerville, IN): 7.7% Are 65 or Older](age-distribution-46788.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46788>
+- [Age Distribution in ZIP Code 46791 (Uniondale, IN): 14.5% Are 65 or Older](age-distribution-46791.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46791>
+- [Age Distribution in ZIP Code 46792 (Warren, IN): 29.3% Are 65 or Older](age-distribution-46792.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46792>
+- [Age Distribution in ZIP Code 46793 (Waterloo, IN): 15.4% Are 65 or Older](age-distribution-46793.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46793>
+- [Age Distribution in ZIP Code 46794 (Wawaka, IN): 23.2% Are 65 or Older](age-distribution-46794.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46794>
+- [Age Distribution in ZIP Code 46795 (Wolcottville, IN): 17.8% Are 65 or Older](age-distribution-46795.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46795>
+- [Age Distribution in ZIP Code 46797 (Woodburn, IN): 10.9% Are 65 or Older](age-distribution-46797.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46797>
+- [Age Distribution in ZIP Code 46798 (Yoder, IN): 10.7% Are 65 or Older](age-distribution-46798.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46798>
+- [Age Distribution in ZIP Code 46802 (Fort Wayne, IN): 7.4% Are 65 or Older](age-distribution-46802.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46802>
+- [Age Distribution in ZIP Code 46803 (Fort Wayne, IN): 10.2% Are 65 or Older](age-distribution-46803.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46803>
+- [Age Distribution in ZIP Code 46805 (Fort Wayne, IN): 15.5% Are 65 or Older](age-distribution-46805.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46805>
+- [Age Distribution in ZIP Code 46806 (Fort Wayne, IN): 8.7% Are 65 or Older](age-distribution-46806.md) — source: <https://www.aptologia.com/us/studies/age-distribution/46806>
