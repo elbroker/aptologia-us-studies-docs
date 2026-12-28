@@ -1,0 +1,92 @@
+---
+title: "Age Distribution in Morgantown, MS: 24.7% Are 65 or Older"
+description: "In Morgantown, MS, 24.7% of residents are 65 or older. That is 7.5 percentage points above the U.S. share (17.2%). It also stands out on “18–24”: 22.1"
+---
+
+# Age Distribution in Morgantown, MS: 24.7% Are 65 or Older
+
+In Morgantown, MS, 24.7% of residents are 65 or older. That is 7.5 percentage points above the U.S. share (17.2%). It also stands out on “18–24”: 22.1%…
+
+## Age Distribution in Morgantown, MS
+
+In Morgantown, MS, 24.7% of residents are 65 or older. That is 7.5 percentage points above the U.S. share (17.2%).
+
+It also stands out on “18–24”: 22.1%, against 9.1% nationwide.
+
+Morgantown has the 34th highest share of 264 Mississippi cities and towns.
+
+## How it compares
+
+Morgantown 24.7% Adams County 22.0% Mississippi 17.2% United States 17.2%
+
+## The full picture in Morgantown
+
+The dark line marks the U.S. share.
+
+Under 18 8.9% 18–24 22.1% 25–34 0.0% 35–44 11.6% 45–54 26.7% 55–64 6.2% 65–74 18.8% 75–84 2.9% 85 and older 3.0% Group Residents Share Mississippi U.S.
+
+Under 18 92 8.9% 23.3% 22.0%
+
+18–24 229 22.1% 9.8% 9.1%
+
+25–34 0 0.0% 12.6% 13.7%
+
+35–44 120 11.6% 12.6% 13.2%
+
+45–54 277 26.7% 12.0% 12.2%
+
+55–64 64 6.2% 12.6% 12.7%
+
+65–74 195 18.8% 10.4% 10.2%
+
+75–84 30 2.9% 5.1% 5.1%
+
+85 and older 31 3.0% 1.7% 1.9%
+
+## Where Morgantown falls among Mississippi cities and towns
+
+Each bar counts Mississippi cities and towns. The purple bar is where Morgantown falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 192 Mississippi cities and towns with 1,000 or more residents, those with a higher share of households that moved in since 2020 tend to have a lower share of residents 65 or older (correlation -0.43). Morgantown's share of households that moved in since 2020 is 8.3%. Going by that alone, you would expect its share of residents 65 or older to be about 20.6%. It is 24.7%.
+
+↑ Share of residents 65 or older (4.8% to 33.0%) Share of households that moved in since 2020 (0.8% to 50.3%) → Each dot is one of the Mississippi cities and towns. The purple dot is Morgantown. Two things moving together does not mean one causes the other.
+
+## Morgantown's statistical twins
+
+We compared Morgantown with 193 other Mississippi cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Newton.
+
+City or town Residents Share of residents 65 or older
+
+Morgantown 1,038 24.7%
+
+Newton 3,116 22.9%
+
+Baldwyn 3,138 18.8%
+
+Holly Springs 6,704 14.5%
+
+West Point 9,900 20.1%
+
+Columbia 6,632 20.7%
+
+## What else is unusual about Morgantown
+
+Measure Morgantown Against U.S. cities and towns
+
+Share of renters spending 30% or more on rent 7.3% lower than about 99%
+
+Share of households that moved in since 2020 8.3% lower than about 98%
+
+Share of commuters traveling an hour or more 0.7% lower than about 97%
+
+Share of workers in education and health care 12.2% lower than about 96%
+
+Median home value $95,100 lower than about 96%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/morgantown-ms](https://www.aptologia.com/us/studies/age-distribution/morgantown-ms)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
