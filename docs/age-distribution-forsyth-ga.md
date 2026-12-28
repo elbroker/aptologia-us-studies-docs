@@ -1,0 +1,86 @@
+---
+title: "Age Distribution in Forsyth, GA: 18.6% Are 65 or Older"
+description: "In Forsyth, GA, 18.6% of residents are 65 or older. That is 1.4 percentage points above the U.S. share (17.2%). It also stands out on “35–44”: 8.6%, a"
+---
+
+# Age Distribution in Forsyth, GA: 18.6% Are 65 or Older
+
+In Forsyth, GA, 18.6% of residents are 65 or older. That is 1.4 percentage points above the U.S. share (17.2%). It also stands out on “35–44”: 8.6%, agains
+
+In Forsyth, GA, 18.6% of residents are 65 or older. That is 1.4 percentage points above the U.S. share (17.2%). It also stands out on “35–44”: 8.6%, against…
+
+## Age Distribution in Forsyth, GA
+
+In Forsyth, GA, 18.6% of residents are 65 or older. That is 1.4 percentage points above the U.S. share (17.2%).
+
+It also stands out on “35–44”: 8.6%, against 13.2% nationwide.
+
+Forsyth has the 166th highest share of 498 Georgia cities and towns.
+
+## How it compares
+
+Forsyth 18.6% Monroe County 19.1% Georgia 15.0% United States 17.2%
+
+## The full picture in Forsyth
+
+The dark line marks the U.S. share.
+
+Under 18 25.0% 18–24 6.9% 25–34 15.5% 35–44 8.6% 45–54 11.6% 55–64 13.8% 65–74 7.9% 75–84 8.4% 85 and older 2.2% Group Residents Share Georgia U.S.
+
+Under 18 1,159 25.0% 23.2% 22.0%
+
+18–24 321 6.9% 9.5% 9.1%
+
+25–34 720 15.5% 13.8% 13.7%
+
+35–44 398 8.6% 13.4% 13.2%
+
+45–54 540 11.6% 12.8% 12.2%
+
+55–64 641 13.8% 12.3% 12.7%
+
+65–74 369 7.9% 9.1% 10.2%
+
+75–84 392 8.4% 4.4% 5.1%
+
+85 and older 102 2.2% 1.4% 1.9%
+
+## Where Forsyth falls among Georgia cities and towns
+
+Each bar counts Georgia cities and towns. The purple bar is where Forsyth falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 268 Georgia cities and towns with 1,000 or more residents, those with a higher share of vacant homes kept for seasonal use tend to have a higher share of residents 65 or older (correlation 0.44). Forsyth's share of vacant homes kept for seasonal use is 0.0%. Going by that alone, you would expect its share of residents 65 or older to be about 14.4%. It is 18.6%.
+
+↑ Share of residents 65 or older (4.5% to 37.8%) Share of vacant homes kept for seasonal use (0.0% to 78.8%) → Each dot is one of the Georgia cities and towns; 134 of 268 are drawn. The purple dot is Forsyth. Two things moving together does not mean one causes the other.
+
+## Forsyth's statistical twins
+
+We compared Forsyth with 385 other Georgia cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Rutledge.
+
+City or town Residents Share of residents 65 or older
+
+Forsyth 4,642 18.6%
+
+Rutledge 1,271 19.3%
+
+Homer 1,892 13.3%
+
+Cartersville 24,074 12.2%
+
+Barnesville 6,121 12.8%
+
+Winder 19,437 12.0%
+
+## What else is unusual about Forsyth
+
+Measure Forsyth Against U.S. cities and towns
+
+Share of renters spending 30% or more on rent 18.8% lower than about 99%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/forsyth-ga](https://www.aptologia.com/us/studies/age-distribution/forsyth-ga)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

@@ -1,0 +1,84 @@
+---
+title: "Age Distribution in Forest Hill, LA: 6.5% Are 65 or Older"
+description: "In Forest Hill, LA, 6.5% of residents are 65 or older. That is less than half the U.S. share (17.2%). Forest Hill has the 8th lowest share of 356 Loui"
+---
+
+# Age Distribution in Forest Hill, LA: 6.5% Are 65 or Older
+
+In Forest Hill, LA, 6.5% of residents are 65 or older. That is less than half the U.S. share (17.2%). Forest Hill has the 8th lowest share of 356 Louisiana
+
+## Age Distribution in Forest Hill, LA
+
+In Forest Hill, LA, 6.5% of residents are 65 or older. That is less than half the U.S. share (17.2%).
+
+Forest Hill has the 8th lowest share of 356 Louisiana cities and towns.
+
+It is the lowest of the 11 cities and towns measured in Rapides Parish.
+
+It also stands out on “35–44”: 24.2%, against 13.2% nationwide.
+
+It is lower than in about 97% of U.S. cities and towns.
+
+## How it compares
+
+Forest Hill 6.5% Rapides Parish 17.0% Louisiana 16.7% United States 17.2%
+
+## The full picture in Forest Hill
+
+The dark line marks the U.S. share.
+
+Under 18 33.3% 18–24 13.6% 25–34 4.3% 35–44 24.2% 45–54 14.0% 55–64 4.1% 65–74 4.8% 75–84 1.0% 85 and older 0.7% Group Residents Share Louisiana U.S.
+
+Under 18 242 33.3% 23.5% 22.0%
+
+18–24 99 13.6% 9.1% 9.1%
+
+25–34 31 4.3% 13.3% 13.7%
+
+35–44 176 24.2% 13.3% 13.2%
+
+45–54 102 14.0% 11.5% 12.2%
+
+55–64 30 4.1% 12.6% 12.7%
+
+65–74 35 4.8% 10.2% 10.2%
+
+75–84 7 1.0% 4.8% 5.1%
+
+85 and older 5 0.7% 1.7% 1.9%
+
+## Where Forest Hill falls among Louisiana cities and towns
+
+Each bar counts Louisiana cities and towns. The purple bar is where Forest Hill falls. The ends group the lowest and highest 1%.
+
+## Highest and lowest in Rapides Parish
+
+City or town Share of residents 65 or older
+
+Echo 25.7%
+
+Cheneyville 25.4%
+
+Lecompte 19.4%
+
+Deville 17.5%
+
+Pineville 17.3%
+
+Glenmora 13.3%
+
+Boyce 10.9%
+
+Woodworth 10.2%
+
+Ball 10.1%
+
+Forest Hill 6.5%
+
+11 cities and towns in Rapides Parish have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/forest-hill-la](https://www.aptologia.com/us/studies/age-distribution/forest-hill-la)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

@@ -1,0 +1,112 @@
+---
+title: "Age Distribution in Federalsburg, MD: 12.1% Are 65 or Older"
+description: "In Federalsburg, MD, 12.1% of residents are 65 or older. That is 5.1 percentage points below the U.S. share (17.2%). It also stands out on “Under 18”:"
+---
+
+# Age Distribution in Federalsburg, MD: 12.1% Are 65 or Older
+
+In Federalsburg, MD, 12.1% of residents are 65 or older. That is 5.1 percentage points below the U.S. share (17.2%). It also stands out on “Under 18”: 27.8
+
+In Federalsburg, MD, 12.1% of residents are 65 or older. That is 5.1 percentage points below the U.S. share (17.2%). It also stands out on “Under 18”: 27.8%…
+
+## Age Distribution in Federalsburg, MD
+
+In Federalsburg, MD, 12.1% of residents are 65 or older. That is 5.1 percentage points below the U.S. share (17.2%).
+
+It also stands out on “Under 18”: 27.8%, against 22.0% nationwide.
+
+Federalsburg has the 79th lowest share of 383 Maryland cities and towns.
+
+## How it compares
+
+Federalsburg 12.1% Caroline County 17.3% Maryland 16.7% United States 17.2%
+
+## The full picture in Federalsburg
+
+The dark line marks the U.S. share.
+
+Under 18 27.8% 18–24 8.3% 25–34 14.8% 35–44 8.8% 45–54 11.2% 55–64 17.0% 65–74 6.7% 75–84 2.9% 85 and older 2.5% Group Residents Share Maryland U.S.
+
+Under 18 790 27.8% 22.2% 22.0%
+
+18–24 235 8.3% 8.5% 9.1%
+
+25–34 419 14.8% 13.2% 13.7%
+
+35–44 250 8.8% 13.6% 13.2%
+
+45–54 317 11.2% 12.6% 12.2%
+
+55–64 482 17.0% 13.3% 12.7%
+
+65–74 191 6.7% 9.9% 10.2%
+
+75–84 83 2.9% 4.9% 5.1%
+
+85 and older 70 2.5% 1.9% 1.9%
+
+## Where Federalsburg falls among Maryland cities and towns
+
+Each bar counts Maryland cities and towns. The purple bar is where Federalsburg falls. The ends group the lowest and highest 1%.
+
+## Federalsburg breaks a Maryland pattern
+
+Across 330 Maryland cities and towns with 1,000 or more residents, those with a higher share of homeowners with no mortgage tend to have a higher share of residents 65 or older (correlation 0.49). Federalsburg's share of homeowners with no mortgage is 42.3%. Going by that alone, you would expect its share of residents 65 or older to be about 22.4%. It is 12.1%, much lower than expected.
+
+↑ Share of residents 65 or older (6.3% to 43.7%) Share of homeowners with no mortgage (9.4% to 65.6%) → Each dot is one of the Maryland cities and towns; 165 of 330 are drawn. The purple dot is Federalsburg. Two things moving together does not mean one causes the other.
+
+## Federalsburg's statistical twins
+
+We compared Federalsburg with 333 other Maryland cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Snow Hill.
+
+City or town Residents Share of residents 65 or older
+
+Federalsburg 2,837 12.1%
+
+Snow Hill 2,659 16.3%
+
+Crisfield 2,499 20.1%
+
+Cambridge 13,152 21.1%
+
+Baltimore Highlands 8,206 14.9%
+
+Trappe 1,055 15.3%
+
+## What else is unusual about Federalsburg
+
+Measure Federalsburg Against U.S. cities and towns
+
+Share of homeowners spending 30% or more on housing 51.5% higher than about 99%
+
+Share of adults with a bachelor's degree 6.9% lower than about 97%
+
+Median household income $33,571 lower than about 97%
+
+Share of households with only a smartphone 25.7% higher than about 96%
+
+Share of workers in management, science and arts 17.9% lower than about 96%
+
+Share of households without a car 16.0% higher than about 94%
+
+## Highest and lowest in Caroline County
+
+City or town Share of residents 65 or older
+
+Denton 16.0%
+
+Preston 14.8%
+
+Ridgely 13.1%
+
+Federalsburg 12.1%
+
+Greensboro 12.1%
+
+5 cities and towns in Caroline County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/federalsburg-md](https://www.aptologia.com/us/studies/age-distribution/federalsburg-md)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

@@ -1,0 +1,78 @@
+---
+title: "Age Distribution in Garibaldi, OR: 38.8% Are 65 or Older"
+description: "In Garibaldi, OR, 38.8% of residents are 65 or older. That is 2.3 times the U.S. share (17.2%). It also stands out on “65–74”: 23.9%, against 10.2%…"
+---
+
+# Age Distribution in Garibaldi, OR: 38.8% Are 65 or Older
+
+In Garibaldi, OR, 38.8% of residents are 65 or older. That is 2.3 times the U.S. share (17.2%). It also stands out on “65–74”: 23.9%, against 10.2%…
+
+## Age Distribution in Garibaldi, OR
+
+In Garibaldi, OR, 38.8% of residents are 65 or older. That is 2.3 times the U.S. share (17.2%).
+
+It also stands out on “65–74”: 23.9%, against 10.2% nationwide.
+
+It is higher than in about 97% of U.S. cities and towns.
+
+Garibaldi has the 26th highest share of 282 Oregon cities and towns.
+
+## How it compares
+
+Garibaldi 38.8% Tillamook County 28.0% Oregon 19.1% United States 17.2%
+
+## The full picture in Garibaldi
+
+The dark line marks the U.S. share.
+
+Under 18 15.1% 18–24 2.9% 25–34 6.5% 35–44 13.7% 45–54 4.3% 55–64 18.7% 65–74 23.9% 75–84 12.1% 85 and older 2.9% Group Residents Share Oregon U.S.
+
+Under 18 120 15.1% 19.9% 22.0%
+
+18–24 23 2.9% 8.5% 9.1%
+
+25–34 52 6.5% 14.0% 13.7%
+
+35–44 109 13.7% 14.1% 13.2%
+
+45–54 34 4.3% 12.3% 12.2%
+
+55–64 149 18.7% 12.2% 12.7%
+
+65–74 190 23.9% 11.5% 10.2%
+
+75–84 96 12.1% 5.5% 5.1%
+
+85 and older 23 2.9% 2.1% 1.9%
+
+## Where Garibaldi falls among Oregon cities and towns
+
+Each bar counts Oregon cities and towns. The purple bar is where Garibaldi falls. The ends group the lowest and highest 1%.
+
+## Highest and lowest in Tillamook County
+
+City or town Share of residents 65 or older
+
+Manzanita 63.7%
+
+Garibaldi 38.8%
+
+Pacific City 37.5%
+
+Bayside Gardens 35.1%
+
+Netarts 32.7%
+
+Rockaway Beach 31.9%
+
+Bay City 23.6%
+
+Tillamook 14.5%
+
+8 cities and towns in Tillamook County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/garibaldi-or](https://www.aptologia.com/us/studies/age-distribution/garibaldi-or)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
