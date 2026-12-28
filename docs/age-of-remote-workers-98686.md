@@ -1,0 +1,102 @@
+---
+title: "The Age of Remote Workers in ZIP Code 98686 (Vancouver, WA)"
+description: "In ZIP Code 98686 (Vancouver, WA), 47.9% of people who work from home are 25 to 44. That is about the same as the U.S. share (47.3%). It also stands o"
+---
+
+# The Age of Remote Workers in ZIP Code 98686 (Vancouver, WA)
+
+In ZIP Code 98686 (Vancouver, WA), 47.9% of people who work from home are 25 to 44. That is about the same as the U.S. share (47.3%). It also stands out on
+
+In ZIP Code 98686 (Vancouver, WA), 47.9% of people who work from home are 25 to 44. That is about the same as the U.S. share (47.3%).
+
+It also stands out on “45–54”: 26.9%, against 21.5% nationwide.
+
+ZIP 98686 has the 121st highest share of 252 Washington ZIP codes.
+
+## How it compares
+
+ZIP 98686 47.9% Clark County 44.5% Washington 51.5% United States 47.3%
+
+## The full picture in ZIP 98686
+
+The dark line marks the U.S. share.
+
+16–24 4.9% 25–44 47.9% 45–54 26.9% 55–59 11.2% 60–64 4.9% 65 and older 4.2% Group People Share Washington U.S.
+
+16–24 112 4.9% 5.1% 6.4%
+
+25–44 1,096 47.9% 51.5% 47.3%
+
+45–54 616 26.9% 20.9% 21.5%
+
+55–59 255 11.2% 8.8% 9.5%
+
+60–64 111 4.9% 7.1% 7.8%
+
+65 and older 96 4.2% 6.7% 7.6%
+
+## Where ZIP 98686 falls among Washington ZIP codes
+
+Each bar counts Washington ZIP codes. The purple bar is where ZIP 98686 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 364 Washington ZIP codes with 1,000 or more residents, those with a higher median age tend to have a lower share of remote workers aged 25 to 44 (correlation -0.53). ZIP 98686's median age is 41.9 years. Going by that alone, you would expect its share of remote workers aged 25 to 44 to be about 44.4%. It is 47.9%, close to what you would expect.
+
+↑ Share of remote workers aged 25 to 44 (9.1% to 77.5%) Median age (23.4 years to 64.7 years) → Each dot is one of the Washington ZIP codes; 182 of 364 are drawn. The purple dot is ZIP 98686. Two things moving together does not mean one causes the other.
+
+## ZIP 98686's statistical twins
+
+We compared ZIP 98686 with 422 other Washington ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 98682.
+
+ZIP code Residents Share of remote workers aged 25 to 44
+
+ZIP 98686 21,243 47.9%
+
+ZIP 98682 68,305 50.0%
+
+ZIP 98671 24,871 36.6%
+
+ZIP 98604 38,839 37.9%
+
+ZIP 98501 48,067 50.6%
+
+ZIP 98642 26,816 51.5%
+
+## What else is unusual about ZIP 98686
+
+Measure ZIP 98686 Against U.S. ZIP codes
+
+Share of homes built since 2010 25.3% higher than about 94%
+
+## Highest and lowest in Clark County
+
+ZIP code Share of remote workers aged 25 to 44
+
+ZIP 98660 71.2%
+
+ZIP 98663 59.7%
+
+ZIP 98684 52.2%
+
+ZIP 98642 51.5%
+
+ZIP 98682 50.0%
+
+ZIP 98604 37.9%
+
+ZIP 98662 37.1%
+
+ZIP 98629 31.4%
+
+ZIP 98685 30.8%
+
+ZIP 98606 28.0%
+
+16 ZIP codes in Clark County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-of-remote-workers/98686](https://www.aptologia.com/us/studies/age-of-remote-workers/98686)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
