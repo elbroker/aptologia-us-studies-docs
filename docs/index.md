@@ -157660,3 +157660,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Age Distribution in Rocky Top, TN: 15.4% Are 65 or Older](age-distribution-rocky-top-tn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rocky-top-tn>
 - [Age Distribution in Rodanthe, NC: 10.4% Are 65 or Older](age-distribution-rodanthe-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rodanthe-nc>
 - [Age Distribution in Rodeo, CA: 17.1% Are 65 or Older](age-distribution-rodeo-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rodeo-ca>
+- [Age Distribution in Roebling, NJ: 15.9% Are 65 or Older](age-distribution-roebling-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roebling-nj>
+- [Age Distribution in Roebuck, SC: 10.7% Are 65 or Older](age-distribution-roebuck-sc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roebuck-sc>
+- [Age Distribution in Roessleville, NY: 19.4% Are 65 or Older](age-distribution-roessleville-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roessleville-ny>
+- [Age Distribution in Roeville, FL: 8.3% Are 65 or Older](age-distribution-roeville-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roeville-fl>
+- [Age Distribution in Roff, OK: 9.9% Are 65 or Older](age-distribution-roff-ok.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roff-ok>
+- [Age Distribution in Rogers City, MI: 35.1% Are 65 or Older](age-distribution-rogers-city-mi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rogers-city-mi>
+- [Age Distribution in Rogers, MN: 10.8% Are 65 or Older](age-distribution-rogers-mn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rogers-mn>
+- [Age Distribution in Rogers, TX: 15.0% Are 65 or Older](age-distribution-rogers-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rogers-tx>
+- [Age Distribution in Rogersville, AL: 19.8% Are 65 or Older](age-distribution-rogersville-al.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rogersville-al>
+- [Age Distribution in Rogersville, TN: 19.6% Are 65 or Older](age-distribution-rogersville-tn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rogersville-tn>
+- [Age Distribution in Rogue River, OR: 33.6% Are 65 or Older](age-distribution-rogue-river-or.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rogue-river-or>
+- [Age Distribution in Rohnert Park, CA: 14.6% Are 65 or Older](age-distribution-rohnert-park-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rohnert-park-ca>
+- [Age Distribution in Rohrerstown, PA: 4.2% Are 65 or Older](age-distribution-rohrerstown-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rohrerstown-pa>
+- [Age Distribution in Roland, IA: 14.0% Are 65 or Older](age-distribution-roland-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roland-ia>
+- [Age Distribution in Roland, OK: 11.1% Are 65 or Older](age-distribution-roland-ok.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roland-ok>
+- [Age Distribution in Rolesville, NC: 12.4% Are 65 or Older](age-distribution-rolesville-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rolesville-nc>
+- [Age Distribution in Rolfe, IA: 20.8% Are 65 or Older](age-distribution-rolfe-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rolfe-ia>
+- [Age Distribution in Rolla, KS: 12.5% Are 65 or Older](age-distribution-rolla-ks.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rolla-ks>
+- [Age Distribution in Rolling Fields, KY: 17.2% Are 65 or Older](age-distribution-rolling-fields-ky.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rolling-fields-ky>
+- [Age Distribution in Rolling Fork, MS: 17.7% Are 65 or Older](age-distribution-rolling-fork-ms.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rolling-fork-ms>
+- [Age Distribution in Rolling Hills, CA: 34.3% Are 65 or Older](age-distribution-rolling-hills-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rolling-hills-ca>
+- [Age Distribution in Rolling Hills, CA: 27.0% Are 65 or Older](age-distribution-rolling-hills-ca-0662625.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rolling-hills-ca-0662625>
+- [Age Distribution in Rolling Hills Estates, CA: 26.5% Are 65 or Older](age-distribution-rolling-hills-estates-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rolling-hills-estates-ca>
+- [Age Distribution in Rolling Hills, KY: 19.5% Are 65 or Older](age-distribution-rolling-hills-ky.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rolling-hills-ky>
+- [Age Distribution in Rolling Meadows, IL: 16.1% Are 65 or Older](age-distribution-rolling-meadows-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rolling-meadows-il>
+- [Age Distribution in Rollingstone, MN: 17.4% Are 65 or Older](age-distribution-rollingstone-mn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rollingstone-mn>
+- [Age Distribution in Rollingwood, CA: 10.3% Are 65 or Older](age-distribution-rollingwood-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rollingwood-ca>
+- [Age Distribution in Rollingwood, TX: 17.2% Are 65 or Older](age-distribution-rollingwood-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rollingwood-tx>
+- [Age Distribution in Roma, TX: 14.8% Are 65 or Older](age-distribution-roma-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roma-tx>
+- [Age Distribution in Roman Forest, TX: 17.0% Are 65 or Older](age-distribution-roman-forest-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roman-forest-tx>
+- [Age Distribution in Romancoke, MD: 26.4% Are 65 or Older](age-distribution-romancoke-md.md) — source: <https://www.aptologia.com/us/studies/age-distribution/romancoke-md>
+- [Age Distribution in Rome, IL: 13.4% Are 65 or Older](age-distribution-rome-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rome-il>
+- [Age Distribution in Rome, PA: 7.9% Are 65 or Older](age-distribution-rome-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rome-pa>
+- [Age Distribution in Rome, WI: 13.9% Are 65 or Older](age-distribution-rome-wi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rome-wi>
+- [Age Distribution in Romeo, MI: 26.4% Are 65 or Older](age-distribution-romeo-mi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/romeo-mi>
+- [Age Distribution in Romney, WV: 22.3% Are 65 or Older](age-distribution-romney-wv.md) — source: <https://www.aptologia.com/us/studies/age-distribution/romney-wv>
+- [Age Distribution in Romoland, CA: 7.5% Are 65 or Older](age-distribution-romoland-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/romoland-ca>
+- [Age Distribution in Ronceverte, WV: 14.5% Are 65 or Older](age-distribution-ronceverte-wv.md) — source: <https://www.aptologia.com/us/studies/age-distribution/ronceverte-wv>
+- [Age Distribution in Ronkonkoma, NY: 13.7% Are 65 or Older](age-distribution-ronkonkoma-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/ronkonkoma-ny>
+- [Age Distribution in Roodhouse, IL: 23.9% Are 65 or Older](age-distribution-roodhouse-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roodhouse-il>
+- [Age Distribution in Roosevelt Estates, AZ: 60.4% Are 65 or Older](age-distribution-roosevelt-estates-az.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roosevelt-estates-az>
+- [Age Distribution in Roosevelt Gardens, FL: 12.4% Are 65 or Older](age-distribution-roosevelt-gardens-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roosevelt-gardens-fl>
+- [Age Distribution in Roosevelt, NJ: 18.0% Are 65 or Older](age-distribution-roosevelt-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roosevelt-nj>
+- [Age Distribution in Roosevelt, NY: 10.4% Are 65 or Older](age-distribution-roosevelt-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roosevelt-ny>
+- [Age Distribution in Roosevelt Park, MI: 16.9% Are 65 or Older](age-distribution-roosevelt-park-mi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roosevelt-park-mi>
+- [Age Distribution in Roosevelt, UT: 8.6% Are 65 or Older](age-distribution-roosevelt-ut.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roosevelt-ut>
+- [Age Distribution in Ropesville, TX: 18.5% Are 65 or Older](age-distribution-ropesville-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/ropesville-tx>
+- [Age Distribution in Rosa, AL: 42.9% Are 65 or Older](age-distribution-rosa-al.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rosa-al>
+- [Age Distribution in Rosalia, WA: 25.1% Are 65 or Older](age-distribution-rosalia-wa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rosalia-wa>
+- [Age Distribution in Rosamond, CA: 10.6% Are 65 or Older](age-distribution-rosamond-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rosamond-ca>
+- [Age Distribution in Rosanky, TX: 22.7% Are 65 or Older](age-distribution-rosanky-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rosanky-tx>
+- [Age Distribution in Rosaryville, MD: 20.5% Are 65 or Older](age-distribution-rosaryville-md.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rosaryville-md>
+- [Age Distribution in Rosburg, WA: 24.6% Are 65 or Older](age-distribution-rosburg-wa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rosburg-wa>
+- [Age Distribution in Roscoe, IL: 16.3% Are 65 or Older](age-distribution-roscoe-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roscoe-il>
+- [Age Distribution in Roscoe, NY: 45.5% Are 65 or Older](age-distribution-roscoe-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roscoe-ny>
+- [Age Distribution in Roscoe, PA: 16.0% Are 65 or Older](age-distribution-roscoe-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roscoe-pa>
+- [Age Distribution in Roscoe, TX: 16.6% Are 65 or Older](age-distribution-roscoe-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roscoe-tx>
+- [Age Distribution in Roscommon, MI: 24.9% Are 65 or Older](age-distribution-roscommon-mi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roscommon-mi>
+- [Age Distribution in Rose Bud, AR: 14.9% Are 65 or Older](age-distribution-rose-bud-ar.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rose-bud-ar>
+- [Age Distribution in Rose City, MI: 19.7% Are 65 or Older](age-distribution-rose-city-mi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rose-city-mi>
+- [Age Distribution in Rose Hill CDP (Fairfax County), VA: 14.6% Are 65 or Older](age-distribution-rose-hill-cdp-fairfax-county-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rose-hill-cdp-fairfax-county-va>
+- [Age Distribution in Rose Hill, KS: 13.0% Are 65 or Older](age-distribution-rose-hill-ks.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rose-hill-ks>
+- [Age Distribution in Rose Hill, NC: 14.3% Are 65 or Older](age-distribution-rose-hill-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rose-hill-nc>
+- [Age Distribution in Rose Hills, CA: 22.6% Are 65 or Older](age-distribution-rose-hills-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rose-hills-ca>
+- [Age Distribution in Rose Lodge, OR: 24.2% Are 65 or Older](age-distribution-rose-lodge-or.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rose-lodge-or>
+- [Age Distribution in Rose Valley, PA: 21.7% Are 65 or Older](age-distribution-rose-valley-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rose-valley-pa>
+- [Age Distribution in Roseau, MN: 20.8% Are 65 or Older](age-distribution-roseau-mn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roseau-mn>
+- [Age Distribution in Roseboro, NC: 18.3% Are 65 or Older](age-distribution-roseboro-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roseboro-nc>
+- [Age Distribution in Rosebud, TX: 31.0% Are 65 or Older](age-distribution-rosebud-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rosebud-tx>
+- [Age Distribution in Roseburg North, OR: 26.9% Are 65 or Older](age-distribution-roseburg-north-or.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roseburg-north-or>
+- [Age Distribution in Rosedale, CA: 13.4% Are 65 or Older](age-distribution-rosedale-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rosedale-ca>
+- [Age Distribution in Rosedale, IN: 15.1% Are 65 or Older](age-distribution-rosedale-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rosedale-in>
+- [Age Distribution in Rosedale, LA: 14.0% Are 65 or Older](age-distribution-rosedale-la.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rosedale-la>
+- [Age Distribution in Rosedale, MD: 18.7% Are 65 or Older](age-distribution-rosedale-md.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rosedale-md>
+- [Age Distribution in Rosedale, MS: 21.1% Are 65 or Older](age-distribution-rosedale-ms.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rosedale-ms>
+- [Age Distribution in Rosedale, WA: 15.8% Are 65 or Older](age-distribution-rosedale-wa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rosedale-wa>
+- [Age Distribution in Roseland, FL: 34.8% Are 65 or Older](age-distribution-roseland-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roseland-fl>
+- [Age Distribution in Roseland, LA: 15.1% Are 65 or Older](age-distribution-roseland-la.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roseland-la>
+- [Age Distribution in Roseland, NJ: 23.9% Are 65 or Older](age-distribution-roseland-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roseland-nj>
+- [Age Distribution in Roseland, OH: 13.5% Are 65 or Older](age-distribution-roseland-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roseland-oh>
+- [Age Distribution in Roselawn, IN: 21.5% Are 65 or Older](age-distribution-roselawn-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roselawn-in>
+- [Age Distribution in Roselle, IL: 17.3% Are 65 or Older](age-distribution-roselle-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roselle-il>
+- [Age Distribution in Roselle Park, NJ: 14.7% Are 65 or Older](age-distribution-roselle-park-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roselle-park-nj>
+- [Age Distribution in Rosemead, CA: 20.8% Are 65 or Older](age-distribution-rosemead-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rosemead-ca>
+- [Age Distribution in Rosemont, CA: 15.7% Are 65 or Older](age-distribution-rosemont-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rosemont-ca>
+- [Age Distribution in Rosemont, IL: 18.4% Are 65 or Older](age-distribution-rosemont-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rosemont-il>
+- [Age Distribution in Rosemont, PA: 21.8% Are 65 or Older](age-distribution-rosemont-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rosemont-pa>
+- [Age Distribution in Rosemount, OH: 24.2% Are 65 or Older](age-distribution-rosemount-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rosemount-oh>
+- [Age Distribution in Rosenberg, TX: 12.7% Are 65 or Older](age-distribution-rosenberg-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rosenberg-tx>
+- [Age Distribution in Rosendale, NY: 33.8% Are 65 or Older](age-distribution-rosendale-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rosendale-ny>
+- [Age Distribution in Rosendale, WI: 21.2% Are 65 or Older](age-distribution-rosendale-wi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rosendale-wi>
+- [Age Distribution in Rosenhayn, NJ: 19.1% Are 65 or Older](age-distribution-rosenhayn-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rosenhayn-nj>
+- [Age Distribution in Rosepine, LA: 22.9% Are 65 or Older](age-distribution-rosepine-la.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rosepine-la>
+- [Age Distribution in Roseto, PA: 16.7% Are 65 or Older](age-distribution-roseto-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roseto-pa>
+- [Age Distribution in Roseville, IL: 27.1% Are 65 or Older](age-distribution-roseville-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roseville-il>
+- [Age Distribution in Roseville, OH: 13.3% Are 65 or Older](age-distribution-roseville-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roseville-oh>
+- [Age Distribution in Rosewood Heights, IL: 25.3% Are 65 or Older](age-distribution-rosewood-heights-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rosewood-heights-il>
+- [Age Distribution in Rosharon, TX: 10.0% Are 65 or Older](age-distribution-rosharon-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rosharon-tx>
+- [Age Distribution in Rosiclare, IL: 13.2% Are 65 or Older](age-distribution-rosiclare-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rosiclare-il>
+- [Age Distribution in Rosita, TX: 12.6% Are 65 or Older](age-distribution-rosita-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rosita-tx>
+- [Age Distribution in Roslyn Estates, NY: 19.2% Are 65 or Older](age-distribution-roslyn-estates-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roslyn-estates-ny>
+- [Age Distribution in Roslyn Harbor, NY: 23.0% Are 65 or Older](age-distribution-roslyn-harbor-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roslyn-harbor-ny>
+- [Age Distribution in Roslyn Heights, NY: 17.5% Are 65 or Older](age-distribution-roslyn-heights-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roslyn-heights-ny>
+- [Age Distribution in Roslyn, PA: 15.2% Are 65 or Older](age-distribution-roslyn-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roslyn-pa>
+- [Age Distribution in Roslyn, WA: 14.2% Are 65 or Older](age-distribution-roslyn-wa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roslyn-wa>
+- [Age Distribution in Rosman, NC: 26.0% Are 65 or Older](age-distribution-rosman-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rosman-nc>
+- [Age Distribution in Ross, CA: 18.8% Are 65 or Older](age-distribution-ross-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/ross-ca>
+- [Age Distribution in Ross, IN: 15.6% Are 65 or Older](age-distribution-ross-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/ross-in>
+- [Age Distribution in Ross, OH: 19.6% Are 65 or Older](age-distribution-ross-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/ross-oh>
+- [Age Distribution in Rossford, OH: 15.8% Are 65 or Older](age-distribution-rossford-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rossford-oh>
+- [Age Distribution in Rossiter, PA: 12.0% Are 65 or Older](age-distribution-rossiter-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rossiter-pa>
+- [Age Distribution in Rosslyn Farms, PA: 38.2% Are 65 or Older](age-distribution-rosslyn-farms-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rosslyn-farms-pa>
+- [Age Distribution in Rossmoor, CA: 21.7% Are 65 or Older](age-distribution-rossmoor-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rossmoor-ca>
+- [Age Distribution in Rossmoyne, OH: 10.8% Are 65 or Older](age-distribution-rossmoyne-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rossmoyne-oh>
+- [Age Distribution in Rossville, GA: 19.7% Are 65 or Older](age-distribution-rossville-ga.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rossville-ga>
+- [Age Distribution in Rossville, IL: 16.9% Are 65 or Older](age-distribution-rossville-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rossville-il>
+- [Age Distribution in Rossville, KS: 20.4% Are 65 or Older](age-distribution-rossville-ks.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rossville-ks>
+- [Age Distribution in Rossville, MD: 17.0% Are 65 or Older](age-distribution-rossville-md.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rossville-md>
+- [Age Distribution in Rossville, TN: 25.8% Are 65 or Older](age-distribution-rossville-tn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rossville-tn>
+- [Age Distribution in Rotan, TX: 19.4% Are 65 or Older](age-distribution-rotan-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rotan-tx>
+- [Age Distribution in Rote, PA: 11.0% Are 65 or Older](age-distribution-rote-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rote-pa>
+- [Age Distribution in Rothschild, WI: 17.8% Are 65 or Older](age-distribution-rothschild-wi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rothschild-wi>
+- [Age Distribution in Rothsville, PA: 9.9% Are 65 or Older](age-distribution-rothsville-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rothsville-pa>
+- [Age Distribution in Rotonda, FL: 62.5% Are 65 or Older](age-distribution-rotonda-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rotonda-fl>
+- [Age Distribution in Rotterdam, NY: 18.2% Are 65 or Older](age-distribution-rotterdam-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rotterdam-ny>
+- [Age Distribution in Rougemont, NC: 25.6% Are 65 or Older](age-distribution-rougemont-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rougemont-nc>
+- [Age Distribution in Rough and Ready, CA: 40.2% Are 65 or Older](age-distribution-rough-and-ready-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rough-and-ready-ca>
+- [Age Distribution in Roulette, PA: 26.1% Are 65 or Older](age-distribution-roulette-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roulette-pa>
+- [Age Distribution in Round Hill, VA: 15.2% Are 65 or Older](age-distribution-round-hill-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/round-hill-va>
+- [Age Distribution in Round Hill Village, NV: 29.5% Are 65 or Older](age-distribution-round-hill-village-nv.md) — source: <https://www.aptologia.com/us/studies/age-distribution/round-hill-village-nv>
+- [Age Distribution in Round Lake Beach, IL: 9.0% Are 65 or Older](age-distribution-round-lake-beach-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/round-lake-beach-il>
+- [Age Distribution in Round Lake, IL: 8.9% Are 65 or Older](age-distribution-round-lake-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/round-lake-il>
+- [Age Distribution in Round Lake, NY: 25.0% Are 65 or Older](age-distribution-round-lake-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/round-lake-ny>
+- [Age Distribution in Round Rock, AZ: 10.8% Are 65 or Older](age-distribution-round-rock-az.md) — source: <https://www.aptologia.com/us/studies/age-distribution/round-rock-az>
+- [Age Distribution in Round Top, NY: 30.6% Are 65 or Older](age-distribution-round-top-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/round-top-ny>
+- [Age Distribution in Round Valley, AZ: 14.4% Are 65 or Older](age-distribution-round-valley-az.md) — source: <https://www.aptologia.com/us/studies/age-distribution/round-valley-az>
+- [Age Distribution in Round Valley, CA: 11.3% Are 65 or Older](age-distribution-round-valley-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/round-valley-ca>
+- [Age Distribution in Rouses Point, NY: 21.6% Are 65 or Older](age-distribution-rouses-point-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rouses-point-ny>
+- [Age Distribution in Rouzerville, PA: 40.1% Are 65 or Older](age-distribution-rouzerville-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rouzerville-pa>
+- [Age Distribution in Rowe, NM: 5.6% Are 65 or Older](age-distribution-rowe-nm.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rowe-nm>
+- [Age Distribution in Rowland Heights, CA: 23.0% Are 65 or Older](age-distribution-rowland-heights-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rowland-heights-ca>
+- [Age Distribution in Rowland, NC: 28.6% Are 65 or Older](age-distribution-rowland-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rowland-nc>
+- [Age Distribution in Rowlesburg, WV: 23.5% Are 65 or Older](age-distribution-rowlesburg-wv.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rowlesburg-wv>
+- [Age Distribution in Rowlett, TX: 13.8% Are 65 or Older](age-distribution-rowlett-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rowlett-tx>
+- [Age Distribution in Rowley, MA: 23.3% Are 65 or Older](age-distribution-rowley-ma.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rowley-ma>
+- [Age Distribution in Roxana, IL: 18.3% Are 65 or Older](age-distribution-roxana-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roxana-il>
+- [Age Distribution in Roxboro, NC: 22.3% Are 65 or Older](age-distribution-roxboro-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roxboro-nc>
+- [Age Distribution in Roxborough Park, CO: 12.5% Are 65 or Older](age-distribution-roxborough-park-co.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roxborough-park-co>
+- [Age Distribution in Roy, WA: 12.7% Are 65 or Older](age-distribution-roy-wa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/roy-wa>
+- [Age Distribution in Royal Center, IN: 11.1% Are 65 or Older](age-distribution-royal-center-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/royal-center-in>
+- [Age Distribution in Royal Hawaiian Estates, HI: 24.3% Are 65 or Older](age-distribution-royal-hawaiian-estates-hi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/royal-hawaiian-estates-hi>
+- [Age Distribution in Royal, IA: 12.6% Are 65 or Older](age-distribution-royal-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/royal-ia>
+- [Age Distribution in Royal Palm Beach, FL: 18.9% Are 65 or Older](age-distribution-royal-palm-beach-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/royal-palm-beach-fl>
+- [Age Distribution in Royal Palm Estates, FL: 15.0% Are 65 or Older](age-distribution-royal-palm-estates-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/royal-palm-estates-fl>
+- [Age Distribution in Royal Pines, NC: 22.5% Are 65 or Older](age-distribution-royal-pines-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/royal-pines-nc>
+- [Age Distribution in Royalton, IL: 12.3% Are 65 or Older](age-distribution-royalton-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/royalton-il>
+- [Age Distribution in Royalton, MN: 15.6% Are 65 or Older](age-distribution-royalton-mn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/royalton-mn>
+- [Age Distribution in Royalton, PA: 20.3% Are 65 or Older](age-distribution-royalton-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/royalton-pa>
+- [Age Distribution in Royersford, PA: 13.1% Are 65 or Older](age-distribution-royersford-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/royersford-pa>
+- [Age Distribution in Royse City, TX: 9.1% Are 65 or Older](age-distribution-royse-city-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/royse-city-tx>
+- [Age Distribution in Royston, GA: 22.0% Are 65 or Older](age-distribution-royston-ga.md) — source: <https://www.aptologia.com/us/studies/age-distribution/royston-ga>
+- [Age Distribution in Ruby, MI: 17.5% Are 65 or Older](age-distribution-ruby-mi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/ruby-mi>
+- [Age Distribution in Ruby, NY: 14.5% Are 65 or Older](age-distribution-ruby-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/ruby-ny>
+- [Age Distribution in Ruch, OR: 13.5% Are 65 or Older](age-distribution-ruch-or.md) — source: <https://www.aptologia.com/us/studies/age-distribution/ruch-or>
+- [Age Distribution in Ruckersville, VA: 25.0% Are 65 or Older](age-distribution-ruckersville-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/ruckersville-va>
+- [Age Distribution in Ruidoso Downs, NM: 24.9% Are 65 or Older](age-distribution-ruidoso-downs-nm.md) — source: <https://www.aptologia.com/us/studies/age-distribution/ruidoso-downs-nm>
+- [Age Distribution in Rule, TX: 21.6% Are 65 or Older](age-distribution-rule-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rule-tx>
+- [Age Distribution in Ruleville, MS: 14.4% Are 65 or Older](age-distribution-ruleville-ms.md) — source: <https://www.aptologia.com/us/studies/age-distribution/ruleville-ms>
+- [Age Distribution in Rumson, NJ: 17.7% Are 65 or Older](age-distribution-rumson-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rumson-nj>
+- [Age Distribution in Runaway Bay, TX: 30.7% Are 65 or Older](age-distribution-runaway-bay-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/runaway-bay-tx>
+- [Age Distribution in Runge, TX: 10.6% Are 65 or Older](age-distribution-runge-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/runge-tx>
+- [Age Distribution in Runnemede, NJ: 17.7% Are 65 or Older](age-distribution-runnemede-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/runnemede-nj>
+- [Age Distribution in Running Springs, CA: 17.2% Are 65 or Older](age-distribution-running-springs-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/running-springs-ca>
+- [Age Distribution in Running Y Ranch, OR: 67.5% Are 65 or Older](age-distribution-running-y-ranch-or.md) — source: <https://www.aptologia.com/us/studies/age-distribution/running-y-ranch-or>
+- [Age Distribution in Rupert, WV: 15.1% Are 65 or Older](age-distribution-rupert-wv.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rupert-wv>
+- [Age Distribution in Rural Hall, NC: 19.9% Are 65 or Older](age-distribution-rural-hall-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rural-hall-nc>
+- [Age Distribution in Rural Retreat, VA: 18.9% Are 65 or Older](age-distribution-rural-retreat-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rural-retreat-va>
+- [Age Distribution in Rural Valley, PA: 17.0% Are 65 or Older](age-distribution-rural-valley-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rural-valley-pa>
+- [Age Distribution in Rush City, MN: 10.9% Are 65 or Older](age-distribution-rush-city-mn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rush-city-mn>
+- [Age Distribution in Rush Springs, OK: 18.4% Are 65 or Older](age-distribution-rush-springs-ok.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rush-springs-ok>
+- [Age Distribution in Rushford, MN: 24.3% Are 65 or Older](age-distribution-rushford-mn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rushford-mn>
+- [Age Distribution in Rushford Village, MN: 25.5% Are 65 or Older](age-distribution-rushford-village-mn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rushford-village-mn>
+- [Age Distribution in Rushmere, VA: 22.1% Are 65 or Older](age-distribution-rushmere-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rushmere-va>
+- [Age Distribution in Rushsylvania, OH: 18.3% Are 65 or Older](age-distribution-rushsylvania-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rushsylvania-oh>
+- [Age Distribution in Rushville, IL: 22.5% Are 65 or Older](age-distribution-rushville-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rushville-il>
+- [Age Distribution in Rushville, IN: 19.0% Are 65 or Older](age-distribution-rushville-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rushville-in>
+- [Age Distribution in Rushville, NE: 27.5% Are 65 or Older](age-distribution-rushville-ne.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rushville-ne>
+- [Age Distribution in Rushville, NY: 24.0% Are 65 or Older](age-distribution-rushville-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rushville-ny>
+- [Age Distribution in Rusk, TX: 12.3% Are 65 or Older](age-distribution-rusk-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rusk-tx>
+- [Age Distribution in Ruskin, FL: 11.1% Are 65 or Older](age-distribution-ruskin-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/ruskin-fl>
+- [Age Distribution in Russell, GA: 9.1% Are 65 or Older](age-distribution-russell-ga.md) — source: <https://www.aptologia.com/us/studies/age-distribution/russell-ga>
+- [Age Distribution in Russell Gardens, NY: 20.5% Are 65 or Older](age-distribution-russell-gardens-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/russell-gardens-ny>
+- [Age Distribution in Russell, IA: 33.6% Are 65 or Older](age-distribution-russell-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/russell-ia>
+- [Age Distribution in Russell, KS: 24.4% Are 65 or Older](age-distribution-russell-ks.md) — source: <https://www.aptologia.com/us/studies/age-distribution/russell-ks>
+- [Age Distribution in Russell, KY: 18.6% Are 65 or Older](age-distribution-russell-ky.md) — source: <https://www.aptologia.com/us/studies/age-distribution/russell-ky>
+- [Age Distribution in Russell, PA: 22.9% Are 65 or Older](age-distribution-russell-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/russell-pa>
+- [Age Distribution in Russell Springs, KY: 23.6% Are 65 or Older](age-distribution-russell-springs-ky.md) — source: <https://www.aptologia.com/us/studies/age-distribution/russell-springs-ky>
+- [Age Distribution in Russells Point, OH: 28.2% Are 65 or Older](age-distribution-russells-point-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/russells-point-oh>
+- [Age Distribution in Russellton, PA: 20.9% Are 65 or Older](age-distribution-russellton-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/russellton-pa>
+- [Age Distribution in Russellville, AL: 14.8% Are 65 or Older](age-distribution-russellville-al.md) — source: <https://www.aptologia.com/us/studies/age-distribution/russellville-al>
+- [Age Distribution in Russellville, KY: 22.3% Are 65 or Older](age-distribution-russellville-ky.md) — source: <https://www.aptologia.com/us/studies/age-distribution/russellville-ky>
+- [Age Distribution in Russellville, MO: 9.7% Are 65 or Older](age-distribution-russellville-mo.md) — source: <https://www.aptologia.com/us/studies/age-distribution/russellville-mo>
+- [Age Distribution in Russellville, OH: 20.5% Are 65 or Older](age-distribution-russellville-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/russellville-oh>
+- [Age Distribution in Russellville, TN: 23.5% Are 65 or Older](age-distribution-russellville-tn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/russellville-tn>
+- [Age Distribution in Russia, OH: 20.2% Are 65 or Older](age-distribution-russia-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/russia-oh>
+- [Age Distribution in Russiaville, IN: 12.0% Are 65 or Older](age-distribution-russiaville-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/russiaville-in>
+- [Age Distribution in Rustburg, VA: 13.1% Are 65 or Older](age-distribution-rustburg-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rustburg-va>
+- [Age Distribution in Ruston, WA: 20.2% Are 65 or Older](age-distribution-ruston-wa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/ruston-wa>
+- [Age Distribution in Ruth, NC: 14.5% Are 65 or Older](age-distribution-ruth-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/ruth-nc>
+- [Age Distribution in Rutherford College, NC: 14.8% Are 65 or Older](age-distribution-rutherford-college-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rutherford-college-nc>
+- [Age Distribution in Rutherford, NJ: 15.6% Are 65 or Older](age-distribution-rutherford-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rutherford-nj>
+- [Age Distribution in Rutherford, PA: 11.6% Are 65 or Older](age-distribution-rutherford-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rutherford-pa>
+- [Age Distribution in Rutherford, TN: 19.7% Are 65 or Older](age-distribution-rutherford-tn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rutherford-tn>
+- [Age Distribution in Rutherfordton, NC: 26.6% Are 65 or Older](age-distribution-rutherfordton-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rutherfordton-nc>
+- [Age Distribution in Ruthven, IA: 14.9% Are 65 or Older](age-distribution-ruthven-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/ruthven-ia>
+- [Age Distribution in Rutland, MA: 27.5% Are 65 or Older](age-distribution-rutland-ma.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rutland-ma>
+- [Age Distribution in Rutland, OH: 11.6% Are 65 or Older](age-distribution-rutland-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rutland-oh>
+- [Age Distribution in Rutledge, GA: 19.3% Are 65 or Older](age-distribution-rutledge-ga.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rutledge-ga>
+- [Age Distribution in Rutledge, PA: 17.8% Are 65 or Older](age-distribution-rutledge-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rutledge-pa>
+- [Age Distribution in Rutledge, TN: 22.5% Are 65 or Older](age-distribution-rutledge-tn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rutledge-tn>
+- [Age Distribution in Ryan, OK: 23.4% Are 65 or Older](age-distribution-ryan-ok.md) — source: <https://www.aptologia.com/us/studies/age-distribution/ryan-ok>
+- [Age Distribution in Rye Brook, NY: 18.5% Are 65 or Older](age-distribution-rye-brook-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rye-brook-ny>
+- [Age Distribution in Rye, NY: 16.1% Are 65 or Older](age-distribution-rye-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/rye-ny>
+- [Age Distribution in Ryland Heights, KY: 24.7% Are 65 or Older](age-distribution-ryland-heights-ky.md) — source: <https://www.aptologia.com/us/studies/age-distribution/ryland-heights-ky>
+- [Age Distribution in Sabetha, KS: 22.7% Are 65 or Older](age-distribution-sabetha-ks.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sabetha-ks>
+- [Age Distribution in Sabillasville, MD: 19.8% Are 65 or Older](age-distribution-sabillasville-md.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sabillasville-md>
+- [Age Distribution in Sabin, MN: 7.4% Are 65 or Older](age-distribution-sabin-mn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sabin-mn>
+- [Age Distribution in Sabina, OH: 22.7% Are 65 or Older](age-distribution-sabina-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sabina-oh>
+- [Age Distribution in Sabinal, TX: 18.9% Are 65 or Older](age-distribution-sabinal-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sabinal-tx>
+- [Age Distribution in Sabula, IA: 27.2% Are 65 or Older](age-distribution-sabula-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sabula-ia>
+- [Age Distribution in Sac City, IA: 26.5% Are 65 or Older](age-distribution-sac-city-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sac-city-ia>
+- [Age Distribution in Sacaton, AZ: 10.4% Are 65 or Older](age-distribution-sacaton-az.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sacaton-az>
+- [Age Distribution in Sacaton Flats Village, AZ: 9.4% Are 65 or Older](age-distribution-sacaton-flats-village-az.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sacaton-flats-village-az>
+- [Age Distribution in Sachse, TX: 11.8% Are 65 or Older](age-distribution-sachse-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sachse-tx>
+- [Age Distribution in Sackets Harbor, NY: 21.6% Are 65 or Older](age-distribution-sackets-harbor-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sackets-harbor-ny>
+- [Age Distribution in Saddle River, NJ: 27.7% Are 65 or Older](age-distribution-saddle-river-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saddle-river-nj>
+- [Age Distribution in Saddle Rock, NY: 18.0% Are 65 or Older](age-distribution-saddle-rock-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saddle-rock-ny>
+- [Age Distribution in Sadsburyville, PA: 19.9% Are 65 or Older](age-distribution-sadsburyville-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sadsburyville-pa>
+- [Age Distribution in Saegertown, PA: 18.6% Are 65 or Older](age-distribution-saegertown-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saegertown-pa>
+- [Age Distribution in Safety Harbor, FL: 24.1% Are 65 or Older](age-distribution-safety-harbor-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/safety-harbor-fl>
+- [Age Distribution in Safford, AZ: 15.5% Are 65 or Older](age-distribution-safford-az.md) — source: <https://www.aptologia.com/us/studies/age-distribution/safford-az>
+- [Age Distribution in Sag Harbor, NY: 34.7% Are 65 or Older](age-distribution-sag-harbor-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sag-harbor-ny>
+- [Age Distribution in Sagamore, MA: 21.1% Are 65 or Older](age-distribution-sagamore-ma.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sagamore-ma>
+- [Age Distribution in Sage, CA: 19.3% Are 65 or Older](age-distribution-sage-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sage-ca>
+- [Age Distribution in Saginaw, PA: 13.0% Are 65 or Older](age-distribution-saginaw-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saginaw-pa>
+- [Age Distribution in Saginaw, TX: 13.2% Are 65 or Older](age-distribution-saginaw-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saginaw-tx>
+- [Age Distribution in Saguache, CO: 11.9% Are 65 or Older](age-distribution-saguache-co.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saguache-co>
+- [Age Distribution in Saks, AL: 19.1% Are 65 or Older](age-distribution-saks-al.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saks-al>
+- [Age Distribution in Salado, AR: 6.9% Are 65 or Older](age-distribution-salado-ar.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salado-ar>
+- [Age Distribution in Salado, TX: 29.8% Are 65 or Older](age-distribution-salado-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salado-tx>
+- [Age Distribution in Salamanca, NY: 16.4% Are 65 or Older](age-distribution-salamanca-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salamanca-ny>
+- [Age Distribution in Salamatof, AK: 15.7% Are 65 or Older](age-distribution-salamatof-ak.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salamatof-ak>
+- [Age Distribution in Salcha, AK: 18.0% Are 65 or Older](age-distribution-salcha-ak.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salcha-ak>
+- [Age Distribution in Sale Creek, TN: 24.8% Are 65 or Older](age-distribution-sale-creek-tn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sale-creek-tn>
+- [Age Distribution in Salem, AR: 20.6% Are 65 or Older](age-distribution-salem-ar.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salem-ar>
+- [Age Distribution in Salem, AR: 28.7% Are 65 or Older](age-distribution-salem-ar-0562210.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salem-ar-0562210>
+- [Age Distribution in Salem Heights CDP (Hamilton County), OH](age-distribution-salem-heights-cdp-hamilton-county-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salem-heights-cdp-hamilton-county-oh>
+- [Age Distribution in Salem, IL: 20.7% Are 65 or Older](age-distribution-salem-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salem-il>
+- [Age Distribution in Salem, IN: 21.4% Are 65 or Older](age-distribution-salem-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salem-in>
+- [Age Distribution in Salem, KY: 27.3% Are 65 or Older](age-distribution-salem-ky.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salem-ky>
+- [Age Distribution in Salem Lakes, WI: 16.9% Are 65 or Older](age-distribution-salem-lakes-wi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salem-lakes-wi>
+- [Age Distribution in Salem, MO: 21.9% Are 65 or Older](age-distribution-salem-mo.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salem-mo>
+- [Age Distribution in Salem, NC: 28.6% Are 65 or Older](age-distribution-salem-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salem-nc>
+- [Age Distribution in Salem, NJ: 18.4% Are 65 or Older](age-distribution-salem-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salem-nj>
+- [Age Distribution in Salem, NM: 7.0% Are 65 or Older](age-distribution-salem-nm.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salem-nm>
+- [Age Distribution in Salem, NY: 23.0% Are 65 or Older](age-distribution-salem-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salem-ny>
+- [Age Distribution in Salem, OH: 22.2% Are 65 or Older](age-distribution-salem-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salem-oh>
+- [Age Distribution in Salem, SD: 23.1% Are 65 or Older](age-distribution-salem-sd.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salem-sd>
+- [Age Distribution in Salem, UT: 9.8% Are 65 or Older](age-distribution-salem-ut.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salem-ut>
+- [Age Distribution in Salem, WV: 16.3% Are 65 or Older](age-distribution-salem-wv.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salem-wv>
+- [Age Distribution in Salemburg, NC: 17.3% Are 65 or Older](age-distribution-salemburg-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salemburg-nc>
+- [Age Distribution in Salesville, AR: 26.0% Are 65 or Older](age-distribution-salesville-ar.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salesville-ar>
+- [Age Distribution in Salida, CA: 12.8% Are 65 or Older](age-distribution-salida-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salida-ca>
+- [Age Distribution in Salida, CO: 23.2% Are 65 or Older](age-distribution-salida-co.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salida-co>
+- [Age Distribution in Salina, OK: 15.4% Are 65 or Older](age-distribution-salina-ok.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salina-ok>
+- [Age Distribution in Salina, UT: 16.7% Are 65 or Older](age-distribution-salina-ut.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salina-ut>
+- [Age Distribution in Saline, MI: 28.6% Are 65 or Older](age-distribution-saline-mi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saline-mi>
+- [Age Distribution in Salineville, OH: 17.0% Are 65 or Older](age-distribution-salineville-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salineville-oh>
+- [Age Distribution in Salisbury, MA: 29.1% Are 65 or Older](age-distribution-salisbury-ma.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salisbury-ma>
+- [Age Distribution in Salisbury, MO: 16.1% Are 65 or Older](age-distribution-salisbury-mo.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salisbury-mo>
+- [Age Distribution in Salisbury, NY: 19.7% Are 65 or Older](age-distribution-salisbury-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salisbury-ny>
+- [Age Distribution in Salisbury, PA: 20.1% Are 65 or Older](age-distribution-salisbury-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salisbury-pa>
+- [Age Distribution in Salix, PA: 21.9% Are 65 or Older](age-distribution-salix-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salix-pa>
+- [Age Distribution in Salmon Brook, CT: 27.2% Are 65 or Older](age-distribution-salmon-brook-ct.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salmon-brook-ct>
+- [Age Distribution in Salmon Creek, WA: 22.1% Are 65 or Older](age-distribution-salmon-creek-wa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salmon-creek-wa>
+- [Age Distribution in Salome, AZ: 90.4% Are 65 or Older](age-distribution-salome-az.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salome-az>
+- [Age Distribution in Salt Creek, CO: 11.1% Are 65 or Older](age-distribution-salt-creek-co.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salt-creek-co>
+- [Age Distribution in Salt Creek Commons, IN: 11.2% Are 65 or Older](age-distribution-salt-creek-commons-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salt-creek-commons-in>
+- [Age Distribution in Saltillo, MS: 15.9% Are 65 or Older](age-distribution-saltillo-ms.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saltillo-ms>
+- [Age Distribution in Saltillo, TN: 30.1% Are 65 or Older](age-distribution-saltillo-tn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saltillo-tn>
+- [Age Distribution in Salton City, CA: 20.2% Are 65 or Older](age-distribution-salton-city-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salton-city-ca>
+- [Age Distribution in Saltsburg, PA: 21.8% Are 65 or Older](age-distribution-saltsburg-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saltsburg-pa>
+- [Age Distribution in Saltville, VA: 17.9% Are 65 or Older](age-distribution-saltville-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saltville-va>
+- [Age Distribution in Saluda, NC: 51.7% Are 65 or Older](age-distribution-saluda-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saluda-nc>
+- [Age Distribution in Saluda, SC: 10.1% Are 65 or Older](age-distribution-saluda-sc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saluda-sc>
+- [Age Distribution in Saluda, VA: 16.3% Are 65 or Older](age-distribution-saluda-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saluda-va>
+- [Age Distribution in Salunga, PA: 15.4% Are 65 or Older](age-distribution-salunga-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salunga-pa>
+- [Age Distribution in Salyersville, KY: 24.1% Are 65 or Older](age-distribution-salyersville-ky.md) — source: <https://www.aptologia.com/us/studies/age-distribution/salyersville-ky>
+- [Age Distribution in Sam Rayburn, TX: 35.3% Are 65 or Older](age-distribution-sam-rayburn-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sam-rayburn-tx>
+- [Age Distribution in Samoset, FL: 12.0% Are 65 or Older](age-distribution-samoset-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/samoset-fl>
+- [Age Distribution in Samson, AL: 19.2% Are 65 or Older](age-distribution-samson-al.md) — source: <https://www.aptologia.com/us/studies/age-distribution/samson-al>
+- [Age Distribution in Samsula-Spruce Creek, FL: 36.6% Are 65 or Older](age-distribution-samsula-spruce-creek-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/samsula-spruce-creek-fl>
+- [Age Distribution in San Andreas, CA: 36.7% Are 65 or Older](age-distribution-san-andreas-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-andreas-ca>
+- [Age Distribution in San Anselmo, CA: 21.6% Are 65 or Older](age-distribution-san-anselmo-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-anselmo-ca>
+- [Age Distribution in San Antonio, FL: 16.5% Are 65 or Older](age-distribution-san-antonio-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-antonio-fl>
+- [Age Distribution in San Antonio Heights, CA: 18.4% Are 65 or Older](age-distribution-san-antonio-heights-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-antonio-heights-ca>
+- [Age Distribution in San Antonito CDP (Bernalillo County), NM](age-distribution-san-antonito-cdp-bernalillo-county-nm.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-antonito-cdp-bernalillo-county-nm>
+- [Age Distribution in San Augustine, TX: 26.9% Are 65 or Older](age-distribution-san-augustine-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-augustine-tx>
+- [Age Distribution in San Benito, TX: 15.9% Are 65 or Older](age-distribution-san-benito-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-benito-tx>
+- [Age Distribution in San Bruno, CA: 18.0% Are 65 or Older](age-distribution-san-bruno-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-bruno-ca>
+- [Age Distribution in San Buenaventura (Ventura), CA: 18.7% Are 65 or Older](age-distribution-san-buenaventura-ventura-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-buenaventura-ventura-ca>
+- [Age Distribution in San Carlos, AZ: 8.6% Are 65 or Older](age-distribution-san-carlos-az.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-carlos-az>
+- [Age Distribution in San Carlos, CA: 16.5% Are 65 or Older](age-distribution-san-carlos-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-carlos-ca>
+- [Age Distribution in San Carlos Park, FL: 16.5% Are 65 or Older](age-distribution-san-carlos-park-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-carlos-park-fl>
+- [Age Distribution in San Carlos, TX: 9.7% Are 65 or Older](age-distribution-san-carlos-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-carlos-tx>
+- [Age Distribution in San Castle, FL: 13.2% Are 65 or Older](age-distribution-san-castle-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-castle-fl>
+- [Age Distribution in San Clemente, CA: 21.4% Are 65 or Older](age-distribution-san-clemente-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-clemente-ca>
+- [Age Distribution in San Diego Country Estates, CA: 16.9% Are 65 or Older](age-distribution-san-diego-country-estates-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-diego-country-estates-ca>
+- [Age Distribution in San Diego, TX: 13.3% Are 65 or Older](age-distribution-san-diego-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-diego-tx>
+- [Age Distribution in San Dimas, CA: 20.3% Are 65 or Older](age-distribution-san-dimas-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-dimas-ca>
+- [Age Distribution in San Elizario, TX: 11.7% Are 65 or Older](age-distribution-san-elizario-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-elizario-tx>
+- [Age Distribution in San Felipe Pueblo, NM: 10.1% Are 65 or Older](age-distribution-san-felipe-pueblo-nm.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-felipe-pueblo-nm>
+- [Age Distribution in San Felipe, TX: 24.0% Are 65 or Older](age-distribution-san-felipe-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-felipe-tx>
+- [Age Distribution in San Fernando, CA: 13.6% Are 65 or Older](age-distribution-san-fernando-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-fernando-ca>
+- [Age Distribution in San Gabriel, CA: 19.0% Are 65 or Older](age-distribution-san-gabriel-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-gabriel-ca>
+- [Age Distribution in San Geronimo, CA: 22.8% Are 65 or Older](age-distribution-san-geronimo-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-geronimo-ca>
+- [Age Distribution in San Ildefonso Pueblo, NM: 10.7% Are 65 or Older](age-distribution-san-ildefonso-pueblo-nm.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-ildefonso-pueblo-nm>
+- [Age Distribution in San Jacinto, CA: 10.9% Are 65 or Older](age-distribution-san-jacinto-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-jacinto-ca>
+- [Age Distribution in San Joaquin, CA: 7.4% Are 65 or Older](age-distribution-san-joaquin-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-joaquin-ca>
+- [Age Distribution in San Jose CDP (Rio Arriba County), NM](age-distribution-san-jose-cdp-rio-arriba-county-nm.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-jose-cdp-rio-arriba-county-nm>
+- [Age Distribution in San Jose, IL: 10.2% Are 65 or Older](age-distribution-san-jose-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-jose-il>
+- [Age Distribution in San Juan Bautista, CA: 18.7% Are 65 or Older](age-distribution-san-juan-bautista-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-juan-bautista-ca>
+- [Age Distribution in San Juan Capistrano, CA: 21.5% Are 65 or Older](age-distribution-san-juan-capistrano-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-juan-capistrano-ca>
+- [Age Distribution in San Juan, TX: 12.4% Are 65 or Older](age-distribution-san-juan-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-juan-tx>
+- [Age Distribution in San Leandro, CA: 18.9% Are 65 or Older](age-distribution-san-leandro-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-leandro-ca>
+- [Age Distribution in San Leanna, TX: 21.5% Are 65 or Older](age-distribution-san-leanna-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-leanna-tx>
+- [Age Distribution in San Leon, TX: 13.7% Are 65 or Older](age-distribution-san-leon-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-leon-tx>
+- [Age Distribution in San Lorenzo, CA: 17.7% Are 65 or Older](age-distribution-san-lorenzo-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-lorenzo-ca>
+- [Age Distribution in San Luis, CO: 12.1% Are 65 or Older](age-distribution-san-luis-co.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-luis-co>
+- [Age Distribution in San Luis Obispo, CA: 14.9% Are 65 or Older](age-distribution-san-luis-obispo-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-luis-obispo-ca>
+- [Age Distribution in San Manuel, AZ: 26.0% Are 65 or Older](age-distribution-san-manuel-az.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-manuel-az>
+- [Age Distribution in San Marcos, CA: 13.2% Are 65 or Older](age-distribution-san-marcos-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-marcos-ca>
+- [Age Distribution in San Marine, OR: 17.0% Are 65 or Older](age-distribution-san-marine-or.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-marine-or>
+- [Age Distribution in San Marino, CA: 22.3% Are 65 or Older](age-distribution-san-marino-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-marino-ca>
+- [Age Distribution in San Martin, CA: 19.9% Are 65 or Older](age-distribution-san-martin-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-martin-ca>
+- [Age Distribution in San Mateo, CA: 17.0% Are 65 or Older](age-distribution-san-mateo-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-mateo-ca>
+- [Age Distribution in San Mateo, NM: 1.7% Are 65 or Older](age-distribution-san-mateo-nm.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-mateo-nm>
+- [Age Distribution in San Miguel CDP (Contra Costa County), CA](age-distribution-san-miguel-cdp-contra-costa-county-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-miguel-cdp-contra-costa-county-ca>
+- [Age Distribution in San Miguel CDP (San Luis Obispo County), CA](age-distribution-san-miguel-cdp-san-luis-obispo-county-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-miguel-cdp-san-luis-obispo-county-ca>
+- [Age Distribution in San Miguel, NM: 24.5% Are 65 or Older](age-distribution-san-miguel-nm.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-miguel-nm>
+- [Age Distribution in San Pablo, CA: 11.5% Are 65 or Older](age-distribution-san-pablo-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-pablo-ca>
+- [Age Distribution in San Pablo, NM: 42.7% Are 65 or Older](age-distribution-san-pablo-nm.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-pablo-nm>
+- [Age Distribution in San Pasqual, CA: 20.3% Are 65 or Older](age-distribution-san-pasqual-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-pasqual-ca>
+- [Age Distribution in San Pierre, IN: 20.9% Are 65 or Older](age-distribution-san-pierre-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-pierre-in>
+- [Age Distribution in San Rafael, CA: 20.4% Are 65 or Older](age-distribution-san-rafael-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-rafael-ca>
+- [Age Distribution in San Rafael, NM: 19.8% Are 65 or Older](age-distribution-san-rafael-nm.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-rafael-nm>
+- [Age Distribution in San Ramon, CA: 12.2% Are 65 or Older](age-distribution-san-ramon-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-ramon-ca>
+- [Age Distribution in San Saba, TX: 17.2% Are 65 or Older](age-distribution-san-saba-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-saba-tx>
+- [Age Distribution in San Ysidro, NM: 20.8% Are 65 or Older](age-distribution-san-ysidro-nm.md) — source: <https://www.aptologia.com/us/studies/age-distribution/san-ysidro-nm>
+- [Age Distribution in Sanatoga, PA: 17.2% Are 65 or Older](age-distribution-sanatoga-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sanatoga-pa>
+- [Age Distribution in Sanborn, NY: 11.9% Are 65 or Older](age-distribution-sanborn-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sanborn-ny>
+- [Age Distribution in Sand Hill, PA: 26.0% Are 65 or Older](age-distribution-sand-hill-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sand-hill-pa>
+- [Age Distribution in Sand Point, AK: 16.7% Are 65 or Older](age-distribution-sand-point-ak.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sand-point-ak>
+- [Age Distribution in Sand Ridge, NY: 32.5% Are 65 or Older](age-distribution-sand-ridge-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sand-ridge-ny>
+- [Age Distribution in Sand Rock, AL: 19.7% Are 65 or Older](age-distribution-sand-rock-al.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sand-rock-al>
+- [Age Distribution in Sand Springs, TX: 11.6% Are 65 or Older](age-distribution-sand-springs-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sand-springs-tx>
+- [Age Distribution in Sanders, AZ: 16.1% Are 65 or Older](age-distribution-sanders-az.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sanders-az>
+- [Age Distribution in Sanderson, TX: 37.5% Are 65 or Older](age-distribution-sanderson-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sanderson-tx>
+- [Age Distribution in Sandersville, GA: 14.7% Are 65 or Older](age-distribution-sandersville-ga.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sandersville-ga>
+- [Age Distribution in Sandia Knolls, NM: 23.3% Are 65 or Older](age-distribution-sandia-knolls-nm.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sandia-knolls-nm>
+- [Age Distribution in Sandoval, IL: 14.3% Are 65 or Older](age-distribution-sandoval-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sandoval-il>
+- [Age Distribution in Sands Point, NY: 17.5% Are 65 or Older](age-distribution-sands-point-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sands-point-ny>
+- [Age Distribution in Sandston, VA: 13.8% Are 65 or Older](age-distribution-sandston-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sandston-va>
+- [Age Distribution in Sandstone, MN: 11.6% Are 65 or Older](age-distribution-sandstone-mn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sandstone-mn>
+- [Age Distribution in Sandusky, MI: 19.7% Are 65 or Older](age-distribution-sandusky-mi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sandusky-mi>
+- [Age Distribution in Sandusky, OH: 16.9% Are 65 or Older](age-distribution-sandusky-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sandusky-oh>
+- [Age Distribution in Sandwich, IL: 19.8% Are 65 or Older](age-distribution-sandwich-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sandwich-il>
+- [Age Distribution in Sandwich, MA: 41.7% Are 65 or Older](age-distribution-sandwich-ma.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sandwich-ma>
+- [Age Distribution in Sandy Creek, NY: 24.0% Are 65 or Older](age-distribution-sandy-creek-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sandy-creek-ny>
+- [Age Distribution in Sandy Hollow-Escondidas, TX: 17.8% Are 65 or Older](age-distribution-sandy-hollow-escondidas-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sandy-hollow-escondidas-tx>
+- [Age Distribution in Sandy Lake, PA: 12.1% Are 65 or Older](age-distribution-sandy-lake-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sandy-lake-pa>
+- [Age Distribution in Sandy Oaks, TX: 21.1% Are 65 or Older](age-distribution-sandy-oaks-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sandy-oaks-tx>
+- [Age Distribution in Sandy, PA: 21.0% Are 65 or Older](age-distribution-sandy-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sandy-pa>
+- [Age Distribution in Sandy Springs, SC: 17.8% Are 65 or Older](age-distribution-sandy-springs-sc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sandy-springs-sc>
+- [Age Distribution in Sandyfield, NC: 11.3% Are 65 or Older](age-distribution-sandyfield-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sandyfield-nc>
+- [Age Distribution in Sanford, CO: 20.3% Are 65 or Older](age-distribution-sanford-co.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sanford-co>
+- [Age Distribution in Sanford, MI: 21.5% Are 65 or Older](age-distribution-sanford-mi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sanford-mi>
+- [Age Distribution in Sangaree, SC: 11.3% Are 65 or Older](age-distribution-sangaree-sc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sangaree-sc>
+- [Age Distribution in Sanger, CA: 10.6% Are 65 or Older](age-distribution-sanger-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sanger-ca>
+- [Age Distribution in Sanger, TX: 10.6% Are 65 or Older](age-distribution-sanger-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sanger-tx>
+- [Age Distribution in Sanibel, FL: 54.9% Are 65 or Older](age-distribution-sanibel-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sanibel-fl>
+- [Age Distribution in Sankertown, PA: 25.2% Are 65 or Older](age-distribution-sankertown-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sankertown-pa>
+- [Age Distribution in Sans Souci, SC: 16.2% Are 65 or Older](age-distribution-sans-souci-sc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sans-souci-sc>
+- [Age Distribution in Sansom Park, TX: 15.8% Are 65 or Older](age-distribution-sansom-park-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sansom-park-tx>
+- [Age Distribution in Santa Ana Pueblo, NM: 12.4% Are 65 or Older](age-distribution-santa-ana-pueblo-nm.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santa-ana-pueblo-nm>
+- [Age Distribution in Santa Anna, TX: 17.5% Are 65 or Older](age-distribution-santa-anna-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santa-anna-tx>
+- [Age Distribution in Santa Barbara, CA: 20.6% Are 65 or Older](age-distribution-santa-barbara-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santa-barbara-ca>
+- [Age Distribution in Santa Clara, OR: 23.5% Are 65 or Older](age-distribution-santa-clara-or.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santa-clara-or>
+- [Age Distribution in Santa Clara Pueblo, NM: 18.8% Are 65 or Older](age-distribution-santa-clara-pueblo-nm.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santa-clara-pueblo-nm>
+- [Age Distribution in Santa Clara, TX: 29.4% Are 65 or Older](age-distribution-santa-clara-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santa-clara-tx>
+- [Age Distribution in Santa Clara, UT: 15.7% Are 65 or Older](age-distribution-santa-clara-ut.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santa-clara-ut>
+- [Age Distribution in Santa Claus, IN: 22.0% Are 65 or Older](age-distribution-santa-claus-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santa-claus-in>
+- [Age Distribution in Santa Cruz, CA: 15.1% Are 65 or Older](age-distribution-santa-cruz-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santa-cruz-ca>
+- [Age Distribution in Santa Fe Foothills, NM: 63.3% Are 65 or Older](age-distribution-santa-fe-foothills-nm.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santa-fe-foothills-nm>
+- [Age Distribution in Santa Fe Springs, CA: 17.1% Are 65 or Older](age-distribution-santa-fe-springs-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santa-fe-springs-ca>
+- [Age Distribution in Santa Fe, TX: 17.3% Are 65 or Older](age-distribution-santa-fe-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santa-fe-tx>
+- [Age Distribution in Santa Margarita, CA: 22.6% Are 65 or Older](age-distribution-santa-margarita-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santa-margarita-ca>
+- [Age Distribution in Santa Maria, CA: 11.0% Are 65 or Older](age-distribution-santa-maria-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santa-maria-ca>
+- [Age Distribution in Santa Maria, TX: 34.2% Are 65 or Older](age-distribution-santa-maria-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santa-maria-tx>
+- [Age Distribution in Santa Monica, CA: 19.5% Are 65 or Older](age-distribution-santa-monica-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santa-monica-ca>
+- [Age Distribution in Santa Nella, CA: 11.3% Are 65 or Older](age-distribution-santa-nella-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santa-nella-ca>
+- [Age Distribution in Santa Paula, CA: 14.5% Are 65 or Older](age-distribution-santa-paula-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santa-paula-ca>
+- [Age Distribution in Santa Rita Ranch, TX: 4.2% Are 65 or Older](age-distribution-santa-rita-ranch-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santa-rita-ranch-tx>
+- [Age Distribution in Santa Rosa, AZ: 15.9% Are 65 or Older](age-distribution-santa-rosa-az.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santa-rosa-az>
+- [Age Distribution in Santa Rosa, NM: 9.7% Are 65 or Older](age-distribution-santa-rosa-nm.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santa-rosa-nm>
+- [Age Distribution in Santa Rosa, TX: 5.7% Are 65 or Older](age-distribution-santa-rosa-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santa-rosa-tx>
+- [Age Distribution in Santa Rosa, TX: 13.5% Are 65 or Older](age-distribution-santa-rosa-tx-4865774.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santa-rosa-tx-4865774>
+- [Age Distribution in Santa Rosa Valley, CA: 26.5% Are 65 or Older](age-distribution-santa-rosa-valley-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santa-rosa-valley-ca>
+- [Age Distribution in Santa Susana, CA: 18.1% Are 65 or Older](age-distribution-santa-susana-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santa-susana-ca>
+- [Age Distribution in Santa Venetia, CA: 33.2% Are 65 or Older](age-distribution-santa-venetia-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santa-venetia-ca>
+- [Age Distribution in Santa Ynez, CA: 23.8% Are 65 or Older](age-distribution-santa-ynez-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santa-ynez-ca>
+- [Age Distribution in Santee, CA: 16.5% Are 65 or Older](age-distribution-santee-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santee-ca>
+- [Age Distribution in Santee, SC: 26.0% Are 65 or Older](age-distribution-santee-sc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santee-sc>
+- [Age Distribution in Santo Domingo Pueblo, NM: 10.8% Are 65 or Older](age-distribution-santo-domingo-pueblo-nm.md) — source: <https://www.aptologia.com/us/studies/age-distribution/santo-domingo-pueblo-nm>
+- [Age Distribution in Sappington, MO: 24.5% Are 65 or Older](age-distribution-sappington-mo.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sappington-mo>
+- [Age Distribution in Saranac Lake, NY: 21.4% Are 65 or Older](age-distribution-saranac-lake-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saranac-lake-ny>
+- [Age Distribution in Saranac, MI: 13.2% Are 65 or Older](age-distribution-saranac-mi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saranac-mi>
+- [Age Distribution in Saranap, CA: 18.5% Are 65 or Older](age-distribution-saranap-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saranap-ca>
+- [Age Distribution in Sarasota, FL: 29.2% Are 65 or Older](age-distribution-sarasota-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sarasota-fl>
+- [Age Distribution in Sarasota Springs, FL: 17.8% Are 65 or Older](age-distribution-sarasota-springs-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sarasota-springs-fl>
+- [Age Distribution in Saratoga, CA: 26.5% Are 65 or Older](age-distribution-saratoga-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saratoga-ca>
+- [Age Distribution in Sarcoxie, MO: 19.6% Are 65 or Older](age-distribution-sarcoxie-mo.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sarcoxie-mo>
+- [Age Distribution in Sardinia, OH: 9.8% Are 65 or Older](age-distribution-sardinia-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sardinia-oh>
+- [Age Distribution in Sardis, AR: 10.1% Are 65 or Older](age-distribution-sardis-ar.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sardis-ar>
+- [Age Distribution in Sardis City, AL: 20.9% Are 65 or Older](age-distribution-sardis-city-al.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sardis-city-al>
+- [Age Distribution in Sardis, GA: 27.4% Are 65 or Older](age-distribution-sardis-ga.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sardis-ga>
+- [Age Distribution in Sardis, MS: 16.8% Are 65 or Older](age-distribution-sardis-ms.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sardis-ms>
+- [Age Distribution in Sardis, TN: 29.9% Are 65 or Older](age-distribution-sardis-tn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sardis-tn>
+- [Age Distribution in Sarepta, LA: 13.8% Are 65 or Older](age-distribution-sarepta-la.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sarepta-la>
+- [Age Distribution in Sargent, NE: 14.2% Are 65 or Older](age-distribution-sargent-ne.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sargent-ne>
+- [Age Distribution in Sartell, MN: 15.1% Are 65 or Older](age-distribution-sartell-mn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sartell-mn>
+- [Age Distribution in Satanta, KS: 21.6% Are 65 or Older](age-distribution-satanta-ks.md) — source: <https://www.aptologia.com/us/studies/age-distribution/satanta-ks>
+- [Age Distribution in Satellite Beach, FL: 18.3% Are 65 or Older](age-distribution-satellite-beach-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/satellite-beach-fl>
+- [Age Distribution in Saticoy, CA: 17.4% Are 65 or Older](age-distribution-saticoy-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saticoy-ca>
+- [Age Distribution in Satsop, WA: 21.3% Are 65 or Older](age-distribution-satsop-wa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/satsop-wa>
+- [Age Distribution in Satsuma, AL: 23.1% Are 65 or Older](age-distribution-satsuma-al.md) — source: <https://www.aptologia.com/us/studies/age-distribution/satsuma-al>
+- [Age Distribution in Saucier, MS: 23.9% Are 65 or Older](age-distribution-saucier-ms.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saucier-ms>
+- [Age Distribution in Saugatuck, CT: 22.7% Are 65 or Older](age-distribution-saugatuck-ct.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saugatuck-ct>
+- [Age Distribution in Saugatuck, MI: 32.0% Are 65 or Older](age-distribution-saugatuck-mi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saugatuck-mi>
+- [Age Distribution in Saugerties, NY: 25.8% Are 65 or Older](age-distribution-saugerties-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saugerties-ny>
+- [Age Distribution in Saugerties South, NY: 20.0% Are 65 or Older](age-distribution-saugerties-south-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saugerties-south-ny>
+- [Age Distribution in Sauk Centre, MN: 25.3% Are 65 or Older](age-distribution-sauk-centre-mn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sauk-centre-mn>
+- [Age Distribution in Sauk City, WI: 18.5% Are 65 or Older](age-distribution-sauk-city-wi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sauk-city-wi>
+- [Age Distribution in Sauk Rapids, MN: 12.4% Are 65 or Older](age-distribution-sauk-rapids-mn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sauk-rapids-mn>
+- [Age Distribution in Sauk Village, IL: 10.6% Are 65 or Older](age-distribution-sauk-village-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sauk-village-il>
+- [Age Distribution in Saukville, WI: 14.7% Are 65 or Older](age-distribution-saukville-wi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saukville-wi>
+- [Age Distribution in Sault Ste. Marie, MI: 16.5% Are 65 or Older](age-distribution-sault-ste-marie-mi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sault-ste-marie-mi>
+- [Age Distribution in Saunders Lake, OR: 21.1% Are 65 or Older](age-distribution-saunders-lake-or.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saunders-lake-or>
+- [Age Distribution in Sausal, NM: 18.4% Are 65 or Older](age-distribution-sausal-nm.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sausal-nm>
+- [Age Distribution in Sausalito, CA: 33.7% Are 65 or Older](age-distribution-sausalito-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sausalito-ca>
+- [Age Distribution in Sautee-Nacoochee, GA: 31.7% Are 65 or Older](age-distribution-sautee-nacoochee-ga.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sautee-nacoochee-ga>
+- [Age Distribution in Savanna, IL: 24.1% Are 65 or Older](age-distribution-savanna-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/savanna-il>
+- [Age Distribution in Savannah, MO: 21.6% Are 65 or Older](age-distribution-savannah-mo.md) — source: <https://www.aptologia.com/us/studies/age-distribution/savannah-mo>
+- [Age Distribution in Savannah, TN: 18.9% Are 65 or Older](age-distribution-savannah-tn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/savannah-tn>
+- [Age Distribution in Savannah, TX: 9.5% Are 65 or Older](age-distribution-savannah-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/savannah-tx>
+- [Age Distribution in Savona, NY: 22.5% Are 65 or Older](age-distribution-savona-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/savona-ny>
+- [Age Distribution in Savoonga, AK: 8.9% Are 65 or Older](age-distribution-savoonga-ak.md) — source: <https://www.aptologia.com/us/studies/age-distribution/savoonga-ak>
+- [Age Distribution in Savoy, IL: 19.4% Are 65 or Older](age-distribution-savoy-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/savoy-il>
+- [Age Distribution in Savoy, TX: 13.0% Are 65 or Older](age-distribution-savoy-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/savoy-tx>
+- [Age Distribution in Saw Creek, PA: 15.6% Are 65 or Older](age-distribution-saw-creek-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saw-creek-pa>
+- [Age Distribution in Sawgrass, FL: 39.2% Are 65 or Older](age-distribution-sawgrass-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sawgrass-fl>
+- [Age Distribution in Sawmill, AZ: 12.1% Are 65 or Older](age-distribution-sawmill-az.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sawmill-az>
+- [Age Distribution in Sawmills, NC: 14.4% Are 65 or Older](age-distribution-sawmills-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sawmills-nc>
+- [Age Distribution in Sawyerwood, OH: 21.6% Are 65 or Older](age-distribution-sawyerwood-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sawyerwood-oh>
+- [Age Distribution in Saxapahaw, NC: 29.5% Are 65 or Older](age-distribution-saxapahaw-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saxapahaw-nc>
+- [Age Distribution in Saxon, SC: 10.7% Are 65 or Older](age-distribution-saxon-sc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saxon-sc>
+- [Age Distribution in Saxonburg, PA: 36.2% Are 65 or Older](age-distribution-saxonburg-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saxonburg-pa>
+- [Age Distribution in Saxton, PA: 21.6% Are 65 or Older](age-distribution-saxton-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saxton-pa>
+- [Age Distribution in Saxtons River, VT: 32.2% Are 65 or Older](age-distribution-saxtons-river-vt.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saxtons-river-vt>
+- [Age Distribution in Saybrook, IL: 20.4% Are 65 or Older](age-distribution-saybrook-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saybrook-il>
+- [Age Distribution in Saybrook Manor, CT: 19.6% Are 65 or Older](age-distribution-saybrook-manor-ct.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saybrook-manor-ct>
+- [Age Distribution in Saylorsburg, PA: 26.7% Are 65 or Older](age-distribution-saylorsburg-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saylorsburg-pa>
+- [Age Distribution in Saylorville, IA: 20.9% Are 65 or Older](age-distribution-saylorville-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/saylorville-ia>
+- [Age Distribution in Sayre, PA: 22.5% Are 65 or Older](age-distribution-sayre-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sayre-pa>
+- [Age Distribution in Sayville, NY: 21.6% Are 65 or Older](age-distribution-sayville-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sayville-ny>
+- [Age Distribution in Scaggsville, MD: 17.9% Are 65 or Older](age-distribution-scaggsville-md.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scaggsville-md>
+- [Age Distribution in Scalp Level, PA: 18.3% Are 65 or Older](age-distribution-scalp-level-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scalp-level-pa>
+- [Age Distribution in Scandia, MN: 27.9% Are 65 or Older](age-distribution-scandia-mn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scandia-mn>
+- [Age Distribution in Scanlon, MN: 16.6% Are 65 or Older](age-distribution-scanlon-mn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scanlon-mn>
+- [Age Distribution in Scappoose, OR: 15.6% Are 65 or Older](age-distribution-scappoose-or.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scappoose-or>
+- [Age Distribution in Scarsdale, NY: 14.5% Are 65 or Older](age-distribution-scarsdale-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scarsdale-ny>
+- [Age Distribution in Scenic, AZ: 49.5% Are 65 or Older](age-distribution-scenic-az.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scenic-az>
+- [Age Distribution in Scenic Oaks, TX: 16.4% Are 65 or Older](age-distribution-scenic-oaks-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scenic-oaks-tx>
+- [Age Distribution in Schaefferstown, PA: 17.0% Are 65 or Older](age-distribution-schaefferstown-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/schaefferstown-pa>
+- [Age Distribution in Schaghticoke, NY: 27.0% Are 65 or Older](age-distribution-schaghticoke-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/schaghticoke-ny>
+- [Age Distribution in Schaller, IA: 14.3% Are 65 or Older](age-distribution-schaller-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/schaller-ia>
+- [Age Distribution in Schertz, TX: 13.6% Are 65 or Older](age-distribution-schertz-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/schertz-tx>
+- [Age Distribution in Schiller Park, IL: 15.3% Are 65 or Older](age-distribution-schiller-park-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/schiller-park-il>
+- [Age Distribution in Schleswig, IA: 21.5% Are 65 or Older](age-distribution-schleswig-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/schleswig-ia>
+- [Age Distribution in Schlusser, PA: 24.0% Are 65 or Older](age-distribution-schlusser-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/schlusser-pa>
+- [Age Distribution in Schnecksville, PA: 18.6% Are 65 or Older](age-distribution-schnecksville-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/schnecksville-pa>
+- [Age Distribution in Schoeneck, PA: 12.0% Are 65 or Older](age-distribution-schoeneck-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/schoeneck-pa>
+- [Age Distribution in Schofield, WI: 14.7% Are 65 or Older](age-distribution-schofield-wi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/schofield-wi>
+- [Age Distribution in Schoharie, NY: 20.3% Are 65 or Older](age-distribution-schoharie-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/schoharie-ny>
+- [Age Distribution in Schoolcraft, MI: 15.9% Are 65 or Older](age-distribution-schoolcraft-mi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/schoolcraft-mi>
+- [Age Distribution in Schram City, IL: 24.2% Are 65 or Older](age-distribution-schram-city-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/schram-city-il>
+- [Age Distribution in Schriever, LA: 10.8% Are 65 or Older](age-distribution-schriever-la.md) — source: <https://www.aptologia.com/us/studies/age-distribution/schriever-la>
+- [Age Distribution in Schroon Lake, NY: 28.0% Are 65 or Older](age-distribution-schroon-lake-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/schroon-lake-ny>
+- [Age Distribution in Schulenburg, TX: 24.0% Are 65 or Older](age-distribution-schulenburg-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/schulenburg-tx>
+- [Age Distribution in Schulter, OK: 32.2% Are 65 or Older](age-distribution-schulter-ok.md) — source: <https://www.aptologia.com/us/studies/age-distribution/schulter-ok>
+- [Age Distribution in Schurz, NV: 21.6% Are 65 or Older](age-distribution-schurz-nv.md) — source: <https://www.aptologia.com/us/studies/age-distribution/schurz-nv>
+- [Age Distribution in Schuylerville, NY: 12.4% Are 65 or Older](age-distribution-schuylerville-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/schuylerville-ny>
+- [Age Distribution in Schuylkill Haven, PA: 22.7% Are 65 or Older](age-distribution-schuylkill-haven-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/schuylkill-haven-pa>
+- [Age Distribution in Schwenksville, PA: 17.3% Are 65 or Older](age-distribution-schwenksville-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/schwenksville-pa>
+- [Age Distribution in Science Hill, KY: 18.2% Are 65 or Older](age-distribution-science-hill-ky.md) — source: <https://www.aptologia.com/us/studies/age-distribution/science-hill-ky>
+- [Age Distribution in Scio, NY: 21.3% Are 65 or Older](age-distribution-scio-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scio-ny>
+- [Age Distribution in Scio, OH: 17.9% Are 65 or Older](age-distribution-scio-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scio-oh>
+- [Age Distribution in Scio, OR: 16.9% Are 65 or Older](age-distribution-scio-or.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scio-or>
+- [Age Distribution in Sciotodale, OH: 18.0% Are 65 or Older](age-distribution-sciotodale-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sciotodale-oh>
+- [Age Distribution in Scissors, TX: 8.1% Are 65 or Older](age-distribution-scissors-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scissors-tx>
+- [Age Distribution in Scituate, MA: 27.3% Are 65 or Older](age-distribution-scituate-ma.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scituate-ma>
+- [Age Distribution in Scobey, MT: 35.4% Are 65 or Older](age-distribution-scobey-mt.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scobey-mt>
+- [Age Distribution in Scooba, MS: 5.6% Are 65 or Older](age-distribution-scooba-ms.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scooba-ms>
+- [Age Distribution in Scotchtown, NY: 11.3% Are 65 or Older](age-distribution-scotchtown-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scotchtown-ny>
+- [Age Distribution in Scotia, NY: 19.4% Are 65 or Older](age-distribution-scotia-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scotia-ny>
+- [Age Distribution in Scotland Neck, NC: 29.7% Are 65 or Older](age-distribution-scotland-neck-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scotland-neck-nc>
+- [Age Distribution in Scotland, PA: 12.8% Are 65 or Older](age-distribution-scotland-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scotland-pa>
+- [Age Distribution in Scotland, SD: 26.1% Are 65 or Older](age-distribution-scotland-sd.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scotland-sd>
+- [Age Distribution in Scotland, TX: 10.0% Are 65 or Older](age-distribution-scotland-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scotland-tx>
+- [Age Distribution in Scott City, KS: 19.5% Are 65 or Older](age-distribution-scott-city-ks.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scott-city-ks>
+- [Age Distribution in Scott City, MO: 12.9% Are 65 or Older](age-distribution-scott-city-mo.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scott-city-mo>
+- [Age Distribution in Scott, LA: 19.4% Are 65 or Older](age-distribution-scott-la.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scott-la>
+- [Age Distribution in Scottdale, GA: 10.9% Are 65 or Older](age-distribution-scottdale-ga.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scottdale-ga>
+- [Age Distribution in Scottdale, PA: 20.9% Are 65 or Older](age-distribution-scottdale-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scottdale-pa>
+- [Age Distribution in Scotts Corners, NY: 21.1% Are 65 or Older](age-distribution-scotts-corners-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scotts-corners-ny>
+- [Age Distribution in Scotts Hill, TN: 18.6% Are 65 or Older](age-distribution-scotts-hill-tn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scotts-hill-tn>
+- [Age Distribution in Scotts Valley, CA: 23.1% Are 65 or Older](age-distribution-scotts-valley-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scotts-valley-ca>
+- [Age Distribution in Scottsburg, IN: 18.4% Are 65 or Older](age-distribution-scottsburg-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scottsburg-in>
+- [Age Distribution in Scottsmoor, FL: 24.9% Are 65 or Older](age-distribution-scottsmoor-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scottsmoor-fl>
+- [Age Distribution in Scottsville, KY: 21.0% Are 65 or Older](age-distribution-scottsville-ky.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scottsville-ky>
+- [Age Distribution in Scottsville, NY: 14.3% Are 65 or Older](age-distribution-scottsville-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scottsville-ny>
+- [Age Distribution in Scottsville, VA: 26.7% Are 65 or Older](age-distribution-scottsville-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scottsville-va>
+- [Age Distribution in Scottville, MI: 13.3% Are 65 or Older](age-distribution-scottville-mi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scottville-mi>
+- [Age Distribution in Scranton, IA: 16.4% Are 65 or Older](age-distribution-scranton-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scranton-ia>
+- [Age Distribution in Scranton, KS: 15.6% Are 65 or Older](age-distribution-scranton-ks.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scranton-ks>
+- [Age Distribution in Scranton, SC: 25.0% Are 65 or Older](age-distribution-scranton-sc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scranton-sc>
+- [Age Distribution in Screven, GA: 12.0% Are 65 or Older](age-distribution-screven-ga.md) — source: <https://www.aptologia.com/us/studies/age-distribution/screven-ga>
+- [Age Distribution in Scribner, NE: 27.4% Are 65 or Older](age-distribution-scribner-ne.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scribner-ne>
+- [Age Distribution in Scurry, TX: 7.5% Are 65 or Older](age-distribution-scurry-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/scurry-tx>
+- [Age Distribution in Sea Breeze, NC: 39.5% Are 65 or Older](age-distribution-sea-breeze-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sea-breeze-nc>
+- [Age Distribution in Sea Bright, NJ: 28.1% Are 65 or Older](age-distribution-sea-bright-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sea-bright-nj>
+- [Age Distribution in Sea Cliff, NY: 18.9% Are 65 or Older](age-distribution-sea-cliff-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sea-cliff-ny>
+- [Age Distribution in Sea Girt, NJ: 30.1% Are 65 or Older](age-distribution-sea-girt-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sea-girt-nj>
+- [Age Distribution in Sea Isle City, NJ: 52.7% Are 65 or Older](age-distribution-sea-isle-city-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sea-isle-city-nj>
+- [Age Distribution in Seabeck, WA: 27.6% Are 65 or Older](age-distribution-seabeck-wa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seabeck-wa>
+- [Age Distribution in Seaboard, NC: 36.1% Are 65 or Older](age-distribution-seaboard-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seaboard-nc>
+- [Age Distribution in Seabrook Farms, NJ: 11.6% Are 65 or Older](age-distribution-seabrook-farms-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seabrook-farms-nj>
+- [Age Distribution in Seabrook, MA: 39.8% Are 65 or Older](age-distribution-seabrook-ma.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seabrook-ma>
+- [Age Distribution in Seabrook, MD: 12.5% Are 65 or Older](age-distribution-seabrook-md.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seabrook-md>
+- [Age Distribution in Seabrook, SC: 23.7% Are 65 or Older](age-distribution-seabrook-sc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seabrook-sc>
+- [Age Distribution in Seabrook, TX: 13.2% Are 65 or Older](age-distribution-seabrook-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seabrook-tx>
+- [Age Distribution in Seacliff, CA: 20.8% Are 65 or Older](age-distribution-seacliff-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seacliff-ca>
+- [Age Distribution in Seadrift, TX: 21.0% Are 65 or Older](age-distribution-seadrift-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seadrift-tx>
+- [Age Distribution in Seaford, NY: 17.3% Are 65 or Older](age-distribution-seaford-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seaford-ny>
+- [Age Distribution in Seagoville, TX: 8.9% Are 65 or Older](age-distribution-seagoville-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seagoville-tx>
+- [Age Distribution in Seagraves, TX: 11.7% Are 65 or Older](age-distribution-seagraves-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seagraves-tx>
+- [Age Distribution in Seal Beach, CA: 43.7% Are 65 or Older](age-distribution-seal-beach-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seal-beach-ca>
+- [Age Distribution in Sealy, TX: 19.0% Are 65 or Older](age-distribution-sealy-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sealy-tx>
+- [Age Distribution in Seama, NM: 19.5% Are 65 or Older](age-distribution-seama-nm.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seama-nm>
+- [Age Distribution in Seaman, OH: 15.6% Are 65 or Older](age-distribution-seaman-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seaman-oh>
+- [Age Distribution in Searingtown, NY: 24.7% Are 65 or Older](age-distribution-searingtown-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/searingtown-ny>
+- [Age Distribution in Searles Valley, CA: 17.3% Are 65 or Older](age-distribution-searles-valley-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/searles-valley-ca>
+- [Age Distribution in Searsport, ME: 19.5% Are 65 or Older](age-distribution-searsport-me.md) — source: <https://www.aptologia.com/us/studies/age-distribution/searsport-me>
+- [Age Distribution in Seaside, CA: 12.8% Are 65 or Older](age-distribution-seaside-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seaside-ca>
+- [Age Distribution in Seaside Heights, NJ: 17.1% Are 65 or Older](age-distribution-seaside-heights-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seaside-heights-nj>
+- [Age Distribution in Seaside, OR: 26.0% Are 65 or Older](age-distribution-seaside-or.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seaside-or>
+- [Age Distribution in Seaside Park, NJ: 40.5% Are 65 or Older](age-distribution-seaside-park-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seaside-park-nj>
+- [Age Distribution in Seat Pleasant, MD: 17.1% Are 65 or Older](age-distribution-seat-pleasant-md.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seat-pleasant-md>
+- [Age Distribution in Seaville, NJ: 18.8% Are 65 or Older](age-distribution-seaville-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seaville-nj>
+- [Age Distribution in Sebastian, FL: 36.8% Are 65 or Older](age-distribution-sebastian-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sebastian-fl>
+- [Age Distribution in Sebastian, TX: 31.1% Are 65 or Older](age-distribution-sebastian-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sebastian-tx>
+- [Age Distribution in Sebastopol, CA: 27.9% Are 65 or Older](age-distribution-sebastopol-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sebastopol-ca>
+- [Age Distribution in Sebeka, MN: 19.0% Are 65 or Older](age-distribution-sebeka-mn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sebeka-mn>
+- [Age Distribution in Sebewaing, MI: 24.4% Are 65 or Older](age-distribution-sebewaing-mi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sebewaing-mi>
+- [Age Distribution in Seboyeta, NM: 17.0% Are 65 or Older](age-distribution-seboyeta-nm.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seboyeta-nm>
+- [Age Distribution in Sebree, KY: 13.3% Are 65 or Older](age-distribution-sebree-ky.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sebree-ky>
+- [Age Distribution in Sebring, FL: 26.4% Are 65 or Older](age-distribution-sebring-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sebring-fl>
+- [Age Distribution in Sebring, OH: 35.0% Are 65 or Older](age-distribution-sebring-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sebring-oh>
+- [Age Distribution in Seco Mines, TX: 24.2% Are 65 or Older](age-distribution-seco-mines-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seco-mines-tx>
+- [Age Distribution in Second Mesa, AZ: 23.6% Are 65 or Older](age-distribution-second-mesa-az.md) — source: <https://www.aptologia.com/us/studies/age-distribution/second-mesa-az>
+- [Age Distribution in Secretary, MD: 12.8% Are 65 or Older](age-distribution-secretary-md.md) — source: <https://www.aptologia.com/us/studies/age-distribution/secretary-md>
+- [Age Distribution in Section, AL: 19.1% Are 65 or Older](age-distribution-section-al.md) — source: <https://www.aptologia.com/us/studies/age-distribution/section-al>
+- [Age Distribution in Sedalia, NC: 30.8% Are 65 or Older](age-distribution-sedalia-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sedalia-nc>
+- [Age Distribution in Sedan, KS: 21.3% Are 65 or Older](age-distribution-sedan-ks.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sedan-ks>
+- [Age Distribution in Sedgwick, KS: 17.5% Are 65 or Older](age-distribution-sedgwick-ks.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sedgwick-ks>
+- [Age Distribution in Sedillo, NM: 32.4% Are 65 or Older](age-distribution-sedillo-nm.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sedillo-nm>
+- [Age Distribution in Sedley, VA: 25.2% Are 65 or Older](age-distribution-sedley-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sedley-va>
+- [Age Distribution in Sedona, AZ: 35.5% Are 65 or Older](age-distribution-sedona-az.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sedona-az>
+- [Age Distribution in Sedro-Woolley, WA: 14.4% Are 65 or Older](age-distribution-sedro-woolley-wa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sedro-woolley-wa>
+- [Age Distribution in Seeley, CA: 11.0% Are 65 or Older](age-distribution-seeley-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seeley-ca>
+- [Age Distribution in Seelyville, IN: 15.0% Are 65 or Older](age-distribution-seelyville-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seelyville-in>
+- [Age Distribution in Seffner, FL: 16.1% Are 65 or Older](age-distribution-seffner-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seffner-fl>
+- [Age Distribution in Seguin, TX: 16.9% Are 65 or Older](age-distribution-seguin-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seguin-tx>
+- [Age Distribution in Seiling, OK: 20.1% Are 65 or Older](age-distribution-seiling-ok.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seiling-ok>
+- [Age Distribution in Seis Lagos, TX: 11.4% Are 65 or Older](age-distribution-seis-lagos-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seis-lagos-tx>
+- [Age Distribution in Selah, WA: 14.7% Are 65 or Older](age-distribution-selah-wa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/selah-wa>
+- [Age Distribution in Selby, SD: 29.8% Are 65 or Older](age-distribution-selby-sd.md) — source: <https://www.aptologia.com/us/studies/age-distribution/selby-sd>
+- [Age Distribution in Selden, NY: 16.4% Are 65 or Older](age-distribution-selden-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/selden-ny>
+- [Age Distribution in Seligman, AZ: 32.4% Are 65 or Older](age-distribution-seligman-az.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seligman-az>
+- [Age Distribution in Seligman, MO: 7.3% Are 65 or Older](age-distribution-seligman-mo.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seligman-mo>
+- [Age Distribution in Selinsgrove, PA: 18.2% Are 65 or Older](age-distribution-selinsgrove-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/selinsgrove-pa>
+- [Age Distribution in Sellersburg, IN: 22.9% Are 65 or Older](age-distribution-sellersburg-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sellersburg-in>
+- [Age Distribution in Sellersville, PA: 12.5% Are 65 or Older](age-distribution-sellersville-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sellersville-pa>
+- [Age Distribution in Sells, AZ: 11.1% Are 65 or Older](age-distribution-sells-az.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sells-az>
+- [Age Distribution in Selma, CA: 12.9% Are 65 or Older](age-distribution-selma-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/selma-ca>
+- [Age Distribution in Selma, IN: 12.3% Are 65 or Older](age-distribution-selma-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/selma-in>
+- [Age Distribution in Selma, NC: 15.7% Are 65 or Older](age-distribution-selma-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/selma-nc>
+- [Age Distribution in Selma, OR: 13.5% Are 65 or Older](age-distribution-selma-or.md) — source: <https://www.aptologia.com/us/studies/age-distribution/selma-or>
+- [Age Distribution in Selma, TX: 9.2% Are 65 or Older](age-distribution-selma-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/selma-tx>
+- [Age Distribution in Selmer, TN: 19.6% Are 65 or Older](age-distribution-selmer-tn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/selmer-tn>
+- [Age Distribution in Selmont-West Selmont, AL: 18.2% Are 65 or Older](age-distribution-selmont-west-selmont-al.md) — source: <https://www.aptologia.com/us/studies/age-distribution/selmont-west-selmont-al>
+- [Age Distribution in Seminole, FL: 33.5% Are 65 or Older](age-distribution-seminole-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seminole-fl>
+- [Age Distribution in Seminole Manor, FL: 9.3% Are 65 or Older](age-distribution-seminole-manor-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seminole-manor-fl>
+- [Age Distribution in Seminole, TX: 14.6% Are 65 or Older](age-distribution-seminole-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seminole-tx>
+- [Age Distribution in Semmes, AL: 24.4% Are 65 or Older](age-distribution-semmes-al.md) — source: <https://www.aptologia.com/us/studies/age-distribution/semmes-al>
+- [Age Distribution in Senath, MO: 15.5% Are 65 or Older](age-distribution-senath-mo.md) — source: <https://www.aptologia.com/us/studies/age-distribution/senath-mo>
+- [Age Distribution in Seneca Falls, NY: 19.6% Are 65 or Older](age-distribution-seneca-falls-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seneca-falls-ny>
+- [Age Distribution in Seneca Gardens, KY: 23.7% Are 65 or Older](age-distribution-seneca-gardens-ky.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seneca-gardens-ky>
+- [Age Distribution in Seneca, IL: 12.1% Are 65 or Older](age-distribution-seneca-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seneca-il>
+- [Age Distribution in Seneca Knolls, NY: 15.8% Are 65 or Older](age-distribution-seneca-knolls-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seneca-knolls-ny>
+- [Age Distribution in Seneca, MO: 24.3% Are 65 or Older](age-distribution-seneca-mo.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seneca-mo>
+- [Age Distribution in Seneca, PA: 29.1% Are 65 or Older](age-distribution-seneca-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seneca-pa>
+- [Age Distribution in Seneca, SC: 20.4% Are 65 or Older](age-distribution-seneca-sc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seneca-sc>
+- [Age Distribution in Senoia, GA: 12.9% Are 65 or Older](age-distribution-senoia-ga.md) — source: <https://www.aptologia.com/us/studies/age-distribution/senoia-ga>
+- [Age Distribution in Sentinel, OK: 29.8% Are 65 or Older](age-distribution-sentinel-ok.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sentinel-ok>
+- [Age Distribution in Sequoyah, OK: 25.4% Are 65 or Older](age-distribution-sequoyah-ok.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sequoyah-ok>
+- [Age Distribution in Serenada, TX: 26.7% Are 65 or Older](age-distribution-serenada-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/serenada-tx>
+- [Age Distribution in Sergeant Bluff, IA: 12.5% Are 65 or Older](age-distribution-sergeant-bluff-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sergeant-bluff-ia>
+- [Age Distribution in Sesser, IL: 16.5% Are 65 or Older](age-distribution-sesser-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sesser-il>
+- [Age Distribution in Setauket, NY: 22.0% Are 65 or Older](age-distribution-setauket-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/setauket-ny>
+- [Age Distribution in Seth Ward, TX: 5.2% Are 65 or Older](age-distribution-seth-ward-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seth-ward-tx>
+- [Age Distribution in Seven Corners, VA: 18.9% Are 65 or Older](age-distribution-seven-corners-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seven-corners-va>
+- [Age Distribution in Seven Fields, PA: 14.5% Are 65 or Older](age-distribution-seven-fields-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seven-fields-pa>
+- [Age Distribution in Seven Hills, OH: 25.9% Are 65 or Older](age-distribution-seven-hills-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seven-hills-oh>
+- [Age Distribution in Seven Mile, AZ: 0.0% Are 65 or Older](age-distribution-seven-mile-az.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seven-mile-az>
+- [Age Distribution in Seven Mile Ford, VA: 19.9% Are 65 or Older](age-distribution-seven-mile-ford-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seven-mile-ford-va>
+- [Age Distribution in Seven Points, TX: 16.1% Are 65 or Older](age-distribution-seven-points-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seven-points-tx>
+- [Age Distribution in Seven Valleys, PA: 6.9% Are 65 or Older](age-distribution-seven-valleys-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seven-valleys-pa>
+- [Age Distribution in Seville, FL: 15.6% Are 65 or Older](age-distribution-seville-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seville-fl>
+- [Age Distribution in Sewall's Point, FL: 44.4% Are 65 or Older](age-distribution-sewalls-point-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sewalls-point-fl>
+- [Age Distribution in Sewanee, TN: 12.8% Are 65 or Older](age-distribution-sewanee-tn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sewanee-tn>
+- [Age Distribution in Sewaren, NJ: 19.4% Are 65 or Older](age-distribution-sewaren-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sewaren-nj>
+- [Age Distribution in Sewell, NJ: 14.4% Are 65 or Older](age-distribution-sewell-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sewell-nj>
+- [Age Distribution in Sewickley Heights, PA: 27.0% Are 65 or Older](age-distribution-sewickley-heights-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sewickley-heights-pa>
+- [Age Distribution in Sewickley Hills, PA: 29.2% Are 65 or Older](age-distribution-sewickley-hills-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sewickley-hills-pa>
+- [Age Distribution in Sewickley, PA: 18.2% Are 65 or Older](age-distribution-sewickley-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sewickley-pa>
+- [Age Distribution in Seymour, IA: 25.3% Are 65 or Older](age-distribution-seymour-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seymour-ia>
+- [Age Distribution in Seymour, MO: 15.8% Are 65 or Older](age-distribution-seymour-mo.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seymour-mo>
+- [Age Distribution in Seymour, TX: 27.4% Are 65 or Older](age-distribution-seymour-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seymour-tx>
+- [Age Distribution in Seymour, WI: 30.3% Are 65 or Older](age-distribution-seymour-wi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seymour-wi>
+- [Age Distribution in Seymour, WI: 17.0% Are 65 or Older](age-distribution-seymour-wi-5572725.md) — source: <https://www.aptologia.com/us/studies/age-distribution/seymour-wi-5572725>
+- [Age Distribution in Shabbona, IL: 45.6% Are 65 or Older](age-distribution-shabbona-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shabbona-il>
+- [Age Distribution in Shackle Island, TN: 13.0% Are 65 or Older](age-distribution-shackle-island-tn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shackle-island-tn>
+- [Age Distribution in Shadeland, IN: 14.7% Are 65 or Older](age-distribution-shadeland-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shadeland-in>
+- [Age Distribution in Shadow Lake, WA: 17.1% Are 65 or Older](age-distribution-shadow-lake-wa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shadow-lake-wa>
+- [Age Distribution in Shady Cove, OR: 33.6% Are 65 or Older](age-distribution-shady-cove-or.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shady-cove-or>
+- [Age Distribution in Shady Grove CDP (McIntosh County), OK](age-distribution-shady-grove-cdp-mcintosh-county-ok.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shady-grove-cdp-mcintosh-county-ok>
+- [Age Distribution in Shady Hills, FL: 19.6% Are 65 or Older](age-distribution-shady-hills-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shady-hills-fl>
+- [Age Distribution in Shady Hollow, TX: 19.1% Are 65 or Older](age-distribution-shady-hollow-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shady-hollow-tx>
+- [Age Distribution in Shady Point, OK: 22.3% Are 65 or Older](age-distribution-shady-point-ok.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shady-point-ok>
+- [Age Distribution in Shady Shores, TX: 18.9% Are 65 or Older](age-distribution-shady-shores-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shady-shores-tx>
+- [Age Distribution in Shady Side, MD: 19.2% Are 65 or Older](age-distribution-shady-side-md.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shady-side-md>
+- [Age Distribution in Shadybrook, TX: 19.2% Are 65 or Older](age-distribution-shadybrook-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shadybrook-tx>
+- [Age Distribution in Shadyside, OH: 21.3% Are 65 or Older](age-distribution-shadyside-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shadyside-oh>
+- [Age Distribution in Shafer, MN: 9.1% Are 65 or Older](age-distribution-shafer-mn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shafer-mn>
+- [Age Distribution in Shafter, CA: 7.5% Are 65 or Older](age-distribution-shafter-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shafter-ca>
+- [Age Distribution in Shakertowne, MO: 16.9% Are 65 or Older](age-distribution-shakertowne-mo.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shakertowne-mo>
+- [Age Distribution in Shalimar, FL: 32.0% Are 65 or Older](age-distribution-shalimar-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shalimar-fl>
+- [Age Distribution in Shallotte, NC: 23.7% Are 65 or Older](age-distribution-shallotte-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shallotte-nc>
+- [Age Distribution in Shallowater, TX: 13.1% Are 65 or Older](age-distribution-shallowater-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shallowater-tx>
+- [Age Distribution in Shamokin Dam, PA: 21.8% Are 65 or Older](age-distribution-shamokin-dam-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shamokin-dam-pa>
+- [Age Distribution in Shamokin, PA: 16.5% Are 65 or Older](age-distribution-shamokin-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shamokin-pa>
+- [Age Distribution in Shamrock, TX: 19.2% Are 65 or Older](age-distribution-shamrock-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shamrock-tx>
+- [Age Distribution in Shandon, CA: 6.3% Are 65 or Older](age-distribution-shandon-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shandon-ca>
+- [Age Distribution in Shannon, GA: 9.1% Are 65 or Older](age-distribution-shannon-ga.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shannon-ga>
+- [Age Distribution in Shannon Hills, AR: 15.5% Are 65 or Older](age-distribution-shannon-hills-ar.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shannon-hills-ar>
+- [Age Distribution in Shannon, IL: 34.1% Are 65 or Older](age-distribution-shannon-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shannon-il>
+- [Age Distribution in Shannon, MS: 16.3% Are 65 or Older](age-distribution-shannon-ms.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shannon-ms>
+- [Age Distribution in Shanor-Northvue, PA: 20.6% Are 65 or Older](age-distribution-shanor-northvue-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shanor-northvue-pa>
+- [Age Distribution in Shark River Hills, NJ: 23.0% Are 65 or Older](age-distribution-shark-river-hills-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shark-river-hills-nj>
+- [Age Distribution in Sharon Center, OH: 34.1% Are 65 or Older](age-distribution-sharon-center-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sharon-center-oh>
+- [Age Distribution in Sharon, CT: 60.4% Are 65 or Older](age-distribution-sharon-ct.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sharon-ct>
+- [Age Distribution in Sharon Hill, PA: 7.3% Are 65 or Older](age-distribution-sharon-hill-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sharon-hill-pa>
+- [Age Distribution in Sharon, MA: 16.3% Are 65 or Older](age-distribution-sharon-ma.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sharon-ma>
+- [Age Distribution in Sharon, MS: 13.5% Are 65 or Older](age-distribution-sharon-ms.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sharon-ms>
+- [Age Distribution in Sharon, PA: 18.3% Are 65 or Older](age-distribution-sharon-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sharon-pa>
+- [Age Distribution in Sharon Springs, KS: 25.7% Are 65 or Older](age-distribution-sharon-springs-ks.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sharon-springs-ks>
+- [Age Distribution in Sharon Springs, NY: 19.6% Are 65 or Older](age-distribution-sharon-springs-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sharon-springs-ny>
+- [Age Distribution in Sharon, TN: 21.2% Are 65 or Older](age-distribution-sharon-tn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sharon-tn>
+- [Age Distribution in Sharonville, OH: 23.6% Are 65 or Older](age-distribution-sharonville-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sharonville-oh>
+- [Age Distribution in Sharpes, FL: 21.4% Are 65 or Older](age-distribution-sharpes-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sharpes-fl>
+- [Age Distribution in Sharpsburg, KY: 14.5% Are 65 or Older](age-distribution-sharpsburg-ky.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sharpsburg-ky>
+- [Age Distribution in Sharpsburg, MD: 19.0% Are 65 or Older](age-distribution-sharpsburg-md.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sharpsburg-md>
+- [Age Distribution in Sharpsburg, NC: 10.3% Are 65 or Older](age-distribution-sharpsburg-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sharpsburg-nc>
+- [Age Distribution in Sharpsburg, PA: 19.9% Are 65 or Older](age-distribution-sharpsburg-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sharpsburg-pa>
+- [Age Distribution in Sharpsville, IN: 10.6% Are 65 or Older](age-distribution-sharpsville-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sharpsville-in>
+- [Age Distribution in Sharpsville, PA: 23.5% Are 65 or Older](age-distribution-sharpsville-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sharpsville-pa>
+- [Age Distribution in Sharptown, MD: 18.9% Are 65 or Older](age-distribution-sharptown-md.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sharptown-md>
+- [Age Distribution in Shasta, CA: 24.4% Are 65 or Older](age-distribution-shasta-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shasta-ca>
+- [Age Distribution in Shasta Lake, CA: 20.6% Are 65 or Older](age-distribution-shasta-lake-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shasta-lake-ca>
+- [Age Distribution in Shattuck, OK: 21.7% Are 65 or Older](age-distribution-shattuck-ok.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shattuck-ok>
+- [Age Distribution in Shavano Park, TX: 26.3% Are 65 or Older](age-distribution-shavano-park-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shavano-park-tx>
+- [Age Distribution in Shavertown, PA: 30.1% Are 65 or Older](age-distribution-shavertown-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shavertown-pa>
+- [Age Distribution in Shaw Heights, CO: 14.0% Are 65 or Older](age-distribution-shaw-heights-co.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shaw-heights-co>
+- [Age Distribution in Shaw, MS: 17.8% Are 65 or Older](age-distribution-shaw-ms.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shaw-ms>
+- [Age Distribution in Shawano, WI: 18.8% Are 65 or Older](age-distribution-shawano-wi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shawano-wi>
+- [Age Distribution in Shawnee Hills, OH: 9.3% Are 65 or Older](age-distribution-shawnee-hills-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shawnee-hills-oh>
+- [Age Distribution in Shawnee Hills, OH: 14.3% Are 65 or Older](age-distribution-shawnee-hills-oh-3971983.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shawnee-hills-oh-3971983>
+- [Age Distribution in Shawnee, OH: 23.7% Are 65 or Older](age-distribution-shawnee-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shawnee-oh>
+- [Age Distribution in Shawneeland, VA: 6.9% Are 65 or Older](age-distribution-shawneeland-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shawneeland-va>
+- [Age Distribution in Shawneetown, IL: 16.4% Are 65 or Older](age-distribution-shawneetown-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shawneetown-il>
+- [Age Distribution in Shawsville, VA: 6.8% Are 65 or Older](age-distribution-shawsville-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shawsville-va>
+- [Age Distribution in Sheatown, PA: 35.3% Are 65 or Older](age-distribution-sheatown-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sheatown-pa>
+- [Age Distribution in Sheboygan Falls, WI: 22.3% Are 65 or Older](age-distribution-sheboygan-falls-wi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sheboygan-falls-wi>
+- [Age Distribution in Sheffield, AL: 25.6% Are 65 or Older](age-distribution-sheffield-al.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sheffield-al>
+- [Age Distribution in Sheffield, IL: 17.4% Are 65 or Older](age-distribution-sheffield-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sheffield-il>
+- [Age Distribution in Sheffield Lake, OH: 20.3% Are 65 or Older](age-distribution-sheffield-lake-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sheffield-lake-oh>
+- [Age Distribution in Sheffield, OH: 27.0% Are 65 or Older](age-distribution-sheffield-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sheffield-oh>
+- [Age Distribution in Sheffield, PA: 24.2% Are 65 or Older](age-distribution-sheffield-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sheffield-pa>
+- [Age Distribution in Shelbina, MO: 20.1% Are 65 or Older](age-distribution-shelbina-mo.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shelbina-mo>
+- [Age Distribution in Shelburn, IN: 14.2% Are 65 or Older](age-distribution-shelburn-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shelburn-in>
+- [Age Distribution in Shelburne Falls, MA: 24.4% Are 65 or Older](age-distribution-shelburne-falls-ma.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shelburne-falls-ma>
+- [Age Distribution in Shelby, AL: 36.1% Are 65 or Older](age-distribution-shelby-al.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shelby-al>
+- [Age Distribution in Shelby, IA: 16.5% Are 65 or Older](age-distribution-shelby-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shelby-ia>
+- [Age Distribution in Shelby, MI: 12.4% Are 65 or Older](age-distribution-shelby-mi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shelby-mi>
+- [Age Distribution in Shelby, MS: 17.6% Are 65 or Older](age-distribution-shelby-ms.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shelby-ms>
+- [Age Distribution in Shelby, NE: 21.3% Are 65 or Older](age-distribution-shelby-ne.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shelby-ne>
+- [Age Distribution in Shelby, OH: 20.9% Are 65 or Older](age-distribution-shelby-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shelby-oh>
+- [Age Distribution in Shelbyville, IL: 22.3% Are 65 or Older](age-distribution-shelbyville-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shelbyville-il>
+- [Age Distribution in Shelbyville, MO: 19.3% Are 65 or Older](age-distribution-shelbyville-mo.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shelbyville-mo>
+- [Age Distribution in Sheldon, IA: 17.1% Are 65 or Older](age-distribution-sheldon-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sheldon-ia>
+- [Age Distribution in Sheldon, IL: 17.2% Are 65 or Older](age-distribution-sheldon-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sheldon-il>
+- [Age Distribution in Sheldon, SC: 9.2% Are 65 or Older](age-distribution-sheldon-sc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sheldon-sc>
+- [Age Distribution in Shell Lake, WI: 30.7% Are 65 or Older](age-distribution-shell-lake-wi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shell-lake-wi>
+- [Age Distribution in Shell Point, SC: 29.2% Are 65 or Older](age-distribution-shell-point-sc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shell-point-sc>
+- [Age Distribution in Shell Ridge, CA: 19.0% Are 65 or Older](age-distribution-shell-ridge-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shell-ridge-ca>
+- [Age Distribution in Shell Rock, IA: 17.2% Are 65 or Older](age-distribution-shell-rock-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shell-rock-ia>
+- [Age Distribution in Shellman, GA: 20.0% Are 65 or Older](age-distribution-shellman-ga.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shellman-ga>
+- [Age Distribution in Shellsburg, IA: 19.7% Are 65 or Older](age-distribution-shellsburg-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shellsburg-ia>
+- [Age Distribution in Shelter Cove, CA: 25.4% Are 65 or Older](age-distribution-shelter-cove-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shelter-cove-ca>
+- [Age Distribution in Shelter Island, NY: 18.7% Are 65 or Older](age-distribution-shelter-island-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shelter-island-ny>
+- [Age Distribution in Shelton, NE: 12.7% Are 65 or Older](age-distribution-shelton-ne.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shelton-ne>
+- [Age Distribution in Shelton, WA: 13.8% Are 65 or Older](age-distribution-shelton-wa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shelton-wa>
+- [Age Distribution in Shenandoah Farms, VA: 7.1% Are 65 or Older](age-distribution-shenandoah-farms-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shenandoah-farms-va>
+- [Age Distribution in Shenandoah Heights, PA: 23.4% Are 65 or Older](age-distribution-shenandoah-heights-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shenandoah-heights-pa>
+- [Age Distribution in Shenandoah, IA: 26.2% Are 65 or Older](age-distribution-shenandoah-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shenandoah-ia>
+- [Age Distribution in Shenandoah, PA: 15.5% Are 65 or Older](age-distribution-shenandoah-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shenandoah-pa>
+- [Age Distribution in Shenandoah Retreat, VA: 20.3% Are 65 or Older](age-distribution-shenandoah-retreat-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shenandoah-retreat-va>
+- [Age Distribution in Shenandoah Shores, VA: 0.5% Are 65 or Older](age-distribution-shenandoah-shores-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shenandoah-shores-va>
+- [Age Distribution in Shenandoah, VA: 13.3% Are 65 or Older](age-distribution-shenandoah-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shenandoah-va>
+- [Age Distribution in Shenorock, NY: 15.8% Are 65 or Older](age-distribution-shenorock-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shenorock-ny>
+- [Age Distribution in Shepherd, MI: 13.1% Are 65 or Older](age-distribution-shepherd-mi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shepherd-mi>
+- [Age Distribution in Shepherd, TX: 19.4% Are 65 or Older](age-distribution-shepherd-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shepherd-tx>
+- [Age Distribution in Shepherdstown, WV: 14.5% Are 65 or Older](age-distribution-shepherdstown-wv.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shepherdstown-wv>
+- [Age Distribution in Sheppton, PA: 17.0% Are 65 or Older](age-distribution-sheppton-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sheppton-pa>
+- [Age Distribution in Sherburn, MN: 26.2% Are 65 or Older](age-distribution-sherburn-mn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sherburn-mn>
+- [Age Distribution in Sherburne, NY: 23.3% Are 65 or Older](age-distribution-sherburne-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sherburne-ny>
+- [Age Distribution in Sheridan, AR: 18.4% Are 65 or Older](age-distribution-sheridan-ar.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sheridan-ar>
+- [Age Distribution in Sheridan, CA: 3.0% Are 65 or Older](age-distribution-sheridan-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sheridan-ca>
+- [Age Distribution in Sheridan, CO: 14.8% Are 65 or Older](age-distribution-sheridan-co.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sheridan-co>
+- [Age Distribution in Sheridan, IN: 16.2% Are 65 or Older](age-distribution-sheridan-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sheridan-in>
+- [Age Distribution in Sheridan, MI: 22.9% Are 65 or Older](age-distribution-sheridan-mi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sheridan-mi>
+- [Age Distribution in Sheridan, MT: 34.2% Are 65 or Older](age-distribution-sheridan-mt.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sheridan-mt>
+- [Age Distribution in Sheridan, OR: 13.2% Are 65 or Older](age-distribution-sheridan-or.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sheridan-or>
+- [Age Distribution in Sherman, IL: 20.3% Are 65 or Older](age-distribution-sherman-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sherman-il>
+- [Age Distribution in Sherman, MS: 15.6% Are 65 or Older](age-distribution-sherman-ms.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sherman-ms>
+- [Age Distribution in Sherman, NY: 22.2% Are 65 or Older](age-distribution-sherman-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sherman-ny>
+- [Age Distribution in Sherman, TX: 15.8% Are 65 or Older](age-distribution-sherman-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sherman-tx>
+- [Age Distribution in Sherrard, IL: 15.2% Are 65 or Older](age-distribution-sherrard-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sherrard-il>
+- [Age Distribution in Sherrill, NY: 27.0% Are 65 or Older](age-distribution-sherrill-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sherrill-ny>
+- [Age Distribution in Sherwood Manor, CT: 20.5% Are 65 or Older](age-distribution-sherwood-manor-ct.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sherwood-manor-ct>
+- [Age Distribution in Sherwood, OH: 15.0% Are 65 or Older](age-distribution-sherwood-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sherwood-oh>
+- [Age Distribution in Sherwood, OH: 18.1% Are 65 or Older](age-distribution-sherwood-oh-3972258.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sherwood-oh-3972258>
+- [Age Distribution in Sherwood Shores, TX: 37.8% Are 65 or Older](age-distribution-sherwood-shores-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sherwood-shores-tx>
+- [Age Distribution in Sherwood, WI: 18.5% Are 65 or Older](age-distribution-sherwood-wi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sherwood-wi>
+- [Age Distribution in Shickshinny, PA: 26.5% Are 65 or Older](age-distribution-shickshinny-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shickshinny-pa>
+- [Age Distribution in Shields, MI: 28.7% Are 65 or Older](age-distribution-shields-mi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shields-mi>
+- [Age Distribution in Shillington, PA: 16.9% Are 65 or Older](age-distribution-shillington-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shillington-pa>
+- [Age Distribution in Shiloh, GA: 21.2% Are 65 or Older](age-distribution-shiloh-ga.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shiloh-ga>
+- [Age Distribution in Shiloh, IL: 15.7% Are 65 or Older](age-distribution-shiloh-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shiloh-il>
+- [Age Distribution in Shiloh, OH: 25.7% Are 65 or Older](age-distribution-shiloh-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shiloh-oh>
+- [Age Distribution in Shiloh, OH: 18.1% Are 65 or Older](age-distribution-shiloh-oh-3972298.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shiloh-oh-3972298>
+- [Age Distribution in Shiloh, PA: 25.0% Are 65 or Older](age-distribution-shiloh-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shiloh-pa>
+- [Age Distribution in Shindler, SD: 11.4% Are 65 or Older](age-distribution-shindler-sd.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shindler-sd>
+- [Age Distribution in Shiner, TX: 21.0% Are 65 or Older](age-distribution-shiner-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shiner-tx>
+- [Age Distribution in Shingle Springs, CA: 27.8% Are 65 or Older](age-distribution-shingle-springs-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shingle-springs-ca>
+- [Age Distribution in Shinglehouse, PA: 17.7% Are 65 or Older](age-distribution-shinglehouse-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shinglehouse-pa>
+- [Age Distribution in Shingletown, CA: 38.2% Are 65 or Older](age-distribution-shingletown-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shingletown-ca>
+- [Age Distribution in Shinnecock Hills, NY: 30.7% Are 65 or Older](age-distribution-shinnecock-hills-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shinnecock-hills-ny>
+- [Age Distribution in Shinnston, WV: 19.1% Are 65 or Older](age-distribution-shinnston-wv.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shinnston-wv>
+- [Age Distribution in Shiocton, WI: 17.9% Are 65 or Older](age-distribution-shiocton-wi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shiocton-wi>
+- [Age Distribution in Ship Bottom, NJ: 46.3% Are 65 or Older](age-distribution-ship-bottom-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/ship-bottom-nj>
+- [Age Distribution in Shipman, IL: 16.0% Are 65 or Older](age-distribution-shipman-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shipman-il>
+- [Age Distribution in Shippensburg, PA: 21.4% Are 65 or Older](age-distribution-shippensburg-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shippensburg-pa>
+- [Age Distribution in Shippenville, PA: 26.2% Are 65 or Older](age-distribution-shippenville-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shippenville-pa>
+- [Age Distribution in Shipshewana, IN: 26.3% Are 65 or Older](age-distribution-shipshewana-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shipshewana-in>
+- [Age Distribution in Shiremanstown, PA: 17.9% Are 65 or Older](age-distribution-shiremanstown-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shiremanstown-pa>
+- [Age Distribution in Shirley, IN: 13.6% Are 65 or Older](age-distribution-shirley-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shirley-in>
+- [Age Distribution in Shirley, MA: 15.8% Are 65 or Older](age-distribution-shirley-ma.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shirley-ma>
+- [Age Distribution in Shoal Creek, AL: 20.2% Are 65 or Older](age-distribution-shoal-creek-al.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shoal-creek-al>
+- [Age Distribution in Shoals, IN: 23.9% Are 65 or Older](age-distribution-shoals-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shoals-in>
+- [Age Distribution in Shoemakersville, PA: 14.1% Are 65 or Older](age-distribution-shoemakersville-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shoemakersville-pa>
+- [Age Distribution in Shokan, NY: 33.7% Are 65 or Older](age-distribution-shokan-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shokan-ny>
+- [Age Distribution in Shoreacres, TX: 15.4% Are 65 or Older](age-distribution-shoreacres-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shoreacres-tx>
+- [Age Distribution in Shoreham, MI: 20.5% Are 65 or Older](age-distribution-shoreham-mi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shoreham-mi>
+- [Age Distribution in Shoreham, NY: 20.7% Are 65 or Older](age-distribution-shoreham-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shoreham-ny>
+- [Age Distribution in Shorehaven, NY: 13.4% Are 65 or Older](age-distribution-shorehaven-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shorehaven-ny>
+- [Age Distribution in Shorewood Forest, IN: 19.7% Are 65 or Older](age-distribution-shorewood-forest-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shorewood-forest-in>
+- [Age Distribution in Shorewood Hills, WI: 15.3% Are 65 or Older](age-distribution-shorewood-hills-wi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shorewood-hills-wi>
+- [Age Distribution in Shorewood, IL: 22.4% Are 65 or Older](age-distribution-shorewood-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shorewood-il>
+- [Age Distribution in Shorewood, MN: 19.6% Are 65 or Older](age-distribution-shorewood-mn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shorewood-mn>
+- [Age Distribution in Shorewood, WI: 17.4% Are 65 or Older](age-distribution-shorewood-wi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shorewood-wi>
+- [Age Distribution in Short Hills, NJ: 11.7% Are 65 or Older](age-distribution-short-hills-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/short-hills-nj>
+- [Age Distribution in Shortsville, NY: 13.5% Are 65 or Older](age-distribution-shortsville-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shortsville-ny>
+- [Age Distribution in Shoshone, ID: 13.7% Are 65 or Older](age-distribution-shoshone-id.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shoshone-id>
+- [Age Distribution in Shoshoni, WY: 15.2% Are 65 or Older](age-distribution-shoshoni-wy.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shoshoni-wy>
+- [Age Distribution in Show Low, AZ: 27.7% Are 65 or Older](age-distribution-show-low-az.md) — source: <https://www.aptologia.com/us/studies/age-distribution/show-low-az>
+- [Age Distribution in Shreve, OH: 11.9% Are 65 or Older](age-distribution-shreve-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shreve-oh>
+- [Age Distribution in Shrewsbury, MO: 27.9% Are 65 or Older](age-distribution-shrewsbury-mo.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shrewsbury-mo>
+- [Age Distribution in Shrewsbury, NJ: 24.5% Are 65 or Older](age-distribution-shrewsbury-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shrewsbury-nj>
+- [Age Distribution in Shrewsbury, PA: 26.3% Are 65 or Older](age-distribution-shrewsbury-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shrewsbury-pa>
+- [Age Distribution in Shrub Oak, NY: 18.9% Are 65 or Older](age-distribution-shrub-oak-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shrub-oak-ny>
+- [Age Distribution in Shubuta, MS: 17.0% Are 65 or Older](age-distribution-shubuta-ms.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shubuta-ms>
+- [Age Distribution in Shueyville, IA: 19.3% Are 65 or Older](age-distribution-shueyville-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shueyville-ia>
+- [Age Distribution in Shullsburg, WI: 24.4% Are 65 or Older](age-distribution-shullsburg-wi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/shullsburg-wi>
+- [Age Distribution in Sibley, IA: 20.2% Are 65 or Older](age-distribution-sibley-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sibley-ia>
+- [Age Distribution in Sibley, LA: 12.1% Are 65 or Older](age-distribution-sibley-la.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sibley-la>
+- [Age Distribution in Sidney, IA: 26.5% Are 65 or Older](age-distribution-sidney-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sidney-ia>
+- [Age Distribution in Sidney, IL: 17.6% Are 65 or Older](age-distribution-sidney-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sidney-il>
+- [Age Distribution in Sidney, NY: 14.7% Are 65 or Older](age-distribution-sidney-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sidney-ny>
+- [Age Distribution in Sidney, OH: 19.1% Are 65 or Older](age-distribution-sidney-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sidney-oh>
+- [Age Distribution in Sienna, TX: 8.6% Are 65 or Older](age-distribution-sienna-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sienna-tx>
+- [Age Distribution in Sierra Blanca, TX: 12.7% Are 65 or Older](age-distribution-sierra-blanca-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sierra-blanca-tx>
+- [Age Distribution in Sierra Madre, CA: 20.9% Are 65 or Older](age-distribution-sierra-madre-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sierra-madre-ca>
+- [Age Distribution in Sierra View, PA: 14.1% Are 65 or Older](age-distribution-sierra-view-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sierra-view-pa>
+- [Age Distribution in Siesta Acres, TX: 14.9% Are 65 or Older](age-distribution-siesta-acres-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/siesta-acres-tx>
+- [Age Distribution in Siesta Key, FL: 53.6% Are 65 or Older](age-distribution-siesta-key-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/siesta-key-fl>
+- [Age Distribution in Siesta Shores, TX: 13.6% Are 65 or Older](age-distribution-siesta-shores-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/siesta-shores-tx>
+- [Age Distribution in Signal Hill, CA: 12.6% Are 65 or Older](age-distribution-signal-hill-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/signal-hill-ca>
+- [Age Distribution in Signal Mountain, TN: 24.6% Are 65 or Older](age-distribution-signal-mountain-tn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/signal-mountain-tn>
+- [Age Distribution in Silas, AL: 12.9% Are 65 or Older](age-distribution-silas-al.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silas-al>
+- [Age Distribution in Siler City, NC: 11.2% Are 65 or Older](age-distribution-siler-city-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/siler-city-nc>
+- [Age Distribution in Siletz, OR: 20.1% Are 65 or Older](age-distribution-siletz-or.md) — source: <https://www.aptologia.com/us/studies/age-distribution/siletz-or>
+- [Age Distribution in Silkworth, PA: 16.4% Are 65 or Older](age-distribution-silkworth-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silkworth-pa>
+- [Age Distribution in Silo, OK: 22.4% Are 65 or Older](age-distribution-silo-ok.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silo-ok>
+- [Age Distribution in Silsbee, TX: 20.9% Are 65 or Older](age-distribution-silsbee-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silsbee-tx>
+- [Age Distribution in Silt, CO: 7.5% Are 65 or Older](age-distribution-silt-co.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silt-co>
+- [Age Distribution in Silver City, IA: 15.5% Are 65 or Older](age-distribution-silver-city-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silver-city-ia>
+- [Age Distribution in Silver City, NC: 12.3% Are 65 or Older](age-distribution-silver-city-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silver-city-nc>
+- [Age Distribution in Silver Cliff, CO: 27.1% Are 65 or Older](age-distribution-silver-cliff-co.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silver-cliff-co>
+- [Age Distribution in Silver Creek, NY: 11.8% Are 65 or Older](age-distribution-silver-creek-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silver-creek-ny>
+- [Age Distribution in Silver Firs, WA: 9.8% Are 65 or Older](age-distribution-silver-firs-wa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silver-firs-wa>
+- [Age Distribution in Silver Grove, KY: 9.5% Are 65 or Older](age-distribution-silver-grove-ky.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silver-grove-ky>
+- [Age Distribution in Silver Hill, MD: 13.7% Are 65 or Older](age-distribution-silver-hill-md.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silver-hill-md>
+- [Age Distribution in Silver Lake CDP (Cumberland County), NJ](age-distribution-silver-lake-cdp-cumberland-county-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silver-lake-cdp-cumberland-county-nj>
+- [Age Distribution in Silver Lake CDP (Essex County), NJ: 17.3% Are 65 or Older](age-distribution-silver-lake-cdp-essex-county-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silver-lake-cdp-essex-county-nj>
+- [Age Distribution in Silver Lake, FL: 23.7% Are 65 or Older](age-distribution-silver-lake-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silver-lake-fl>
+- [Age Distribution in Silver Lake, IN: 23.3% Are 65 or Older](age-distribution-silver-lake-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silver-lake-in>
+- [Age Distribution in Silver Lake, KS: 25.7% Are 65 or Older](age-distribution-silver-lake-ks.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silver-lake-ks>
+- [Age Distribution in Silver Lake, MN: 21.6% Are 65 or Older](age-distribution-silver-lake-mn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silver-lake-mn>
+- [Age Distribution in Silver Lake, NC: 21.3% Are 65 or Older](age-distribution-silver-lake-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silver-lake-nc>
+- [Age Distribution in Silver Lake, OH: 27.3% Are 65 or Older](age-distribution-silver-lake-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silver-lake-oh>
+- [Age Distribution in Silver Lakes, CA: 16.1% Are 65 or Older](age-distribution-silver-lakes-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silver-lakes-ca>
+- [Age Distribution in Silver Springs, FL: 19.1% Are 65 or Older](age-distribution-silver-springs-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silver-springs-fl>
+- [Age Distribution in Silver Springs, NY: 20.4% Are 65 or Older](age-distribution-silver-springs-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silver-springs-ny>
+- [Age Distribution in Silver Springs Shores East, FL: 16.8% Are 65 or Older](age-distribution-silver-springs-shores-east-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silver-springs-shores-east-fl>
+- [Age Distribution in Silver Springs Shores, FL: 16.4% Are 65 or Older](age-distribution-silver-springs-shores-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silver-springs-shores-fl>
+- [Age Distribution in Silver Summit, UT: 19.2% Are 65 or Older](age-distribution-silver-summit-ut.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silver-summit-ut>
+- [Age Distribution in Silverado, CA: 14.7% Are 65 or Older](age-distribution-silverado-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silverado-ca>
+- [Age Distribution in Silverado Resort, CA: 62.4% Are 65 or Older](age-distribution-silverado-resort-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silverado-resort-ca>
+- [Age Distribution in Silverdale, PA: 17.5% Are 65 or Older](age-distribution-silverdale-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silverdale-pa>
+- [Age Distribution in Silverdale, WA: 20.9% Are 65 or Older](age-distribution-silverdale-wa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silverdale-wa>
+- [Age Distribution in Silverhill, AL: 21.2% Are 65 or Older](age-distribution-silverhill-al.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silverhill-al>
+- [Age Distribution in Silverthorne, CO: 14.3% Are 65 or Older](age-distribution-silverthorne-co.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silverthorne-co>
+- [Age Distribution in Silverton, CO: 17.4% Are 65 or Older](age-distribution-silverton-co.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silverton-co>
+- [Age Distribution in Silverton, ID: 21.3% Are 65 or Older](age-distribution-silverton-id.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silverton-id>
+- [Age Distribution in Silverton, OH: 22.1% Are 65 or Older](age-distribution-silverton-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silverton-oh>
+- [Age Distribution in Silverton, OR: 18.1% Are 65 or Older](age-distribution-silverton-or.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silverton-or>
+- [Age Distribution in Silvis, IL: 29.1% Are 65 or Older](age-distribution-silvis-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/silvis-il>
+- [Age Distribution in Simmesport, LA: 19.6% Are 65 or Older](age-distribution-simmesport-la.md) — source: <https://www.aptologia.com/us/studies/age-distribution/simmesport-la>
+- [Age Distribution in Simonton Lake, IN: 22.4% Are 65 or Older](age-distribution-simonton-lake-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/simonton-lake-in>
+- [Age Distribution in Simonton, TX: 12.0% Are 65 or Older](age-distribution-simonton-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/simonton-tx>
+- [Age Distribution in Simpson, PA: 14.7% Are 65 or Older](age-distribution-simpson-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/simpson-pa>
+- [Age Distribution in Simpsonville, KY: 15.4% Are 65 or Older](age-distribution-simpsonville-ky.md) — source: <https://www.aptologia.com/us/studies/age-distribution/simpsonville-ky>
+- [Age Distribution in Sims, NC: 10.5% Are 65 or Older](age-distribution-sims-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sims-nc>
+- [Age Distribution in Simsboro, LA: 20.0% Are 65 or Older](age-distribution-simsboro-la.md) — source: <https://www.aptologia.com/us/studies/age-distribution/simsboro-la>
+- [Age Distribution in Sinclairville, NY: 26.8% Are 65 or Older](age-distribution-sinclairville-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sinclairville-ny>
+- [Age Distribution in Singac, NJ: 13.3% Are 65 or Older](age-distribution-singac-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/singac-nj>
+- [Age Distribution in Sinking Spring, PA: 17.4% Are 65 or Older](age-distribution-sinking-spring-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sinking-spring-pa>
+- [Age Distribution in Sinton, TX: 13.5% Are 65 or Older](age-distribution-sinton-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sinton-tx>
+- [Age Distribution in Sioux Rapids, IA: 30.7% Are 65 or Older](age-distribution-sioux-rapids-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sioux-rapids-ia>
+- [Age Distribution in Siracusaville, LA: 37.1% Are 65 or Older](age-distribution-siracusaville-la.md) — source: <https://www.aptologia.com/us/studies/age-distribution/siracusaville-la>
+- [Age Distribution in Siren, WI: 31.6% Are 65 or Older](age-distribution-siren-wi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/siren-wi>
+- [Age Distribution in Sisco Heights, WA: 17.9% Are 65 or Older](age-distribution-sisco-heights-wa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sisco-heights-wa>
+- [Age Distribution in Sistersville, WV: 16.7% Are 65 or Older](age-distribution-sistersville-wv.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sistersville-wv>
+- [Age Distribution in Six Mile Run, NJ: 15.6% Are 65 or Older](age-distribution-six-mile-run-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/six-mile-run-nj>
+- [Age Distribution in Six Mile, SC: 17.8% Are 65 or Older](age-distribution-six-mile-sc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/six-mile-sc>
+- [Age Distribution in Six Shooter Canyon, AZ: 39.3% Are 65 or Older](age-distribution-six-shooter-canyon-az.md) — source: <https://www.aptologia.com/us/studies/age-distribution/six-shooter-canyon-az>
+- [Age Distribution in Sixteen Mile Stand, OH: 22.7% Are 65 or Older](age-distribution-sixteen-mile-stand-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sixteen-mile-stand-oh>
+- [Age Distribution in Skagway, AK: 15.3% Are 65 or Older](age-distribution-skagway-ak.md) — source: <https://www.aptologia.com/us/studies/age-distribution/skagway-ak>
+- [Age Distribution in Skidmore, TX: 19.1% Are 65 or Older](age-distribution-skidmore-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/skidmore-tx>
+- [Age Distribution in Skidway Lake, MI: 19.4% Are 65 or Older](age-distribution-skidway-lake-mi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/skidway-lake-mi>
+- [Age Distribution in Skippack, PA: 19.0% Are 65 or Older](age-distribution-skippack-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/skippack-pa>
+- [Age Distribution in Skippers Corner, NC: 18.0% Are 65 or Older](age-distribution-skippers-corner-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/skippers-corner-nc>
+- [Age Distribution in Skokomish, WA: 17.0% Are 65 or Older](age-distribution-skokomish-wa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/skokomish-wa>
+- [Age Distribution in Sky Lake, FL: 19.2% Are 65 or Older](age-distribution-sky-lake-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sky-lake-fl>
+- [Age Distribution in Sky Valley, CA: 31.5% Are 65 or Older](age-distribution-sky-valley-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sky-valley-ca>
+- [Age Distribution in Sky Valley, GA: 51.2% Are 65 or Older](age-distribution-sky-valley-ga.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sky-valley-ga>
+- [Age Distribution in Skyland Estates, VA: 32.9% Are 65 or Older](age-distribution-skyland-estates-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/skyland-estates-va>
+- [Age Distribution in Skyline Acres, OH: 20.0% Are 65 or Older](age-distribution-skyline-acres-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/skyline-acres-oh>
+- [Age Distribution in Skyline, AL: 26.6% Are 65 or Older](age-distribution-skyline-al.md) — source: <https://www.aptologia.com/us/studies/age-distribution/skyline-al>
+- [Age Distribution in Skyline-Ganipa, NM: 25.0% Are 65 or Older](age-distribution-skyline-ganipa-nm.md) — source: <https://www.aptologia.com/us/studies/age-distribution/skyline-ganipa-nm>
+- [Age Distribution in Slater, IA: 13.9% Are 65 or Older](age-distribution-slater-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/slater-ia>
+- [Age Distribution in Slater-Marietta, SC: 13.0% Are 65 or Older](age-distribution-slater-marietta-sc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/slater-marietta-sc>
+- [Age Distribution in Slater, MO: 17.9% Are 65 or Older](age-distribution-slater-mo.md) — source: <https://www.aptologia.com/us/studies/age-distribution/slater-mo>
+- [Age Distribution in Slatington, PA: 14.5% Are 65 or Older](age-distribution-slatington-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/slatington-pa>
+- [Age Distribution in Slaton, TX: 12.1% Are 65 or Older](age-distribution-slaton-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/slaton-tx>
+- [Age Distribution in Slaughterville, OK: 19.6% Are 65 or Older](age-distribution-slaughterville-ok.md) — source: <https://www.aptologia.com/us/studies/age-distribution/slaughterville-ok>
+- [Age Distribution in Slayton, MN: 25.3% Are 65 or Older](age-distribution-slayton-mn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/slayton-mn>
+- [Age Distribution in Sleepy Eye, MN: 21.7% Are 65 or Older](age-distribution-sleepy-eye-mn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sleepy-eye-mn>
+- [Age Distribution in Sleepy Hollow, CA: 25.7% Are 65 or Older](age-distribution-sleepy-hollow-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sleepy-hollow-ca>
+- [Age Distribution in Sleepy Hollow, IL: 22.4% Are 65 or Older](age-distribution-sleepy-hollow-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sleepy-hollow-il>
+- [Age Distribution in Sleepy Hollow Lake, NY: 24.7% Are 65 or Older](age-distribution-sleepy-hollow-lake-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sleepy-hollow-lake-ny>
+- [Age Distribution in Sleepy Hollow, NY: 15.8% Are 65 or Older](age-distribution-sleepy-hollow-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sleepy-hollow-ny>
+- [Age Distribution in Sligo, PA: 17.8% Are 65 or Older](age-distribution-sligo-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sligo-pa>
+- [Age Distribution in Slinger, WI: 17.1% Are 65 or Older](age-distribution-slinger-wi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/slinger-wi>
+- [Age Distribution in Slippery Rock, PA: 7.9% Are 65 or Older](age-distribution-slippery-rock-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/slippery-rock-pa>
+- [Age Distribution in Sloan, IA: 20.1% Are 65 or Older](age-distribution-sloan-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sloan-ia>
+- [Age Distribution in Sloan, NY: 12.8% Are 65 or Older](age-distribution-sloan-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sloan-ny>
+- [Age Distribution in Sloatsburg, NY: 14.8% Are 65 or Older](age-distribution-sloatsburg-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sloatsburg-ny>
+- [Age Distribution in Slocomb, AL: 17.0% Are 65 or Older](age-distribution-slocomb-al.md) — source: <https://www.aptologia.com/us/studies/age-distribution/slocomb-al>
+- [Age Distribution in Slovan, PA: 32.1% Are 65 or Older](age-distribution-slovan-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/slovan-pa>
+- [Age Distribution in Smackover, AR: 21.5% Are 65 or Older](age-distribution-smackover-ar.md) — source: <https://www.aptologia.com/us/studies/age-distribution/smackover-ar>
+- [Age Distribution in Smallwood, NY: 37.8% Are 65 or Older](age-distribution-smallwood-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/smallwood-ny>
+- [Age Distribution in Smelterville, ID: 32.9% Are 65 or Older](age-distribution-smelterville-id.md) — source: <https://www.aptologia.com/us/studies/age-distribution/smelterville-id>
+- [Age Distribution in Smethport, PA: 25.9% Are 65 or Older](age-distribution-smethport-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/smethport-pa>
+- [Age Distribution in Smiley, TX: 17.3% Are 65 or Older](age-distribution-smiley-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/smiley-tx>
+- [Age Distribution in Smith Corner, CA: 12.1% Are 65 or Older](age-distribution-smith-corner-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/smith-corner-ca>
+- [Age Distribution in Smith Mills, MA: 21.2% Are 65 or Older](age-distribution-smith-mills-ma.md) — source: <https://www.aptologia.com/us/studies/age-distribution/smith-mills-ma>
+- [Age Distribution in Smith River, CA: 11.9% Are 65 or Older](age-distribution-smith-river-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/smith-river-ca>
+- [Age Distribution in Smithers, WV: 36.0% Are 65 or Older](age-distribution-smithers-wv.md) — source: <https://www.aptologia.com/us/studies/age-distribution/smithers-wv>
+- [Age Distribution in Smithfield, NC: 20.4% Are 65 or Older](age-distribution-smithfield-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/smithfield-nc>
+- [Age Distribution in Smithfield, PA: 18.7% Are 65 or Older](age-distribution-smithfield-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/smithfield-pa>
+- [Age Distribution in Smithfield, VA: 18.6% Are 65 or Older](age-distribution-smithfield-va.md) — source: <https://www.aptologia.com/us/studies/age-distribution/smithfield-va>
+- [Age Distribution in Smiths Grove, KY: 26.5% Are 65 or Older](age-distribution-smiths-grove-ky.md) — source: <https://www.aptologia.com/us/studies/age-distribution/smiths-grove-ky>
+- [Age Distribution in Smiths Station, AL: 13.5% Are 65 or Older](age-distribution-smiths-station-al.md) — source: <https://www.aptologia.com/us/studies/age-distribution/smiths-station-al>
+- [Age Distribution in Smithsburg, MD: 11.3% Are 65 or Older](age-distribution-smithsburg-md.md) — source: <https://www.aptologia.com/us/studies/age-distribution/smithsburg-md>
+- [Age Distribution in Smithton, IL: 26.7% Are 65 or Older](age-distribution-smithton-il.md) — source: <https://www.aptologia.com/us/studies/age-distribution/smithton-il>
+- [Age Distribution in Smithton, MO: 7.3% Are 65 or Older](age-distribution-smithton-mo.md) — source: <https://www.aptologia.com/us/studies/age-distribution/smithton-mo>
+- [Age Distribution in Smithtown, NY: 19.0% Are 65 or Older](age-distribution-smithtown-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/smithtown-ny>
+- [Age Distribution in Smithville, MO: 15.4% Are 65 or Older](age-distribution-smithville-mo.md) — source: <https://www.aptologia.com/us/studies/age-distribution/smithville-mo>
+- [Age Distribution in Smithville, MS: 25.6% Are 65 or Older](age-distribution-smithville-ms.md) — source: <https://www.aptologia.com/us/studies/age-distribution/smithville-ms>
+- [Age Distribution in Smithville, NJ: 29.3% Are 65 or Older](age-distribution-smithville-nj.md) — source: <https://www.aptologia.com/us/studies/age-distribution/smithville-nj>
+- [Age Distribution in Smithville, OH: 24.7% Are 65 or Older](age-distribution-smithville-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/smithville-oh>
+- [Age Distribution in Smithville-Sanders, IN: 17.0% Are 65 or Older](age-distribution-smithville-sanders-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/smithville-sanders-in>
+- [Age Distribution in Smithville, TN: 16.2% Are 65 or Older](age-distribution-smithville-tn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/smithville-tn>
+- [Age Distribution in Smithville, TX: 22.8% Are 65 or Older](age-distribution-smithville-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/smithville-tx>
+- [Age Distribution in Smock, PA: 17.9% Are 65 or Older](age-distribution-smock-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/smock-pa>
+- [Age Distribution in Smoke Rise, AL: 16.5% Are 65 or Older](age-distribution-smoke-rise-al.md) — source: <https://www.aptologia.com/us/studies/age-distribution/smoke-rise-al>
+- [Age Distribution in Smoot, WY: 3.3% Are 65 or Older](age-distribution-smoot-wy.md) — source: <https://www.aptologia.com/us/studies/age-distribution/smoot-wy>
+- [Age Distribution in Snead, AL: 17.7% Are 65 or Older](age-distribution-snead-al.md) — source: <https://www.aptologia.com/us/studies/age-distribution/snead-al>
+- [Age Distribution in Sneads Ferry, NC: 19.7% Are 65 or Older](age-distribution-sneads-ferry-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sneads-ferry-nc>
+- [Age Distribution in Sneads, FL: 17.1% Are 65 or Older](age-distribution-sneads-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sneads-fl>
+- [Age Distribution in Sneedville, TN: 15.8% Are 65 or Older](age-distribution-sneedville-tn.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sneedville-tn>
+- [Age Distribution in Snohomish, WA: 20.1% Are 65 or Older](age-distribution-snohomish-wa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/snohomish-wa>
+- [Age Distribution in Snook, TX: 14.1% Are 65 or Older](age-distribution-snook-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/snook-tx>
+- [Age Distribution in Snow Hill, MD: 16.3% Are 65 or Older](age-distribution-snow-hill-md.md) — source: <https://www.aptologia.com/us/studies/age-distribution/snow-hill-md>
+- [Age Distribution in Snow Hill, NC: 16.9% Are 65 or Older](age-distribution-snow-hill-nc.md) — source: <https://www.aptologia.com/us/studies/age-distribution/snow-hill-nc>
+- [Age Distribution in Snow Lake, IN: 37.4% Are 65 or Older](age-distribution-snow-lake-in.md) — source: <https://www.aptologia.com/us/studies/age-distribution/snow-lake-in>
+- [Age Distribution in Snow Shoe, PA: 17.2% Are 65 or Older](age-distribution-snow-shoe-pa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/snow-shoe-pa>
+- [Age Distribution in Snowflake, AZ: 14.9% Are 65 or Older](age-distribution-snowflake-az.md) — source: <https://www.aptologia.com/us/studies/age-distribution/snowflake-az>
+- [Age Distribution in Snyder, OK: 17.8% Are 65 or Older](age-distribution-snyder-ok.md) — source: <https://www.aptologia.com/us/studies/age-distribution/snyder-ok>
+- [Age Distribution in Snyder, TX: 15.9% Are 65 or Older](age-distribution-snyder-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/snyder-tx>
+- [Age Distribution in Snyderville, UT: 14.2% Are 65 or Older](age-distribution-snyderville-ut.md) — source: <https://www.aptologia.com/us/studies/age-distribution/snyderville-ut>
+- [Age Distribution in So-Hi, AZ: 37.3% Are 65 or Older](age-distribution-so-hi-az.md) — source: <https://www.aptologia.com/us/studies/age-distribution/so-hi-az>
+- [Age Distribution in Soap Lake, WA: 21.4% Are 65 or Older](age-distribution-soap-lake-wa.md) — source: <https://www.aptologia.com/us/studies/age-distribution/soap-lake-wa>
+- [Age Distribution in Social Circle, GA: 15.0% Are 65 or Older](age-distribution-social-circle-ga.md) — source: <https://www.aptologia.com/us/studies/age-distribution/social-circle-ga>
+- [Age Distribution in Socorro, TX: 12.0% Are 65 or Older](age-distribution-socorro-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/socorro-tx>
+- [Age Distribution in Soda Bay, CA: 27.7% Are 65 or Older](age-distribution-soda-bay-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/soda-bay-ca>
+- [Age Distribution in Sodus, NY: 21.5% Are 65 or Older](age-distribution-sodus-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sodus-ny>
+- [Age Distribution in Sodus Point, NY: 25.6% Are 65 or Older](age-distribution-sodus-point-ny.md) — source: <https://www.aptologia.com/us/studies/age-distribution/sodus-point-ny>
+- [Age Distribution in Solana Beach, CA: 26.7% Are 65 or Older](age-distribution-solana-beach-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/solana-beach-ca>
+- [Age Distribution in Solana, FL: 15.8% Are 65 or Older](age-distribution-solana-fl.md) — source: <https://www.aptologia.com/us/studies/age-distribution/solana-fl>
+- [Age Distribution in Soldiers Grove, WI: 24.5% Are 65 or Older](age-distribution-soldiers-grove-wi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/soldiers-grove-wi>
+- [Age Distribution in Soledad, CA: 6.1% Are 65 or Older](age-distribution-soledad-ca.md) — source: <https://www.aptologia.com/us/studies/age-distribution/soledad-ca>
+- [Age Distribution in Solis, TX: 4.5% Are 65 or Older](age-distribution-solis-tx.md) — source: <https://www.aptologia.com/us/studies/age-distribution/solis-tx>
+- [Age Distribution in Solomon, KS: 19.7% Are 65 or Older](age-distribution-solomon-ks.md) — source: <https://www.aptologia.com/us/studies/age-distribution/solomon-ks>
+- [Age Distribution in Solon, IA: 14.9% Are 65 or Older](age-distribution-solon-ia.md) — source: <https://www.aptologia.com/us/studies/age-distribution/solon-ia>
+- [Age Distribution in Solon, OH: 22.4% Are 65 or Older](age-distribution-solon-oh.md) — source: <https://www.aptologia.com/us/studies/age-distribution/solon-oh>
+- [Age Distribution in Solon Springs, WI: 19.9% Are 65 or Older](age-distribution-solon-springs-wi.md) — source: <https://www.aptologia.com/us/studies/age-distribution/solon-springs-wi>
