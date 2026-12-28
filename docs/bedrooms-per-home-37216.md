@@ -1,0 +1,112 @@
+---
+title: "Bedrooms per Home in ZIP Code 37216 (Nashville, TN)"
+description: "In ZIP Code 37216 (Nashville, TN), 13.6% of homes have four or more bedrooms. That is 8.9 percentage points below the U.S. share (22.5%). It also stan"
+---
+
+# Bedrooms per Home in ZIP Code 37216 (Nashville, TN)
+
+In ZIP Code 37216 (Nashville, TN), 13.6% of homes have four or more bedrooms. That is 8.9 percentage points below the U.S. share (22.5%). It also stands ou
+
+In ZIP Code 37216 (Nashville, TN), 13.6% of homes have four or more bedrooms. That is 8.9 percentage points below the U.S. share (22.5%). It also stands out…
+
+In ZIP Code 37216 (Nashville, TN), 13.6% of homes have four or more bedrooms. That is 8.9 percentage points below the U.S. share (22.5%).
+
+It also stands out on “2 bedrooms”: 36.0%, against 25.0% nationwide.
+
+ZIP 37216 has the 158th lowest share of 531 Tennessee ZIP codes.
+
+## How it compares
+
+ZIP 37216 13.6% Davidson County 16.0% Tennessee 20.4% United States 22.5%
+
+## The full picture in ZIP 37216
+
+The dark line marks the U.S. share.
+
+Studio 3.1% 1 bedroom 7.8% 2 bedrooms 36.0% 3 bedrooms 39.5% 4 bedrooms 12.2% 5 or more 1.4% Group Homes Share Tennessee U.S.
+
+Studio 308 3.1% 1.7% 2.9%
+
+1 bedroom 772 7.8% 8.2% 10.9%
+
+2 bedrooms 3,558 36.0% 24.5% 25.0%
+
+3 bedrooms 3,903 39.5% 45.2% 38.7%
+
+4 bedrooms 1,201 12.2% 16.1% 17.5%
+
+5 or more 139 1.4% 4.3% 4.9%
+
+## Where ZIP 37216 falls among Tennessee ZIP codes
+
+Each bar counts Tennessee ZIP codes. The purple bar is where ZIP 37216 falls. The ends group the lowest and highest 1%.
+
+## ZIP 37216 breaks a Tennessee pattern
+
+Across 532 Tennessee ZIP codes with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with four or more bedrooms (correlation 0.72). ZIP 37216's median household income is $86,701. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 24.2%. It is 13.6%, much lower than expected.
+
+↑ Share of homes with four or more bedrooms (2.1% to 58.1%) Median household income ($28,708 to $155,863) → Each dot is one of the Tennessee ZIP codes; 178 of 532 are drawn. The purple dot is ZIP 37216. Two things moving together does not mean one causes the other.
+
+## ZIP 37216's statistical twins
+
+We compared ZIP 37216 with 536 other Tennessee ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 37214.
+
+ZIP code Residents Share of homes with four or more bedrooms
+
+ZIP 37216 19,038 13.6%
+
+ZIP 37214 29,805 10.4%
+
+ZIP 37209 37,817 12.8%
+
+ZIP 37076 39,017 15.8%
+
+ZIP 37206 28,545 16.0%
+
+ZIP 37923 30,131 21.9%
+
+## What else is unusual about ZIP 37216
+
+Measure ZIP 37216 Against U.S. ZIP codes
+
+Share of remote workers aged 25 to 44 74.6% higher than about 99%
+
+Share of homeowners with no mortgage 22.8% lower than about 98%
+
+Share of residents who came from another state 8.6% higher than about 98%
+
+Share of workers who work from home 29.3% higher than about 96%
+
+Share of workers in management, science and arts 63.1% higher than about 95%
+
+## Highest and lowest in Davidson County
+
+ZIP code Share of homes with four or more bedrooms
+
+ZIP 37220 53.0%
+
+ZIP 37215 39.2%
+
+ZIP 37205 37.1%
+
+ZIP 37189 28.1%
+
+ZIP 37221 26.0%
+
+ZIP 37208 7.2%
+
+ZIP 37203 4.5%
+
+ZIP 37201 2.1%
+
+ZIP 37219 0.0%
+
+ZIP 37228 0.0%
+
+27 ZIP codes in Davidson County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/37216](https://www.aptologia.com/us/studies/bedrooms-per-home/37216)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
