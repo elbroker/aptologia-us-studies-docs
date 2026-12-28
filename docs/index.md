@@ -175596,3 +175596,989 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Bedrooms per Home in ZIP Code 28203 (Charlotte, NC)](bedrooms-per-home-28203.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28203>
 - [Bedrooms per Home in ZIP Code 28204 (Charlotte, NC)](bedrooms-per-home-28204.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28204>
 - [Bedrooms per Home in ZIP Code 28206 (Charlotte, NC)](bedrooms-per-home-28206.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28206>
+- [Bedrooms per Home in ZIP Code 28207 (Charlotte, NC)](bedrooms-per-home-28207.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28207>
+- [Bedrooms per Home in ZIP Code 28209 (Charlotte, NC)](bedrooms-per-home-28209.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28209>
+- [Bedrooms per Home in ZIP Code 28211 (Charlotte, NC)](bedrooms-per-home-28211.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28211>
+- [Bedrooms per Home in ZIP Code 28217 (Charlotte, NC)](bedrooms-per-home-28217.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28217>
+- [Bedrooms per Home in ZIP Code 28270 (Charlotte, NC)](bedrooms-per-home-28270.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28270>
+- [Bedrooms per Home in ZIP Code 28278 (Charlotte, NC)](bedrooms-per-home-28278.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28278>
+- [Bedrooms per Home in ZIP Code 28301 (Fayetteville, NC)](bedrooms-per-home-28301.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28301>
+- [Bedrooms per Home in ZIP Code 28303 (Fayetteville, NC)](bedrooms-per-home-28303.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28303>
+- [Bedrooms per Home in ZIP Code 28304 (Fayetteville, NC)](bedrooms-per-home-28304.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28304>
+- [Bedrooms per Home in ZIP Code 28305 (Fayetteville, NC)](bedrooms-per-home-28305.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28305>
+- [Bedrooms per Home in ZIP Code 28307 (Fort Bragg, NC)](bedrooms-per-home-28307.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28307>
+- [Bedrooms per Home in ZIP Code 28311 (Fayetteville, NC)](bedrooms-per-home-28311.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28311>
+- [Bedrooms per Home in ZIP Code 28312 (Fayetteville, NC)](bedrooms-per-home-28312.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28312>
+- [Bedrooms per Home in ZIP Code 28315 (Aberdeen, NC)](bedrooms-per-home-28315.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28315>
+- [Bedrooms per Home in ZIP Code 28318 (Autryville, NC)](bedrooms-per-home-28318.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28318>
+- [Bedrooms per Home in ZIP Code 28320 (Bladenboro, NC)](bedrooms-per-home-28320.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28320>
+- [Bedrooms per Home in ZIP Code 28323 (Bunnlevel, NC)](bedrooms-per-home-28323.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28323>
+- [Bedrooms per Home in ZIP Code 28326 (Cameron, NC)](bedrooms-per-home-28326.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28326>
+- [Bedrooms per Home in ZIP Code 28327 (Carthage, NC)](bedrooms-per-home-28327.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28327>
+- [Bedrooms per Home in ZIP Code 28328 (Clinton, NC)](bedrooms-per-home-28328.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28328>
+- [Bedrooms per Home in ZIP Code 28333 (Dudley, NC)](bedrooms-per-home-28333.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28333>
+- [Bedrooms per Home in ZIP Code 28334 (Dunn, NC): 11.9% Have 4 or More Bedrooms](bedrooms-per-home-28334.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28334>
+- [Bedrooms per Home in ZIP Code 28337 (Elizabethtown, NC)](bedrooms-per-home-28337.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28337>
+- [Bedrooms per Home in ZIP Code 28338 (Ellerbe, NC)](bedrooms-per-home-28338.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28338>
+- [Bedrooms per Home in ZIP Code 28339 (Erwin, NC): 11.9% Have 4 or More Bedrooms](bedrooms-per-home-28339.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28339>
+- [Bedrooms per Home in ZIP Code 28340 (Fairmont, NC)](bedrooms-per-home-28340.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28340>
+- [Bedrooms per Home in ZIP Code 28341 (Faison, NC)](bedrooms-per-home-28341.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28341>
+- [Bedrooms per Home in ZIP Code 28343 (Gibson, NC): 6.1% Have 4 or More Bedrooms](bedrooms-per-home-28343.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28343>
+- [Bedrooms per Home in ZIP Code 28344 (Godwin, NC)](bedrooms-per-home-28344.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28344>
+- [Bedrooms per Home in ZIP Code 28345 (Hamlet, NC)](bedrooms-per-home-28345.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28345>
+- [Bedrooms per Home in ZIP Code 28347 (Hoffman, NC)](bedrooms-per-home-28347.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28347>
+- [Bedrooms per Home in ZIP Code 28348 (Hope Mills, NC)](bedrooms-per-home-28348.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28348>
+- [Bedrooms per Home in ZIP Code 28349 (Kenansville, NC)](bedrooms-per-home-28349.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28349>
+- [Bedrooms per Home in ZIP Code 28351 (Laurel Hill, NC)](bedrooms-per-home-28351.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28351>
+- [Bedrooms per Home in ZIP Code 28352 (Laurinburg, NC)](bedrooms-per-home-28352.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28352>
+- [Bedrooms per Home in ZIP Code 28356 (Linden, NC)](bedrooms-per-home-28356.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28356>
+- [Bedrooms per Home in ZIP Code 28357 (Lumber Bridge, NC)](bedrooms-per-home-28357.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28357>
+- [Bedrooms per Home in ZIP Code 28358 (Lumberton, NC)](bedrooms-per-home-28358.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28358>
+- [Bedrooms per Home in ZIP Code 28360 (Lumberton, NC)](bedrooms-per-home-28360.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28360>
+- [Bedrooms per Home in ZIP Code 28364 (Maxton, NC)](bedrooms-per-home-28364.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28364>
+- [Bedrooms per Home in ZIP Code 28365 (Mount Olive, NC)](bedrooms-per-home-28365.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28365>
+- [Bedrooms per Home in ZIP Code 28366 (Newton Grove, NC)](bedrooms-per-home-28366.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28366>
+- [Bedrooms per Home in ZIP Code 28369 (Orrum, NC): 20.0% Have 4 or More Bedrooms](bedrooms-per-home-28369.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28369>
+- [Bedrooms per Home in ZIP Code 28371 (Parkton, NC)](bedrooms-per-home-28371.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28371>
+- [Bedrooms per Home in ZIP Code 28372 (Pembroke, NC)](bedrooms-per-home-28372.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28372>
+- [Bedrooms per Home in ZIP Code 28373 (Pinebluff, NC)](bedrooms-per-home-28373.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28373>
+- [Bedrooms per Home in ZIP Code 28374 (Pinehurst, NC)](bedrooms-per-home-28374.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28374>
+- [Bedrooms per Home in ZIP Code 28377 (Red Springs, NC)](bedrooms-per-home-28377.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28377>
+- [Bedrooms per Home in ZIP Code 28379 (Rockingham, NC)](bedrooms-per-home-28379.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28379>
+- [Bedrooms per Home in ZIP Code 28382 (Roseboro, NC)](bedrooms-per-home-28382.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28382>
+- [Bedrooms per Home in ZIP Code 28383 (Rowland, NC)](bedrooms-per-home-28383.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28383>
+- [Bedrooms per Home in ZIP Code 28384 (Saint Pauls, NC)](bedrooms-per-home-28384.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28384>
+- [Bedrooms per Home in ZIP Code 28385 (Salemburg, NC)](bedrooms-per-home-28385.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28385>
+- [Bedrooms per Home in ZIP Code 28386 (Shannon, NC)](bedrooms-per-home-28386.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28386>
+- [Bedrooms per Home in ZIP Code 28387 (Southern Pines, NC)](bedrooms-per-home-28387.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28387>
+- [Bedrooms per Home in ZIP Code 28390 (Spring Lake, NC)](bedrooms-per-home-28390.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28390>
+- [Bedrooms per Home in ZIP Code 28391 (Stedman, NC)](bedrooms-per-home-28391.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28391>
+- [Bedrooms per Home in ZIP Code 28392 (Tar Heel, NC)](bedrooms-per-home-28392.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28392>
+- [Bedrooms per Home in ZIP Code 28393 (Turkey, NC)](bedrooms-per-home-28393.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28393>
+- [Bedrooms per Home in ZIP Code 28394 (Vass, NC): 28.6% Have 4 or More Bedrooms](bedrooms-per-home-28394.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28394>
+- [Bedrooms per Home in ZIP Code 28395 (Wade, NC): 32.0% Have 4 or More Bedrooms](bedrooms-per-home-28395.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28395>
+- [Bedrooms per Home in ZIP Code 28396 (Wagram, NC)](bedrooms-per-home-28396.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28396>
+- [Bedrooms per Home in ZIP Code 28398 (Warsaw, NC): 8.2% Have 4 or More Bedrooms](bedrooms-per-home-28398.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28398>
+- [Bedrooms per Home in ZIP Code 28399 (White Oak, NC)](bedrooms-per-home-28399.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28399>
+- [Bedrooms per Home in ZIP Code 28401 (Wilmington, NC)](bedrooms-per-home-28401.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28401>
+- [Bedrooms per Home in ZIP Code 28405 (Wilmington, NC)](bedrooms-per-home-28405.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28405>
+- [Bedrooms per Home in ZIP Code 28409 (Wilmington, NC)](bedrooms-per-home-28409.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28409>
+- [Bedrooms per Home in ZIP Code 28411 (Wilmington, NC)](bedrooms-per-home-28411.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28411>
+- [Bedrooms per Home in ZIP Code 28420 (Ash, NC): 8.6% Have 4 or More Bedrooms](bedrooms-per-home-28420.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28420>
+- [Bedrooms per Home in ZIP Code 28421 (Atkinson, NC)](bedrooms-per-home-28421.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28421>
+- [Bedrooms per Home in ZIP Code 28422 (Bolivia, NC)](bedrooms-per-home-28422.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28422>
+- [Bedrooms per Home in ZIP Code 28423 (Bolton, NC)](bedrooms-per-home-28423.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28423>
+- [Bedrooms per Home in ZIP Code 28425 (Burgaw, NC)](bedrooms-per-home-28425.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28425>
+- [Bedrooms per Home in ZIP Code 28428 (Carolina Beach, NC)](bedrooms-per-home-28428.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28428>
+- [Bedrooms per Home in ZIP Code 28429 (Castle Hayne, NC)](bedrooms-per-home-28429.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28429>
+- [Bedrooms per Home in ZIP Code 28430 (Cerro Gordo, NC)](bedrooms-per-home-28430.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28430>
+- [Bedrooms per Home in ZIP Code 28431 (Chadbourn, NC)](bedrooms-per-home-28431.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28431>
+- [Bedrooms per Home in ZIP Code 28432 (Clarendon, NC)](bedrooms-per-home-28432.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28432>
+- [Bedrooms per Home in ZIP Code 28433 (Clarkton, NC)](bedrooms-per-home-28433.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28433>
+- [Bedrooms per Home in ZIP Code 28435 (Currie, NC): 9.9% Have 4 or More Bedrooms](bedrooms-per-home-28435.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28435>
+- [Bedrooms per Home in ZIP Code 28436 (Delco, NC): 13.5% Have 4 or More Bedrooms](bedrooms-per-home-28436.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28436>
+- [Bedrooms per Home in ZIP Code 28438 (Evergreen, NC)](bedrooms-per-home-28438.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28438>
+- [Bedrooms per Home in ZIP Code 28439 (Fair Bluff, NC)](bedrooms-per-home-28439.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28439>
+- [Bedrooms per Home in ZIP Code 28441 (Garland, NC)](bedrooms-per-home-28441.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28441>
+- [Bedrooms per Home in ZIP Code 28442 (Hallsboro, NC)](bedrooms-per-home-28442.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28442>
+- [Bedrooms per Home in ZIP Code 28443 (Hampstead, NC)](bedrooms-per-home-28443.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28443>
+- [Bedrooms per Home in ZIP Code 28444 (Harrells, NC)](bedrooms-per-home-28444.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28444>
+- [Bedrooms per Home in ZIP Code 28445 (Holly Ridge, NC)](bedrooms-per-home-28445.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28445>
+- [Bedrooms per Home in ZIP Code 28447 (Ivanhoe, NC)](bedrooms-per-home-28447.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28447>
+- [Bedrooms per Home in ZIP Code 28449 (Kure Beach, NC)](bedrooms-per-home-28449.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28449>
+- [Bedrooms per Home in ZIP Code 28450 (Lake Waccamaw, NC)](bedrooms-per-home-28450.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28450>
+- [Bedrooms per Home in ZIP Code 28453 (Magnolia, NC)](bedrooms-per-home-28453.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28453>
+- [Bedrooms per Home in ZIP Code 28454 (Maple Hill, NC)](bedrooms-per-home-28454.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28454>
+- [Bedrooms per Home in ZIP Code 28455 (Nakina, NC)](bedrooms-per-home-28455.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28455>
+- [Bedrooms per Home in ZIP Code 28456 (Riegelwood, NC)](bedrooms-per-home-28456.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28456>
+- [Bedrooms per Home in ZIP Code 28457 (Rocky Point, NC)](bedrooms-per-home-28457.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28457>
+- [Bedrooms per Home in ZIP Code 28458 (Rose Hill, NC)](bedrooms-per-home-28458.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28458>
+- [Bedrooms per Home in ZIP Code 28460 (Sneads Ferry, NC)](bedrooms-per-home-28460.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28460>
+- [Bedrooms per Home in ZIP Code 28461 (Southport, NC)](bedrooms-per-home-28461.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28461>
+- [Bedrooms per Home in ZIP Code 28462 (Supply, NC)](bedrooms-per-home-28462.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28462>
+- [Bedrooms per Home in ZIP Code 28463 (Tabor City, NC)](bedrooms-per-home-28463.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28463>
+- [Bedrooms per Home in ZIP Code 28464 (Teachey, NC)](bedrooms-per-home-28464.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28464>
+- [Bedrooms per Home in ZIP Code 28465 (Oak Island, NC)](bedrooms-per-home-28465.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28465>
+- [Bedrooms per Home in ZIP Code 28466 (Wallace, NC)](bedrooms-per-home-28466.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28466>
+- [Bedrooms per Home in ZIP Code 28467 (Calabash, NC)](bedrooms-per-home-28467.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28467>
+- [Bedrooms per Home in ZIP Code 28468 (Sunset Beach, NC)](bedrooms-per-home-28468.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28468>
+- [Bedrooms per Home in ZIP Code 28469 (Ocean Isle Beach, NC)](bedrooms-per-home-28469.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28469>
+- [Bedrooms per Home in ZIP Code 28470 (Shallotte, NC)](bedrooms-per-home-28470.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28470>
+- [Bedrooms per Home in ZIP Code 28472 (Whiteville, NC)](bedrooms-per-home-28472.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28472>
+- [Bedrooms per Home in ZIP Code 28478 (Willard, NC)](bedrooms-per-home-28478.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28478>
+- [Bedrooms per Home in ZIP Code 28479 (Winnabow, NC)](bedrooms-per-home-28479.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28479>
+- [Bedrooms per Home in ZIP Code 28480 (Wrightsville Beach, NC)](bedrooms-per-home-28480.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28480>
+- [Bedrooms per Home in ZIP Code 28501 (Kinston, NC)](bedrooms-per-home-28501.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28501>
+- [Bedrooms per Home in ZIP Code 28504 (Kinston, NC)](bedrooms-per-home-28504.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28504>
+- [Bedrooms per Home in ZIP Code 28508 (Albertson, NC)](bedrooms-per-home-28508.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28508>
+- [Bedrooms per Home in ZIP Code 28510 (Arapahoe, NC)](bedrooms-per-home-28510.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28510>
+- [Bedrooms per Home in ZIP Code 28512 (Atlantic Beach, NC)](bedrooms-per-home-28512.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28512>
+- [Bedrooms per Home in ZIP Code 28513 (Ayden, NC): 17.5% Have 4 or More Bedrooms](bedrooms-per-home-28513.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28513>
+- [Bedrooms per Home in ZIP Code 28515 (Bayboro, NC)](bedrooms-per-home-28515.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28515>
+- [Bedrooms per Home in ZIP Code 28516 (Beaufort, NC)](bedrooms-per-home-28516.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28516>
+- [Bedrooms per Home in ZIP Code 28518 (Beulaville, NC)](bedrooms-per-home-28518.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28518>
+- [Bedrooms per Home in ZIP Code 28521 (Chinquapin, NC)](bedrooms-per-home-28521.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28521>
+- [Bedrooms per Home in ZIP Code 28523 (Cove City, NC)](bedrooms-per-home-28523.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28523>
+- [Bedrooms per Home in ZIP Code 28525 (Deep Run, NC)](bedrooms-per-home-28525.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28525>
+- [Bedrooms per Home in ZIP Code 28526 (Dover, NC): 9.1% Have 4 or More Bedrooms](bedrooms-per-home-28526.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28526>
+- [Bedrooms per Home in ZIP Code 28527 (Ernul, NC): 25.4% Have 4 or More Bedrooms](bedrooms-per-home-28527.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28527>
+- [Bedrooms per Home in ZIP Code 28529 (Grantsboro, NC)](bedrooms-per-home-28529.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28529>
+- [Bedrooms per Home in ZIP Code 28530 (Grifton, NC)](bedrooms-per-home-28530.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28530>
+- [Bedrooms per Home in ZIP Code 28531 (Harkers Island, NC)](bedrooms-per-home-28531.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28531>
+- [Bedrooms per Home in ZIP Code 28532 (Havelock, NC)](bedrooms-per-home-28532.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28532>
+- [Bedrooms per Home in ZIP Code 28538 (Hookerton, NC)](bedrooms-per-home-28538.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28538>
+- [Bedrooms per Home in ZIP Code 28539 (Hubert, NC)](bedrooms-per-home-28539.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28539>
+- [Bedrooms per Home in ZIP Code 28543 (Tarawa Terrace, NC)](bedrooms-per-home-28543.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28543>
+- [Bedrooms per Home in ZIP Code 28544 (Midway Park, NC)](bedrooms-per-home-28544.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28544>
+- [Bedrooms per Home in ZIP Code 28547 (Camp Lejeune, NC)](bedrooms-per-home-28547.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28547>
+- [Bedrooms per Home in ZIP Code 28551 (La Grange, NC)](bedrooms-per-home-28551.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28551>
+- [Bedrooms per Home in ZIP Code 28555 (Maysville, NC)](bedrooms-per-home-28555.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28555>
+- [Bedrooms per Home in ZIP Code 28556 (Merritt, NC)](bedrooms-per-home-28556.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28556>
+- [Bedrooms per Home in ZIP Code 28557 (Morehead City, NC)](bedrooms-per-home-28557.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28557>
+- [Bedrooms per Home in ZIP Code 28560 (New Bern, NC)](bedrooms-per-home-28560.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28560>
+- [Bedrooms per Home in ZIP Code 28562 (New Bern, NC)](bedrooms-per-home-28562.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28562>
+- [Bedrooms per Home in ZIP Code 28570 (Newport, NC)](bedrooms-per-home-28570.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28570>
+- [Bedrooms per Home in ZIP Code 28571 (Oriental, NC)](bedrooms-per-home-28571.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28571>
+- [Bedrooms per Home in ZIP Code 28572 (Pink Hill, NC)](bedrooms-per-home-28572.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28572>
+- [Bedrooms per Home in ZIP Code 28573 (Pollocksville, NC)](bedrooms-per-home-28573.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28573>
+- [Bedrooms per Home in ZIP Code 28574 (Richlands, NC)](bedrooms-per-home-28574.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28574>
+- [Bedrooms per Home in ZIP Code 28578 (Seven Springs, NC)](bedrooms-per-home-28578.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28578>
+- [Bedrooms per Home in ZIP Code 28580 (Snow Hill, NC)](bedrooms-per-home-28580.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28580>
+- [Bedrooms per Home in ZIP Code 28582 (Stella, NC)](bedrooms-per-home-28582.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28582>
+- [Bedrooms per Home in ZIP Code 28584 (Swansboro, NC)](bedrooms-per-home-28584.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28584>
+- [Bedrooms per Home in ZIP Code 28585 (Trenton, NC)](bedrooms-per-home-28585.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28585>
+- [Bedrooms per Home in ZIP Code 28586 (Vanceboro, NC)](bedrooms-per-home-28586.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28586>
+- [Bedrooms per Home in ZIP Code 28590 (Winterville, NC)](bedrooms-per-home-28590.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28590>
+- [Bedrooms per Home in ZIP Code 28594 (Emerald Isle, NC)](bedrooms-per-home-28594.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28594>
+- [Bedrooms per Home in ZIP Code 28602 (Hickory, NC)](bedrooms-per-home-28602.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28602>
+- [Bedrooms per Home in ZIP Code 28604 (Banner Elk, NC)](bedrooms-per-home-28604.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28604>
+- [Bedrooms per Home in ZIP Code 28605 (Blowing Rock, NC)](bedrooms-per-home-28605.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28605>
+- [Bedrooms per Home in ZIP Code 28606 (Boomer, NC)](bedrooms-per-home-28606.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28606>
+- [Bedrooms per Home in ZIP Code 28607 (Boone, NC): 19.1% Have 4 or More Bedrooms](bedrooms-per-home-28607.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28607>
+- [Bedrooms per Home in ZIP Code 28609 (Catawba, NC)](bedrooms-per-home-28609.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28609>
+- [Bedrooms per Home in ZIP Code 28610 (Claremont, NC)](bedrooms-per-home-28610.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28610>
+- [Bedrooms per Home in ZIP Code 28612 (Connelly Springs, NC)](bedrooms-per-home-28612.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28612>
+- [Bedrooms per Home in ZIP Code 28613 (Conover, NC)](bedrooms-per-home-28613.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28613>
+- [Bedrooms per Home in ZIP Code 28615 (Creston, NC)](bedrooms-per-home-28615.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28615>
+- [Bedrooms per Home in ZIP Code 28617 (Crumpler, NC)](bedrooms-per-home-28617.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28617>
+- [Bedrooms per Home in ZIP Code 28618 (Deep Gap, NC)](bedrooms-per-home-28618.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28618>
+- [Bedrooms per Home in ZIP Code 28621 (Elkin, NC): 11.8% Have 4 or More Bedrooms](bedrooms-per-home-28621.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28621>
+- [Bedrooms per Home in ZIP Code 28622 (Elk Park, NC)](bedrooms-per-home-28622.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28622>
+- [Bedrooms per Home in ZIP Code 28623 (Ennice, NC): 5.1% Have 4 or More Bedrooms](bedrooms-per-home-28623.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28623>
+- [Bedrooms per Home in ZIP Code 28624 (Ferguson, NC)](bedrooms-per-home-28624.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28624>
+- [Bedrooms per Home in ZIP Code 28626 (Fleetwood, NC)](bedrooms-per-home-28626.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28626>
+- [Bedrooms per Home in ZIP Code 28627 (Glade Valley, NC)](bedrooms-per-home-28627.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28627>
+- [Bedrooms per Home in ZIP Code 28630 (Granite Falls, NC)](bedrooms-per-home-28630.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28630>
+- [Bedrooms per Home in ZIP Code 28634 (Harmony, NC)](bedrooms-per-home-28634.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28634>
+- [Bedrooms per Home in ZIP Code 28635 (Hays, NC): 8.5% Have 4 or More Bedrooms](bedrooms-per-home-28635.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28635>
+- [Bedrooms per Home in ZIP Code 28636 (Hiddenite, NC)](bedrooms-per-home-28636.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28636>
+- [Bedrooms per Home in ZIP Code 28637 (Hildebran, NC)](bedrooms-per-home-28637.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28637>
+- [Bedrooms per Home in ZIP Code 28638 (Hudson, NC)](bedrooms-per-home-28638.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28638>
+- [Bedrooms per Home in ZIP Code 28640 (Jefferson, NC)](bedrooms-per-home-28640.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28640>
+- [Bedrooms per Home in ZIP Code 28642 (Jonesville, NC)](bedrooms-per-home-28642.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28642>
+- [Bedrooms per Home in ZIP Code 28643 (Lansing, NC)](bedrooms-per-home-28643.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28643>
+- [Bedrooms per Home in ZIP Code 28644 (Laurel Springs, NC)](bedrooms-per-home-28644.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28644>
+- [Bedrooms per Home in ZIP Code 28646 (Linville, NC)](bedrooms-per-home-28646.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28646>
+- [Bedrooms per Home in ZIP Code 28649 (Mc Grady, NC)](bedrooms-per-home-28649.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28649>
+- [Bedrooms per Home in ZIP Code 28650 (Maiden, NC): 9.9% Have 4 or More Bedrooms](bedrooms-per-home-28650.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28650>
+- [Bedrooms per Home in ZIP Code 28651 (Millers Creek, NC)](bedrooms-per-home-28651.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28651>
+- [Bedrooms per Home in ZIP Code 28654 (Moravian Falls, NC)](bedrooms-per-home-28654.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28654>
+- [Bedrooms per Home in ZIP Code 28657 (Newland, NC)](bedrooms-per-home-28657.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28657>
+- [Bedrooms per Home in ZIP Code 28658 (Newton, NC)](bedrooms-per-home-28658.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28658>
+- [Bedrooms per Home in ZIP Code 28659 (North Wilkesboro, NC)](bedrooms-per-home-28659.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28659>
+- [Bedrooms per Home in ZIP Code 28660 (Olin, NC): 14.3% Have 4 or More Bedrooms](bedrooms-per-home-28660.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28660>
+- [Bedrooms per Home in ZIP Code 28663 (Piney Creek, NC)](bedrooms-per-home-28663.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28663>
+- [Bedrooms per Home in ZIP Code 28665 (Purlear, NC)](bedrooms-per-home-28665.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28665>
+- [Bedrooms per Home in ZIP Code 28668 (Roaring Gap, NC)](bedrooms-per-home-28668.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28668>
+- [Bedrooms per Home in ZIP Code 28669 (Roaring River, NC)](bedrooms-per-home-28669.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28669>
+- [Bedrooms per Home in ZIP Code 28670 (Ronda, NC): 17.4% Have 4 or More Bedrooms](bedrooms-per-home-28670.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28670>
+- [Bedrooms per Home in ZIP Code 28673 (Sherrills Ford, NC)](bedrooms-per-home-28673.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28673>
+- [Bedrooms per Home in ZIP Code 28675 (Sparta, NC)](bedrooms-per-home-28675.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28675>
+- [Bedrooms per Home in ZIP Code 28676 (State Road, NC)](bedrooms-per-home-28676.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28676>
+- [Bedrooms per Home in ZIP Code 28677 (Statesville, NC)](bedrooms-per-home-28677.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28677>
+- [Bedrooms per Home in ZIP Code 28678 (Stony Point, NC)](bedrooms-per-home-28678.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28678>
+- [Bedrooms per Home in ZIP Code 28679 (Sugar Grove, NC)](bedrooms-per-home-28679.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28679>
+- [Bedrooms per Home in ZIP Code 28681 (Taylorsville, NC)](bedrooms-per-home-28681.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28681>
+- [Bedrooms per Home in ZIP Code 28682 (Terrell, NC)](bedrooms-per-home-28682.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28682>
+- [Bedrooms per Home in ZIP Code 28683 (Thurmond, NC)](bedrooms-per-home-28683.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28683>
+- [Bedrooms per Home in ZIP Code 28684 (Todd, NC): 12.6% Have 4 or More Bedrooms](bedrooms-per-home-28684.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28684>
+- [Bedrooms per Home in ZIP Code 28685 (Traphill, NC)](bedrooms-per-home-28685.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28685>
+- [Bedrooms per Home in ZIP Code 28689 (Union Grove, NC)](bedrooms-per-home-28689.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28689>
+- [Bedrooms per Home in ZIP Code 28690 (Valdese, NC)](bedrooms-per-home-28690.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28690>
+- [Bedrooms per Home in ZIP Code 28692 (Vilas, NC): 16.4% Have 4 or More Bedrooms](bedrooms-per-home-28692.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28692>
+- [Bedrooms per Home in ZIP Code 28693 (Warrensville, NC)](bedrooms-per-home-28693.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28693>
+- [Bedrooms per Home in ZIP Code 28694 (West Jefferson, NC)](bedrooms-per-home-28694.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28694>
+- [Bedrooms per Home in ZIP Code 28697 (Wilkesboro, NC)](bedrooms-per-home-28697.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28697>
+- [Bedrooms per Home in ZIP Code 28698 (Zionville, NC)](bedrooms-per-home-28698.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28698>
+- [Bedrooms per Home in ZIP Code 28701 (Alexander, NC)](bedrooms-per-home-28701.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28701>
+- [Bedrooms per Home in ZIP Code 28704 (Arden, NC): 16.3% Have 4 or More Bedrooms](bedrooms-per-home-28704.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28704>
+- [Bedrooms per Home in ZIP Code 28705 (Bakersville, NC)](bedrooms-per-home-28705.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28705>
+- [Bedrooms per Home in ZIP Code 28709 (Barnardsville, NC)](bedrooms-per-home-28709.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28709>
+- [Bedrooms per Home in ZIP Code 28711 (Black Mountain, NC)](bedrooms-per-home-28711.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28711>
+- [Bedrooms per Home in ZIP Code 28712 (Brevard, NC)](bedrooms-per-home-28712.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28712>
+- [Bedrooms per Home in ZIP Code 28713 (Bryson City, NC)](bedrooms-per-home-28713.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28713>
+- [Bedrooms per Home in ZIP Code 28714 (Burnsville, NC)](bedrooms-per-home-28714.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28714>
+- [Bedrooms per Home in ZIP Code 28715 (Candler, NC)](bedrooms-per-home-28715.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28715>
+- [Bedrooms per Home in ZIP Code 28716 (Canton, NC)](bedrooms-per-home-28716.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28716>
+- [Bedrooms per Home in ZIP Code 28717 (Cashiers, NC)](bedrooms-per-home-28717.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28717>
+- [Bedrooms per Home in ZIP Code 28719 (Cherokee, NC)](bedrooms-per-home-28719.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28719>
+- [Bedrooms per Home in ZIP Code 28721 (Clyde, NC): 16.6% Have 4 or More Bedrooms](bedrooms-per-home-28721.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28721>
+- [Bedrooms per Home in ZIP Code 28722 (Columbus, NC)](bedrooms-per-home-28722.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28722>
+- [Bedrooms per Home in ZIP Code 28723 (Cullowhee, NC)](bedrooms-per-home-28723.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28723>
+- [Bedrooms per Home in ZIP Code 28726 (East Flat Rock, NC)](bedrooms-per-home-28726.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28726>
+- [Bedrooms per Home in ZIP Code 28729 (Etowah, NC): 9.9% Have 4 or More Bedrooms](bedrooms-per-home-28729.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28729>
+- [Bedrooms per Home in ZIP Code 28730 (Fairview, NC)](bedrooms-per-home-28730.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28730>
+- [Bedrooms per Home in ZIP Code 28731 (Flat Rock, NC)](bedrooms-per-home-28731.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28731>
+- [Bedrooms per Home in ZIP Code 28732 (Fletcher, NC)](bedrooms-per-home-28732.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28732>
+- [Bedrooms per Home in ZIP Code 28734 (Franklin, NC)](bedrooms-per-home-28734.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28734>
+- [Bedrooms per Home in ZIP Code 28736 (Glenville, NC)](bedrooms-per-home-28736.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28736>
+- [Bedrooms per Home in ZIP Code 28739 (Hendersonville, NC)](bedrooms-per-home-28739.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28739>
+- [Bedrooms per Home in ZIP Code 28740 (Green Mountain, NC)](bedrooms-per-home-28740.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28740>
+- [Bedrooms per Home in ZIP Code 28741 (Highlands, NC)](bedrooms-per-home-28741.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28741>
+- [Bedrooms per Home in ZIP Code 28742 (Horse Shoe, NC)](bedrooms-per-home-28742.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28742>
+- [Bedrooms per Home in ZIP Code 28743 (Hot Springs, NC)](bedrooms-per-home-28743.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28743>
+- [Bedrooms per Home in ZIP Code 28745 (Lake Junaluska, NC)](bedrooms-per-home-28745.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28745>
+- [Bedrooms per Home in ZIP Code 28746 (Lake Lure, NC)](bedrooms-per-home-28746.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28746>
+- [Bedrooms per Home in ZIP Code 28747 (Lake Toxaway, NC)](bedrooms-per-home-28747.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28747>
+- [Bedrooms per Home in ZIP Code 28748 (Leicester, NC)](bedrooms-per-home-28748.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28748>
+- [Bedrooms per Home in ZIP Code 28751 (Maggie Valley, NC)](bedrooms-per-home-28751.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28751>
+- [Bedrooms per Home in ZIP Code 28752 (Marion, NC)](bedrooms-per-home-28752.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28752>
+- [Bedrooms per Home in ZIP Code 28753 (Marshall, NC)](bedrooms-per-home-28753.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28753>
+- [Bedrooms per Home in ZIP Code 28754 (Mars Hill, NC)](bedrooms-per-home-28754.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28754>
+- [Bedrooms per Home in ZIP Code 28756 (Mill Spring, NC)](bedrooms-per-home-28756.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28756>
+- [Bedrooms per Home in ZIP Code 28757 (Montreat, NC)](bedrooms-per-home-28757.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28757>
+- [Bedrooms per Home in ZIP Code 28759 (Mills River, NC)](bedrooms-per-home-28759.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28759>
+- [Bedrooms per Home in ZIP Code 28761 (Nebo, NC): 12.6% Have 4 or More Bedrooms](bedrooms-per-home-28761.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28761>
+- [Bedrooms per Home in ZIP Code 28762 (Old Fort, NC)](bedrooms-per-home-28762.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28762>
+- [Bedrooms per Home in ZIP Code 28763 (Otto, NC): 19.2% Have 4 or More Bedrooms](bedrooms-per-home-28763.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28763>
+- [Bedrooms per Home in ZIP Code 28766 (Penrose, NC)](bedrooms-per-home-28766.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28766>
+- [Bedrooms per Home in ZIP Code 28768 (Pisgah Forest, NC)](bedrooms-per-home-28768.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28768>
+- [Bedrooms per Home in ZIP Code 28771 (Robbinsville, NC)](bedrooms-per-home-28771.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28771>
+- [Bedrooms per Home in ZIP Code 28772 (Rosman, NC): 4.7% Have 4 or More Bedrooms](bedrooms-per-home-28772.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28772>
+- [Bedrooms per Home in ZIP Code 28773 (Saluda, NC)](bedrooms-per-home-28773.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28773>
+- [Bedrooms per Home in ZIP Code 28774 (Sapphire, NC)](bedrooms-per-home-28774.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28774>
+- [Bedrooms per Home in ZIP Code 28777 (Spruce Pine, NC)](bedrooms-per-home-28777.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28777>
+- [Bedrooms per Home in ZIP Code 28778 (Swannanoa, NC)](bedrooms-per-home-28778.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28778>
+- [Bedrooms per Home in ZIP Code 28779 (Sylva, NC): 10.5% Have 4 or More Bedrooms](bedrooms-per-home-28779.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28779>
+- [Bedrooms per Home in ZIP Code 28781 (Topton, NC)](bedrooms-per-home-28781.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28781>
+- [Bedrooms per Home in ZIP Code 28782 (Tryon, NC): 18.5% Have 4 or More Bedrooms](bedrooms-per-home-28782.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28782>
+- [Bedrooms per Home in ZIP Code 28783 (Tuckasegee, NC)](bedrooms-per-home-28783.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28783>
+- [Bedrooms per Home in ZIP Code 28785 (Waynesville, NC)](bedrooms-per-home-28785.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28785>
+- [Bedrooms per Home in ZIP Code 28786 (Waynesville, NC)](bedrooms-per-home-28786.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28786>
+- [Bedrooms per Home in ZIP Code 28787 (Weaverville, NC)](bedrooms-per-home-28787.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28787>
+- [Bedrooms per Home in ZIP Code 28789 (Whittier, NC)](bedrooms-per-home-28789.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28789>
+- [Bedrooms per Home in ZIP Code 28790 (Zirconia, NC)](bedrooms-per-home-28790.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28790>
+- [Bedrooms per Home in ZIP Code 28791 (Hendersonville, NC)](bedrooms-per-home-28791.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28791>
+- [Bedrooms per Home in ZIP Code 28792 (Hendersonville, NC)](bedrooms-per-home-28792.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28792>
+- [Bedrooms per Home in ZIP Code 28801 (Asheville, NC)](bedrooms-per-home-28801.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28801>
+- [Bedrooms per Home in ZIP Code 28803 (Asheville, NC)](bedrooms-per-home-28803.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28803>
+- [Bedrooms per Home in ZIP Code 28804 (Asheville, NC)](bedrooms-per-home-28804.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28804>
+- [Bedrooms per Home in ZIP Code 28805 (Asheville, NC)](bedrooms-per-home-28805.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28805>
+- [Bedrooms per Home in ZIP Code 28901 (Andrews, NC)](bedrooms-per-home-28901.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28901>
+- [Bedrooms per Home in ZIP Code 28902 (Brasstown, NC)](bedrooms-per-home-28902.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28902>
+- [Bedrooms per Home in ZIP Code 28904 (Hayesville, NC)](bedrooms-per-home-28904.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28904>
+- [Bedrooms per Home in ZIP Code 28905 (Marble, NC)](bedrooms-per-home-28905.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28905>
+- [Bedrooms per Home in ZIP Code 28906 (Murphy, NC)](bedrooms-per-home-28906.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/28906>
+- [Bedrooms per Home in ZIP Code 29001 (Alcolu, SC)](bedrooms-per-home-29001.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29001>
+- [Bedrooms per Home in ZIP Code 29003 (Bamberg, SC)](bedrooms-per-home-29003.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29003>
+- [Bedrooms per Home in ZIP Code 29006 (Batesburg, SC)](bedrooms-per-home-29006.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29006>
+- [Bedrooms per Home in ZIP Code 29009 (Bethune, SC)](bedrooms-per-home-29009.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29009>
+- [Bedrooms per Home in ZIP Code 29010 (Bishopville, SC)](bedrooms-per-home-29010.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29010>
+- [Bedrooms per Home in ZIP Code 29014 (Blackstock, SC)](bedrooms-per-home-29014.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29014>
+- [Bedrooms per Home in ZIP Code 29015 (Blair, SC): 23.0% Have 4 or More Bedrooms](bedrooms-per-home-29015.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29015>
+- [Bedrooms per Home in ZIP Code 29018 (Bowman, SC)](bedrooms-per-home-29018.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29018>
+- [Bedrooms per Home in ZIP Code 29020 (Camden, SC)](bedrooms-per-home-29020.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29020>
+- [Bedrooms per Home in ZIP Code 29030 (Cameron, SC)](bedrooms-per-home-29030.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29030>
+- [Bedrooms per Home in ZIP Code 29031 (Carlisle, SC)](bedrooms-per-home-29031.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29031>
+- [Bedrooms per Home in ZIP Code 29032 (Cassatt, SC)](bedrooms-per-home-29032.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29032>
+- [Bedrooms per Home in ZIP Code 29033 (Cayce, SC): 18.4% Have 4 or More Bedrooms](bedrooms-per-home-29033.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29033>
+- [Bedrooms per Home in ZIP Code 29037 (Chappells, SC)](bedrooms-per-home-29037.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29037>
+- [Bedrooms per Home in ZIP Code 29038 (Cope, SC): 13.5% Have 4 or More Bedrooms](bedrooms-per-home-29038.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29038>
+- [Bedrooms per Home in ZIP Code 29039 (Cordova, SC)](bedrooms-per-home-29039.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29039>
+- [Bedrooms per Home in ZIP Code 29040 (Dalzell, SC)](bedrooms-per-home-29040.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29040>
+- [Bedrooms per Home in ZIP Code 29042 (Denmark, SC)](bedrooms-per-home-29042.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29042>
+- [Bedrooms per Home in ZIP Code 29044 (Eastover, SC)](bedrooms-per-home-29044.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29044>
+- [Bedrooms per Home in ZIP Code 29047 (Elloree, SC)](bedrooms-per-home-29047.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29047>
+- [Bedrooms per Home in ZIP Code 29048 (Eutawville, SC)](bedrooms-per-home-29048.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29048>
+- [Bedrooms per Home in ZIP Code 29052 (Gadsden, SC)](bedrooms-per-home-29052.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29052>
+- [Bedrooms per Home in ZIP Code 29053 (Gaston, SC)](bedrooms-per-home-29053.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29053>
+- [Bedrooms per Home in ZIP Code 29054 (Gilbert, SC)](bedrooms-per-home-29054.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29054>
+- [Bedrooms per Home in ZIP Code 29055 (Great Falls, SC)](bedrooms-per-home-29055.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29055>
+- [Bedrooms per Home in ZIP Code 29056 (Greeleyville, SC)](bedrooms-per-home-29056.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29056>
+- [Bedrooms per Home in ZIP Code 29058 (Heath Springs, SC)](bedrooms-per-home-29058.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29058>
+- [Bedrooms per Home in ZIP Code 29059 (Holly Hill, SC)](bedrooms-per-home-29059.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29059>
+- [Bedrooms per Home in ZIP Code 29061 (Hopkins, SC)](bedrooms-per-home-29061.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29061>
+- [Bedrooms per Home in ZIP Code 29067 (Kershaw, SC)](bedrooms-per-home-29067.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29067>
+- [Bedrooms per Home in ZIP Code 29069 (Lamar, SC): 15.8% Have 4 or More Bedrooms](bedrooms-per-home-29069.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29069>
+- [Bedrooms per Home in ZIP Code 29070 (Leesville, SC)](bedrooms-per-home-29070.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29070>
+- [Bedrooms per Home in ZIP Code 29075 (Little Mountain, SC)](bedrooms-per-home-29075.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29075>
+- [Bedrooms per Home in ZIP Code 29078 (Lugoff, SC)](bedrooms-per-home-29078.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29078>
+- [Bedrooms per Home in ZIP Code 29080 (Lynchburg, SC)](bedrooms-per-home-29080.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29080>
+- [Bedrooms per Home in ZIP Code 29081 (Ehrhardt, SC)](bedrooms-per-home-29081.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29081>
+- [Bedrooms per Home in ZIP Code 29101 (Mc Bee, SC)](bedrooms-per-home-29101.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29101>
+- [Bedrooms per Home in ZIP Code 29102 (Manning, SC)](bedrooms-per-home-29102.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29102>
+- [Bedrooms per Home in ZIP Code 29104 (Mayesville, SC)](bedrooms-per-home-29104.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29104>
+- [Bedrooms per Home in ZIP Code 29105 (Monetta, SC)](bedrooms-per-home-29105.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29105>
+- [Bedrooms per Home in ZIP Code 29107 (Neeses, SC)](bedrooms-per-home-29107.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29107>
+- [Bedrooms per Home in ZIP Code 29108 (Newberry, SC)](bedrooms-per-home-29108.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29108>
+- [Bedrooms per Home in ZIP Code 29111 (New Zion, SC)](bedrooms-per-home-29111.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29111>
+- [Bedrooms per Home in ZIP Code 29112 (North, SC): 10.4% Have 4 or More Bedrooms](bedrooms-per-home-29112.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29112>
+- [Bedrooms per Home in ZIP Code 29113 (Norway, SC)](bedrooms-per-home-29113.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29113>
+- [Bedrooms per Home in ZIP Code 29114 (Olanta, SC)](bedrooms-per-home-29114.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29114>
+- [Bedrooms per Home in ZIP Code 29118 (Orangeburg, SC)](bedrooms-per-home-29118.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29118>
+- [Bedrooms per Home in ZIP Code 29123 (Pelion, SC)](bedrooms-per-home-29123.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29123>
+- [Bedrooms per Home in ZIP Code 29125 (Pinewood, SC)](bedrooms-per-home-29125.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29125>
+- [Bedrooms per Home in ZIP Code 29126 (Pomaria, SC)](bedrooms-per-home-29126.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29126>
+- [Bedrooms per Home in ZIP Code 29127 (Prosperity, SC)](bedrooms-per-home-29127.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29127>
+- [Bedrooms per Home in ZIP Code 29128 (Rembert, SC)](bedrooms-per-home-29128.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29128>
+- [Bedrooms per Home in ZIP Code 29129 (Ridge Spring, SC)](bedrooms-per-home-29129.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29129>
+- [Bedrooms per Home in ZIP Code 29130 (Ridgeway, SC)](bedrooms-per-home-29130.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29130>
+- [Bedrooms per Home in ZIP Code 29133 (Rowesville, SC)](bedrooms-per-home-29133.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29133>
+- [Bedrooms per Home in ZIP Code 29135 (Saint Matthews, SC)](bedrooms-per-home-29135.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29135>
+- [Bedrooms per Home in ZIP Code 29137 (Salley, SC): 9.0% Have 4 or More Bedrooms](bedrooms-per-home-29137.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29137>
+- [Bedrooms per Home in ZIP Code 29138 (Saluda, SC)](bedrooms-per-home-29138.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29138>
+- [Bedrooms per Home in ZIP Code 29142 (Santee, SC)](bedrooms-per-home-29142.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29142>
+- [Bedrooms per Home in ZIP Code 29145 (Silverstreet, SC)](bedrooms-per-home-29145.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29145>
+- [Bedrooms per Home in ZIP Code 29146 (Springfield, SC)](bedrooms-per-home-29146.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29146>
+- [Bedrooms per Home in ZIP Code 29148 (Summerton, SC)](bedrooms-per-home-29148.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29148>
+- [Bedrooms per Home in ZIP Code 29152 (Shaw Afb, SC)](bedrooms-per-home-29152.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29152>
+- [Bedrooms per Home in ZIP Code 29153 (Sumter, SC)](bedrooms-per-home-29153.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29153>
+- [Bedrooms per Home in ZIP Code 29160 (Swansea, SC)](bedrooms-per-home-29160.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29160>
+- [Bedrooms per Home in ZIP Code 29161 (Timmonsville, SC)](bedrooms-per-home-29161.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29161>
+- [Bedrooms per Home in ZIP Code 29162 (Turbeville, SC)](bedrooms-per-home-29162.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29162>
+- [Bedrooms per Home in ZIP Code 29163 (Vance, SC): 14.1% Have 4 or More Bedrooms](bedrooms-per-home-29163.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29163>
+- [Bedrooms per Home in ZIP Code 29164 (Wagener, SC)](bedrooms-per-home-29164.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29164>
+- [Bedrooms per Home in ZIP Code 29168 (Wedgefield, SC)](bedrooms-per-home-29168.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29168>
+- [Bedrooms per Home in ZIP Code 29169 (West Columbia, SC)](bedrooms-per-home-29169.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29169>
+- [Bedrooms per Home in ZIP Code 29170 (West Columbia, SC)](bedrooms-per-home-29170.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29170>
+- [Bedrooms per Home in ZIP Code 29172 (West Columbia, SC)](bedrooms-per-home-29172.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29172>
+- [Bedrooms per Home in ZIP Code 29178 (Whitmire, SC)](bedrooms-per-home-29178.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29178>
+- [Bedrooms per Home in ZIP Code 29180 (Winnsboro, SC)](bedrooms-per-home-29180.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29180>
+- [Bedrooms per Home in ZIP Code 29204 (Columbia, SC)](bedrooms-per-home-29204.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29204>
+- [Bedrooms per Home in ZIP Code 29205 (Columbia, SC)](bedrooms-per-home-29205.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29205>
+- [Bedrooms per Home in ZIP Code 29206 (Columbia, SC)](bedrooms-per-home-29206.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29206>
+- [Bedrooms per Home in ZIP Code 29302 (Spartanburg, SC)](bedrooms-per-home-29302.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29302>
+- [Bedrooms per Home in ZIP Code 29306 (Spartanburg, SC)](bedrooms-per-home-29306.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29306>
+- [Bedrooms per Home in ZIP Code 29307 (Spartanburg, SC)](bedrooms-per-home-29307.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29307>
+- [Bedrooms per Home in ZIP Code 29321 (Buffalo, SC)](bedrooms-per-home-29321.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29321>
+- [Bedrooms per Home in ZIP Code 29322 (Campobello, SC)](bedrooms-per-home-29322.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29322>
+- [Bedrooms per Home in ZIP Code 29323 (Chesnee, SC)](bedrooms-per-home-29323.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29323>
+- [Bedrooms per Home in ZIP Code 29325 (Clinton, SC)](bedrooms-per-home-29325.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29325>
+- [Bedrooms per Home in ZIP Code 29330 (Cowpens, SC)](bedrooms-per-home-29330.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29330>
+- [Bedrooms per Home in ZIP Code 29332 (Cross Hill, SC)](bedrooms-per-home-29332.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29332>
+- [Bedrooms per Home in ZIP Code 29334 (Duncan, SC)](bedrooms-per-home-29334.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29334>
+- [Bedrooms per Home in ZIP Code 29335 (Enoree, SC)](bedrooms-per-home-29335.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29335>
+- [Bedrooms per Home in ZIP Code 29340 (Gaffney, SC)](bedrooms-per-home-29340.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29340>
+- [Bedrooms per Home in ZIP Code 29341 (Gaffney, SC)](bedrooms-per-home-29341.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29341>
+- [Bedrooms per Home in ZIP Code 29351 (Joanna, SC): 1.3% Have 4 or More Bedrooms](bedrooms-per-home-29351.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29351>
+- [Bedrooms per Home in ZIP Code 29353 (Jonesville, SC)](bedrooms-per-home-29353.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29353>
+- [Bedrooms per Home in ZIP Code 29356 (Landrum, SC)](bedrooms-per-home-29356.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29356>
+- [Bedrooms per Home in ZIP Code 29360 (Laurens, SC)](bedrooms-per-home-29360.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29360>
+- [Bedrooms per Home in ZIP Code 29365 (Lyman, SC): 26.0% Have 4 or More Bedrooms](bedrooms-per-home-29365.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29365>
+- [Bedrooms per Home in ZIP Code 29369 (Moore, SC): 32.5% Have 4 or More Bedrooms](bedrooms-per-home-29369.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29369>
+- [Bedrooms per Home in ZIP Code 29372 (Pacolet, SC)](bedrooms-per-home-29372.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29372>
+- [Bedrooms per Home in ZIP Code 29374 (Pauline, SC)](bedrooms-per-home-29374.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29374>
+- [Bedrooms per Home in ZIP Code 29376 (Roebuck, SC)](bedrooms-per-home-29376.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29376>
+- [Bedrooms per Home in ZIP Code 29379 (Union, SC): 11.8% Have 4 or More Bedrooms](bedrooms-per-home-29379.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29379>
+- [Bedrooms per Home in ZIP Code 29384 (Waterloo, SC)](bedrooms-per-home-29384.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29384>
+- [Bedrooms per Home in ZIP Code 29385 (Wellford, SC)](bedrooms-per-home-29385.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29385>
+- [Bedrooms per Home in ZIP Code 29388 (Woodruff, SC)](bedrooms-per-home-29388.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29388>
+- [Bedrooms per Home in ZIP Code 29401 (Charleston, SC)](bedrooms-per-home-29401.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29401>
+- [Bedrooms per Home in ZIP Code 29403 (Charleston, SC)](bedrooms-per-home-29403.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29403>
+- [Bedrooms per Home in ZIP Code 29404 (Charleston Afb, SC)](bedrooms-per-home-29404.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29404>
+- [Bedrooms per Home in ZIP Code 29410 (Hanahan, SC)](bedrooms-per-home-29410.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29410>
+- [Bedrooms per Home in ZIP Code 29426 (Adams Run, SC)](bedrooms-per-home-29426.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29426>
+- [Bedrooms per Home in ZIP Code 29429 (Awendaw, SC)](bedrooms-per-home-29429.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29429>
+- [Bedrooms per Home in ZIP Code 29431 (Bonneau, SC)](bedrooms-per-home-29431.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29431>
+- [Bedrooms per Home in ZIP Code 29432 (Branchville, SC)](bedrooms-per-home-29432.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29432>
+- [Bedrooms per Home in ZIP Code 29435 (Cottageville, SC)](bedrooms-per-home-29435.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29435>
+- [Bedrooms per Home in ZIP Code 29436 (Cross, SC): 26.9% Have 4 or More Bedrooms](bedrooms-per-home-29436.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29436>
+- [Bedrooms per Home in ZIP Code 29437 (Dorchester, SC)](bedrooms-per-home-29437.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29437>
+- [Bedrooms per Home in ZIP Code 29438 (Edisto Island, SC)](bedrooms-per-home-29438.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29438>
+- [Bedrooms per Home in ZIP Code 29439 (Folly Beach, SC)](bedrooms-per-home-29439.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29439>
+- [Bedrooms per Home in ZIP Code 29446 (Green Pond, SC)](bedrooms-per-home-29446.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29446>
+- [Bedrooms per Home in ZIP Code 29448 (Harleyville, SC)](bedrooms-per-home-29448.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29448>
+- [Bedrooms per Home in ZIP Code 29449 (Hollywood, SC)](bedrooms-per-home-29449.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29449>
+- [Bedrooms per Home in ZIP Code 29450 (Huger, SC): 43.9% Have 4 or More Bedrooms](bedrooms-per-home-29450.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29450>
+- [Bedrooms per Home in ZIP Code 29451 (Isle Of Palms, SC)](bedrooms-per-home-29451.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29451>
+- [Bedrooms per Home in ZIP Code 29453 (Jamestown, SC)](bedrooms-per-home-29453.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29453>
+- [Bedrooms per Home in ZIP Code 29458 (Mc Clellanville, SC)](bedrooms-per-home-29458.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29458>
+- [Bedrooms per Home in ZIP Code 29468 (Pineville, SC)](bedrooms-per-home-29468.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29468>
+- [Bedrooms per Home in ZIP Code 29470 (Ravenel, SC)](bedrooms-per-home-29470.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29470>
+- [Bedrooms per Home in ZIP Code 29471 (Reevesville, SC)](bedrooms-per-home-29471.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29471>
+- [Bedrooms per Home in ZIP Code 29472 (Ridgeville, SC)](bedrooms-per-home-29472.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29472>
+- [Bedrooms per Home in ZIP Code 29474 (Round O, SC)](bedrooms-per-home-29474.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29474>
+- [Bedrooms per Home in ZIP Code 29475 (Ruffin, SC)](bedrooms-per-home-29475.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29475>
+- [Bedrooms per Home in ZIP Code 29477 (Saint George, SC)](bedrooms-per-home-29477.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29477>
+- [Bedrooms per Home in ZIP Code 29479 (Saint Stephen, SC)](bedrooms-per-home-29479.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29479>
+- [Bedrooms per Home in ZIP Code 29481 (Smoaks, SC)](bedrooms-per-home-29481.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29481>
+- [Bedrooms per Home in ZIP Code 29482 (Sullivans Island, SC)](bedrooms-per-home-29482.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29482>
+- [Bedrooms per Home in ZIP Code 29487 (Wadmalaw Island, SC)](bedrooms-per-home-29487.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29487>
+- [Bedrooms per Home in ZIP Code 29488 (Walterboro, SC)](bedrooms-per-home-29488.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29488>
+- [Bedrooms per Home in ZIP Code 29492 (Charleston, SC)](bedrooms-per-home-29492.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29492>
+- [Bedrooms per Home in ZIP Code 29506 (Florence, SC)](bedrooms-per-home-29506.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29506>
+- [Bedrooms per Home in ZIP Code 29510 (Andrews, SC)](bedrooms-per-home-29510.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29510>
+- [Bedrooms per Home in ZIP Code 29511 (Aynor, SC): 22.1% Have 4 or More Bedrooms](bedrooms-per-home-29511.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29511>
+- [Bedrooms per Home in ZIP Code 29512 (Bennettsville, SC)](bedrooms-per-home-29512.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29512>
+- [Bedrooms per Home in ZIP Code 29518 (Cades, SC): 16.2% Have 4 or More Bedrooms](bedrooms-per-home-29518.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29518>
+- [Bedrooms per Home in ZIP Code 29520 (Cheraw, SC)](bedrooms-per-home-29520.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29520>
+- [Bedrooms per Home in ZIP Code 29525 (Clio, SC): 11.3% Have 4 or More Bedrooms](bedrooms-per-home-29525.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29525>
+- [Bedrooms per Home in ZIP Code 29530 (Coward, SC)](bedrooms-per-home-29530.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29530>
+- [Bedrooms per Home in ZIP Code 29532 (Darlington, SC)](bedrooms-per-home-29532.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29532>
+- [Bedrooms per Home in ZIP Code 29536 (Dillon, SC)](bedrooms-per-home-29536.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29536>
+- [Bedrooms per Home in ZIP Code 29540 (Darlington, SC)](bedrooms-per-home-29540.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29540>
+- [Bedrooms per Home in ZIP Code 29541 (Effingham, SC)](bedrooms-per-home-29541.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29541>
+- [Bedrooms per Home in ZIP Code 29544 (Galivants Ferry, SC)](bedrooms-per-home-29544.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29544>
+- [Bedrooms per Home in ZIP Code 29545 (Green Sea, SC)](bedrooms-per-home-29545.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29545>
+- [Bedrooms per Home in ZIP Code 29546 (Gresham, SC)](bedrooms-per-home-29546.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29546>
+- [Bedrooms per Home in ZIP Code 29547 (Hamer, SC): 18.3% Have 4 or More Bedrooms](bedrooms-per-home-29547.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29547>
+- [Bedrooms per Home in ZIP Code 29554 (Hemingway, SC)](bedrooms-per-home-29554.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29554>
+- [Bedrooms per Home in ZIP Code 29555 (Johnsonville, SC)](bedrooms-per-home-29555.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29555>
+- [Bedrooms per Home in ZIP Code 29556 (Kingstree, SC)](bedrooms-per-home-29556.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29556>
+- [Bedrooms per Home in ZIP Code 29560 (Lake City, SC)](bedrooms-per-home-29560.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29560>
+- [Bedrooms per Home in ZIP Code 29563 (Lake View, SC)](bedrooms-per-home-29563.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29563>
+- [Bedrooms per Home in ZIP Code 29564 (Lane, SC): 36.0% Have 4 or More Bedrooms](bedrooms-per-home-29564.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29564>
+- [Bedrooms per Home in ZIP Code 29565 (Latta, SC): 14.6% Have 4 or More Bedrooms](bedrooms-per-home-29565.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29565>
+- [Bedrooms per Home in ZIP Code 29566 (Little River, SC)](bedrooms-per-home-29566.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29566>
+- [Bedrooms per Home in ZIP Code 29568 (Longs, SC): 14.0% Have 4 or More Bedrooms](bedrooms-per-home-29568.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29568>
+- [Bedrooms per Home in ZIP Code 29569 (Loris, SC): 13.1% Have 4 or More Bedrooms](bedrooms-per-home-29569.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29569>
+- [Bedrooms per Home in ZIP Code 29570 (Mc Coll, SC)](bedrooms-per-home-29570.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29570>
+- [Bedrooms per Home in ZIP Code 29571 (Marion, SC)](bedrooms-per-home-29571.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29571>
+- [Bedrooms per Home in ZIP Code 29572 (Myrtle Beach, SC)](bedrooms-per-home-29572.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29572>
+- [Bedrooms per Home in ZIP Code 29574 (Mullins, SC)](bedrooms-per-home-29574.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29574>
+- [Bedrooms per Home in ZIP Code 29575 (Myrtle Beach, SC)](bedrooms-per-home-29575.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29575>
+- [Bedrooms per Home in ZIP Code 29580 (Nesmith, SC)](bedrooms-per-home-29580.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29580>
+- [Bedrooms per Home in ZIP Code 29581 (Nichols, SC)](bedrooms-per-home-29581.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29581>
+- [Bedrooms per Home in ZIP Code 29582 (North Myrtle Beach, SC)](bedrooms-per-home-29582.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29582>
+- [Bedrooms per Home in ZIP Code 29583 (Pamplico, SC)](bedrooms-per-home-29583.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29583>
+- [Bedrooms per Home in ZIP Code 29584 (Patrick, SC)](bedrooms-per-home-29584.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29584>
+- [Bedrooms per Home in ZIP Code 29585 (Pawleys Island, SC)](bedrooms-per-home-29585.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29585>
+- [Bedrooms per Home in ZIP Code 29590 (Salters, SC)](bedrooms-per-home-29590.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29590>
+- [Bedrooms per Home in ZIP Code 29591 (Scranton, SC)](bedrooms-per-home-29591.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29591>
+- [Bedrooms per Home in ZIP Code 29592 (Sellers, SC)](bedrooms-per-home-29592.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29592>
+- [Bedrooms per Home in ZIP Code 29593 (Society Hill, SC)](bedrooms-per-home-29593.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29593>
+- [Bedrooms per Home in ZIP Code 29596 (Wallace, SC)](bedrooms-per-home-29596.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29596>
+- [Bedrooms per Home in ZIP Code 29601 (Greenville, SC)](bedrooms-per-home-29601.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29601>
+- [Bedrooms per Home in ZIP Code 29620 (Abbeville, SC)](bedrooms-per-home-29620.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29620>
+- [Bedrooms per Home in ZIP Code 29624 (Anderson, SC)](bedrooms-per-home-29624.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29624>
+- [Bedrooms per Home in ZIP Code 29626 (Anderson, SC)](bedrooms-per-home-29626.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29626>
+- [Bedrooms per Home in ZIP Code 29627 (Belton, SC)](bedrooms-per-home-29627.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29627>
+- [Bedrooms per Home in ZIP Code 29628 (Calhoun Falls, SC)](bedrooms-per-home-29628.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29628>
+- [Bedrooms per Home in ZIP Code 29630 (Central, SC)](bedrooms-per-home-29630.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29630>
+- [Bedrooms per Home in ZIP Code 29631 (Clemson, SC)](bedrooms-per-home-29631.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29631>
+- [Bedrooms per Home in ZIP Code 29635 (Cleveland, SC)](bedrooms-per-home-29635.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29635>
+- [Bedrooms per Home in ZIP Code 29638 (Donalds, SC)](bedrooms-per-home-29638.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29638>
+- [Bedrooms per Home in ZIP Code 29639 (Due West, SC)](bedrooms-per-home-29639.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29639>
+- [Bedrooms per Home in ZIP Code 29643 (Fair Play, SC)](bedrooms-per-home-29643.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29643>
+- [Bedrooms per Home in ZIP Code 29644 (Fountain Inn, SC)](bedrooms-per-home-29644.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29644>
+- [Bedrooms per Home in ZIP Code 29645 (Gray Court, SC)](bedrooms-per-home-29645.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29645>
+- [Bedrooms per Home in ZIP Code 29653 (Hodges, SC)](bedrooms-per-home-29653.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29653>
+- [Bedrooms per Home in ZIP Code 29654 (Honea Path, SC)](bedrooms-per-home-29654.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29654>
+- [Bedrooms per Home in ZIP Code 29655 (Iva, SC): 19.2% Have 4 or More Bedrooms](bedrooms-per-home-29655.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29655>
+- [Bedrooms per Home in ZIP Code 29657 (Liberty, SC)](bedrooms-per-home-29657.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29657>
+- [Bedrooms per Home in ZIP Code 29661 (Marietta, SC)](bedrooms-per-home-29661.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29661>
+- [Bedrooms per Home in ZIP Code 29662 (Mauldin, SC)](bedrooms-per-home-29662.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29662>
+- [Bedrooms per Home in ZIP Code 29664 (Mountain Rest, SC)](bedrooms-per-home-29664.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29664>
+- [Bedrooms per Home in ZIP Code 29666 (Ninety Six, SC)](bedrooms-per-home-29666.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29666>
+- [Bedrooms per Home in ZIP Code 29669 (Pelzer, SC)](bedrooms-per-home-29669.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29669>
+- [Bedrooms per Home in ZIP Code 29670 (Pendleton, SC)](bedrooms-per-home-29670.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29670>
+- [Bedrooms per Home in ZIP Code 29671 (Pickens, SC)](bedrooms-per-home-29671.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29671>
+- [Bedrooms per Home in ZIP Code 29672 (Seneca, SC)](bedrooms-per-home-29672.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29672>
+- [Bedrooms per Home in ZIP Code 29676 (Salem, SC): 38.5% Have 4 or More Bedrooms](bedrooms-per-home-29676.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29676>
+- [Bedrooms per Home in ZIP Code 29678 (Seneca, SC)](bedrooms-per-home-29678.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29678>
+- [Bedrooms per Home in ZIP Code 29682 (Six Mile, SC)](bedrooms-per-home-29682.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29682>
+- [Bedrooms per Home in ZIP Code 29684 (Starr, SC): 10.0% Have 4 or More Bedrooms](bedrooms-per-home-29684.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29684>
+- [Bedrooms per Home in ZIP Code 29685 (Sunset, SC)](bedrooms-per-home-29685.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29685>
+- [Bedrooms per Home in ZIP Code 29686 (Tamassee, SC)](bedrooms-per-home-29686.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29686>
+- [Bedrooms per Home in ZIP Code 29689 (Townville, SC)](bedrooms-per-home-29689.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29689>
+- [Bedrooms per Home in ZIP Code 29691 (Walhalla, SC)](bedrooms-per-home-29691.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29691>
+- [Bedrooms per Home in ZIP Code 29692 (Ware Shoals, SC)](bedrooms-per-home-29692.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29692>
+- [Bedrooms per Home in ZIP Code 29693 (Westminster, SC)](bedrooms-per-home-29693.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29693>
+- [Bedrooms per Home in ZIP Code 29696 (West Union, SC)](bedrooms-per-home-29696.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29696>
+- [Bedrooms per Home in ZIP Code 29697 (Williamston, SC)](bedrooms-per-home-29697.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29697>
+- [Bedrooms per Home in ZIP Code 29702 (Blacksburg, SC)](bedrooms-per-home-29702.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29702>
+- [Bedrooms per Home in ZIP Code 29704 (Catawba, SC)](bedrooms-per-home-29704.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29704>
+- [Bedrooms per Home in ZIP Code 29706 (Chester, SC)](bedrooms-per-home-29706.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29706>
+- [Bedrooms per Home in ZIP Code 29709 (Chesterfield, SC)](bedrooms-per-home-29709.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29709>
+- [Bedrooms per Home in ZIP Code 29712 (Edgemoor, SC)](bedrooms-per-home-29712.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29712>
+- [Bedrooms per Home in ZIP Code 29714 (Fort Lawn, SC)](bedrooms-per-home-29714.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29714>
+- [Bedrooms per Home in ZIP Code 29717 (Hickory Grove, SC)](bedrooms-per-home-29717.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29717>
+- [Bedrooms per Home in ZIP Code 29718 (Jefferson, SC)](bedrooms-per-home-29718.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29718>
+- [Bedrooms per Home in ZIP Code 29726 (Mc Connells, SC)](bedrooms-per-home-29726.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29726>
+- [Bedrooms per Home in ZIP Code 29727 (Mount Croghan, SC)](bedrooms-per-home-29727.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29727>
+- [Bedrooms per Home in ZIP Code 29728 (Pageland, SC)](bedrooms-per-home-29728.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29728>
+- [Bedrooms per Home in ZIP Code 29729 (Richburg, SC)](bedrooms-per-home-29729.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29729>
+- [Bedrooms per Home in ZIP Code 29741 (Ruby, SC): 14.0% Have 4 or More Bedrooms](bedrooms-per-home-29741.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29741>
+- [Bedrooms per Home in ZIP Code 29742 (Sharon, SC)](bedrooms-per-home-29742.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29742>
+- [Bedrooms per Home in ZIP Code 29743 (Smyrna, SC): 6.3% Have 4 or More Bedrooms](bedrooms-per-home-29743.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29743>
+- [Bedrooms per Home in ZIP Code 29805 (Aiken, SC): 13.9% Have 4 or More Bedrooms](bedrooms-per-home-29805.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29805>
+- [Bedrooms per Home in ZIP Code 29809 (New Ellenton, SC)](bedrooms-per-home-29809.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29809>
+- [Bedrooms per Home in ZIP Code 29810 (Allendale, SC)](bedrooms-per-home-29810.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29810>
+- [Bedrooms per Home in ZIP Code 29812 (Barnwell, SC)](bedrooms-per-home-29812.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29812>
+- [Bedrooms per Home in ZIP Code 29817 (Blackville, SC)](bedrooms-per-home-29817.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29817>
+- [Bedrooms per Home in ZIP Code 29819 (Bradley, SC)](bedrooms-per-home-29819.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29819>
+- [Bedrooms per Home in ZIP Code 29821 (Clarks Hill, SC)](bedrooms-per-home-29821.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29821>
+- [Bedrooms per Home in ZIP Code 29824 (Edgefield, SC)](bedrooms-per-home-29824.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29824>
+- [Bedrooms per Home in ZIP Code 29827 (Fairfax, SC)](bedrooms-per-home-29827.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29827>
+- [Bedrooms per Home in ZIP Code 29829 (Graniteville, SC)](bedrooms-per-home-29829.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29829>
+- [Bedrooms per Home in ZIP Code 29831 (Jackson, SC)](bedrooms-per-home-29831.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29831>
+- [Bedrooms per Home in ZIP Code 29832 (Johnston, SC)](bedrooms-per-home-29832.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29832>
+- [Bedrooms per Home in ZIP Code 29835 (Mc Cormick, SC)](bedrooms-per-home-29835.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29835>
+- [Bedrooms per Home in ZIP Code 29842 (Beech Island, SC)](bedrooms-per-home-29842.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29842>
+- [Bedrooms per Home in ZIP Code 29843 (Olar, SC): 8.4% Have 4 or More Bedrooms](bedrooms-per-home-29843.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29843>
+- [Bedrooms per Home in ZIP Code 29845 (Plum Branch, SC)](bedrooms-per-home-29845.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29845>
+- [Bedrooms per Home in ZIP Code 29847 (Trenton, SC)](bedrooms-per-home-29847.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29847>
+- [Bedrooms per Home in ZIP Code 29851 (Warrenville, SC)](bedrooms-per-home-29851.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29851>
+- [Bedrooms per Home in ZIP Code 29853 (Williston, SC)](bedrooms-per-home-29853.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29853>
+- [Bedrooms per Home in ZIP Code 29856 (Windsor, SC)](bedrooms-per-home-29856.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29856>
+- [Bedrooms per Home in ZIP Code 29860 (North Augusta, SC)](bedrooms-per-home-29860.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29860>
+- [Bedrooms per Home in ZIP Code 29902 (Beaufort, SC)](bedrooms-per-home-29902.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29902>
+- [Bedrooms per Home in ZIP Code 29907 (Beaufort, SC)](bedrooms-per-home-29907.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29907>
+- [Bedrooms per Home in ZIP Code 29911 (Brunson, SC)](bedrooms-per-home-29911.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29911>
+- [Bedrooms per Home in ZIP Code 29915 (Daufuskie Island, SC)](bedrooms-per-home-29915.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29915>
+- [Bedrooms per Home in ZIP Code 29916 (Early Branch, SC)](bedrooms-per-home-29916.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29916>
+- [Bedrooms per Home in ZIP Code 29918 (Estill, SC)](bedrooms-per-home-29918.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29918>
+- [Bedrooms per Home in ZIP Code 29920 (Saint Helena Island, SC)](bedrooms-per-home-29920.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29920>
+- [Bedrooms per Home in ZIP Code 29924 (Hampton, SC)](bedrooms-per-home-29924.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29924>
+- [Bedrooms per Home in ZIP Code 29927 (Hardeeville, SC)](bedrooms-per-home-29927.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29927>
+- [Bedrooms per Home in ZIP Code 29928 (Hilton Head Island, SC)](bedrooms-per-home-29928.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29928>
+- [Bedrooms per Home in ZIP Code 29929 (Islandton, SC)](bedrooms-per-home-29929.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29929>
+- [Bedrooms per Home in ZIP Code 29935 (Port Royal, SC)](bedrooms-per-home-29935.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29935>
+- [Bedrooms per Home in ZIP Code 29936 (Ridgeland, SC)](bedrooms-per-home-29936.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29936>
+- [Bedrooms per Home in ZIP Code 29940 (Seabrook, SC)](bedrooms-per-home-29940.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29940>
+- [Bedrooms per Home in ZIP Code 29944 (Varnville, SC)](bedrooms-per-home-29944.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29944>
+- [Bedrooms per Home in ZIP Code 29945 (Yemassee, SC)](bedrooms-per-home-29945.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/29945>
+- [Bedrooms per Home in ZIP Code 30002 (Avondale Estates, GA)](bedrooms-per-home-30002.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30002>
+- [Bedrooms per Home in ZIP Code 30008 (Marietta, GA)](bedrooms-per-home-30008.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30008>
+- [Bedrooms per Home in ZIP Code 30009 (Alpharetta, GA)](bedrooms-per-home-30009.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30009>
+- [Bedrooms per Home in ZIP Code 30011 (Auburn, GA)](bedrooms-per-home-30011.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30011>
+- [Bedrooms per Home in ZIP Code 30012 (Conyers, GA)](bedrooms-per-home-30012.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30012>
+- [Bedrooms per Home in ZIP Code 30013 (Conyers, GA)](bedrooms-per-home-30013.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30013>
+- [Bedrooms per Home in ZIP Code 30014 (Covington, GA)](bedrooms-per-home-30014.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30014>
+- [Bedrooms per Home in ZIP Code 30017 (Grayson, GA)](bedrooms-per-home-30017.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30017>
+- [Bedrooms per Home in ZIP Code 30021 (Clarkston, GA)](bedrooms-per-home-30021.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30021>
+- [Bedrooms per Home in ZIP Code 30025 (Social Circle, GA)](bedrooms-per-home-30025.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30025>
+- [Bedrooms per Home in ZIP Code 30028 (Cumming, GA)](bedrooms-per-home-30028.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30028>
+- [Bedrooms per Home in ZIP Code 30030 (Decatur, GA)](bedrooms-per-home-30030.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30030>
+- [Bedrooms per Home in ZIP Code 30033 (Decatur, GA)](bedrooms-per-home-30033.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30033>
+- [Bedrooms per Home in ZIP Code 30035 (Decatur, GA)](bedrooms-per-home-30035.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30035>
+- [Bedrooms per Home in ZIP Code 30054 (Oxford, GA)](bedrooms-per-home-30054.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30054>
+- [Bedrooms per Home in ZIP Code 30055 (Mansfield, GA)](bedrooms-per-home-30055.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30055>
+- [Bedrooms per Home in ZIP Code 30056 (Newborn, GA)](bedrooms-per-home-30056.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30056>
+- [Bedrooms per Home in ZIP Code 30060 (Marietta, GA)](bedrooms-per-home-30060.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30060>
+- [Bedrooms per Home in ZIP Code 30068 (Marietta, GA)](bedrooms-per-home-30068.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30068>
+- [Bedrooms per Home in ZIP Code 30071 (Norcross, GA)](bedrooms-per-home-30071.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30071>
+- [Bedrooms per Home in ZIP Code 30079 (Scottdale, GA)](bedrooms-per-home-30079.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30079>
+- [Bedrooms per Home in ZIP Code 30082 (Smyrna, GA)](bedrooms-per-home-30082.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30082>
+- [Bedrooms per Home in ZIP Code 30084 (Tucker, GA)](bedrooms-per-home-30084.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30084>
+- [Bedrooms per Home in ZIP Code 30087 (Stone Mountain, GA)](bedrooms-per-home-30087.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30087>
+- [Bedrooms per Home in ZIP Code 30088 (Stone Mountain, GA)](bedrooms-per-home-30088.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30088>
+- [Bedrooms per Home in ZIP Code 30092 (Peachtree Corners, GA)](bedrooms-per-home-30092.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30092>
+- [Bedrooms per Home in ZIP Code 30094 (Conyers, GA)](bedrooms-per-home-30094.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30094>
+- [Bedrooms per Home in ZIP Code 30103 (Adairsville, GA)](bedrooms-per-home-30103.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30103>
+- [Bedrooms per Home in ZIP Code 30104 (Aragon, GA)](bedrooms-per-home-30104.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30104>
+- [Bedrooms per Home in ZIP Code 30105 (Armuchee, GA)](bedrooms-per-home-30105.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30105>
+- [Bedrooms per Home in ZIP Code 30106 (Austell, GA)](bedrooms-per-home-30106.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30106>
+- [Bedrooms per Home in ZIP Code 30107 (Ball Ground, GA)](bedrooms-per-home-30107.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30107>
+- [Bedrooms per Home in ZIP Code 30108 (Bowdon, GA)](bedrooms-per-home-30108.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30108>
+- [Bedrooms per Home in ZIP Code 30110 (Bremen, GA)](bedrooms-per-home-30110.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30110>
+- [Bedrooms per Home in ZIP Code 30113 (Buchanan, GA)](bedrooms-per-home-30113.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30113>
+- [Bedrooms per Home in ZIP Code 30116 (Carrollton, GA)](bedrooms-per-home-30116.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30116>
+- [Bedrooms per Home in ZIP Code 30117 (Carrollton, GA)](bedrooms-per-home-30117.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30117>
+- [Bedrooms per Home in ZIP Code 30121 (Cartersville, GA)](bedrooms-per-home-30121.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30121>
+- [Bedrooms per Home in ZIP Code 30122 (Lithia Springs, GA)](bedrooms-per-home-30122.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30122>
+- [Bedrooms per Home in ZIP Code 30124 (Cave Spring, GA)](bedrooms-per-home-30124.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30124>
+- [Bedrooms per Home in ZIP Code 30125 (Cedartown, GA)](bedrooms-per-home-30125.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30125>
+- [Bedrooms per Home in ZIP Code 30137 (Emerson, GA)](bedrooms-per-home-30137.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30137>
+- [Bedrooms per Home in ZIP Code 30139 (Fairmount, GA)](bedrooms-per-home-30139.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30139>
+- [Bedrooms per Home in ZIP Code 30141 (Hiram, GA): 26.8% Have 4 or More Bedrooms](bedrooms-per-home-30141.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30141>
+- [Bedrooms per Home in ZIP Code 30143 (Jasper, GA)](bedrooms-per-home-30143.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30143>
+- [Bedrooms per Home in ZIP Code 30145 (Kingston, GA)](bedrooms-per-home-30145.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30145>
+- [Bedrooms per Home in ZIP Code 30147 (Lindale, GA)](bedrooms-per-home-30147.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30147>
+- [Bedrooms per Home in ZIP Code 30153 (Rockmart, GA)](bedrooms-per-home-30153.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30153>
+- [Bedrooms per Home in ZIP Code 30161 (Rome, GA): 17.2% Have 4 or More Bedrooms](bedrooms-per-home-30161.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30161>
+- [Bedrooms per Home in ZIP Code 30168 (Austell, GA)](bedrooms-per-home-30168.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30168>
+- [Bedrooms per Home in ZIP Code 30170 (Roopville, GA)](bedrooms-per-home-30170.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30170>
+- [Bedrooms per Home in ZIP Code 30171 (Rydal, GA): 23.8% Have 4 or More Bedrooms](bedrooms-per-home-30171.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30171>
+- [Bedrooms per Home in ZIP Code 30173 (Silver Creek, GA)](bedrooms-per-home-30173.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30173>
+- [Bedrooms per Home in ZIP Code 30175 (Talking Rock, GA)](bedrooms-per-home-30175.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30175>
+- [Bedrooms per Home in ZIP Code 30176 (Tallapoosa, GA)](bedrooms-per-home-30176.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30176>
+- [Bedrooms per Home in ZIP Code 30178 (Taylorsville, GA)](bedrooms-per-home-30178.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30178>
+- [Bedrooms per Home in ZIP Code 30179 (Temple, GA)](bedrooms-per-home-30179.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30179>
+- [Bedrooms per Home in ZIP Code 30182 (Waco, GA): 15.3% Have 4 or More Bedrooms](bedrooms-per-home-30182.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30182>
+- [Bedrooms per Home in ZIP Code 30183 (Waleska, GA)](bedrooms-per-home-30183.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30183>
+- [Bedrooms per Home in ZIP Code 30184 (White, GA): 35.5% Have 4 or More Bedrooms](bedrooms-per-home-30184.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30184>
+- [Bedrooms per Home in ZIP Code 30185 (Whitesburg, GA)](bedrooms-per-home-30185.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30185>
+- [Bedrooms per Home in ZIP Code 30187 (Winston, GA)](bedrooms-per-home-30187.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30187>
+- [Bedrooms per Home in ZIP Code 30189 (Woodstock, GA)](bedrooms-per-home-30189.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30189>
+- [Bedrooms per Home in ZIP Code 30204 (Barnesville, GA)](bedrooms-per-home-30204.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30204>
+- [Bedrooms per Home in ZIP Code 30205 (Brooks, GA)](bedrooms-per-home-30205.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30205>
+- [Bedrooms per Home in ZIP Code 30206 (Concord, GA)](bedrooms-per-home-30206.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30206>
+- [Bedrooms per Home in ZIP Code 30214 (Fayetteville, GA)](bedrooms-per-home-30214.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30214>
+- [Bedrooms per Home in ZIP Code 30215 (Fayetteville, GA)](bedrooms-per-home-30215.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30215>
+- [Bedrooms per Home in ZIP Code 30216 (Flovilla, GA)](bedrooms-per-home-30216.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30216>
+- [Bedrooms per Home in ZIP Code 30217 (Franklin, GA)](bedrooms-per-home-30217.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30217>
+- [Bedrooms per Home in ZIP Code 30218 (Gay, GA): 23.4% Have 4 or More Bedrooms](bedrooms-per-home-30218.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30218>
+- [Bedrooms per Home in ZIP Code 30220 (Grantville, GA)](bedrooms-per-home-30220.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30220>
+- [Bedrooms per Home in ZIP Code 30222 (Greenville, GA)](bedrooms-per-home-30222.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30222>
+- [Bedrooms per Home in ZIP Code 30223 (Griffin, GA)](bedrooms-per-home-30223.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30223>
+- [Bedrooms per Home in ZIP Code 30224 (Griffin, GA)](bedrooms-per-home-30224.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30224>
+- [Bedrooms per Home in ZIP Code 30230 (Hogansville, GA)](bedrooms-per-home-30230.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30230>
+- [Bedrooms per Home in ZIP Code 30233 (Jackson, GA)](bedrooms-per-home-30233.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30233>
+- [Bedrooms per Home in ZIP Code 30234 (Jenkinsburg, GA)](bedrooms-per-home-30234.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30234>
+- [Bedrooms per Home in ZIP Code 30240 (Lagrange, GA)](bedrooms-per-home-30240.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30240>
+- [Bedrooms per Home in ZIP Code 30241 (Lagrange, GA)](bedrooms-per-home-30241.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30241>
+- [Bedrooms per Home in ZIP Code 30248 (Locust Grove, GA)](bedrooms-per-home-30248.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30248>
+- [Bedrooms per Home in ZIP Code 30251 (Luthersville, GA)](bedrooms-per-home-30251.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30251>
+- [Bedrooms per Home in ZIP Code 30256 (Meansville, GA)](bedrooms-per-home-30256.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30256>
+- [Bedrooms per Home in ZIP Code 30257 (Milner, GA)](bedrooms-per-home-30257.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30257>
+- [Bedrooms per Home in ZIP Code 30258 (Molena, GA)](bedrooms-per-home-30258.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30258>
+- [Bedrooms per Home in ZIP Code 30259 (Moreland, GA)](bedrooms-per-home-30259.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30259>
+- [Bedrooms per Home in ZIP Code 30260 (Morrow, GA)](bedrooms-per-home-30260.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30260>
+- [Bedrooms per Home in ZIP Code 30265 (Newnan, GA)](bedrooms-per-home-30265.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30265>
+- [Bedrooms per Home in ZIP Code 30268 (Palmetto, GA)](bedrooms-per-home-30268.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30268>
+- [Bedrooms per Home in ZIP Code 30269 (Peachtree City, GA)](bedrooms-per-home-30269.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30269>
+- [Bedrooms per Home in ZIP Code 30273 (Rex, GA): 23.9% Have 4 or More Bedrooms](bedrooms-per-home-30273.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30273>
+- [Bedrooms per Home in ZIP Code 30274 (Riverdale, GA)](bedrooms-per-home-30274.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30274>
+- [Bedrooms per Home in ZIP Code 30276 (Senoia, GA)](bedrooms-per-home-30276.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30276>
+- [Bedrooms per Home in ZIP Code 30277 (Sharpsburg, GA)](bedrooms-per-home-30277.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30277>
+- [Bedrooms per Home in ZIP Code 30286 (Thomaston, GA)](bedrooms-per-home-30286.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30286>
+- [Bedrooms per Home in ZIP Code 30288 (Conley, GA)](bedrooms-per-home-30288.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30288>
+- [Bedrooms per Home in ZIP Code 30290 (Tyrone, GA)](bedrooms-per-home-30290.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30290>
+- [Bedrooms per Home in ZIP Code 30291 (Union City, GA)](bedrooms-per-home-30291.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30291>
+- [Bedrooms per Home in ZIP Code 30292 (Williamson, GA)](bedrooms-per-home-30292.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30292>
+- [Bedrooms per Home in ZIP Code 30293 (Woodbury, GA)](bedrooms-per-home-30293.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30293>
+- [Bedrooms per Home in ZIP Code 30295 (Zebulon, GA)](bedrooms-per-home-30295.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30295>
+- [Bedrooms per Home in ZIP Code 30296 (Riverdale, GA)](bedrooms-per-home-30296.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30296>
+- [Bedrooms per Home in ZIP Code 30297 (Forest Park, GA)](bedrooms-per-home-30297.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30297>
+- [Bedrooms per Home in ZIP Code 30303 (Atlanta, GA)](bedrooms-per-home-30303.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30303>
+- [Bedrooms per Home in ZIP Code 30305 (Atlanta, GA)](bedrooms-per-home-30305.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30305>
+- [Bedrooms per Home in ZIP Code 30306 (Atlanta, GA)](bedrooms-per-home-30306.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30306>
+- [Bedrooms per Home in ZIP Code 30307 (Atlanta, GA)](bedrooms-per-home-30307.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30307>
+- [Bedrooms per Home in ZIP Code 30308 (Atlanta, GA)](bedrooms-per-home-30308.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30308>
+- [Bedrooms per Home in ZIP Code 30309 (Atlanta, GA)](bedrooms-per-home-30309.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30309>
+- [Bedrooms per Home in ZIP Code 30310 (Atlanta, GA)](bedrooms-per-home-30310.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30310>
+- [Bedrooms per Home in ZIP Code 30311 (Atlanta, GA)](bedrooms-per-home-30311.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30311>
+- [Bedrooms per Home in ZIP Code 30312 (Atlanta, GA)](bedrooms-per-home-30312.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30312>
+- [Bedrooms per Home in ZIP Code 30313 (Atlanta, GA)](bedrooms-per-home-30313.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30313>
+- [Bedrooms per Home in ZIP Code 30314 (Atlanta, GA)](bedrooms-per-home-30314.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30314>
+- [Bedrooms per Home in ZIP Code 30315 (Atlanta, GA)](bedrooms-per-home-30315.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30315>
+- [Bedrooms per Home in ZIP Code 30316 (Atlanta, GA)](bedrooms-per-home-30316.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30316>
+- [Bedrooms per Home in ZIP Code 30317 (Atlanta, GA)](bedrooms-per-home-30317.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30317>
+- [Bedrooms per Home in ZIP Code 30324 (Atlanta, GA)](bedrooms-per-home-30324.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30324>
+- [Bedrooms per Home in ZIP Code 30326 (Atlanta, GA)](bedrooms-per-home-30326.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30326>
+- [Bedrooms per Home in ZIP Code 30327 (Atlanta, GA)](bedrooms-per-home-30327.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30327>
+- [Bedrooms per Home in ZIP Code 30328 (Atlanta, GA)](bedrooms-per-home-30328.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30328>
+- [Bedrooms per Home in ZIP Code 30329 (Atlanta, GA)](bedrooms-per-home-30329.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30329>
+- [Bedrooms per Home in ZIP Code 30337 (Atlanta, GA)](bedrooms-per-home-30337.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30337>
+- [Bedrooms per Home in ZIP Code 30338 (Atlanta, GA)](bedrooms-per-home-30338.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30338>
+- [Bedrooms per Home in ZIP Code 30339 (Atlanta, GA)](bedrooms-per-home-30339.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30339>
+- [Bedrooms per Home in ZIP Code 30340 (Atlanta, GA)](bedrooms-per-home-30340.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30340>
+- [Bedrooms per Home in ZIP Code 30341 (Atlanta, GA)](bedrooms-per-home-30341.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30341>
+- [Bedrooms per Home in ZIP Code 30342 (Atlanta, GA)](bedrooms-per-home-30342.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30342>
+- [Bedrooms per Home in ZIP Code 30344 (Atlanta, GA)](bedrooms-per-home-30344.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30344>
+- [Bedrooms per Home in ZIP Code 30345 (Atlanta, GA)](bedrooms-per-home-30345.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30345>
+- [Bedrooms per Home in ZIP Code 30346 (Atlanta, GA)](bedrooms-per-home-30346.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30346>
+- [Bedrooms per Home in ZIP Code 30350 (Atlanta, GA)](bedrooms-per-home-30350.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30350>
+- [Bedrooms per Home in ZIP Code 30354 (Atlanta, GA)](bedrooms-per-home-30354.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30354>
+- [Bedrooms per Home in ZIP Code 30360 (Atlanta, GA)](bedrooms-per-home-30360.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30360>
+- [Bedrooms per Home in ZIP Code 30363 (Atlanta, GA)](bedrooms-per-home-30363.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30363>
+- [Bedrooms per Home in ZIP Code 30401 (Swainsboro, GA)](bedrooms-per-home-30401.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30401>
+- [Bedrooms per Home in ZIP Code 30410 (Ailey, GA): 24.8% Have 4 or More Bedrooms](bedrooms-per-home-30410.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30410>
+- [Bedrooms per Home in ZIP Code 30411 (Alamo, GA): 9.6% Have 4 or More Bedrooms](bedrooms-per-home-30411.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30411>
+- [Bedrooms per Home in ZIP Code 30413 (Bartow, GA)](bedrooms-per-home-30413.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30413>
+- [Bedrooms per Home in ZIP Code 30415 (Brooklet, GA)](bedrooms-per-home-30415.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30415>
+- [Bedrooms per Home in ZIP Code 30417 (Claxton, GA)](bedrooms-per-home-30417.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30417>
+- [Bedrooms per Home in ZIP Code 30420 (Cobbtown, GA)](bedrooms-per-home-30420.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30420>
+- [Bedrooms per Home in ZIP Code 30421 (Collins, GA)](bedrooms-per-home-30421.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30421>
+- [Bedrooms per Home in ZIP Code 30425 (Garfield, GA)](bedrooms-per-home-30425.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30425>
+- [Bedrooms per Home in ZIP Code 30426 (Girard, GA)](bedrooms-per-home-30426.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30426>
+- [Bedrooms per Home in ZIP Code 30427 (Glennville, GA)](bedrooms-per-home-30427.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30427>
+- [Bedrooms per Home in ZIP Code 30428 (Glenwood, GA)](bedrooms-per-home-30428.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30428>
+- [Bedrooms per Home in ZIP Code 30434 (Louisville, GA)](bedrooms-per-home-30434.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30434>
+- [Bedrooms per Home in ZIP Code 30436 (Lyons, GA): 14.9% Have 4 or More Bedrooms](bedrooms-per-home-30436.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30436>
+- [Bedrooms per Home in ZIP Code 30439 (Metter, GA)](bedrooms-per-home-30439.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30439>
+- [Bedrooms per Home in ZIP Code 30441 (Midville, GA)](bedrooms-per-home-30441.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30441>
+- [Bedrooms per Home in ZIP Code 30442 (Millen, GA)](bedrooms-per-home-30442.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30442>
+- [Bedrooms per Home in ZIP Code 30445 (Mount Vernon, GA)](bedrooms-per-home-30445.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30445>
+- [Bedrooms per Home in ZIP Code 30446 (Newington, GA)](bedrooms-per-home-30446.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30446>
+- [Bedrooms per Home in ZIP Code 30450 (Portal, GA)](bedrooms-per-home-30450.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30450>
+- [Bedrooms per Home in ZIP Code 30453 (Reidsville, GA)](bedrooms-per-home-30453.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30453>
+- [Bedrooms per Home in ZIP Code 30456 (Sardis, GA)](bedrooms-per-home-30456.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30456>
+- [Bedrooms per Home in ZIP Code 30457 (Soperton, GA)](bedrooms-per-home-30457.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30457>
+- [Bedrooms per Home in ZIP Code 30461 (Statesboro, GA)](bedrooms-per-home-30461.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30461>
+- [Bedrooms per Home in ZIP Code 30467 (Sylvania, GA)](bedrooms-per-home-30467.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30467>
+- [Bedrooms per Home in ZIP Code 30471 (Twin City, GA)](bedrooms-per-home-30471.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30471>
+- [Bedrooms per Home in ZIP Code 30473 (Uvalda, GA)](bedrooms-per-home-30473.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30473>
+- [Bedrooms per Home in ZIP Code 30474 (Vidalia, GA)](bedrooms-per-home-30474.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30474>
+- [Bedrooms per Home in ZIP Code 30477 (Wadley, GA)](bedrooms-per-home-30477.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30477>
+- [Bedrooms per Home in ZIP Code 30501 (Gainesville, GA)](bedrooms-per-home-30501.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30501>
+- [Bedrooms per Home in ZIP Code 30504 (Gainesville, GA)](bedrooms-per-home-30504.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30504>
+- [Bedrooms per Home in ZIP Code 30507 (Gainesville, GA)](bedrooms-per-home-30507.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30507>
+- [Bedrooms per Home in ZIP Code 30510 (Alto, GA): 13.5% Have 4 or More Bedrooms](bedrooms-per-home-30510.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30510>
+- [Bedrooms per Home in ZIP Code 30511 (Baldwin, GA)](bedrooms-per-home-30511.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30511>
+- [Bedrooms per Home in ZIP Code 30512 (Blairsville, GA)](bedrooms-per-home-30512.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30512>
+- [Bedrooms per Home in ZIP Code 30513 (Blue Ridge, GA)](bedrooms-per-home-30513.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30513>
+- [Bedrooms per Home in ZIP Code 30516 (Bowersville, GA)](bedrooms-per-home-30516.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30516>
+- [Bedrooms per Home in ZIP Code 30517 (Braselton, GA)](bedrooms-per-home-30517.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30517>
+- [Bedrooms per Home in ZIP Code 30520 (Canon, GA): 16.9% Have 4 or More Bedrooms](bedrooms-per-home-30520.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30520>
+- [Bedrooms per Home in ZIP Code 30521 (Carnesville, GA)](bedrooms-per-home-30521.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30521>
+- [Bedrooms per Home in ZIP Code 30522 (Cherry Log, GA)](bedrooms-per-home-30522.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30522>
+- [Bedrooms per Home in ZIP Code 30523 (Clarkesville, GA)](bedrooms-per-home-30523.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30523>
+- [Bedrooms per Home in ZIP Code 30525 (Clayton, GA)](bedrooms-per-home-30525.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30525>
+- [Bedrooms per Home in ZIP Code 30527 (Clermont, GA)](bedrooms-per-home-30527.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30527>
+- [Bedrooms per Home in ZIP Code 30528 (Cleveland, GA)](bedrooms-per-home-30528.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30528>
+- [Bedrooms per Home in ZIP Code 30529 (Commerce, GA)](bedrooms-per-home-30529.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30529>
+- [Bedrooms per Home in ZIP Code 30530 (Commerce, GA)](bedrooms-per-home-30530.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30530>
+- [Bedrooms per Home in ZIP Code 30531 (Cornelia, GA)](bedrooms-per-home-30531.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30531>
+- [Bedrooms per Home in ZIP Code 30533 (Dahlonega, GA)](bedrooms-per-home-30533.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30533>
+- [Bedrooms per Home in ZIP Code 30534 (Dawsonville, GA)](bedrooms-per-home-30534.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30534>
+- [Bedrooms per Home in ZIP Code 30535 (Demorest, GA)](bedrooms-per-home-30535.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30535>
+- [Bedrooms per Home in ZIP Code 30536 (Ellijay, GA)](bedrooms-per-home-30536.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30536>
+- [Bedrooms per Home in ZIP Code 30537 (Dillard, GA)](bedrooms-per-home-30537.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30537>
+- [Bedrooms per Home in ZIP Code 30538 (Eastanollee, GA)](bedrooms-per-home-30538.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30538>
+- [Bedrooms per Home in ZIP Code 30540 (Ellijay, GA)](bedrooms-per-home-30540.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30540>
+- [Bedrooms per Home in ZIP Code 30541 (Epworth, GA)](bedrooms-per-home-30541.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30541>
+- [Bedrooms per Home in ZIP Code 30542 (Flowery Branch, GA)](bedrooms-per-home-30542.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30542>
+- [Bedrooms per Home in ZIP Code 30543 (Gillsville, GA)](bedrooms-per-home-30543.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30543>
+- [Bedrooms per Home in ZIP Code 30545 (Helen, GA): 22.1% Have 4 or More Bedrooms](bedrooms-per-home-30545.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30545>
+- [Bedrooms per Home in ZIP Code 30546 (Hiawassee, GA)](bedrooms-per-home-30546.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30546>
+- [Bedrooms per Home in ZIP Code 30547 (Homer, GA): 15.9% Have 4 or More Bedrooms](bedrooms-per-home-30547.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30547>
+- [Bedrooms per Home in ZIP Code 30548 (Hoschton, GA)](bedrooms-per-home-30548.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30548>
+- [Bedrooms per Home in ZIP Code 30549 (Jefferson, GA)](bedrooms-per-home-30549.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30549>
+- [Bedrooms per Home in ZIP Code 30552 (Lakemont, GA)](bedrooms-per-home-30552.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30552>
+- [Bedrooms per Home in ZIP Code 30553 (Lavonia, GA)](bedrooms-per-home-30553.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30553>
+- [Bedrooms per Home in ZIP Code 30554 (Lula, GA): 25.9% Have 4 or More Bedrooms](bedrooms-per-home-30554.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30554>
+- [Bedrooms per Home in ZIP Code 30555 (Mc Caysville, GA)](bedrooms-per-home-30555.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30555>
+- [Bedrooms per Home in ZIP Code 30557 (Martin, GA)](bedrooms-per-home-30557.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30557>
+- [Bedrooms per Home in ZIP Code 30558 (Maysville, GA)](bedrooms-per-home-30558.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30558>
+- [Bedrooms per Home in ZIP Code 30559 (Mineral Bluff, GA)](bedrooms-per-home-30559.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30559>
+- [Bedrooms per Home in ZIP Code 30560 (Morganton, GA)](bedrooms-per-home-30560.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30560>
+- [Bedrooms per Home in ZIP Code 30563 (Mount Airy, GA)](bedrooms-per-home-30563.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30563>
+- [Bedrooms per Home in ZIP Code 30564 (Murrayville, GA)](bedrooms-per-home-30564.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30564>
+- [Bedrooms per Home in ZIP Code 30565 (Nicholson, GA)](bedrooms-per-home-30565.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30565>
+- [Bedrooms per Home in ZIP Code 30566 (Oakwood, GA)](bedrooms-per-home-30566.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30566>
+- [Bedrooms per Home in ZIP Code 30567 (Pendergrass, GA)](bedrooms-per-home-30567.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30567>
+- [Bedrooms per Home in ZIP Code 30568 (Rabun Gap, GA)](bedrooms-per-home-30568.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30568>
+- [Bedrooms per Home in ZIP Code 30571 (Sautee Nacoochee, GA)](bedrooms-per-home-30571.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30571>
+- [Bedrooms per Home in ZIP Code 30572 (Suches, GA)](bedrooms-per-home-30572.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30572>
+- [Bedrooms per Home in ZIP Code 30575 (Talmo, GA): 9.9% Have 4 or More Bedrooms](bedrooms-per-home-30575.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30575>
+- [Bedrooms per Home in ZIP Code 30576 (Tiger, GA): 22.4% Have 4 or More Bedrooms](bedrooms-per-home-30576.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30576>
+- [Bedrooms per Home in ZIP Code 30577 (Toccoa, GA)](bedrooms-per-home-30577.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30577>
+- [Bedrooms per Home in ZIP Code 30582 (Young Harris, GA)](bedrooms-per-home-30582.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30582>
+- [Bedrooms per Home in ZIP Code 30601 (Athens, GA)](bedrooms-per-home-30601.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30601>
+- [Bedrooms per Home in ZIP Code 30605 (Athens, GA)](bedrooms-per-home-30605.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30605>
+- [Bedrooms per Home in ZIP Code 30607 (Athens, GA)](bedrooms-per-home-30607.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30607>
+- [Bedrooms per Home in ZIP Code 30619 (Arnoldsville, GA)](bedrooms-per-home-30619.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30619>
+- [Bedrooms per Home in ZIP Code 30620 (Bethlehem, GA)](bedrooms-per-home-30620.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30620>
+- [Bedrooms per Home in ZIP Code 30621 (Bishop, GA)](bedrooms-per-home-30621.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30621>
+- [Bedrooms per Home in ZIP Code 30622 (Bogart, GA)](bedrooms-per-home-30622.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30622>
+- [Bedrooms per Home in ZIP Code 30624 (Bowman, GA)](bedrooms-per-home-30624.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30624>
+- [Bedrooms per Home in ZIP Code 30625 (Buckhead, GA)](bedrooms-per-home-30625.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30625>
+- [Bedrooms per Home in ZIP Code 30627 (Carlton, GA)](bedrooms-per-home-30627.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30627>
+- [Bedrooms per Home in ZIP Code 30628 (Colbert, GA)](bedrooms-per-home-30628.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30628>
+- [Bedrooms per Home in ZIP Code 30629 (Comer, GA): 15.5% Have 4 or More Bedrooms](bedrooms-per-home-30629.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30629>
+- [Bedrooms per Home in ZIP Code 30630 (Crawford, GA)](bedrooms-per-home-30630.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30630>
+- [Bedrooms per Home in ZIP Code 30631 (Crawfordville, GA)](bedrooms-per-home-30631.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30631>
+- [Bedrooms per Home in ZIP Code 30633 (Danielsville, GA)](bedrooms-per-home-30633.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30633>
+- [Bedrooms per Home in ZIP Code 30634 (Dewy Rose, GA)](bedrooms-per-home-30634.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30634>
+- [Bedrooms per Home in ZIP Code 30635 (Elberton, GA)](bedrooms-per-home-30635.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30635>
+- [Bedrooms per Home in ZIP Code 30641 (Good Hope, GA)](bedrooms-per-home-30641.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30641>
+- [Bedrooms per Home in ZIP Code 30642 (Greensboro, GA)](bedrooms-per-home-30642.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30642>
+- [Bedrooms per Home in ZIP Code 30643 (Hartwell, GA)](bedrooms-per-home-30643.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30643>
+- [Bedrooms per Home in ZIP Code 30646 (Hull, GA): 14.8% Have 4 or More Bedrooms](bedrooms-per-home-30646.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30646>
+- [Bedrooms per Home in ZIP Code 30648 (Lexington, GA)](bedrooms-per-home-30648.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30648>
+- [Bedrooms per Home in ZIP Code 30650 (Madison, GA)](bedrooms-per-home-30650.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30650>
+- [Bedrooms per Home in ZIP Code 30655 (Monroe, GA)](bedrooms-per-home-30655.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30655>
+- [Bedrooms per Home in ZIP Code 30656 (Monroe, GA)](bedrooms-per-home-30656.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30656>
+- [Bedrooms per Home in ZIP Code 30660 (Rayle, GA): 12.1% Have 4 or More Bedrooms](bedrooms-per-home-30660.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30660>
+- [Bedrooms per Home in ZIP Code 30662 (Royston, GA)](bedrooms-per-home-30662.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30662>
+- [Bedrooms per Home in ZIP Code 30663 (Rutledge, GA)](bedrooms-per-home-30663.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30663>
+- [Bedrooms per Home in ZIP Code 30666 (Statham, GA)](bedrooms-per-home-30666.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30666>
+- [Bedrooms per Home in ZIP Code 30668 (Tignall, GA)](bedrooms-per-home-30668.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30668>
+- [Bedrooms per Home in ZIP Code 30669 (Union Point, GA)](bedrooms-per-home-30669.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30669>
+- [Bedrooms per Home in ZIP Code 30673 (Washington, GA)](bedrooms-per-home-30673.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30673>
+- [Bedrooms per Home in ZIP Code 30677 (Watkinsville, GA)](bedrooms-per-home-30677.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30677>
+- [Bedrooms per Home in ZIP Code 30678 (White Plains, GA)](bedrooms-per-home-30678.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30678>
+- [Bedrooms per Home in ZIP Code 30683 (Winterville, GA)](bedrooms-per-home-30683.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30683>
+- [Bedrooms per Home in ZIP Code 30705 (Chatsworth, GA)](bedrooms-per-home-30705.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30705>
+- [Bedrooms per Home in ZIP Code 30707 (Chickamauga, GA)](bedrooms-per-home-30707.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30707>
+- [Bedrooms per Home in ZIP Code 30710 (Cohutta, GA)](bedrooms-per-home-30710.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30710>
+- [Bedrooms per Home in ZIP Code 30711 (Crandall, GA)](bedrooms-per-home-30711.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30711>
+- [Bedrooms per Home in ZIP Code 30720 (Dalton, GA)](bedrooms-per-home-30720.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30720>
+- [Bedrooms per Home in ZIP Code 30725 (Flintstone, GA)](bedrooms-per-home-30725.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30725>
+- [Bedrooms per Home in ZIP Code 30728 (La Fayette, GA)](bedrooms-per-home-30728.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30728>
+- [Bedrooms per Home in ZIP Code 30730 (Lyerly, GA)](bedrooms-per-home-30730.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30730>
+- [Bedrooms per Home in ZIP Code 30731 (Menlo, GA): 9.5% Have 4 or More Bedrooms](bedrooms-per-home-30731.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30731>
+- [Bedrooms per Home in ZIP Code 30733 (Plainville, GA)](bedrooms-per-home-30733.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30733>
+- [Bedrooms per Home in ZIP Code 30734 (Ranger, GA)](bedrooms-per-home-30734.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30734>
+- [Bedrooms per Home in ZIP Code 30735 (Resaca, GA)](bedrooms-per-home-30735.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30735>
+- [Bedrooms per Home in ZIP Code 30738 (Rising Fawn, GA)](bedrooms-per-home-30738.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30738>
+- [Bedrooms per Home in ZIP Code 30739 (Rock Spring, GA)](bedrooms-per-home-30739.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30739>
+- [Bedrooms per Home in ZIP Code 30740 (Rocky Face, GA)](bedrooms-per-home-30740.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30740>
+- [Bedrooms per Home in ZIP Code 30741 (Rossville, GA)](bedrooms-per-home-30741.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30741>
+- [Bedrooms per Home in ZIP Code 30742 (Fort Oglethorpe, GA)](bedrooms-per-home-30742.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30742>
+- [Bedrooms per Home in ZIP Code 30747 (Summerville, GA)](bedrooms-per-home-30747.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30747>
+- [Bedrooms per Home in ZIP Code 30750 (Lookout Mountain, GA)](bedrooms-per-home-30750.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30750>
+- [Bedrooms per Home in ZIP Code 30752 (Trenton, GA)](bedrooms-per-home-30752.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30752>
+- [Bedrooms per Home in ZIP Code 30753 (Trion, GA): 19.1% Have 4 or More Bedrooms](bedrooms-per-home-30753.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30753>
+- [Bedrooms per Home in ZIP Code 30755 (Tunnel Hill, GA)](bedrooms-per-home-30755.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30755>
+- [Bedrooms per Home in ZIP Code 30757 (Wildwood, GA)](bedrooms-per-home-30757.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30757>
+- [Bedrooms per Home in ZIP Code 30802 (Appling, GA)](bedrooms-per-home-30802.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30802>
+- [Bedrooms per Home in ZIP Code 30805 (Blythe, GA)](bedrooms-per-home-30805.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30805>
+- [Bedrooms per Home in ZIP Code 30808 (Dearing, GA)](bedrooms-per-home-30808.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30808>
+- [Bedrooms per Home in ZIP Code 30810 (Gibson, GA)](bedrooms-per-home-30810.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30810>
+- [Bedrooms per Home in ZIP Code 30814 (Harlem, GA)](bedrooms-per-home-30814.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30814>
+- [Bedrooms per Home in ZIP Code 30816 (Keysville, GA)](bedrooms-per-home-30816.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30816>
+- [Bedrooms per Home in ZIP Code 30817 (Lincolnton, GA)](bedrooms-per-home-30817.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30817>
+- [Bedrooms per Home in ZIP Code 30820 (Mitchell, GA)](bedrooms-per-home-30820.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30820>
+- [Bedrooms per Home in ZIP Code 30821 (Norwood, GA)](bedrooms-per-home-30821.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30821>
+- [Bedrooms per Home in ZIP Code 30823 (Stapleton, GA)](bedrooms-per-home-30823.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30823>
+- [Bedrooms per Home in ZIP Code 30824 (Thomson, GA)](bedrooms-per-home-30824.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30824>
+- [Bedrooms per Home in ZIP Code 30828 (Warrenton, GA)](bedrooms-per-home-30828.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30828>
+- [Bedrooms per Home in ZIP Code 30830 (Waynesboro, GA)](bedrooms-per-home-30830.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30830>
+- [Bedrooms per Home in ZIP Code 30833 (Wrens, GA): 19.8% Have 4 or More Bedrooms](bedrooms-per-home-30833.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30833>
+- [Bedrooms per Home in ZIP Code 30901 (Augusta, GA)](bedrooms-per-home-30901.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30901>
+- [Bedrooms per Home in ZIP Code 30904 (Augusta, GA)](bedrooms-per-home-30904.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30904>
+- [Bedrooms per Home in ZIP Code 30905 (Augusta, GA)](bedrooms-per-home-30905.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/30905>
+- [Bedrooms per Home in ZIP Code 31001 (Abbeville, GA)](bedrooms-per-home-31001.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31001>
+- [Bedrooms per Home in ZIP Code 31002 (Adrian, GA)](bedrooms-per-home-31002.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31002>
+- [Bedrooms per Home in ZIP Code 31005 (Bonaire, GA)](bedrooms-per-home-31005.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31005>
+- [Bedrooms per Home in ZIP Code 31006 (Butler, GA)](bedrooms-per-home-31006.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31006>
+- [Bedrooms per Home in ZIP Code 31008 (Byron, GA): 27.4% Have 4 or More Bedrooms](bedrooms-per-home-31008.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31008>
+- [Bedrooms per Home in ZIP Code 31009 (Cadwell, GA)](bedrooms-per-home-31009.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31009>
+- [Bedrooms per Home in ZIP Code 31012 (Chester, GA)](bedrooms-per-home-31012.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31012>
+- [Bedrooms per Home in ZIP Code 31014 (Cochran, GA)](bedrooms-per-home-31014.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31014>
+- [Bedrooms per Home in ZIP Code 31015 (Cordele, GA)](bedrooms-per-home-31015.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31015>
+- [Bedrooms per Home in ZIP Code 31016 (Culloden, GA)](bedrooms-per-home-31016.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31016>
+- [Bedrooms per Home in ZIP Code 31017 (Danville, GA)](bedrooms-per-home-31017.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31017>
+- [Bedrooms per Home in ZIP Code 31018 (Davisboro, GA)](bedrooms-per-home-31018.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31018>
+- [Bedrooms per Home in ZIP Code 31019 (Dexter, GA)](bedrooms-per-home-31019.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31019>
+- [Bedrooms per Home in ZIP Code 31020 (Dry Branch, GA)](bedrooms-per-home-31020.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31020>
+- [Bedrooms per Home in ZIP Code 31021 (Dublin, GA)](bedrooms-per-home-31021.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31021>
+- [Bedrooms per Home in ZIP Code 31022 (Dudley, GA)](bedrooms-per-home-31022.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31022>
+- [Bedrooms per Home in ZIP Code 31023 (Eastman, GA)](bedrooms-per-home-31023.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31023>
+- [Bedrooms per Home in ZIP Code 31024 (Eatonton, GA)](bedrooms-per-home-31024.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31024>
+- [Bedrooms per Home in ZIP Code 31025 (Elko, GA): 24.3% Have 4 or More Bedrooms](bedrooms-per-home-31025.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31025>
+- [Bedrooms per Home in ZIP Code 31027 (East Dublin, GA)](bedrooms-per-home-31027.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31027>
+- [Bedrooms per Home in ZIP Code 31028 (Centerville, GA)](bedrooms-per-home-31028.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31028>
+- [Bedrooms per Home in ZIP Code 31029 (Forsyth, GA)](bedrooms-per-home-31029.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31029>
+- [Bedrooms per Home in ZIP Code 31030 (Fort Valley, GA)](bedrooms-per-home-31030.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31030>
+- [Bedrooms per Home in ZIP Code 31031 (Gordon, GA)](bedrooms-per-home-31031.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31031>
+- [Bedrooms per Home in ZIP Code 31032 (Gray, GA): 32.1% Have 4 or More Bedrooms](bedrooms-per-home-31032.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31032>
+- [Bedrooms per Home in ZIP Code 31033 (Haddock, GA)](bedrooms-per-home-31033.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31033>
+- [Bedrooms per Home in ZIP Code 31035 (Harrison, GA)](bedrooms-per-home-31035.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31035>
+- [Bedrooms per Home in ZIP Code 31036 (Hawkinsville, GA)](bedrooms-per-home-31036.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31036>
+- [Bedrooms per Home in ZIP Code 31037 (Mc Rae Helena, GA)](bedrooms-per-home-31037.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31037>
+- [Bedrooms per Home in ZIP Code 31042 (Irwinton, GA)](bedrooms-per-home-31042.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31042>
+- [Bedrooms per Home in ZIP Code 31044 (Jeffersonville, GA)](bedrooms-per-home-31044.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31044>
+- [Bedrooms per Home in ZIP Code 31046 (Juliette, GA)](bedrooms-per-home-31046.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31046>
+- [Bedrooms per Home in ZIP Code 31047 (Kathleen, GA)](bedrooms-per-home-31047.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31047>
+- [Bedrooms per Home in ZIP Code 31049 (Kite, GA): 21.9% Have 4 or More Bedrooms](bedrooms-per-home-31049.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31049>
+- [Bedrooms per Home in ZIP Code 31050 (Knoxville, GA)](bedrooms-per-home-31050.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31050>
+- [Bedrooms per Home in ZIP Code 31052 (Lizella, GA)](bedrooms-per-home-31052.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31052>
+- [Bedrooms per Home in ZIP Code 31054 (Mc Intyre, GA)](bedrooms-per-home-31054.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31054>
+- [Bedrooms per Home in ZIP Code 31055 (Mc Rae Helena, GA)](bedrooms-per-home-31055.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31055>
+- [Bedrooms per Home in ZIP Code 31057 (Marshallville, GA)](bedrooms-per-home-31057.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31057>
+- [Bedrooms per Home in ZIP Code 31058 (Mauk, GA): 14.9% Have 4 or More Bedrooms](bedrooms-per-home-31058.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31058>
+- [Bedrooms per Home in ZIP Code 31060 (Milan, GA): 26.2% Have 4 or More Bedrooms](bedrooms-per-home-31060.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31060>
+- [Bedrooms per Home in ZIP Code 31063 (Montezuma, GA)](bedrooms-per-home-31063.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31063>
+- [Bedrooms per Home in ZIP Code 31064 (Monticello, GA)](bedrooms-per-home-31064.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31064>
+- [Bedrooms per Home in ZIP Code 31065 (Montrose, GA)](bedrooms-per-home-31065.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31065>
+- [Bedrooms per Home in ZIP Code 31068 (Oglethorpe, GA)](bedrooms-per-home-31068.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31068>
+- [Bedrooms per Home in ZIP Code 31069 (Perry, GA): 26.4% Have 4 or More Bedrooms](bedrooms-per-home-31069.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31069>
+- [Bedrooms per Home in ZIP Code 31071 (Pineview, GA)](bedrooms-per-home-31071.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31071>
+- [Bedrooms per Home in ZIP Code 31072 (Pitts, GA): 16.8% Have 4 or More Bedrooms](bedrooms-per-home-31072.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31072>
+- [Bedrooms per Home in ZIP Code 31075 (Rentz, GA): 22.5% Have 4 or More Bedrooms](bedrooms-per-home-31075.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31075>
+- [Bedrooms per Home in ZIP Code 31076 (Reynolds, GA)](bedrooms-per-home-31076.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31076>
+- [Bedrooms per Home in ZIP Code 31077 (Rhine, GA): 10.6% Have 4 or More Bedrooms](bedrooms-per-home-31077.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31077>
+- [Bedrooms per Home in ZIP Code 31078 (Roberta, GA)](bedrooms-per-home-31078.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31078>
+- [Bedrooms per Home in ZIP Code 31079 (Rochelle, GA)](bedrooms-per-home-31079.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31079>
+- [Bedrooms per Home in ZIP Code 31082 (Sandersville, GA)](bedrooms-per-home-31082.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31082>
+- [Bedrooms per Home in ZIP Code 31087 (Sparta, GA)](bedrooms-per-home-31087.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31087>
+- [Bedrooms per Home in ZIP Code 31089 (Tennille, GA)](bedrooms-per-home-31089.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31089>
+- [Bedrooms per Home in ZIP Code 31091 (Unadilla, GA)](bedrooms-per-home-31091.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31091>
+- [Bedrooms per Home in ZIP Code 31092 (Vienna, GA)](bedrooms-per-home-31092.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31092>
+- [Bedrooms per Home in ZIP Code 31093 (Warner Robins, GA)](bedrooms-per-home-31093.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31093>
+- [Bedrooms per Home in ZIP Code 31096 (Wrightsville, GA)](bedrooms-per-home-31096.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31096>
+- [Bedrooms per Home in ZIP Code 31097 (Yatesville, GA)](bedrooms-per-home-31097.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31097>
+- [Bedrooms per Home in ZIP Code 31098 (Warner Robins, GA)](bedrooms-per-home-31098.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31098>
+- [Bedrooms per Home in ZIP Code 31201 (Macon, GA): 7.5% Have 4 or More Bedrooms](bedrooms-per-home-31201.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31201>
+- [Bedrooms per Home in ZIP Code 31204 (Macon, GA): 12.2% Have 4 or More Bedrooms](bedrooms-per-home-31204.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31204>
+- [Bedrooms per Home in ZIP Code 31206 (Macon, GA): 9.6% Have 4 or More Bedrooms](bedrooms-per-home-31206.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31206>
+- [Bedrooms per Home in ZIP Code 31210 (Macon, GA): 27.2% Have 4 or More Bedrooms](bedrooms-per-home-31210.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31210>
+- [Bedrooms per Home in ZIP Code 31211 (Macon, GA): 25.5% Have 4 or More Bedrooms](bedrooms-per-home-31211.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31211>
+- [Bedrooms per Home in ZIP Code 31216 (Macon, GA): 26.2% Have 4 or More Bedrooms](bedrooms-per-home-31216.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31216>
+- [Bedrooms per Home in ZIP Code 31217 (Macon, GA): 24.3% Have 4 or More Bedrooms](bedrooms-per-home-31217.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31217>
+- [Bedrooms per Home in ZIP Code 31220 (Macon, GA): 16.5% Have 4 or More Bedrooms](bedrooms-per-home-31220.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31220>
+- [Bedrooms per Home in ZIP Code 31301 (Allenhurst, GA)](bedrooms-per-home-31301.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31301>
+- [Bedrooms per Home in ZIP Code 31302 (Bloomingdale, GA)](bedrooms-per-home-31302.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31302>
+- [Bedrooms per Home in ZIP Code 31303 (Clyo, GA): 24.5% Have 4 or More Bedrooms](bedrooms-per-home-31303.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31303>
+- [Bedrooms per Home in ZIP Code 31305 (Darien, GA)](bedrooms-per-home-31305.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31305>
+- [Bedrooms per Home in ZIP Code 31307 (Eden, GA): 40.6% Have 4 or More Bedrooms](bedrooms-per-home-31307.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31307>
+- [Bedrooms per Home in ZIP Code 31308 (Ellabell, GA)](bedrooms-per-home-31308.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31308>
+- [Bedrooms per Home in ZIP Code 31312 (Guyton, GA)](bedrooms-per-home-31312.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31312>
+- [Bedrooms per Home in ZIP Code 31315 (Fort Stewart, GA)](bedrooms-per-home-31315.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31315>
+- [Bedrooms per Home in ZIP Code 31316 (Ludowici, GA)](bedrooms-per-home-31316.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31316>
+- [Bedrooms per Home in ZIP Code 31320 (Midway, GA)](bedrooms-per-home-31320.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31320>
+- [Bedrooms per Home in ZIP Code 31321 (Pembroke, GA)](bedrooms-per-home-31321.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31321>
+- [Bedrooms per Home in ZIP Code 31322 (Pooler, GA)](bedrooms-per-home-31322.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31322>
+- [Bedrooms per Home in ZIP Code 31323 (Riceboro, GA)](bedrooms-per-home-31323.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31323>
+- [Bedrooms per Home in ZIP Code 31324 (Richmond Hill, GA)](bedrooms-per-home-31324.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31324>
+- [Bedrooms per Home in ZIP Code 31326 (Rincon, GA)](bedrooms-per-home-31326.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31326>
+- [Bedrooms per Home in ZIP Code 31328 (Tybee Island, GA)](bedrooms-per-home-31328.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31328>
+- [Bedrooms per Home in ZIP Code 31329 (Springfield, GA)](bedrooms-per-home-31329.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31329>
+- [Bedrooms per Home in ZIP Code 31331 (Townsend, GA)](bedrooms-per-home-31331.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31331>
+- [Bedrooms per Home in ZIP Code 31401 (Savannah, GA)](bedrooms-per-home-31401.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31401>
+- [Bedrooms per Home in ZIP Code 31404 (Savannah, GA)](bedrooms-per-home-31404.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31404>
+- [Bedrooms per Home in ZIP Code 31405 (Savannah, GA)](bedrooms-per-home-31405.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31405>
+- [Bedrooms per Home in ZIP Code 31406 (Savannah, GA)](bedrooms-per-home-31406.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31406>
+- [Bedrooms per Home in ZIP Code 31407 (Port Wentworth, GA)](bedrooms-per-home-31407.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31407>
+- [Bedrooms per Home in ZIP Code 31408 (Savannah, GA)](bedrooms-per-home-31408.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31408>
+- [Bedrooms per Home in ZIP Code 31410 (Savannah, GA)](bedrooms-per-home-31410.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31410>
+- [Bedrooms per Home in ZIP Code 31411 (Savannah, GA)](bedrooms-per-home-31411.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31411>
+- [Bedrooms per Home in ZIP Code 31415 (Savannah, GA)](bedrooms-per-home-31415.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31415>
+- [Bedrooms per Home in ZIP Code 31501 (Waycross, GA)](bedrooms-per-home-31501.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31501>
+- [Bedrooms per Home in ZIP Code 31503 (Waycross, GA)](bedrooms-per-home-31503.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31503>
+- [Bedrooms per Home in ZIP Code 31510 (Alma, GA): 11.8% Have 4 or More Bedrooms](bedrooms-per-home-31510.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31510>
+- [Bedrooms per Home in ZIP Code 31512 (Ambrose, GA)](bedrooms-per-home-31512.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31512>
+- [Bedrooms per Home in ZIP Code 31513 (Baxley, GA)](bedrooms-per-home-31513.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31513>
+- [Bedrooms per Home in ZIP Code 31516 (Blackshear, GA)](bedrooms-per-home-31516.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31516>
+- [Bedrooms per Home in ZIP Code 31519 (Broxton, GA)](bedrooms-per-home-31519.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31519>
+- [Bedrooms per Home in ZIP Code 31520 (Brunswick, GA)](bedrooms-per-home-31520.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31520>
+- [Bedrooms per Home in ZIP Code 31522 (Saint Simons Island, GA)](bedrooms-per-home-31522.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31522>
+- [Bedrooms per Home in ZIP Code 31523 (Brunswick, GA)](bedrooms-per-home-31523.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31523>
+- [Bedrooms per Home in ZIP Code 31525 (Brunswick, GA)](bedrooms-per-home-31525.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31525>
+- [Bedrooms per Home in ZIP Code 31527 (Jekyll Island, GA)](bedrooms-per-home-31527.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31527>
+- [Bedrooms per Home in ZIP Code 31533 (Douglas, GA)](bedrooms-per-home-31533.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31533>
+- [Bedrooms per Home in ZIP Code 31535 (Douglas, GA)](bedrooms-per-home-31535.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31535>
+- [Bedrooms per Home in ZIP Code 31537 (Folkston, GA)](bedrooms-per-home-31537.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31537>
+- [Bedrooms per Home in ZIP Code 31539 (Hazlehurst, GA)](bedrooms-per-home-31539.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31539>
+- [Bedrooms per Home in ZIP Code 31542 (Hoboken, GA)](bedrooms-per-home-31542.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31542>
+- [Bedrooms per Home in ZIP Code 31543 (Hortense, GA)](bedrooms-per-home-31543.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31543>
+- [Bedrooms per Home in ZIP Code 31545 (Jesup, GA): 11.9% Have 4 or More Bedrooms](bedrooms-per-home-31545.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31545>
+- [Bedrooms per Home in ZIP Code 31546 (Jesup, GA): 22.3% Have 4 or More Bedrooms](bedrooms-per-home-31546.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31546>
+- [Bedrooms per Home in ZIP Code 31548 (Kingsland, GA)](bedrooms-per-home-31548.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31548>
+- [Bedrooms per Home in ZIP Code 31549 (Lumber City, GA)](bedrooms-per-home-31549.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31549>
+- [Bedrooms per Home in ZIP Code 31553 (Nahunta, GA)](bedrooms-per-home-31553.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31553>
+- [Bedrooms per Home in ZIP Code 31554 (Nicholls, GA)](bedrooms-per-home-31554.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31554>
+- [Bedrooms per Home in ZIP Code 31555 (Odum, GA): 16.7% Have 4 or More Bedrooms](bedrooms-per-home-31555.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31555>
+- [Bedrooms per Home in ZIP Code 31557 (Patterson, GA)](bedrooms-per-home-31557.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31557>
+- [Bedrooms per Home in ZIP Code 31558 (Saint Marys, GA)](bedrooms-per-home-31558.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31558>
+- [Bedrooms per Home in ZIP Code 31560 (Screven, GA)](bedrooms-per-home-31560.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31560>
+- [Bedrooms per Home in ZIP Code 31562 (Saint George, GA)](bedrooms-per-home-31562.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31562>
+- [Bedrooms per Home in ZIP Code 31563 (Surrency, GA)](bedrooms-per-home-31563.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31563>
+- [Bedrooms per Home in ZIP Code 31565 (Waverly, GA)](bedrooms-per-home-31565.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31565>
+- [Bedrooms per Home in ZIP Code 31566 (Waynesville, GA)](bedrooms-per-home-31566.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31566>
+- [Bedrooms per Home in ZIP Code 31567 (West Green, GA)](bedrooms-per-home-31567.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31567>
+- [Bedrooms per Home in ZIP Code 31569 (Woodbine, GA)](bedrooms-per-home-31569.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31569>
+- [Bedrooms per Home in ZIP Code 31601 (Valdosta, GA)](bedrooms-per-home-31601.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31601>
+- [Bedrooms per Home in ZIP Code 31602 (Valdosta, GA)](bedrooms-per-home-31602.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31602>
+- [Bedrooms per Home in ZIP Code 31605 (Valdosta, GA)](bedrooms-per-home-31605.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31605>
+- [Bedrooms per Home in ZIP Code 31606 (Valdosta, GA)](bedrooms-per-home-31606.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31606>
+- [Bedrooms per Home in ZIP Code 31620 (Adel, GA): 18.3% Have 4 or More Bedrooms](bedrooms-per-home-31620.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31620>
+- [Bedrooms per Home in ZIP Code 31622 (Alapaha, GA)](bedrooms-per-home-31622.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31622>
+- [Bedrooms per Home in ZIP Code 31624 (Axson, GA): 7.3% Have 4 or More Bedrooms](bedrooms-per-home-31624.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31624>
+- [Bedrooms per Home in ZIP Code 31626 (Boston, GA)](bedrooms-per-home-31626.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31626>
+- [Bedrooms per Home in ZIP Code 31629 (Dixie, GA): 27.7% Have 4 or More Bedrooms](bedrooms-per-home-31629.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31629>
+- [Bedrooms per Home in ZIP Code 31632 (Hahira, GA)](bedrooms-per-home-31632.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/31632>
