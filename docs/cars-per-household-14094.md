@@ -1,0 +1,94 @@
+---
+title: "Cars per Household in ZIP Code 14094 (Lockport, NY): 8.2% Have No Car"
+description: "In ZIP Code 14094 (Lockport, NY), 8.2% of households have no car. That is about the same as the U.S. share (8.4%). ZIP 14094 has the 497th highest sha"
+---
+
+# Cars per Household in ZIP Code 14094 (Lockport, NY): 8.2% Have No Car
+
+In ZIP Code 14094 (Lockport, NY), 8.2% of households have no car. That is about the same as the U.S. share (8.4%). ZIP 14094 has the 497th highest share of
+
+## Cars per Household in ZIP Code 14094 (Lockport, NY)
+
+In ZIP Code 14094 (Lockport, NY), 8.2% of households have no car. That is about the same as the U.S. share (8.4%).
+
+ZIP 14094 has the 497th highest share of 1,219 New York ZIP codes.
+
+## How it compares
+
+ZIP 14094 8.2% Niagara County 9.9% New York 29.2% United States 8.4%
+
+## The full picture in ZIP 14094
+
+The dark line marks the U.S. share.
+
+No car 8.2% 1 car 36.2% 2 cars 36.7% 3 cars 13.6% 4 or more 5.3% Group Households Share New York U.S.
+
+No car 1,770 8.2% 29.2% 8.4%
+
+1 car 7,845 36.2% 33.6% 33.1%
+
+2 cars 7,936 36.7% 25.4% 36.6%
+
+3 cars 2,945 13.6% 8.1% 14.5%
+
+4 or more 1,146 5.3% 3.6% 7.4%
+
+## Where ZIP 14094 falls among New York ZIP codes
+
+Each bar counts New York ZIP codes. The purple bar is where ZIP 14094 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,280 New York ZIP codes with 1,000 or more residents, those with a higher share of homes in buildings with 10 or more units tend to have a higher share of households without a car (correlation 0.89). ZIP 14094's share of homes in buildings with 10 or more units is 7.6%. Going by that alone, you would expect its share of households without a car to be about 9.8%. It is 8.2%, close to what you would expect.
+
+↑ Share of households without a car (0.0% to 81.3%) Share of homes in buildings with 10 or more units (0.0% to 95.6%) → Each dot is one of the New York ZIP codes; 256 of 1,280 are drawn. The purple dot is ZIP 14094. Two things moving together does not mean one causes the other.
+
+## ZIP 14094's statistical twins
+
+We compared ZIP 14094 with 1,295 other New York ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 13440.
+
+ZIP code Residents Share of households without a car
+
+ZIP 14094 50,153 8.2%
+
+ZIP 13440 41,555 14.4%
+
+ZIP 14304 29,208 7.7%
+
+ZIP 12010 27,750 10.4%
+
+ZIP 12095 12,391 9.9%
+
+ZIP 14224 41,219 7.1%
+
+## Highest and lowest in Niagara County
+
+ZIP code Share of households without a car
+
+ZIP 14303 28.4%
+
+ZIP 14301 28.2%
+
+ZIP 14305 16.9%
+
+ZIP 14120 8.3%
+
+ZIP 14094 8.2%
+
+ZIP 14172 2.8%
+
+ZIP 14174 2.6%
+
+ZIP 14132 2.0%
+
+ZIP 14067 1.8%
+
+ZIP 14008 1.6%
+
+17 ZIP codes in Niagara County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/14094](https://www.aptologia.com/us/studies/cars-per-household/14094)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
