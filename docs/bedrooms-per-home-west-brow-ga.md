@@ -1,0 +1,86 @@
+---
+title: "Bedrooms per Home in West Brow, GA: 18.6% Have 4 or More Bedrooms"
+description: "In West Brow, GA, 18.6% of homes have four or more bedrooms. That is 3.9 percentage points below the U.S. share (22.5%). It also stands out on “3 bedr"
+---
+
+# Bedrooms per Home in West Brow, GA: 18.6% Have 4 or More Bedrooms
+
+In West Brow, GA, 18.6% of homes have four or more bedrooms. That is 3.9 percentage points below the U.S. share (22.5%). It also stands out on “3 bedrooms”
+
+## Bedrooms per Home in West Brow, GA
+
+In West Brow, GA, 18.6% of homes have four or more bedrooms. That is 3.9 percentage points below the U.S. share (22.5%).
+
+It also stands out on “3 bedrooms”: 58.5%, against 38.7% nationwide.
+
+West Brow has the 175th highest share of 361 Georgia cities and towns.
+
+## How it compares
+
+West Brow 18.6% Dade County 14.3% Georgia 28.4% United States 22.5%
+
+## The full picture in West Brow
+
+The dark line marks the U.S. share.
+
+Studio 0.0% 1 bedroom 9.9% 2 bedrooms 12.9% 3 bedrooms 58.5% 4 bedrooms 16.1% 5 or more 2.4% Group Homes Share Georgia U.S.
+
+Studio 0 0.0% 1.6% 2.9%
+
+1 bedroom 53 9.9% 7.7% 10.9%
+
+2 bedrooms 69 12.9% 21.2% 25.0%
+
+3 bedrooms 312 58.5% 41.1% 38.7%
+
+4 bedrooms 86 16.1% 20.2% 17.5%
+
+5 or more 13 2.4% 8.2% 4.9%
+
+## Where West Brow falls among Georgia cities and towns
+
+Each bar counts Georgia cities and towns. The purple bar is where West Brow falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 375 Georgia cities and towns with 1,000 or more residents, those with a higher median home value tend to have a higher share of homes with four or more bedrooms (correlation 0.62). West Brow's median home value is $279,100. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 24.3%. It is 18.6%.
+
+↑ Share of homes with four or more bedrooms (4.7% to 70.1%) Median home value ($48,500 to $718,300) → Each dot is one of the Georgia cities and towns; 188 of 375 are drawn. The purple dot is West Brow. Two things moving together does not mean one causes the other.
+
+## West Brow's statistical twins
+
+We compared West Brow with 385 other Georgia cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Fairfield Plantation.
+
+City or town Residents Share of homes with four or more bedrooms
+
+West Brow 1,044 18.6%
+
+Fairfield Plantation 6,172 43.2%
+
+Emerson 1,573 18.1%
+
+Varnell 2,920 25.6%
+
+Bogart 1,403 17.2%
+
+Bremen 7,488 30.3%
+
+## What else is unusual about West Brow
+
+Measure West Brow Against U.S. cities and towns
+
+Share of households that moved in since 2020 3.0% lower than about 99%
+
+Share of households that rent 3.9% lower than about 98%
+
+Share of households with only a smartphone 0.9% lower than about 97%
+
+Share of households earning $200,000 or more 42.4% higher than about 97%
+
+Share of homeowners spending 30% or more on housing 11.4% lower than about 94%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/west-brow-ga](https://www.aptologia.com/us/studies/bedrooms-per-home/west-brow-ga)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

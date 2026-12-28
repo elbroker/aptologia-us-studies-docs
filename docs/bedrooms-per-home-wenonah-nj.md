@@ -1,0 +1,108 @@
+---
+title: "Bedrooms per Home in Wenonah, NJ: 45.0% Have 4 or More Bedrooms"
+description: "In Wenonah, NJ, 45.0% of homes have four or more bedrooms. That is twice the U.S. share (22.5%). It also stands out on “4 bedrooms”: 38.5%, against 17"
+---
+
+# Bedrooms per Home in Wenonah, NJ: 45.0% Have 4 or More Bedrooms
+
+In Wenonah, NJ, 45.0% of homes have four or more bedrooms. That is twice the U.S. share (22.5%). It also stands out on “4 bedrooms”: 38.5%, against 17.5%…
+
+## Bedrooms per Home in Wenonah, NJ
+
+In Wenonah, NJ, 45.0% of homes have four or more bedrooms. That is twice the U.S. share (22.5%).
+
+It also stands out on “4 bedrooms”: 38.5%, against 17.5% nationwide.
+
+It is higher than in about 93% of U.S. cities and towns.
+
+Wenonah has the 109th highest share of 544 New Jersey cities and towns.
+
+## How it compares
+
+Wenonah 45.0% Gloucester County 31.6% New Jersey 25.6% United States 22.5%
+
+## The full picture in Wenonah
+
+The dark line marks the U.S. share.
+
+Studio 0.0% 1 bedroom 4.1% 2 bedrooms 7.9% 3 bedrooms 43.0% 4 bedrooms 38.5% 5 or more 6.5% Group Homes Share New Jersey U.S.
+
+Studio 0 0.0% 3.1% 2.9%
+
+1 bedroom 36 4.1% 14.1% 10.9%
+
+2 bedrooms 70 7.9% 25.6% 25.0%
+
+3 bedrooms 379 43.0% 31.5% 38.7%
+
+4 bedrooms 340 38.5% 19.6% 17.5%
+
+5 or more 57 6.5% 6.0% 4.9%
+
+## Where Wenonah falls among New Jersey cities and towns
+
+Each bar counts New Jersey cities and towns. The purple bar is where Wenonah falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 540 New Jersey cities and towns with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with four or more bedrooms (correlation 0.80). Wenonah's median household income is $131,667. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 32.1%. It is 45.0%.
+
+↑ Share of homes with four or more bedrooms (0.8% to 73.3%) Median household income ($40,546 to over $250,000) → Each dot is one of the New Jersey cities and towns; 180 of 540 are drawn. The purple dot is Wenonah. Two things moving together does not mean one causes the other.
+
+## Wenonah's statistical twins
+
+We compared Wenonah with 551 other New Jersey cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Woodbury Heights.
+
+City or town Residents Share of homes with four or more bedrooms
+
+Wenonah 2,261 45.0%
+
+Woodbury Heights 3,117 51.9%
+
+Linwood 6,992 45.3%
+
+Ringwood 11,657 36.2%
+
+Hamilton Square 11,622 47.5%
+
+Ashland 9,320 36.9%
+
+## What else is unusual about Wenonah
+
+Measure Wenonah Against U.S. cities and towns
+
+Share of homes heated with electricity 4.6% lower than about 97%
+
+Share of households that rent 7.4% lower than about 94%
+
+## Highest and lowest in Gloucester County
+
+City or town Share of homes with four or more bedrooms
+
+Turnersville 73.1%
+
+Richwood 69.6%
+
+Sewell 53.4%
+
+Woodbury Heights 51.9%
+
+Wenonah 45.0%
+
+Westville 15.5%
+
+Woodbury 14.3%
+
+Victory Lakes 10.6%
+
+Paulsboro 9.7%
+
+Thorofare 7.1%
+
+24 cities and towns in Gloucester County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/wenonah-nj](https://www.aptologia.com/us/studies/bedrooms-per-home/wenonah-nj)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
