@@ -141661,3 +141661,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Age Distribution in ZIP Code 78569 (Lyford, TX): 24.6% Are 65 or Older](age-distribution-78569.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78569>
 - [Age Distribution in ZIP Code 78570 (Mercedes, TX): 11.9% Are 65 or Older](age-distribution-78570.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78570>
 - [Age Distribution in ZIP Code 78573 (Mission, TX): 9.1% Are 65 or Older](age-distribution-78573.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78573>
+- [Age Distribution in ZIP Code 78575 (Olmito, TX): 15.7% Are 65 or Older](age-distribution-78575.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78575>
+- [Age Distribution in ZIP Code 78576 (Penitas, TX): 5.5% Are 65 or Older](age-distribution-78576.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78576>
+- [Age Distribution in ZIP Code 78578 (Port Isabel, TX): 27.2% Are 65 or Older](age-distribution-78578.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78578>
+- [Age Distribution in ZIP Code 78579 (Progreso, TX): 25.2% Are 65 or Older](age-distribution-78579.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78579>
+- [Age Distribution in ZIP Code 78580 (Raymondville, TX): 11.3% Are 65 or Older](age-distribution-78580.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78580>
+- [Age Distribution in ZIP Code 78582 (Rio Grande City, TX): 9.6% Are 65 or Older](age-distribution-78582.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78582>
+- [Age Distribution in ZIP Code 78583 (Rio Hondo, TX): 23.3% Are 65 or Older](age-distribution-78583.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78583>
+- [Age Distribution in ZIP Code 78584 (Roma, TX): 14.4% Are 65 or Older](age-distribution-78584.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78584>
+- [Age Distribution in ZIP Code 78586 (San Benito, TX): 13.7% Are 65 or Older](age-distribution-78586.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78586>
+- [Age Distribution in ZIP Code 78589 (San Juan, TX): 12.5% Are 65 or Older](age-distribution-78589.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78589>
+- [Age Distribution in ZIP Code 78592 (Santa Maria, TX): 34.1% Are 65 or Older](age-distribution-78592.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78592>
+- [Age Distribution in ZIP Code 78593 (Santa Rosa, TX): 9.3% Are 65 or Older](age-distribution-78593.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78593>
+- [Age Distribution in ZIP Code 78594 (Sebastian, TX): 30.9% Are 65 or Older](age-distribution-78594.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78594>
+- [Age Distribution in ZIP Code 78595 (Sullivan City, TX): 11.4% Are 65 or Older](age-distribution-78595.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78595>
+- [Age Distribution in ZIP Code 78596 (Weslaco, TX): 15.9% Are 65 or Older](age-distribution-78596.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78596>
+- [Age Distribution in ZIP Code 78597 (South Padre Island, TX)](age-distribution-78597.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78597>
+- [Age Distribution in ZIP Code 78599 (Weslaco, TX): 8.0% Are 65 or Older](age-distribution-78599.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78599>
+- [Age Distribution in ZIP Code 78602 (Bastrop, TX): 14.8% Are 65 or Older](age-distribution-78602.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78602>
+- [Age Distribution in ZIP Code 78605 (Bertram, TX): 16.0% Are 65 or Older](age-distribution-78605.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78605>
+- [Age Distribution in ZIP Code 78606 (Blanco, TX): 23.0% Are 65 or Older](age-distribution-78606.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78606>
+- [Age Distribution in ZIP Code 78609 (Buchanan Dam, TX): 39.3% Are 65 or Older](age-distribution-78609.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78609>
+- [Age Distribution in ZIP Code 78610 (Buda, TX): 9.2% Are 65 or Older](age-distribution-78610.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78610>
+- [Age Distribution in ZIP Code 78611 (Burnet, TX): 27.4% Are 65 or Older](age-distribution-78611.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78611>
+- [Age Distribution in ZIP Code 78612 (Cedar Creek, TX): 12.8% Are 65 or Older](age-distribution-78612.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78612>
+- [Age Distribution in ZIP Code 78615 (Coupland, TX): 19.3% Are 65 or Older](age-distribution-78615.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78615>
+- [Age Distribution in ZIP Code 78616 (Dale, TX): 9.4% Are 65 or Older](age-distribution-78616.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78616>
+- [Age Distribution in ZIP Code 78617 (Del Valle, TX): 8.5% Are 65 or Older](age-distribution-78617.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78617>
+- [Age Distribution in ZIP Code 78619 (Driftwood, TX): 26.3% Are 65 or Older](age-distribution-78619.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78619>
+- [Age Distribution in ZIP Code 78620 (Dripping Springs, TX)](age-distribution-78620.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78620>
+- [Age Distribution in ZIP Code 78621 (Elgin, TX): 12.5% Are 65 or Older](age-distribution-78621.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78621>
+- [Age Distribution in ZIP Code 78623 (Fischer, TX): 35.0% Are 65 or Older](age-distribution-78623.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78623>
+- [Age Distribution in ZIP Code 78624 (Fredericksburg, TX): 30.3% Are 65 or Older](age-distribution-78624.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78624>
+- [Age Distribution in ZIP Code 78626 (Georgetown, TX): 10.1% Are 65 or Older](age-distribution-78626.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78626>
+- [Age Distribution in ZIP Code 78628 (Georgetown, TX): 17.2% Are 65 or Older](age-distribution-78628.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78628>
+- [Age Distribution in ZIP Code 78629 (Gonzales, TX): 14.2% Are 65 or Older](age-distribution-78629.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78629>
+- [Age Distribution in ZIP Code 78631 (Harper, TX): 25.5% Are 65 or Older](age-distribution-78631.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78631>
+- [Age Distribution in ZIP Code 78632 (Harwood, TX): 32.7% Are 65 or Older](age-distribution-78632.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78632>
+- [Age Distribution in ZIP Code 78633 (Georgetown, TX): 55.0% Are 65 or Older](age-distribution-78633.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78633>
+- [Age Distribution in ZIP Code 78634 (Hutto, TX): 7.5% Are 65 or Older](age-distribution-78634.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78634>
+- [Age Distribution in ZIP Code 78636 (Johnson City, TX): 26.2% Are 65 or Older](age-distribution-78636.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78636>
+- [Age Distribution in ZIP Code 78638 (Kingsbury, TX): 20.9% Are 65 or Older](age-distribution-78638.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78638>
+- [Age Distribution in ZIP Code 78639 (Kingsland, TX): 30.2% Are 65 or Older](age-distribution-78639.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78639>
+- [Age Distribution in ZIP Code 78642 (Liberty Hill, TX): 11.0% Are 65 or Older](age-distribution-78642.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78642>
+- [Age Distribution in ZIP Code 78643 (Llano, TX): 35.1% Are 65 or Older](age-distribution-78643.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78643>
+- [Age Distribution in ZIP Code 78644 (Lockhart, TX): 16.8% Are 65 or Older](age-distribution-78644.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78644>
+- [Age Distribution in ZIP Code 78645 (Leander, TX): 27.2% Are 65 or Older](age-distribution-78645.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78645>
+- [Age Distribution in ZIP Code 78648 (Luling, TX): 25.4% Are 65 or Older](age-distribution-78648.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78648>
+- [Age Distribution in ZIP Code 78650 (Mc Dade, TX): 24.6% Are 65 or Older](age-distribution-78650.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78650>
+- [Age Distribution in ZIP Code 78652 (Manchaca, TX): 13.6% Are 65 or Older](age-distribution-78652.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78652>
+- [Age Distribution in ZIP Code 78653 (Manor, TX): 6.0% Are 65 or Older](age-distribution-78653.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78653>
+- [Age Distribution in ZIP Code 78654 (Marble Falls, TX): 22.9% Are 65 or Older](age-distribution-78654.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78654>
+- [Age Distribution in ZIP Code 78655 (Martindale, TX): 10.4% Are 65 or Older](age-distribution-78655.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78655>
+- [Age Distribution in ZIP Code 78656 (Maxwell, TX): 8.9% Are 65 or Older](age-distribution-78656.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78656>
+- [Age Distribution in ZIP Code 78657 (Horseshoe Bay, TX): 37.7% Are 65 or Older](age-distribution-78657.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78657>
+- [Age Distribution in ZIP Code 78659 (Paige, TX): 17.9% Are 65 or Older](age-distribution-78659.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78659>
+- [Age Distribution in ZIP Code 78661 (Prairie Lea, TX): 18.1% Are 65 or Older](age-distribution-78661.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78661>
+- [Age Distribution in ZIP Code 78662 (Red Rock, TX): 27.3% Are 65 or Older](age-distribution-78662.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78662>
+- [Age Distribution in ZIP Code 78663 (Round Mountain, TX): 51.1% Are 65 or Older](age-distribution-78663.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78663>
+- [Age Distribution in ZIP Code 78669 (Spicewood, TX): 24.8% Are 65 or Older](age-distribution-78669.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78669>
+- [Age Distribution in ZIP Code 78672 (Tow, TX): 61.4% Are 65 or Older](age-distribution-78672.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78672>
+- [Age Distribution in ZIP Code 78676 (Wimberley, TX): 29.1% Are 65 or Older](age-distribution-78676.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78676>
+- [Age Distribution in ZIP Code 78681 (Round Rock, TX): 11.3% Are 65 or Older](age-distribution-78681.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78681>
+- [Age Distribution in ZIP Code 78701 (Austin, TX): 17.5% Are 65 or Older](age-distribution-78701.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78701>
+- [Age Distribution in ZIP Code 78702 (Austin, TX): 9.9% Are 65 or Older](age-distribution-78702.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78702>
+- [Age Distribution in ZIP Code 78703 (Austin, TX): 14.6% Are 65 or Older](age-distribution-78703.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78703>
+- [Age Distribution in ZIP Code 78704 (Austin, TX): 7.9% Are 65 or Older](age-distribution-78704.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78704>
+- [Age Distribution in ZIP Code 78705 (Austin, TX): 2.7% Are 65 or Older](age-distribution-78705.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78705>
+- [Age Distribution in ZIP Code 78717 (Austin, TX): 9.7% Are 65 or Older](age-distribution-78717.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78717>
+- [Age Distribution in ZIP Code 78719 (Austin, TX): 19.4% Are 65 or Older](age-distribution-78719.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78719>
+- [Age Distribution in ZIP Code 78721 (Austin, TX): 8.6% Are 65 or Older](age-distribution-78721.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78721>
+- [Age Distribution in ZIP Code 78722 (Austin, TX): 9.1% Are 65 or Older](age-distribution-78722.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78722>
+- [Age Distribution in ZIP Code 78723 (Austin, TX): 11.6% Are 65 or Older](age-distribution-78723.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78723>
+- [Age Distribution in ZIP Code 78724 (Austin, TX): 5.9% Are 65 or Older](age-distribution-78724.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78724>
+- [Age Distribution in ZIP Code 78725 (Austin, TX): 7.2% Are 65 or Older](age-distribution-78725.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78725>
+- [Age Distribution in ZIP Code 78726 (Austin, TX): 10.3% Are 65 or Older](age-distribution-78726.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78726>
+- [Age Distribution in ZIP Code 78727 (Austin, TX): 11.8% Are 65 or Older](age-distribution-78727.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78727>
+- [Age Distribution in ZIP Code 78728 (Austin, TX): 8.1% Are 65 or Older](age-distribution-78728.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78728>
+- [Age Distribution in ZIP Code 78729 (Austin, TX): 8.9% Are 65 or Older](age-distribution-78729.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78729>
+- [Age Distribution in ZIP Code 78730 (Austin, TX): 17.8% Are 65 or Older](age-distribution-78730.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78730>
+- [Age Distribution in ZIP Code 78731 (Austin, TX): 19.3% Are 65 or Older](age-distribution-78731.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78731>
+- [Age Distribution in ZIP Code 78732 (Austin, TX): 9.7% Are 65 or Older](age-distribution-78732.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78732>
+- [Age Distribution in ZIP Code 78733 (Austin, TX): 15.6% Are 65 or Older](age-distribution-78733.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78733>
+- [Age Distribution in ZIP Code 78734 (Austin, TX): 22.6% Are 65 or Older](age-distribution-78734.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78734>
+- [Age Distribution in ZIP Code 78735 (Austin, TX): 16.5% Are 65 or Older](age-distribution-78735.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78735>
+- [Age Distribution in ZIP Code 78736 (Austin, TX): 15.0% Are 65 or Older](age-distribution-78736.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78736>
+- [Age Distribution in ZIP Code 78737 (Austin, TX): 14.3% Are 65 or Older](age-distribution-78737.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78737>
+- [Age Distribution in ZIP Code 78738 (Austin, TX): 16.2% Are 65 or Older](age-distribution-78738.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78738>
+- [Age Distribution in ZIP Code 78739 (Austin, TX): 10.6% Are 65 or Older](age-distribution-78739.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78739>
+- [Age Distribution in ZIP Code 78741 (Austin, TX): 4.1% Are 65 or Older](age-distribution-78741.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78741>
+- [Age Distribution in ZIP Code 78742 (Austin, TX): 10.3% Are 65 or Older](age-distribution-78742.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78742>
+- [Age Distribution in ZIP Code 78744 (Austin, TX): 7.7% Are 65 or Older](age-distribution-78744.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78744>
+- [Age Distribution in ZIP Code 78746 (Austin, TX): 17.1% Are 65 or Older](age-distribution-78746.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78746>
+- [Age Distribution in ZIP Code 78747 (Austin, TX): 10.1% Are 65 or Older](age-distribution-78747.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78747>
+- [Age Distribution in ZIP Code 78748 (Austin, TX): 12.3% Are 65 or Older](age-distribution-78748.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78748>
+- [Age Distribution in ZIP Code 78749 (Austin, TX): 15.5% Are 65 or Older](age-distribution-78749.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78749>
+- [Age Distribution in ZIP Code 78750 (Austin, TX): 16.1% Are 65 or Older](age-distribution-78750.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78750>
+- [Age Distribution in ZIP Code 78751 (Austin, TX): 6.1% Are 65 or Older](age-distribution-78751.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78751>
+- [Age Distribution in ZIP Code 78752 (Austin, TX): 7.6% Are 65 or Older](age-distribution-78752.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78752>
+- [Age Distribution in ZIP Code 78753 (Austin, TX): 8.8% Are 65 or Older](age-distribution-78753.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78753>
+- [Age Distribution in ZIP Code 78754 (Austin, TX): 7.6% Are 65 or Older](age-distribution-78754.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78754>
+- [Age Distribution in ZIP Code 78756 (Austin, TX): 11.4% Are 65 or Older](age-distribution-78756.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78756>
+- [Age Distribution in ZIP Code 78757 (Austin, TX): 14.1% Are 65 or Older](age-distribution-78757.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78757>
+- [Age Distribution in ZIP Code 78758 (Austin, TX): 9.8% Are 65 or Older](age-distribution-78758.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78758>
+- [Age Distribution in ZIP Code 78759 (Austin, TX): 15.7% Are 65 or Older](age-distribution-78759.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78759>
+- [Age Distribution in ZIP Code 78801 (Uvalde, TX): 15.8% Are 65 or Older](age-distribution-78801.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78801>
+- [Age Distribution in ZIP Code 78827 (Asherton, TX): 38.9% Are 65 or Older](age-distribution-78827.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78827>
+- [Age Distribution in ZIP Code 78829 (Batesville, TX): 8.3% Are 65 or Older](age-distribution-78829.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78829>
+- [Age Distribution in ZIP Code 78830 (Big Wells, TX): 15.6% Are 65 or Older](age-distribution-78830.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78830>
+- [Age Distribution in ZIP Code 78832 (Brackettville, TX): 26.5% Are 65 or Older](age-distribution-78832.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78832>
+- [Age Distribution in ZIP Code 78833 (Camp Wood, TX): 29.3% Are 65 or Older](age-distribution-78833.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78833>
+- [Age Distribution in ZIP Code 78834 (Carrizo Springs, TX)](age-distribution-78834.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78834>
+- [Age Distribution in ZIP Code 78839 (Crystal City, TX): 17.4% Are 65 or Older](age-distribution-78839.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78839>
+- [Age Distribution in ZIP Code 78840 (Del Rio, TX): 13.9% Are 65 or Older](age-distribution-78840.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78840>
+- [Age Distribution in ZIP Code 78850 (D Hanis, TX): 24.3% Are 65 or Older](age-distribution-78850.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78850>
+- [Age Distribution in ZIP Code 78852 (Eagle Pass, TX): 12.1% Are 65 or Older](age-distribution-78852.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78852>
+- [Age Distribution in ZIP Code 78861 (Hondo, TX): 16.9% Are 65 or Older](age-distribution-78861.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78861>
+- [Age Distribution in ZIP Code 78870 (Knippa, TX): 15.1% Are 65 or Older](age-distribution-78870.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78870>
+- [Age Distribution in ZIP Code 78872 (La Pryor, TX): 11.8% Are 65 or Older](age-distribution-78872.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78872>
+- [Age Distribution in ZIP Code 78873 (Leakey, TX): 40.8% Are 65 or Older](age-distribution-78873.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78873>
+- [Age Distribution in ZIP Code 78877 (Quemado, TX): 3.9% Are 65 or Older](age-distribution-78877.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78877>
+- [Age Distribution in ZIP Code 78880 (Rocksprings, TX): 19.4% Are 65 or Older](age-distribution-78880.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78880>
+- [Age Distribution in ZIP Code 78881 (Sabinal, TX): 16.4% Are 65 or Older](age-distribution-78881.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78881>
+- [Age Distribution in ZIP Code 78884 (Utopia, TX): 26.7% Are 65 or Older](age-distribution-78884.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78884>
+- [Age Distribution in ZIP Code 78932 (Carmine, TX): 32.1% Are 65 or Older](age-distribution-78932.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78932>
+- [Age Distribution in ZIP Code 78933 (Cat Spring, TX): 31.8% Are 65 or Older](age-distribution-78933.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78933>
+- [Age Distribution in ZIP Code 78934 (Columbus, TX): 21.5% Are 65 or Older](age-distribution-78934.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78934>
+- [Age Distribution in ZIP Code 78935 (Alleyton, TX): 32.0% Are 65 or Older](age-distribution-78935.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78935>
+- [Age Distribution in ZIP Code 78940 (Fayetteville, TX): 36.8% Are 65 or Older](age-distribution-78940.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78940>
+- [Age Distribution in ZIP Code 78941 (Flatonia, TX): 20.4% Are 65 or Older](age-distribution-78941.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78941>
+- [Age Distribution in ZIP Code 78942 (Giddings, TX): 18.4% Are 65 or Older](age-distribution-78942.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78942>
+- [Age Distribution in ZIP Code 78943 (Glidden, TX): 0.0% Are 65 or Older](age-distribution-78943.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78943>
+- [Age Distribution in ZIP Code 78944 (Industry, TX): 28.3% Are 65 or Older](age-distribution-78944.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78944>
+- [Age Distribution in ZIP Code 78945 (La Grange, TX): 25.9% Are 65 or Older](age-distribution-78945.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78945>
+- [Age Distribution in ZIP Code 78946 (Ledbetter, TX): 25.3% Are 65 or Older](age-distribution-78946.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78946>
+- [Age Distribution in ZIP Code 78947 (Lexington, TX): 22.8% Are 65 or Older](age-distribution-78947.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78947>
+- [Age Distribution in ZIP Code 78948 (Lincoln, TX): 34.2% Are 65 or Older](age-distribution-78948.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78948>
+- [Age Distribution in ZIP Code 78949 (Muldoon, TX): 29.6% Are 65 or Older](age-distribution-78949.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78949>
+- [Age Distribution in ZIP Code 78950 (New Ulm, TX): 25.1% Are 65 or Older](age-distribution-78950.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78950>
+- [Age Distribution in ZIP Code 78953 (Rosanky, TX): 36.4% Are 65 or Older](age-distribution-78953.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78953>
+- [Age Distribution in ZIP Code 78954 (Round Top, TX): 38.3% Are 65 or Older](age-distribution-78954.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78954>
+- [Age Distribution in ZIP Code 78956 (Schulenburg, TX): 25.5% Are 65 or Older](age-distribution-78956.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78956>
+- [Age Distribution in ZIP Code 78957 (Smithville, TX): 20.0% Are 65 or Older](age-distribution-78957.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78957>
+- [Age Distribution in ZIP Code 78959 (Waelder, TX): 29.7% Are 65 or Older](age-distribution-78959.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78959>
+- [Age Distribution in ZIP Code 78962 (Weimar, TX): 24.6% Are 65 or Older](age-distribution-78962.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78962>
+- [Age Distribution in ZIP Code 78963 (West Point, TX): 33.6% Are 65 or Older](age-distribution-78963.md) — source: <https://www.aptologia.com/us/studies/age-distribution/78963>
+- [Age Distribution in ZIP Code 79005 (Booker, TX): 17.2% Are 65 or Older](age-distribution-79005.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79005>
+- [Age Distribution in ZIP Code 79007 (Borger, TX): 15.5% Are 65 or Older](age-distribution-79007.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79007>
+- [Age Distribution in ZIP Code 79009 (Bovina, TX): 11.4% Are 65 or Older](age-distribution-79009.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79009>
+- [Age Distribution in ZIP Code 79010 (Boys Ranch, TX): 10.7% Are 65 or Older](age-distribution-79010.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79010>
+- [Age Distribution in ZIP Code 79013 (Cactus, TX): 6.0% Are 65 or Older](age-distribution-79013.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79013>
+- [Age Distribution in ZIP Code 79014 (Canadian, TX): 22.4% Are 65 or Older](age-distribution-79014.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79014>
+- [Age Distribution in ZIP Code 79015 (Canyon, TX): 13.7% Are 65 or Older](age-distribution-79015.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79015>
+- [Age Distribution in ZIP Code 79019 (Claude, TX): 26.2% Are 65 or Older](age-distribution-79019.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79019>
+- [Age Distribution in ZIP Code 79022 (Dalhart, TX): 10.8% Are 65 or Older](age-distribution-79022.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79022>
+- [Age Distribution in ZIP Code 79027 (Dimmitt, TX): 20.5% Are 65 or Older](age-distribution-79027.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79027>
+- [Age Distribution in ZIP Code 79029 (Dumas, TX): 12.8% Are 65 or Older](age-distribution-79029.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79029>
+- [Age Distribution in ZIP Code 79031 (Earth, TX): 25.6% Are 65 or Older](age-distribution-79031.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79031>
+- [Age Distribution in ZIP Code 79035 (Friona, TX): 19.8% Are 65 or Older](age-distribution-79035.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79035>
+- [Age Distribution in ZIP Code 79036 (Fritch, TX): 21.6% Are 65 or Older](age-distribution-79036.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79036>
+- [Age Distribution in ZIP Code 79039 (Groom, TX): 22.6% Are 65 or Older](age-distribution-79039.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79039>
+- [Age Distribution in ZIP Code 79040 (Gruver, TX): 13.8% Are 65 or Older](age-distribution-79040.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79040>
+- [Age Distribution in ZIP Code 79041 (Hale Center, TX): 18.0% Are 65 or Older](age-distribution-79041.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79041>
+- [Age Distribution in ZIP Code 79042 (Happy, TX): 11.9% Are 65 or Older](age-distribution-79042.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79042>
+- [Age Distribution in ZIP Code 79043 (Hart, TX): 9.8% Are 65 or Older](age-distribution-79043.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79043>
+- [Age Distribution in ZIP Code 79044 (Hartley, TX): 32.2% Are 65 or Older](age-distribution-79044.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79044>
+- [Age Distribution in ZIP Code 79045 (Hereford, TX): 12.9% Are 65 or Older](age-distribution-79045.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79045>
+- [Age Distribution in ZIP Code 79046 (Higgins, TX): 21.0% Are 65 or Older](age-distribution-79046.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79046>
+- [Age Distribution in ZIP Code 79052 (Kress, TX): 15.5% Are 65 or Older](age-distribution-79052.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79052>
+- [Age Distribution in ZIP Code 79054 (Lefors, TX): 15.0% Are 65 or Older](age-distribution-79054.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79054>
+- [Age Distribution in ZIP Code 79057 (Mclean, TX): 22.8% Are 65 or Older](age-distribution-79057.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79057>
+- [Age Distribution in ZIP Code 79059 (Miami, TX): 16.4% Are 65 or Older](age-distribution-79059.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79059>
+- [Age Distribution in ZIP Code 79063 (Nazareth, TX): 15.8% Are 65 or Older](age-distribution-79063.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79063>
+- [Age Distribution in ZIP Code 79064 (Olton, TX): 17.9% Are 65 or Older](age-distribution-79064.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79064>
+- [Age Distribution in ZIP Code 79065 (Pampa, TX): 16.7% Are 65 or Older](age-distribution-79065.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79065>
+- [Age Distribution in ZIP Code 79068 (Panhandle, TX): 23.0% Are 65 or Older](age-distribution-79068.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79068>
+- [Age Distribution in ZIP Code 79070 (Perryton, TX): 11.0% Are 65 or Older](age-distribution-79070.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79070>
+- [Age Distribution in ZIP Code 79072 (Plainview, TX): 13.8% Are 65 or Older](age-distribution-79072.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79072>
+- [Age Distribution in ZIP Code 79079 (Shamrock, TX): 20.6% Are 65 or Older](age-distribution-79079.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79079>
+- [Age Distribution in ZIP Code 79080 (Skellytown, TX): 22.7% Are 65 or Older](age-distribution-79080.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79080>
+- [Age Distribution in ZIP Code 79081 (Spearman, TX): 15.4% Are 65 or Older](age-distribution-79081.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79081>
+- [Age Distribution in ZIP Code 79083 (Stinnett, TX): 24.4% Are 65 or Older](age-distribution-79083.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79083>
+- [Age Distribution in ZIP Code 79084 (Stratford, TX): 19.2% Are 65 or Older](age-distribution-79084.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79084>
+- [Age Distribution in ZIP Code 79086 (Sunray, TX): 7.5% Are 65 or Older](age-distribution-79086.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79086>
+- [Age Distribution in ZIP Code 79087 (Texline, TX): 26.0% Are 65 or Older](age-distribution-79087.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79087>
+- [Age Distribution in ZIP Code 79088 (Tulia, TX): 16.4% Are 65 or Older](age-distribution-79088.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79088>
+- [Age Distribution in ZIP Code 79092 (Vega, TX): 15.9% Are 65 or Older](age-distribution-79092.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79092>
+- [Age Distribution in ZIP Code 79095 (Wellington, TX): 23.1% Are 65 or Older](age-distribution-79095.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79095>
+- [Age Distribution in ZIP Code 79096 (Wheeler, TX): 20.6% Are 65 or Older](age-distribution-79096.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79096>
+- [Age Distribution in ZIP Code 79097 (White Deer, TX): 17.8% Are 65 or Older](age-distribution-79097.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79097>
+- [Age Distribution in ZIP Code 79098 (Wildorado, TX): 33.9% Are 65 or Older](age-distribution-79098.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79098>
+- [Age Distribution in ZIP Code 79101 (Amarillo, TX): 31.3% Are 65 or Older](age-distribution-79101.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79101>
+- [Age Distribution in ZIP Code 79102 (Amarillo, TX): 13.4% Are 65 or Older](age-distribution-79102.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79102>
+- [Age Distribution in ZIP Code 79103 (Amarillo, TX): 14.6% Are 65 or Older](age-distribution-79103.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79103>
+- [Age Distribution in ZIP Code 79104 (Amarillo, TX): 11.3% Are 65 or Older](age-distribution-79104.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79104>
+- [Age Distribution in ZIP Code 79106 (Amarillo, TX): 17.8% Are 65 or Older](age-distribution-79106.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79106>
+- [Age Distribution in ZIP Code 79107 (Amarillo, TX): 9.3% Are 65 or Older](age-distribution-79107.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79107>
+- [Age Distribution in ZIP Code 79108 (Amarillo, TX): 19.9% Are 65 or Older](age-distribution-79108.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79108>
+- [Age Distribution in ZIP Code 79109 (Amarillo, TX): 18.9% Are 65 or Older](age-distribution-79109.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79109>
+- [Age Distribution in ZIP Code 79110 (Amarillo, TX): 12.6% Are 65 or Older](age-distribution-79110.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79110>
+- [Age Distribution in ZIP Code 79111 (Amarillo, TX): 3.4% Are 65 or Older](age-distribution-79111.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79111>
+- [Age Distribution in ZIP Code 79118 (Amarillo, TX): 13.0% Are 65 or Older](age-distribution-79118.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79118>
+- [Age Distribution in ZIP Code 79119 (Amarillo, TX): 14.1% Are 65 or Older](age-distribution-79119.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79119>
+- [Age Distribution in ZIP Code 79121 (Amarillo, TX): 26.8% Are 65 or Older](age-distribution-79121.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79121>
+- [Age Distribution in ZIP Code 79124 (Amarillo, TX): 19.7% Are 65 or Older](age-distribution-79124.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79124>
+- [Age Distribution in ZIP Code 79201 (Childress, TX): 17.2% Are 65 or Older](age-distribution-79201.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79201>
+- [Age Distribution in ZIP Code 79225 (Chillicothe, TX): 19.0% Are 65 or Older](age-distribution-79225.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79225>
+- [Age Distribution in ZIP Code 79226 (Clarendon, TX): 23.6% Are 65 or Older](age-distribution-79226.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79226>
+- [Age Distribution in ZIP Code 79227 (Crowell, TX): 32.5% Are 65 or Older](age-distribution-79227.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79227>
+- [Age Distribution in ZIP Code 79235 (Floydada, TX): 16.4% Are 65 or Older](age-distribution-79235.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79235>
+- [Age Distribution in ZIP Code 79237 (Hedley, TX): 32.6% Are 65 or Older](age-distribution-79237.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79237>
+- [Age Distribution in ZIP Code 79241 (Lockney, TX): 23.1% Are 65 or Older](age-distribution-79241.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79241>
+- [Age Distribution in ZIP Code 79244 (Matador, TX): 28.4% Are 65 or Older](age-distribution-79244.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79244>
+- [Age Distribution in ZIP Code 79245 (Memphis, TX): 24.4% Are 65 or Older](age-distribution-79245.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79245>
+- [Age Distribution in ZIP Code 79248 (Paducah, TX): 24.4% Are 65 or Older](age-distribution-79248.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79248>
+- [Age Distribution in ZIP Code 79250 (Petersburg, TX): 20.7% Are 65 or Older](age-distribution-79250.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79250>
+- [Age Distribution in ZIP Code 79252 (Quanah, TX): 22.3% Are 65 or Older](age-distribution-79252.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79252>
+- [Age Distribution in ZIP Code 79257 (Silverton, TX): 22.7% Are 65 or Older](age-distribution-79257.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79257>
+- [Age Distribution in ZIP Code 79311 (Abernathy, TX): 12.8% Are 65 or Older](age-distribution-79311.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79311>
+- [Age Distribution in ZIP Code 79312 (Amherst, TX): 15.9% Are 65 or Older](age-distribution-79312.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79312>
+- [Age Distribution in ZIP Code 79313 (Anton, TX): 18.6% Are 65 or Older](age-distribution-79313.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79313>
+- [Age Distribution in ZIP Code 79316 (Brownfield, TX): 17.4% Are 65 or Older](age-distribution-79316.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79316>
+- [Age Distribution in ZIP Code 79322 (Crosbyton, TX): 16.9% Are 65 or Older](age-distribution-79322.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79322>
+- [Age Distribution in ZIP Code 79323 (Denver City, TX): 10.6% Are 65 or Older](age-distribution-79323.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79323>
+- [Age Distribution in ZIP Code 79325 (Farwell, TX): 11.1% Are 65 or Older](age-distribution-79325.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79325>
+- [Age Distribution in ZIP Code 79329 (Idalou, TX): 25.7% Are 65 or Older](age-distribution-79329.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79329>
+- [Age Distribution in ZIP Code 79331 (Lamesa, TX): 13.7% Are 65 or Older](age-distribution-79331.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79331>
+- [Age Distribution in ZIP Code 79336 (Levelland, TX): 15.1% Are 65 or Older](age-distribution-79336.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79336>
+- [Age Distribution in ZIP Code 79339 (Littlefield, TX): 15.6% Are 65 or Older](age-distribution-79339.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79339>
+- [Age Distribution in ZIP Code 79343 (Lorenzo, TX): 20.0% Are 65 or Older](age-distribution-79343.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79343>
+- [Age Distribution in ZIP Code 79345 (Meadow, TX): 10.7% Are 65 or Older](age-distribution-79345.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79345>
+- [Age Distribution in ZIP Code 79346 (Morton, TX): 17.3% Are 65 or Older](age-distribution-79346.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79346>
+- [Age Distribution in ZIP Code 79347 (Muleshoe, TX): 18.9% Are 65 or Older](age-distribution-79347.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79347>
+- [Age Distribution in ZIP Code 79351 (Odonnell, TX): 23.6% Are 65 or Older](age-distribution-79351.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79351>
+- [Age Distribution in ZIP Code 79355 (Plains, TX): 14.3% Are 65 or Older](age-distribution-79355.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79355>
+- [Age Distribution in ZIP Code 79356 (Post, TX): 15.5% Are 65 or Older](age-distribution-79356.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79356>
+- [Age Distribution in ZIP Code 79357 (Ralls, TX): 17.3% Are 65 or Older](age-distribution-79357.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79357>
+- [Age Distribution in ZIP Code 79358 (Ropesville, TX): 13.8% Are 65 or Older](age-distribution-79358.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79358>
+- [Age Distribution in ZIP Code 79359 (Seagraves, TX): 13.1% Are 65 or Older](age-distribution-79359.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79359>
+- [Age Distribution in ZIP Code 79360 (Seminole, TX): 9.0% Are 65 or Older](age-distribution-79360.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79360>
+- [Age Distribution in ZIP Code 79363 (Shallowater, TX): 12.5% Are 65 or Older](age-distribution-79363.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79363>
+- [Age Distribution in ZIP Code 79364 (Slaton, TX): 14.9% Are 65 or Older](age-distribution-79364.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79364>
+- [Age Distribution in ZIP Code 79366 (Ransom Canyon, TX): 33.8% Are 65 or Older](age-distribution-79366.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79366>
+- [Age Distribution in ZIP Code 79367 (Smyer, TX): 15.4% Are 65 or Older](age-distribution-79367.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79367>
+- [Age Distribution in ZIP Code 79370 (Spur, TX): 28.2% Are 65 or Older](age-distribution-79370.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79370>
+- [Age Distribution in ZIP Code 79371 (Sudan, TX): 17.7% Are 65 or Older](age-distribution-79371.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79371>
+- [Age Distribution in ZIP Code 79372 (Sundown, TX): 13.0% Are 65 or Older](age-distribution-79372.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79372>
+- [Age Distribution in ZIP Code 79373 (Tahoka, TX): 14.3% Are 65 or Older](age-distribution-79373.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79373>
+- [Age Distribution in ZIP Code 79379 (Whiteface, TX): 8.5% Are 65 or Older](age-distribution-79379.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79379>
+- [Age Distribution in ZIP Code 79381 (Wilson, TX): 13.9% Are 65 or Older](age-distribution-79381.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79381>
+- [Age Distribution in ZIP Code 79382 (Wolfforth, TX): 8.5% Are 65 or Older](age-distribution-79382.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79382>
+- [Age Distribution in ZIP Code 79401 (Lubbock, TX): 3.9% Are 65 or Older](age-distribution-79401.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79401>
+- [Age Distribution in ZIP Code 79403 (Lubbock, TX): 19.1% Are 65 or Older](age-distribution-79403.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79403>
+- [Age Distribution in ZIP Code 79404 (Lubbock, TX): 15.5% Are 65 or Older](age-distribution-79404.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79404>
+- [Age Distribution in ZIP Code 79406 (Lubbock, TX): 0.0% Are 65 or Older](age-distribution-79406.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79406>
+- [Age Distribution in ZIP Code 79407 (Lubbock, TX): 15.0% Are 65 or Older](age-distribution-79407.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79407>
+- [Age Distribution in ZIP Code 79410 (Lubbock, TX): 12.7% Are 65 or Older](age-distribution-79410.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79410>
+- [Age Distribution in ZIP Code 79411 (Lubbock, TX): 6.9% Are 65 or Older](age-distribution-79411.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79411>
+- [Age Distribution in ZIP Code 79412 (Lubbock, TX): 13.7% Are 65 or Older](age-distribution-79412.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79412>
+- [Age Distribution in ZIP Code 79413 (Lubbock, TX): 11.9% Are 65 or Older](age-distribution-79413.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79413>
+- [Age Distribution in ZIP Code 79414 (Lubbock, TX): 12.6% Are 65 or Older](age-distribution-79414.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79414>
+- [Age Distribution in ZIP Code 79415 (Lubbock, TX): 11.7% Are 65 or Older](age-distribution-79415.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79415>
+- [Age Distribution in ZIP Code 79416 (Lubbock, TX): 11.4% Are 65 or Older](age-distribution-79416.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79416>
+- [Age Distribution in ZIP Code 79423 (Lubbock, TX): 12.9% Are 65 or Older](age-distribution-79423.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79423>
+- [Age Distribution in ZIP Code 79424 (Lubbock, TX): 17.3% Are 65 or Older](age-distribution-79424.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79424>
+- [Age Distribution in ZIP Code 79501 (Anson, TX): 25.2% Are 65 or Older](age-distribution-79501.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79501>
+- [Age Distribution in ZIP Code 79502 (Aspermont, TX): 27.9% Are 65 or Older](age-distribution-79502.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79502>
+- [Age Distribution in ZIP Code 79504 (Baird, TX): 23.3% Are 65 or Older](age-distribution-79504.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79504>
+- [Age Distribution in ZIP Code 79506 (Blackwell, TX): 38.1% Are 65 or Older](age-distribution-79506.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79506>
+- [Age Distribution in ZIP Code 79508 (Buffalo Gap, TX): 18.6% Are 65 or Older](age-distribution-79508.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79508>
+- [Age Distribution in ZIP Code 79510 (Clyde, TX): 17.2% Are 65 or Older](age-distribution-79510.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79510>
+- [Age Distribution in ZIP Code 79511 (Coahoma, TX): 15.6% Are 65 or Older](age-distribution-79511.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79511>
+- [Age Distribution in ZIP Code 79512 (Colorado City, TX): 15.4% Are 65 or Older](age-distribution-79512.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79512>
+- [Age Distribution in ZIP Code 79520 (Hamlin, TX): 18.8% Are 65 or Older](age-distribution-79520.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79520>
+- [Age Distribution in ZIP Code 79521 (Haskell, TX): 20.9% Are 65 or Older](age-distribution-79521.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79521>
+- [Age Distribution in ZIP Code 79525 (Hawley, TX): 19.9% Are 65 or Older](age-distribution-79525.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79525>
+- [Age Distribution in ZIP Code 79526 (Hermleigh, TX): 18.8% Are 65 or Older](age-distribution-79526.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79526>
+- [Age Distribution in ZIP Code 79528 (Jayton, TX): 37.4% Are 65 or Older](age-distribution-79528.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79528>
+- [Age Distribution in ZIP Code 79529 (Knox City, TX): 21.6% Are 65 or Older](age-distribution-79529.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79529>
+- [Age Distribution in ZIP Code 79532 (Loraine, TX): 10.7% Are 65 or Older](age-distribution-79532.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79532>
+- [Age Distribution in ZIP Code 79536 (Merkel, TX): 16.8% Are 65 or Older](age-distribution-79536.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79536>
+- [Age Distribution in ZIP Code 79541 (Ovalo, TX): 22.5% Are 65 or Older](age-distribution-79541.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79541>
+- [Age Distribution in ZIP Code 79543 (Roby, TX): 16.7% Are 65 or Older](age-distribution-79543.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79543>
+- [Age Distribution in ZIP Code 79545 (Roscoe, TX): 18.2% Are 65 or Older](age-distribution-79545.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79545>
+- [Age Distribution in ZIP Code 79546 (Rotan, TX): 20.2% Are 65 or Older](age-distribution-79546.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79546>
+- [Age Distribution in ZIP Code 79547 (Rule, TX): 26.5% Are 65 or Older](age-distribution-79547.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79547>
+- [Age Distribution in ZIP Code 79549 (Snyder, TX): 15.2% Are 65 or Older](age-distribution-79549.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79549>
+- [Age Distribution in ZIP Code 79553 (Stamford, TX): 22.3% Are 65 or Older](age-distribution-79553.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79553>
+- [Age Distribution in ZIP Code 79556 (Sweetwater, TX): 19.3% Are 65 or Older](age-distribution-79556.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79556>
+- [Age Distribution in ZIP Code 79561 (Trent, TX): 25.0% Are 65 or Older](age-distribution-79561.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79561>
+- [Age Distribution in ZIP Code 79562 (Tuscola, TX): 19.6% Are 65 or Older](age-distribution-79562.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79562>
+- [Age Distribution in ZIP Code 79563 (Tye, TX): 19.3% Are 65 or Older](age-distribution-79563.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79563>
+- [Age Distribution in ZIP Code 79567 (Winters, TX): 18.0% Are 65 or Older](age-distribution-79567.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79567>
+- [Age Distribution in ZIP Code 79601 (Abilene, TX): 10.1% Are 65 or Older](age-distribution-79601.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79601>
+- [Age Distribution in ZIP Code 79602 (Abilene, TX): 15.8% Are 65 or Older](age-distribution-79602.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79602>
+- [Age Distribution in ZIP Code 79603 (Abilene, TX): 14.5% Are 65 or Older](age-distribution-79603.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79603>
+- [Age Distribution in ZIP Code 79605 (Abilene, TX): 16.3% Are 65 or Older](age-distribution-79605.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79605>
+- [Age Distribution in ZIP Code 79606 (Abilene, TX): 16.0% Are 65 or Older](age-distribution-79606.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79606>
+- [Age Distribution in ZIP Code 79607 (Dyess Afb, TX): 0.2% Are 65 or Older](age-distribution-79607.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79607>
+- [Age Distribution in ZIP Code 79701 (Midland, TX): 12.2% Are 65 or Older](age-distribution-79701.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79701>
+- [Age Distribution in ZIP Code 79703 (Midland, TX): 8.7% Are 65 or Older](age-distribution-79703.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79703>
+- [Age Distribution in ZIP Code 79705 (Midland, TX): 11.2% Are 65 or Older](age-distribution-79705.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79705>
+- [Age Distribution in ZIP Code 79706 (Midland, TX): 10.1% Are 65 or Older](age-distribution-79706.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79706>
+- [Age Distribution in ZIP Code 79707 (Midland, TX): 11.0% Are 65 or Older](age-distribution-79707.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79707>
+- [Age Distribution in ZIP Code 79713 (Ackerly, TX): 12.0% Are 65 or Older](age-distribution-79713.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79713>
+- [Age Distribution in ZIP Code 79714 (Andrews, TX): 9.7% Are 65 or Older](age-distribution-79714.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79714>
+- [Age Distribution in ZIP Code 79718 (Balmorhea, TX): 28.6% Are 65 or Older](age-distribution-79718.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79718>
+- [Age Distribution in ZIP Code 79720 (Big Spring, TX): 13.4% Are 65 or Older](age-distribution-79720.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79720>
+- [Age Distribution in ZIP Code 79731 (Crane, TX): 15.7% Are 65 or Older](age-distribution-79731.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79731>
+- [Age Distribution in ZIP Code 79734 (Fort Davis, TX): 30.8% Are 65 or Older](age-distribution-79734.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79734>
+- [Age Distribution in ZIP Code 79735 (Fort Stockton, TX): 12.7% Are 65 or Older](age-distribution-79735.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79735>
+- [Age Distribution in ZIP Code 79739 (Garden City, TX): 15.6% Are 65 or Older](age-distribution-79739.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79739>
+- [Age Distribution in ZIP Code 79742 (Grandfalls, TX): 22.9% Are 65 or Older](age-distribution-79742.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79742>
+- [Age Distribution in ZIP Code 79744 (Iraan, TX): 16.5% Are 65 or Older](age-distribution-79744.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79744>
+- [Age Distribution in ZIP Code 79745 (Kermit, TX): 13.5% Are 65 or Older](age-distribution-79745.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79745>
+- [Age Distribution in ZIP Code 79752 (Mc Camey, TX): 22.2% Are 65 or Older](age-distribution-79752.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79752>
+- [Age Distribution in ZIP Code 79756 (Monahans, TX): 12.6% Are 65 or Older](age-distribution-79756.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79756>
+- [Age Distribution in ZIP Code 79758 (Gardendale, TX): 18.1% Are 65 or Older](age-distribution-79758.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79758>
+- [Age Distribution in ZIP Code 79761 (Odessa, TX): 11.1% Are 65 or Older](age-distribution-79761.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79761>
+- [Age Distribution in ZIP Code 79762 (Odessa, TX): 10.3% Are 65 or Older](age-distribution-79762.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79762>
+- [Age Distribution in ZIP Code 79763 (Odessa, TX): 12.7% Are 65 or Older](age-distribution-79763.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79763>
+- [Age Distribution in ZIP Code 79764 (Odessa, TX): 8.8% Are 65 or Older](age-distribution-79764.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79764>
+- [Age Distribution in ZIP Code 79765 (Odessa, TX): 5.8% Are 65 or Older](age-distribution-79765.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79765>
+- [Age Distribution in ZIP Code 79766 (Odessa, TX): 7.0% Are 65 or Older](age-distribution-79766.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79766>
+- [Age Distribution in ZIP Code 79772 (Pecos, TX): 11.7% Are 65 or Older](age-distribution-79772.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79772>
+- [Age Distribution in ZIP Code 79778 (Rankin, TX): 14.1% Are 65 or Older](age-distribution-79778.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79778>
+- [Age Distribution in ZIP Code 79782 (Stanton, TX): 8.7% Are 65 or Older](age-distribution-79782.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79782>
+- [Age Distribution in ZIP Code 79788 (Wickett, TX): 12.7% Are 65 or Older](age-distribution-79788.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79788>
+- [Age Distribution in ZIP Code 79789 (Wink, TX): 8.5% Are 65 or Older](age-distribution-79789.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79789>
+- [Age Distribution in ZIP Code 79821 (Anthony, TX): 12.5% Are 65 or Older](age-distribution-79821.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79821>
+- [Age Distribution in ZIP Code 79830 (Alpine, TX): 28.2% Are 65 or Older](age-distribution-79830.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79830>
+- [Age Distribution in ZIP Code 79835 (Canutillo, TX): 13.4% Are 65 or Older](age-distribution-79835.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79835>
+- [Age Distribution in ZIP Code 79836 (Clint, TX): 14.4% Are 65 or Older](age-distribution-79836.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79836>
+- [Age Distribution in ZIP Code 79838 (Fabens, TX): 21.9% Are 65 or Older](age-distribution-79838.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79838>
+- [Age Distribution in ZIP Code 79839 (Fort Hancock, TX): 7.1% Are 65 or Older](age-distribution-79839.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79839>
+- [Age Distribution in ZIP Code 79843 (Marfa, TX): 26.2% Are 65 or Older](age-distribution-79843.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79843>
+- [Age Distribution in ZIP Code 79845 (Presidio, TX): 14.4% Are 65 or Older](age-distribution-79845.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79845>
+- [Age Distribution in ZIP Code 79848 (Sanderson, TX): 34.5% Are 65 or Older](age-distribution-79848.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79848>
+- [Age Distribution in ZIP Code 79849 (San Elizario, TX): 12.0% Are 65 or Older](age-distribution-79849.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79849>
+- [Age Distribution in ZIP Code 79851 (Sierra Blanca, TX): 9.2% Are 65 or Older](age-distribution-79851.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79851>
+- [Age Distribution in ZIP Code 79852 (Terlingua, TX): 35.1% Are 65 or Older](age-distribution-79852.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79852>
+- [Age Distribution in ZIP Code 79853 (Tornillo, TX): 17.1% Are 65 or Older](age-distribution-79853.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79853>
+- [Age Distribution in ZIP Code 79855 (Van Horn, TX): 29.4% Are 65 or Older](age-distribution-79855.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79855>
+- [Age Distribution in ZIP Code 79901 (El Paso, TX): 24.9% Are 65 or Older](age-distribution-79901.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79901>
+- [Age Distribution in ZIP Code 79902 (El Paso, TX): 21.5% Are 65 or Older](age-distribution-79902.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79902>
+- [Age Distribution in ZIP Code 79903 (El Paso, TX): 22.0% Are 65 or Older](age-distribution-79903.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79903>
+- [Age Distribution in ZIP Code 79904 (El Paso, TX): 14.6% Are 65 or Older](age-distribution-79904.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79904>
+- [Age Distribution in ZIP Code 79905 (El Paso, TX): 20.1% Are 65 or Older](age-distribution-79905.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79905>
+- [Age Distribution in ZIP Code 79906 (El Paso, TX): 0.0% Are 65 or Older](age-distribution-79906.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79906>
+- [Age Distribution in ZIP Code 79907 (El Paso, TX): 20.7% Are 65 or Older](age-distribution-79907.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79907>
+- [Age Distribution in ZIP Code 79908 (El Paso, TX): 0.3% Are 65 or Older](age-distribution-79908.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79908>
+- [Age Distribution in ZIP Code 79911 (El Paso, TX): 6.4% Are 65 or Older](age-distribution-79911.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79911>
+- [Age Distribution in ZIP Code 79915 (El Paso, TX): 21.3% Are 65 or Older](age-distribution-79915.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79915>
+- [Age Distribution in ZIP Code 79916 (Fort Bliss, TX): 0.2% Are 65 or Older](age-distribution-79916.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79916>
+- [Age Distribution in ZIP Code 79922 (El Paso, TX): 21.2% Are 65 or Older](age-distribution-79922.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79922>
+- [Age Distribution in ZIP Code 79925 (El Paso, TX): 16.3% Are 65 or Older](age-distribution-79925.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79925>
+- [Age Distribution in ZIP Code 79927 (El Paso, TX): 12.7% Are 65 or Older](age-distribution-79927.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79927>
+- [Age Distribution in ZIP Code 79930 (El Paso, TX): 14.6% Are 65 or Older](age-distribution-79930.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79930>
+- [Age Distribution in ZIP Code 79932 (El Paso, TX): 12.9% Are 65 or Older](age-distribution-79932.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79932>
+- [Age Distribution in ZIP Code 79934 (El Paso, TX): 6.6% Are 65 or Older](age-distribution-79934.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79934>
+- [Age Distribution in ZIP Code 79935 (El Paso, TX): 15.1% Are 65 or Older](age-distribution-79935.md) — source: <https://www.aptologia.com/us/studies/age-distribution/79935>
+- [Age Distribution in ZIP Code 80002 (Arvada, CO): 13.7% Are 65 or Older](age-distribution-80002.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80002>
+- [Age Distribution in ZIP Code 80005 (Arvada, CO): 20.2% Are 65 or Older](age-distribution-80005.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80005>
+- [Age Distribution in ZIP Code 80007 (Arvada, CO): 13.7% Are 65 or Older](age-distribution-80007.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80007>
+- [Age Distribution in ZIP Code 80018 (Aurora, CO): 6.8% Are 65 or Older](age-distribution-80018.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80018>
+- [Age Distribution in ZIP Code 80019 (Aurora, CO): 6.1% Are 65 or Older](age-distribution-80019.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80019>
+- [Age Distribution in ZIP Code 80023 (Broomfield, CO): 14.9% Are 65 or Older](age-distribution-80023.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80023>
+- [Age Distribution in ZIP Code 80030 (Westminster, CO): 15.6% Are 65 or Older](age-distribution-80030.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80030>
+- [Age Distribution in ZIP Code 80033 (Wheat Ridge, CO): 20.7% Are 65 or Older](age-distribution-80033.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80033>
+- [Age Distribution in ZIP Code 80045 (Aurora, CO): 14.0% Are 65 or Older](age-distribution-80045.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80045>
+- [Age Distribution in ZIP Code 80102 (Bennett, CO): 12.2% Are 65 or Older](age-distribution-80102.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80102>
+- [Age Distribution in ZIP Code 80103 (Byers, CO): 9.1% Are 65 or Older](age-distribution-80103.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80103>
+- [Age Distribution in ZIP Code 80105 (Deer Trail, CO): 16.0% Are 65 or Older](age-distribution-80105.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80105>
+- [Age Distribution in ZIP Code 80106 (Elbert, CO): 16.3% Are 65 or Older](age-distribution-80106.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80106>
+- [Age Distribution in ZIP Code 80107 (Elizabeth, CO): 18.6% Are 65 or Older](age-distribution-80107.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80107>
+- [Age Distribution in ZIP Code 80109 (Castle Rock, CO): 9.9% Are 65 or Older](age-distribution-80109.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80109>
+- [Age Distribution in ZIP Code 80110 (Englewood, CO): 13.0% Are 65 or Older](age-distribution-80110.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80110>
+- [Age Distribution in ZIP Code 80113 (Englewood, CO): 17.7% Are 65 or Older](age-distribution-80113.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80113>
+- [Age Distribution in ZIP Code 80116 (Franktown, CO): 28.0% Are 65 or Older](age-distribution-80116.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80116>
+- [Age Distribution in ZIP Code 80117 (Kiowa, CO): 20.5% Are 65 or Older](age-distribution-80117.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80117>
+- [Age Distribution in ZIP Code 80118 (Larkspur, CO): 21.8% Are 65 or Older](age-distribution-80118.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80118>
+- [Age Distribution in ZIP Code 80120 (Littleton, CO): 22.0% Are 65 or Older](age-distribution-80120.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80120>
+- [Age Distribution in ZIP Code 80121 (Littleton, CO): 25.9% Are 65 or Older](age-distribution-80121.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80121>
+- [Age Distribution in ZIP Code 80124 (Lone Tree, CO): 17.0% Are 65 or Older](age-distribution-80124.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80124>
+- [Age Distribution in ZIP Code 80125 (Littleton, CO): 11.5% Are 65 or Older](age-distribution-80125.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80125>
+- [Age Distribution in ZIP Code 80130 (Littleton, CO): 13.8% Are 65 or Older](age-distribution-80130.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80130>
+- [Age Distribution in ZIP Code 80133 (Palmer Lake, CO): 21.5% Are 65 or Older](age-distribution-80133.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80133>
+- [Age Distribution in ZIP Code 80135 (Sedalia, CO): 31.6% Are 65 or Older](age-distribution-80135.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80135>
+- [Age Distribution in ZIP Code 80136 (Strasburg, CO): 12.5% Are 65 or Older](age-distribution-80136.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80136>
+- [Age Distribution in ZIP Code 80137 (Watkins, CO): 19.5% Are 65 or Older](age-distribution-80137.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80137>
+- [Age Distribution in ZIP Code 80202 (Denver, CO): 9.0% Are 65 or Older](age-distribution-80202.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80202>
+- [Age Distribution in ZIP Code 80203 (Denver, CO): 9.3% Are 65 or Older](age-distribution-80203.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80203>
+- [Age Distribution in ZIP Code 80206 (Denver, CO): 16.5% Are 65 or Older](age-distribution-80206.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80206>
+- [Age Distribution in ZIP Code 80207 (Denver, CO): 17.1% Are 65 or Older](age-distribution-80207.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80207>
+- [Age Distribution in ZIP Code 80209 (Denver, CO): 19.3% Are 65 or Older](age-distribution-80209.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80209>
+- [Age Distribution in ZIP Code 80212 (Denver, CO): 13.8% Are 65 or Older](age-distribution-80212.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80212>
+- [Age Distribution in ZIP Code 80214 (Denver, CO): 13.7% Are 65 or Older](age-distribution-80214.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80214>
+- [Age Distribution in ZIP Code 80215 (Denver, CO): 21.9% Are 65 or Older](age-distribution-80215.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80215>
+- [Age Distribution in ZIP Code 80216 (Denver, CO): 6.1% Are 65 or Older](age-distribution-80216.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80216>
+- [Age Distribution in ZIP Code 80218 (Denver, CO): 14.7% Are 65 or Older](age-distribution-80218.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80218>
+- [Age Distribution in ZIP Code 80222 (Denver, CO): 16.1% Are 65 or Older](age-distribution-80222.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80222>
+- [Age Distribution in ZIP Code 80223 (Denver, CO): 12.1% Are 65 or Older](age-distribution-80223.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80223>
+- [Age Distribution in ZIP Code 80224 (Denver, CO): 19.5% Are 65 or Older](age-distribution-80224.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80224>
+- [Age Distribution in ZIP Code 80230 (Denver, CO): 19.2% Are 65 or Older](age-distribution-80230.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80230>
+- [Age Distribution in ZIP Code 80232 (Denver, CO): 17.5% Are 65 or Older](age-distribution-80232.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80232>
+- [Age Distribution in ZIP Code 80234 (Denver, CO): 14.2% Are 65 or Older](age-distribution-80234.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80234>
+- [Age Distribution in ZIP Code 80235 (Denver, CO): 20.9% Are 65 or Older](age-distribution-80235.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80235>
+- [Age Distribution in ZIP Code 80236 (Denver, CO): 13.3% Are 65 or Older](age-distribution-80236.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80236>
+- [Age Distribution in ZIP Code 80237 (Denver, CO): 16.2% Are 65 or Older](age-distribution-80237.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80237>
+- [Age Distribution in ZIP Code 80246 (Denver, CO): 8.7% Are 65 or Older](age-distribution-80246.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80246>
+- [Age Distribution in ZIP Code 80247 (Denver, CO): 17.8% Are 65 or Older](age-distribution-80247.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80247>
+- [Age Distribution in ZIP Code 80301 (Boulder, CO): 16.1% Are 65 or Older](age-distribution-80301.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80301>
+- [Age Distribution in ZIP Code 80302 (Boulder, CO): 13.2% Are 65 or Older](age-distribution-80302.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80302>
+- [Age Distribution in ZIP Code 80303 (Boulder, CO): 16.4% Are 65 or Older](age-distribution-80303.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80303>
+- [Age Distribution in ZIP Code 80304 (Boulder, CO): 17.7% Are 65 or Older](age-distribution-80304.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80304>
+- [Age Distribution in ZIP Code 80305 (Boulder, CO): 15.6% Are 65 or Older](age-distribution-80305.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80305>
+- [Age Distribution in ZIP Code 80310 (Boulder, CO): 0.0% Are 65 or Older](age-distribution-80310.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80310>
+- [Age Distribution in ZIP Code 80403 (Golden, CO): 19.8% Are 65 or Older](age-distribution-80403.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80403>
+- [Age Distribution in ZIP Code 80420 (Alma, CO): 19.0% Are 65 or Older](age-distribution-80420.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80420>
+- [Age Distribution in ZIP Code 80421 (Bailey, CO): 21.6% Are 65 or Older](age-distribution-80421.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80421>
+- [Age Distribution in ZIP Code 80422 (Black Hawk, CO): 25.2% Are 65 or Older](age-distribution-80422.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80422>
+- [Age Distribution in ZIP Code 80424 (Breckenridge, CO): 17.6% Are 65 or Older](age-distribution-80424.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80424>
+- [Age Distribution in ZIP Code 80427 (Central City, CO): 16.6% Are 65 or Older](age-distribution-80427.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80427>
+- [Age Distribution in ZIP Code 80428 (Clark, CO): 11.1% Are 65 or Older](age-distribution-80428.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80428>
+- [Age Distribution in ZIP Code 80433 (Conifer, CO): 18.7% Are 65 or Older](age-distribution-80433.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80433>
+- [Age Distribution in ZIP Code 80435 (Dillon, CO): 11.4% Are 65 or Older](age-distribution-80435.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80435>
+- [Age Distribution in ZIP Code 80438 (Empire, CO): 20.2% Are 65 or Older](age-distribution-80438.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80438>
+- [Age Distribution in ZIP Code 80439 (Evergreen, CO): 23.6% Are 65 or Older](age-distribution-80439.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80439>
+- [Age Distribution in ZIP Code 80440 (Fairplay, CO): 8.1% Are 65 or Older](age-distribution-80440.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80440>
+- [Age Distribution in ZIP Code 80442 (Fraser, CO): 12.7% Are 65 or Older](age-distribution-80442.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80442>
+- [Age Distribution in ZIP Code 80443 (Frisco, CO): 23.8% Are 65 or Older](age-distribution-80443.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80443>
+- [Age Distribution in ZIP Code 80444 (Georgetown, CO): 21.2% Are 65 or Older](age-distribution-80444.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80444>
+- [Age Distribution in ZIP Code 80446 (Granby, CO): 20.3% Are 65 or Older](age-distribution-80446.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80446>
+- [Age Distribution in ZIP Code 80447 (Grand Lake, CO): 30.1% Are 65 or Older](age-distribution-80447.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80447>
+- [Age Distribution in ZIP Code 80449 (Hartsel, CO): 50.4% Are 65 or Older](age-distribution-80449.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80449>
+- [Age Distribution in ZIP Code 80451 (Hot Sulphur Springs, CO)](age-distribution-80451.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80451>
+- [Age Distribution in ZIP Code 80452 (Idaho Springs, CO): 24.8% Are 65 or Older](age-distribution-80452.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80452>
+- [Age Distribution in ZIP Code 80454 (Indian Hills, CO): 26.4% Are 65 or Older](age-distribution-80454.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80454>
+- [Age Distribution in ZIP Code 80455 (Jamestown, CO): 12.8% Are 65 or Older](age-distribution-80455.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80455>
+- [Age Distribution in ZIP Code 80456 (Jefferson, CO): 32.5% Are 65 or Older](age-distribution-80456.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80456>
+- [Age Distribution in ZIP Code 80459 (Kremmling, CO): 14.2% Are 65 or Older](age-distribution-80459.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80459>
+- [Age Distribution in ZIP Code 80461 (Leadville, CO): 12.2% Are 65 or Older](age-distribution-80461.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80461>
+- [Age Distribution in ZIP Code 80465 (Morrison, CO): 19.2% Are 65 or Older](age-distribution-80465.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80465>
+- [Age Distribution in ZIP Code 80466 (Nederland, CO): 15.8% Are 65 or Older](age-distribution-80466.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80466>
+- [Age Distribution in ZIP Code 80467 (Oak Creek, CO): 15.8% Are 65 or Older](age-distribution-80467.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80467>
+- [Age Distribution in ZIP Code 80470 (Pine, CO): 25.2% Are 65 or Older](age-distribution-80470.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80470>
+- [Age Distribution in ZIP Code 80478 (Tabernash, CO): 32.3% Are 65 or Older](age-distribution-80478.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80478>
+- [Age Distribution in ZIP Code 80480 (Walden, CO): 37.0% Are 65 or Older](age-distribution-80480.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80480>
+- [Age Distribution in ZIP Code 80482 (Winter Park, CO): 41.6% Are 65 or Older](age-distribution-80482.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80482>
+- [Age Distribution in ZIP Code 80487 (Steamboat Springs, CO)](age-distribution-80487.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80487>
+- [Age Distribution in ZIP Code 80498 (Silverthorne, CO): 13.7% Are 65 or Older](age-distribution-80498.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80498>
+- [Age Distribution in ZIP Code 80510 (Allenspark, CO): 22.0% Are 65 or Older](age-distribution-80510.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80510>
+- [Age Distribution in ZIP Code 80512 (Bellvue, CO): 31.2% Are 65 or Older](age-distribution-80512.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80512>
+- [Age Distribution in ZIP Code 80513 (Berthoud, CO): 17.0% Are 65 or Older](age-distribution-80513.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80513>
+- [Age Distribution in ZIP Code 80514 (Dacono, CO): 10.5% Are 65 or Older](age-distribution-80514.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80514>
+- [Age Distribution in ZIP Code 80515 (Drake, CO): 31.4% Are 65 or Older](age-distribution-80515.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80515>
+- [Age Distribution in ZIP Code 80517 (Estes Park, CO): 35.2% Are 65 or Older](age-distribution-80517.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80517>
+- [Age Distribution in ZIP Code 80520 (Firestone, CO): 20.3% Are 65 or Older](age-distribution-80520.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80520>
+- [Age Distribution in ZIP Code 80528 (Fort Collins, CO): 12.6% Are 65 or Older](age-distribution-80528.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80528>
+- [Age Distribution in ZIP Code 80530 (Frederick, CO): 10.3% Are 65 or Older](age-distribution-80530.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80530>
+- [Age Distribution in ZIP Code 80534 (Johnstown, CO): 10.2% Are 65 or Older](age-distribution-80534.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80534>
+- [Age Distribution in ZIP Code 80535 (Laporte, CO): 23.3% Are 65 or Older](age-distribution-80535.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80535>
+- [Age Distribution in ZIP Code 80536 (Livermore, CO): 34.2% Are 65 or Older](age-distribution-80536.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80536>
+- [Age Distribution in ZIP Code 80540 (Lyons, CO): 21.6% Are 65 or Older](age-distribution-80540.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80540>
+- [Age Distribution in ZIP Code 80542 (Mead, CO): 10.2% Are 65 or Older](age-distribution-80542.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80542>
+- [Age Distribution in ZIP Code 80543 (Milliken, CO): 10.5% Are 65 or Older](age-distribution-80543.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80543>
+- [Age Distribution in ZIP Code 80545 (Red Feather Lakes, CO)](age-distribution-80545.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80545>
+- [Age Distribution in ZIP Code 80547 (Timnath, CO): 13.0% Are 65 or Older](age-distribution-80547.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80547>
+- [Age Distribution in ZIP Code 80549 (Wellington, CO): 10.0% Are 65 or Older](age-distribution-80549.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80549>
+- [Age Distribution in ZIP Code 80603 (Brighton, CO): 11.5% Are 65 or Older](age-distribution-80603.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80603>
+- [Age Distribution in ZIP Code 80610 (Ault, CO): 17.9% Are 65 or Older](age-distribution-80610.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80610>
+- [Age Distribution in ZIP Code 80611 (Briggsdale, CO): 30.0% Are 65 or Older](age-distribution-80611.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80611>
+- [Age Distribution in ZIP Code 80615 (Eaton, CO): 15.0% Are 65 or Older](age-distribution-80615.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80615>
+- [Age Distribution in ZIP Code 80620 (Evans, CO): 8.8% Are 65 or Older](age-distribution-80620.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80620>
+- [Age Distribution in ZIP Code 80621 (Fort Lupton, CO): 13.2% Are 65 or Older](age-distribution-80621.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80621>
+- [Age Distribution in ZIP Code 80623 (Gilcrest, CO): 13.0% Are 65 or Older](age-distribution-80623.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80623>
+- [Age Distribution in ZIP Code 80624 (Gill, CO): 23.6% Are 65 or Older](age-distribution-80624.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80624>
+- [Age Distribution in ZIP Code 80640 (Henderson, CO): 8.4% Are 65 or Older](age-distribution-80640.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80640>
+- [Age Distribution in ZIP Code 80642 (Hudson, CO): 8.9% Are 65 or Older](age-distribution-80642.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80642>
+- [Age Distribution in ZIP Code 80643 (Keenesburg, CO): 10.2% Are 65 or Older](age-distribution-80643.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80643>
+- [Age Distribution in ZIP Code 80644 (Kersey, CO): 20.7% Are 65 or Older](age-distribution-80644.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80644>
+- [Age Distribution in ZIP Code 80645 (La Salle, CO): 12.9% Are 65 or Older](age-distribution-80645.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80645>
+- [Age Distribution in ZIP Code 80648 (Nunn, CO): 25.2% Are 65 or Older](age-distribution-80648.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80648>
+- [Age Distribution in ZIP Code 80650 (Pierce, CO): 16.7% Are 65 or Older](age-distribution-80650.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80650>
+- [Age Distribution in ZIP Code 80651 (Platteville, CO): 17.5% Are 65 or Older](age-distribution-80651.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80651>
+- [Age Distribution in ZIP Code 80653 (Weldona, CO): 28.0% Are 65 or Older](age-distribution-80653.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80653>
+- [Age Distribution in ZIP Code 80654 (Wiggins, CO): 15.3% Are 65 or Older](age-distribution-80654.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80654>
+- [Age Distribution in ZIP Code 80701 (Fort Morgan, CO): 15.1% Are 65 or Older](age-distribution-80701.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80701>
+- [Age Distribution in ZIP Code 80705 (Log Lane Village, CO)](age-distribution-80705.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80705>
+- [Age Distribution in ZIP Code 80720 (Akron, CO): 24.2% Are 65 or Older](age-distribution-80720.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80720>
+- [Age Distribution in ZIP Code 80723 (Brush, CO): 16.7% Are 65 or Older](age-distribution-80723.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80723>
+- [Age Distribution in ZIP Code 80728 (Fleming, CO): 21.8% Are 65 or Older](age-distribution-80728.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80728>
+- [Age Distribution in ZIP Code 80731 (Haxtun, CO): 23.5% Are 65 or Older](age-distribution-80731.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80731>
+- [Age Distribution in ZIP Code 80733 (Hillrose, CO): 13.4% Are 65 or Older](age-distribution-80733.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80733>
+- [Age Distribution in ZIP Code 80734 (Holyoke, CO): 19.9% Are 65 or Older](age-distribution-80734.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80734>
+- [Age Distribution in ZIP Code 80736 (Iliff, CO): 22.2% Are 65 or Older](age-distribution-80736.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80736>
+- [Age Distribution in ZIP Code 80737 (Julesburg, CO): 23.9% Are 65 or Older](age-distribution-80737.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80737>
+- [Age Distribution in ZIP Code 80741 (Merino, CO): 21.6% Are 65 or Older](age-distribution-80741.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80741>
+- [Age Distribution in ZIP Code 80743 (Otis, CO): 18.2% Are 65 or Older](age-distribution-80743.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80743>
+- [Age Distribution in ZIP Code 80744 (Ovid, CO): 22.1% Are 65 or Older](age-distribution-80744.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80744>
+- [Age Distribution in ZIP Code 80751 (Sterling, CO): 18.9% Are 65 or Older](age-distribution-80751.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80751>
+- [Age Distribution in ZIP Code 80758 (Wray, CO): 18.1% Are 65 or Older](age-distribution-80758.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80758>
+- [Age Distribution in ZIP Code 80759 (Yuma, CO): 19.7% Are 65 or Older](age-distribution-80759.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80759>
+- [Age Distribution in ZIP Code 80807 (Burlington, CO): 17.7% Are 65 or Older](age-distribution-80807.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80807>
+- [Age Distribution in ZIP Code 80808 (Calhan, CO): 16.9% Are 65 or Older](age-distribution-80808.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80808>
+- [Age Distribution in ZIP Code 80809 (Cascade, CO): 29.8% Are 65 or Older](age-distribution-80809.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80809>
+- [Age Distribution in ZIP Code 80810 (Cheyenne Wells, CO): 22.1% Are 65 or Older](age-distribution-80810.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80810>
+- [Age Distribution in ZIP Code 80813 (Cripple Creek, CO): 27.5% Are 65 or Older](age-distribution-80813.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80813>
+- [Age Distribution in ZIP Code 80814 (Divide, CO): 25.6% Are 65 or Older](age-distribution-80814.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80814>
+- [Age Distribution in ZIP Code 80815 (Flagler, CO): 19.2% Are 65 or Older](age-distribution-80815.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80815>
+- [Age Distribution in ZIP Code 80816 (Florissant, CO): 27.4% Are 65 or Older](age-distribution-80816.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80816>
+- [Age Distribution in ZIP Code 80819 (Green Mountain Falls, CO)](age-distribution-80819.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80819>
+- [Age Distribution in ZIP Code 80821 (Hugo, CO): 18.9% Are 65 or Older](age-distribution-80821.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80821>
+- [Age Distribution in ZIP Code 80826 (Limon, CO): 4.6% Are 65 or Older](age-distribution-80826.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80826>
+- [Age Distribution in ZIP Code 80827 (Lake George, CO): 59.5% Are 65 or Older](age-distribution-80827.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80827>
+- [Age Distribution in ZIP Code 80828 (Limon, CO): 16.9% Are 65 or Older](age-distribution-80828.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80828>
+- [Age Distribution in ZIP Code 80829 (Manitou Springs, CO)](age-distribution-80829.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80829>
+- [Age Distribution in ZIP Code 80832 (Ramah, CO): 15.0% Are 65 or Older](age-distribution-80832.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80832>
+- [Age Distribution in ZIP Code 80833 (Rush, CO): 14.8% Are 65 or Older](age-distribution-80833.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80833>
+- [Age Distribution in ZIP Code 80835 (Simla, CO): 17.0% Are 65 or Older](age-distribution-80835.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80835>
+- [Age Distribution in ZIP Code 80836 (Stratton, CO): 24.7% Are 65 or Older](age-distribution-80836.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80836>
+- [Age Distribution in ZIP Code 80840 (Usaf Academy, CO): 0.9% Are 65 or Older](age-distribution-80840.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80840>
+- [Age Distribution in ZIP Code 80860 (Victor, CO): 38.4% Are 65 or Older](age-distribution-80860.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80860>
+- [Age Distribution in ZIP Code 80863 (Woodland Park, CO): 21.9% Are 65 or Older](age-distribution-80863.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80863>
+- [Age Distribution in ZIP Code 80864 (Yoder, CO): 22.2% Are 65 or Older](age-distribution-80864.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80864>
+- [Age Distribution in ZIP Code 80902 (Colorado Springs, CO)](age-distribution-80902.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80902>
+- [Age Distribution in ZIP Code 80903 (Colorado Springs, CO)](age-distribution-80903.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80903>
+- [Age Distribution in ZIP Code 80904 (Colorado Springs, CO)](age-distribution-80904.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80904>
+- [Age Distribution in ZIP Code 80905 (Colorado Springs, CO)](age-distribution-80905.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80905>
+- [Age Distribution in ZIP Code 80907 (Colorado Springs, CO)](age-distribution-80907.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80907>
+- [Age Distribution in ZIP Code 80908 (Colorado Springs, CO)](age-distribution-80908.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80908>
+- [Age Distribution in ZIP Code 80913 (Colorado Springs, CO)](age-distribution-80913.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80913>
+- [Age Distribution in ZIP Code 80914 (Colorado Springs, CO)](age-distribution-80914.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80914>
+- [Age Distribution in ZIP Code 80915 (Colorado Springs, CO)](age-distribution-80915.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80915>
+- [Age Distribution in ZIP Code 80919 (Colorado Springs, CO)](age-distribution-80919.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80919>
+- [Age Distribution in ZIP Code 80921 (Colorado Springs, CO)](age-distribution-80921.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80921>
+- [Age Distribution in ZIP Code 80924 (Colorado Springs, CO)](age-distribution-80924.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80924>
+- [Age Distribution in ZIP Code 80925 (Colorado Springs, CO)](age-distribution-80925.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80925>
+- [Age Distribution in ZIP Code 80926 (Colorado Springs, CO)](age-distribution-80926.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80926>
+- [Age Distribution in ZIP Code 80927 (Colorado Springs, CO)](age-distribution-80927.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80927>
+- [Age Distribution in ZIP Code 80928 (Colorado Springs, CO)](age-distribution-80928.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80928>
+- [Age Distribution in ZIP Code 80930 (Colorado Springs, CO)](age-distribution-80930.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80930>
+- [Age Distribution in ZIP Code 80938 (Colorado Springs, CO)](age-distribution-80938.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80938>
+- [Age Distribution in ZIP Code 80951 (Colorado Springs, CO)](age-distribution-80951.md) — source: <https://www.aptologia.com/us/studies/age-distribution/80951>
+- [Age Distribution in ZIP Code 81003 (Pueblo, CO): 13.9% Are 65 or Older](age-distribution-81003.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81003>
+- [Age Distribution in ZIP Code 81004 (Pueblo, CO): 19.6% Are 65 or Older](age-distribution-81004.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81004>
+- [Age Distribution in ZIP Code 81006 (Pueblo, CO): 22.6% Are 65 or Older](age-distribution-81006.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81006>
+- [Age Distribution in ZIP Code 81008 (Pueblo, CO): 21.7% Are 65 or Older](age-distribution-81008.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81008>
+- [Age Distribution in ZIP Code 81019 (Colorado City, CO): 47.1% Are 65 or Older](age-distribution-81019.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81019>
+- [Age Distribution in ZIP Code 81020 (Aguilar, CO): 57.3% Are 65 or Older](age-distribution-81020.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81020>
+- [Age Distribution in ZIP Code 81022 (Avondale, CO): 22.3% Are 65 or Older](age-distribution-81022.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81022>
+- [Age Distribution in ZIP Code 81023 (Beulah, CO): 33.1% Are 65 or Older](age-distribution-81023.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81023>
+- [Age Distribution in ZIP Code 81025 (Boone, CO): 37.0% Are 65 or Older](age-distribution-81025.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81025>
+- [Age Distribution in ZIP Code 81036 (Eads, CO): 23.0% Are 65 or Older](age-distribution-81036.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81036>
+- [Age Distribution in ZIP Code 81039 (Fowler, CO): 36.8% Are 65 or Older](age-distribution-81039.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81039>
+- [Age Distribution in ZIP Code 81041 (Granada, CO): 17.8% Are 65 or Older](age-distribution-81041.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81041>
+- [Age Distribution in ZIP Code 81047 (Holly, CO): 36.0% Are 65 or Older](age-distribution-81047.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81047>
+- [Age Distribution in ZIP Code 81050 (La Junta, CO): 20.8% Are 65 or Older](age-distribution-81050.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81050>
+- [Age Distribution in ZIP Code 81052 (Lamar, CO): 16.2% Are 65 or Older](age-distribution-81052.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81052>
+- [Age Distribution in ZIP Code 81054 (Las Animas, CO): 18.0% Are 65 or Older](age-distribution-81054.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81054>
+- [Age Distribution in ZIP Code 81055 (La Veta, CO): 56.8% Are 65 or Older](age-distribution-81055.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81055>
+- [Age Distribution in ZIP Code 81058 (Manzanola, CO): 20.8% Are 65 or Older](age-distribution-81058.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81058>
+- [Age Distribution in ZIP Code 81062 (Olney Springs, CO): 13.8% Are 65 or Older](age-distribution-81062.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81062>
+- [Age Distribution in ZIP Code 81063 (Ordway, CO): 15.6% Are 65 or Older](age-distribution-81063.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81063>
+- [Age Distribution in ZIP Code 81067 (Rocky Ford, CO): 17.8% Are 65 or Older](age-distribution-81067.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81067>
+- [Age Distribution in ZIP Code 81069 (Rye, CO): 16.9% Are 65 or Older](age-distribution-81069.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81069>
+- [Age Distribution in ZIP Code 81073 (Springfield, CO): 23.4% Are 65 or Older](age-distribution-81073.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81073>
+- [Age Distribution in ZIP Code 81076 (Sugar City, CO): 21.3% Are 65 or Older](age-distribution-81076.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81076>
+- [Age Distribution in ZIP Code 81077 (Swink, CO): 22.9% Are 65 or Older](age-distribution-81077.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81077>
+- [Age Distribution in ZIP Code 81082 (Trinidad, CO): 23.4% Are 65 or Older](age-distribution-81082.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81082>
+- [Age Distribution in ZIP Code 81089 (Walsenburg, CO): 27.0% Are 65 or Older](age-distribution-81089.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81089>
+- [Age Distribution in ZIP Code 81090 (Walsh, CO): 33.3% Are 65 or Older](age-distribution-81090.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81090>
+- [Age Distribution in ZIP Code 81091 (Weston, CO): 28.6% Are 65 or Older](age-distribution-81091.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81091>
+- [Age Distribution in ZIP Code 81092 (Wiley, CO): 17.3% Are 65 or Older](age-distribution-81092.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81092>
+- [Age Distribution in ZIP Code 81101 (Alamosa, CO): 14.9% Are 65 or Older](age-distribution-81101.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81101>
+- [Age Distribution in ZIP Code 81120 (Antonito, CO): 29.3% Are 65 or Older](age-distribution-81120.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81120>
+- [Age Distribution in ZIP Code 81122 (Bayfield, CO): 18.6% Are 65 or Older](age-distribution-81122.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81122>
+- [Age Distribution in ZIP Code 81123 (Blanca, CO): 21.3% Are 65 or Older](age-distribution-81123.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81123>
+- [Age Distribution in ZIP Code 81125 (Center, CO): 16.7% Are 65 or Older](age-distribution-81125.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81125>
+- [Age Distribution in ZIP Code 81126 (Chama, CO): 33.8% Are 65 or Older](age-distribution-81126.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81126>
+- [Age Distribution in ZIP Code 81130 (Creede, CO): 34.0% Are 65 or Older](age-distribution-81130.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81130>
+- [Age Distribution in ZIP Code 81131 (Crestone, CO): 49.9% Are 65 or Older](age-distribution-81131.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81131>
+- [Age Distribution in ZIP Code 81132 (Del Norte, CO): 30.6% Are 65 or Older](age-distribution-81132.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81132>
+- [Age Distribution in ZIP Code 81133 (Fort Garland, CO): 32.4% Are 65 or Older](age-distribution-81133.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81133>
+- [Age Distribution in ZIP Code 81137 (Ignacio, CO): 22.1% Are 65 or Older](age-distribution-81137.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81137>
+- [Age Distribution in ZIP Code 81140 (La Jara, CO): 15.5% Are 65 or Older](age-distribution-81140.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81140>
+- [Age Distribution in ZIP Code 81141 (Manassa, CO): 20.1% Are 65 or Older](age-distribution-81141.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81141>
+- [Age Distribution in ZIP Code 81143 (Moffat, CO): 32.2% Are 65 or Older](age-distribution-81143.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81143>
+- [Age Distribution in ZIP Code 81144 (Monte Vista, CO): 17.2% Are 65 or Older](age-distribution-81144.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81144>
+- [Age Distribution in ZIP Code 81146 (Mosca, CO): 19.3% Are 65 or Older](age-distribution-81146.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81146>
+- [Age Distribution in ZIP Code 81147 (Pagosa Springs, CO): 28.9% Are 65 or Older](age-distribution-81147.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81147>
+- [Age Distribution in ZIP Code 81149 (Saguache, CO): 24.8% Are 65 or Older](age-distribution-81149.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81149>
+- [Age Distribution in ZIP Code 81151 (Sanford, CO): 21.9% Are 65 or Older](age-distribution-81151.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81151>
+- [Age Distribution in ZIP Code 81152 (San Luis, CO): 23.2% Are 65 or Older](age-distribution-81152.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81152>
+- [Age Distribution in ZIP Code 81154 (South Fork, CO): 33.8% Are 65 or Older](age-distribution-81154.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81154>
+- [Age Distribution in ZIP Code 81201 (Salida, CO): 26.4% Are 65 or Older](age-distribution-81201.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81201>
+- [Age Distribution in ZIP Code 81210 (Almont, CO): 11.3% Are 65 or Older](age-distribution-81210.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81210>
+- [Age Distribution in ZIP Code 81211 (Buena Vista, CO): 24.9% Are 65 or Older](age-distribution-81211.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81211>
+- [Age Distribution in ZIP Code 81222 (Coaldale, CO): 0.0% Are 65 or Older](age-distribution-81222.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81222>
+- [Age Distribution in ZIP Code 81223 (Cotopaxi, CO): 36.3% Are 65 or Older](age-distribution-81223.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81223>
+- [Age Distribution in ZIP Code 81224 (Crested Butte, CO): 11.3% Are 65 or Older](age-distribution-81224.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81224>
+- [Age Distribution in ZIP Code 81225 (Crested Butte, CO): 10.9% Are 65 or Older](age-distribution-81225.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81225>
+- [Age Distribution in ZIP Code 81226 (Florence, CO): 16.9% Are 65 or Older](age-distribution-81226.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81226>
+- [Age Distribution in ZIP Code 81230 (Gunnison, CO): 13.5% Are 65 or Older](age-distribution-81230.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81230>
+- [Age Distribution in ZIP Code 81233 (Howard, CO): 38.3% Are 65 or Older](age-distribution-81233.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81233>
+- [Age Distribution in ZIP Code 81235 (Lake City, CO): 25.0% Are 65 or Older](age-distribution-81235.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81235>
+- [Age Distribution in ZIP Code 81236 (Nathrop, CO): 36.1% Are 65 or Older](age-distribution-81236.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81236>
+- [Age Distribution in ZIP Code 81240 (Penrose, CO): 19.3% Are 65 or Older](age-distribution-81240.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81240>
+- [Age Distribution in ZIP Code 81242 (Poncha Springs, CO): 16.9% Are 65 or Older](age-distribution-81242.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81242>
+- [Age Distribution in ZIP Code 81244 (Rockvale, CO): 21.2% Are 65 or Older](age-distribution-81244.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81244>
+- [Age Distribution in ZIP Code 81252 (Westcliffe, CO): 35.2% Are 65 or Older](age-distribution-81252.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81252>
+- [Age Distribution in ZIP Code 81253 (Wetmore, CO): 19.7% Are 65 or Older](age-distribution-81253.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81253>
+- [Age Distribution in ZIP Code 81301 (Durango, CO): 20.7% Are 65 or Older](age-distribution-81301.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81301>
+- [Age Distribution in ZIP Code 81303 (Durango, CO): 19.7% Are 65 or Older](age-distribution-81303.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81303>
+- [Age Distribution in ZIP Code 81321 (Cortez, CO): 22.7% Are 65 or Older](age-distribution-81321.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81321>
+- [Age Distribution in ZIP Code 81323 (Dolores, CO): 26.5% Are 65 or Older](age-distribution-81323.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81323>
+- [Age Distribution in ZIP Code 81324 (Dove Creek, CO): 31.1% Are 65 or Older](age-distribution-81324.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81324>
+- [Age Distribution in ZIP Code 81326 (Hesperus, CO): 32.1% Are 65 or Older](age-distribution-81326.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81326>
+- [Age Distribution in ZIP Code 81328 (Mancos, CO): 34.5% Are 65 or Older](age-distribution-81328.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81328>
+- [Age Distribution in ZIP Code 81334 (Towaoc, CO): 14.0% Are 65 or Older](age-distribution-81334.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81334>
+- [Age Distribution in ZIP Code 81401 (Montrose, CO): 26.0% Are 65 or Older](age-distribution-81401.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81401>
+- [Age Distribution in ZIP Code 81403 (Montrose, CO): 29.0% Are 65 or Older](age-distribution-81403.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81403>
+- [Age Distribution in ZIP Code 81410 (Austin, CO): 41.3% Are 65 or Older](age-distribution-81410.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81410>
+- [Age Distribution in ZIP Code 81413 (Cedaredge, CO): 39.8% Are 65 or Older](age-distribution-81413.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81413>
+- [Age Distribution in ZIP Code 81415 (Crawford, CO): 38.1% Are 65 or Older](age-distribution-81415.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81415>
+- [Age Distribution in ZIP Code 81416 (Delta, CO): 22.0% Are 65 or Older](age-distribution-81416.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81416>
+- [Age Distribution in ZIP Code 81418 (Eckert, CO): 22.3% Are 65 or Older](age-distribution-81418.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81418>
+- [Age Distribution in ZIP Code 81419 (Hotchkiss, CO): 30.1% Are 65 or Older](age-distribution-81419.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81419>
+- [Age Distribution in ZIP Code 81422 (Naturita, CO): 27.5% Are 65 or Older](age-distribution-81422.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81422>
+- [Age Distribution in ZIP Code 81423 (Norwood, CO): 32.1% Are 65 or Older](age-distribution-81423.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81423>
+- [Age Distribution in ZIP Code 81424 (Nucla, CO): 38.0% Are 65 or Older](age-distribution-81424.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81424>
+- [Age Distribution in ZIP Code 81425 (Olathe, CO): 16.2% Are 65 or Older](age-distribution-81425.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81425>
+- [Age Distribution in ZIP Code 81427 (Ouray, CO): 36.3% Are 65 or Older](age-distribution-81427.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81427>
+- [Age Distribution in ZIP Code 81428 (Paonia, CO): 29.7% Are 65 or Older](age-distribution-81428.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81428>
+- [Age Distribution in ZIP Code 81430 (Placerville, CO): 33.3% Are 65 or Older](age-distribution-81430.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81430>
+- [Age Distribution in ZIP Code 81431 (Redvale, CO): 14.8% Are 65 or Older](age-distribution-81431.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81431>
+- [Age Distribution in ZIP Code 81432 (Ridgway, CO): 35.4% Are 65 or Older](age-distribution-81432.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81432>
+- [Age Distribution in ZIP Code 81433 (Silverton, CO): 18.1% Are 65 or Older](age-distribution-81433.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81433>
+- [Age Distribution in ZIP Code 81435 (Telluride, CO): 14.5% Are 65 or Older](age-distribution-81435.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81435>
+- [Age Distribution in ZIP Code 81501 (Grand Junction, CO): 18.3% Are 65 or Older](age-distribution-81501.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81501>
+- [Age Distribution in ZIP Code 81503 (Grand Junction, CO): 20.3% Are 65 or Older](age-distribution-81503.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81503>
+- [Age Distribution in ZIP Code 81505 (Grand Junction, CO): 18.7% Are 65 or Older](age-distribution-81505.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81505>
+- [Age Distribution in ZIP Code 81506 (Grand Junction, CO): 32.8% Are 65 or Older](age-distribution-81506.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81506>
+- [Age Distribution in ZIP Code 81507 (Grand Junction, CO): 31.4% Are 65 or Older](age-distribution-81507.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81507>
+- [Age Distribution in ZIP Code 81520 (Clifton, CO): 17.1% Are 65 or Older](age-distribution-81520.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81520>
+- [Age Distribution in ZIP Code 81521 (Fruita, CO): 20.2% Are 65 or Older](age-distribution-81521.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81521>
+- [Age Distribution in ZIP Code 81523 (Glade Park, CO): 51.6% Are 65 or Older](age-distribution-81523.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81523>
+- [Age Distribution in ZIP Code 81524 (Loma, CO): 18.8% Are 65 or Older](age-distribution-81524.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81524>
+- [Age Distribution in ZIP Code 81525 (Mack, CO): 15.5% Are 65 or Older](age-distribution-81525.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81525>
+- [Age Distribution in ZIP Code 81526 (Palisade, CO): 24.7% Are 65 or Older](age-distribution-81526.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81526>
+- [Age Distribution in ZIP Code 81527 (Whitewater, CO): 17.9% Are 65 or Older](age-distribution-81527.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81527>
+- [Age Distribution in ZIP Code 81601 (Glenwood Springs, CO)](age-distribution-81601.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81601>
+- [Age Distribution in ZIP Code 81610 (Dinosaur, CO): 7.4% Are 65 or Older](age-distribution-81610.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81610>
+- [Age Distribution in ZIP Code 81611 (Aspen, CO): 17.6% Are 65 or Older](age-distribution-81611.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81611>
+- [Age Distribution in ZIP Code 81615 (Snowmass Village, CO)](age-distribution-81615.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81615>
+- [Age Distribution in ZIP Code 81620 (Avon, CO): 8.8% Are 65 or Older](age-distribution-81620.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81620>
+- [Age Distribution in ZIP Code 81621 (Basalt, CO): 21.5% Are 65 or Older](age-distribution-81621.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81621>
+- [Age Distribution in ZIP Code 81623 (Carbondale, CO): 20.5% Are 65 or Older](age-distribution-81623.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81623>
+- [Age Distribution in ZIP Code 81624 (Collbran, CO): 19.1% Are 65 or Older](age-distribution-81624.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81624>
+- [Age Distribution in ZIP Code 81625 (Craig, CO): 16.6% Are 65 or Older](age-distribution-81625.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81625>
+- [Age Distribution in ZIP Code 81630 (De Beque, CO): 20.6% Are 65 or Older](age-distribution-81630.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81630>
+- [Age Distribution in ZIP Code 81631 (Eagle, CO): 17.9% Are 65 or Older](age-distribution-81631.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81631>
+- [Age Distribution in ZIP Code 81632 (Edwards, CO): 12.1% Are 65 or Older](age-distribution-81632.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81632>
+- [Age Distribution in ZIP Code 81635 (Parachute, CO): 18.5% Are 65 or Older](age-distribution-81635.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81635>
+- [Age Distribution in ZIP Code 81637 (Gypsum, CO): 10.2% Are 65 or Older](age-distribution-81637.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81637>
+- [Age Distribution in ZIP Code 81639 (Hayden, CO): 17.6% Are 65 or Older](age-distribution-81639.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81639>
+- [Age Distribution in ZIP Code 81641 (Meeker, CO): 20.5% Are 65 or Older](age-distribution-81641.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81641>
+- [Age Distribution in ZIP Code 81643 (Mesa, CO): 19.5% Are 65 or Older](age-distribution-81643.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81643>
+- [Age Distribution in ZIP Code 81645 (Minturn, CO): 17.2% Are 65 or Older](age-distribution-81645.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81645>
+- [Age Distribution in ZIP Code 81647 (New Castle, CO): 15.9% Are 65 or Older](age-distribution-81647.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81647>
+- [Age Distribution in ZIP Code 81648 (Rangely, CO): 13.7% Are 65 or Older](age-distribution-81648.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81648>
+- [Age Distribution in ZIP Code 81650 (Rifle, CO): 9.7% Are 65 or Older](age-distribution-81650.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81650>
+- [Age Distribution in ZIP Code 81652 (Silt, CO): 10.3% Are 65 or Older](age-distribution-81652.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81652>
+- [Age Distribution in ZIP Code 81654 (Snowmass, CO): 30.7% Are 65 or Older](age-distribution-81654.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81654>
+- [Age Distribution in ZIP Code 81657 (Vail, CO): 21.3% Are 65 or Older](age-distribution-81657.md) — source: <https://www.aptologia.com/us/studies/age-distribution/81657>
+- [Age Distribution in ZIP Code 82055 (Centennial, WY): 59.1% Are 65 or Older](age-distribution-82055.md) — source: <https://www.aptologia.com/us/studies/age-distribution/82055>
+- [Age Distribution in ZIP Code 82060 (Hillsdale, WY): 0.0% Are 65 or Older](age-distribution-82060.md) — source: <https://www.aptologia.com/us/studies/age-distribution/82060>
+- [Age Distribution in ZIP Code 82212 (Fort Laramie, WY): 33.0% Are 65 or Older](age-distribution-82212.md) — source: <https://www.aptologia.com/us/studies/age-distribution/82212>
+- [Age Distribution in ZIP Code 82221 (Lagrange, WY): 18.0% Are 65 or Older](age-distribution-82221.md) — source: <https://www.aptologia.com/us/studies/age-distribution/82221>
+- [Age Distribution in ZIP Code 82244 (Yoder, WY): 14.9% Are 65 or Older](age-distribution-82244.md) — source: <https://www.aptologia.com/us/studies/age-distribution/82244>
+- [Age Distribution in ZIP Code 82334 (Sinclair, WY): 12.1% Are 65 or Older](age-distribution-82334.md) — source: <https://www.aptologia.com/us/studies/age-distribution/82334>
+- [Age Distribution in ZIP Code 82411 (Burlington, WY): 10.6% Are 65 or Older](age-distribution-82411.md) — source: <https://www.aptologia.com/us/studies/age-distribution/82411>
+- [Age Distribution in ZIP Code 82842 (Story, WY): 43.7% Are 65 or Older](age-distribution-82842.md) — source: <https://www.aptologia.com/us/studies/age-distribution/82842>
+- [Age Distribution in ZIP Code 82923 (Boulder, WY): 41.5% Are 65 or Older](age-distribution-82923.md) — source: <https://www.aptologia.com/us/studies/age-distribution/82923>
+- [Age Distribution in ZIP Code 82930 (Evanston, UT): 18.1% Are 65 or Older](age-distribution-82930.md) — source: <https://www.aptologia.com/us/studies/age-distribution/82930>
+- [Age Distribution in ZIP Code 82944 (Robertson, WY): 16.2% Are 65 or Older](age-distribution-82944.md) — source: <https://www.aptologia.com/us/studies/age-distribution/82944>
+- [Age Distribution in ZIP Code 83114 (Cokeville, WY): 24.1% Are 65 or Older](age-distribution-83114.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83114>
+- [Age Distribution in ZIP Code 83116 (Diamondville, WY): 20.7% Are 65 or Older](age-distribution-83116.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83116>
+- [Age Distribution in ZIP Code 83209 (Pocatello, ID): 0.0% Are 65 or Older](age-distribution-83209.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83209>
+- [Age Distribution in ZIP Code 83210 (Aberdeen, ID): 14.1% Are 65 or Older](age-distribution-83210.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83210>
+- [Age Distribution in ZIP Code 83213 (Arco, ID): 20.0% Are 65 or Older](age-distribution-83213.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83213>
+- [Age Distribution in ZIP Code 83214 (Arimo, ID): 11.9% Are 65 or Older](age-distribution-83214.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83214>
+- [Age Distribution in ZIP Code 83217 (Bancroft, ID): 20.1% Are 65 or Older](age-distribution-83217.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83217>
+- [Age Distribution in ZIP Code 83218 (Basalt, ID): 12.1% Are 65 or Older](age-distribution-83218.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83218>
+- [Age Distribution in ZIP Code 83226 (Challis, ID): 29.8% Are 65 or Older](age-distribution-83226.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83226>
+- [Age Distribution in ZIP Code 83228 (Clifton, ID): 16.8% Are 65 or Older](age-distribution-83228.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83228>
+- [Age Distribution in ZIP Code 83232 (Dayton, ID): 12.1% Are 65 or Older](age-distribution-83232.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83232>
+- [Age Distribution in ZIP Code 83234 (Downey, ID): 21.3% Are 65 or Older](age-distribution-83234.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83234>
+- [Age Distribution in ZIP Code 83236 (Firth, ID): 32.5% Are 65 or Older](age-distribution-83236.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83236>
+- [Age Distribution in ZIP Code 83237 (Franklin, ID): 11.9% Are 65 or Older](age-distribution-83237.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83237>
+- [Age Distribution in ZIP Code 83239 (Georgetown, ID): 9.8% Are 65 or Older](age-distribution-83239.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83239>
+- [Age Distribution in ZIP Code 83241 (Grace, ID): 18.2% Are 65 or Older](age-distribution-83241.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83241>
+- [Age Distribution in ZIP Code 83245 (Inkom, ID): 18.7% Are 65 or Older](age-distribution-83245.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83245>
+- [Age Distribution in ZIP Code 83246 (Lava Hot Springs, ID)](age-distribution-83246.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83246>
+- [Age Distribution in ZIP Code 83250 (McCammon, ID): 26.0% Are 65 or Older](age-distribution-83250.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83250>
+- [Age Distribution in ZIP Code 83251 (Mackay, ID): 34.0% Are 65 or Older](age-distribution-83251.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83251>
+- [Age Distribution in ZIP Code 83254 (Montpelier, ID): 22.7% Are 65 or Older](age-distribution-83254.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83254>
+- [Age Distribution in ZIP Code 83255 (Moore, ID): 31.3% Are 65 or Older](age-distribution-83255.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83255>
+- [Age Distribution in ZIP Code 83261 (Paris, ID): 20.3% Are 65 or Older](age-distribution-83261.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83261>
+- [Age Distribution in ZIP Code 83262 (Pingree, ID): 18.8% Are 65 or Older](age-distribution-83262.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83262>
+- [Age Distribution in ZIP Code 83286 (Weston, ID): 7.3% Are 65 or Older](age-distribution-83286.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83286>
+- [Age Distribution in ZIP Code 83311 (Albion, ID): 13.0% Are 65 or Older](age-distribution-83311.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83311>
+- [Age Distribution in ZIP Code 83313 (Bellevue, ID): 20.9% Are 65 or Older](age-distribution-83313.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83313>
+- [Age Distribution in ZIP Code 83314 (Bliss, ID): 21.0% Are 65 or Older](age-distribution-83314.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83314>
+- [Age Distribution in ZIP Code 83320 (Carey, ID): 9.6% Are 65 or Older](age-distribution-83320.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83320>
+- [Age Distribution in ZIP Code 83323 (Declo, ID): 12.4% Are 65 or Older](age-distribution-83323.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83323>
+- [Age Distribution in ZIP Code 83324 (Dietrich, ID): 14.6% Are 65 or Older](age-distribution-83324.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83324>
+- [Age Distribution in ZIP Code 83325 (Eden, ID): 14.0% Are 65 or Older](age-distribution-83325.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83325>
+- [Age Distribution in ZIP Code 83327 (Fairfield, ID): 17.0% Are 65 or Older](age-distribution-83327.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83327>
+- [Age Distribution in ZIP Code 83332 (Hagerman, ID): 31.3% Are 65 or Older](age-distribution-83332.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83332>
+- [Age Distribution in ZIP Code 83334 (Hansen, ID): 16.4% Are 65 or Older](age-distribution-83334.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83334>
+- [Age Distribution in ZIP Code 83335 (Hazelton, ID): 14.6% Are 65 or Older](age-distribution-83335.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83335>
+- [Age Distribution in ZIP Code 83342 (Malta, ID): 17.3% Are 65 or Older](age-distribution-83342.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83342>
+- [Age Distribution in ZIP Code 83344 (Murtaugh, ID): 12.8% Are 65 or Older](age-distribution-83344.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83344>
+- [Age Distribution in ZIP Code 83346 (Oakley, ID): 13.0% Are 65 or Older](age-distribution-83346.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83346>
+- [Age Distribution in ZIP Code 83347 (Paul, ID): 11.8% Are 65 or Older](age-distribution-83347.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83347>
+- [Age Distribution in ZIP Code 83349 (Richfield, ID): 15.5% Are 65 or Older](age-distribution-83349.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83349>
+- [Age Distribution in ZIP Code 83352 (Shoshone, ID): 16.9% Are 65 or Older](age-distribution-83352.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83352>
+- [Age Distribution in ZIP Code 83353 (Sun Valley, ID): 43.4% Are 65 or Older](age-distribution-83353.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83353>
+- [Age Distribution in ZIP Code 83414 (Alta, WY): 47.2% Are 65 or Older](age-distribution-83414.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83414>
+- [Age Distribution in ZIP Code 83420 (Ashton, ID): 25.3% Are 65 or Older](age-distribution-83420.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83420>
+- [Age Distribution in ZIP Code 83423 (Dubois, ID): 11.5% Are 65 or Older](age-distribution-83423.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83423>
+- [Age Distribution in ZIP Code 83425 (Hamer, ID): 19.3% Are 65 or Older](age-distribution-83425.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83425>
+- [Age Distribution in ZIP Code 83427 (Iona, ID): 9.5% Are 65 or Older](age-distribution-83427.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83427>
+- [Age Distribution in ZIP Code 83428 (Irwin, ID): 26.0% Are 65 or Older](age-distribution-83428.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83428>
+- [Age Distribution in ZIP Code 83429 (Island Park, ID): 53.5% Are 65 or Older](age-distribution-83429.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83429>
+- [Age Distribution in ZIP Code 83431 (Lewisville, ID): 13.2% Are 65 or Older](age-distribution-83431.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83431>
+- [Age Distribution in ZIP Code 83434 (Menan, ID): 17.5% Are 65 or Older](age-distribution-83434.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83434>
+- [Age Distribution in ZIP Code 83435 (Monteview, ID): 8.5% Are 65 or Older](age-distribution-83435.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83435>
+- [Age Distribution in ZIP Code 83436 (Newdale, ID): 13.4% Are 65 or Older](age-distribution-83436.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83436>
+- [Age Distribution in ZIP Code 83443 (Ririe, ID): 7.1% Are 65 or Older](age-distribution-83443.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83443>
+- [Age Distribution in ZIP Code 83444 (Roberts, ID): 7.6% Are 65 or Older](age-distribution-83444.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83444>
+- [Age Distribution in ZIP Code 83448 (Sugar City, ID): 12.6% Are 65 or Older](age-distribution-83448.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83448>
+- [Age Distribution in ZIP Code 83450 (Terreton, ID): 12.0% Are 65 or Older](age-distribution-83450.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83450>
+- [Age Distribution in ZIP Code 83451 (Teton, ID): 11.4% Are 65 or Older](age-distribution-83451.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83451>
+- [Age Distribution in ZIP Code 83452 (Tetonia, ID): 23.8% Are 65 or Older](age-distribution-83452.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83452>
+- [Age Distribution in ZIP Code 83462 (Carmen, ID): 23.8% Are 65 or Older](age-distribution-83462.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83462>
+- [Age Distribution in ZIP Code 83522 (Cottonwood, ID): 15.6% Are 65 or Older](age-distribution-83522.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83522>
+- [Age Distribution in ZIP Code 83523 (Craigmont, ID): 28.4% Are 65 or Older](age-distribution-83523.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83523>
+- [Age Distribution in ZIP Code 83524 (Culdesac, ID): 22.7% Are 65 or Older](age-distribution-83524.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83524>
+- [Age Distribution in ZIP Code 83535 (Juliaetta, ID): 28.1% Are 65 or Older](age-distribution-83535.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83535>
+- [Age Distribution in ZIP Code 83537 (Kendrick, ID): 21.9% Are 65 or Older](age-distribution-83537.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83537>
+- [Age Distribution in ZIP Code 83539 (Kooskia, ID): 38.6% Are 65 or Older](age-distribution-83539.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83539>
+- [Age Distribution in ZIP Code 83540 (Lapwai, ID): 19.2% Are 65 or Older](age-distribution-83540.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83540>
+- [Age Distribution in ZIP Code 83541 (Lenore, ID): 37.6% Are 65 or Older](age-distribution-83541.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83541>
+- [Age Distribution in ZIP Code 83543 (Nezperce, ID): 21.5% Are 65 or Older](age-distribution-83543.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83543>
+- [Age Distribution in ZIP Code 83549 (Riggins, ID): 46.3% Are 65 or Older](age-distribution-83549.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83549>
+- [Age Distribution in ZIP Code 83552 (Stites, ID): 40.8% Are 65 or Older](age-distribution-83552.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83552>
+- [Age Distribution in ZIP Code 83553 (Weippe, ID): 39.8% Are 65 or Older](age-distribution-83553.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83553>
+- [Age Distribution in ZIP Code 83604 (Bruneau, ID): 35.0% Are 65 or Older](age-distribution-83604.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83604>
+- [Age Distribution in ZIP Code 83610 (Cambridge, ID): 30.9% Are 65 or Older](age-distribution-83610.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83610>
+- [Age Distribution in ZIP Code 83611 (Cascade, ID): 21.7% Are 65 or Older](age-distribution-83611.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83611>
+- [Age Distribution in ZIP Code 83612 (Council, ID): 40.0% Are 65 or Older](age-distribution-83612.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83612>
+- [Age Distribution in ZIP Code 83615 (Donnelly, ID): 15.3% Are 65 or Older](age-distribution-83615.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83615>
+- [Age Distribution in ZIP Code 83622 (Garden Valley, ID): 37.3% Are 65 or Older](age-distribution-83622.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83622>
+- [Age Distribution in ZIP Code 83623 (Glenns Ferry, ID): 22.9% Are 65 or Older](age-distribution-83623.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83623>
+- [Age Distribution in ZIP Code 83624 (Grand View, ID): 14.4% Are 65 or Older](age-distribution-83624.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83624>
+- [Age Distribution in ZIP Code 83626 (Greenleaf, ID): 17.6% Are 65 or Older](age-distribution-83626.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83626>
+- [Age Distribution in ZIP Code 83627 (Hammett, ID): 20.3% Are 65 or Older](age-distribution-83627.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83627>
+- [Age Distribution in ZIP Code 83629 (Horseshoe Bend, ID): 35.0% Are 65 or Older](age-distribution-83629.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83629>
+- [Age Distribution in ZIP Code 83631 (Idaho City, ID): 18.4% Are 65 or Older](age-distribution-83631.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83631>
+- [Age Distribution in ZIP Code 83632 (Indian Valley, ID): 21.0% Are 65 or Older](age-distribution-83632.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83632>
+- [Age Distribution in ZIP Code 83633 (King Hill, ID): 34.3% Are 65 or Older](age-distribution-83633.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83633>
+- [Age Distribution in ZIP Code 83639 (Marsing, ID): 21.0% Are 65 or Older](age-distribution-83639.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83639>
+- [Age Distribution in ZIP Code 83645 (Midvale, ID): 25.5% Are 65 or Older](age-distribution-83645.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83645>
+- [Age Distribution in ZIP Code 83648 (Mountain Home Afb, ID)](age-distribution-83648.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83648>
+- [Age Distribution in ZIP Code 83654 (New Meadows, ID): 21.7% Are 65 or Older](age-distribution-83654.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83654>
+- [Age Distribution in ZIP Code 83656 (Notus, ID): 8.8% Are 65 or Older](age-distribution-83656.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83656>
+- [Age Distribution in ZIP Code 83670 (Sweet, ID): 19.1% Are 65 or Older](age-distribution-83670.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83670>
+- [Age Distribution in ZIP Code 83803 (Bayview, ID): 22.2% Are 65 or Older](age-distribution-83803.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83803>
+- [Age Distribution in ZIP Code 83804 (Blanchard, ID): 29.7% Are 65 or Older](age-distribution-83804.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83804>
+- [Age Distribution in ZIP Code 83810 (Cataldo, ID): 42.8% Are 65 or Older](age-distribution-83810.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83810>
+- [Age Distribution in ZIP Code 83811 (Clark Fork, ID): 32.0% Are 65 or Older](age-distribution-83811.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83811>
+- [Age Distribution in ZIP Code 83813 (Cocolalla, ID): 26.7% Are 65 or Older](age-distribution-83813.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83813>
+- [Age Distribution in ZIP Code 83822 (Oldtown, ID): 28.7% Are 65 or Older](age-distribution-83822.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83822>
+- [Age Distribution in ZIP Code 83823 (Deary, ID): 25.7% Are 65 or Older](age-distribution-83823.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83823>
+- [Age Distribution in ZIP Code 83832 (Genesee, ID): 18.3% Are 65 or Older](age-distribution-83832.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83832>
+- [Age Distribution in ZIP Code 83833 (Harrison, ID): 33.3% Are 65 or Older](age-distribution-83833.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83833>
+- [Age Distribution in ZIP Code 83836 (Hope, ID): 35.0% Are 65 or Older](age-distribution-83836.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83836>
+- [Age Distribution in ZIP Code 83837 (Kellogg, ID): 21.7% Are 65 or Older](age-distribution-83837.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83837>
+- [Age Distribution in ZIP Code 83839 (Kingston, ID): 31.8% Are 65 or Older](age-distribution-83839.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83839>
+- [Age Distribution in ZIP Code 83840 (Kootenai, ID): 18.5% Are 65 or Older](age-distribution-83840.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83840>
+- [Age Distribution in ZIP Code 83844 (Moscow, ID): 0.0% Are 65 or Older](age-distribution-83844.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83844>
+- [Age Distribution in ZIP Code 83845 (Moyie Springs, ID): 31.9% Are 65 or Older](age-distribution-83845.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83845>
+- [Age Distribution in ZIP Code 83846 (Mullan, ID): 21.0% Are 65 or Older](age-distribution-83846.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83846>
+- [Age Distribution in ZIP Code 83847 (Naples, ID): 16.5% Are 65 or Older](age-distribution-83847.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83847>
+- [Age Distribution in ZIP Code 83849 (Osburn, ID): 19.9% Are 65 or Older](age-distribution-83849.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83849>
+- [Age Distribution in ZIP Code 83850 (Pinehurst, ID): 18.2% Are 65 or Older](age-distribution-83850.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83850>
+- [Age Distribution in ZIP Code 83851 (Plummer, ID): 14.7% Are 65 or Older](age-distribution-83851.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83851>
+- [Age Distribution in ZIP Code 83852 (Ponderay, ID): 20.7% Are 65 or Older](age-distribution-83852.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83852>
+- [Age Distribution in ZIP Code 83855 (Potlatch, ID): 20.7% Are 65 or Older](age-distribution-83855.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83855>
+- [Age Distribution in ZIP Code 83857 (Princeton, ID): 19.6% Are 65 or Older](age-distribution-83857.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83857>
+- [Age Distribution in ZIP Code 83867 (Silverton, ID): 21.3% Are 65 or Older](age-distribution-83867.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83867>
+- [Age Distribution in ZIP Code 83868 (Smelterville, ID): 30.4% Are 65 or Older](age-distribution-83868.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83868>
+- [Age Distribution in ZIP Code 83871 (Troy, ID): 25.2% Are 65 or Older](age-distribution-83871.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83871>
+- [Age Distribution in ZIP Code 83872 (Viola, ID): 15.9% Are 65 or Older](age-distribution-83872.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83872>
+- [Age Distribution in ZIP Code 83873 (Wallace, ID): 26.5% Are 65 or Older](age-distribution-83873.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83873>
+- [Age Distribution in ZIP Code 83876 (Worley, ID): 25.1% Are 65 or Older](age-distribution-83876.md) — source: <https://www.aptologia.com/us/studies/age-distribution/83876>
+- [Age Distribution in ZIP Code 84001 (Altamont, UT): 5.9% Are 65 or Older](age-distribution-84001.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84001>
+- [Age Distribution in ZIP Code 84004 (Alpine, UT): 15.8% Are 65 or Older](age-distribution-84004.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84004>
+- [Age Distribution in ZIP Code 84006 (Bingham Canyon, UT): 9.0% Are 65 or Older](age-distribution-84006.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84006>
+- [Age Distribution in ZIP Code 84013 (Cedar Valley, UT): 17.6% Are 65 or Older](age-distribution-84013.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84013>
+- [Age Distribution in ZIP Code 84017 (Coalville, UT): 12.2% Are 65 or Older](age-distribution-84017.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84017>
+- [Age Distribution in ZIP Code 84021 (Duchesne, UT): 16.2% Are 65 or Older](age-distribution-84021.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84021>
+- [Age Distribution in ZIP Code 84022 (Dugway, UT): 11.0% Are 65 or Older](age-distribution-84022.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84022>
+- [Age Distribution in ZIP Code 84026 (Fort Duchesne, UT): 13.8% Are 65 or Older](age-distribution-84026.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84026>
+- [Age Distribution in ZIP Code 84027 (Fruitland, UT): 21.1% Are 65 or Older](age-distribution-84027.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84027>
+- [Age Distribution in ZIP Code 84028 (Garden City, UT): 27.7% Are 65 or Older](age-distribution-84028.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84028>
+- [Age Distribution in ZIP Code 84029 (Grantsville, UT): 8.2% Are 65 or Older](age-distribution-84029.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84029>
+- [Age Distribution in ZIP Code 84033 (Henefer, UT): 21.3% Are 65 or Older](age-distribution-84033.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84033>
+- [Age Distribution in ZIP Code 84035 (Jensen, UT): 9.9% Are 65 or Older](age-distribution-84035.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84035>
+- [Age Distribution in ZIP Code 84036 (Kamas, UT): 13.8% Are 65 or Older](age-distribution-84036.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84036>
+- [Age Distribution in ZIP Code 84038 (Laketown, UT): 18.9% Are 65 or Older](age-distribution-84038.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84038>
+- [Age Distribution in ZIP Code 84039 (Lapoint, UT): 26.5% Are 65 or Older](age-distribution-84039.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84039>
+- [Age Distribution in ZIP Code 84042 (Lindon, UT): 12.9% Are 65 or Older](age-distribution-84042.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84042>
+- [Age Distribution in ZIP Code 84046 (Manila, UT): 22.4% Are 65 or Older](age-distribution-84046.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84046>
+- [Age Distribution in ZIP Code 84049 (Midway, UT): 19.3% Are 65 or Older](age-distribution-84049.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84049>
+- [Age Distribution in ZIP Code 84050 (Morgan, UT): 12.5% Are 65 or Older](age-distribution-84050.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84050>
+- [Age Distribution in ZIP Code 84052 (Myton, UT): 17.9% Are 65 or Older](age-distribution-84052.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84052>
+- [Age Distribution in ZIP Code 84053 (Neola, UT): 19.4% Are 65 or Older](age-distribution-84053.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84053>
+- [Age Distribution in ZIP Code 84055 (Oakley, UT): 12.7% Are 65 or Older](age-distribution-84055.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84055>
+- [Age Distribution in ZIP Code 84056 (Hill Afb, UT): 0.4% Are 65 or Older](age-distribution-84056.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84056>
+- [Age Distribution in ZIP Code 84060 (Park City, UT): 21.5% Are 65 or Older](age-distribution-84060.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84060>
+- [Age Distribution in ZIP Code 84064 (Randolph, UT): 19.9% Are 65 or Older](age-distribution-84064.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84064>
+- [Age Distribution in ZIP Code 84066 (Roosevelt, UT): 10.5% Are 65 or Older](age-distribution-84066.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84066>
+- [Age Distribution in ZIP Code 84071 (Stockton, UT): 13.9% Are 65 or Older](age-distribution-84071.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84071>
+- [Age Distribution in ZIP Code 84072 (Tabiona, UT): 18.9% Are 65 or Older](age-distribution-84072.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84072>
+- [Age Distribution in ZIP Code 84082 (Wallsburg, UT): 18.4% Are 65 or Older](age-distribution-84082.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84082>
+- [Age Distribution in ZIP Code 84083 (Wendover, UT): 4.8% Are 65 or Older](age-distribution-84083.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84083>
+- [Age Distribution in ZIP Code 84086 (Woodruff, UT): 17.8% Are 65 or Older](age-distribution-84086.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84086>
+- [Age Distribution in ZIP Code 84101 (Salt Lake City, UT): 13.2% Are 65 or Older](age-distribution-84101.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84101>
+- [Age Distribution in ZIP Code 84111 (Salt Lake City, UT): 9.6% Are 65 or Older](age-distribution-84111.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84111>
+- [Age Distribution in ZIP Code 84112 (Salt Lake City, UT): 1.1% Are 65 or Older](age-distribution-84112.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84112>
+- [Age Distribution in ZIP Code 84301 (Bear River City, UT)](age-distribution-84301.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84301>
+- [Age Distribution in ZIP Code 84305 (Clarkston, UT): 25.5% Are 65 or Older](age-distribution-84305.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84305>
+- [Age Distribution in ZIP Code 84306 (Collinston, UT): 16.9% Are 65 or Older](age-distribution-84306.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84306>
+- [Age Distribution in ZIP Code 84307 (Corinne, UT): 7.8% Are 65 or Older](age-distribution-84307.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84307>
+- [Age Distribution in ZIP Code 84309 (Deweyville, UT): 12.1% Are 65 or Older](age-distribution-84309.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84309>
+- [Age Distribution in ZIP Code 84310 (Eden, UT): 21.3% Are 65 or Older](age-distribution-84310.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84310>
+- [Age Distribution in ZIP Code 84311 (Fielding, UT): 19.0% Are 65 or Older](age-distribution-84311.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84311>
+- [Age Distribution in ZIP Code 84312 (Garland, UT): 12.2% Are 65 or Older](age-distribution-84312.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84312>
+- [Age Distribution in ZIP Code 84314 (Honeyville, UT): 14.5% Are 65 or Older](age-distribution-84314.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84314>
+- [Age Distribution in ZIP Code 84315 (Hooper, UT): 10.9% Are 65 or Older](age-distribution-84315.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84315>
+- [Age Distribution in ZIP Code 84317 (Huntsville, UT): 22.6% Are 65 or Older](age-distribution-84317.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84317>
+- [Age Distribution in ZIP Code 84318 (Hyde Park, UT): 13.3% Are 65 or Older](age-distribution-84318.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84318>
+- [Age Distribution in ZIP Code 84319 (Hyrum, UT): 11.8% Are 65 or Older](age-distribution-84319.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84319>
+- [Age Distribution in ZIP Code 84320 (Lewiston, UT): 11.5% Are 65 or Older](age-distribution-84320.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84320>
+- [Age Distribution in ZIP Code 84324 (Mantua, UT): 12.9% Are 65 or Older](age-distribution-84324.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84324>
+- [Age Distribution in ZIP Code 84325 (Mendon, UT): 17.2% Are 65 or Older](age-distribution-84325.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84325>
+- [Age Distribution in ZIP Code 84326 (Millville, UT): 25.8% Are 65 or Older](age-distribution-84326.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84326>
+- [Age Distribution in ZIP Code 84327 (Newton, UT): 21.5% Are 65 or Older](age-distribution-84327.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84327>
+- [Age Distribution in ZIP Code 84328 (Paradise, UT): 20.3% Are 65 or Older](age-distribution-84328.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84328>
+- [Age Distribution in ZIP Code 84332 (Providence, UT): 13.3% Are 65 or Older](age-distribution-84332.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84332>
+- [Age Distribution in ZIP Code 84333 (Richmond, UT): 12.2% Are 65 or Older](age-distribution-84333.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84333>
+- [Age Distribution in ZIP Code 84338 (Trenton, UT): 13.3% Are 65 or Older](age-distribution-84338.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84338>
+- [Age Distribution in ZIP Code 84339 (Wellsville, UT): 13.4% Are 65 or Older](age-distribution-84339.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84339>
+- [Age Distribution in ZIP Code 84340 (Willard, UT): 14.1% Are 65 or Older](age-distribution-84340.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84340>
+- [Age Distribution in ZIP Code 84501 (Price, UT): 19.3% Are 65 or Older](age-distribution-84501.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84501>
+- [Age Distribution in ZIP Code 84511 (Blanding, UT): 13.8% Are 65 or Older](age-distribution-84511.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84511>
+- [Age Distribution in ZIP Code 84512 (Bluff, UT): 28.3% Are 65 or Older](age-distribution-84512.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84512>
+- [Age Distribution in ZIP Code 84513 (Castle Dale, UT): 14.8% Are 65 or Older](age-distribution-84513.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84513>
+- [Age Distribution in ZIP Code 84518 (Cleveland, UT): 25.7% Are 65 or Older](age-distribution-84518.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84518>
+- [Age Distribution in ZIP Code 84520 (East Carbon, UT): 19.6% Are 65 or Older](age-distribution-84520.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84520>
+- [Age Distribution in ZIP Code 84521 (Elmo, UT): 31.2% Are 65 or Older](age-distribution-84521.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84521>
+- [Age Distribution in ZIP Code 84523 (Ferron, UT): 19.7% Are 65 or Older](age-distribution-84523.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84523>
+- [Age Distribution in ZIP Code 84525 (Green River, UT): 14.1% Are 65 or Older](age-distribution-84525.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84525>
+- [Age Distribution in ZIP Code 84526 (Helper, UT): 20.8% Are 65 or Older](age-distribution-84526.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84526>
+- [Age Distribution in ZIP Code 84528 (Huntington, UT): 19.1% Are 65 or Older](age-distribution-84528.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84528>
+- [Age Distribution in ZIP Code 84531 (Mexican Hat, UT): 12.7% Are 65 or Older](age-distribution-84531.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84531>
+- [Age Distribution in ZIP Code 84532 (Moab, UT): 19.3% Are 65 or Older](age-distribution-84532.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84532>
+- [Age Distribution in ZIP Code 84534 (Montezuma Creek, UT)](age-distribution-84534.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84534>
+- [Age Distribution in ZIP Code 84535 (Monticello, UT): 19.7% Are 65 or Older](age-distribution-84535.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84535>
+- [Age Distribution in ZIP Code 84536 (Monument Valley, UT)](age-distribution-84536.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84536>
+- [Age Distribution in ZIP Code 84537 (Orangeville, UT): 14.9% Are 65 or Older](age-distribution-84537.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84537>
+- [Age Distribution in ZIP Code 84539 (Sunnyside, UT): 22.7% Are 65 or Older](age-distribution-84539.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84539>
+- [Age Distribution in ZIP Code 84542 (Wellington, UT): 17.0% Are 65 or Older](age-distribution-84542.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84542>
+- [Age Distribution in ZIP Code 84602 (Provo, UT): 0.0% Are 65 or Older](age-distribution-84602.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84602>
+- [Age Distribution in ZIP Code 84620 (Aurora, UT): 13.9% Are 65 or Older](age-distribution-84620.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84620>
+- [Age Distribution in ZIP Code 84622 (Centerfield, UT): 15.7% Are 65 or Older](age-distribution-84622.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84622>
+- [Age Distribution in ZIP Code 84624 (Delta, UT): 16.3% Are 65 or Older](age-distribution-84624.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84624>
+- [Age Distribution in ZIP Code 84627 (Ephraim, UT): 11.8% Are 65 or Older](age-distribution-84627.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84627>
+- [Age Distribution in ZIP Code 84628 (Eureka, UT): 17.3% Are 65 or Older](age-distribution-84628.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84628>
+- [Age Distribution in ZIP Code 84629 (Fairview, UT): 22.0% Are 65 or Older](age-distribution-84629.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84629>
+- [Age Distribution in ZIP Code 84631 (Fillmore, UT): 15.8% Are 65 or Older](age-distribution-84631.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84631>
+- [Age Distribution in ZIP Code 84632 (Fountain Green, UT): 15.4% Are 65 or Older](age-distribution-84632.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84632>
+- [Age Distribution in ZIP Code 84633 (Goshen, UT): 7.6% Are 65 or Older](age-distribution-84633.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84633>
+- [Age Distribution in ZIP Code 84634 (Gunnison, UT): 9.5% Are 65 or Older](age-distribution-84634.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84634>
+- [Age Distribution in ZIP Code 84635 (Hinckley, UT): 9.3% Are 65 or Older](age-distribution-84635.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84635>
+- [Age Distribution in ZIP Code 84636 (Holden, UT): 17.2% Are 65 or Older](age-distribution-84636.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84636>
+- [Age Distribution in ZIP Code 84637 (Kanosh, UT): 20.2% Are 65 or Older](age-distribution-84637.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84637>
+- [Age Distribution in ZIP Code 84639 (Levan, UT): 18.8% Are 65 or Older](age-distribution-84639.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84639>
+- [Age Distribution in ZIP Code 84642 (Manti, UT): 17.5% Are 65 or Older](age-distribution-84642.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84642>
+- [Age Distribution in ZIP Code 84643 (Mayfield, UT): 18.3% Are 65 or Older](age-distribution-84643.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84643>
+- [Age Distribution in ZIP Code 84645 (Mona, UT): 10.8% Are 65 or Older](age-distribution-84645.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84645>
+- [Age Distribution in ZIP Code 84646 (Moroni, UT): 13.8% Are 65 or Older](age-distribution-84646.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84646>
+- [Age Distribution in ZIP Code 84647 (Mount Pleasant, UT): 14.9% Are 65 or Older](age-distribution-84647.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84647>
+- [Age Distribution in ZIP Code 84648 (Nephi, UT): 11.7% Are 65 or Older](age-distribution-84648.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84648>
+- [Age Distribution in ZIP Code 84649 (Oak City, UT): 27.0% Are 65 or Older](age-distribution-84649.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84649>
+- [Age Distribution in ZIP Code 84652 (Redmond, UT): 11.8% Are 65 or Older](age-distribution-84652.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84652>
+- [Age Distribution in ZIP Code 84653 (Salem, UT): 10.5% Are 65 or Older](age-distribution-84653.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84653>
+- [Age Distribution in ZIP Code 84654 (Salina, UT): 17.1% Are 65 or Older](age-distribution-84654.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84654>
+- [Age Distribution in ZIP Code 84657 (Sigurd, UT): 6.7% Are 65 or Older](age-distribution-84657.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84657>
+- [Age Distribution in ZIP Code 84662 (Spring City, UT): 19.0% Are 65 or Older](age-distribution-84662.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84662>
+- [Age Distribution in ZIP Code 84664 (Mapleton, UT): 13.4% Are 65 or Older](age-distribution-84664.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84664>
+- [Age Distribution in ZIP Code 84665 (Sterling, UT): 12.6% Are 65 or Older](age-distribution-84665.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84665>
+- [Age Distribution in ZIP Code 84701 (Richfield, UT): 15.2% Are 65 or Older](age-distribution-84701.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84701>
+- [Age Distribution in ZIP Code 84711 (Annabella, UT): 22.2% Are 65 or Older](age-distribution-84711.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84711>
+- [Age Distribution in ZIP Code 84713 (Beaver, UT): 16.3% Are 65 or Older](age-distribution-84713.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84713>
+- [Age Distribution in ZIP Code 84714 (Beryl, UT): 24.6% Are 65 or Older](age-distribution-84714.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84714>
+- [Age Distribution in ZIP Code 84715 (Bicknell, UT): 17.3% Are 65 or Older](age-distribution-84715.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84715>
+- [Age Distribution in ZIP Code 84716 (Boulder, UT): 30.5% Are 65 or Older](age-distribution-84716.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84716>
+- [Age Distribution in ZIP Code 84722 (Central, UT): 28.6% Are 65 or Older](age-distribution-84722.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84722>
+- [Age Distribution in ZIP Code 84724 (Elsinore, UT): 26.0% Are 65 or Older](age-distribution-84724.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84724>
+- [Age Distribution in ZIP Code 84725 (Enterprise, UT): 15.5% Are 65 or Older](age-distribution-84725.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84725>
+- [Age Distribution in ZIP Code 84726 (Escalante, UT): 25.3% Are 65 or Older](age-distribution-84726.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84726>
+- [Age Distribution in ZIP Code 84730 (Glenwood, UT): 26.7% Are 65 or Older](age-distribution-84730.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84730>
+- [Age Distribution in ZIP Code 84738 (Ivins, UT): 31.8% Are 65 or Older](age-distribution-84738.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84738>
+- [Age Distribution in ZIP Code 84739 (Joseph, UT): 15.9% Are 65 or Older](age-distribution-84739.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84739>
+- [Age Distribution in ZIP Code 84741 (Kanab, UT): 24.4% Are 65 or Older](age-distribution-84741.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84741>
+- [Age Distribution in ZIP Code 84745 (La Verkin, UT): 14.4% Are 65 or Older](age-distribution-84745.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84745>
+- [Age Distribution in ZIP Code 84746 (Leeds, UT): 35.3% Are 65 or Older](age-distribution-84746.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84746>
+- [Age Distribution in ZIP Code 84747 (Loa, UT): 27.2% Are 65 or Older](age-distribution-84747.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84747>
+- [Age Distribution in ZIP Code 84750 (Marysvale, UT): 40.7% Are 65 or Older](age-distribution-84750.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84750>
+- [Age Distribution in ZIP Code 84751 (Milford, UT): 13.3% Are 65 or Older](age-distribution-84751.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84751>
+- [Age Distribution in ZIP Code 84752 (Minersville, UT): 11.7% Are 65 or Older](age-distribution-84752.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84752>
+- [Age Distribution in ZIP Code 84754 (Monroe, UT): 18.5% Are 65 or Older](age-distribution-84754.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84754>
+- [Age Distribution in ZIP Code 84757 (New Harmony, UT): 33.6% Are 65 or Older](age-distribution-84757.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84757>
+- [Age Distribution in ZIP Code 84758 (Orderville, UT): 17.9% Are 65 or Older](age-distribution-84758.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84758>
+- [Age Distribution in ZIP Code 84759 (Panguitch, UT): 19.3% Are 65 or Older](age-distribution-84759.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84759>
+- [Age Distribution in ZIP Code 84760 (Paragonah, UT): 21.8% Are 65 or Older](age-distribution-84760.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84760>
+- [Age Distribution in ZIP Code 84761 (Parowan, UT): 23.8% Are 65 or Older](age-distribution-84761.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84761>
+- [Age Distribution in ZIP Code 84765 (Santa Clara, UT): 15.7% Are 65 or Older](age-distribution-84765.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84765>
+- [Age Distribution in ZIP Code 84767 (Springdale, UT): 26.1% Are 65 or Older](age-distribution-84767.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84767>
+- [Age Distribution in ZIP Code 84774 (Toquerville, UT): 17.3% Are 65 or Older](age-distribution-84774.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84774>
+- [Age Distribution in ZIP Code 84776 (Tropic, UT): 25.9% Are 65 or Older](age-distribution-84776.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84776>
+- [Age Distribution in ZIP Code 84779 (Virgin, UT): 22.0% Are 65 or Older](age-distribution-84779.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84779>
+- [Age Distribution in ZIP Code 84782 (Veyo, UT): 34.3% Are 65 or Older](age-distribution-84782.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84782>
+- [Age Distribution in ZIP Code 84783 (Dammeron Valley, UT)](age-distribution-84783.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84783>
+- [Age Distribution in ZIP Code 84784 (Hildale, UT): 6.0% Are 65 or Older](age-distribution-84784.md) — source: <https://www.aptologia.com/us/studies/age-distribution/84784>
+- [Age Distribution in ZIP Code 85003 (Phoenix, AZ): 14.7% Are 65 or Older](age-distribution-85003.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85003>
+- [Age Distribution in ZIP Code 85004 (Phoenix, AZ): 8.0% Are 65 or Older](age-distribution-85004.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85004>
+- [Age Distribution in ZIP Code 85006 (Phoenix, AZ): 8.6% Are 65 or Older](age-distribution-85006.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85006>
+- [Age Distribution in ZIP Code 85007 (Phoenix, AZ): 11.6% Are 65 or Older](age-distribution-85007.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85007>
+- [Age Distribution in ZIP Code 85012 (Phoenix, AZ): 19.2% Are 65 or Older](age-distribution-85012.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85012>
+- [Age Distribution in ZIP Code 85013 (Phoenix, AZ): 15.3% Are 65 or Older](age-distribution-85013.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85013>
+- [Age Distribution in ZIP Code 85014 (Phoenix, AZ): 15.3% Are 65 or Older](age-distribution-85014.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85014>
+- [Age Distribution in ZIP Code 85016 (Phoenix, AZ): 16.5% Are 65 or Older](age-distribution-85016.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85016>
+- [Age Distribution in ZIP Code 85018 (Phoenix, AZ): 16.5% Are 65 or Older](age-distribution-85018.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85018>
+- [Age Distribution in ZIP Code 85019 (Phoenix, AZ): 8.4% Are 65 or Older](age-distribution-85019.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85019>
+- [Age Distribution in ZIP Code 85020 (Phoenix, AZ): 21.7% Are 65 or Older](age-distribution-85020.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85020>
+- [Age Distribution in ZIP Code 85023 (Phoenix, AZ): 14.9% Are 65 or Older](age-distribution-85023.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85023>
+- [Age Distribution in ZIP Code 85024 (Phoenix, AZ): 10.8% Are 65 or Older](age-distribution-85024.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85024>
+- [Age Distribution in ZIP Code 85028 (Phoenix, AZ): 24.5% Are 65 or Older](age-distribution-85028.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85028>
+- [Age Distribution in ZIP Code 85031 (Phoenix, AZ): 9.3% Are 65 or Older](age-distribution-85031.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85031>
+- [Age Distribution in ZIP Code 85034 (Phoenix, AZ): 7.8% Are 65 or Older](age-distribution-85034.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85034>
+- [Age Distribution in ZIP Code 85040 (Phoenix, AZ): 9.3% Are 65 or Older](age-distribution-85040.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85040>
+- [Age Distribution in ZIP Code 85045 (Phoenix, AZ): 12.6% Are 65 or Older](age-distribution-85045.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85045>
+- [Age Distribution in ZIP Code 85048 (Phoenix, AZ): 15.3% Are 65 or Older](age-distribution-85048.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85048>
+- [Age Distribution in ZIP Code 85050 (Phoenix, AZ): 14.7% Are 65 or Older](age-distribution-85050.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85050>
+- [Age Distribution in ZIP Code 85053 (Phoenix, AZ): 13.1% Are 65 or Older](age-distribution-85053.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85053>
+- [Age Distribution in ZIP Code 85054 (Phoenix, AZ): 18.0% Are 65 or Older](age-distribution-85054.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85054>
+- [Age Distribution in ZIP Code 85083 (Phoenix, AZ): 13.7% Are 65 or Older](age-distribution-85083.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85083>
+- [Age Distribution in ZIP Code 85085 (Phoenix, AZ): 11.7% Are 65 or Older](age-distribution-85085.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85085>
+- [Age Distribution in ZIP Code 85087 (New River, AZ): 22.0% Are 65 or Older](age-distribution-85087.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85087>
+- [Age Distribution in ZIP Code 85118 (Gold Canyon, AZ): 53.9% Are 65 or Older](age-distribution-85118.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85118>
+- [Age Distribution in ZIP Code 85119 (Apache Junction, AZ)](age-distribution-85119.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85119>
+- [Age Distribution in ZIP Code 85120 (Apache Junction, AZ)](age-distribution-85120.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85120>
+- [Age Distribution in ZIP Code 85121 (Bapchule, AZ): 6.6% Are 65 or Older](age-distribution-85121.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85121>
+- [Age Distribution in ZIP Code 85123 (Arizona City, AZ): 25.6% Are 65 or Older](age-distribution-85123.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85123>
+- [Age Distribution in ZIP Code 85128 (Coolidge, AZ): 13.6% Are 65 or Older](age-distribution-85128.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85128>
+- [Age Distribution in ZIP Code 85131 (Eloy, AZ): 20.2% Are 65 or Older](age-distribution-85131.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85131>
+- [Age Distribution in ZIP Code 85137 (Kearny, AZ): 27.8% Are 65 or Older](age-distribution-85137.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85137>
+- [Age Distribution in ZIP Code 85139 (Maricopa, AZ): 13.8% Are 65 or Older](age-distribution-85139.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85139>
+- [Age Distribution in ZIP Code 85145 (Red Rock, AZ): 11.1% Are 65 or Older](age-distribution-85145.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85145>
+- [Age Distribution in ZIP Code 85147 (Sacaton, AZ): 10.7% Are 65 or Older](age-distribution-85147.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85147>
+- [Age Distribution in ZIP Code 85172 (Stanfield, AZ): 19.3% Are 65 or Older](age-distribution-85172.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85172>
+- [Age Distribution in ZIP Code 85173 (Superior, AZ): 36.5% Are 65 or Older](age-distribution-85173.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85173>
+- [Age Distribution in ZIP Code 85192 (Winkelman, AZ): 34.3% Are 65 or Older](age-distribution-85192.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85192>
+- [Age Distribution in ZIP Code 85193 (Casa Grande, AZ): 18.8% Are 65 or Older](age-distribution-85193.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85193>
+- [Age Distribution in ZIP Code 85194 (Casa Grande, AZ): 36.7% Are 65 or Older](age-distribution-85194.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85194>
+- [Age Distribution in ZIP Code 85206 (Mesa, AZ): 32.2% Are 65 or Older](age-distribution-85206.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85206>
+- [Age Distribution in ZIP Code 85208 (Mesa, AZ): 25.4% Are 65 or Older](age-distribution-85208.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85208>
+- [Age Distribution in ZIP Code 85213 (Mesa, AZ): 19.5% Are 65 or Older](age-distribution-85213.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85213>
+- [Age Distribution in ZIP Code 85215 (Mesa, AZ): 32.4% Are 65 or Older](age-distribution-85215.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85215>
+- [Age Distribution in ZIP Code 85248 (Chandler, AZ): 39.7% Are 65 or Older](age-distribution-85248.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85248>
+- [Age Distribution in ZIP Code 85250 (Scottsdale, AZ): 28.0% Are 65 or Older](age-distribution-85250.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85250>
+- [Age Distribution in ZIP Code 85253 (Paradise Valley, AZ)](age-distribution-85253.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85253>
+- [Age Distribution in ZIP Code 85256 (Scottsdale, AZ): 5.8% Are 65 or Older](age-distribution-85256.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85256>
+- [Age Distribution in ZIP Code 85257 (Scottsdale, AZ): 19.8% Are 65 or Older](age-distribution-85257.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85257>
+- [Age Distribution in ZIP Code 85258 (Scottsdale, AZ): 34.5% Are 65 or Older](age-distribution-85258.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85258>
+- [Age Distribution in ZIP Code 85259 (Scottsdale, AZ): 26.4% Are 65 or Older](age-distribution-85259.md) — source: <https://www.aptologia.com/us/studies/age-distribution/85259>
