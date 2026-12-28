@@ -1,0 +1,120 @@
+---
+title: "Age Distribution in Glen Rock, NJ: 12.4% Are 65 or Older"
+description: "In Glen Rock, NJ, 12.4% of residents are 65 or older. That is 4.8 percentage points below the U.S. share (17.2%). It also stands out on “25–34”: 5.0%…"
+---
+
+# Age Distribution in Glen Rock, NJ: 12.4% Are 65 or Older
+
+In Glen Rock, NJ, 12.4% of residents are 65 or older. That is 4.8 percentage points below the U.S. share (17.2%). It also stands out on “25–34”: 5.0%…
+
+## Age Distribution in Glen Rock, NJ
+
+In Glen Rock, NJ, 12.4% of residents are 65 or older. That is 4.8 percentage points below the U.S. share (17.2%).
+
+It also stands out on “25–34”: 5.0%, against 13.7% nationwide.
+
+Glen Rock has the 83rd lowest share of 613 New Jersey cities and towns.
+
+## How it compares
+
+Glen Rock 12.4% Bergen County 18.2% New Jersey 17.2% United States 17.2%
+
+## The full picture in Glen Rock
+
+The dark line marks the U.S. share.
+
+Under 18 32.7% 18–24 7.2% 25–34 5.0% 35–44 12.4% 45–54 18.1% 55–64 12.1% 65–74 4.4% 75–84 5.3% 85 and older 2.7% Group Residents Share New Jersey U.S.
+
+Under 18 3,975 32.7% 21.8% 22.0%
+
+18–24 876 7.2% 8.4% 9.1%
+
+25–34 606 5.0% 12.9% 13.7%
+
+35–44 1,513 12.4% 13.3% 13.2%
+
+45–54 2,198 18.1% 12.9% 12.2%
+
+55–64 1,474 12.1% 13.5% 12.7%
+
+65–74 539 4.4% 10.0% 10.2%
+
+75–84 641 5.3% 5.1% 5.1%
+
+85 and older 332 2.7% 2.1% 1.9%
+
+## Where Glen Rock falls among New Jersey cities and towns
+
+Each bar counts New Jersey cities and towns. The purple bar is where Glen Rock falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 541 New Jersey cities and towns with 1,000 or more residents, those with a higher share of homeowners with no mortgage tend to have a higher share of residents 65 or older (correlation 0.66). Glen Rock's share of homeowners with no mortgage is 39.4%. Going by that alone, you would expect its share of residents 65 or older to be about 23.0%. It is 12.4%.
+
+↑ Share of residents 65 or older (6.5% to 81.6%) Share of homeowners with no mortgage (16.4% to 70.5%) → Each dot is one of the New Jersey cities and towns; 181 of 541 are drawn. The purple dot is Glen Rock. Two things moving together does not mean one causes the other.
+
+## Glen Rock's statistical twins
+
+We compared Glen Rock with 551 other New Jersey cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Haworth.
+
+City or town Residents Share of residents 65 or older
+
+Glen Rock 12,154 12.4%
+
+Haworth 3,363 14.9%
+
+Ridgewood 26,308 13.9%
+
+Chatham 9,407 10.2%
+
+Cranbury 2,185 19.3%
+
+Oradell 8,235 15.7%
+
+## What else is unusual about Glen Rock
+
+Measure Glen Rock Against U.S. cities and towns
+
+Share of households earning $200,000 or more 54.3% higher than about 99%
+
+Share of one-person households 7.3% lower than about 99%
+
+Share of commuters traveling an hour or more 27.8% higher than about 99%
+
+Share of adults with a bachelor's degree 73.1% higher than about 98%
+
+Share of workers in management, science and arts 70.3% higher than about 98%
+
+Share of homes with nine or more rooms 33.7% higher than about 96%
+
+## Highest and lowest in Bergen County
+
+City or town Share of residents 65 or older
+
+Alpine 31.5%
+
+Saddle River 27.7%
+
+Paramus 26.2%
+
+Emerson 25.1%
+
+Fort Lee 25.1%
+
+East Rutherford 13.9%
+
+Lodi 13.6%
+
+Glen Rock 12.4%
+
+Fairview 11.5%
+
+Ramapo College of New Jersey 0.0%
+
+60 cities and towns in Bergen County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/glen-rock-nj](https://www.aptologia.com/us/studies/age-distribution/glen-rock-nj)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
