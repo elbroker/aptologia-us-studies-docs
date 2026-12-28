@@ -1,0 +1,78 @@
+---
+title: "Age Distribution in Hoffman, NC: 6.8% Are 65 or Older"
+description: "In Hoffman, NC, 6.8% of residents are 65 or older. That is less than half the U.S. share (17.2%). It is the lowest of the 7 cities and towns measured "
+---
+
+# Age Distribution in Hoffman, NC: 6.8% Are 65 or Older
+
+In Hoffman, NC, 6.8% of residents are 65 or older. That is less than half the U.S. share (17.2%). It is the lowest of the 7 cities and towns measured in…
+
+## Age Distribution in Hoffman, NC
+
+In Hoffman, NC, 6.8% of residents are 65 or older. That is less than half the U.S. share (17.2%).
+
+It is the lowest of the 7 cities and towns measured in Richmond County.
+
+Hoffman has the 13th lowest share of 589 North Carolina cities and towns.
+
+It also stands out on “25–34”: 26.6%, against 13.7% nationwide.
+
+It is lower than in about 96% of U.S. cities and towns.
+
+## How it compares
+
+Hoffman 6.8% Richmond County 18.1% North Carolina 17.2% United States 17.2%
+
+## The full picture in Hoffman
+
+The dark line marks the U.S. share.
+
+Under 18 25.7% 18–24 8.3% 25–34 26.6% 35–44 8.5% 45–54 6.8% 55–64 17.3% 65–74 5.1% 75–84 1.3% 85 and older 0.4% Group Residents Share North Carolina U.S.
+
+Under 18 211 25.7% 21.8% 22.0%
+
+18–24 68 8.3% 9.5% 9.1%
+
+25–34 218 26.6% 13.4% 13.7%
+
+35–44 70 8.5% 12.8% 13.2%
+
+45–54 56 6.8% 12.6% 12.2%
+
+55–64 142 17.3% 12.8% 12.7%
+
+65–74 42 5.1% 10.3% 10.2%
+
+75–84 11 1.3% 5.1% 5.1%
+
+85 and older 3 0.4% 1.7% 1.9%
+
+## Where Hoffman falls among North Carolina cities and towns
+
+Each bar counts North Carolina cities and towns. The purple bar is where Hoffman falls. The ends group the lowest and highest 1%.
+
+## Highest and lowest in Richmond County
+
+City or town Share of residents 65 or older
+
+Cordova 21.6%
+
+Rockingham 18.1%
+
+Ellerbe 17.7%
+
+Hamlet 17.0%
+
+East Rockingham 17.0%
+
+Dobbins Heights 16.4%
+
+Hoffman 6.8%
+
+7 cities and towns in Richmond County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/hoffman-nc](https://www.aptologia.com/us/studies/age-distribution/hoffman-nc)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

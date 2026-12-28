@@ -1,0 +1,112 @@
+---
+title: "Age Distribution in Holbrook, AZ: 13.3% Are 65 or Older"
+description: "In Holbrook, AZ, 13.3% of residents are 65 or older. That is 3.9 percentage points below the U.S. share (17.2%). It also stands out on “18–24”: 14.2%…"
+---
+
+# Age Distribution in Holbrook, AZ: 13.3% Are 65 or Older
+
+In Holbrook, AZ, 13.3% of residents are 65 or older. That is 3.9 percentage points below the U.S. share (17.2%). It also stands out on “18–24”: 14.2%…
+
+## Age Distribution in Holbrook, AZ
+
+In Holbrook, AZ, 13.3% of residents are 65 or older. That is 3.9 percentage points below the U.S. share (17.2%).
+
+It also stands out on “18–24”: 14.2%, against 9.1% nationwide.
+
+Holbrook has the 72nd lowest share of 279 Arizona cities and towns.
+
+## How it compares
+
+Holbrook 13.3% Navajo County 20.1% Arizona 18.9% United States 17.2%
+
+## The full picture in Holbrook
+
+The dark line marks the U.S. share.
+
+Under 18 23.2% 18–24 14.2% 25–34 14.2% 35–44 13.5% 45–54 10.7% 55–64 10.9% 65–74 7.8% 75–84 4.6% 85 and older 0.9% Group Residents Share Arizona U.S.
+
+Under 18 1,127 23.2% 21.6% 22.0%
+
+18–24 690 14.2% 9.4% 9.1%
+
+25–34 689 14.2% 13.8% 13.7%
+
+35–44 655 13.5% 12.7% 13.2%
+
+45–54 518 10.7% 11.6% 12.2%
+
+55–64 531 10.9% 12.0% 12.7%
+
+65–74 377 7.8% 10.8% 10.2%
+
+75–84 225 4.6% 6.2% 5.1%
+
+85 and older 46 0.9% 1.9% 1.9%
+
+## Where Holbrook falls among Arizona cities and towns
+
+Each bar counts Arizona cities and towns. The purple bar is where Holbrook falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 207 Arizona cities and towns with 1,000 or more residents, those with a higher share of adults who are veterans tend to have a higher share of residents 65 or older (correlation 0.60). Holbrook's share of adults who are veterans is 7.0%. Going by that alone, you would expect its share of residents 65 or older to be about 21.3%. It is 13.3%.
+
+↑ Share of residents 65 or older (1.7% to 80.5%) Share of adults who are veterans (0.0% to 27.0%) → Each dot is one of the Arizona cities and towns. The purple dot is Holbrook. Two things moving together does not mean one causes the other.
+
+## Holbrook's statistical twins
+
+We compared Holbrook with 206 other Arizona cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Swift Trail Junction.
+
+City or town Residents Share of residents 65 or older
+
+Holbrook 4,858 13.3%
+
+Swift Trail Junction 2,859 9.2%
+
+Globe 7,195 20.3%
+
+New Kingman-Butler 13,993 26.1%
+
+Winslow 8,773 9.7%
+
+Douglas 15,981 13.1%
+
+## What else is unusual about Holbrook
+
+Measure Holbrook Against U.S. cities and towns
+
+Share of households without internet 22.7% higher than about 98%
+
+Share of homes built since 2010 0.2% lower than about 95%
+
+## Highest and lowest in Navajo County
+
+City or town Share of residents 65 or older
+
+Pinetop Country Club 54.9%
+
+Kykotsmovi Village 36.0%
+
+Pinetop-Lakeside 34.1%
+
+Lake of the Woods 33.6%
+
+Hotevilla-Bacavi 33.2%
+
+Chilchinbito 5.8%
+
+Pinon 5.0%
+
+Pinedale 3.9%
+
+Hondah 0.0%
+
+Seven Mile 0.0%
+
+32 cities and towns in Navajo County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/holbrook-az](https://www.aptologia.com/us/studies/age-distribution/holbrook-az)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
