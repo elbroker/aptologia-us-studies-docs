@@ -1,0 +1,96 @@
+---
+title: "Bedrooms per Home in ZIP Code 42376 (Utica, KY): 22.0% Have 4 or More Bedrooms"
+description: "In ZIP Code 42376 (Utica, KY), 22.0% of homes have four or more bedrooms. That is about the same as the U.S. share (22.5%). It also stands out on “3…"
+---
+
+# Bedrooms per Home in ZIP Code 42376 (Utica, KY): 22.0% Have 4 or More Bedrooms
+
+In ZIP Code 42376 (Utica, KY), 22.0% of homes have four or more bedrooms. That is about the same as the U.S. share (22.5%). It also stands out on “3…
+
+## Bedrooms per Home in ZIP Code 42376 (Utica, KY)
+
+In ZIP Code 42376 (Utica, KY), 22.0% of homes have four or more bedrooms. That is about the same as the U.S. share (22.5%).
+
+It also stands out on “3 bedrooms”: 53.5%, against 38.7% nationwide.
+
+ZIP 42376 has the 118th highest share of 437 Kentucky ZIP codes.
+
+## How it compares
+
+ZIP 42376 22.0% Daviess County 20.7% Kentucky 19.8% United States 22.5%
+
+## The full picture in ZIP 42376
+
+The dark line marks the U.S. share.
+
+Studio 0.0% 1 bedroom 4.9% 2 bedrooms 19.7% 3 bedrooms 53.5% 4 bedrooms 17.8% 5 or more 4.2% Group Homes Share Kentucky U.S.
+
+Studio 0 0.0% 1.7% 2.9%
+
+1 bedroom 140 4.9% 8.2% 10.9%
+
+2 bedrooms 564 19.7% 25.1% 25.0%
+
+3 bedrooms 1,534 53.5% 45.2% 38.7%
+
+4 bedrooms 510 17.8% 15.6% 17.5%
+
+5 or more 120 4.2% 4.1% 4.9%
+
+## Where ZIP 42376 falls among Kentucky ZIP codes
+
+Each bar counts Kentucky ZIP codes. The purple bar is where ZIP 42376 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 438 Kentucky ZIP codes with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with four or more bedrooms (correlation 0.64). ZIP 42376's median household income is $76,098. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 22.4%. It is 22.0%, close to what you would expect.
+
+↑ Share of homes with four or more bedrooms (4.6% to 48.9%) Median household income ($25,911 to $136,307) → Each dot is one of the Kentucky ZIP codes; 219 of 438 are drawn. The purple dot is ZIP 42376. Two things moving together does not mean one causes the other.
+
+## ZIP 42376's statistical twins
+
+We compared ZIP 42376 with 444 other Kentucky ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 42366.
+
+ZIP code Residents Share of homes with four or more bedrooms
+
+ZIP 42376 6,886 22.0%
+
+ZIP 42366 5,851 27.9%
+
+ZIP 42378 3,513 16.6%
+
+ZIP 40165 38,403 19.9%
+
+ZIP 42171 6,723 13.9%
+
+ZIP 42303 42,119 21.4%
+
+## What else is unusual about ZIP 42376
+
+Measure ZIP 42376 Against U.S. ZIP codes
+
+Share of homes built since 2010 26.0% higher than about 95%
+
+Share of households that rent 8.7% lower than about 94%
+
+## Highest and lowest in Daviess County
+
+ZIP code Share of homes with four or more bedrooms
+
+ZIP 42366 27.9%
+
+ZIP 42376 22.0%
+
+ZIP 42303 21.4%
+
+ZIP 42301 19.0%
+
+ZIP 42355 16.7%
+
+5 ZIP codes in Daviess County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/42376](https://www.aptologia.com/us/studies/bedrooms-per-home/42376)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

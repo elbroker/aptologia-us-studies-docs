@@ -1,0 +1,102 @@
+---
+title: "Bedrooms per Home in ZIP Code 44904 (Mansfield, OH)"
+description: "In ZIP Code 44904 (Mansfield, OH), 22.2% of homes have four or more bedrooms. That is about the same as the U.S. share (22.5%). It also stands out on "
+---
+
+# Bedrooms per Home in ZIP Code 44904 (Mansfield, OH)
+
+In ZIP Code 44904 (Mansfield, OH), 22.2% of homes have four or more bedrooms. That is about the same as the U.S. share (22.5%). It also stands out on “3…
+
+In ZIP Code 44904 (Mansfield, OH), 22.2% of homes have four or more bedrooms. That is about the same as the U.S. share (22.5%).
+
+It also stands out on “3 bedrooms”: 49.2%, against 38.7% nationwide.
+
+ZIP 44904 has the 363rd highest share of 908 Ohio ZIP codes.
+
+## How it compares
+
+ZIP 44904 22.2% Richland County 16.9% Ohio 21.9% United States 22.5%
+
+## The full picture in ZIP 44904
+
+The dark line marks the U.S. share.
+
+Studio 0.0% 1 bedroom 6.3% 2 bedrooms 22.3% 3 bedrooms 49.2% 4 bedrooms 19.5% 5 or more 2.7% Group Homes Share Ohio U.S.
+
+Studio 0 0.0% 1.7% 2.9%
+
+1 bedroom 370 6.3% 9.4% 10.9%
+
+2 bedrooms 1,306 22.3% 25.4% 25.0%
+
+3 bedrooms 2,880 49.2% 41.6% 38.7%
+
+4 bedrooms 1,139 19.5% 18.2% 17.5%
+
+5 or more 159 2.7% 3.7% 4.9%
+
+## Where ZIP 44904 falls among Ohio ZIP codes
+
+Each bar counts Ohio ZIP codes. The purple bar is where ZIP 44904 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 923 Ohio ZIP codes with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with four or more bedrooms (correlation 0.74). ZIP 44904's median household income is $62,364. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 18.4%. It is 22.2%.
+
+↑ Share of homes with four or more bedrooms (4.3% to 53.4%) Median household income ($24,369 to $148,657) → Each dot is one of the Ohio ZIP codes; 231 of 923 are drawn. The purple dot is ZIP 44904. Two things moving together does not mean one causes the other.
+
+## ZIP 44904's statistical twins
+
+We compared ZIP 44904 with 927 other Ohio ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 44903.
+
+ZIP code Residents Share of homes with four or more bedrooms
+
+ZIP 44904 13,450 22.2%
+
+ZIP 44903 25,642 23.3%
+
+ZIP 44691 44,344 20.0%
+
+ZIP 44090 10,670 23.8%
+
+ZIP 43950 16,404 21.7%
+
+ZIP 44857 23,288 21.7%
+
+## What else is unusual about ZIP 44904
+
+Measure ZIP 44904 Against U.S. ZIP codes
+
+Share of remote workers aged 25 to 44 23.6% lower than about 97%
+
+## Highest and lowest in Richland County
+
+ZIP code Share of homes with four or more bedrooms
+
+ZIP 44878 32.3%
+
+ZIP 44822 25.9%
+
+ZIP 44903 23.3%
+
+ZIP 44904 22.2%
+
+ZIP 44843 21.8%
+
+ZIP 44902 12.2%
+
+ZIP 44813 12.1%
+
+ZIP 44907 11.8%
+
+ZIP 44906 11.3%
+
+ZIP 44905 7.9%
+
+11 ZIP codes in Richland County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/44904](https://www.aptologia.com/us/studies/bedrooms-per-home/44904)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
