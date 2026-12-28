@@ -1,0 +1,110 @@
+---
+title: "Cars per Household in ZIP Code 28461 (Southport, NC): 1.4% Have No Car"
+description: "In ZIP Code 28461 (Southport, NC), 1.4% of households have no car. That is less than half the U.S. share (8.4%). It also stands out on “2 cars”: 52.5%"
+---
+
+# Cars per Household in ZIP Code 28461 (Southport, NC): 1.4% Have No Car
+
+In ZIP Code 28461 (Southport, NC), 1.4% of households have no car. That is less than half the U.S. share (8.4%). It also stands out on “2 cars”: 52.5%…
+
+## Cars per Household in ZIP Code 28461 (Southport, NC)
+
+In ZIP Code 28461 (Southport, NC), 1.4% of households have no car. That is less than half the U.S. share (8.4%).
+
+It also stands out on “2 cars”: 52.5%, against 36.6% nationwide.
+
+ZIP 28461 has the 74th lowest share of 659 North Carolina ZIP codes.
+
+## How it compares
+
+ZIP 28461 1.4% Brunswick County 2.4% North Carolina 5.3% United States 8.4%
+
+## The full picture in ZIP 28461
+
+The dark line marks the U.S. share.
+
+No car 1.4% 1 car 28.0% 2 cars 52.5% 3 cars 13.0% 4 or more 5.2% Group Households Share North Carolina U.S.
+
+No car 151 1.4% 5.3% 8.4%
+
+1 car 3,123 28.0% 31.4% 33.1%
+
+2 cars 5,850 52.5% 38.0% 36.6%
+
+3 cars 1,450 13.0% 16.6% 14.5%
+
+4 or more 576 5.2% 8.7% 7.4%
+
+## Where ZIP 28461 falls among North Carolina ZIP codes
+
+Each bar counts North Carolina ZIP codes. The purple bar is where ZIP 28461 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 679 North Carolina ZIP codes with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households without a car (correlation 0.52). ZIP 28461's share of households that rent is 12.8%. Going by that alone, you would expect its share of households without a car to be about 3.0%. It is 1.4%.
+
+↑ Share of households without a car (0.0% to 18.0%) Share of households that rent (4.7% to 71.6%) → Each dot is one of the North Carolina ZIP codes; 227 of 679 are drawn. The purple dot is ZIP 28461. Two things moving together does not mean one causes the other.
+
+## ZIP 28461's statistical twins
+
+We compared ZIP 28461 with 690 other North Carolina ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 28469.
+
+ZIP code Residents Share of households without a car
+
+ZIP 28461 23,762 1.4%
+
+ZIP 28469 10,404 1.0%
+
+ZIP 28467 13,313 3.1%
+
+ZIP 28571 2,678 3.0%
+
+ZIP 28746 2,744 1.1%
+
+ZIP 27842 1,538 0.3%
+
+## What else is unusual about ZIP 28461
+
+Measure ZIP 28461 Against U.S. ZIP codes
+
+Median age 62.6 years higher than about 99%
+
+Share of remote workers aged 25 to 44 17.5% lower than about 99%
+
+Share of homes built since 2010 32.7% higher than about 97%
+
+Share of renters spending 30% or more on rent 31.1% lower than about 96%
+
+Share of residents who came from another state 5.9% higher than about 94%
+
+## Highest and lowest in Brunswick County
+
+ZIP code Share of households without a car
+
+ZIP 28470 4.9%
+
+ZIP 28420 4.6%
+
+ZIP 28465 3.3%
+
+ZIP 28467 3.1%
+
+ZIP 28479 3.0%
+
+ZIP 28468 2.1%
+
+ZIP 28462 1.8%
+
+ZIP 28422 1.8%
+
+ZIP 28461 1.4%
+
+ZIP 28469 1.0%
+
+11 ZIP codes in Brunswick County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/28461](https://www.aptologia.com/us/studies/cars-per-household/28461)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

@@ -1,0 +1,96 @@
+---
+title: "Cars per Household in ZIP Code 28020 (Casar, NC): 1.8% Have No Car"
+description: "In ZIP Code 28020 (Casar, NC), 1.8% of households have no car. That is less than half the U.S. share (8.4%). It also stands out on “4 or more”: 30.1%…"
+---
+
+# Cars per Household in ZIP Code 28020 (Casar, NC): 1.8% Have No Car
+
+In ZIP Code 28020 (Casar, NC), 1.8% of households have no car. That is less than half the U.S. share (8.4%). It also stands out on “4 or more”: 30.1%…
+
+## Cars per Household in ZIP Code 28020 (Casar, NC)
+
+In ZIP Code 28020 (Casar, NC), 1.8% of households have no car. That is less than half the U.S. share (8.4%).
+
+It also stands out on “4 or more”: 30.1%, against 7.4% nationwide.
+
+It is the lowest of the 7 ZIP codes measured in Cleveland County.
+
+## How it compares
+
+ZIP 28020 1.8% Cleveland County 5.0% North Carolina 5.3% United States 8.4%
+
+## The full picture in ZIP 28020
+
+The dark line marks the U.S. share.
+
+No car 1.8% 1 car 11.9% 2 cars 44.3% 3 cars 11.9% 4 or more 30.1% Group Households Share North Carolina U.S.
+
+No car 15 1.8% 5.3% 8.4%
+
+1 car 102 11.9% 31.4% 33.1%
+
+2 cars 379 44.3% 38.0% 36.6%
+
+3 cars 102 11.9% 16.6% 14.5%
+
+4 or more 257 30.1% 8.7% 7.4%
+
+## Where ZIP 28020 falls among North Carolina ZIP codes
+
+Each bar counts North Carolina ZIP codes. The purple bar is where ZIP 28020 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 679 North Carolina ZIP codes with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households without a car (correlation 0.52). ZIP 28020's share of households that rent is 13.8%. Going by that alone, you would expect its share of households without a car to be about 3.2%. It is 1.8%, close to what you would expect.
+
+↑ Share of households without a car (0.0% to 18.0%) Share of households that rent (4.7% to 71.6%) → Each dot is one of the North Carolina ZIP codes; 227 of 679 are drawn. The purple dot is ZIP 28020. Two things moving together does not mean one causes the other.
+
+## ZIP 28020's statistical twins
+
+We compared ZIP 28020 with 690 other North Carolina ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 28090.
+
+ZIP code Residents Share of households without a car
+
+ZIP 28020 2,240 1.8%
+
+ZIP 28090 7,268 4.7%
+
+ZIP 28525 3,613 6.4%
+
+ZIP 27298 10,090 3.9%
+
+ZIP 27316 7,084 1.3%
+
+ZIP 27356 3,193 3.2%
+
+## What else is unusual about ZIP 28020
+
+Measure ZIP 28020 Against U.S. ZIP codes
+
+Share of homeowners spending 30% or more on housing 7.3% lower than about 99%
+
+## Highest and lowest in Cleveland County
+
+ZIP code Share of households without a car
+
+ZIP 28150 7.0%
+
+ZIP 28086 5.6%
+
+ZIP 28090 4.7%
+
+ZIP 28114 3.4%
+
+ZIP 28073 3.0%
+
+ZIP 28152 2.5%
+
+ZIP 28020 1.8%
+
+7 ZIP codes in Cleveland County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/28020](https://www.aptologia.com/us/studies/cars-per-household/28020)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
