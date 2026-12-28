@@ -1,0 +1,52 @@
+---
+title: "Age Distribution in Cedar Vale, KS: 12.3% Are 65 or Older"
+description: "In Cedar Vale, KS, 12.3% of residents are 65 or older. That is 4.9 percentage points below the U.S. share (17.2%). Cedar Vale has the 46th lowest shar"
+---
+
+# Age Distribution in Cedar Vale, KS: 12.3% Are 65 or Older
+
+In Cedar Vale, KS, 12.3% of residents are 65 or older. That is 4.9 percentage points below the U.S. share (17.2%). Cedar Vale has the 46th lowest share of…
+
+## Age Distribution in Cedar Vale, KS
+
+In Cedar Vale, KS, 12.3% of residents are 65 or older. That is 4.9 percentage points below the U.S. share (17.2%).
+
+Cedar Vale has the 46th lowest share of 298 Kansas cities and towns.
+
+## How it compares
+
+Cedar Vale 12.3% Chautauqua County 24.0% Kansas 17.0% United States 17.2%
+
+## The full picture in Cedar Vale
+
+The dark line marks the U.S. share.
+
+Under 18 22.9% 18–24 9.6% 25–34 16.6% 35–44 13.0% 45–54 12.3% 55–64 13.2% 65–74 6.6% 75–84 2.8% 85 and older 2.8% Group Residents Share Kansas U.S.
+
+Under 18 121 22.9% 23.8% 22.0%
+
+18–24 51 9.6% 10.2% 9.1%
+
+25–34 88 16.6% 12.9% 13.7%
+
+35–44 69 13.0% 12.9% 13.2%
+
+45–54 65 12.3% 11.2% 12.2%
+
+55–64 70 13.2% 12.2% 12.7%
+
+65–74 35 6.6% 10.1% 10.2%
+
+75–84 15 2.8% 4.9% 5.1%
+
+85 and older 15 2.8% 2.0% 1.9%
+
+## Where Cedar Vale falls among Kansas cities and towns
+
+Each bar counts Kansas cities and towns. The purple bar is where Cedar Vale falls. The ends group the lowest and highest 1%.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/cedar-vale-ks](https://www.aptologia.com/us/studies/age-distribution/cedar-vale-ks)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

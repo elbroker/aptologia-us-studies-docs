@@ -1,0 +1,84 @@
+---
+title: "Age Distribution in Breckenridge, MN: 19.9% Are 65 or Older"
+description: "In Breckenridge, MN, 19.9% of residents are 65 or older. That is 2.7 percentage points above the U.S. share (17.2%). It also stands out on “85 and old"
+---
+
+# Age Distribution in Breckenridge, MN: 19.9% Are 65 or Older
+
+In Breckenridge, MN, 19.9% of residents are 65 or older. That is 2.7 percentage points above the U.S. share (17.2%). It also stands out on “85 and older”…
+
+## Age Distribution in Breckenridge, MN
+
+In Breckenridge, MN, 19.9% of residents are 65 or older. That is 2.7 percentage points above the U.S. share (17.2%).
+
+It also stands out on “85 and older”: 6.9%, against 1.9% nationwide.
+
+Breckenridge has the 214th highest share of 499 Minnesota cities and towns.
+
+## How it compares
+
+Breckenridge 19.9% Wilkin County 19.9% Minnesota 17.3% United States 17.2%
+
+## The full picture in Breckenridge
+
+The dark line marks the U.S. share.
+
+Under 18 22.4% 18–24 9.5% 25–34 11.6% 35–44 11.2% 45–54 9.7% 55–64 15.6% 65–74 9.2% 75–84 3.8% 85 and older 6.9% Group Residents Share Minnesota U.S.
+
+Under 18 751 22.4% 22.9% 22.0%
+
+18–24 319 9.5% 8.8% 9.1%
+
+25–34 390 11.6% 13.0% 13.7%
+
+35–44 375 11.2% 13.5% 13.2%
+
+45–54 324 9.7% 11.6% 12.2%
+
+55–64 523 15.6% 12.9% 12.7%
+
+65–74 309 9.2% 10.2% 10.2%
+
+75–84 127 3.8% 4.9% 5.1%
+
+85 and older 231 6.9% 2.1% 1.9%
+
+## Where Breckenridge falls among Minnesota cities and towns
+
+Each bar counts Minnesota cities and towns. The purple bar is where Breckenridge falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 363 Minnesota cities and towns with 1,000 or more residents, those with a higher share of one-person households tend to have a higher share of residents 65 or older (correlation 0.52). Breckenridge's share of one-person households is 37.8%. Going by that alone, you would expect its share of residents 65 or older to be about 21.7%. It is 19.9%, close to what you would expect.
+
+↑ Share of residents 65 or older (6.5% to 36.6%) Share of one-person households (10.3% to 52.8%) → Each dot is one of the Minnesota cities and towns; 182 of 363 are drawn. The purple dot is Breckenridge. Two things moving together does not mean one causes the other.
+
+## Breckenridge's statistical twins
+
+We compared Breckenridge with 363 other Minnesota cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Fergus Falls.
+
+City or town Residents Share of residents 65 or older
+
+Breckenridge 3,349 19.9%
+
+Fergus Falls 14,181 25.8%
+
+Warren 1,680 18.6%
+
+Crookston 7,344 20.7%
+
+Albert Lea 18,330 25.2%
+
+Luverne 4,925 23.2%
+
+## What else is unusual about Breckenridge
+
+Measure Breckenridge Against U.S. cities and towns
+
+Median rent $515 lower than about 99%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/breckenridge-mn](https://www.aptologia.com/us/studies/age-distribution/breckenridge-mn)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
