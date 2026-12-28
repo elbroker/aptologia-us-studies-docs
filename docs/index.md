@@ -124775,3 +124775,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Age Distribution in ZIP Code 12078 (Gloversville, NY): 19.6% Are 65 or Older](age-distribution-12078.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12078>
 - [Age Distribution in ZIP Code 12083 (Greenville, NY): 21.8% Are 65 or Older](age-distribution-12083.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12083>
 - [Age Distribution in ZIP Code 12084 (Guilderland, NY): 13.7% Are 65 or Older](age-distribution-12084.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12084>
+- [Age Distribution in ZIP Code 12086 (Hagaman, NY): 27.6% Are 65 or Older](age-distribution-12086.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12086>
+- [Age Distribution in ZIP Code 12087 (Hannacroix, NY): 13.1% Are 65 or Older](age-distribution-12087.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12087>
+- [Age Distribution in ZIP Code 12090 (Hoosick Falls, NY): 24.7% Are 65 or Older](age-distribution-12090.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12090>
+- [Age Distribution in ZIP Code 12092 (Howes Cave, NY): 23.0% Are 65 or Older](age-distribution-12092.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12092>
+- [Age Distribution in ZIP Code 12093 (Jefferson, NY): 27.9% Are 65 or Older](age-distribution-12093.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12093>
+- [Age Distribution in ZIP Code 12094 (Johnsonville, NY): 21.1% Are 65 or Older](age-distribution-12094.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12094>
+- [Age Distribution in ZIP Code 12095 (Johnstown, NY): 18.0% Are 65 or Older](age-distribution-12095.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12095>
+- [Age Distribution in ZIP Code 12106 (Kinderhook, NY): 34.6% Are 65 or Older](age-distribution-12106.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12106>
+- [Age Distribution in ZIP Code 12110 (Latham, NY): 20.3% Are 65 or Older](age-distribution-12110.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12110>
+- [Age Distribution in ZIP Code 12116 (Maryland, NY): 22.4% Are 65 or Older](age-distribution-12116.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12116>
+- [Age Distribution in ZIP Code 12117 (Mayfield, NY): 29.6% Are 65 or Older](age-distribution-12117.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12117>
+- [Age Distribution in ZIP Code 12118 (Mechanicville, NY): 19.1% Are 65 or Older](age-distribution-12118.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12118>
+- [Age Distribution in ZIP Code 12120 (Medusa, NY): 27.5% Are 65 or Older](age-distribution-12120.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12120>
+- [Age Distribution in ZIP Code 12121 (Melrose, NY): 29.6% Are 65 or Older](age-distribution-12121.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12121>
+- [Age Distribution in ZIP Code 12122 (Middleburgh, NY): 28.3% Are 65 or Older](age-distribution-12122.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12122>
+- [Age Distribution in ZIP Code 12123 (Nassau, NY): 20.8% Are 65 or Older](age-distribution-12123.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12123>
+- [Age Distribution in ZIP Code 12125 (New Lebanon, NY): 30.1% Are 65 or Older](age-distribution-12125.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12125>
+- [Age Distribution in ZIP Code 12134 (Northville, NY): 29.6% Are 65 or Older](age-distribution-12134.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12134>
+- [Age Distribution in ZIP Code 12136 (Old Chatham, NY): 39.9% Are 65 or Older](age-distribution-12136.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12136>
+- [Age Distribution in ZIP Code 12137 (Pattersonville, NY): 10.5% Are 65 or Older](age-distribution-12137.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12137>
+- [Age Distribution in ZIP Code 12138 (Petersburg, NY): 22.5% Are 65 or Older](age-distribution-12138.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12138>
+- [Age Distribution in ZIP Code 12140 (Poestenkill, NY): 16.4% Are 65 or Older](age-distribution-12140.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12140>
+- [Age Distribution in ZIP Code 12143 (Ravena, NY): 14.5% Are 65 or Older](age-distribution-12143.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12143>
+- [Age Distribution in ZIP Code 12144 (Rensselaer, NY): 16.1% Are 65 or Older](age-distribution-12144.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12144>
+- [Age Distribution in ZIP Code 12148 (Rexford, NY): 25.1% Are 65 or Older](age-distribution-12148.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12148>
+- [Age Distribution in ZIP Code 12149 (Richmondville, NY): 23.4% Are 65 or Older](age-distribution-12149.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12149>
+- [Age Distribution in ZIP Code 12150 (Rotterdam Junction, NY)](age-distribution-12150.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12150>
+- [Age Distribution in ZIP Code 12151 (Round Lake, NY): 25.2% Are 65 or Older](age-distribution-12151.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12151>
+- [Age Distribution in ZIP Code 12153 (Sand Lake, NY): 24.1% Are 65 or Older](age-distribution-12153.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12153>
+- [Age Distribution in ZIP Code 12154 (Schaghticoke, NY): 25.6% Are 65 or Older](age-distribution-12154.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12154>
+- [Age Distribution in ZIP Code 12155 (Schenevus, NY): 27.5% Are 65 or Older](age-distribution-12155.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12155>
+- [Age Distribution in ZIP Code 12156 (Schodack Landing, NY)](age-distribution-12156.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12156>
+- [Age Distribution in ZIP Code 12157 (Schoharie, NY): 24.1% Are 65 or Older](age-distribution-12157.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12157>
+- [Age Distribution in ZIP Code 12158 (Selkirk, NY): 23.4% Are 65 or Older](age-distribution-12158.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12158>
+- [Age Distribution in ZIP Code 12159 (Slingerlands, NY): 27.7% Are 65 or Older](age-distribution-12159.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12159>
+- [Age Distribution in ZIP Code 12160 (Sloansville, NY): 18.7% Are 65 or Older](age-distribution-12160.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12160>
+- [Age Distribution in ZIP Code 12164 (Speculator, NY): 44.7% Are 65 or Older](age-distribution-12164.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12164>
+- [Age Distribution in ZIP Code 12166 (Sprakers, NY): 9.1% Are 65 or Older](age-distribution-12166.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12166>
+- [Age Distribution in ZIP Code 12167 (Stamford, NY): 28.9% Are 65 or Older](age-distribution-12167.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12167>
+- [Age Distribution in ZIP Code 12168 (Stephentown, NY): 26.1% Are 65 or Older](age-distribution-12168.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12168>
+- [Age Distribution in ZIP Code 12170 (Stillwater, NY): 13.5% Are 65 or Older](age-distribution-12170.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12170>
+- [Age Distribution in ZIP Code 12173 (Stuyvesant, NY): 15.9% Are 65 or Older](age-distribution-12173.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12173>
+- [Age Distribution in ZIP Code 12175 (Summit, NY): 44.1% Are 65 or Older](age-distribution-12175.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12175>
+- [Age Distribution in ZIP Code 12180 (Troy, NY): 14.4% Are 65 or Older](age-distribution-12180.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12180>
+- [Age Distribution in ZIP Code 12182 (Troy, NY): 20.0% Are 65 or Older](age-distribution-12182.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12182>
+- [Age Distribution in ZIP Code 12183 (Troy, NY): 16.5% Are 65 or Older](age-distribution-12183.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12183>
+- [Age Distribution in ZIP Code 12184 (Valatie, NY): 26.2% Are 65 or Older](age-distribution-12184.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12184>
+- [Age Distribution in ZIP Code 12185 (Valley Falls, NY): 17.3% Are 65 or Older](age-distribution-12185.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12185>
+- [Age Distribution in ZIP Code 12186 (Voorheesville, NY): 20.5% Are 65 or Older](age-distribution-12186.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12186>
+- [Age Distribution in ZIP Code 12187 (Warnerville, NY): 33.8% Are 65 or Older](age-distribution-12187.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12187>
+- [Age Distribution in ZIP Code 12188 (Waterford, NY): 22.6% Are 65 or Older](age-distribution-12188.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12188>
+- [Age Distribution in ZIP Code 12189 (Watervliet, NY): 19.1% Are 65 or Older](age-distribution-12189.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12189>
+- [Age Distribution in ZIP Code 12190 (Wells, NY): 28.9% Are 65 or Older](age-distribution-12190.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12190>
+- [Age Distribution in ZIP Code 12192 (West Coxsackie, NY): 30.2% Are 65 or Older](age-distribution-12192.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12192>
+- [Age Distribution in ZIP Code 12193 (Westerlo, NY): 31.8% Are 65 or Older](age-distribution-12193.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12193>
+- [Age Distribution in ZIP Code 12196 (West Sand Lake, NY): 21.4% Are 65 or Older](age-distribution-12196.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12196>
+- [Age Distribution in ZIP Code 12197 (Worcester, NY): 19.6% Are 65 or Older](age-distribution-12197.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12197>
+- [Age Distribution in ZIP Code 12198 (Wynantskill, NY): 19.6% Are 65 or Older](age-distribution-12198.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12198>
+- [Age Distribution in ZIP Code 12202 (Albany, NY): 12.3% Are 65 or Older](age-distribution-12202.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12202>
+- [Age Distribution in ZIP Code 12203 (Albany, NY): 17.4% Are 65 or Older](age-distribution-12203.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12203>
+- [Age Distribution in ZIP Code 12204 (Albany, NY): 15.3% Are 65 or Older](age-distribution-12204.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12204>
+- [Age Distribution in ZIP Code 12205 (Albany, NY): 22.9% Are 65 or Older](age-distribution-12205.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12205>
+- [Age Distribution in ZIP Code 12206 (Albany, NY): 11.1% Are 65 or Older](age-distribution-12206.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12206>
+- [Age Distribution in ZIP Code 12207 (Albany, NY): 14.5% Are 65 or Older](age-distribution-12207.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12207>
+- [Age Distribution in ZIP Code 12208 (Albany, NY): 17.5% Are 65 or Older](age-distribution-12208.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12208>
+- [Age Distribution in ZIP Code 12209 (Albany, NY): 11.3% Are 65 or Older](age-distribution-12209.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12209>
+- [Age Distribution in ZIP Code 12210 (Albany, NY): 11.9% Are 65 or Older](age-distribution-12210.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12210>
+- [Age Distribution in ZIP Code 12211 (Albany, NY): 20.8% Are 65 or Older](age-distribution-12211.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12211>
+- [Age Distribution in ZIP Code 12222 (Albany, NY): 0.2% Are 65 or Older](age-distribution-12222.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12222>
+- [Age Distribution in ZIP Code 12302 (Schenectady, NY): 22.8% Are 65 or Older](age-distribution-12302.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12302>
+- [Age Distribution in ZIP Code 12303 (Schenectady, NY): 18.9% Are 65 or Older](age-distribution-12303.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12303>
+- [Age Distribution in ZIP Code 12304 (Schenectady, NY): 19.0% Are 65 or Older](age-distribution-12304.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12304>
+- [Age Distribution in ZIP Code 12305 (Schenectady, NY): 13.0% Are 65 or Older](age-distribution-12305.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12305>
+- [Age Distribution in ZIP Code 12306 (Schenectady, NY): 16.7% Are 65 or Older](age-distribution-12306.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12306>
+- [Age Distribution in ZIP Code 12307 (Schenectady, NY): 15.3% Are 65 or Older](age-distribution-12307.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12307>
+- [Age Distribution in ZIP Code 12308 (Schenectady, NY): 14.5% Are 65 or Older](age-distribution-12308.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12308>
+- [Age Distribution in ZIP Code 12309 (Schenectady, NY): 18.9% Are 65 or Older](age-distribution-12309.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12309>
+- [Age Distribution in ZIP Code 12401 (Kingston, NY): 19.8% Are 65 or Older](age-distribution-12401.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12401>
+- [Age Distribution in ZIP Code 12404 (Accord, NY): 19.5% Are 65 or Older](age-distribution-12404.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12404>
+- [Age Distribution in ZIP Code 12406 (Arkville, NY): 39.9% Are 65 or Older](age-distribution-12406.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12406>
+- [Age Distribution in ZIP Code 12409 (Bearsville, NY): 34.5% Are 65 or Older](age-distribution-12409.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12409>
+- [Age Distribution in ZIP Code 12413 (Cairo, NY): 23.5% Are 65 or Older](age-distribution-12413.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12413>
+- [Age Distribution in ZIP Code 12414 (Catskill, NY): 22.6% Are 65 or Older](age-distribution-12414.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12414>
+- [Age Distribution in ZIP Code 12417 (Connelly, NY): 27.7% Are 65 or Older](age-distribution-12417.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12417>
+- [Age Distribution in ZIP Code 12419 (Cottekill, NY): 12.8% Are 65 or Older](age-distribution-12419.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12419>
+- [Age Distribution in ZIP Code 12423 (East Durham, NY): 14.9% Are 65 or Older](age-distribution-12423.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12423>
+- [Age Distribution in ZIP Code 12427 (Elka Park, NY): 11.2% Are 65 or Older](age-distribution-12427.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12427>
+- [Age Distribution in ZIP Code 12428 (Ellenville, NY): 23.0% Are 65 or Older](age-distribution-12428.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12428>
+- [Age Distribution in ZIP Code 12430 (Fleischmanns, NY): 17.8% Are 65 or Older](age-distribution-12430.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12430>
+- [Age Distribution in ZIP Code 12431 (Freehold, NY): 18.3% Are 65 or Older](age-distribution-12431.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12431>
+- [Age Distribution in ZIP Code 12432 (Glasco, NY): 33.0% Are 65 or Older](age-distribution-12432.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12432>
+- [Age Distribution in ZIP Code 12434 (Grand Gorge, NY): 28.6% Are 65 or Older](age-distribution-12434.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12434>
+- [Age Distribution in ZIP Code 12436 (Haines Falls, NY): 50.4% Are 65 or Older](age-distribution-12436.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12436>
+- [Age Distribution in ZIP Code 12440 (High Falls, NY): 22.3% Are 65 or Older](age-distribution-12440.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12440>
+- [Age Distribution in ZIP Code 12442 (Hunter, NY): 43.6% Are 65 or Older](age-distribution-12442.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12442>
+- [Age Distribution in ZIP Code 12443 (Hurley, NY): 25.2% Are 65 or Older](age-distribution-12443.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12443>
+- [Age Distribution in ZIP Code 12444 (Jewett, NY): 31.3% Are 65 or Older](age-distribution-12444.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12444>
+- [Age Distribution in ZIP Code 12446 (Kerhonkson, NY): 17.2% Are 65 or Older](age-distribution-12446.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12446>
+- [Age Distribution in ZIP Code 12449 (Lake Katrine, NY): 24.6% Are 65 or Older](age-distribution-12449.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12449>
+- [Age Distribution in ZIP Code 12451 (Leeds, NY): 32.6% Are 65 or Older](age-distribution-12451.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12451>
+- [Age Distribution in ZIP Code 12455 (Margaretville, NY): 38.2% Are 65 or Older](age-distribution-12455.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12455>
+- [Age Distribution in ZIP Code 12457 (Mount Tremper, NY): 24.5% Are 65 or Older](age-distribution-12457.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12457>
+- [Age Distribution in ZIP Code 12458 (Napanoch, NY): 23.3% Are 65 or Older](age-distribution-12458.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12458>
+- [Age Distribution in ZIP Code 12461 (Olivebridge, NY): 24.7% Are 65 or Older](age-distribution-12461.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12461>
+- [Age Distribution in ZIP Code 12463 (Palenville, NY): 27.8% Are 65 or Older](age-distribution-12463.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12463>
+- [Age Distribution in ZIP Code 12464 (Phoenicia, NY): 28.8% Are 65 or Older](age-distribution-12464.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12464>
+- [Age Distribution in ZIP Code 12466 (Port Ewen, NY): 24.1% Are 65 or Older](age-distribution-12466.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12466>
+- [Age Distribution in ZIP Code 12468 (Prattsville, NY): 37.5% Are 65 or Older](age-distribution-12468.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12468>
+- [Age Distribution in ZIP Code 12469 (Preston Hollow, NY): 33.2% Are 65 or Older](age-distribution-12469.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12469>
+- [Age Distribution in ZIP Code 12470 (Purling, NY): 10.5% Are 65 or Older](age-distribution-12470.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12470>
+- [Age Distribution in ZIP Code 12472 (Rosendale, NY): 32.1% Are 65 or Older](age-distribution-12472.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12472>
+- [Age Distribution in ZIP Code 12473 (Round Top, NY): 30.6% Are 65 or Older](age-distribution-12473.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12473>
+- [Age Distribution in ZIP Code 12474 (Roxbury, NY): 46.9% Are 65 or Older](age-distribution-12474.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12474>
+- [Age Distribution in ZIP Code 12475 (Ruby, NY): 21.2% Are 65 or Older](age-distribution-12475.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12475>
+- [Age Distribution in ZIP Code 12477 (Saugerties, NY): 21.1% Are 65 or Older](age-distribution-12477.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12477>
+- [Age Distribution in ZIP Code 12480 (Shandaken, NY): 41.2% Are 65 or Older](age-distribution-12480.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12480>
+- [Age Distribution in ZIP Code 12481 (Shokan, NY): 34.6% Are 65 or Older](age-distribution-12481.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12481>
+- [Age Distribution in ZIP Code 12482 (South Cairo, NY): 47.5% Are 65 or Older](age-distribution-12482.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12482>
+- [Age Distribution in ZIP Code 12484 (Stone Ridge, NY): 26.6% Are 65 or Older](age-distribution-12484.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12484>
+- [Age Distribution in ZIP Code 12485 (Tannersville, NY): 7.1% Are 65 or Older](age-distribution-12485.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12485>
+- [Age Distribution in ZIP Code 12486 (Tillson, NY): 44.9% Are 65 or Older](age-distribution-12486.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12486>
+- [Age Distribution in ZIP Code 12487 (Ulster Park, NY): 21.7% Are 65 or Older](age-distribution-12487.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12487>
+- [Age Distribution in ZIP Code 12491 (West Hurley, NY): 26.7% Are 65 or Older](age-distribution-12491.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12491>
+- [Age Distribution in ZIP Code 12493 (West Park, NY): 26.2% Are 65 or Older](age-distribution-12493.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12493>
+- [Age Distribution in ZIP Code 12494 (West Shokan, NY): 11.6% Are 65 or Older](age-distribution-12494.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12494>
+- [Age Distribution in ZIP Code 12496 (Windham, NY): 33.8% Are 65 or Older](age-distribution-12496.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12496>
+- [Age Distribution in ZIP Code 12498 (Woodstock, NY): 45.7% Are 65 or Older](age-distribution-12498.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12498>
+- [Age Distribution in ZIP Code 12501 (Amenia, NY): 21.7% Are 65 or Older](age-distribution-12501.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12501>
+- [Age Distribution in ZIP Code 12502 (Ancram, NY): 29.7% Are 65 or Older](age-distribution-12502.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12502>
+- [Age Distribution in ZIP Code 12503 (Ancramdale, NY): 26.5% Are 65 or Older](age-distribution-12503.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12503>
+- [Age Distribution in ZIP Code 12504 (Annandale On Hudson, NY)](age-distribution-12504.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12504>
+- [Age Distribution in ZIP Code 12508 (Beacon, NY): 14.8% Are 65 or Older](age-distribution-12508.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12508>
+- [Age Distribution in ZIP Code 12514 (Clinton Corners, NY)](age-distribution-12514.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12514>
+- [Age Distribution in ZIP Code 12515 (Clintondale, NY): 18.9% Are 65 or Older](age-distribution-12515.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12515>
+- [Age Distribution in ZIP Code 12516 (Copake, NY): 27.9% Are 65 or Older](age-distribution-12516.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12516>
+- [Age Distribution in ZIP Code 12518 (Cornwall, NY): 18.3% Are 65 or Older](age-distribution-12518.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12518>
+- [Age Distribution in ZIP Code 12520 (Cornwall On Hudson, NY)](age-distribution-12520.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12520>
+- [Age Distribution in ZIP Code 12521 (Craryville, NY): 23.2% Are 65 or Older](age-distribution-12521.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12521>
+- [Age Distribution in ZIP Code 12522 (Dover Plains, NY): 15.3% Are 65 or Older](age-distribution-12522.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12522>
+- [Age Distribution in ZIP Code 12523 (Elizaville, NY): 33.3% Are 65 or Older](age-distribution-12523.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12523>
+- [Age Distribution in ZIP Code 12524 (Fishkill, NY): 24.1% Are 65 or Older](age-distribution-12524.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12524>
+- [Age Distribution in ZIP Code 12525 (Gardiner, NY): 9.5% Are 65 or Older](age-distribution-12525.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12525>
+- [Age Distribution in ZIP Code 12526 (Germantown, NY): 25.7% Are 65 or Older](age-distribution-12526.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12526>
+- [Age Distribution in ZIP Code 12528 (Highland, NY): 21.1% Are 65 or Older](age-distribution-12528.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12528>
+- [Age Distribution in ZIP Code 12529 (Hillsdale, NY): 37.1% Are 65 or Older](age-distribution-12529.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12529>
+- [Age Distribution in ZIP Code 12531 (Holmes, NY): 20.5% Are 65 or Older](age-distribution-12531.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12531>
+- [Age Distribution in ZIP Code 12533 (Hopewell Junction, NY)](age-distribution-12533.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12533>
+- [Age Distribution in ZIP Code 12534 (Hudson, NY): 22.8% Are 65 or Older](age-distribution-12534.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12534>
+- [Age Distribution in ZIP Code 12538 (Hyde Park, NY): 19.1% Are 65 or Older](age-distribution-12538.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12538>
+- [Age Distribution in ZIP Code 12540 (Lagrangeville, NY): 12.7% Are 65 or Older](age-distribution-12540.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12540>
+- [Age Distribution in ZIP Code 12542 (Marlboro, NY): 21.9% Are 65 or Older](age-distribution-12542.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12542>
+- [Age Distribution in ZIP Code 12543 (Maybrook, NY): 26.2% Are 65 or Older](age-distribution-12543.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12543>
+- [Age Distribution in ZIP Code 12545 (Millbrook, NY): 32.4% Are 65 or Older](age-distribution-12545.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12545>
+- [Age Distribution in ZIP Code 12546 (Millerton, NY): 22.1% Are 65 or Older](age-distribution-12546.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12546>
+- [Age Distribution in ZIP Code 12547 (Milton, NY): 18.0% Are 65 or Older](age-distribution-12547.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12547>
+- [Age Distribution in ZIP Code 12548 (Modena, NY): 19.2% Are 65 or Older](age-distribution-12548.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12548>
+- [Age Distribution in ZIP Code 12549 (Montgomery, NY): 14.4% Are 65 or Older](age-distribution-12549.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12549>
+- [Age Distribution in ZIP Code 12553 (New Windsor, NY): 18.0% Are 65 or Older](age-distribution-12553.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12553>
+- [Age Distribution in ZIP Code 12561 (New Paltz, NY): 17.7% Are 65 or Older](age-distribution-12561.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12561>
+- [Age Distribution in ZIP Code 12563 (Patterson, NY): 12.9% Are 65 or Older](age-distribution-12563.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12563>
+- [Age Distribution in ZIP Code 12564 (Pawling, NY): 22.5% Are 65 or Older](age-distribution-12564.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12564>
+- [Age Distribution in ZIP Code 12565 (Philmont, NY): 17.0% Are 65 or Older](age-distribution-12565.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12565>
+- [Age Distribution in ZIP Code 12566 (Pine Bush, NY): 15.8% Are 65 or Older](age-distribution-12566.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12566>
+- [Age Distribution in ZIP Code 12567 (Pine Plains, NY): 26.2% Are 65 or Older](age-distribution-12567.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12567>
+- [Age Distribution in ZIP Code 12569 (Pleasant Valley, NY)](age-distribution-12569.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12569>
+- [Age Distribution in ZIP Code 12570 (Poughquag, NY): 16.5% Are 65 or Older](age-distribution-12570.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12570>
+- [Age Distribution in ZIP Code 12571 (Red Hook, NY): 21.0% Are 65 or Older](age-distribution-12571.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12571>
+- [Age Distribution in ZIP Code 12572 (Rhinebeck, NY): 32.2% Are 65 or Older](age-distribution-12572.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12572>
+- [Age Distribution in ZIP Code 12574 (Rhinecliff, NY): 35.1% Are 65 or Older](age-distribution-12574.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12574>
+- [Age Distribution in ZIP Code 12575 (Rock Tavern, NY): 16.5% Are 65 or Older](age-distribution-12575.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12575>
+- [Age Distribution in ZIP Code 12577 (Salisbury Mills, NY)](age-distribution-12577.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12577>
+- [Age Distribution in ZIP Code 12578 (Salt Point, NY): 21.0% Are 65 or Older](age-distribution-12578.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12578>
+- [Age Distribution in ZIP Code 12580 (Staatsburg, NY): 24.7% Are 65 or Older](age-distribution-12580.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12580>
+- [Age Distribution in ZIP Code 12581 (Stanfordville, NY): 30.3% Are 65 or Older](age-distribution-12581.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12581>
+- [Age Distribution in ZIP Code 12582 (Stormville, NY): 13.0% Are 65 or Older](age-distribution-12582.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12582>
+- [Age Distribution in ZIP Code 12583 (Tivoli, NY): 21.2% Are 65 or Older](age-distribution-12583.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12583>
+- [Age Distribution in ZIP Code 12585 (Verbank, NY): 12.8% Are 65 or Older](age-distribution-12585.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12585>
+- [Age Distribution in ZIP Code 12586 (Walden, NY): 12.8% Are 65 or Older](age-distribution-12586.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12586>
+- [Age Distribution in ZIP Code 12589 (Wallkill, NY): 12.0% Are 65 or Older](age-distribution-12589.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12589>
+- [Age Distribution in ZIP Code 12590 (Wappingers Falls, NY)](age-distribution-12590.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12590>
+- [Age Distribution in ZIP Code 12592 (Wassaic, NY): 18.4% Are 65 or Older](age-distribution-12592.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12592>
+- [Age Distribution in ZIP Code 12594 (Wingdale, NY): 20.5% Are 65 or Older](age-distribution-12594.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12594>
+- [Age Distribution in ZIP Code 12601 (Poughkeepsie, NY): 16.6% Are 65 or Older](age-distribution-12601.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12601>
+- [Age Distribution in ZIP Code 12603 (Poughkeepsie, NY): 18.2% Are 65 or Older](age-distribution-12603.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12603>
+- [Age Distribution in ZIP Code 12604 (Poughkeepsie, NY): 0.0% Are 65 or Older](age-distribution-12604.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12604>
+- [Age Distribution in ZIP Code 12701 (Monticello, NY): 20.4% Are 65 or Older](age-distribution-12701.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12701>
+- [Age Distribution in ZIP Code 12719 (Barryville, NY): 19.7% Are 65 or Older](age-distribution-12719.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12719>
+- [Age Distribution in ZIP Code 12721 (Bloomingburg, NY): 10.6% Are 65 or Older](age-distribution-12721.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12721>
+- [Age Distribution in ZIP Code 12723 (Callicoon, NY): 19.5% Are 65 or Older](age-distribution-12723.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12723>
+- [Age Distribution in ZIP Code 12726 (Cochecton, NY): 32.2% Are 65 or Older](age-distribution-12726.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12726>
+- [Age Distribution in ZIP Code 12729 (Cuddebackville, NY): 35.7% Are 65 or Older](age-distribution-12729.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12729>
+- [Age Distribution in ZIP Code 12732 (Eldred, NY): 37.2% Are 65 or Older](age-distribution-12732.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12732>
+- [Age Distribution in ZIP Code 12733 (Fallsburg, NY): 4.1% Are 65 or Older](age-distribution-12733.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12733>
+- [Age Distribution in ZIP Code 12734 (Ferndale, NY): 11.7% Are 65 or Older](age-distribution-12734.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12734>
+- [Age Distribution in ZIP Code 12737 (Glen Spey, NY): 19.2% Are 65 or Older](age-distribution-12737.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12737>
+- [Age Distribution in ZIP Code 12740 (Grahamsville, NY): 21.1% Are 65 or Older](age-distribution-12740.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12740>
+- [Age Distribution in ZIP Code 12746 (Huguenot, NY): 29.7% Are 65 or Older](age-distribution-12746.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12746>
+- [Age Distribution in ZIP Code 12747 (Hurleyville, NY): 29.5% Are 65 or Older](age-distribution-12747.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12747>
+- [Age Distribution in ZIP Code 12748 (Jeffersonville, NY): 27.5% Are 65 or Older](age-distribution-12748.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12748>
+- [Age Distribution in ZIP Code 12751 (Kiamesha Lake, NY): 16.2% Are 65 or Older](age-distribution-12751.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12751>
+- [Age Distribution in ZIP Code 12754 (Liberty, NY): 14.5% Are 65 or Older](age-distribution-12754.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12754>
+- [Age Distribution in ZIP Code 12758 (Livingston Manor, NY)](age-distribution-12758.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12758>
+- [Age Distribution in ZIP Code 12759 (Loch Sheldrake, NY): 12.2% Are 65 or Older](age-distribution-12759.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12759>
+- [Age Distribution in ZIP Code 12763 (Mountain Dale, NY): 30.0% Are 65 or Older](age-distribution-12763.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12763>
+- [Age Distribution in ZIP Code 12764 (Narrowsburg, NY): 19.4% Are 65 or Older](age-distribution-12764.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12764>
+- [Age Distribution in ZIP Code 12765 (Neversink, NY): 13.6% Are 65 or Older](age-distribution-12765.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12765>
+- [Age Distribution in ZIP Code 12766 (North Branch, NY): 43.2% Are 65 or Older](age-distribution-12766.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12766>
+- [Age Distribution in ZIP Code 12768 (Parksville, NY): 27.1% Are 65 or Older](age-distribution-12768.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12768>
+- [Age Distribution in ZIP Code 12771 (Port Jervis, NY): 18.9% Are 65 or Older](age-distribution-12771.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12771>
+- [Age Distribution in ZIP Code 12775 (Rock Hill, NY): 22.1% Are 65 or Older](age-distribution-12775.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12775>
+- [Age Distribution in ZIP Code 12776 (Roscoe, NY): 32.7% Are 65 or Older](age-distribution-12776.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12776>
+- [Age Distribution in ZIP Code 12777 (Forestburgh, NY): 30.8% Are 65 or Older](age-distribution-12777.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12777>
+- [Age Distribution in ZIP Code 12778 (Smallwood, NY): 23.3% Are 65 or Older](age-distribution-12778.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12778>
+- [Age Distribution in ZIP Code 12779 (South Fallsburg, NY)](age-distribution-12779.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12779>
+- [Age Distribution in ZIP Code 12780 (Sparrow Bush, NY): 28.6% Are 65 or Older](age-distribution-12780.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12780>
+- [Age Distribution in ZIP Code 12783 (Swan Lake, NY): 43.5% Are 65 or Older](age-distribution-12783.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12783>
+- [Age Distribution in ZIP Code 12785 (Westbrookville, NY): 15.9% Are 65 or Older](age-distribution-12785.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12785>
+- [Age Distribution in ZIP Code 12786 (White Lake, NY): 38.2% Are 65 or Older](age-distribution-12786.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12786>
+- [Age Distribution in ZIP Code 12788 (Woodbourne, NY): 14.1% Are 65 or Older](age-distribution-12788.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12788>
+- [Age Distribution in ZIP Code 12789 (Woodridge, NY): 14.3% Are 65 or Older](age-distribution-12789.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12789>
+- [Age Distribution in ZIP Code 12790 (Wurtsboro, NY): 18.4% Are 65 or Older](age-distribution-12790.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12790>
+- [Age Distribution in ZIP Code 12791 (Youngsville, NY): 11.0% Are 65 or Older](age-distribution-12791.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12791>
+- [Age Distribution in ZIP Code 12801 (Glens Falls, NY): 16.0% Are 65 or Older](age-distribution-12801.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12801>
+- [Age Distribution in ZIP Code 12803 (South Glens Falls, NY)](age-distribution-12803.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12803>
+- [Age Distribution in ZIP Code 12804 (Queensbury, NY): 25.7% Are 65 or Older](age-distribution-12804.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12804>
+- [Age Distribution in ZIP Code 12809 (Argyle, NY): 23.5% Are 65 or Older](age-distribution-12809.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12809>
+- [Age Distribution in ZIP Code 12814 (Bolton Landing, NY): 39.3% Are 65 or Older](age-distribution-12814.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12814>
+- [Age Distribution in ZIP Code 12815 (Brant Lake, NY): 32.2% Are 65 or Older](age-distribution-12815.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12815>
+- [Age Distribution in ZIP Code 12816 (Cambridge, NY): 23.0% Are 65 or Older](age-distribution-12816.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12816>
+- [Age Distribution in ZIP Code 12817 (Chestertown, NY): 36.1% Are 65 or Older](age-distribution-12817.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12817>
+- [Age Distribution in ZIP Code 12821 (Comstock, NY): 5.4% Are 65 or Older](age-distribution-12821.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12821>
+- [Age Distribution in ZIP Code 12822 (Corinth, NY): 23.8% Are 65 or Older](age-distribution-12822.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12822>
+- [Age Distribution in ZIP Code 12823 (Cossayuna, NY): 4.7% Are 65 or Older](age-distribution-12823.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12823>
+- [Age Distribution in ZIP Code 12824 (Diamond Point, NY): 29.9% Are 65 or Older](age-distribution-12824.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12824>
+- [Age Distribution in ZIP Code 12827 (Fort Ann, NY): 19.5% Are 65 or Older](age-distribution-12827.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12827>
+- [Age Distribution in ZIP Code 12828 (Fort Edward, NY): 22.8% Are 65 or Older](age-distribution-12828.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12828>
+- [Age Distribution in ZIP Code 12831 (Gansevoort, NY): 17.2% Are 65 or Older](age-distribution-12831.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12831>
+- [Age Distribution in ZIP Code 12832 (Granville, NY): 22.8% Are 65 or Older](age-distribution-12832.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12832>
+- [Age Distribution in ZIP Code 12833 (Greenfield Center, NY)](age-distribution-12833.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12833>
+- [Age Distribution in ZIP Code 12834 (Greenwich, NY): 27.0% Are 65 or Older](age-distribution-12834.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12834>
+- [Age Distribution in ZIP Code 12835 (Hadley, NY): 29.7% Are 65 or Older](age-distribution-12835.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12835>
+- [Age Distribution in ZIP Code 12837 (Hampton, NY): 10.7% Are 65 or Older](age-distribution-12837.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12837>
+- [Age Distribution in ZIP Code 12838 (Hartford, NY): 23.8% Are 65 or Older](age-distribution-12838.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12838>
+- [Age Distribution in ZIP Code 12839 (Hudson Falls, NY): 21.4% Are 65 or Older](age-distribution-12839.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12839>
+- [Age Distribution in ZIP Code 12842 (Indian Lake, NY): 34.4% Are 65 or Older](age-distribution-12842.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12842>
+- [Age Distribution in ZIP Code 12845 (Lake George, NY): 26.7% Are 65 or Older](age-distribution-12845.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12845>
+- [Age Distribution in ZIP Code 12846 (Lake Luzerne, NY): 26.3% Are 65 or Older](age-distribution-12846.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12846>
+- [Age Distribution in ZIP Code 12847 (Long Lake, NY): 31.5% Are 65 or Older](age-distribution-12847.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12847>
+- [Age Distribution in ZIP Code 12850 (Middle Grove, NY): 20.8% Are 65 or Older](age-distribution-12850.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12850>
+- [Age Distribution in ZIP Code 12853 (North Creek, NY): 31.4% Are 65 or Older](age-distribution-12853.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12853>
+- [Age Distribution in ZIP Code 12857 (Olmstedville, NY): 32.8% Are 65 or Older](age-distribution-12857.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12857>
+- [Age Distribution in ZIP Code 12859 (Porter Corners, NY): 22.8% Are 65 or Older](age-distribution-12859.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12859>
+- [Age Distribution in ZIP Code 12861 (Putnam Station, NY): 29.1% Are 65 or Older](age-distribution-12861.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12861>
+- [Age Distribution in ZIP Code 12863 (Rock City Falls, NY): 9.8% Are 65 or Older](age-distribution-12863.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12863>
+- [Age Distribution in ZIP Code 12865 (Salem, NY): 23.4% Are 65 or Older](age-distribution-12865.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12865>
+- [Age Distribution in ZIP Code 12866 (Saratoga Springs, NY)](age-distribution-12866.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12866>
+- [Age Distribution in ZIP Code 12870 (Schroon Lake, NY): 28.2% Are 65 or Older](age-distribution-12870.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12870>
+- [Age Distribution in ZIP Code 12871 (Schuylerville, NY): 15.4% Are 65 or Older](age-distribution-12871.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12871>
+- [Age Distribution in ZIP Code 12873 (Shushan, NY): 24.9% Are 65 or Older](age-distribution-12873.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12873>
+- [Age Distribution in ZIP Code 12878 (Stony Creek, NY): 24.3% Are 65 or Older](age-distribution-12878.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12878>
+- [Age Distribution in ZIP Code 12883 (Ticonderoga, NY): 27.1% Are 65 or Older](age-distribution-12883.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12883>
+- [Age Distribution in ZIP Code 12884 (Victory Mills, NY): 15.8% Are 65 or Older](age-distribution-12884.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12884>
+- [Age Distribution in ZIP Code 12885 (Warrensburg, NY): 22.8% Are 65 or Older](age-distribution-12885.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12885>
+- [Age Distribution in ZIP Code 12887 (Whitehall, NY): 19.4% Are 65 or Older](age-distribution-12887.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12887>
+- [Age Distribution in ZIP Code 12901 (Plattsburgh, NY): 18.9% Are 65 or Older](age-distribution-12901.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12901>
+- [Age Distribution in ZIP Code 12903 (Plattsburgh, NY): 27.9% Are 65 or Older](age-distribution-12903.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12903>
+- [Age Distribution in ZIP Code 12910 (Altona, NY): 17.9% Are 65 or Older](age-distribution-12910.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12910>
+- [Age Distribution in ZIP Code 12912 (Au Sable Forks, NY): 30.9% Are 65 or Older](age-distribution-12912.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12912>
+- [Age Distribution in ZIP Code 12913 (Bloomingdale, NY): 16.5% Are 65 or Older](age-distribution-12913.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12913>
+- [Age Distribution in ZIP Code 12914 (Bombay, NY): 22.1% Are 65 or Older](age-distribution-12914.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12914>
+- [Age Distribution in ZIP Code 12916 (Brushton, NY): 17.5% Are 65 or Older](age-distribution-12916.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12916>
+- [Age Distribution in ZIP Code 12917 (Burke, NY): 13.9% Are 65 or Older](age-distribution-12917.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12917>
+- [Age Distribution in ZIP Code 12918 (Cadyville, NY): 18.5% Are 65 or Older](age-distribution-12918.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12918>
+- [Age Distribution in ZIP Code 12919 (Champlain, NY): 20.8% Are 65 or Older](age-distribution-12919.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12919>
+- [Age Distribution in ZIP Code 12920 (Chateaugay, NY): 19.3% Are 65 or Older](age-distribution-12920.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12920>
+- [Age Distribution in ZIP Code 12921 (Chazy, NY): 19.6% Are 65 or Older](age-distribution-12921.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12921>
+- [Age Distribution in ZIP Code 12923 (Churubusco, NY): 20.5% Are 65 or Older](age-distribution-12923.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12923>
+- [Age Distribution in ZIP Code 12926 (Constable, NY): 17.2% Are 65 or Older](age-distribution-12926.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12926>
+- [Age Distribution in ZIP Code 12928 (Crown Point, NY): 24.2% Are 65 or Older](age-distribution-12928.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12928>
+- [Age Distribution in ZIP Code 12929 (Dannemora, NY): 4.9% Are 65 or Older](age-distribution-12929.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12929>
+- [Age Distribution in ZIP Code 12930 (Dickinson Center, NY)](age-distribution-12930.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12930>
+- [Age Distribution in ZIP Code 12932 (Elizabethtown, NY): 35.4% Are 65 or Older](age-distribution-12932.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12932>
+- [Age Distribution in ZIP Code 12934 (Ellenburg Center, NY)](age-distribution-12934.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12934>
+- [Age Distribution in ZIP Code 12935 (Ellenburg Depot, NY)](age-distribution-12935.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12935>
+- [Age Distribution in ZIP Code 12936 (Essex, NY): 24.3% Are 65 or Older](age-distribution-12936.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12936>
+- [Age Distribution in ZIP Code 12937 (Fort Covington, NY): 19.9% Are 65 or Older](age-distribution-12937.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12937>
+- [Age Distribution in ZIP Code 12941 (Jay, NY): 25.7% Are 65 or Older](age-distribution-12941.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12941>
+- [Age Distribution in ZIP Code 12944 (Keeseville, NY): 19.8% Are 65 or Older](age-distribution-12944.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12944>
+- [Age Distribution in ZIP Code 12946 (Lake Placid, NY): 22.9% Are 65 or Older](age-distribution-12946.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12946>
+- [Age Distribution in ZIP Code 12950 (Lewis, NY): 24.0% Are 65 or Older](age-distribution-12950.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12950>
+- [Age Distribution in ZIP Code 12953 (Malone, NY): 16.2% Are 65 or Older](age-distribution-12953.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12953>
+- [Age Distribution in ZIP Code 12955 (Lyon Mountain, NY): 18.1% Are 65 or Older](age-distribution-12955.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12955>
+- [Age Distribution in ZIP Code 12956 (Mineville, NY): 32.9% Are 65 or Older](age-distribution-12956.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12956>
+- [Age Distribution in ZIP Code 12957 (Moira, NY): 17.3% Are 65 or Older](age-distribution-12957.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12957>
+- [Age Distribution in ZIP Code 12958 (Mooers, NY): 18.9% Are 65 or Older](age-distribution-12958.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12958>
+- [Age Distribution in ZIP Code 12959 (Mooers Forks, NY): 21.8% Are 65 or Older](age-distribution-12959.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12959>
+- [Age Distribution in ZIP Code 12960 (Moriah, NY): 33.2% Are 65 or Older](age-distribution-12960.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12960>
+- [Age Distribution in ZIP Code 12962 (Morrisonville, NY): 20.3% Are 65 or Older](age-distribution-12962.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12962>
+- [Age Distribution in ZIP Code 12966 (North Bangor, NY): 16.5% Are 65 or Older](age-distribution-12966.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12966>
+- [Age Distribution in ZIP Code 12967 (North Lawrence, NY): 11.1% Are 65 or Older](age-distribution-12967.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12967>
+- [Age Distribution in ZIP Code 12970 (Paul Smiths, NY): 13.3% Are 65 or Older](age-distribution-12970.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12970>
+- [Age Distribution in ZIP Code 12972 (Peru, NY): 15.6% Are 65 or Older](age-distribution-12972.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12972>
+- [Age Distribution in ZIP Code 12974 (Port Henry, NY): 37.7% Are 65 or Older](age-distribution-12974.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12974>
+- [Age Distribution in ZIP Code 12977 (Ray Brook, NY): 3.6% Are 65 or Older](age-distribution-12977.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12977>
+- [Age Distribution in ZIP Code 12979 (Rouses Point, NY): 21.7% Are 65 or Older](age-distribution-12979.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12979>
+- [Age Distribution in ZIP Code 12980 (Saint Regis Falls, NY)](age-distribution-12980.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12980>
+- [Age Distribution in ZIP Code 12981 (Saranac, NY): 15.4% Are 65 or Older](age-distribution-12981.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12981>
+- [Age Distribution in ZIP Code 12983 (Saranac Lake, NY): 25.9% Are 65 or Older](age-distribution-12983.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12983>
+- [Age Distribution in ZIP Code 12985 (Schuyler Falls, NY): 31.4% Are 65 or Older](age-distribution-12985.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12985>
+- [Age Distribution in ZIP Code 12986 (Tupper Lake, NY): 26.7% Are 65 or Older](age-distribution-12986.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12986>
+- [Age Distribution in ZIP Code 12989 (Vermontville, NY): 31.3% Are 65 or Older](age-distribution-12989.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12989>
+- [Age Distribution in ZIP Code 12992 (West Chazy, NY): 19.0% Are 65 or Older](age-distribution-12992.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12992>
+- [Age Distribution in ZIP Code 12993 (Westport, NY): 28.5% Are 65 or Older](age-distribution-12993.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12993>
+- [Age Distribution in ZIP Code 12996 (Willsboro, NY): 28.1% Are 65 or Older](age-distribution-12996.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12996>
+- [Age Distribution in ZIP Code 12997 (Wilmington, NY): 18.7% Are 65 or Older](age-distribution-12997.md) — source: <https://www.aptologia.com/us/studies/age-distribution/12997>
+- [Age Distribution in ZIP Code 13021 (Auburn, NY): 23.6% Are 65 or Older](age-distribution-13021.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13021>
+- [Age Distribution in ZIP Code 13024 (Auburn, NY): 4.2% Are 65 or Older](age-distribution-13024.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13024>
+- [Age Distribution in ZIP Code 13026 (Aurora, NY): 16.2% Are 65 or Older](age-distribution-13026.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13026>
+- [Age Distribution in ZIP Code 13027 (Baldwinsville, NY): 19.2% Are 65 or Older](age-distribution-13027.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13027>
+- [Age Distribution in ZIP Code 13028 (Bernhards Bay, NY): 15.5% Are 65 or Older](age-distribution-13028.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13028>
+- [Age Distribution in ZIP Code 13029 (Brewerton, NY): 18.1% Are 65 or Older](age-distribution-13029.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13029>
+- [Age Distribution in ZIP Code 13030 (Bridgeport, NY): 22.2% Are 65 or Older](age-distribution-13030.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13030>
+- [Age Distribution in ZIP Code 13031 (Camillus, NY): 23.1% Are 65 or Older](age-distribution-13031.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13031>
+- [Age Distribution in ZIP Code 13032 (Canastota, NY): 21.8% Are 65 or Older](age-distribution-13032.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13032>
+- [Age Distribution in ZIP Code 13033 (Cato, NY): 14.8% Are 65 or Older](age-distribution-13033.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13033>
+- [Age Distribution in ZIP Code 13034 (Cayuga, NY): 20.7% Are 65 or Older](age-distribution-13034.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13034>
+- [Age Distribution in ZIP Code 13035 (Cazenovia, NY): 21.6% Are 65 or Older](age-distribution-13035.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13035>
+- [Age Distribution in ZIP Code 13036 (Central Square, NY): 16.8% Are 65 or Older](age-distribution-13036.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13036>
+- [Age Distribution in ZIP Code 13037 (Chittenango, NY): 18.5% Are 65 or Older](age-distribution-13037.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13037>
+- [Age Distribution in ZIP Code 13039 (Cicero, NY): 16.3% Are 65 or Older](age-distribution-13039.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13039>
+- [Age Distribution in ZIP Code 13040 (Cincinnatus, NY): 16.8% Are 65 or Older](age-distribution-13040.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13040>
+- [Age Distribution in ZIP Code 13041 (Clay, NY): 17.6% Are 65 or Older](age-distribution-13041.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13041>
+- [Age Distribution in ZIP Code 13042 (Cleveland, NY): 29.3% Are 65 or Older](age-distribution-13042.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13042>
+- [Age Distribution in ZIP Code 13044 (Constantia, NY): 19.4% Are 65 or Older](age-distribution-13044.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13044>
+- [Age Distribution in ZIP Code 13045 (Cortland, NY): 14.6% Are 65 or Older](age-distribution-13045.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13045>
+- [Age Distribution in ZIP Code 13052 (De Ruyter, NY): 20.6% Are 65 or Older](age-distribution-13052.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13052>
+- [Age Distribution in ZIP Code 13053 (Dryden, NY): 19.1% Are 65 or Older](age-distribution-13053.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13053>
+- [Age Distribution in ZIP Code 13054 (Durhamville, NY): 20.8% Are 65 or Older](age-distribution-13054.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13054>
+- [Age Distribution in ZIP Code 13057 (East Syracuse, NY): 20.0% Are 65 or Older](age-distribution-13057.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13057>
+- [Age Distribution in ZIP Code 13060 (Elbridge, NY): 19.6% Are 65 or Older](age-distribution-13060.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13060>
+- [Age Distribution in ZIP Code 13061 (Erieville, NY): 28.4% Are 65 or Older](age-distribution-13061.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13061>
+- [Age Distribution in ZIP Code 13063 (Fabius, NY): 29.7% Are 65 or Older](age-distribution-13063.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13063>
+- [Age Distribution in ZIP Code 13066 (Fayetteville, NY): 24.8% Are 65 or Older](age-distribution-13066.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13066>
+- [Age Distribution in ZIP Code 13068 (Freeville, NY): 17.5% Are 65 or Older](age-distribution-13068.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13068>
+- [Age Distribution in ZIP Code 13069 (Fulton, NY): 16.8% Are 65 or Older](age-distribution-13069.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13069>
+- [Age Distribution in ZIP Code 13071 (Genoa, NY): 18.0% Are 65 or Older](age-distribution-13071.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13071>
+- [Age Distribution in ZIP Code 13072 (Georgetown, NY): 22.0% Are 65 or Older](age-distribution-13072.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13072>
+- [Age Distribution in ZIP Code 13073 (Groton, NY): 20.2% Are 65 or Older](age-distribution-13073.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13073>
+- [Age Distribution in ZIP Code 13074 (Hannibal, NY): 18.5% Are 65 or Older](age-distribution-13074.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13074>
+- [Age Distribution in ZIP Code 13076 (Hastings, NY): 6.3% Are 65 or Older](age-distribution-13076.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13076>
+- [Age Distribution in ZIP Code 13077 (Homer, NY): 23.1% Are 65 or Older](age-distribution-13077.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13077>
+- [Age Distribution in ZIP Code 13078 (Jamesville, NY): 22.2% Are 65 or Older](age-distribution-13078.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13078>
+- [Age Distribution in ZIP Code 13080 (Jordan, NY): 23.9% Are 65 or Older](age-distribution-13080.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13080>
+- [Age Distribution in ZIP Code 13081 (King Ferry, NY): 23.5% Are 65 or Older](age-distribution-13081.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13081>
+- [Age Distribution in ZIP Code 13082 (Kirkville, NY): 22.0% Are 65 or Older](age-distribution-13082.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13082>
+- [Age Distribution in ZIP Code 13083 (Lacona, NY): 16.9% Are 65 or Older](age-distribution-13083.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13083>
+- [Age Distribution in ZIP Code 13084 (La Fayette, NY): 23.8% Are 65 or Older](age-distribution-13084.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13084>
+- [Age Distribution in ZIP Code 13088 (Liverpool, NY): 22.4% Are 65 or Older](age-distribution-13088.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13088>
+- [Age Distribution in ZIP Code 13090 (Liverpool, NY): 17.2% Are 65 or Older](age-distribution-13090.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13090>
+- [Age Distribution in ZIP Code 13092 (Locke, NY): 13.9% Are 65 or Older](age-distribution-13092.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13092>
+- [Age Distribution in ZIP Code 13101 (Mc Graw, NY): 25.7% Are 65 or Older](age-distribution-13101.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13101>
+- [Age Distribution in ZIP Code 13104 (Manlius, NY): 20.5% Are 65 or Older](age-distribution-13104.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13104>
+- [Age Distribution in ZIP Code 13108 (Marcellus, NY): 28.3% Are 65 or Older](age-distribution-13108.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13108>
+- [Age Distribution in ZIP Code 13110 (Marietta, NY): 26.7% Are 65 or Older](age-distribution-13110.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13110>
+- [Age Distribution in ZIP Code 13111 (Martville, NY): 15.9% Are 65 or Older](age-distribution-13111.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13111>
+- [Age Distribution in ZIP Code 13112 (Memphis, NY): 16.8% Are 65 or Older](age-distribution-13112.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13112>
+- [Age Distribution in ZIP Code 13114 (Mexico, NY): 21.7% Are 65 or Older](age-distribution-13114.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13114>
+- [Age Distribution in ZIP Code 13116 (Minoa, NY): 23.5% Are 65 or Older](age-distribution-13116.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13116>
+- [Age Distribution in ZIP Code 13118 (Moravia, NY): 18.6% Are 65 or Older](age-distribution-13118.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13118>
+- [Age Distribution in ZIP Code 13120 (Nedrow, NY): 24.4% Are 65 or Older](age-distribution-13120.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13120>
+- [Age Distribution in ZIP Code 13122 (New Woodstock, NY): 24.6% Are 65 or Older](age-distribution-13122.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13122>
+- [Age Distribution in ZIP Code 13126 (Oswego, NY): 17.4% Are 65 or Older](age-distribution-13126.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13126>
+- [Age Distribution in ZIP Code 13131 (Parish, NY): 19.3% Are 65 or Older](age-distribution-13131.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13131>
+- [Age Distribution in ZIP Code 13132 (Pennellville, NY): 25.8% Are 65 or Older](age-distribution-13132.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13132>
+- [Age Distribution in ZIP Code 13135 (Phoenix, NY): 15.7% Are 65 or Older](age-distribution-13135.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13135>
+- [Age Distribution in ZIP Code 13140 (Port Byron, NY): 21.1% Are 65 or Older](age-distribution-13140.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13140>
+- [Age Distribution in ZIP Code 13141 (Preble, NY): 21.8% Are 65 or Older](age-distribution-13141.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13141>
+- [Age Distribution in ZIP Code 13142 (Pulaski, NY): 23.1% Are 65 or Older](age-distribution-13142.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13142>
+- [Age Distribution in ZIP Code 13143 (Red Creek, NY): 15.5% Are 65 or Older](age-distribution-13143.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13143>
+- [Age Distribution in ZIP Code 13144 (Richland, NY): 18.2% Are 65 or Older](age-distribution-13144.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13144>
+- [Age Distribution in ZIP Code 13145 (Sandy Creek, NY): 22.2% Are 65 or Older](age-distribution-13145.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13145>
+- [Age Distribution in ZIP Code 13146 (Savannah, NY): 18.1% Are 65 or Older](age-distribution-13146.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13146>
+- [Age Distribution in ZIP Code 13147 (Scipio Center, NY): 16.9% Are 65 or Older](age-distribution-13147.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13147>
+- [Age Distribution in ZIP Code 13148 (Seneca Falls, NY): 20.6% Are 65 or Older](age-distribution-13148.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13148>
+- [Age Distribution in ZIP Code 13152 (Skaneateles, NY): 29.0% Are 65 or Older](age-distribution-13152.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13152>
+- [Age Distribution in ZIP Code 13155 (South Otselic, NY): 18.8% Are 65 or Older](age-distribution-13155.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13155>
+- [Age Distribution in ZIP Code 13156 (Sterling, NY): 32.7% Are 65 or Older](age-distribution-13156.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13156>
+- [Age Distribution in ZIP Code 13157 (Sylvan Beach, NY): 24.6% Are 65 or Older](age-distribution-13157.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13157>
+- [Age Distribution in ZIP Code 13158 (Truxton, NY): 15.7% Are 65 or Older](age-distribution-13158.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13158>
+- [Age Distribution in ZIP Code 13159 (Tully, NY): 20.8% Are 65 or Older](age-distribution-13159.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13159>
+- [Age Distribution in ZIP Code 13160 (Union Springs, NY): 20.5% Are 65 or Older](age-distribution-13160.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13160>
+- [Age Distribution in ZIP Code 13164 (Warners, NY): 11.9% Are 65 or Older](age-distribution-13164.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13164>
+- [Age Distribution in ZIP Code 13165 (Waterloo, NY): 26.3% Are 65 or Older](age-distribution-13165.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13165>
+- [Age Distribution in ZIP Code 13166 (Weedsport, NY): 18.1% Are 65 or Older](age-distribution-13166.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13166>
+- [Age Distribution in ZIP Code 13167 (West Monroe, NY): 18.2% Are 65 or Older](age-distribution-13167.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13167>
+- [Age Distribution in ZIP Code 13202 (Syracuse, NY): 5.5% Are 65 or Older](age-distribution-13202.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13202>
+- [Age Distribution in ZIP Code 13203 (Syracuse, NY): 18.4% Are 65 or Older](age-distribution-13203.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13203>
+- [Age Distribution in ZIP Code 13204 (Syracuse, NY): 9.1% Are 65 or Older](age-distribution-13204.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13204>
+- [Age Distribution in ZIP Code 13205 (Syracuse, NY): 24.4% Are 65 or Older](age-distribution-13205.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13205>
+- [Age Distribution in ZIP Code 13206 (Syracuse, NY): 17.2% Are 65 or Older](age-distribution-13206.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13206>
+- [Age Distribution in ZIP Code 13207 (Syracuse, NY): 20.0% Are 65 or Older](age-distribution-13207.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13207>
+- [Age Distribution in ZIP Code 13208 (Syracuse, NY): 11.3% Are 65 or Older](age-distribution-13208.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13208>
+- [Age Distribution in ZIP Code 13209 (Syracuse, NY): 22.3% Are 65 or Older](age-distribution-13209.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13209>
+- [Age Distribution in ZIP Code 13210 (Syracuse, NY): 10.4% Are 65 or Older](age-distribution-13210.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13210>
+- [Age Distribution in ZIP Code 13211 (Syracuse, NY): 13.1% Are 65 or Older](age-distribution-13211.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13211>
+- [Age Distribution in ZIP Code 13212 (Syracuse, NY): 23.0% Are 65 or Older](age-distribution-13212.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13212>
+- [Age Distribution in ZIP Code 13214 (Syracuse, NY): 23.0% Are 65 or Older](age-distribution-13214.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13214>
+- [Age Distribution in ZIP Code 13215 (Syracuse, NY): 23.7% Are 65 or Older](age-distribution-13215.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13215>
+- [Age Distribution in ZIP Code 13219 (Syracuse, NY): 21.9% Are 65 or Older](age-distribution-13219.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13219>
+- [Age Distribution in ZIP Code 13224 (Syracuse, NY): 21.2% Are 65 or Older](age-distribution-13224.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13224>
+- [Age Distribution in ZIP Code 13244 (Syracuse, NY): 0.0% Are 65 or Older](age-distribution-13244.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13244>
+- [Age Distribution in ZIP Code 13302 (Altmar, NY): 20.5% Are 65 or Older](age-distribution-13302.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13302>
+- [Age Distribution in ZIP Code 13303 (Ava, NY): 23.3% Are 65 or Older](age-distribution-13303.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13303>
+- [Age Distribution in ZIP Code 13304 (Barneveld, NY): 16.0% Are 65 or Older](age-distribution-13304.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13304>
+- [Age Distribution in ZIP Code 13308 (Blossvale, NY): 19.0% Are 65 or Older](age-distribution-13308.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13308>
+- [Age Distribution in ZIP Code 13309 (Boonville, NY): 19.9% Are 65 or Older](age-distribution-13309.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13309>
+- [Age Distribution in ZIP Code 13310 (Bouckville, NY): 16.2% Are 65 or Older](age-distribution-13310.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13310>
+- [Age Distribution in ZIP Code 13313 (Bridgewater, NY): 13.7% Are 65 or Older](age-distribution-13313.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13313>
+- [Age Distribution in ZIP Code 13315 (Burlington Flats, NY)](age-distribution-13315.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13315>
+- [Age Distribution in ZIP Code 13316 (Camden, NY): 24.4% Are 65 or Older](age-distribution-13316.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13316>
+- [Age Distribution in ZIP Code 13317 (Canajoharie, NY): 12.8% Are 65 or Older](age-distribution-13317.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13317>
+- [Age Distribution in ZIP Code 13318 (Cassville, NY): 15.8% Are 65 or Older](age-distribution-13318.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13318>
+- [Age Distribution in ZIP Code 13320 (Cherry Valley, NY): 23.4% Are 65 or Older](age-distribution-13320.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13320>
+- [Age Distribution in ZIP Code 13321 (Clark Mills, NY): 26.7% Are 65 or Older](age-distribution-13321.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13321>
+- [Age Distribution in ZIP Code 13322 (Clayville, NY): 23.8% Are 65 or Older](age-distribution-13322.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13322>
+- [Age Distribution in ZIP Code 13323 (Clinton, NY): 23.7% Are 65 or Older](age-distribution-13323.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13323>
+- [Age Distribution in ZIP Code 13324 (Cold Brook, NY): 25.6% Are 65 or Older](age-distribution-13324.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13324>
+- [Age Distribution in ZIP Code 13325 (Constableville, NY): 25.3% Are 65 or Older](age-distribution-13325.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13325>
+- [Age Distribution in ZIP Code 13326 (Cooperstown, NY): 32.8% Are 65 or Older](age-distribution-13326.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13326>
+- [Age Distribution in ZIP Code 13327 (Croghan, NY): 19.0% Are 65 or Older](age-distribution-13327.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13327>
+- [Age Distribution in ZIP Code 13328 (Deansboro, NY): 14.4% Are 65 or Older](age-distribution-13328.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13328>
+- [Age Distribution in ZIP Code 13329 (Dolgeville, NY): 25.6% Are 65 or Older](age-distribution-13329.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13329>
+- [Age Distribution in ZIP Code 13332 (Earlville, NY): 14.3% Are 65 or Older](age-distribution-13332.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13332>
+- [Age Distribution in ZIP Code 13334 (Eaton, NY): 24.0% Are 65 or Older](age-distribution-13334.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13334>
+- [Age Distribution in ZIP Code 13335 (Edmeston, NY): 20.6% Are 65 or Older](age-distribution-13335.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13335>
+- [Age Distribution in ZIP Code 13337 (Fly Creek, NY): 37.4% Are 65 or Older](age-distribution-13337.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13337>
+- [Age Distribution in ZIP Code 13338 (Forestport, NY): 33.0% Are 65 or Older](age-distribution-13338.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13338>
+- [Age Distribution in ZIP Code 13339 (Fort Plain, NY): 20.1% Are 65 or Older](age-distribution-13339.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13339>
+- [Age Distribution in ZIP Code 13340 (Frankfort, NY): 21.5% Are 65 or Older](age-distribution-13340.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13340>
+- [Age Distribution in ZIP Code 13343 (Glenfield, NY): 25.8% Are 65 or Older](age-distribution-13343.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13343>
+- [Age Distribution in ZIP Code 13346 (Hamilton, NY): 15.6% Are 65 or Older](age-distribution-13346.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13346>
+- [Age Distribution in ZIP Code 13348 (Hartwick, NY): 16.5% Are 65 or Older](age-distribution-13348.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13348>
+- [Age Distribution in ZIP Code 13350 (Herkimer, NY): 21.5% Are 65 or Older](age-distribution-13350.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13350>
+- [Age Distribution in ZIP Code 13354 (Holland Patent, NY): 18.6% Are 65 or Older](age-distribution-13354.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13354>
+- [Age Distribution in ZIP Code 13355 (Hubbardsville, NY): 16.9% Are 65 or Older](age-distribution-13355.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13355>
+- [Age Distribution in ZIP Code 13357 (Ilion, NY): 24.4% Are 65 or Older](age-distribution-13357.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13357>
+- [Age Distribution in ZIP Code 13361 (Jordanville, NY): 13.1% Are 65 or Older](age-distribution-13361.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13361>
+- [Age Distribution in ZIP Code 13363 (Lee Center, NY): 20.7% Are 65 or Older](age-distribution-13363.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13363>
+- [Age Distribution in ZIP Code 13365 (Little Falls, NY): 19.9% Are 65 or Older](age-distribution-13365.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13365>
+- [Age Distribution in ZIP Code 13367 (Lowville, NY): 20.1% Are 65 or Older](age-distribution-13367.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13367>
+- [Age Distribution in ZIP Code 13368 (Lyons Falls, NY): 29.3% Are 65 or Older](age-distribution-13368.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13368>
+- [Age Distribution in ZIP Code 13402 (Madison, NY): 25.2% Are 65 or Older](age-distribution-13402.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13402>
+- [Age Distribution in ZIP Code 13403 (Marcy, NY): 15.6% Are 65 or Older](age-distribution-13403.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13403>
+- [Age Distribution in ZIP Code 13407 (Mohawk, NY): 23.7% Are 65 or Older](age-distribution-13407.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13407>
+- [Age Distribution in ZIP Code 13408 (Morrisville, NY): 11.5% Are 65 or Older](age-distribution-13408.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13408>
+- [Age Distribution in ZIP Code 13409 (Munnsville, NY): 18.1% Are 65 or Older](age-distribution-13409.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13409>
+- [Age Distribution in ZIP Code 13410 (Nelliston, NY): 32.9% Are 65 or Older](age-distribution-13410.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13410>
+- [Age Distribution in ZIP Code 13411 (New Berlin, NY): 24.5% Are 65 or Older](age-distribution-13411.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13411>
+- [Age Distribution in ZIP Code 13413 (New Hartford, NY): 26.5% Are 65 or Older](age-distribution-13413.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13413>
+- [Age Distribution in ZIP Code 13416 (Newport, NY): 20.8% Are 65 or Older](age-distribution-13416.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13416>
+- [Age Distribution in ZIP Code 13417 (New York Mills, NY): 23.6% Are 65 or Older](age-distribution-13417.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13417>
+- [Age Distribution in ZIP Code 13420 (Old Forge, NY): 35.3% Are 65 or Older](age-distribution-13420.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13420>
+- [Age Distribution in ZIP Code 13421 (Oneida, NY): 21.7% Are 65 or Older](age-distribution-13421.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13421>
+- [Age Distribution in ZIP Code 13424 (Oriskany, NY): 18.8% Are 65 or Older](age-distribution-13424.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13424>
+- [Age Distribution in ZIP Code 13425 (Oriskany Falls, NY): 15.8% Are 65 or Older](age-distribution-13425.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13425>
+- [Age Distribution in ZIP Code 13428 (Palatine Bridge, NY)](age-distribution-13428.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13428>
+- [Age Distribution in ZIP Code 13431 (Poland, NY): 18.1% Are 65 or Older](age-distribution-13431.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13431>
+- [Age Distribution in ZIP Code 13433 (Port Leyden, NY): 21.1% Are 65 or Older](age-distribution-13433.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13433>
+- [Age Distribution in ZIP Code 13438 (Remsen, NY): 23.4% Are 65 or Older](age-distribution-13438.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13438>
+- [Age Distribution in ZIP Code 13439 (Richfield Springs, NY)](age-distribution-13439.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13439>
+- [Age Distribution in ZIP Code 13440 (Rome, NY): 20.3% Are 65 or Older](age-distribution-13440.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13440>
+- [Age Distribution in ZIP Code 13452 (Saint Johnsville, NY)](age-distribution-13452.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13452>
+- [Age Distribution in ZIP Code 13454 (Salisbury Center, NY)](age-distribution-13454.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13454>
+- [Age Distribution in ZIP Code 13456 (Sauquoit, NY): 17.8% Are 65 or Older](age-distribution-13456.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13456>
+- [Age Distribution in ZIP Code 13459 (Sharon Springs, NY): 17.7% Are 65 or Older](age-distribution-13459.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13459>
+- [Age Distribution in ZIP Code 13460 (Sherburne, NY): 17.8% Are 65 or Older](age-distribution-13460.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13460>
+- [Age Distribution in ZIP Code 13461 (Sherrill, NY): 27.0% Are 65 or Older](age-distribution-13461.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13461>
+- [Age Distribution in ZIP Code 13464 (Smyrna, NY): 21.0% Are 65 or Older](age-distribution-13464.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13464>
+- [Age Distribution in ZIP Code 13469 (Stittville, NY): 18.8% Are 65 or Older](age-distribution-13469.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13469>
+- [Age Distribution in ZIP Code 13470 (Stratford, NY): 22.0% Are 65 or Older](age-distribution-13470.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13470>
+- [Age Distribution in ZIP Code 13471 (Taberg, NY): 20.1% Are 65 or Older](age-distribution-13471.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13471>
+- [Age Distribution in ZIP Code 13473 (Turin, NY): 23.7% Are 65 or Older](age-distribution-13473.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13473>
+- [Age Distribution in ZIP Code 13476 (Vernon, NY): 20.7% Are 65 or Older](age-distribution-13476.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13476>
+- [Age Distribution in ZIP Code 13477 (Vernon Center, NY): 10.9% Are 65 or Older](age-distribution-13477.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13477>
+- [Age Distribution in ZIP Code 13478 (Verona, NY): 19.3% Are 65 or Older](age-distribution-13478.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13478>
+- [Age Distribution in ZIP Code 13480 (Waterville, NY): 19.6% Are 65 or Older](age-distribution-13480.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13480>
+- [Age Distribution in ZIP Code 13485 (West Edmeston, NY): 13.7% Are 65 or Older](age-distribution-13485.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13485>
+- [Age Distribution in ZIP Code 13486 (Westernville, NY): 24.9% Are 65 or Older](age-distribution-13486.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13486>
+- [Age Distribution in ZIP Code 13489 (West Leyden, NY): 11.8% Are 65 or Older](age-distribution-13489.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13489>
+- [Age Distribution in ZIP Code 13490 (Westmoreland, NY): 19.4% Are 65 or Older](age-distribution-13490.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13490>
+- [Age Distribution in ZIP Code 13491 (West Winfield, NY): 18.1% Are 65 or Older](age-distribution-13491.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13491>
+- [Age Distribution in ZIP Code 13492 (Whitesboro, NY): 22.2% Are 65 or Older](age-distribution-13492.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13492>
+- [Age Distribution in ZIP Code 13493 (Williamstown, NY): 8.9% Are 65 or Older](age-distribution-13493.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13493>
+- [Age Distribution in ZIP Code 13495 (Yorkville, NY): 20.7% Are 65 or Older](age-distribution-13495.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13495>
+- [Age Distribution in ZIP Code 13501 (Utica, NY): 16.3% Are 65 or Older](age-distribution-13501.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13501>
+- [Age Distribution in ZIP Code 13502 (Utica, NY): 16.6% Are 65 or Older](age-distribution-13502.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13502>
+- [Age Distribution in ZIP Code 13601 (Watertown, NY): 15.6% Are 65 or Older](age-distribution-13601.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13601>
+- [Age Distribution in ZIP Code 13602 (Fort Drum, NY): 0.0% Are 65 or Older](age-distribution-13602.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13602>
+- [Age Distribution in ZIP Code 13603 (Watertown, NY): 0.1% Are 65 or Older](age-distribution-13603.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13603>
+- [Age Distribution in ZIP Code 13605 (Adams, NY): 17.1% Are 65 or Older](age-distribution-13605.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13605>
+- [Age Distribution in ZIP Code 13606 (Adams Center, NY): 13.1% Are 65 or Older](age-distribution-13606.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13606>
+- [Age Distribution in ZIP Code 13607 (Alexandria Bay, NY): 36.8% Are 65 or Older](age-distribution-13607.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13607>
+- [Age Distribution in ZIP Code 13608 (Antwerp, NY): 15.8% Are 65 or Older](age-distribution-13608.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13608>
+- [Age Distribution in ZIP Code 13612 (Black River, NY): 12.9% Are 65 or Older](age-distribution-13612.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13612>
+- [Age Distribution in ZIP Code 13613 (Brasher Falls, NY): 19.3% Are 65 or Older](age-distribution-13613.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13613>
+- [Age Distribution in ZIP Code 13615 (Brownville, NY): 20.0% Are 65 or Older](age-distribution-13615.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13615>
+- [Age Distribution in ZIP Code 13616 (Calcium, NY): 14.9% Are 65 or Older](age-distribution-13616.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13616>
+- [Age Distribution in ZIP Code 13617 (Canton, NY): 14.2% Are 65 or Older](age-distribution-13617.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13617>
+- [Age Distribution in ZIP Code 13618 (Cape Vincent, NY): 35.8% Are 65 or Older](age-distribution-13618.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13618>
+- [Age Distribution in ZIP Code 13619 (Carthage, NY): 14.6% Are 65 or Older](age-distribution-13619.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13619>
+- [Age Distribution in ZIP Code 13620 (Castorland, NY): 16.4% Are 65 or Older](age-distribution-13620.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13620>
+- [Age Distribution in ZIP Code 13621 (Chase Mills, NY): 21.7% Are 65 or Older](age-distribution-13621.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13621>
+- [Age Distribution in ZIP Code 13622 (Chaumont, NY): 28.1% Are 65 or Older](age-distribution-13622.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13622>
+- [Age Distribution in ZIP Code 13624 (Clayton, NY): 22.3% Are 65 or Older](age-distribution-13624.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13624>
+- [Age Distribution in ZIP Code 13625 (Colton, NY): 24.1% Are 65 or Older](age-distribution-13625.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13625>
+- [Age Distribution in ZIP Code 13626 (Copenhagen, NY): 18.3% Are 65 or Older](age-distribution-13626.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13626>
+- [Age Distribution in ZIP Code 13630 (De Kalb Junction, NY)](age-distribution-13630.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13630>
+- [Age Distribution in ZIP Code 13634 (Dexter, NY): 25.2% Are 65 or Older](age-distribution-13634.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13634>
+- [Age Distribution in ZIP Code 13635 (Edwards, NY): 14.8% Are 65 or Older](age-distribution-13635.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13635>
+- [Age Distribution in ZIP Code 13637 (Evans Mills, NY): 7.3% Are 65 or Older](age-distribution-13637.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13637>
+- [Age Distribution in ZIP Code 13642 (Gouverneur, NY): 18.9% Are 65 or Older](age-distribution-13642.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13642>
+- [Age Distribution in ZIP Code 13646 (Hammond, NY): 15.8% Are 65 or Older](age-distribution-13646.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13646>
+- [Age Distribution in ZIP Code 13648 (Harrisville, NY): 23.0% Are 65 or Older](age-distribution-13648.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13648>
+- [Age Distribution in ZIP Code 13650 (Henderson, NY): 42.2% Are 65 or Older](age-distribution-13650.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13650>
+- [Age Distribution in ZIP Code 13652 (Hermon, NY): 12.8% Are 65 or Older](age-distribution-13652.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13652>
+- [Age Distribution in ZIP Code 13654 (Heuvelton, NY): 18.8% Are 65 or Older](age-distribution-13654.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13654>
+- [Age Distribution in ZIP Code 13655 (Hogansburg, NY): 14.1% Are 65 or Older](age-distribution-13655.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13655>
+- [Age Distribution in ZIP Code 13656 (La Fargeville, NY): 14.6% Are 65 or Older](age-distribution-13656.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13656>
+- [Age Distribution in ZIP Code 13658 (Lisbon, NY): 27.5% Are 65 or Older](age-distribution-13658.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13658>
+- [Age Distribution in ZIP Code 13660 (Madrid, NY): 16.1% Are 65 or Older](age-distribution-13660.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13660>
+- [Age Distribution in ZIP Code 13661 (Mannsville, NY): 13.3% Are 65 or Older](age-distribution-13661.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13661>
+- [Age Distribution in ZIP Code 13662 (Massena, NY): 22.3% Are 65 or Older](age-distribution-13662.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13662>
+- [Age Distribution in ZIP Code 13667 (Norfolk, NY): 17.3% Are 65 or Older](age-distribution-13667.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13667>
+- [Age Distribution in ZIP Code 13668 (Norwood, NY): 20.0% Are 65 or Older](age-distribution-13668.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13668>
+- [Age Distribution in ZIP Code 13669 (Ogdensburg, NY): 18.1% Are 65 or Older](age-distribution-13669.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13669>
+- [Age Distribution in ZIP Code 13673 (Philadelphia, NY): 14.4% Are 65 or Older](age-distribution-13673.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13673>
+- [Age Distribution in ZIP Code 13676 (Potsdam, NY): 17.5% Are 65 or Older](age-distribution-13676.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13676>
+- [Age Distribution in ZIP Code 13679 (Redwood, NY): 19.7% Are 65 or Older](age-distribution-13679.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13679>
+- [Age Distribution in ZIP Code 13680 (Rensselaer Falls, NY)](age-distribution-13680.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13680>
+- [Age Distribution in ZIP Code 13681 (Richville, NY): 31.4% Are 65 or Older](age-distribution-13681.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13681>
+- [Age Distribution in ZIP Code 13682 (Rodman, NY): 15.6% Are 65 or Older](age-distribution-13682.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13682>
+- [Age Distribution in ZIP Code 13684 (Russell, NY): 21.9% Are 65 or Older](age-distribution-13684.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13684>
+- [Age Distribution in ZIP Code 13685 (Sackets Harbor, NY): 26.4% Are 65 or Older](age-distribution-13685.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13685>
+- [Age Distribution in ZIP Code 13690 (Star Lake, NY): 21.9% Are 65 or Older](age-distribution-13690.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13690>
+- [Age Distribution in ZIP Code 13691 (Theresa, NY): 11.7% Are 65 or Older](age-distribution-13691.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13691>
+- [Age Distribution in ZIP Code 13694 (Waddington, NY): 24.5% Are 65 or Older](age-distribution-13694.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13694>
+- [Age Distribution in ZIP Code 13697 (Winthrop, NY): 28.6% Are 65 or Older](age-distribution-13697.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13697>
+- [Age Distribution in ZIP Code 13699 (Potsdam, NY): 0.0% Are 65 or Older](age-distribution-13699.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13699>
+- [Age Distribution in ZIP Code 13730 (Afton, NY): 24.5% Are 65 or Older](age-distribution-13730.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13730>
+- [Age Distribution in ZIP Code 13731 (Andes, NY): 33.1% Are 65 or Older](age-distribution-13731.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13731>
+- [Age Distribution in ZIP Code 13732 (Apalachin, NY): 22.3% Are 65 or Older](age-distribution-13732.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13732>
+- [Age Distribution in ZIP Code 13733 (Bainbridge, NY): 21.3% Are 65 or Older](age-distribution-13733.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13733>
+- [Age Distribution in ZIP Code 13734 (Barton, NY): 16.2% Are 65 or Older](age-distribution-13734.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13734>
+- [Age Distribution in ZIP Code 13736 (Berkshire, NY): 19.1% Are 65 or Older](age-distribution-13736.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13736>
+- [Age Distribution in ZIP Code 13739 (Bloomville, NY): 19.6% Are 65 or Older](age-distribution-13739.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13739>
+- [Age Distribution in ZIP Code 13740 (Bovina Center, NY): 32.4% Are 65 or Older](age-distribution-13740.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13740>
+- [Age Distribution in ZIP Code 13743 (Candor, NY): 21.5% Are 65 or Older](age-distribution-13743.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13743>
+- [Age Distribution in ZIP Code 13744 (Castle Creek, NY): 10.3% Are 65 or Older](age-distribution-13744.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13744>
+- [Age Distribution in ZIP Code 13746 (Chenango Forks, NY): 27.7% Are 65 or Older](age-distribution-13746.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13746>
+- [Age Distribution in ZIP Code 13748 (Conklin, NY): 22.2% Are 65 or Older](age-distribution-13748.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13748>
+- [Age Distribution in ZIP Code 13750 (Davenport, NY): 20.4% Are 65 or Older](age-distribution-13750.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13750>
+- [Age Distribution in ZIP Code 13752 (Delancey, NY): 18.2% Are 65 or Older](age-distribution-13752.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13752>
+- [Age Distribution in ZIP Code 13753 (Delhi, NY): 20.8% Are 65 or Older](age-distribution-13753.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13753>
+- [Age Distribution in ZIP Code 13754 (Deposit, NY): 29.0% Are 65 or Older](age-distribution-13754.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13754>
+- [Age Distribution in ZIP Code 13755 (Downsville, NY): 25.0% Are 65 or Older](age-distribution-13755.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13755>
+- [Age Distribution in ZIP Code 13756 (East Branch, NY): 31.0% Are 65 or Older](age-distribution-13756.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13756>
+- [Age Distribution in ZIP Code 13757 (East Meredith, NY): 30.1% Are 65 or Older](age-distribution-13757.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13757>
+- [Age Distribution in ZIP Code 13760 (Endicott, NY): 22.0% Are 65 or Older](age-distribution-13760.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13760>
+- [Age Distribution in ZIP Code 13775 (Franklin, NY): 21.9% Are 65 or Older](age-distribution-13775.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13775>
+- [Age Distribution in ZIP Code 13777 (Glen Aubrey, NY): 16.2% Are 65 or Older](age-distribution-13777.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13777>
+- [Age Distribution in ZIP Code 13778 (Greene, NY): 18.7% Are 65 or Older](age-distribution-13778.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13778>
+- [Age Distribution in ZIP Code 13780 (Guilford, NY): 11.7% Are 65 or Older](age-distribution-13780.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13780>
+- [Age Distribution in ZIP Code 13782 (Hamden, NY): 35.7% Are 65 or Older](age-distribution-13782.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13782>
+- [Age Distribution in ZIP Code 13783 (Hancock, NY): 33.6% Are 65 or Older](age-distribution-13783.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13783>
+- [Age Distribution in ZIP Code 13787 (Harpursville, NY): 23.2% Are 65 or Older](age-distribution-13787.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13787>
+- [Age Distribution in ZIP Code 13788 (Hobart, NY): 23.8% Are 65 or Older](age-distribution-13788.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13788>
+- [Age Distribution in ZIP Code 13790 (Johnson City, NY): 24.2% Are 65 or Older](age-distribution-13790.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13790>
+- [Age Distribution in ZIP Code 13795 (Kirkwood, NY): 17.3% Are 65 or Older](age-distribution-13795.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13795>
+- [Age Distribution in ZIP Code 13796 (Laurens, NY): 16.0% Are 65 or Older](age-distribution-13796.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13796>
+- [Age Distribution in ZIP Code 13797 (Lisle, NY): 18.6% Are 65 or Older](age-distribution-13797.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13797>
+- [Age Distribution in ZIP Code 13801 (Mc Donough, NY): 20.3% Are 65 or Older](age-distribution-13801.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13801>
+- [Age Distribution in ZIP Code 13802 (Maine, NY): 11.8% Are 65 or Older](age-distribution-13802.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13802>
+- [Age Distribution in ZIP Code 13803 (Marathon, NY): 16.4% Are 65 or Older](age-distribution-13803.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13803>
+- [Age Distribution in ZIP Code 13807 (Milford, NY): 19.4% Are 65 or Older](age-distribution-13807.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13807>
+- [Age Distribution in ZIP Code 13808 (Morris, NY): 22.1% Are 65 or Older](age-distribution-13808.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13808>
+- [Age Distribution in ZIP Code 13809 (Mount Upton, NY): 19.9% Are 65 or Older](age-distribution-13809.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13809>
+- [Age Distribution in ZIP Code 13810 (Mount Vision, NY): 39.2% Are 65 or Older](age-distribution-13810.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13810>
+- [Age Distribution in ZIP Code 13811 (Newark Valley, NY): 20.5% Are 65 or Older](age-distribution-13811.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13811>
+- [Age Distribution in ZIP Code 13812 (Nichols, NY): 17.8% Are 65 or Older](age-distribution-13812.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13812>
+- [Age Distribution in ZIP Code 13813 (Nineveh, NY): 16.3% Are 65 or Older](age-distribution-13813.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13813>
+- [Age Distribution in ZIP Code 13815 (Norwich, NY): 24.5% Are 65 or Older](age-distribution-13815.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13815>
+- [Age Distribution in ZIP Code 13820 (Oneonta, NY): 18.7% Are 65 or Older](age-distribution-13820.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13820>
+- [Age Distribution in ZIP Code 13825 (Otego, NY): 29.4% Are 65 or Older](age-distribution-13825.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13825>
+- [Age Distribution in ZIP Code 13827 (Owego, NY): 22.9% Are 65 or Older](age-distribution-13827.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13827>
+- [Age Distribution in ZIP Code 13830 (Oxford, NY): 28.5% Are 65 or Older](age-distribution-13830.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13830>
+- [Age Distribution in ZIP Code 13833 (Port Crane, NY): 15.4% Are 65 or Older](age-distribution-13833.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13833>
+- [Age Distribution in ZIP Code 13835 (Richford, NY): 25.4% Are 65 or Older](age-distribution-13835.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13835>
+- [Age Distribution in ZIP Code 13838 (Sidney, NY): 15.7% Are 65 or Older](age-distribution-13838.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13838>
+- [Age Distribution in ZIP Code 13839 (Sidney Center, NY): 28.8% Are 65 or Older](age-distribution-13839.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13839>
+- [Age Distribution in ZIP Code 13842 (South Kortright, NY)](age-distribution-13842.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13842>
+- [Age Distribution in ZIP Code 13843 (South New Berlin, NY)](age-distribution-13843.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13843>
+- [Age Distribution in ZIP Code 13844 (South Plymouth, NY): 16.8% Are 65 or Older](age-distribution-13844.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13844>
+- [Age Distribution in ZIP Code 13849 (Unadilla, NY): 23.6% Are 65 or Older](age-distribution-13849.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13849>
+- [Age Distribution in ZIP Code 13850 (Vestal, NY): 22.9% Are 65 or Older](age-distribution-13850.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13850>
+- [Age Distribution in ZIP Code 13856 (Walton, NY): 24.6% Are 65 or Older](age-distribution-13856.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13856>
+- [Age Distribution in ZIP Code 13862 (Whitney Point, NY): 18.0% Are 65 or Older](age-distribution-13862.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13862>
+- [Age Distribution in ZIP Code 13864 (Willseyville, NY): 26.2% Are 65 or Older](age-distribution-13864.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13864>
+- [Age Distribution in ZIP Code 13865 (Windsor, NY): 25.2% Are 65 or Older](age-distribution-13865.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13865>
+- [Age Distribution in ZIP Code 13901 (Binghamton, NY): 20.3% Are 65 or Older](age-distribution-13901.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13901>
+- [Age Distribution in ZIP Code 13902 (Binghamton, NY): 0.0% Are 65 or Older](age-distribution-13902.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13902>
+- [Age Distribution in ZIP Code 13903 (Binghamton, NY): 20.3% Are 65 or Older](age-distribution-13903.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13903>
+- [Age Distribution in ZIP Code 13904 (Binghamton, NY): 23.8% Are 65 or Older](age-distribution-13904.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13904>
+- [Age Distribution in ZIP Code 13905 (Binghamton, NY): 17.6% Are 65 or Older](age-distribution-13905.md) — source: <https://www.aptologia.com/us/studies/age-distribution/13905>
+- [Age Distribution in ZIP Code 14001 (Akron, NY): 25.1% Are 65 or Older](age-distribution-14001.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14001>
+- [Age Distribution in ZIP Code 14004 (Alden, NY): 22.3% Are 65 or Older](age-distribution-14004.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14004>
+- [Age Distribution in ZIP Code 14005 (Alexander, NY): 15.5% Are 65 or Older](age-distribution-14005.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14005>
+- [Age Distribution in ZIP Code 14006 (Angola, NY): 23.3% Are 65 or Older](age-distribution-14006.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14006>
+- [Age Distribution in ZIP Code 14008 (Appleton, NY): 16.9% Are 65 or Older](age-distribution-14008.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14008>
+- [Age Distribution in ZIP Code 14009 (Arcade, NY): 24.0% Are 65 or Older](age-distribution-14009.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14009>
+- [Age Distribution in ZIP Code 14011 (Attica, NY): 15.1% Are 65 or Older](age-distribution-14011.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14011>
+- [Age Distribution in ZIP Code 14012 (Barker, NY): 20.9% Are 65 or Older](age-distribution-14012.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14012>
+- [Age Distribution in ZIP Code 14013 (Basom, NY): 17.0% Are 65 or Older](age-distribution-14013.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14013>
+- [Age Distribution in ZIP Code 14020 (Batavia, NY): 21.6% Are 65 or Older](age-distribution-14020.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14020>
+- [Age Distribution in ZIP Code 14024 (Bliss, NY): 12.3% Are 65 or Older](age-distribution-14024.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14024>
+- [Age Distribution in ZIP Code 14025 (Boston, NY): 15.1% Are 65 or Older](age-distribution-14025.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14025>
+- [Age Distribution in ZIP Code 14026 (Bowmansville, NY): 22.9% Are 65 or Older](age-distribution-14026.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14026>
+- [Age Distribution in ZIP Code 14028 (Burt, NY): 32.9% Are 65 or Older](age-distribution-14028.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14028>
+- [Age Distribution in ZIP Code 14030 (Chaffee, NY): 16.4% Are 65 or Older](age-distribution-14030.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14030>
+- [Age Distribution in ZIP Code 14031 (Clarence, NY): 26.8% Are 65 or Older](age-distribution-14031.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14031>
+- [Age Distribution in ZIP Code 14032 (Clarence Center, NY)](age-distribution-14032.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14032>
+- [Age Distribution in ZIP Code 14033 (Colden, NY): 28.9% Are 65 or Older](age-distribution-14033.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14033>
+- [Age Distribution in ZIP Code 14034 (Collins, NY): 21.5% Are 65 or Older](age-distribution-14034.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14034>
+- [Age Distribution in ZIP Code 14036 (Corfu, NY): 23.9% Are 65 or Older](age-distribution-14036.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14036>
+- [Age Distribution in ZIP Code 14037 (Cowlesville, NY): 23.5% Are 65 or Older](age-distribution-14037.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14037>
+- [Age Distribution in ZIP Code 14040 (Darien Center, NY): 22.9% Are 65 or Older](age-distribution-14040.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14040>
+- [Age Distribution in ZIP Code 14042 (Delevan, NY): 22.3% Are 65 or Older](age-distribution-14042.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14042>
+- [Age Distribution in ZIP Code 14043 (Depew, NY): 22.7% Are 65 or Older](age-distribution-14043.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14043>
+- [Age Distribution in ZIP Code 14047 (Derby, NY): 23.6% Are 65 or Older](age-distribution-14047.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14047>
+- [Age Distribution in ZIP Code 14048 (Dunkirk, NY): 21.3% Are 65 or Older](age-distribution-14048.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14048>
+- [Age Distribution in ZIP Code 14051 (East Amherst, NY): 21.2% Are 65 or Older](age-distribution-14051.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14051>
+- [Age Distribution in ZIP Code 14052 (East Aurora, NY): 26.4% Are 65 or Older](age-distribution-14052.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14052>
+- [Age Distribution in ZIP Code 14054 (East Bethany, NY): 14.5% Are 65 or Older](age-distribution-14054.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14054>
+- [Age Distribution in ZIP Code 14055 (East Concord, NY): 35.8% Are 65 or Older](age-distribution-14055.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14055>
+- [Age Distribution in ZIP Code 14057 (Eden, NY): 20.0% Are 65 or Older](age-distribution-14057.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14057>
+- [Age Distribution in ZIP Code 14058 (Elba, NY): 13.0% Are 65 or Older](age-distribution-14058.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14058>
+- [Age Distribution in ZIP Code 14059 (Elma, NY): 23.2% Are 65 or Older](age-distribution-14059.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14059>
+- [Age Distribution in ZIP Code 14062 (Forestville, NY): 18.3% Are 65 or Older](age-distribution-14062.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14062>
+- [Age Distribution in ZIP Code 14063 (Fredonia, NY): 21.5% Are 65 or Older](age-distribution-14063.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14063>
+- [Age Distribution in ZIP Code 14065 (Freedom, NY): 16.6% Are 65 or Older](age-distribution-14065.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14065>
+- [Age Distribution in ZIP Code 14066 (Gainesville, NY): 24.3% Are 65 or Older](age-distribution-14066.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14066>
+- [Age Distribution in ZIP Code 14067 (Gasport, NY): 17.4% Are 65 or Older](age-distribution-14067.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14067>
+- [Age Distribution in ZIP Code 14068 (Getzville, NY): 28.4% Are 65 or Older](age-distribution-14068.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14068>
+- [Age Distribution in ZIP Code 14070 (Gowanda, NY): 21.4% Are 65 or Older](age-distribution-14070.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14070>
+- [Age Distribution in ZIP Code 14072 (Grand Island, NY): 22.3% Are 65 or Older](age-distribution-14072.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14072>
+- [Age Distribution in ZIP Code 14075 (Hamburg, NY): 24.7% Are 65 or Older](age-distribution-14075.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14075>
+- [Age Distribution in ZIP Code 14080 (Holland, NY): 23.2% Are 65 or Older](age-distribution-14080.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14080>
+- [Age Distribution in ZIP Code 14081 (Irving, NY): 26.1% Are 65 or Older](age-distribution-14081.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14081>
+- [Age Distribution in ZIP Code 14085 (Lake View, NY): 15.5% Are 65 or Older](age-distribution-14085.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14085>
+- [Age Distribution in ZIP Code 14086 (Lancaster, NY): 21.3% Are 65 or Older](age-distribution-14086.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14086>
+- [Age Distribution in ZIP Code 14091 (Lawtons, NY): 23.9% Are 65 or Older](age-distribution-14091.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14091>
+- [Age Distribution in ZIP Code 14092 (Lewiston, NY): 29.6% Are 65 or Older](age-distribution-14092.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14092>
+- [Age Distribution in ZIP Code 14094 (Lockport, NY): 18.5% Are 65 or Older](age-distribution-14094.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14094>
+- [Age Distribution in ZIP Code 14098 (Lyndonville, NY): 17.3% Are 65 or Older](age-distribution-14098.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14098>
+- [Age Distribution in ZIP Code 14101 (Machias, NY): 22.3% Are 65 or Older](age-distribution-14101.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14101>
+- [Age Distribution in ZIP Code 14102 (Marilla, NY): 9.9% Are 65 or Older](age-distribution-14102.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14102>
+- [Age Distribution in ZIP Code 14103 (Medina, NY): 20.9% Are 65 or Older](age-distribution-14103.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14103>
+- [Age Distribution in ZIP Code 14105 (Middleport, NY): 22.8% Are 65 or Older](age-distribution-14105.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14105>
+- [Age Distribution in ZIP Code 14108 (Newfane, NY): 18.6% Are 65 or Older](age-distribution-14108.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14108>
+- [Age Distribution in ZIP Code 14109 (Niagara University, NY)](age-distribution-14109.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14109>
+- [Age Distribution in ZIP Code 14111 (North Collins, NY): 16.3% Are 65 or Older](age-distribution-14111.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14111>
+- [Age Distribution in ZIP Code 14113 (North Java, NY): 22.1% Are 65 or Older](age-distribution-14113.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14113>
+- [Age Distribution in ZIP Code 14120 (North Tonawanda, NY)](age-distribution-14120.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14120>
+- [Age Distribution in ZIP Code 14125 (Oakfield, NY): 17.5% Are 65 or Older](age-distribution-14125.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14125>
+- [Age Distribution in ZIP Code 14127 (Orchard Park, NY): 23.4% Are 65 or Older](age-distribution-14127.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14127>
+- [Age Distribution in ZIP Code 14129 (Perrysburg, NY): 22.4% Are 65 or Older](age-distribution-14129.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14129>
+- [Age Distribution in ZIP Code 14131 (Ransomville, NY): 19.2% Are 65 or Older](age-distribution-14131.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14131>
+- [Age Distribution in ZIP Code 14132 (Sanborn, NY): 14.5% Are 65 or Older](age-distribution-14132.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14132>
+- [Age Distribution in ZIP Code 14136 (Silver Creek, NY): 24.8% Are 65 or Older](age-distribution-14136.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14136>
+- [Age Distribution in ZIP Code 14138 (South Dayton, NY): 18.6% Are 65 or Older](age-distribution-14138.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14138>
+- [Age Distribution in ZIP Code 14139 (South Wales, NY): 13.6% Are 65 or Older](age-distribution-14139.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14139>
+- [Age Distribution in ZIP Code 14141 (Springville, NY): 19.5% Are 65 or Older](age-distribution-14141.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14141>
+- [Age Distribution in ZIP Code 14143 (Stafford, NY): 16.3% Are 65 or Older](age-distribution-14143.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14143>
+- [Age Distribution in ZIP Code 14145 (Strykersville, NY): 24.2% Are 65 or Older](age-distribution-14145.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14145>
+- [Age Distribution in ZIP Code 14150 (Tonawanda, NY): 21.3% Are 65 or Older](age-distribution-14150.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14150>
+- [Age Distribution in ZIP Code 14167 (Varysburg, NY): 25.6% Are 65 or Older](age-distribution-14167.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14167>
+- [Age Distribution in ZIP Code 14170 (West Falls, NY): 18.5% Are 65 or Older](age-distribution-14170.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14170>
+- [Age Distribution in ZIP Code 14171 (West Valley, NY): 22.7% Are 65 or Older](age-distribution-14171.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14171>
+- [Age Distribution in ZIP Code 14172 (Wilson, NY): 26.1% Are 65 or Older](age-distribution-14172.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14172>
+- [Age Distribution in ZIP Code 14174 (Youngstown, NY): 27.9% Are 65 or Older](age-distribution-14174.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14174>
+- [Age Distribution in ZIP Code 14201 (Buffalo, NY): 12.4% Are 65 or Older](age-distribution-14201.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14201>
+- [Age Distribution in ZIP Code 14202 (Buffalo, NY): 14.7% Are 65 or Older](age-distribution-14202.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14202>
+- [Age Distribution in ZIP Code 14203 (Buffalo, NY): 10.8% Are 65 or Older](age-distribution-14203.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14203>
+- [Age Distribution in ZIP Code 14204 (Buffalo, NY): 25.6% Are 65 or Older](age-distribution-14204.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14204>
+- [Age Distribution in ZIP Code 14206 (Buffalo, NY): 14.9% Are 65 or Older](age-distribution-14206.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14206>
+- [Age Distribution in ZIP Code 14207 (Buffalo, NY): 8.7% Are 65 or Older](age-distribution-14207.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14207>
+- [Age Distribution in ZIP Code 14208 (Buffalo, NY): 14.3% Are 65 or Older](age-distribution-14208.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14208>
+- [Age Distribution in ZIP Code 14209 (Buffalo, NY): 26.5% Are 65 or Older](age-distribution-14209.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14209>
+- [Age Distribution in ZIP Code 14210 (Buffalo, NY): 19.3% Are 65 or Older](age-distribution-14210.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14210>
+- [Age Distribution in ZIP Code 14211 (Buffalo, NY): 13.9% Are 65 or Older](age-distribution-14211.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14211>
+- [Age Distribution in ZIP Code 14212 (Buffalo, NY): 10.8% Are 65 or Older](age-distribution-14212.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14212>
+- [Age Distribution in ZIP Code 14213 (Buffalo, NY): 9.3% Are 65 or Older](age-distribution-14213.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14213>
+- [Age Distribution in ZIP Code 14214 (Buffalo, NY): 13.1% Are 65 or Older](age-distribution-14214.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14214>
+- [Age Distribution in ZIP Code 14215 (Buffalo, NY): 12.9% Are 65 or Older](age-distribution-14215.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14215>
+- [Age Distribution in ZIP Code 14216 (Buffalo, NY): 16.4% Are 65 or Older](age-distribution-14216.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14216>
+- [Age Distribution in ZIP Code 14217 (Buffalo, NY): 18.6% Are 65 or Older](age-distribution-14217.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14217>
+- [Age Distribution in ZIP Code 14218 (Buffalo, NY): 16.7% Are 65 or Older](age-distribution-14218.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14218>
+- [Age Distribution in ZIP Code 14219 (Buffalo, NY): 22.2% Are 65 or Older](age-distribution-14219.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14219>
+- [Age Distribution in ZIP Code 14220 (Buffalo, NY): 16.7% Are 65 or Older](age-distribution-14220.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14220>
+- [Age Distribution in ZIP Code 14222 (Buffalo, NY): 12.1% Are 65 or Older](age-distribution-14222.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14222>
+- [Age Distribution in ZIP Code 14223 (Buffalo, NY): 19.8% Are 65 or Older](age-distribution-14223.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14223>
+- [Age Distribution in ZIP Code 14224 (Buffalo, NY): 21.3% Are 65 or Older](age-distribution-14224.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14224>
+- [Age Distribution in ZIP Code 14225 (Buffalo, NY): 18.6% Are 65 or Older](age-distribution-14225.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14225>
+- [Age Distribution in ZIP Code 14226 (Buffalo, NY): 18.3% Are 65 or Older](age-distribution-14226.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14226>
+- [Age Distribution in ZIP Code 14227 (Buffalo, NY): 26.9% Are 65 or Older](age-distribution-14227.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14227>
+- [Age Distribution in ZIP Code 14228 (Buffalo, NY): 16.8% Are 65 or Older](age-distribution-14228.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14228>
+- [Age Distribution in ZIP Code 14260 (Buffalo, NY): 0.0% Are 65 or Older](age-distribution-14260.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14260>
+- [Age Distribution in ZIP Code 14261 (Buffalo, NY): 0.0% Are 65 or Older](age-distribution-14261.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14261>
+- [Age Distribution in ZIP Code 14301 (Niagara Falls, NY): 25.5% Are 65 or Older](age-distribution-14301.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14301>
+- [Age Distribution in ZIP Code 14303 (Niagara Falls, NY): 17.6% Are 65 or Older](age-distribution-14303.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14303>
+- [Age Distribution in ZIP Code 14304 (Niagara Falls, NY): 20.7% Are 65 or Older](age-distribution-14304.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14304>
+- [Age Distribution in ZIP Code 14305 (Niagara Falls, NY): 14.8% Are 65 or Older](age-distribution-14305.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14305>
+- [Age Distribution in ZIP Code 14411 (Albion, NY): 19.6% Are 65 or Older](age-distribution-14411.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14411>
+- [Age Distribution in ZIP Code 14414 (Avon, NY): 24.6% Are 65 or Older](age-distribution-14414.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14414>
+- [Age Distribution in ZIP Code 14416 (Bergen, NY): 19.1% Are 65 or Older](age-distribution-14416.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14416>
+- [Age Distribution in ZIP Code 14418 (Branchport, NY): 25.0% Are 65 or Older](age-distribution-14418.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14418>
+- [Age Distribution in ZIP Code 14420 (Brockport, NY): 16.3% Are 65 or Older](age-distribution-14420.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14420>
+- [Age Distribution in ZIP Code 14422 (Byron, NY): 18.5% Are 65 or Older](age-distribution-14422.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14422>
+- [Age Distribution in ZIP Code 14423 (Caledonia, NY): 19.8% Are 65 or Older](age-distribution-14423.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14423>
+- [Age Distribution in ZIP Code 14424 (Canandaigua, NY): 25.3% Are 65 or Older](age-distribution-14424.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14424>
+- [Age Distribution in ZIP Code 14425 (Farmington, NY): 14.7% Are 65 or Older](age-distribution-14425.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14425>
+- [Age Distribution in ZIP Code 14427 (Castile, NY): 22.3% Are 65 or Older](age-distribution-14427.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14427>
+- [Age Distribution in ZIP Code 14428 (Churchville, NY): 21.6% Are 65 or Older](age-distribution-14428.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14428>
+- [Age Distribution in ZIP Code 14432 (Clifton Springs, NY)](age-distribution-14432.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14432>
+- [Age Distribution in ZIP Code 14433 (Clyde, NY): 16.6% Are 65 or Older](age-distribution-14433.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14433>
+- [Age Distribution in ZIP Code 14435 (Conesus, NY): 25.5% Are 65 or Older](age-distribution-14435.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14435>
+- [Age Distribution in ZIP Code 14437 (Dansville, NY): 24.3% Are 65 or Older](age-distribution-14437.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14437>
+- [Age Distribution in ZIP Code 14445 (East Rochester, NY): 19.0% Are 65 or Older](age-distribution-14445.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14445>
+- [Age Distribution in ZIP Code 14450 (Fairport, NY): 22.9% Are 65 or Older](age-distribution-14450.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14450>
+- [Age Distribution in ZIP Code 14454 (Geneseo, NY): 14.7% Are 65 or Older](age-distribution-14454.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14454>
+- [Age Distribution in ZIP Code 14456 (Geneva, NY): 18.4% Are 65 or Older](age-distribution-14456.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14456>
+- [Age Distribution in ZIP Code 14462 (Groveland, NY): 15.2% Are 65 or Older](age-distribution-14462.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14462>
+- [Age Distribution in ZIP Code 14464 (Hamlin, NY): 20.0% Are 65 or Older](age-distribution-14464.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14464>
+- [Age Distribution in ZIP Code 14466 (Hemlock, NY): 21.3% Are 65 or Older](age-distribution-14466.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14466>
+- [Age Distribution in ZIP Code 14467 (Henrietta, NY): 27.3% Are 65 or Older](age-distribution-14467.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14467>
+- [Age Distribution in ZIP Code 14468 (Hilton, NY): 18.5% Are 65 or Older](age-distribution-14468.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14468>
+- [Age Distribution in ZIP Code 14469 (Bloomfield, NY): 25.4% Are 65 or Older](age-distribution-14469.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14469>
+- [Age Distribution in ZIP Code 14470 (Holley, NY): 19.8% Are 65 or Older](age-distribution-14470.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14470>
+- [Age Distribution in ZIP Code 14471 (Honeoye, NY): 29.1% Are 65 or Older](age-distribution-14471.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14471>
+- [Age Distribution in ZIP Code 14472 (Honeoye Falls, NY): 16.7% Are 65 or Older](age-distribution-14472.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14472>
+- [Age Distribution in ZIP Code 14476 (Kendall, NY): 16.4% Are 65 or Older](age-distribution-14476.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14476>
+- [Age Distribution in ZIP Code 14477 (Kent, NY): 18.7% Are 65 or Older](age-distribution-14477.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14477>
+- [Age Distribution in ZIP Code 14478 (Keuka Park, NY): 17.3% Are 65 or Older](age-distribution-14478.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14478>
+- [Age Distribution in ZIP Code 14480 (Lakeville, NY): 24.8% Are 65 or Older](age-distribution-14480.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14480>
+- [Age Distribution in ZIP Code 14481 (Leicester, NY): 29.3% Are 65 or Older](age-distribution-14481.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14481>
+- [Age Distribution in ZIP Code 14482 (Le Roy, NY): 21.9% Are 65 or Older](age-distribution-14482.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14482>
+- [Age Distribution in ZIP Code 14485 (Lima, NY): 16.8% Are 65 or Older](age-distribution-14485.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14485>
+- [Age Distribution in ZIP Code 14487 (Livonia, NY): 23.9% Are 65 or Older](age-distribution-14487.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14487>
+- [Age Distribution in ZIP Code 14489 (Lyons, NY): 21.5% Are 65 or Older](age-distribution-14489.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14489>
+- [Age Distribution in ZIP Code 14502 (Macedon, NY): 19.1% Are 65 or Older](age-distribution-14502.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14502>
+- [Age Distribution in ZIP Code 14504 (Manchester, NY): 25.3% Are 65 or Older](age-distribution-14504.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14504>
+- [Age Distribution in ZIP Code 14505 (Marion, NY): 18.5% Are 65 or Older](age-distribution-14505.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14505>
+- [Age Distribution in ZIP Code 14506 (Mendon, NY): 32.7% Are 65 or Older](age-distribution-14506.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14506>
+- [Age Distribution in ZIP Code 14507 (Middlesex, NY): 24.3% Are 65 or Older](age-distribution-14507.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14507>
+- [Age Distribution in ZIP Code 14510 (Mount Morris, NY): 18.8% Are 65 or Older](age-distribution-14510.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14510>
+- [Age Distribution in ZIP Code 14511 (Mumford, NY): 16.1% Are 65 or Older](age-distribution-14511.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14511>
+- [Age Distribution in ZIP Code 14512 (Naples, NY): 23.7% Are 65 or Older](age-distribution-14512.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14512>
+- [Age Distribution in ZIP Code 14513 (Newark, NY): 21.1% Are 65 or Older](age-distribution-14513.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14513>
+- [Age Distribution in ZIP Code 14514 (North Chili, NY): 19.9% Are 65 or Older](age-distribution-14514.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14514>
+- [Age Distribution in ZIP Code 14516 (North Rose, NY): 20.6% Are 65 or Older](age-distribution-14516.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14516>
+- [Age Distribution in ZIP Code 14517 (Nunda, NY): 18.3% Are 65 or Older](age-distribution-14517.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14517>
+- [Age Distribution in ZIP Code 14519 (Ontario, NY): 21.3% Are 65 or Older](age-distribution-14519.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14519>
+- [Age Distribution in ZIP Code 14521 (Ovid, NY): 23.4% Are 65 or Older](age-distribution-14521.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14521>
+- [Age Distribution in ZIP Code 14522 (Palmyra, NY): 24.8% Are 65 or Older](age-distribution-14522.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14522>
+- [Age Distribution in ZIP Code 14525 (Pavilion, NY): 16.9% Are 65 or Older](age-distribution-14525.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14525>
+- [Age Distribution in ZIP Code 14526 (Penfield, NY): 22.2% Are 65 or Older](age-distribution-14526.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14526>
+- [Age Distribution in ZIP Code 14527 (Penn Yan, NY): 26.9% Are 65 or Older](age-distribution-14527.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14527>
+- [Age Distribution in ZIP Code 14530 (Perry, NY): 15.7% Are 65 or Older](age-distribution-14530.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14530>
+- [Age Distribution in ZIP Code 14532 (Phelps, NY): 18.6% Are 65 or Older](age-distribution-14532.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14532>
+- [Age Distribution in ZIP Code 14533 (Piffard, NY): 19.9% Are 65 or Older](age-distribution-14533.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14533>
+- [Age Distribution in ZIP Code 14534 (Pittsford, NY): 24.2% Are 65 or Older](age-distribution-14534.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14534>
+- [Age Distribution in ZIP Code 14536 (Portageville, NY): 19.7% Are 65 or Older](age-distribution-14536.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14536>
+- [Age Distribution in ZIP Code 14541 (Romulus, NY): 11.8% Are 65 or Older](age-distribution-14541.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14541>
+- [Age Distribution in ZIP Code 14543 (Rush, NY): 32.1% Are 65 or Older](age-distribution-14543.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14543>
+- [Age Distribution in ZIP Code 14544 (Rushville, NY): 19.1% Are 65 or Older](age-distribution-14544.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14544>
+- [Age Distribution in ZIP Code 14546 (Scottsville, NY): 17.3% Are 65 or Older](age-distribution-14546.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14546>
+- [Age Distribution in ZIP Code 14548 (Shortsville, NY): 18.8% Are 65 or Older](age-distribution-14548.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14548>
+- [Age Distribution in ZIP Code 14550 (Silver Springs, NY): 21.0% Are 65 or Older](age-distribution-14550.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14550>
+- [Age Distribution in ZIP Code 14551 (Sodus, NY): 22.0% Are 65 or Older](age-distribution-14551.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14551>
+- [Age Distribution in ZIP Code 14555 (Sodus Point, NY): 30.4% Are 65 or Older](age-distribution-14555.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14555>
+- [Age Distribution in ZIP Code 14556 (Sonyea, NY): 6.6% Are 65 or Older](age-distribution-14556.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14556>
+- [Age Distribution in ZIP Code 14559 (Spencerport, NY): 19.8% Are 65 or Older](age-distribution-14559.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14559>
+- [Age Distribution in ZIP Code 14560 (Springwater, NY): 17.9% Are 65 or Older](age-distribution-14560.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14560>
+- [Age Distribution in ZIP Code 14561 (Stanley, NY): 24.5% Are 65 or Older](age-distribution-14561.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14561>
+- [Age Distribution in ZIP Code 14564 (Victor, NY): 22.0% Are 65 or Older](age-distribution-14564.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14564>
+- [Age Distribution in ZIP Code 14568 (Walworth, NY): 21.6% Are 65 or Older](age-distribution-14568.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14568>
+- [Age Distribution in ZIP Code 14569 (Warsaw, NY): 25.6% Are 65 or Older](age-distribution-14569.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14569>
+- [Age Distribution in ZIP Code 14571 (Waterport, NY): 25.5% Are 65 or Older](age-distribution-14571.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14571>
+- [Age Distribution in ZIP Code 14572 (Wayland, NY): 17.8% Are 65 or Older](age-distribution-14572.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14572>
+- [Age Distribution in ZIP Code 14586 (West Henrietta, NY): 11.2% Are 65 or Older](age-distribution-14586.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14586>
+- [Age Distribution in ZIP Code 14589 (Williamson, NY): 21.2% Are 65 or Older](age-distribution-14589.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14589>
+- [Age Distribution in ZIP Code 14590 (Wolcott, NY): 23.3% Are 65 or Older](age-distribution-14590.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14590>
+- [Age Distribution in ZIP Code 14591 (Wyoming, NY): 21.9% Are 65 or Older](age-distribution-14591.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14591>
+- [Age Distribution in ZIP Code 14604 (Rochester, NY): 12.7% Are 65 or Older](age-distribution-14604.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14604>
+- [Age Distribution in ZIP Code 14605 (Rochester, NY): 10.8% Are 65 or Older](age-distribution-14605.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14605>
+- [Age Distribution in ZIP Code 14606 (Rochester, NY): 19.3% Are 65 or Older](age-distribution-14606.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14606>
+- [Age Distribution in ZIP Code 14607 (Rochester, NY): 13.5% Are 65 or Older](age-distribution-14607.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14607>
+- [Age Distribution in ZIP Code 14608 (Rochester, NY): 10.6% Are 65 or Older](age-distribution-14608.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14608>
+- [Age Distribution in ZIP Code 14609 (Rochester, NY): 16.6% Are 65 or Older](age-distribution-14609.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14609>
+- [Age Distribution in ZIP Code 14610 (Rochester, NY): 23.6% Are 65 or Older](age-distribution-14610.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14610>
+- [Age Distribution in ZIP Code 14611 (Rochester, NY): 13.9% Are 65 or Older](age-distribution-14611.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14611>
+- [Age Distribution in ZIP Code 14612 (Rochester, NY): 22.8% Are 65 or Older](age-distribution-14612.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14612>
+- [Age Distribution in ZIP Code 14613 (Rochester, NY): 8.8% Are 65 or Older](age-distribution-14613.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14613>
+- [Age Distribution in ZIP Code 14614 (Rochester, NY): 5.1% Are 65 or Older](age-distribution-14614.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14614>
+- [Age Distribution in ZIP Code 14615 (Rochester, NY): 10.9% Are 65 or Older](age-distribution-14615.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14615>
+- [Age Distribution in ZIP Code 14616 (Rochester, NY): 16.2% Are 65 or Older](age-distribution-14616.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14616>
+- [Age Distribution in ZIP Code 14617 (Rochester, NY): 22.5% Are 65 or Older](age-distribution-14617.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14617>
+- [Age Distribution in ZIP Code 14618 (Rochester, NY): 20.8% Are 65 or Older](age-distribution-14618.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14618>
+- [Age Distribution in ZIP Code 14619 (Rochester, NY): 14.9% Are 65 or Older](age-distribution-14619.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14619>
+- [Age Distribution in ZIP Code 14620 (Rochester, NY): 15.4% Are 65 or Older](age-distribution-14620.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14620>
+- [Age Distribution in ZIP Code 14621 (Rochester, NY): 15.9% Are 65 or Older](age-distribution-14621.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14621>
+- [Age Distribution in ZIP Code 14622 (Rochester, NY): 22.4% Are 65 or Older](age-distribution-14622.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14622>
+- [Age Distribution in ZIP Code 14623 (Rochester, NY): 11.9% Are 65 or Older](age-distribution-14623.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14623>
+- [Age Distribution in ZIP Code 14624 (Rochester, NY): 18.8% Are 65 or Older](age-distribution-14624.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14624>
+- [Age Distribution in ZIP Code 14625 (Rochester, NY): 21.0% Are 65 or Older](age-distribution-14625.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14625>
+- [Age Distribution in ZIP Code 14626 (Rochester, NY): 25.2% Are 65 or Older](age-distribution-14626.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14626>
+- [Age Distribution in ZIP Code 14627 (Rochester, NY): 0.0% Are 65 or Older](age-distribution-14627.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14627>
+- [Age Distribution in ZIP Code 14701 (Jamestown, NY): 19.5% Are 65 or Older](age-distribution-14701.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14701>
+- [Age Distribution in ZIP Code 14706 (Allegany, NY): 24.2% Are 65 or Older](age-distribution-14706.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14706>
+- [Age Distribution in ZIP Code 14709 (Angelica, NY): 21.7% Are 65 or Older](age-distribution-14709.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14709>
+- [Age Distribution in ZIP Code 14710 (Ashville, NY): 26.6% Are 65 or Older](age-distribution-14710.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14710>
+- [Age Distribution in ZIP Code 14711 (Belfast, NY): 16.7% Are 65 or Older](age-distribution-14711.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14711>
+- [Age Distribution in ZIP Code 14712 (Bemus Point, NY): 32.6% Are 65 or Older](age-distribution-14712.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14712>
+- [Age Distribution in ZIP Code 14714 (Black Creek, NY): 26.8% Are 65 or Older](age-distribution-14714.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14714>
+- [Age Distribution in ZIP Code 14715 (Bolivar, NY): 20.0% Are 65 or Older](age-distribution-14715.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14715>
+- [Age Distribution in ZIP Code 14716 (Brocton, NY): 18.3% Are 65 or Older](age-distribution-14716.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14716>
+- [Age Distribution in ZIP Code 14717 (Caneadea, NY): 42.2% Are 65 or Older](age-distribution-14717.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14717>
+- [Age Distribution in ZIP Code 14718 (Cassadaga, NY): 21.8% Are 65 or Older](age-distribution-14718.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14718>
+- [Age Distribution in ZIP Code 14719 (Cattaraugus, NY): 20.8% Are 65 or Older](age-distribution-14719.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14719>
+- [Age Distribution in ZIP Code 14720 (Celoron, NY): 21.6% Are 65 or Older](age-distribution-14720.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14720>
+- [Age Distribution in ZIP Code 14723 (Cherry Creek, NY): 23.5% Are 65 or Older](age-distribution-14723.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14723>
+- [Age Distribution in ZIP Code 14724 (Clymer, NY): 11.6% Are 65 or Older](age-distribution-14724.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14724>
+- [Age Distribution in ZIP Code 14726 (Conewango Valley, NY)](age-distribution-14726.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14726>
+- [Age Distribution in ZIP Code 14727 (Cuba, NY): 25.3% Are 65 or Older](age-distribution-14727.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14727>
+- [Age Distribution in ZIP Code 14728 (Dewittville, NY): 16.5% Are 65 or Older](age-distribution-14728.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14728>
+- [Age Distribution in ZIP Code 14729 (East Otto, NY): 13.6% Are 65 or Older](age-distribution-14729.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14729>
+- [Age Distribution in ZIP Code 14731 (Ellicottville, NY): 33.0% Are 65 or Older](age-distribution-14731.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14731>
+- [Age Distribution in ZIP Code 14733 (Falconer, NY): 18.8% Are 65 or Older](age-distribution-14733.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14733>
+- [Age Distribution in ZIP Code 14735 (Fillmore, NY): 21.0% Are 65 or Older](age-distribution-14735.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14735>
+- [Age Distribution in ZIP Code 14737 (Franklinville, NY): 19.2% Are 65 or Older](age-distribution-14737.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14737>
+- [Age Distribution in ZIP Code 14738 (Frewsburg, NY): 23.6% Are 65 or Older](age-distribution-14738.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14738>
+- [Age Distribution in ZIP Code 14739 (Friendship, NY): 21.1% Are 65 or Older](age-distribution-14739.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14739>
+- [Age Distribution in ZIP Code 14740 (Gerry, NY): 28.2% Are 65 or Older](age-distribution-14740.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14740>
+- [Age Distribution in ZIP Code 14741 (Great Valley, NY): 19.9% Are 65 or Older](age-distribution-14741.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14741>
+- [Age Distribution in ZIP Code 14743 (Hinsdale, NY): 21.5% Are 65 or Older](age-distribution-14743.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14743>
+- [Age Distribution in ZIP Code 14744 (Houghton, NY): 14.7% Are 65 or Older](age-distribution-14744.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14744>
+- [Age Distribution in ZIP Code 14747 (Kennedy, NY): 19.0% Are 65 or Older](age-distribution-14747.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14747>
+- [Age Distribution in ZIP Code 14750 (Lakewood, NY): 25.8% Are 65 or Older](age-distribution-14750.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14750>
+- [Age Distribution in ZIP Code 14753 (Limestone, NY): 19.1% Are 65 or Older](age-distribution-14753.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14753>
+- [Age Distribution in ZIP Code 14754 (Little Genesee, NY): 22.7% Are 65 or Older](age-distribution-14754.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14754>
+- [Age Distribution in ZIP Code 14755 (Little Valley, NY): 16.9% Are 65 or Older](age-distribution-14755.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14755>
+- [Age Distribution in ZIP Code 14757 (Mayville, NY): 25.4% Are 65 or Older](age-distribution-14757.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14757>
+- [Age Distribution in ZIP Code 14760 (Olean, NY): 21.6% Are 65 or Older](age-distribution-14760.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14760>
+- [Age Distribution in ZIP Code 14767 (Panama, NY): 12.8% Are 65 or Older](age-distribution-14767.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14767>
+- [Age Distribution in ZIP Code 14769 (Portland, NY): 18.9% Are 65 or Older](age-distribution-14769.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14769>
+- [Age Distribution in ZIP Code 14770 (Portville, NY): 21.3% Are 65 or Older](age-distribution-14770.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14770>
+- [Age Distribution in ZIP Code 14772 (Randolph, NY): 18.2% Are 65 or Older](age-distribution-14772.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14772>
+- [Age Distribution in ZIP Code 14775 (Ripley, NY): 20.0% Are 65 or Older](age-distribution-14775.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14775>
+- [Age Distribution in ZIP Code 14778 (Saint Bonaventure, NY)](age-distribution-14778.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14778>
+- [Age Distribution in ZIP Code 14779 (Salamanca, NY): 19.1% Are 65 or Older](age-distribution-14779.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14779>
+- [Age Distribution in ZIP Code 14781 (Sherman, NY): 20.9% Are 65 or Older](age-distribution-14781.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14781>
+- [Age Distribution in ZIP Code 14782 (Sinclairville, NY): 25.2% Are 65 or Older](age-distribution-14782.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14782>
+- [Age Distribution in ZIP Code 14784 (Stockton, NY): 20.1% Are 65 or Older](age-distribution-14784.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14784>
+- [Age Distribution in ZIP Code 14787 (Westfield, NY): 24.0% Are 65 or Older](age-distribution-14787.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14787>
+- [Age Distribution in ZIP Code 14801 (Addison, NY): 16.0% Are 65 or Older](age-distribution-14801.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14801>
+- [Age Distribution in ZIP Code 14802 (Alfred, NY): 3.9% Are 65 or Older](age-distribution-14802.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14802>
+- [Age Distribution in ZIP Code 14803 (Alfred Station, NY): 16.2% Are 65 or Older](age-distribution-14803.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14803>
+- [Age Distribution in ZIP Code 14804 (Almond, NY): 17.8% Are 65 or Older](age-distribution-14804.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14804>
+- [Age Distribution in ZIP Code 14805 (Alpine, NY): 17.7% Are 65 or Older](age-distribution-14805.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14805>
+- [Age Distribution in ZIP Code 14806 (Andover, NY): 22.3% Are 65 or Older](age-distribution-14806.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14806>
+- [Age Distribution in ZIP Code 14807 (Arkport, NY): 19.4% Are 65 or Older](age-distribution-14807.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14807>
+- [Age Distribution in ZIP Code 14808 (Atlanta, NY): 27.0% Are 65 or Older](age-distribution-14808.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14808>
+- [Age Distribution in ZIP Code 14809 (Avoca, NY): 16.2% Are 65 or Older](age-distribution-14809.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14809>
+- [Age Distribution in ZIP Code 14810 (Bath, NY): 25.7% Are 65 or Older](age-distribution-14810.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14810>
+- [Age Distribution in ZIP Code 14812 (Beaver Dams, NY): 17.0% Are 65 or Older](age-distribution-14812.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14812>
+- [Age Distribution in ZIP Code 14813 (Belmont, NY): 20.2% Are 65 or Older](age-distribution-14813.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14813>
+- [Age Distribution in ZIP Code 14814 (Big Flats, NY): 18.9% Are 65 or Older](age-distribution-14814.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14814>
+- [Age Distribution in ZIP Code 14815 (Bradford, NY): 23.2% Are 65 or Older](age-distribution-14815.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14815>
+- [Age Distribution in ZIP Code 14816 (Breesport, NY): 18.4% Are 65 or Older](age-distribution-14816.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14816>
+- [Age Distribution in ZIP Code 14817 (Brooktondale, NY): 15.7% Are 65 or Older](age-distribution-14817.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14817>
+- [Age Distribution in ZIP Code 14818 (Burdett, NY): 22.4% Are 65 or Older](age-distribution-14818.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14818>
+- [Age Distribution in ZIP Code 14819 (Cameron, NY): 8.2% Are 65 or Older](age-distribution-14819.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14819>
+- [Age Distribution in ZIP Code 14820 (Cameron Mills, NY): 13.4% Are 65 or Older](age-distribution-14820.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14820>
+- [Age Distribution in ZIP Code 14821 (Campbell, NY): 24.3% Are 65 or Older](age-distribution-14821.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14821>
+- [Age Distribution in ZIP Code 14822 (Canaseraga, NY): 29.1% Are 65 or Older](age-distribution-14822.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14822>
+- [Age Distribution in ZIP Code 14823 (Canisteo, NY): 25.2% Are 65 or Older](age-distribution-14823.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14823>
+- [Age Distribution in ZIP Code 14824 (Cayuta, NY): 26.1% Are 65 or Older](age-distribution-14824.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14824>
+- [Age Distribution in ZIP Code 14825 (Chemung, NY): 24.0% Are 65 or Older](age-distribution-14825.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14825>
+- [Age Distribution in ZIP Code 14826 (Cohocton, NY): 18.0% Are 65 or Older](age-distribution-14826.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14826>
+- [Age Distribution in ZIP Code 14830 (Corning, NY): 19.0% Are 65 or Older](age-distribution-14830.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14830>
+- [Age Distribution in ZIP Code 14836 (Dalton, NY): 20.5% Are 65 or Older](age-distribution-14836.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14836>
+- [Age Distribution in ZIP Code 14837 (Dundee, NY): 16.9% Are 65 or Older](age-distribution-14837.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14837>
+- [Age Distribution in ZIP Code 14838 (Erin, NY): 17.4% Are 65 or Older](age-distribution-14838.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14838>
+- [Age Distribution in ZIP Code 14839 (Greenwood, NY): 21.5% Are 65 or Older](age-distribution-14839.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14839>
+- [Age Distribution in ZIP Code 14840 (Hammondsport, NY): 38.7% Are 65 or Older](age-distribution-14840.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14840>
+- [Age Distribution in ZIP Code 14841 (Hector, NY): 29.8% Are 65 or Older](age-distribution-14841.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14841>
+- [Age Distribution in ZIP Code 14842 (Himrod, NY): 15.2% Are 65 or Older](age-distribution-14842.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14842>
+- [Age Distribution in ZIP Code 14843 (Hornell, NY): 23.4% Are 65 or Older](age-distribution-14843.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14843>
+- [Age Distribution in ZIP Code 14845 (Horseheads, NY): 23.2% Are 65 or Older](age-distribution-14845.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14845>
+- [Age Distribution in ZIP Code 14846 (Hunt, NY): 12.5% Are 65 or Older](age-distribution-14846.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14846>
+- [Age Distribution in ZIP Code 14847 (Interlaken, NY): 26.4% Are 65 or Older](age-distribution-14847.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14847>
+- [Age Distribution in ZIP Code 14853 (Ithaca, NY): 0.0% Are 65 or Older](age-distribution-14853.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14853>
+- [Age Distribution in ZIP Code 14855 (Jasper, NY): 15.3% Are 65 or Older](age-distribution-14855.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14855>
+- [Age Distribution in ZIP Code 14858 (Lindley, NY): 18.2% Are 65 or Older](age-distribution-14858.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14858>
+- [Age Distribution in ZIP Code 14859 (Lockwood, NY): 15.0% Are 65 or Older](age-distribution-14859.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14859>
+- [Age Distribution in ZIP Code 14860 (Lodi, NY): 20.6% Are 65 or Older](age-distribution-14860.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14860>
+- [Age Distribution in ZIP Code 14861 (Lowman, NY): 28.1% Are 65 or Older](age-distribution-14861.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14861>
+- [Age Distribution in ZIP Code 14864 (Millport, NY): 17.5% Are 65 or Older](age-distribution-14864.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14864>
+- [Age Distribution in ZIP Code 14865 (Montour Falls, NY): 18.9% Are 65 or Older](age-distribution-14865.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14865>
+- [Age Distribution in ZIP Code 14867 (Newfield, NY): 25.2% Are 65 or Older](age-distribution-14867.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14867>
+- [Age Distribution in ZIP Code 14869 (Odessa, NY): 19.3% Are 65 or Older](age-distribution-14869.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14869>
+- [Age Distribution in ZIP Code 14870 (Painted Post, NY): 17.2% Are 65 or Older](age-distribution-14870.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14870>
+- [Age Distribution in ZIP Code 14871 (Pine City, NY): 27.1% Are 65 or Older](age-distribution-14871.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14871>
+- [Age Distribution in ZIP Code 14872 (Pine Valley, NY): 23.4% Are 65 or Older](age-distribution-14872.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14872>
+- [Age Distribution in ZIP Code 14873 (Prattsburgh, NY): 21.9% Are 65 or Older](age-distribution-14873.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14873>
+- [Age Distribution in ZIP Code 14877 (Rexville, NY): 16.4% Are 65 or Older](age-distribution-14877.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14877>
+- [Age Distribution in ZIP Code 14878 (Rock Stream, NY): 18.1% Are 65 or Older](age-distribution-14878.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14878>
+- [Age Distribution in ZIP Code 14879 (Savona, NY): 22.5% Are 65 or Older](age-distribution-14879.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14879>
+- [Age Distribution in ZIP Code 14880 (Scio, NY): 24.2% Are 65 or Older](age-distribution-14880.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14880>
+- [Age Distribution in ZIP Code 14882 (Lansing, NY): 18.6% Are 65 or Older](age-distribution-14882.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14882>
+- [Age Distribution in ZIP Code 14883 (Spencer, NY): 17.3% Are 65 or Older](age-distribution-14883.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14883>
+- [Age Distribution in ZIP Code 14885 (Troupsburg, NY): 15.6% Are 65 or Older](age-distribution-14885.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14885>
+- [Age Distribution in ZIP Code 14886 (Trumansburg, NY): 25.2% Are 65 or Older](age-distribution-14886.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14886>
+- [Age Distribution in ZIP Code 14889 (Van Etten, NY): 17.7% Are 65 or Older](age-distribution-14889.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14889>
+- [Age Distribution in ZIP Code 14891 (Watkins Glen, NY): 27.5% Are 65 or Older](age-distribution-14891.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14891>
+- [Age Distribution in ZIP Code 14892 (Waverly, NY): 24.6% Are 65 or Older](age-distribution-14892.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14892>
+- [Age Distribution in ZIP Code 14894 (Wellsburg, NY): 15.8% Are 65 or Older](age-distribution-14894.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14894>
+- [Age Distribution in ZIP Code 14895 (Wellsville, NY): 26.5% Are 65 or Older](age-distribution-14895.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14895>
+- [Age Distribution in ZIP Code 14897 (Whitesville, NY): 17.7% Are 65 or Older](age-distribution-14897.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14897>
+- [Age Distribution in ZIP Code 14898 (Woodhull, NY): 22.1% Are 65 or Older](age-distribution-14898.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14898>
+- [Age Distribution in ZIP Code 14901 (Elmira, NY): 17.2% Are 65 or Older](age-distribution-14901.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14901>
+- [Age Distribution in ZIP Code 14903 (Elmira, NY): 19.3% Are 65 or Older](age-distribution-14903.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14903>
+- [Age Distribution in ZIP Code 14904 (Elmira, NY): 18.5% Are 65 or Older](age-distribution-14904.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14904>
+- [Age Distribution in ZIP Code 14905 (Elmira, NY): 19.8% Are 65 or Older](age-distribution-14905.md) — source: <https://www.aptologia.com/us/studies/age-distribution/14905>
+- [Age Distribution in ZIP Code 15001 (Aliquippa, PA): 21.7% Are 65 or Older](age-distribution-15001.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15001>
+- [Age Distribution in ZIP Code 15003 (Ambridge, PA): 19.9% Are 65 or Older](age-distribution-15003.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15003>
+- [Age Distribution in ZIP Code 15005 (Baden, PA): 28.3% Are 65 or Older](age-distribution-15005.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15005>
+- [Age Distribution in ZIP Code 15009 (Beaver, PA): 24.5% Are 65 or Older](age-distribution-15009.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15009>
+- [Age Distribution in ZIP Code 15010 (Beaver Falls, PA): 21.5% Are 65 or Older](age-distribution-15010.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15010>
+- [Age Distribution in ZIP Code 15012 (Belle Vernon, PA): 25.4% Are 65 or Older](age-distribution-15012.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15012>
+- [Age Distribution in ZIP Code 15014 (Brackenridge, PA): 16.3% Are 65 or Older](age-distribution-15014.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15014>
+- [Age Distribution in ZIP Code 15015 (Bradfordwoods, PA): 28.6% Are 65 or Older](age-distribution-15015.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15015>
+- [Age Distribution in ZIP Code 15017 (Bridgeville, PA): 23.5% Are 65 or Older](age-distribution-15017.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15017>
+- [Age Distribution in ZIP Code 15018 (Buena Vista, PA): 29.1% Are 65 or Older](age-distribution-15018.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15018>
+- [Age Distribution in ZIP Code 15019 (Bulger, PA): 32.5% Are 65 or Older](age-distribution-15019.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15019>
+- [Age Distribution in ZIP Code 15021 (Burgettstown, PA): 22.1% Are 65 or Older](age-distribution-15021.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15021>
+- [Age Distribution in ZIP Code 15022 (Charleroi, PA): 22.7% Are 65 or Older](age-distribution-15022.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15022>
+- [Age Distribution in ZIP Code 15024 (Cheswick, PA): 23.0% Are 65 or Older](age-distribution-15024.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15024>
+- [Age Distribution in ZIP Code 15025 (Clairton, PA): 23.4% Are 65 or Older](age-distribution-15025.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15025>
+- [Age Distribution in ZIP Code 15026 (Clinton, PA): 17.1% Are 65 or Older](age-distribution-15026.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15026>
+- [Age Distribution in ZIP Code 15027 (Conway, PA): 23.3% Are 65 or Older](age-distribution-15027.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15027>
+- [Age Distribution in ZIP Code 15030 (Creighton, PA): 15.1% Are 65 or Older](age-distribution-15030.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15030>
+- [Age Distribution in ZIP Code 15033 (Donora, PA): 17.7% Are 65 or Older](age-distribution-15033.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15033>
+- [Age Distribution in ZIP Code 15034 (Dravosburg, PA): 25.3% Are 65 or Older](age-distribution-15034.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15034>
+- [Age Distribution in ZIP Code 15035 (East Mc Keesport, PA)](age-distribution-15035.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15035>
+- [Age Distribution in ZIP Code 15037 (Elizabeth, PA): 23.0% Are 65 or Older](age-distribution-15037.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15037>
+- [Age Distribution in ZIP Code 15042 (Freedom, PA): 35.1% Are 65 or Older](age-distribution-15042.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15042>
+- [Age Distribution in ZIP Code 15043 (Georgetown, PA): 18.0% Are 65 or Older](age-distribution-15043.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15043>
+- [Age Distribution in ZIP Code 15044 (Gibsonia, PA): 24.4% Are 65 or Older](age-distribution-15044.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15044>
+- [Age Distribution in ZIP Code 15045 (Glassport, PA): 17.9% Are 65 or Older](age-distribution-15045.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15045>
+- [Age Distribution in ZIP Code 15046 (Crescent, PA): 24.8% Are 65 or Older](age-distribution-15046.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15046>
+- [Age Distribution in ZIP Code 15049 (Harwick, PA): 29.4% Are 65 or Older](age-distribution-15049.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15049>
+- [Age Distribution in ZIP Code 15050 (Hookstown, PA): 20.5% Are 65 or Older](age-distribution-15050.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15050>
+- [Age Distribution in ZIP Code 15052 (Industry, PA): 21.0% Are 65 or Older](age-distribution-15052.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15052>
+- [Age Distribution in ZIP Code 15055 (Lawrence, PA): 32.0% Are 65 or Older](age-distribution-15055.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15055>
+- [Age Distribution in ZIP Code 15056 (Leetsdale, PA): 24.7% Are 65 or Older](age-distribution-15056.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15056>
+- [Age Distribution in ZIP Code 15057 (Mc Donald, PA): 15.7% Are 65 or Older](age-distribution-15057.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15057>
+- [Age Distribution in ZIP Code 15059 (Midland, PA): 22.5% Are 65 or Older](age-distribution-15059.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15059>
+- [Age Distribution in ZIP Code 15060 (Midway, PA): 28.0% Are 65 or Older](age-distribution-15060.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15060>
+- [Age Distribution in ZIP Code 15061 (Monaca, PA): 18.6% Are 65 or Older](age-distribution-15061.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15061>
+- [Age Distribution in ZIP Code 15062 (Monessen, PA): 22.7% Are 65 or Older](age-distribution-15062.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15062>
+- [Age Distribution in ZIP Code 15063 (Monongahela, PA): 33.4% Are 65 or Older](age-distribution-15063.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15063>
+- [Age Distribution in ZIP Code 15065 (Natrona Heights, PA)](age-distribution-15065.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15065>
+- [Age Distribution in ZIP Code 15066 (New Brighton, PA): 22.2% Are 65 or Older](age-distribution-15066.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15066>
+- [Age Distribution in ZIP Code 15067 (New Eagle, PA): 29.2% Are 65 or Older](age-distribution-15067.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15067>
+- [Age Distribution in ZIP Code 15071 (Oakdale, PA): 15.7% Are 65 or Older](age-distribution-15071.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15071>
+- [Age Distribution in ZIP Code 15074 (Rochester, PA): 22.1% Are 65 or Older](age-distribution-15074.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15074>
+- [Age Distribution in ZIP Code 15076 (Russellton, PA): 22.5% Are 65 or Older](age-distribution-15076.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15076>
+- [Age Distribution in ZIP Code 15078 (Slovan, PA): 32.1% Are 65 or Older](age-distribution-15078.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15078>
+- [Age Distribution in ZIP Code 15083 (Sutersville, PA): 29.0% Are 65 or Older](age-distribution-15083.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15083>
+- [Age Distribution in ZIP Code 15084 (Tarentum, PA): 19.6% Are 65 or Older](age-distribution-15084.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15084>
+- [Age Distribution in ZIP Code 15085 (Trafford, PA): 27.2% Are 65 or Older](age-distribution-15085.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15085>
+- [Age Distribution in ZIP Code 15086 (Warrendale, PA): 18.8% Are 65 or Older](age-distribution-15086.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15086>
+- [Age Distribution in ZIP Code 15089 (West Newton, PA): 21.7% Are 65 or Older](age-distribution-15089.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15089>
+- [Age Distribution in ZIP Code 15090 (Wexford, PA): 14.8% Are 65 or Older](age-distribution-15090.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15090>
+- [Age Distribution in ZIP Code 15101 (Allison Park, PA): 22.5% Are 65 or Older](age-distribution-15101.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15101>
+- [Age Distribution in ZIP Code 15102 (Bethel Park, PA): 25.3% Are 65 or Older](age-distribution-15102.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15102>
+- [Age Distribution in ZIP Code 15104 (Braddock, PA): 18.8% Are 65 or Older](age-distribution-15104.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15104>
+- [Age Distribution in ZIP Code 15106 (Carnegie, PA): 23.9% Are 65 or Older](age-distribution-15106.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15106>
+- [Age Distribution in ZIP Code 15110 (Duquesne, PA): 17.0% Are 65 or Older](age-distribution-15110.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15110>
+- [Age Distribution in ZIP Code 15112 (East Pittsburgh, PA)](age-distribution-15112.md) — source: <https://www.aptologia.com/us/studies/age-distribution/15112>
