@@ -171621,3 +171621,998 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Bedrooms per Home in ZIP Code 07670 (Tenafly, NJ)](bedrooms-per-home-07670.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07670>
 - [Bedrooms per Home in ZIP Code 07675 (Westwood, NJ)](bedrooms-per-home-07675.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07675>
 - [Bedrooms per Home in ZIP Code 07676 (Township Of Washington, NJ)](bedrooms-per-home-07676.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07676>
+- [Bedrooms per Home in ZIP Code 07677 (Woodcliff Lake, NJ)](bedrooms-per-home-07677.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07677>
+- [Bedrooms per Home in ZIP Code 07701 (Red Bank, NJ)](bedrooms-per-home-07701.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07701>
+- [Bedrooms per Home in ZIP Code 07702 (Shrewsbury, NJ)](bedrooms-per-home-07702.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07702>
+- [Bedrooms per Home in ZIP Code 07704 (Fair Haven, NJ)](bedrooms-per-home-07704.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07704>
+- [Bedrooms per Home in ZIP Code 07711 (Allenhurst, NJ)](bedrooms-per-home-07711.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07711>
+- [Bedrooms per Home in ZIP Code 07716 (Atlantic Highlands, NJ)](bedrooms-per-home-07716.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07716>
+- [Bedrooms per Home in ZIP Code 07717 (Avon By The Sea, NJ)](bedrooms-per-home-07717.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07717>
+- [Bedrooms per Home in ZIP Code 07718 (Belford, NJ)](bedrooms-per-home-07718.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07718>
+- [Bedrooms per Home in ZIP Code 07719 (Belmar, NJ)](bedrooms-per-home-07719.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07719>
+- [Bedrooms per Home in ZIP Code 07720 (Bradley Beach, NJ)](bedrooms-per-home-07720.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07720>
+- [Bedrooms per Home in ZIP Code 07721 (Cliffwood, NJ)](bedrooms-per-home-07721.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07721>
+- [Bedrooms per Home in ZIP Code 07722 (Colts Neck, NJ)](bedrooms-per-home-07722.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07722>
+- [Bedrooms per Home in ZIP Code 07723 (Deal, NJ): 63.5% Have 4 or More Bedrooms](bedrooms-per-home-07723.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07723>
+- [Bedrooms per Home in ZIP Code 07724 (Eatontown, NJ)](bedrooms-per-home-07724.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07724>
+- [Bedrooms per Home in ZIP Code 07727 (Farmingdale, NJ)](bedrooms-per-home-07727.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07727>
+- [Bedrooms per Home in ZIP Code 07730 (Hazlet, NJ)](bedrooms-per-home-07730.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07730>
+- [Bedrooms per Home in ZIP Code 07732 (Highlands, NJ)](bedrooms-per-home-07732.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07732>
+- [Bedrooms per Home in ZIP Code 07733 (Holmdel, NJ)](bedrooms-per-home-07733.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07733>
+- [Bedrooms per Home in ZIP Code 07734 (Keansburg, NJ)](bedrooms-per-home-07734.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07734>
+- [Bedrooms per Home in ZIP Code 07735 (Keyport, NJ)](bedrooms-per-home-07735.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07735>
+- [Bedrooms per Home in ZIP Code 07737 (Leonardo, NJ)](bedrooms-per-home-07737.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07737>
+- [Bedrooms per Home in ZIP Code 07738 (Lincroft, NJ)](bedrooms-per-home-07738.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07738>
+- [Bedrooms per Home in ZIP Code 07739 (Little Silver, NJ)](bedrooms-per-home-07739.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07739>
+- [Bedrooms per Home in ZIP Code 07746 (Marlboro, NJ)](bedrooms-per-home-07746.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07746>
+- [Bedrooms per Home in ZIP Code 07748 (Middletown, NJ)](bedrooms-per-home-07748.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07748>
+- [Bedrooms per Home in ZIP Code 07750 (Monmouth Beach, NJ)](bedrooms-per-home-07750.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07750>
+- [Bedrooms per Home in ZIP Code 07751 (Morganville, NJ)](bedrooms-per-home-07751.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07751>
+- [Bedrooms per Home in ZIP Code 07755 (Oakhurst, NJ)](bedrooms-per-home-07755.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07755>
+- [Bedrooms per Home in ZIP Code 07756 (Ocean Grove, NJ)](bedrooms-per-home-07756.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07756>
+- [Bedrooms per Home in ZIP Code 07757 (Oceanport, NJ)](bedrooms-per-home-07757.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07757>
+- [Bedrooms per Home in ZIP Code 07758 (Port Monmouth, NJ)](bedrooms-per-home-07758.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07758>
+- [Bedrooms per Home in ZIP Code 07760 (Rumson, NJ)](bedrooms-per-home-07760.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07760>
+- [Bedrooms per Home in ZIP Code 07762 (Spring Lake, NJ)](bedrooms-per-home-07762.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07762>
+- [Bedrooms per Home in ZIP Code 07764 (West Long Branch, NJ)](bedrooms-per-home-07764.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07764>
+- [Bedrooms per Home in ZIP Code 07801 (Dover, NJ): 19.4% Have 4 or More Bedrooms](bedrooms-per-home-07801.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07801>
+- [Bedrooms per Home in ZIP Code 07803 (Mine Hill, NJ)](bedrooms-per-home-07803.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07803>
+- [Bedrooms per Home in ZIP Code 07821 (Andover, NJ)](bedrooms-per-home-07821.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07821>
+- [Bedrooms per Home in ZIP Code 07823 (Belvidere, NJ)](bedrooms-per-home-07823.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07823>
+- [Bedrooms per Home in ZIP Code 07825 (Blairstown, NJ)](bedrooms-per-home-07825.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07825>
+- [Bedrooms per Home in ZIP Code 07826 (Branchville, NJ)](bedrooms-per-home-07826.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07826>
+- [Bedrooms per Home in ZIP Code 07827 (Montague, NJ)](bedrooms-per-home-07827.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07827>
+- [Bedrooms per Home in ZIP Code 07828 (Budd Lake, NJ)](bedrooms-per-home-07828.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07828>
+- [Bedrooms per Home in ZIP Code 07830 (Califon, NJ)](bedrooms-per-home-07830.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07830>
+- [Bedrooms per Home in ZIP Code 07832 (Columbia, NJ)](bedrooms-per-home-07832.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07832>
+- [Bedrooms per Home in ZIP Code 07834 (Denville, NJ)](bedrooms-per-home-07834.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07834>
+- [Bedrooms per Home in ZIP Code 07836 (Flanders, NJ)](bedrooms-per-home-07836.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07836>
+- [Bedrooms per Home in ZIP Code 07838 (Great Meadows, NJ)](bedrooms-per-home-07838.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07838>
+- [Bedrooms per Home in ZIP Code 07840 (Hackettstown, NJ)](bedrooms-per-home-07840.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07840>
+- [Bedrooms per Home in ZIP Code 07843 (Hopatcong, NJ)](bedrooms-per-home-07843.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07843>
+- [Bedrooms per Home in ZIP Code 07847 (Kenvil, NJ)](bedrooms-per-home-07847.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07847>
+- [Bedrooms per Home in ZIP Code 07848 (Lafayette, NJ)](bedrooms-per-home-07848.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07848>
+- [Bedrooms per Home in ZIP Code 07849 (Lake Hopatcong, NJ)](bedrooms-per-home-07849.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07849>
+- [Bedrooms per Home in ZIP Code 07850 (Landing, NJ)](bedrooms-per-home-07850.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07850>
+- [Bedrooms per Home in ZIP Code 07852 (Ledgewood, NJ)](bedrooms-per-home-07852.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07852>
+- [Bedrooms per Home in ZIP Code 07853 (Long Valley, NJ)](bedrooms-per-home-07853.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07853>
+- [Bedrooms per Home in ZIP Code 07856 (Mount Arlington, NJ)](bedrooms-per-home-07856.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07856>
+- [Bedrooms per Home in ZIP Code 07857 (Netcong, NJ)](bedrooms-per-home-07857.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07857>
+- [Bedrooms per Home in ZIP Code 07860 (Newton, NJ)](bedrooms-per-home-07860.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07860>
+- [Bedrooms per Home in ZIP Code 07863 (Oxford, NJ)](bedrooms-per-home-07863.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07863>
+- [Bedrooms per Home in ZIP Code 07865 (Port Murray, NJ)](bedrooms-per-home-07865.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07865>
+- [Bedrooms per Home in ZIP Code 07866 (Rockaway, NJ)](bedrooms-per-home-07866.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07866>
+- [Bedrooms per Home in ZIP Code 07869 (Randolph, NJ)](bedrooms-per-home-07869.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07869>
+- [Bedrooms per Home in ZIP Code 07871 (Sparta, NJ)](bedrooms-per-home-07871.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07871>
+- [Bedrooms per Home in ZIP Code 07874 (Stanhope, NJ)](bedrooms-per-home-07874.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07874>
+- [Bedrooms per Home in ZIP Code 07876 (Succasunna, NJ)](bedrooms-per-home-07876.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07876>
+- [Bedrooms per Home in ZIP Code 07882 (Washington, NJ)](bedrooms-per-home-07882.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07882>
+- [Bedrooms per Home in ZIP Code 07885 (Wharton, NJ)](bedrooms-per-home-07885.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07885>
+- [Bedrooms per Home in ZIP Code 07901 (Summit, NJ)](bedrooms-per-home-07901.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07901>
+- [Bedrooms per Home in ZIP Code 07920 (Basking Ridge, NJ)](bedrooms-per-home-07920.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07920>
+- [Bedrooms per Home in ZIP Code 07921 (Bedminster, NJ)](bedrooms-per-home-07921.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07921>
+- [Bedrooms per Home in ZIP Code 07922 (Berkeley Heights, NJ)](bedrooms-per-home-07922.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07922>
+- [Bedrooms per Home in ZIP Code 07924 (Bernardsville, NJ)](bedrooms-per-home-07924.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07924>
+- [Bedrooms per Home in ZIP Code 07927 (Cedar Knolls, NJ)](bedrooms-per-home-07927.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07927>
+- [Bedrooms per Home in ZIP Code 07928 (Chatham, NJ)](bedrooms-per-home-07928.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07928>
+- [Bedrooms per Home in ZIP Code 07930 (Chester, NJ)](bedrooms-per-home-07930.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07930>
+- [Bedrooms per Home in ZIP Code 07931 (Far Hills, NJ)](bedrooms-per-home-07931.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07931>
+- [Bedrooms per Home in ZIP Code 07932 (Florham Park, NJ)](bedrooms-per-home-07932.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07932>
+- [Bedrooms per Home in ZIP Code 07933 (Gillette, NJ)](bedrooms-per-home-07933.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07933>
+- [Bedrooms per Home in ZIP Code 07934 (Gladstone, NJ)](bedrooms-per-home-07934.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07934>
+- [Bedrooms per Home in ZIP Code 07936 (East Hanover, NJ)](bedrooms-per-home-07936.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07936>
+- [Bedrooms per Home in ZIP Code 07940 (Madison, NJ)](bedrooms-per-home-07940.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07940>
+- [Bedrooms per Home in ZIP Code 07945 (Mendham, NJ)](bedrooms-per-home-07945.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07945>
+- [Bedrooms per Home in ZIP Code 07946 (Millington, NJ)](bedrooms-per-home-07946.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07946>
+- [Bedrooms per Home in ZIP Code 07950 (Morris Plains, NJ)](bedrooms-per-home-07950.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07950>
+- [Bedrooms per Home in ZIP Code 07974 (New Providence, NJ)](bedrooms-per-home-07974.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07974>
+- [Bedrooms per Home in ZIP Code 07980 (Stirling, NJ)](bedrooms-per-home-07980.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07980>
+- [Bedrooms per Home in ZIP Code 07981 (Whippany, NJ)](bedrooms-per-home-07981.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/07981>
+- [Bedrooms per Home in ZIP Code 08002 (Cherry Hill, NJ)](bedrooms-per-home-08002.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08002>
+- [Bedrooms per Home in ZIP Code 08003 (Cherry Hill, NJ)](bedrooms-per-home-08003.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08003>
+- [Bedrooms per Home in ZIP Code 08004 (Atco, NJ): 27.7% Have 4 or More Bedrooms](bedrooms-per-home-08004.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08004>
+- [Bedrooms per Home in ZIP Code 08005 (Barnegat, NJ)](bedrooms-per-home-08005.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08005>
+- [Bedrooms per Home in ZIP Code 08006 (Barnegat Light, NJ)](bedrooms-per-home-08006.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08006>
+- [Bedrooms per Home in ZIP Code 08007 (Barrington, NJ)](bedrooms-per-home-08007.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08007>
+- [Bedrooms per Home in ZIP Code 08008 (Beach Haven, NJ)](bedrooms-per-home-08008.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08008>
+- [Bedrooms per Home in ZIP Code 08009 (Berlin, NJ)](bedrooms-per-home-08009.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08009>
+- [Bedrooms per Home in ZIP Code 08010 (Beverly, NJ)](bedrooms-per-home-08010.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08010>
+- [Bedrooms per Home in ZIP Code 08015 (Browns Mills, NJ)](bedrooms-per-home-08015.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08015>
+- [Bedrooms per Home in ZIP Code 08020 (Clarksboro, NJ)](bedrooms-per-home-08020.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08020>
+- [Bedrooms per Home in ZIP Code 08022 (Columbus, NJ)](bedrooms-per-home-08022.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08022>
+- [Bedrooms per Home in ZIP Code 08026 (Gibbsboro, NJ)](bedrooms-per-home-08026.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08026>
+- [Bedrooms per Home in ZIP Code 08027 (Gibbstown, NJ)](bedrooms-per-home-08027.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08027>
+- [Bedrooms per Home in ZIP Code 08028 (Glassboro, NJ)](bedrooms-per-home-08028.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08028>
+- [Bedrooms per Home in ZIP Code 08029 (Glendora, NJ)](bedrooms-per-home-08029.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08029>
+- [Bedrooms per Home in ZIP Code 08030 (Gloucester City, NJ)](bedrooms-per-home-08030.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08030>
+- [Bedrooms per Home in ZIP Code 08031 (Bellmawr, NJ)](bedrooms-per-home-08031.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08031>
+- [Bedrooms per Home in ZIP Code 08033 (Haddonfield, NJ)](bedrooms-per-home-08033.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08033>
+- [Bedrooms per Home in ZIP Code 08034 (Cherry Hill, NJ)](bedrooms-per-home-08034.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08034>
+- [Bedrooms per Home in ZIP Code 08035 (Haddon Heights, NJ)](bedrooms-per-home-08035.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08035>
+- [Bedrooms per Home in ZIP Code 08036 (Hainesport, NJ)](bedrooms-per-home-08036.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08036>
+- [Bedrooms per Home in ZIP Code 08037 (Hammonton, NJ)](bedrooms-per-home-08037.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08037>
+- [Bedrooms per Home in ZIP Code 08043 (Voorhees, NJ)](bedrooms-per-home-08043.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08043>
+- [Bedrooms per Home in ZIP Code 08045 (Lawnside, NJ)](bedrooms-per-home-08045.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08045>
+- [Bedrooms per Home in ZIP Code 08046 (Willingboro, NJ)](bedrooms-per-home-08046.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08046>
+- [Bedrooms per Home in ZIP Code 08048 (Lumberton, NJ)](bedrooms-per-home-08048.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08048>
+- [Bedrooms per Home in ZIP Code 08049 (Magnolia, NJ)](bedrooms-per-home-08049.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08049>
+- [Bedrooms per Home in ZIP Code 08050 (Manahawkin, NJ)](bedrooms-per-home-08050.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08050>
+- [Bedrooms per Home in ZIP Code 08051 (Mantua, NJ)](bedrooms-per-home-08051.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08051>
+- [Bedrooms per Home in ZIP Code 08052 (Maple Shade, NJ)](bedrooms-per-home-08052.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08052>
+- [Bedrooms per Home in ZIP Code 08055 (Medford, NJ)](bedrooms-per-home-08055.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08055>
+- [Bedrooms per Home in ZIP Code 08056 (Mickleton, NJ)](bedrooms-per-home-08056.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08056>
+- [Bedrooms per Home in ZIP Code 08057 (Moorestown, NJ)](bedrooms-per-home-08057.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08057>
+- [Bedrooms per Home in ZIP Code 08059 (Mount Ephraim, NJ)](bedrooms-per-home-08059.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08059>
+- [Bedrooms per Home in ZIP Code 08060 (Mount Holly, NJ)](bedrooms-per-home-08060.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08060>
+- [Bedrooms per Home in ZIP Code 08061 (Mount Royal, NJ)](bedrooms-per-home-08061.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08061>
+- [Bedrooms per Home in ZIP Code 08062 (Mullica Hill, NJ)](bedrooms-per-home-08062.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08062>
+- [Bedrooms per Home in ZIP Code 08063 (National Park, NJ)](bedrooms-per-home-08063.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08063>
+- [Bedrooms per Home in ZIP Code 08065 (Palmyra, NJ)](bedrooms-per-home-08065.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08065>
+- [Bedrooms per Home in ZIP Code 08066 (Paulsboro, NJ)](bedrooms-per-home-08066.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08066>
+- [Bedrooms per Home in ZIP Code 08067 (Pedricktown, NJ)](bedrooms-per-home-08067.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08067>
+- [Bedrooms per Home in ZIP Code 08068 (Pemberton, NJ)](bedrooms-per-home-08068.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08068>
+- [Bedrooms per Home in ZIP Code 08069 (Penns Grove, NJ)](bedrooms-per-home-08069.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08069>
+- [Bedrooms per Home in ZIP Code 08070 (Pennsville, NJ)](bedrooms-per-home-08070.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08070>
+- [Bedrooms per Home in ZIP Code 08071 (Pitman, NJ)](bedrooms-per-home-08071.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08071>
+- [Bedrooms per Home in ZIP Code 08075 (Riverside, NJ)](bedrooms-per-home-08075.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08075>
+- [Bedrooms per Home in ZIP Code 08077 (Riverton, NJ)](bedrooms-per-home-08077.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08077>
+- [Bedrooms per Home in ZIP Code 08078 (Runnemede, NJ)](bedrooms-per-home-08078.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08078>
+- [Bedrooms per Home in ZIP Code 08079 (Salem, NJ): 15.0% Have 4 or More Bedrooms](bedrooms-per-home-08079.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08079>
+- [Bedrooms per Home in ZIP Code 08083 (Somerdale, NJ)](bedrooms-per-home-08083.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08083>
+- [Bedrooms per Home in ZIP Code 08084 (Stratford, NJ)](bedrooms-per-home-08084.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08084>
+- [Bedrooms per Home in ZIP Code 08085 (Swedesboro, NJ)](bedrooms-per-home-08085.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08085>
+- [Bedrooms per Home in ZIP Code 08086 (Thorofare, NJ)](bedrooms-per-home-08086.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08086>
+- [Bedrooms per Home in ZIP Code 08087 (Tuckerton, NJ)](bedrooms-per-home-08087.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08087>
+- [Bedrooms per Home in ZIP Code 08088 (Vincentown, NJ)](bedrooms-per-home-08088.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08088>
+- [Bedrooms per Home in ZIP Code 08089 (Waterford Works, NJ)](bedrooms-per-home-08089.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08089>
+- [Bedrooms per Home in ZIP Code 08090 (Wenonah, NJ)](bedrooms-per-home-08090.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08090>
+- [Bedrooms per Home in ZIP Code 08091 (West Berlin, NJ)](bedrooms-per-home-08091.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08091>
+- [Bedrooms per Home in ZIP Code 08092 (West Creek, NJ)](bedrooms-per-home-08092.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08092>
+- [Bedrooms per Home in ZIP Code 08093 (Westville, NJ)](bedrooms-per-home-08093.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08093>
+- [Bedrooms per Home in ZIP Code 08097 (Woodbury Heights, NJ)](bedrooms-per-home-08097.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08097>
+- [Bedrooms per Home in ZIP Code 08098 (Woodstown, NJ)](bedrooms-per-home-08098.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08098>
+- [Bedrooms per Home in ZIP Code 08102 (Camden, NJ): 9.3% Have 4 or More Bedrooms](bedrooms-per-home-08102.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08102>
+- [Bedrooms per Home in ZIP Code 08103 (Camden, NJ)](bedrooms-per-home-08103.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08103>
+- [Bedrooms per Home in ZIP Code 08104 (Camden, NJ): 6.2% Have 4 or More Bedrooms](bedrooms-per-home-08104.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08104>
+- [Bedrooms per Home in ZIP Code 08105 (Camden, NJ)](bedrooms-per-home-08105.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08105>
+- [Bedrooms per Home in ZIP Code 08106 (Audubon, NJ)](bedrooms-per-home-08106.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08106>
+- [Bedrooms per Home in ZIP Code 08107 (Oaklyn, NJ)](bedrooms-per-home-08107.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08107>
+- [Bedrooms per Home in ZIP Code 08108 (Collingswood, NJ)](bedrooms-per-home-08108.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08108>
+- [Bedrooms per Home in ZIP Code 08109 (Merchantville, NJ)](bedrooms-per-home-08109.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08109>
+- [Bedrooms per Home in ZIP Code 08110 (Pennsauken, NJ)](bedrooms-per-home-08110.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08110>
+- [Bedrooms per Home in ZIP Code 08201 (Absecon, NJ)](bedrooms-per-home-08201.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08201>
+- [Bedrooms per Home in ZIP Code 08202 (Avalon, NJ)](bedrooms-per-home-08202.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08202>
+- [Bedrooms per Home in ZIP Code 08203 (Brigantine, NJ)](bedrooms-per-home-08203.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08203>
+- [Bedrooms per Home in ZIP Code 08204 (Cape May, NJ)](bedrooms-per-home-08204.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08204>
+- [Bedrooms per Home in ZIP Code 08205 (Absecon, NJ)](bedrooms-per-home-08205.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08205>
+- [Bedrooms per Home in ZIP Code 08210 (Cape May Court House, NJ)](bedrooms-per-home-08210.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08210>
+- [Bedrooms per Home in ZIP Code 08212 (Cape May Point, NJ)](bedrooms-per-home-08212.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08212>
+- [Bedrooms per Home in ZIP Code 08215 (Egg Harbor City, NJ)](bedrooms-per-home-08215.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08215>
+- [Bedrooms per Home in ZIP Code 08221 (Linwood, NJ)](bedrooms-per-home-08221.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08221>
+- [Bedrooms per Home in ZIP Code 08223 (Marmora, NJ)](bedrooms-per-home-08223.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08223>
+- [Bedrooms per Home in ZIP Code 08225 (Northfield, NJ)](bedrooms-per-home-08225.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08225>
+- [Bedrooms per Home in ZIP Code 08226 (Ocean City, NJ)](bedrooms-per-home-08226.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08226>
+- [Bedrooms per Home in ZIP Code 08230 (Ocean View, NJ)](bedrooms-per-home-08230.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08230>
+- [Bedrooms per Home in ZIP Code 08232 (Pleasantville, NJ)](bedrooms-per-home-08232.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08232>
+- [Bedrooms per Home in ZIP Code 08242 (Rio Grande, NJ)](bedrooms-per-home-08242.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08242>
+- [Bedrooms per Home in ZIP Code 08243 (Sea Isle City, NJ)](bedrooms-per-home-08243.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08243>
+- [Bedrooms per Home in ZIP Code 08244 (Somers Point, NJ)](bedrooms-per-home-08244.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08244>
+- [Bedrooms per Home in ZIP Code 08247 (Stone Harbor, NJ)](bedrooms-per-home-08247.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08247>
+- [Bedrooms per Home in ZIP Code 08248 (Strathmere, NJ)](bedrooms-per-home-08248.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08248>
+- [Bedrooms per Home in ZIP Code 08251 (Villas, NJ)](bedrooms-per-home-08251.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08251>
+- [Bedrooms per Home in ZIP Code 08260 (Wildwood, NJ)](bedrooms-per-home-08260.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08260>
+- [Bedrooms per Home in ZIP Code 08270 (Woodbine, NJ)](bedrooms-per-home-08270.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08270>
+- [Bedrooms per Home in ZIP Code 08310 (Buena, NJ): 10.4% Have 4 or More Bedrooms](bedrooms-per-home-08310.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08310>
+- [Bedrooms per Home in ZIP Code 08311 (Cedarville, NJ)](bedrooms-per-home-08311.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08311>
+- [Bedrooms per Home in ZIP Code 08312 (Clayton, NJ)](bedrooms-per-home-08312.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08312>
+- [Bedrooms per Home in ZIP Code 08317 (Dorothy, NJ)](bedrooms-per-home-08317.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08317>
+- [Bedrooms per Home in ZIP Code 08318 (Elmer, NJ): 27.5% Have 4 or More Bedrooms](bedrooms-per-home-08318.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08318>
+- [Bedrooms per Home in ZIP Code 08319 (Estell Manor, NJ)](bedrooms-per-home-08319.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08319>
+- [Bedrooms per Home in ZIP Code 08322 (Franklinville, NJ)](bedrooms-per-home-08322.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08322>
+- [Bedrooms per Home in ZIP Code 08326 (Landisville, NJ)](bedrooms-per-home-08326.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08326>
+- [Bedrooms per Home in ZIP Code 08328 (Malaga, NJ)](bedrooms-per-home-08328.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08328>
+- [Bedrooms per Home in ZIP Code 08330 (Mays Landing, NJ)](bedrooms-per-home-08330.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08330>
+- [Bedrooms per Home in ZIP Code 08341 (Minotola, NJ)](bedrooms-per-home-08341.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08341>
+- [Bedrooms per Home in ZIP Code 08343 (Monroeville, NJ)](bedrooms-per-home-08343.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08343>
+- [Bedrooms per Home in ZIP Code 08344 (Newfield, NJ)](bedrooms-per-home-08344.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08344>
+- [Bedrooms per Home in ZIP Code 08349 (Port Norris, NJ)](bedrooms-per-home-08349.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08349>
+- [Bedrooms per Home in ZIP Code 08361 (Vineland, NJ)](bedrooms-per-home-08361.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08361>
+- [Bedrooms per Home in ZIP Code 08402 (Margate City, NJ)](bedrooms-per-home-08402.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08402>
+- [Bedrooms per Home in ZIP Code 08403 (Longport, NJ)](bedrooms-per-home-08403.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08403>
+- [Bedrooms per Home in ZIP Code 08406 (Ventnor City, NJ)](bedrooms-per-home-08406.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08406>
+- [Bedrooms per Home in ZIP Code 08501 (Allentown, NJ)](bedrooms-per-home-08501.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08501>
+- [Bedrooms per Home in ZIP Code 08502 (Belle Mead, NJ)](bedrooms-per-home-08502.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08502>
+- [Bedrooms per Home in ZIP Code 08505 (Bordentown, NJ)](bedrooms-per-home-08505.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08505>
+- [Bedrooms per Home in ZIP Code 08510 (Millstone Township, NJ)](bedrooms-per-home-08510.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08510>
+- [Bedrooms per Home in ZIP Code 08512 (Cranbury, NJ)](bedrooms-per-home-08512.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08512>
+- [Bedrooms per Home in ZIP Code 08514 (Cream Ridge, NJ)](bedrooms-per-home-08514.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08514>
+- [Bedrooms per Home in ZIP Code 08515 (Chesterfield, NJ)](bedrooms-per-home-08515.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08515>
+- [Bedrooms per Home in ZIP Code 08518 (Florence, NJ)](bedrooms-per-home-08518.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08518>
+- [Bedrooms per Home in ZIP Code 08520 (Hightstown, NJ)](bedrooms-per-home-08520.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08520>
+- [Bedrooms per Home in ZIP Code 08525 (Hopewell, NJ)](bedrooms-per-home-08525.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08525>
+- [Bedrooms per Home in ZIP Code 08530 (Lambertville, NJ)](bedrooms-per-home-08530.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08530>
+- [Bedrooms per Home in ZIP Code 08533 (New Egypt, NJ)](bedrooms-per-home-08533.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08533>
+- [Bedrooms per Home in ZIP Code 08534 (Pennington, NJ)](bedrooms-per-home-08534.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08534>
+- [Bedrooms per Home in ZIP Code 08535 (Millstone Township, NJ)](bedrooms-per-home-08535.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08535>
+- [Bedrooms per Home in ZIP Code 08536 (Plainsboro, NJ)](bedrooms-per-home-08536.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08536>
+- [Bedrooms per Home in ZIP Code 08542 (Princeton, NJ)](bedrooms-per-home-08542.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08542>
+- [Bedrooms per Home in ZIP Code 08550 (Princeton Junction, NJ)](bedrooms-per-home-08550.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08550>
+- [Bedrooms per Home in ZIP Code 08551 (Ringoes, NJ)](bedrooms-per-home-08551.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08551>
+- [Bedrooms per Home in ZIP Code 08554 (Roebling, NJ)](bedrooms-per-home-08554.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08554>
+- [Bedrooms per Home in ZIP Code 08558 (Skillman, NJ)](bedrooms-per-home-08558.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08558>
+- [Bedrooms per Home in ZIP Code 08559 (Stockton, NJ)](bedrooms-per-home-08559.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08559>
+- [Bedrooms per Home in ZIP Code 08560 (Titusville, NJ)](bedrooms-per-home-08560.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08560>
+- [Bedrooms per Home in ZIP Code 08562 (Wrightstown, NJ)](bedrooms-per-home-08562.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08562>
+- [Bedrooms per Home in ZIP Code 08608 (Trenton, NJ)](bedrooms-per-home-08608.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08608>
+- [Bedrooms per Home in ZIP Code 08609 (Trenton, NJ)](bedrooms-per-home-08609.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08609>
+- [Bedrooms per Home in ZIP Code 08611 (Trenton, NJ)](bedrooms-per-home-08611.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08611>
+- [Bedrooms per Home in ZIP Code 08619 (Trenton, NJ)](bedrooms-per-home-08619.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08619>
+- [Bedrooms per Home in ZIP Code 08620 (Trenton, NJ)](bedrooms-per-home-08620.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08620>
+- [Bedrooms per Home in ZIP Code 08628 (Trenton, NJ)](bedrooms-per-home-08628.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08628>
+- [Bedrooms per Home in ZIP Code 08629 (Trenton, NJ)](bedrooms-per-home-08629.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08629>
+- [Bedrooms per Home in ZIP Code 08638 (Trenton, NJ)](bedrooms-per-home-08638.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08638>
+- [Bedrooms per Home in ZIP Code 08640 (Joint Base Mdl, NJ)](bedrooms-per-home-08640.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08640>
+- [Bedrooms per Home in ZIP Code 08641 (Joint Base Mdl, NJ)](bedrooms-per-home-08641.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08641>
+- [Bedrooms per Home in ZIP Code 08648 (Lawrence Township, NJ)](bedrooms-per-home-08648.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08648>
+- [Bedrooms per Home in ZIP Code 08690 (Trenton, NJ)](bedrooms-per-home-08690.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08690>
+- [Bedrooms per Home in ZIP Code 08691 (Trenton, NJ)](bedrooms-per-home-08691.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08691>
+- [Bedrooms per Home in ZIP Code 08721 (Bayville, NJ)](bedrooms-per-home-08721.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08721>
+- [Bedrooms per Home in ZIP Code 08722 (Beachwood, NJ)](bedrooms-per-home-08722.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08722>
+- [Bedrooms per Home in ZIP Code 08730 (Brielle, NJ)](bedrooms-per-home-08730.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08730>
+- [Bedrooms per Home in ZIP Code 08731 (Forked River, NJ)](bedrooms-per-home-08731.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08731>
+- [Bedrooms per Home in ZIP Code 08732 (Island Heights, NJ)](bedrooms-per-home-08732.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08732>
+- [Bedrooms per Home in ZIP Code 08733 (Lakehurst, NJ)](bedrooms-per-home-08733.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08733>
+- [Bedrooms per Home in ZIP Code 08734 (Lanoka Harbor, NJ)](bedrooms-per-home-08734.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08734>
+- [Bedrooms per Home in ZIP Code 08735 (Lavallette, NJ)](bedrooms-per-home-08735.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08735>
+- [Bedrooms per Home in ZIP Code 08736 (Manasquan, NJ)](bedrooms-per-home-08736.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08736>
+- [Bedrooms per Home in ZIP Code 08738 (Mantoloking, NJ)](bedrooms-per-home-08738.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08738>
+- [Bedrooms per Home in ZIP Code 08740 (Ocean Gate, NJ)](bedrooms-per-home-08740.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08740>
+- [Bedrooms per Home in ZIP Code 08741 (Pine Beach, NJ)](bedrooms-per-home-08741.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08741>
+- [Bedrooms per Home in ZIP Code 08742 (Point Pleasant Beach, NJ)](bedrooms-per-home-08742.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08742>
+- [Bedrooms per Home in ZIP Code 08750 (Sea Girt, NJ)](bedrooms-per-home-08750.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08750>
+- [Bedrooms per Home in ZIP Code 08751 (Seaside Heights, NJ)](bedrooms-per-home-08751.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08751>
+- [Bedrooms per Home in ZIP Code 08752 (Seaside Park, NJ)](bedrooms-per-home-08752.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08752>
+- [Bedrooms per Home in ZIP Code 08755 (Toms River, NJ)](bedrooms-per-home-08755.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08755>
+- [Bedrooms per Home in ZIP Code 08758 (Waretown, NJ)](bedrooms-per-home-08758.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08758>
+- [Bedrooms per Home in ZIP Code 08801 (Annandale, NJ)](bedrooms-per-home-08801.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08801>
+- [Bedrooms per Home in ZIP Code 08802 (Asbury, NJ)](bedrooms-per-home-08802.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08802>
+- [Bedrooms per Home in ZIP Code 08804 (Bloomsbury, NJ)](bedrooms-per-home-08804.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08804>
+- [Bedrooms per Home in ZIP Code 08805 (Bound Brook, NJ)](bedrooms-per-home-08805.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08805>
+- [Bedrooms per Home in ZIP Code 08809 (Clinton, NJ)](bedrooms-per-home-08809.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08809>
+- [Bedrooms per Home in ZIP Code 08810 (Dayton, NJ)](bedrooms-per-home-08810.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08810>
+- [Bedrooms per Home in ZIP Code 08812 (Dunellen, NJ)](bedrooms-per-home-08812.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08812>
+- [Bedrooms per Home in ZIP Code 08823 (Franklin Park, NJ)](bedrooms-per-home-08823.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08823>
+- [Bedrooms per Home in ZIP Code 08824 (Kendall Park, NJ)](bedrooms-per-home-08824.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08824>
+- [Bedrooms per Home in ZIP Code 08825 (Frenchtown, NJ)](bedrooms-per-home-08825.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08825>
+- [Bedrooms per Home in ZIP Code 08826 (Glen Gardner, NJ)](bedrooms-per-home-08826.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08826>
+- [Bedrooms per Home in ZIP Code 08827 (Hampton, NJ)](bedrooms-per-home-08827.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08827>
+- [Bedrooms per Home in ZIP Code 08828 (Helmetta, NJ)](bedrooms-per-home-08828.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08828>
+- [Bedrooms per Home in ZIP Code 08829 (High Bridge, NJ)](bedrooms-per-home-08829.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08829>
+- [Bedrooms per Home in ZIP Code 08830 (Iselin, NJ)](bedrooms-per-home-08830.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08830>
+- [Bedrooms per Home in ZIP Code 08832 (Keasbey, NJ)](bedrooms-per-home-08832.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08832>
+- [Bedrooms per Home in ZIP Code 08833 (Lebanon, NJ)](bedrooms-per-home-08833.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08833>
+- [Bedrooms per Home in ZIP Code 08835 (Manville, NJ)](bedrooms-per-home-08835.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08835>
+- [Bedrooms per Home in ZIP Code 08836 (Martinsville, NJ)](bedrooms-per-home-08836.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08836>
+- [Bedrooms per Home in ZIP Code 08837 (Edison, NJ)](bedrooms-per-home-08837.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08837>
+- [Bedrooms per Home in ZIP Code 08840 (Metuchen, NJ)](bedrooms-per-home-08840.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08840>
+- [Bedrooms per Home in ZIP Code 08846 (Middlesex, NJ)](bedrooms-per-home-08846.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08846>
+- [Bedrooms per Home in ZIP Code 08848 (Milford, NJ)](bedrooms-per-home-08848.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08848>
+- [Bedrooms per Home in ZIP Code 08850 (Milltown, NJ)](bedrooms-per-home-08850.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08850>
+- [Bedrooms per Home in ZIP Code 08852 (Monmouth Junction, NJ)](bedrooms-per-home-08852.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08852>
+- [Bedrooms per Home in ZIP Code 08853 (Neshanic Station, NJ)](bedrooms-per-home-08853.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08853>
+- [Bedrooms per Home in ZIP Code 08859 (Parlin, NJ)](bedrooms-per-home-08859.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08859>
+- [Bedrooms per Home in ZIP Code 08863 (Fords, NJ): 32.6% Have 4 or More Bedrooms](bedrooms-per-home-08863.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08863>
+- [Bedrooms per Home in ZIP Code 08865 (Phillipsburg, NJ)](bedrooms-per-home-08865.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08865>
+- [Bedrooms per Home in ZIP Code 08867 (Pittstown, NJ)](bedrooms-per-home-08867.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08867>
+- [Bedrooms per Home in ZIP Code 08869 (Raritan, NJ)](bedrooms-per-home-08869.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08869>
+- [Bedrooms per Home in ZIP Code 08872 (Sayreville, NJ)](bedrooms-per-home-08872.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08872>
+- [Bedrooms per Home in ZIP Code 08876 (Somerville, NJ)](bedrooms-per-home-08876.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08876>
+- [Bedrooms per Home in ZIP Code 08879 (South Amboy, NJ)](bedrooms-per-home-08879.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08879>
+- [Bedrooms per Home in ZIP Code 08880 (South Bound Brook, NJ)](bedrooms-per-home-08880.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08880>
+- [Bedrooms per Home in ZIP Code 08882 (South River, NJ)](bedrooms-per-home-08882.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08882>
+- [Bedrooms per Home in ZIP Code 08884 (Spotswood, NJ)](bedrooms-per-home-08884.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08884>
+- [Bedrooms per Home in ZIP Code 08886 (Stewartsville, NJ)](bedrooms-per-home-08886.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08886>
+- [Bedrooms per Home in ZIP Code 08887 (Three Bridges, NJ)](bedrooms-per-home-08887.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08887>
+- [Bedrooms per Home in ZIP Code 08889 (Whitehouse Station, NJ)](bedrooms-per-home-08889.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08889>
+- [Bedrooms per Home in ZIP Code 08904 (Highland Park, NJ)](bedrooms-per-home-08904.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/08904>
+- [Bedrooms per Home in ZIP Code 10001 (New York, NY)](bedrooms-per-home-10001.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10001>
+- [Bedrooms per Home in ZIP Code 10004 (New York, NY)](bedrooms-per-home-10004.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10004>
+- [Bedrooms per Home in ZIP Code 10005 (New York, NY)](bedrooms-per-home-10005.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10005>
+- [Bedrooms per Home in ZIP Code 10006 (New York, NY)](bedrooms-per-home-10006.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10006>
+- [Bedrooms per Home in ZIP Code 10007 (New York, NY)](bedrooms-per-home-10007.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10007>
+- [Bedrooms per Home in ZIP Code 10010 (New York, NY)](bedrooms-per-home-10010.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10010>
+- [Bedrooms per Home in ZIP Code 10011 (New York, NY)](bedrooms-per-home-10011.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10011>
+- [Bedrooms per Home in ZIP Code 10012 (New York, NY)](bedrooms-per-home-10012.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10012>
+- [Bedrooms per Home in ZIP Code 10013 (New York, NY)](bedrooms-per-home-10013.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10013>
+- [Bedrooms per Home in ZIP Code 10014 (New York, NY)](bedrooms-per-home-10014.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10014>
+- [Bedrooms per Home in ZIP Code 10016 (New York, NY)](bedrooms-per-home-10016.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10016>
+- [Bedrooms per Home in ZIP Code 10017 (New York, NY)](bedrooms-per-home-10017.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10017>
+- [Bedrooms per Home in ZIP Code 10018 (New York, NY)](bedrooms-per-home-10018.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10018>
+- [Bedrooms per Home in ZIP Code 10019 (New York, NY)](bedrooms-per-home-10019.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10019>
+- [Bedrooms per Home in ZIP Code 10021 (New York, NY)](bedrooms-per-home-10021.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10021>
+- [Bedrooms per Home in ZIP Code 10022 (New York, NY)](bedrooms-per-home-10022.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10022>
+- [Bedrooms per Home in ZIP Code 10026 (New York, NY)](bedrooms-per-home-10026.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10026>
+- [Bedrooms per Home in ZIP Code 10028 (New York, NY)](bedrooms-per-home-10028.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10028>
+- [Bedrooms per Home in ZIP Code 10030 (New York, NY)](bedrooms-per-home-10030.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10030>
+- [Bedrooms per Home in ZIP Code 10034 (New York, NY)](bedrooms-per-home-10034.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10034>
+- [Bedrooms per Home in ZIP Code 10035 (New York, NY)](bedrooms-per-home-10035.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10035>
+- [Bedrooms per Home in ZIP Code 10036 (New York, NY)](bedrooms-per-home-10036.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10036>
+- [Bedrooms per Home in ZIP Code 10037 (New York, NY)](bedrooms-per-home-10037.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10037>
+- [Bedrooms per Home in ZIP Code 10038 (New York, NY)](bedrooms-per-home-10038.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10038>
+- [Bedrooms per Home in ZIP Code 10039 (New York, NY)](bedrooms-per-home-10039.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10039>
+- [Bedrooms per Home in ZIP Code 10040 (New York, NY)](bedrooms-per-home-10040.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10040>
+- [Bedrooms per Home in ZIP Code 10044 (New York, NY)](bedrooms-per-home-10044.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10044>
+- [Bedrooms per Home in ZIP Code 10065 (New York, NY)](bedrooms-per-home-10065.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10065>
+- [Bedrooms per Home in ZIP Code 10069 (New York, NY)](bedrooms-per-home-10069.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10069>
+- [Bedrooms per Home in ZIP Code 10075 (New York, NY)](bedrooms-per-home-10075.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10075>
+- [Bedrooms per Home in ZIP Code 10162 (New York, NY)](bedrooms-per-home-10162.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10162>
+- [Bedrooms per Home in ZIP Code 10280 (New York, NY)](bedrooms-per-home-10280.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10280>
+- [Bedrooms per Home in ZIP Code 10282 (New York, NY)](bedrooms-per-home-10282.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10282>
+- [Bedrooms per Home in ZIP Code 10301 (Staten Island, NY)](bedrooms-per-home-10301.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10301>
+- [Bedrooms per Home in ZIP Code 10302 (Staten Island, NY)](bedrooms-per-home-10302.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10302>
+- [Bedrooms per Home in ZIP Code 10303 (Staten Island, NY)](bedrooms-per-home-10303.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10303>
+- [Bedrooms per Home in ZIP Code 10304 (Staten Island, NY)](bedrooms-per-home-10304.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10304>
+- [Bedrooms per Home in ZIP Code 10305 (Staten Island, NY)](bedrooms-per-home-10305.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10305>
+- [Bedrooms per Home in ZIP Code 10307 (Staten Island, NY)](bedrooms-per-home-10307.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10307>
+- [Bedrooms per Home in ZIP Code 10308 (Staten Island, NY)](bedrooms-per-home-10308.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10308>
+- [Bedrooms per Home in ZIP Code 10309 (Staten Island, NY)](bedrooms-per-home-10309.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10309>
+- [Bedrooms per Home in ZIP Code 10310 (Staten Island, NY)](bedrooms-per-home-10310.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10310>
+- [Bedrooms per Home in ZIP Code 10451 (Bronx, NY): 2.7% Have 4 or More Bedrooms](bedrooms-per-home-10451.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10451>
+- [Bedrooms per Home in ZIP Code 10454 (Bronx, NY): 6.2% Have 4 or More Bedrooms](bedrooms-per-home-10454.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10454>
+- [Bedrooms per Home in ZIP Code 10455 (Bronx, NY): 2.3% Have 4 or More Bedrooms](bedrooms-per-home-10455.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10455>
+- [Bedrooms per Home in ZIP Code 10459 (Bronx, NY): 4.4% Have 4 or More Bedrooms](bedrooms-per-home-10459.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10459>
+- [Bedrooms per Home in ZIP Code 10461 (Bronx, NY): 5.9% Have 4 or More Bedrooms](bedrooms-per-home-10461.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10461>
+- [Bedrooms per Home in ZIP Code 10464 (Bronx, NY): 13.6% Have 4 or More Bedrooms](bedrooms-per-home-10464.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10464>
+- [Bedrooms per Home in ZIP Code 10465 (Bronx, NY): 10.3% Have 4 or More Bedrooms](bedrooms-per-home-10465.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10465>
+- [Bedrooms per Home in ZIP Code 10470 (Bronx, NY): 10.6% Have 4 or More Bedrooms](bedrooms-per-home-10470.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10470>
+- [Bedrooms per Home in ZIP Code 10471 (Bronx, NY): 8.7% Have 4 or More Bedrooms](bedrooms-per-home-10471.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10471>
+- [Bedrooms per Home in ZIP Code 10474 (Bronx, NY): 4.5% Have 4 or More Bedrooms](bedrooms-per-home-10474.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10474>
+- [Bedrooms per Home in ZIP Code 10475 (Bronx, NY): 2.5% Have 4 or More Bedrooms](bedrooms-per-home-10475.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10475>
+- [Bedrooms per Home in ZIP Code 10501 (Amawalk, NY)](bedrooms-per-home-10501.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10501>
+- [Bedrooms per Home in ZIP Code 10502 (Ardsley, NY)](bedrooms-per-home-10502.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10502>
+- [Bedrooms per Home in ZIP Code 10504 (Armonk, NY)](bedrooms-per-home-10504.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10504>
+- [Bedrooms per Home in ZIP Code 10506 (Bedford, NY)](bedrooms-per-home-10506.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10506>
+- [Bedrooms per Home in ZIP Code 10507 (Bedford Hills, NY)](bedrooms-per-home-10507.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10507>
+- [Bedrooms per Home in ZIP Code 10509 (Brewster, NY)](bedrooms-per-home-10509.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10509>
+- [Bedrooms per Home in ZIP Code 10510 (Briarcliff Manor, NY)](bedrooms-per-home-10510.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10510>
+- [Bedrooms per Home in ZIP Code 10511 (Buchanan, NY)](bedrooms-per-home-10511.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10511>
+- [Bedrooms per Home in ZIP Code 10512 (Carmel, NY)](bedrooms-per-home-10512.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10512>
+- [Bedrooms per Home in ZIP Code 10514 (Chappaqua, NY)](bedrooms-per-home-10514.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10514>
+- [Bedrooms per Home in ZIP Code 10516 (Cold Spring, NY)](bedrooms-per-home-10516.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10516>
+- [Bedrooms per Home in ZIP Code 10518 (Cross River, NY)](bedrooms-per-home-10518.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10518>
+- [Bedrooms per Home in ZIP Code 10520 (Croton On Hudson, NY)](bedrooms-per-home-10520.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10520>
+- [Bedrooms per Home in ZIP Code 10522 (Dobbs Ferry, NY)](bedrooms-per-home-10522.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10522>
+- [Bedrooms per Home in ZIP Code 10523 (Elmsford, NY)](bedrooms-per-home-10523.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10523>
+- [Bedrooms per Home in ZIP Code 10524 (Garrison, NY)](bedrooms-per-home-10524.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10524>
+- [Bedrooms per Home in ZIP Code 10526 (Goldens Bridge, NY)](bedrooms-per-home-10526.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10526>
+- [Bedrooms per Home in ZIP Code 10528 (Harrison, NY)](bedrooms-per-home-10528.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10528>
+- [Bedrooms per Home in ZIP Code 10530 (Hartsdale, NY)](bedrooms-per-home-10530.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10530>
+- [Bedrooms per Home in ZIP Code 10532 (Hawthorne, NY)](bedrooms-per-home-10532.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10532>
+- [Bedrooms per Home in ZIP Code 10533 (Irvington, NY)](bedrooms-per-home-10533.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10533>
+- [Bedrooms per Home in ZIP Code 10536 (Katonah, NY)](bedrooms-per-home-10536.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10536>
+- [Bedrooms per Home in ZIP Code 10537 (Lake Peekskill, NY)](bedrooms-per-home-10537.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10537>
+- [Bedrooms per Home in ZIP Code 10538 (Larchmont, NY)](bedrooms-per-home-10538.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10538>
+- [Bedrooms per Home in ZIP Code 10541 (Mahopac, NY)](bedrooms-per-home-10541.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10541>
+- [Bedrooms per Home in ZIP Code 10543 (Mamaroneck, NY)](bedrooms-per-home-10543.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10543>
+- [Bedrooms per Home in ZIP Code 10546 (Millwood, NY)](bedrooms-per-home-10546.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10546>
+- [Bedrooms per Home in ZIP Code 10547 (Mohegan Lake, NY)](bedrooms-per-home-10547.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10547>
+- [Bedrooms per Home in ZIP Code 10548 (Montrose, NY)](bedrooms-per-home-10548.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10548>
+- [Bedrooms per Home in ZIP Code 10549 (Mount Kisco, NY)](bedrooms-per-home-10549.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10549>
+- [Bedrooms per Home in ZIP Code 10550 (Mount Vernon, NY)](bedrooms-per-home-10550.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10550>
+- [Bedrooms per Home in ZIP Code 10552 (Mount Vernon, NY)](bedrooms-per-home-10552.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10552>
+- [Bedrooms per Home in ZIP Code 10553 (Mount Vernon, NY)](bedrooms-per-home-10553.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10553>
+- [Bedrooms per Home in ZIP Code 10560 (North Salem, NY)](bedrooms-per-home-10560.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10560>
+- [Bedrooms per Home in ZIP Code 10562 (Ossining, NY)](bedrooms-per-home-10562.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10562>
+- [Bedrooms per Home in ZIP Code 10566 (Peekskill, NY)](bedrooms-per-home-10566.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10566>
+- [Bedrooms per Home in ZIP Code 10567 (Cortlandt Manor, NY)](bedrooms-per-home-10567.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10567>
+- [Bedrooms per Home in ZIP Code 10570 (Pleasantville, NY)](bedrooms-per-home-10570.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10570>
+- [Bedrooms per Home in ZIP Code 10573 (Port Chester, NY)](bedrooms-per-home-10573.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10573>
+- [Bedrooms per Home in ZIP Code 10576 (Pound Ridge, NY)](bedrooms-per-home-10576.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10576>
+- [Bedrooms per Home in ZIP Code 10577 (Purchase, NY)](bedrooms-per-home-10577.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10577>
+- [Bedrooms per Home in ZIP Code 10578 (Purdys, NY)](bedrooms-per-home-10578.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10578>
+- [Bedrooms per Home in ZIP Code 10579 (Putnam Valley, NY)](bedrooms-per-home-10579.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10579>
+- [Bedrooms per Home in ZIP Code 10580 (Rye, NY): 53.0% Have 4 or More Bedrooms](bedrooms-per-home-10580.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10580>
+- [Bedrooms per Home in ZIP Code 10583 (Scarsdale, NY)](bedrooms-per-home-10583.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10583>
+- [Bedrooms per Home in ZIP Code 10588 (Shrub Oak, NY)](bedrooms-per-home-10588.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10588>
+- [Bedrooms per Home in ZIP Code 10589 (Somers, NY)](bedrooms-per-home-10589.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10589>
+- [Bedrooms per Home in ZIP Code 10590 (South Salem, NY)](bedrooms-per-home-10590.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10590>
+- [Bedrooms per Home in ZIP Code 10591 (Tarrytown, NY)](bedrooms-per-home-10591.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10591>
+- [Bedrooms per Home in ZIP Code 10594 (Thornwood, NY)](bedrooms-per-home-10594.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10594>
+- [Bedrooms per Home in ZIP Code 10595 (Valhalla, NY)](bedrooms-per-home-10595.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10595>
+- [Bedrooms per Home in ZIP Code 10598 (Yorktown Heights, NY)](bedrooms-per-home-10598.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10598>
+- [Bedrooms per Home in ZIP Code 10601 (White Plains, NY)](bedrooms-per-home-10601.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10601>
+- [Bedrooms per Home in ZIP Code 10603 (White Plains, NY)](bedrooms-per-home-10603.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10603>
+- [Bedrooms per Home in ZIP Code 10604 (West Harrison, NY)](bedrooms-per-home-10604.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10604>
+- [Bedrooms per Home in ZIP Code 10605 (White Plains, NY)](bedrooms-per-home-10605.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10605>
+- [Bedrooms per Home in ZIP Code 10606 (White Plains, NY)](bedrooms-per-home-10606.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10606>
+- [Bedrooms per Home in ZIP Code 10607 (White Plains, NY)](bedrooms-per-home-10607.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10607>
+- [Bedrooms per Home in ZIP Code 10703 (Yonkers, NY)](bedrooms-per-home-10703.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10703>
+- [Bedrooms per Home in ZIP Code 10704 (Yonkers, NY)](bedrooms-per-home-10704.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10704>
+- [Bedrooms per Home in ZIP Code 10705 (Yonkers, NY)](bedrooms-per-home-10705.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10705>
+- [Bedrooms per Home in ZIP Code 10706 (Hastings On Hudson, NY)](bedrooms-per-home-10706.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10706>
+- [Bedrooms per Home in ZIP Code 10707 (Tuckahoe, NY)](bedrooms-per-home-10707.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10707>
+- [Bedrooms per Home in ZIP Code 10708 (Bronxville, NY)](bedrooms-per-home-10708.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10708>
+- [Bedrooms per Home in ZIP Code 10709 (Eastchester, NY)](bedrooms-per-home-10709.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10709>
+- [Bedrooms per Home in ZIP Code 10710 (Yonkers, NY)](bedrooms-per-home-10710.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10710>
+- [Bedrooms per Home in ZIP Code 10801 (New Rochelle, NY)](bedrooms-per-home-10801.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10801>
+- [Bedrooms per Home in ZIP Code 10803 (Pelham, NY)](bedrooms-per-home-10803.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10803>
+- [Bedrooms per Home in ZIP Code 10804 (New Rochelle, NY)](bedrooms-per-home-10804.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10804>
+- [Bedrooms per Home in ZIP Code 10805 (New Rochelle, NY)](bedrooms-per-home-10805.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10805>
+- [Bedrooms per Home in ZIP Code 10901 (Suffern, NY)](bedrooms-per-home-10901.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10901>
+- [Bedrooms per Home in ZIP Code 10913 (Blauvelt, NY)](bedrooms-per-home-10913.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10913>
+- [Bedrooms per Home in ZIP Code 10916 (Campbell Hall, NY)](bedrooms-per-home-10916.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10916>
+- [Bedrooms per Home in ZIP Code 10917 (Central Valley, NY)](bedrooms-per-home-10917.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10917>
+- [Bedrooms per Home in ZIP Code 10918 (Chester, NY)](bedrooms-per-home-10918.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10918>
+- [Bedrooms per Home in ZIP Code 10919 (Circleville, NY)](bedrooms-per-home-10919.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10919>
+- [Bedrooms per Home in ZIP Code 10920 (Congers, NY)](bedrooms-per-home-10920.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10920>
+- [Bedrooms per Home in ZIP Code 10921 (Florida, NY)](bedrooms-per-home-10921.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10921>
+- [Bedrooms per Home in ZIP Code 10922 (Fort Montgomery, NY)](bedrooms-per-home-10922.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10922>
+- [Bedrooms per Home in ZIP Code 10923 (Garnerville, NY)](bedrooms-per-home-10923.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10923>
+- [Bedrooms per Home in ZIP Code 10924 (Goshen, NY)](bedrooms-per-home-10924.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10924>
+- [Bedrooms per Home in ZIP Code 10925 (Greenwood Lake, NY)](bedrooms-per-home-10925.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10925>
+- [Bedrooms per Home in ZIP Code 10926 (Harriman, NY)](bedrooms-per-home-10926.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10926>
+- [Bedrooms per Home in ZIP Code 10927 (Haverstraw, NY)](bedrooms-per-home-10927.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10927>
+- [Bedrooms per Home in ZIP Code 10928 (Highland Falls, NY)](bedrooms-per-home-10928.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10928>
+- [Bedrooms per Home in ZIP Code 10930 (Highland Mills, NY)](bedrooms-per-home-10930.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10930>
+- [Bedrooms per Home in ZIP Code 10941 (Middletown, NY)](bedrooms-per-home-10941.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10941>
+- [Bedrooms per Home in ZIP Code 10952 (Monsey, NY)](bedrooms-per-home-10952.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10952>
+- [Bedrooms per Home in ZIP Code 10954 (Nanuet, NY)](bedrooms-per-home-10954.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10954>
+- [Bedrooms per Home in ZIP Code 10956 (New City, NY)](bedrooms-per-home-10956.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10956>
+- [Bedrooms per Home in ZIP Code 10958 (New Hampton, NY)](bedrooms-per-home-10958.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10958>
+- [Bedrooms per Home in ZIP Code 10960 (Nyack, NY): 17.1% Have 4 or More Bedrooms](bedrooms-per-home-10960.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10960>
+- [Bedrooms per Home in ZIP Code 10962 (Orangeburg, NY)](bedrooms-per-home-10962.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10962>
+- [Bedrooms per Home in ZIP Code 10963 (Otisville, NY)](bedrooms-per-home-10963.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10963>
+- [Bedrooms per Home in ZIP Code 10964 (Palisades, NY)](bedrooms-per-home-10964.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10964>
+- [Bedrooms per Home in ZIP Code 10965 (Pearl River, NY)](bedrooms-per-home-10965.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10965>
+- [Bedrooms per Home in ZIP Code 10968 (Piermont, NY)](bedrooms-per-home-10968.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10968>
+- [Bedrooms per Home in ZIP Code 10970 (Pomona, NY)](bedrooms-per-home-10970.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10970>
+- [Bedrooms per Home in ZIP Code 10973 (Slate Hill, NY)](bedrooms-per-home-10973.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10973>
+- [Bedrooms per Home in ZIP Code 10974 (Sloatsburg, NY)](bedrooms-per-home-10974.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10974>
+- [Bedrooms per Home in ZIP Code 10976 (Sparkill, NY)](bedrooms-per-home-10976.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10976>
+- [Bedrooms per Home in ZIP Code 10980 (Stony Point, NY)](bedrooms-per-home-10980.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10980>
+- [Bedrooms per Home in ZIP Code 10983 (Tappan, NY)](bedrooms-per-home-10983.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10983>
+- [Bedrooms per Home in ZIP Code 10984 (Thiells, NY)](bedrooms-per-home-10984.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10984>
+- [Bedrooms per Home in ZIP Code 10986 (Tomkins Cove, NY)](bedrooms-per-home-10986.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10986>
+- [Bedrooms per Home in ZIP Code 10987 (Tuxedo Park, NY)](bedrooms-per-home-10987.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10987>
+- [Bedrooms per Home in ZIP Code 10989 (Valley Cottage, NY)](bedrooms-per-home-10989.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10989>
+- [Bedrooms per Home in ZIP Code 10990 (Warwick, NY)](bedrooms-per-home-10990.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10990>
+- [Bedrooms per Home in ZIP Code 10992 (Washingtonville, NY)](bedrooms-per-home-10992.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10992>
+- [Bedrooms per Home in ZIP Code 10993 (West Haverstraw, NY)](bedrooms-per-home-10993.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10993>
+- [Bedrooms per Home in ZIP Code 10994 (West Nyack, NY)](bedrooms-per-home-10994.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10994>
+- [Bedrooms per Home in ZIP Code 10996 (West Point, NY)](bedrooms-per-home-10996.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10996>
+- [Bedrooms per Home in ZIP Code 10998 (Westtown, NY)](bedrooms-per-home-10998.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/10998>
+- [Bedrooms per Home in ZIP Code 11001 (Floral Park, NY)](bedrooms-per-home-11001.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11001>
+- [Bedrooms per Home in ZIP Code 11003 (Elmont, NY)](bedrooms-per-home-11003.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11003>
+- [Bedrooms per Home in ZIP Code 11004 (Glen Oaks, NY)](bedrooms-per-home-11004.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11004>
+- [Bedrooms per Home in ZIP Code 11005 (Floral Park, NY)](bedrooms-per-home-11005.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11005>
+- [Bedrooms per Home in ZIP Code 11010 (Franklin Square, NY)](bedrooms-per-home-11010.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11010>
+- [Bedrooms per Home in ZIP Code 11020 (Great Neck, NY)](bedrooms-per-home-11020.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11020>
+- [Bedrooms per Home in ZIP Code 11021 (Great Neck, NY)](bedrooms-per-home-11021.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11021>
+- [Bedrooms per Home in ZIP Code 11023 (Great Neck, NY)](bedrooms-per-home-11023.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11023>
+- [Bedrooms per Home in ZIP Code 11024 (Great Neck, NY)](bedrooms-per-home-11024.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11024>
+- [Bedrooms per Home in ZIP Code 11030 (Manhasset, NY)](bedrooms-per-home-11030.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11030>
+- [Bedrooms per Home in ZIP Code 11040 (New Hyde Park, NY)](bedrooms-per-home-11040.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11040>
+- [Bedrooms per Home in ZIP Code 11050 (Port Washington, NY)](bedrooms-per-home-11050.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11050>
+- [Bedrooms per Home in ZIP Code 11096 (Inwood, NY)](bedrooms-per-home-11096.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11096>
+- [Bedrooms per Home in ZIP Code 11101 (Long Island City, NY)](bedrooms-per-home-11101.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11101>
+- [Bedrooms per Home in ZIP Code 11102 (Astoria, NY)](bedrooms-per-home-11102.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11102>
+- [Bedrooms per Home in ZIP Code 11103 (Astoria, NY)](bedrooms-per-home-11103.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11103>
+- [Bedrooms per Home in ZIP Code 11104 (Sunnyside, NY)](bedrooms-per-home-11104.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11104>
+- [Bedrooms per Home in ZIP Code 11105 (Astoria, NY)](bedrooms-per-home-11105.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11105>
+- [Bedrooms per Home in ZIP Code 11106 (Astoria, NY)](bedrooms-per-home-11106.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11106>
+- [Bedrooms per Home in ZIP Code 11109 (Long Island City, NY)](bedrooms-per-home-11109.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11109>
+- [Bedrooms per Home in ZIP Code 11205 (Brooklyn, NY)](bedrooms-per-home-11205.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11205>
+- [Bedrooms per Home in ZIP Code 11217 (Brooklyn, NY)](bedrooms-per-home-11217.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11217>
+- [Bedrooms per Home in ZIP Code 11222 (Brooklyn, NY)](bedrooms-per-home-11222.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11222>
+- [Bedrooms per Home in ZIP Code 11224 (Brooklyn, NY)](bedrooms-per-home-11224.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11224>
+- [Bedrooms per Home in ZIP Code 11228 (Brooklyn, NY)](bedrooms-per-home-11228.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11228>
+- [Bedrooms per Home in ZIP Code 11231 (Brooklyn, NY)](bedrooms-per-home-11231.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11231>
+- [Bedrooms per Home in ZIP Code 11232 (Brooklyn, NY)](bedrooms-per-home-11232.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11232>
+- [Bedrooms per Home in ZIP Code 11237 (Brooklyn, NY)](bedrooms-per-home-11237.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11237>
+- [Bedrooms per Home in ZIP Code 11239 (Brooklyn, NY)](bedrooms-per-home-11239.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11239>
+- [Bedrooms per Home in ZIP Code 11249 (Brooklyn, NY)](bedrooms-per-home-11249.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11249>
+- [Bedrooms per Home in ZIP Code 11354 (Flushing, NY)](bedrooms-per-home-11354.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11354>
+- [Bedrooms per Home in ZIP Code 11356 (College Point, NY)](bedrooms-per-home-11356.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11356>
+- [Bedrooms per Home in ZIP Code 11357 (Whitestone, NY)](bedrooms-per-home-11357.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11357>
+- [Bedrooms per Home in ZIP Code 11358 (Flushing, NY)](bedrooms-per-home-11358.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11358>
+- [Bedrooms per Home in ZIP Code 11360 (Bayside, NY)](bedrooms-per-home-11360.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11360>
+- [Bedrooms per Home in ZIP Code 11361 (Bayside, NY)](bedrooms-per-home-11361.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11361>
+- [Bedrooms per Home in ZIP Code 11362 (Little Neck, NY)](bedrooms-per-home-11362.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11362>
+- [Bedrooms per Home in ZIP Code 11363 (Little Neck, NY)](bedrooms-per-home-11363.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11363>
+- [Bedrooms per Home in ZIP Code 11364 (Oakland Gardens, NY)](bedrooms-per-home-11364.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11364>
+- [Bedrooms per Home in ZIP Code 11365 (Fresh Meadows, NY)](bedrooms-per-home-11365.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11365>
+- [Bedrooms per Home in ZIP Code 11366 (Fresh Meadows, NY)](bedrooms-per-home-11366.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11366>
+- [Bedrooms per Home in ZIP Code 11367 (Flushing, NY)](bedrooms-per-home-11367.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11367>
+- [Bedrooms per Home in ZIP Code 11369 (East Elmhurst, NY)](bedrooms-per-home-11369.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11369>
+- [Bedrooms per Home in ZIP Code 11370 (East Elmhurst, NY)](bedrooms-per-home-11370.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11370>
+- [Bedrooms per Home in ZIP Code 11374 (Rego Park, NY)](bedrooms-per-home-11374.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11374>
+- [Bedrooms per Home in ZIP Code 11378 (Maspeth, NY)](bedrooms-per-home-11378.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11378>
+- [Bedrooms per Home in ZIP Code 11379 (Middle Village, NY)](bedrooms-per-home-11379.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11379>
+- [Bedrooms per Home in ZIP Code 11411 (Cambria Heights, NY)](bedrooms-per-home-11411.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11411>
+- [Bedrooms per Home in ZIP Code 11412 (Saint Albans, NY)](bedrooms-per-home-11412.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11412>
+- [Bedrooms per Home in ZIP Code 11413 (Springfield Gardens, NY)](bedrooms-per-home-11413.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11413>
+- [Bedrooms per Home in ZIP Code 11414 (Howard Beach, NY)](bedrooms-per-home-11414.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11414>
+- [Bedrooms per Home in ZIP Code 11415 (Kew Gardens, NY)](bedrooms-per-home-11415.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11415>
+- [Bedrooms per Home in ZIP Code 11416 (Ozone Park, NY)](bedrooms-per-home-11416.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11416>
+- [Bedrooms per Home in ZIP Code 11417 (Ozone Park, NY)](bedrooms-per-home-11417.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11417>
+- [Bedrooms per Home in ZIP Code 11418 (Richmond Hill, NY)](bedrooms-per-home-11418.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11418>
+- [Bedrooms per Home in ZIP Code 11419 (South Richmond Hill, NY)](bedrooms-per-home-11419.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11419>
+- [Bedrooms per Home in ZIP Code 11420 (South Ozone Park, NY)](bedrooms-per-home-11420.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11420>
+- [Bedrooms per Home in ZIP Code 11421 (Woodhaven, NY)](bedrooms-per-home-11421.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11421>
+- [Bedrooms per Home in ZIP Code 11422 (Rosedale, NY)](bedrooms-per-home-11422.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11422>
+- [Bedrooms per Home in ZIP Code 11423 (Hollis, NY)](bedrooms-per-home-11423.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11423>
+- [Bedrooms per Home in ZIP Code 11426 (Bellerose, NY)](bedrooms-per-home-11426.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11426>
+- [Bedrooms per Home in ZIP Code 11427 (Queens Village, NY)](bedrooms-per-home-11427.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11427>
+- [Bedrooms per Home in ZIP Code 11428 (Queens Village, NY)](bedrooms-per-home-11428.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11428>
+- [Bedrooms per Home in ZIP Code 11429 (Queens Village, NY)](bedrooms-per-home-11429.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11429>
+- [Bedrooms per Home in ZIP Code 11433 (Jamaica, NY)](bedrooms-per-home-11433.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11433>
+- [Bedrooms per Home in ZIP Code 11436 (Jamaica, NY)](bedrooms-per-home-11436.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11436>
+- [Bedrooms per Home in ZIP Code 11501 (Mineola, NY)](bedrooms-per-home-11501.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11501>
+- [Bedrooms per Home in ZIP Code 11507 (Albertson, NY)](bedrooms-per-home-11507.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11507>
+- [Bedrooms per Home in ZIP Code 11509 (Atlantic Beach, NY)](bedrooms-per-home-11509.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11509>
+- [Bedrooms per Home in ZIP Code 11510 (Baldwin, NY)](bedrooms-per-home-11510.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11510>
+- [Bedrooms per Home in ZIP Code 11514 (Carle Place, NY)](bedrooms-per-home-11514.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11514>
+- [Bedrooms per Home in ZIP Code 11516 (Cedarhurst, NY)](bedrooms-per-home-11516.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11516>
+- [Bedrooms per Home in ZIP Code 11518 (East Rockaway, NY)](bedrooms-per-home-11518.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11518>
+- [Bedrooms per Home in ZIP Code 11520 (Freeport, NY)](bedrooms-per-home-11520.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11520>
+- [Bedrooms per Home in ZIP Code 11530 (Garden City, NY)](bedrooms-per-home-11530.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11530>
+- [Bedrooms per Home in ZIP Code 11542 (Glen Cove, NY)](bedrooms-per-home-11542.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11542>
+- [Bedrooms per Home in ZIP Code 11545 (Glen Head, NY)](bedrooms-per-home-11545.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11545>
+- [Bedrooms per Home in ZIP Code 11552 (West Hempstead, NY)](bedrooms-per-home-11552.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11552>
+- [Bedrooms per Home in ZIP Code 11553 (Uniondale, NY)](bedrooms-per-home-11553.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11553>
+- [Bedrooms per Home in ZIP Code 11554 (East Meadow, NY)](bedrooms-per-home-11554.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11554>
+- [Bedrooms per Home in ZIP Code 11557 (Hewlett, NY)](bedrooms-per-home-11557.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11557>
+- [Bedrooms per Home in ZIP Code 11558 (Island Park, NY)](bedrooms-per-home-11558.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11558>
+- [Bedrooms per Home in ZIP Code 11559 (Lawrence, NY)](bedrooms-per-home-11559.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11559>
+- [Bedrooms per Home in ZIP Code 11560 (Locust Valley, NY)](bedrooms-per-home-11560.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11560>
+- [Bedrooms per Home in ZIP Code 11561 (Long Beach, NY)](bedrooms-per-home-11561.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11561>
+- [Bedrooms per Home in ZIP Code 11563 (Lynbrook, NY)](bedrooms-per-home-11563.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11563>
+- [Bedrooms per Home in ZIP Code 11565 (Malverne, NY)](bedrooms-per-home-11565.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11565>
+- [Bedrooms per Home in ZIP Code 11566 (Merrick, NY)](bedrooms-per-home-11566.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11566>
+- [Bedrooms per Home in ZIP Code 11568 (Old Westbury, NY)](bedrooms-per-home-11568.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11568>
+- [Bedrooms per Home in ZIP Code 11569 (Point Lookout, NY)](bedrooms-per-home-11569.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11569>
+- [Bedrooms per Home in ZIP Code 11570 (Rockville Centre, NY)](bedrooms-per-home-11570.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11570>
+- [Bedrooms per Home in ZIP Code 11572 (Oceanside, NY)](bedrooms-per-home-11572.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11572>
+- [Bedrooms per Home in ZIP Code 11575 (Roosevelt, NY)](bedrooms-per-home-11575.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11575>
+- [Bedrooms per Home in ZIP Code 11576 (Roslyn, NY)](bedrooms-per-home-11576.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11576>
+- [Bedrooms per Home in ZIP Code 11577 (Roslyn Heights, NY)](bedrooms-per-home-11577.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11577>
+- [Bedrooms per Home in ZIP Code 11579 (Sea Cliff, NY)](bedrooms-per-home-11579.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11579>
+- [Bedrooms per Home in ZIP Code 11580 (Valley Stream, NY)](bedrooms-per-home-11580.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11580>
+- [Bedrooms per Home in ZIP Code 11581 (Valley Stream, NY)](bedrooms-per-home-11581.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11581>
+- [Bedrooms per Home in ZIP Code 11590 (Westbury, NY)](bedrooms-per-home-11590.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11590>
+- [Bedrooms per Home in ZIP Code 11596 (Williston Park, NY)](bedrooms-per-home-11596.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11596>
+- [Bedrooms per Home in ZIP Code 11598 (Woodmere, NY)](bedrooms-per-home-11598.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11598>
+- [Bedrooms per Home in ZIP Code 11692 (Arverne, NY)](bedrooms-per-home-11692.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11692>
+- [Bedrooms per Home in ZIP Code 11693 (Far Rockaway, NY)](bedrooms-per-home-11693.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11693>
+- [Bedrooms per Home in ZIP Code 11694 (Rockaway Park, NY)](bedrooms-per-home-11694.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11694>
+- [Bedrooms per Home in ZIP Code 11697 (Breezy Point, NY)](bedrooms-per-home-11697.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11697>
+- [Bedrooms per Home in ZIP Code 11701 (Amityville, NY)](bedrooms-per-home-11701.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11701>
+- [Bedrooms per Home in ZIP Code 11702 (Babylon, NY)](bedrooms-per-home-11702.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11702>
+- [Bedrooms per Home in ZIP Code 11703 (North Babylon, NY)](bedrooms-per-home-11703.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11703>
+- [Bedrooms per Home in ZIP Code 11704 (West Babylon, NY)](bedrooms-per-home-11704.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11704>
+- [Bedrooms per Home in ZIP Code 11705 (Bayport, NY)](bedrooms-per-home-11705.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11705>
+- [Bedrooms per Home in ZIP Code 11709 (Bayville, NY)](bedrooms-per-home-11709.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11709>
+- [Bedrooms per Home in ZIP Code 11710 (Bellmore, NY)](bedrooms-per-home-11710.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11710>
+- [Bedrooms per Home in ZIP Code 11713 (Bellport, NY)](bedrooms-per-home-11713.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11713>
+- [Bedrooms per Home in ZIP Code 11714 (Bethpage, NY)](bedrooms-per-home-11714.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11714>
+- [Bedrooms per Home in ZIP Code 11715 (Blue Point, NY)](bedrooms-per-home-11715.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11715>
+- [Bedrooms per Home in ZIP Code 11716 (Bohemia, NY)](bedrooms-per-home-11716.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11716>
+- [Bedrooms per Home in ZIP Code 11718 (Brightwaters, NY)](bedrooms-per-home-11718.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11718>
+- [Bedrooms per Home in ZIP Code 11719 (Brookhaven, NY)](bedrooms-per-home-11719.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11719>
+- [Bedrooms per Home in ZIP Code 11720 (Centereach, NY)](bedrooms-per-home-11720.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11720>
+- [Bedrooms per Home in ZIP Code 11721 (Centerport, NY)](bedrooms-per-home-11721.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11721>
+- [Bedrooms per Home in ZIP Code 11722 (Central Islip, NY)](bedrooms-per-home-11722.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11722>
+- [Bedrooms per Home in ZIP Code 11724 (Cold Spring Harbor, NY)](bedrooms-per-home-11724.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11724>
+- [Bedrooms per Home in ZIP Code 11725 (Commack, NY)](bedrooms-per-home-11725.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11725>
+- [Bedrooms per Home in ZIP Code 11726 (Copiague, NY)](bedrooms-per-home-11726.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11726>
+- [Bedrooms per Home in ZIP Code 11727 (Coram, NY): 27.1% Have 4 or More Bedrooms](bedrooms-per-home-11727.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11727>
+- [Bedrooms per Home in ZIP Code 11729 (Deer Park, NY)](bedrooms-per-home-11729.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11729>
+- [Bedrooms per Home in ZIP Code 11730 (East Islip, NY)](bedrooms-per-home-11730.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11730>
+- [Bedrooms per Home in ZIP Code 11731 (East Northport, NY)](bedrooms-per-home-11731.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11731>
+- [Bedrooms per Home in ZIP Code 11732 (East Norwich, NY)](bedrooms-per-home-11732.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11732>
+- [Bedrooms per Home in ZIP Code 11733 (East Setauket, NY)](bedrooms-per-home-11733.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11733>
+- [Bedrooms per Home in ZIP Code 11735 (Farmingdale, NY)](bedrooms-per-home-11735.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11735>
+- [Bedrooms per Home in ZIP Code 11738 (Farmingville, NY)](bedrooms-per-home-11738.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11738>
+- [Bedrooms per Home in ZIP Code 11739 (Great River, NY)](bedrooms-per-home-11739.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11739>
+- [Bedrooms per Home in ZIP Code 11740 (Greenlawn, NY)](bedrooms-per-home-11740.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11740>
+- [Bedrooms per Home in ZIP Code 11741 (Holbrook, NY)](bedrooms-per-home-11741.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11741>
+- [Bedrooms per Home in ZIP Code 11742 (Holtsville, NY)](bedrooms-per-home-11742.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11742>
+- [Bedrooms per Home in ZIP Code 11743 (Huntington, NY)](bedrooms-per-home-11743.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11743>
+- [Bedrooms per Home in ZIP Code 11747 (Melville, NY)](bedrooms-per-home-11747.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11747>
+- [Bedrooms per Home in ZIP Code 11749 (Islandia, NY)](bedrooms-per-home-11749.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11749>
+- [Bedrooms per Home in ZIP Code 11751 (Islip, NY): 29.9% Have 4 or More Bedrooms](bedrooms-per-home-11751.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11751>
+- [Bedrooms per Home in ZIP Code 11752 (Islip Terrace, NY)](bedrooms-per-home-11752.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11752>
+- [Bedrooms per Home in ZIP Code 11753 (Jericho, NY)](bedrooms-per-home-11753.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11753>
+- [Bedrooms per Home in ZIP Code 11754 (Kings Park, NY)](bedrooms-per-home-11754.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11754>
+- [Bedrooms per Home in ZIP Code 11755 (Lake Grove, NY)](bedrooms-per-home-11755.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11755>
+- [Bedrooms per Home in ZIP Code 11756 (Levittown, NY)](bedrooms-per-home-11756.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11756>
+- [Bedrooms per Home in ZIP Code 11757 (Lindenhurst, NY)](bedrooms-per-home-11757.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11757>
+- [Bedrooms per Home in ZIP Code 11762 (Massapequa Park, NY)](bedrooms-per-home-11762.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11762>
+- [Bedrooms per Home in ZIP Code 11763 (Medford, NY)](bedrooms-per-home-11763.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11763>
+- [Bedrooms per Home in ZIP Code 11764 (Miller Place, NY)](bedrooms-per-home-11764.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11764>
+- [Bedrooms per Home in ZIP Code 11766 (Mount Sinai, NY)](bedrooms-per-home-11766.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11766>
+- [Bedrooms per Home in ZIP Code 11767 (Nesconset, NY)](bedrooms-per-home-11767.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11767>
+- [Bedrooms per Home in ZIP Code 11768 (Northport, NY)](bedrooms-per-home-11768.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11768>
+- [Bedrooms per Home in ZIP Code 11769 (Oakdale, NY)](bedrooms-per-home-11769.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11769>
+- [Bedrooms per Home in ZIP Code 11770 (Ocean Beach, NY)](bedrooms-per-home-11770.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11770>
+- [Bedrooms per Home in ZIP Code 11771 (Oyster Bay, NY)](bedrooms-per-home-11771.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11771>
+- [Bedrooms per Home in ZIP Code 11772 (Patchogue, NY)](bedrooms-per-home-11772.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11772>
+- [Bedrooms per Home in ZIP Code 11776 (Port Jefferson Station, NY)](bedrooms-per-home-11776.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11776>
+- [Bedrooms per Home in ZIP Code 11777 (Port Jefferson, NY)](bedrooms-per-home-11777.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11777>
+- [Bedrooms per Home in ZIP Code 11778 (Rocky Point, NY)](bedrooms-per-home-11778.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11778>
+- [Bedrooms per Home in ZIP Code 11779 (Ronkonkoma, NY)](bedrooms-per-home-11779.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11779>
+- [Bedrooms per Home in ZIP Code 11780 (Saint James, NY)](bedrooms-per-home-11780.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11780>
+- [Bedrooms per Home in ZIP Code 11782 (Sayville, NY)](bedrooms-per-home-11782.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11782>
+- [Bedrooms per Home in ZIP Code 11783 (Seaford, NY)](bedrooms-per-home-11783.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11783>
+- [Bedrooms per Home in ZIP Code 11784 (Selden, NY)](bedrooms-per-home-11784.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11784>
+- [Bedrooms per Home in ZIP Code 11786 (Shoreham, NY)](bedrooms-per-home-11786.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11786>
+- [Bedrooms per Home in ZIP Code 11787 (Smithtown, NY)](bedrooms-per-home-11787.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11787>
+- [Bedrooms per Home in ZIP Code 11788 (Hauppauge, NY)](bedrooms-per-home-11788.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11788>
+- [Bedrooms per Home in ZIP Code 11789 (Sound Beach, NY)](bedrooms-per-home-11789.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11789>
+- [Bedrooms per Home in ZIP Code 11790 (Stony Brook, NY)](bedrooms-per-home-11790.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11790>
+- [Bedrooms per Home in ZIP Code 11791 (Syosset, NY)](bedrooms-per-home-11791.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11791>
+- [Bedrooms per Home in ZIP Code 11792 (Wading River, NY)](bedrooms-per-home-11792.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11792>
+- [Bedrooms per Home in ZIP Code 11793 (Wantagh, NY)](bedrooms-per-home-11793.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11793>
+- [Bedrooms per Home in ZIP Code 11795 (West Islip, NY)](bedrooms-per-home-11795.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11795>
+- [Bedrooms per Home in ZIP Code 11796 (West Sayville, NY)](bedrooms-per-home-11796.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11796>
+- [Bedrooms per Home in ZIP Code 11797 (Woodbury, NY)](bedrooms-per-home-11797.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11797>
+- [Bedrooms per Home in ZIP Code 11801 (Hicksville, NY)](bedrooms-per-home-11801.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11801>
+- [Bedrooms per Home in ZIP Code 11803 (Plainview, NY)](bedrooms-per-home-11803.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11803>
+- [Bedrooms per Home in ZIP Code 11804 (Old Bethpage, NY)](bedrooms-per-home-11804.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11804>
+- [Bedrooms per Home in ZIP Code 11901 (Riverhead, NY)](bedrooms-per-home-11901.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11901>
+- [Bedrooms per Home in ZIP Code 11930 (Amagansett, NY)](bedrooms-per-home-11930.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11930>
+- [Bedrooms per Home in ZIP Code 11932 (Bridgehampton, NY)](bedrooms-per-home-11932.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11932>
+- [Bedrooms per Home in ZIP Code 11933 (Calverton, NY)](bedrooms-per-home-11933.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11933>
+- [Bedrooms per Home in ZIP Code 11934 (Center Moriches, NY)](bedrooms-per-home-11934.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11934>
+- [Bedrooms per Home in ZIP Code 11935 (Cutchogue, NY)](bedrooms-per-home-11935.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11935>
+- [Bedrooms per Home in ZIP Code 11937 (East Hampton, NY)](bedrooms-per-home-11937.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11937>
+- [Bedrooms per Home in ZIP Code 11939 (East Marion, NY)](bedrooms-per-home-11939.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11939>
+- [Bedrooms per Home in ZIP Code 11940 (East Moriches, NY)](bedrooms-per-home-11940.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11940>
+- [Bedrooms per Home in ZIP Code 11941 (Eastport, NY)](bedrooms-per-home-11941.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11941>
+- [Bedrooms per Home in ZIP Code 11942 (East Quogue, NY)](bedrooms-per-home-11942.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11942>
+- [Bedrooms per Home in ZIP Code 11944 (Greenport, NY)](bedrooms-per-home-11944.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11944>
+- [Bedrooms per Home in ZIP Code 11946 (Hampton Bays, NY)](bedrooms-per-home-11946.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11946>
+- [Bedrooms per Home in ZIP Code 11948 (Laurel, NY)](bedrooms-per-home-11948.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11948>
+- [Bedrooms per Home in ZIP Code 11949 (Manorville, NY)](bedrooms-per-home-11949.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11949>
+- [Bedrooms per Home in ZIP Code 11950 (Mastic, NY)](bedrooms-per-home-11950.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11950>
+- [Bedrooms per Home in ZIP Code 11951 (Mastic Beach, NY)](bedrooms-per-home-11951.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11951>
+- [Bedrooms per Home in ZIP Code 11952 (Mattituck, NY)](bedrooms-per-home-11952.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11952>
+- [Bedrooms per Home in ZIP Code 11953 (Middle Island, NY)](bedrooms-per-home-11953.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11953>
+- [Bedrooms per Home in ZIP Code 11954 (Montauk, NY)](bedrooms-per-home-11954.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11954>
+- [Bedrooms per Home in ZIP Code 11955 (Moriches, NY)](bedrooms-per-home-11955.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11955>
+- [Bedrooms per Home in ZIP Code 11957 (Orient, NY)](bedrooms-per-home-11957.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11957>
+- [Bedrooms per Home in ZIP Code 11958 (Peconic, NY)](bedrooms-per-home-11958.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11958>
+- [Bedrooms per Home in ZIP Code 11959 (Quogue, NY)](bedrooms-per-home-11959.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11959>
+- [Bedrooms per Home in ZIP Code 11960 (Remsenburg, NY)](bedrooms-per-home-11960.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11960>
+- [Bedrooms per Home in ZIP Code 11961 (Ridge, NY): 18.6% Have 4 or More Bedrooms](bedrooms-per-home-11961.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11961>
+- [Bedrooms per Home in ZIP Code 11962 (Sagaponack, NY)](bedrooms-per-home-11962.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11962>
+- [Bedrooms per Home in ZIP Code 11963 (Sag Harbor, NY)](bedrooms-per-home-11963.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11963>
+- [Bedrooms per Home in ZIP Code 11964 (Shelter Island, NY)](bedrooms-per-home-11964.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11964>
+- [Bedrooms per Home in ZIP Code 11965 (Shelter Island Heights, NY)](bedrooms-per-home-11965.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11965>
+- [Bedrooms per Home in ZIP Code 11967 (Shirley, NY)](bedrooms-per-home-11967.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11967>
+- [Bedrooms per Home in ZIP Code 11968 (Southampton, NY)](bedrooms-per-home-11968.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11968>
+- [Bedrooms per Home in ZIP Code 11971 (Southold, NY)](bedrooms-per-home-11971.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11971>
+- [Bedrooms per Home in ZIP Code 11975 (Wainscott, NY)](bedrooms-per-home-11975.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11975>
+- [Bedrooms per Home in ZIP Code 11976 (Water Mill, NY)](bedrooms-per-home-11976.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11976>
+- [Bedrooms per Home in ZIP Code 11977 (Westhampton, NY)](bedrooms-per-home-11977.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11977>
+- [Bedrooms per Home in ZIP Code 11978 (Westhampton Beach, NY)](bedrooms-per-home-11978.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11978>
+- [Bedrooms per Home in ZIP Code 11980 (Yaphank, NY)](bedrooms-per-home-11980.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/11980>
+- [Bedrooms per Home in ZIP Code 12009 (Altamont, NY)](bedrooms-per-home-12009.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12009>
+- [Bedrooms per Home in ZIP Code 12010 (Amsterdam, NY)](bedrooms-per-home-12010.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12010>
+- [Bedrooms per Home in ZIP Code 12015 (Athens, NY)](bedrooms-per-home-12015.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12015>
+- [Bedrooms per Home in ZIP Code 12018 (Averill Park, NY)](bedrooms-per-home-12018.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12018>
+- [Bedrooms per Home in ZIP Code 12019 (Ballston Lake, NY)](bedrooms-per-home-12019.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12019>
+- [Bedrooms per Home in ZIP Code 12020 (Ballston Spa, NY)](bedrooms-per-home-12020.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12020>
+- [Bedrooms per Home in ZIP Code 12023 (Berne, NY): 17.7% Have 4 or More Bedrooms](bedrooms-per-home-12023.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12023>
+- [Bedrooms per Home in ZIP Code 12025 (Broadalbin, NY)](bedrooms-per-home-12025.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12025>
+- [Bedrooms per Home in ZIP Code 12027 (Burnt Hills, NY)](bedrooms-per-home-12027.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12027>
+- [Bedrooms per Home in ZIP Code 12029 (Canaan, NY)](bedrooms-per-home-12029.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12029>
+- [Bedrooms per Home in ZIP Code 12032 (Caroga Lake, NY)](bedrooms-per-home-12032.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12032>
+- [Bedrooms per Home in ZIP Code 12033 (Castleton On Hudson, NY)](bedrooms-per-home-12033.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12033>
+- [Bedrooms per Home in ZIP Code 12037 (Chatham, NY)](bedrooms-per-home-12037.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12037>
+- [Bedrooms per Home in ZIP Code 12043 (Cobleskill, NY)](bedrooms-per-home-12043.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12043>
+- [Bedrooms per Home in ZIP Code 12047 (Cohoes, NY)](bedrooms-per-home-12047.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12047>
+- [Bedrooms per Home in ZIP Code 12051 (Coxsackie, NY)](bedrooms-per-home-12051.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12051>
+- [Bedrooms per Home in ZIP Code 12052 (Cropseyville, NY)](bedrooms-per-home-12052.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12052>
+- [Bedrooms per Home in ZIP Code 12053 (Delanson, NY)](bedrooms-per-home-12053.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12053>
+- [Bedrooms per Home in ZIP Code 12054 (Delmar, NY)](bedrooms-per-home-12054.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12054>
+- [Bedrooms per Home in ZIP Code 12056 (Duanesburg, NY)](bedrooms-per-home-12056.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12056>
+- [Bedrooms per Home in ZIP Code 12057 (Eagle Bridge, NY)](bedrooms-per-home-12057.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12057>
+- [Bedrooms per Home in ZIP Code 12058 (Earlton, NY)](bedrooms-per-home-12058.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12058>
+- [Bedrooms per Home in ZIP Code 12059 (East Berne, NY)](bedrooms-per-home-12059.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12059>
+- [Bedrooms per Home in ZIP Code 12060 (East Chatham, NY)](bedrooms-per-home-12060.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12060>
+- [Bedrooms per Home in ZIP Code 12061 (East Greenbush, NY)](bedrooms-per-home-12061.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12061>
+- [Bedrooms per Home in ZIP Code 12062 (East Nassau, NY)](bedrooms-per-home-12062.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12062>
+- [Bedrooms per Home in ZIP Code 12065 (Clifton Park, NY)](bedrooms-per-home-12065.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12065>
+- [Bedrooms per Home in ZIP Code 12066 (Esperance, NY)](bedrooms-per-home-12066.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12066>
+- [Bedrooms per Home in ZIP Code 12067 (Feura Bush, NY)](bedrooms-per-home-12067.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12067>
+- [Bedrooms per Home in ZIP Code 12068 (Fonda, NY): 13.6% Have 4 or More Bedrooms](bedrooms-per-home-12068.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12068>
+- [Bedrooms per Home in ZIP Code 12070 (Fort Johnson, NY)](bedrooms-per-home-12070.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12070>
+- [Bedrooms per Home in ZIP Code 12072 (Fultonville, NY)](bedrooms-per-home-12072.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12072>
+- [Bedrooms per Home in ZIP Code 12074 (Galway, NY)](bedrooms-per-home-12074.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12074>
+- [Bedrooms per Home in ZIP Code 12075 (Ghent, NY): 31.9% Have 4 or More Bedrooms](bedrooms-per-home-12075.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12075>
+- [Bedrooms per Home in ZIP Code 12076 (Gilboa, NY)](bedrooms-per-home-12076.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12076>
+- [Bedrooms per Home in ZIP Code 12077 (Glenmont, NY)](bedrooms-per-home-12077.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12077>
+- [Bedrooms per Home in ZIP Code 12078 (Gloversville, NY)](bedrooms-per-home-12078.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12078>
+- [Bedrooms per Home in ZIP Code 12083 (Greenville, NY)](bedrooms-per-home-12083.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12083>
+- [Bedrooms per Home in ZIP Code 12084 (Guilderland, NY)](bedrooms-per-home-12084.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12084>
+- [Bedrooms per Home in ZIP Code 12086 (Hagaman, NY)](bedrooms-per-home-12086.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12086>
+- [Bedrooms per Home in ZIP Code 12087 (Hannacroix, NY)](bedrooms-per-home-12087.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12087>
+- [Bedrooms per Home in ZIP Code 12090 (Hoosick Falls, NY)](bedrooms-per-home-12090.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12090>
+- [Bedrooms per Home in ZIP Code 12092 (Howes Cave, NY)](bedrooms-per-home-12092.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12092>
+- [Bedrooms per Home in ZIP Code 12093 (Jefferson, NY)](bedrooms-per-home-12093.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12093>
+- [Bedrooms per Home in ZIP Code 12094 (Johnsonville, NY)](bedrooms-per-home-12094.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12094>
+- [Bedrooms per Home in ZIP Code 12095 (Johnstown, NY)](bedrooms-per-home-12095.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12095>
+- [Bedrooms per Home in ZIP Code 12106 (Kinderhook, NY)](bedrooms-per-home-12106.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12106>
+- [Bedrooms per Home in ZIP Code 12108 (Lake Pleasant, NY)](bedrooms-per-home-12108.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12108>
+- [Bedrooms per Home in ZIP Code 12110 (Latham, NY)](bedrooms-per-home-12110.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12110>
+- [Bedrooms per Home in ZIP Code 12116 (Maryland, NY)](bedrooms-per-home-12116.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12116>
+- [Bedrooms per Home in ZIP Code 12117 (Mayfield, NY)](bedrooms-per-home-12117.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12117>
+- [Bedrooms per Home in ZIP Code 12118 (Mechanicville, NY)](bedrooms-per-home-12118.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12118>
+- [Bedrooms per Home in ZIP Code 12121 (Melrose, NY)](bedrooms-per-home-12121.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12121>
+- [Bedrooms per Home in ZIP Code 12122 (Middleburgh, NY)](bedrooms-per-home-12122.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12122>
+- [Bedrooms per Home in ZIP Code 12123 (Nassau, NY)](bedrooms-per-home-12123.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12123>
+- [Bedrooms per Home in ZIP Code 12125 (New Lebanon, NY)](bedrooms-per-home-12125.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12125>
+- [Bedrooms per Home in ZIP Code 12134 (Northville, NY)](bedrooms-per-home-12134.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12134>
+- [Bedrooms per Home in ZIP Code 12136 (Old Chatham, NY)](bedrooms-per-home-12136.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12136>
+- [Bedrooms per Home in ZIP Code 12137 (Pattersonville, NY)](bedrooms-per-home-12137.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12137>
+- [Bedrooms per Home in ZIP Code 12138 (Petersburg, NY)](bedrooms-per-home-12138.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12138>
+- [Bedrooms per Home in ZIP Code 12139 (Piseco, NY)](bedrooms-per-home-12139.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12139>
+- [Bedrooms per Home in ZIP Code 12140 (Poestenkill, NY)](bedrooms-per-home-12140.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12140>
+- [Bedrooms per Home in ZIP Code 12143 (Ravena, NY)](bedrooms-per-home-12143.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12143>
+- [Bedrooms per Home in ZIP Code 12144 (Rensselaer, NY)](bedrooms-per-home-12144.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12144>
+- [Bedrooms per Home in ZIP Code 12148 (Rexford, NY)](bedrooms-per-home-12148.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12148>
+- [Bedrooms per Home in ZIP Code 12149 (Richmondville, NY)](bedrooms-per-home-12149.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12149>
+- [Bedrooms per Home in ZIP Code 12154 (Schaghticoke, NY)](bedrooms-per-home-12154.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12154>
+- [Bedrooms per Home in ZIP Code 12155 (Schenevus, NY)](bedrooms-per-home-12155.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12155>
+- [Bedrooms per Home in ZIP Code 12157 (Schoharie, NY)](bedrooms-per-home-12157.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12157>
+- [Bedrooms per Home in ZIP Code 12158 (Selkirk, NY)](bedrooms-per-home-12158.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12158>
+- [Bedrooms per Home in ZIP Code 12159 (Slingerlands, NY)](bedrooms-per-home-12159.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12159>
+- [Bedrooms per Home in ZIP Code 12164 (Speculator, NY)](bedrooms-per-home-12164.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12164>
+- [Bedrooms per Home in ZIP Code 12166 (Sprakers, NY)](bedrooms-per-home-12166.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12166>
+- [Bedrooms per Home in ZIP Code 12167 (Stamford, NY)](bedrooms-per-home-12167.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12167>
+- [Bedrooms per Home in ZIP Code 12168 (Stephentown, NY)](bedrooms-per-home-12168.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12168>
+- [Bedrooms per Home in ZIP Code 12170 (Stillwater, NY)](bedrooms-per-home-12170.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12170>
+- [Bedrooms per Home in ZIP Code 12173 (Stuyvesant, NY)](bedrooms-per-home-12173.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12173>
+- [Bedrooms per Home in ZIP Code 12175 (Summit, NY)](bedrooms-per-home-12175.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12175>
+- [Bedrooms per Home in ZIP Code 12180 (Troy, NY): 15.1% Have 4 or More Bedrooms](bedrooms-per-home-12180.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12180>
+- [Bedrooms per Home in ZIP Code 12182 (Troy, NY): 14.2% Have 4 or More Bedrooms](bedrooms-per-home-12182.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12182>
+- [Bedrooms per Home in ZIP Code 12183 (Troy, NY): 7.0% Have 4 or More Bedrooms](bedrooms-per-home-12183.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12183>
+- [Bedrooms per Home in ZIP Code 12184 (Valatie, NY)](bedrooms-per-home-12184.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12184>
+- [Bedrooms per Home in ZIP Code 12185 (Valley Falls, NY)](bedrooms-per-home-12185.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12185>
+- [Bedrooms per Home in ZIP Code 12186 (Voorheesville, NY)](bedrooms-per-home-12186.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12186>
+- [Bedrooms per Home in ZIP Code 12188 (Waterford, NY)](bedrooms-per-home-12188.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12188>
+- [Bedrooms per Home in ZIP Code 12189 (Watervliet, NY)](bedrooms-per-home-12189.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12189>
+- [Bedrooms per Home in ZIP Code 12190 (Wells, NY): 16.2% Have 4 or More Bedrooms](bedrooms-per-home-12190.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12190>
+- [Bedrooms per Home in ZIP Code 12192 (West Coxsackie, NY)](bedrooms-per-home-12192.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12192>
+- [Bedrooms per Home in ZIP Code 12193 (Westerlo, NY)](bedrooms-per-home-12193.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12193>
+- [Bedrooms per Home in ZIP Code 12196 (West Sand Lake, NY)](bedrooms-per-home-12196.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12196>
+- [Bedrooms per Home in ZIP Code 12197 (Worcester, NY)](bedrooms-per-home-12197.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12197>
+- [Bedrooms per Home in ZIP Code 12198 (Wynantskill, NY)](bedrooms-per-home-12198.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12198>
+- [Bedrooms per Home in ZIP Code 12202 (Albany, NY): 6.5% Have 4 or More Bedrooms](bedrooms-per-home-12202.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12202>
+- [Bedrooms per Home in ZIP Code 12203 (Albany, NY)](bedrooms-per-home-12203.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12203>
+- [Bedrooms per Home in ZIP Code 12204 (Albany, NY): 9.7% Have 4 or More Bedrooms](bedrooms-per-home-12204.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12204>
+- [Bedrooms per Home in ZIP Code 12205 (Albany, NY)](bedrooms-per-home-12205.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12205>
+- [Bedrooms per Home in ZIP Code 12206 (Albany, NY): 8.8% Have 4 or More Bedrooms](bedrooms-per-home-12206.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12206>
+- [Bedrooms per Home in ZIP Code 12207 (Albany, NY): 2.3% Have 4 or More Bedrooms](bedrooms-per-home-12207.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12207>
+- [Bedrooms per Home in ZIP Code 12208 (Albany, NY)](bedrooms-per-home-12208.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12208>
+- [Bedrooms per Home in ZIP Code 12209 (Albany, NY)](bedrooms-per-home-12209.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12209>
+- [Bedrooms per Home in ZIP Code 12210 (Albany, NY): 5.4% Have 4 or More Bedrooms](bedrooms-per-home-12210.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12210>
+- [Bedrooms per Home in ZIP Code 12211 (Albany, NY)](bedrooms-per-home-12211.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12211>
+- [Bedrooms per Home in ZIP Code 12302 (Schenectady, NY)](bedrooms-per-home-12302.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12302>
+- [Bedrooms per Home in ZIP Code 12303 (Schenectady, NY)](bedrooms-per-home-12303.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12303>
+- [Bedrooms per Home in ZIP Code 12304 (Schenectady, NY)](bedrooms-per-home-12304.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12304>
+- [Bedrooms per Home in ZIP Code 12305 (Schenectady, NY)](bedrooms-per-home-12305.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12305>
+- [Bedrooms per Home in ZIP Code 12306 (Schenectady, NY)](bedrooms-per-home-12306.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12306>
+- [Bedrooms per Home in ZIP Code 12307 (Schenectady, NY)](bedrooms-per-home-12307.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12307>
+- [Bedrooms per Home in ZIP Code 12308 (Schenectady, NY)](bedrooms-per-home-12308.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12308>
+- [Bedrooms per Home in ZIP Code 12309 (Schenectady, NY)](bedrooms-per-home-12309.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12309>
+- [Bedrooms per Home in ZIP Code 12401 (Kingston, NY)](bedrooms-per-home-12401.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12401>
+- [Bedrooms per Home in ZIP Code 12404 (Accord, NY)](bedrooms-per-home-12404.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12404>
+- [Bedrooms per Home in ZIP Code 12406 (Arkville, NY)](bedrooms-per-home-12406.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12406>
+- [Bedrooms per Home in ZIP Code 12409 (Bearsville, NY)](bedrooms-per-home-12409.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12409>
+- [Bedrooms per Home in ZIP Code 12410 (Big Indian, NY)](bedrooms-per-home-12410.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12410>
+- [Bedrooms per Home in ZIP Code 12413 (Cairo, NY): 12.8% Have 4 or More Bedrooms](bedrooms-per-home-12413.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12413>
+- [Bedrooms per Home in ZIP Code 12414 (Catskill, NY)](bedrooms-per-home-12414.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12414>
+- [Bedrooms per Home in ZIP Code 12418 (Cornwallville, NY)](bedrooms-per-home-12418.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12418>
+- [Bedrooms per Home in ZIP Code 12423 (East Durham, NY)](bedrooms-per-home-12423.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12423>
+- [Bedrooms per Home in ZIP Code 12428 (Ellenville, NY)](bedrooms-per-home-12428.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12428>
+- [Bedrooms per Home in ZIP Code 12430 (Fleischmanns, NY)](bedrooms-per-home-12430.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12430>
+- [Bedrooms per Home in ZIP Code 12431 (Freehold, NY)](bedrooms-per-home-12431.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12431>
+- [Bedrooms per Home in ZIP Code 12434 (Grand Gorge, NY)](bedrooms-per-home-12434.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12434>
+- [Bedrooms per Home in ZIP Code 12439 (Hensonville, NY)](bedrooms-per-home-12439.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12439>
+- [Bedrooms per Home in ZIP Code 12440 (High Falls, NY)](bedrooms-per-home-12440.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12440>
+- [Bedrooms per Home in ZIP Code 12442 (Hunter, NY)](bedrooms-per-home-12442.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12442>
+- [Bedrooms per Home in ZIP Code 12443 (Hurley, NY)](bedrooms-per-home-12443.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12443>
+- [Bedrooms per Home in ZIP Code 12444 (Jewett, NY)](bedrooms-per-home-12444.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12444>
+- [Bedrooms per Home in ZIP Code 12446 (Kerhonkson, NY)](bedrooms-per-home-12446.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12446>
+- [Bedrooms per Home in ZIP Code 12449 (Lake Katrine, NY)](bedrooms-per-home-12449.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12449>
+- [Bedrooms per Home in ZIP Code 12451 (Leeds, NY): 13.1% Have 4 or More Bedrooms](bedrooms-per-home-12451.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12451>
+- [Bedrooms per Home in ZIP Code 12455 (Margaretville, NY)](bedrooms-per-home-12455.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12455>
+- [Bedrooms per Home in ZIP Code 12457 (Mount Tremper, NY)](bedrooms-per-home-12457.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12457>
+- [Bedrooms per Home in ZIP Code 12458 (Napanoch, NY)](bedrooms-per-home-12458.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12458>
+- [Bedrooms per Home in ZIP Code 12461 (Olivebridge, NY)](bedrooms-per-home-12461.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12461>
+- [Bedrooms per Home in ZIP Code 12463 (Palenville, NY)](bedrooms-per-home-12463.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12463>
+- [Bedrooms per Home in ZIP Code 12464 (Phoenicia, NY)](bedrooms-per-home-12464.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12464>
+- [Bedrooms per Home in ZIP Code 12466 (Port Ewen, NY)](bedrooms-per-home-12466.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12466>
+- [Bedrooms per Home in ZIP Code 12468 (Prattsville, NY)](bedrooms-per-home-12468.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12468>
+- [Bedrooms per Home in ZIP Code 12469 (Preston Hollow, NY)](bedrooms-per-home-12469.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12469>
+- [Bedrooms per Home in ZIP Code 12472 (Rosendale, NY)](bedrooms-per-home-12472.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12472>
+- [Bedrooms per Home in ZIP Code 12474 (Roxbury, NY)](bedrooms-per-home-12474.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12474>
+- [Bedrooms per Home in ZIP Code 12477 (Saugerties, NY)](bedrooms-per-home-12477.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12477>
+- [Bedrooms per Home in ZIP Code 12481 (Shokan, NY)](bedrooms-per-home-12481.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12481>
+- [Bedrooms per Home in ZIP Code 12484 (Stone Ridge, NY)](bedrooms-per-home-12484.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12484>
+- [Bedrooms per Home in ZIP Code 12485 (Tannersville, NY)](bedrooms-per-home-12485.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12485>
+- [Bedrooms per Home in ZIP Code 12486 (Tillson, NY)](bedrooms-per-home-12486.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12486>
+- [Bedrooms per Home in ZIP Code 12487 (Ulster Park, NY)](bedrooms-per-home-12487.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12487>
+- [Bedrooms per Home in ZIP Code 12491 (West Hurley, NY)](bedrooms-per-home-12491.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12491>
+- [Bedrooms per Home in ZIP Code 12494 (West Shokan, NY)](bedrooms-per-home-12494.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12494>
+- [Bedrooms per Home in ZIP Code 12496 (Windham, NY)](bedrooms-per-home-12496.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12496>
+- [Bedrooms per Home in ZIP Code 12498 (Woodstock, NY)](bedrooms-per-home-12498.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12498>
+- [Bedrooms per Home in ZIP Code 12501 (Amenia, NY)](bedrooms-per-home-12501.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12501>
+- [Bedrooms per Home in ZIP Code 12502 (Ancram, NY)](bedrooms-per-home-12502.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12502>
+- [Bedrooms per Home in ZIP Code 12503 (Ancramdale, NY)](bedrooms-per-home-12503.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12503>
+- [Bedrooms per Home in ZIP Code 12508 (Beacon, NY)](bedrooms-per-home-12508.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12508>
+- [Bedrooms per Home in ZIP Code 12514 (Clinton Corners, NY)](bedrooms-per-home-12514.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12514>
+- [Bedrooms per Home in ZIP Code 12515 (Clintondale, NY)](bedrooms-per-home-12515.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12515>
+- [Bedrooms per Home in ZIP Code 12516 (Copake, NY)](bedrooms-per-home-12516.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12516>
+- [Bedrooms per Home in ZIP Code 12518 (Cornwall, NY)](bedrooms-per-home-12518.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12518>
+- [Bedrooms per Home in ZIP Code 12520 (Cornwall On Hudson, NY)](bedrooms-per-home-12520.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12520>
+- [Bedrooms per Home in ZIP Code 12521 (Craryville, NY)](bedrooms-per-home-12521.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12521>
+- [Bedrooms per Home in ZIP Code 12522 (Dover Plains, NY)](bedrooms-per-home-12522.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12522>
+- [Bedrooms per Home in ZIP Code 12523 (Elizaville, NY)](bedrooms-per-home-12523.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12523>
+- [Bedrooms per Home in ZIP Code 12524 (Fishkill, NY)](bedrooms-per-home-12524.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12524>
+- [Bedrooms per Home in ZIP Code 12525 (Gardiner, NY)](bedrooms-per-home-12525.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12525>
+- [Bedrooms per Home in ZIP Code 12526 (Germantown, NY)](bedrooms-per-home-12526.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12526>
+- [Bedrooms per Home in ZIP Code 12528 (Highland, NY)](bedrooms-per-home-12528.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12528>
+- [Bedrooms per Home in ZIP Code 12529 (Hillsdale, NY)](bedrooms-per-home-12529.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12529>
+- [Bedrooms per Home in ZIP Code 12531 (Holmes, NY)](bedrooms-per-home-12531.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12531>
+- [Bedrooms per Home in ZIP Code 12533 (Hopewell Junction, NY)](bedrooms-per-home-12533.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12533>
+- [Bedrooms per Home in ZIP Code 12534 (Hudson, NY)](bedrooms-per-home-12534.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12534>
+- [Bedrooms per Home in ZIP Code 12538 (Hyde Park, NY)](bedrooms-per-home-12538.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12538>
+- [Bedrooms per Home in ZIP Code 12540 (Lagrangeville, NY)](bedrooms-per-home-12540.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12540>
+- [Bedrooms per Home in ZIP Code 12542 (Marlboro, NY)](bedrooms-per-home-12542.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12542>
+- [Bedrooms per Home in ZIP Code 12543 (Maybrook, NY)](bedrooms-per-home-12543.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12543>
+- [Bedrooms per Home in ZIP Code 12545 (Millbrook, NY)](bedrooms-per-home-12545.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12545>
+- [Bedrooms per Home in ZIP Code 12546 (Millerton, NY)](bedrooms-per-home-12546.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12546>
+- [Bedrooms per Home in ZIP Code 12547 (Milton, NY)](bedrooms-per-home-12547.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12547>
+- [Bedrooms per Home in ZIP Code 12549 (Montgomery, NY)](bedrooms-per-home-12549.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12549>
+- [Bedrooms per Home in ZIP Code 12553 (New Windsor, NY)](bedrooms-per-home-12553.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12553>
+- [Bedrooms per Home in ZIP Code 12561 (New Paltz, NY)](bedrooms-per-home-12561.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12561>
+- [Bedrooms per Home in ZIP Code 12563 (Patterson, NY)](bedrooms-per-home-12563.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12563>
+- [Bedrooms per Home in ZIP Code 12564 (Pawling, NY)](bedrooms-per-home-12564.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12564>
+- [Bedrooms per Home in ZIP Code 12565 (Philmont, NY)](bedrooms-per-home-12565.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12565>
+- [Bedrooms per Home in ZIP Code 12566 (Pine Bush, NY)](bedrooms-per-home-12566.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12566>
+- [Bedrooms per Home in ZIP Code 12567 (Pine Plains, NY)](bedrooms-per-home-12567.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12567>
+- [Bedrooms per Home in ZIP Code 12569 (Pleasant Valley, NY)](bedrooms-per-home-12569.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12569>
+- [Bedrooms per Home in ZIP Code 12570 (Poughquag, NY)](bedrooms-per-home-12570.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12570>
+- [Bedrooms per Home in ZIP Code 12571 (Red Hook, NY)](bedrooms-per-home-12571.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12571>
+- [Bedrooms per Home in ZIP Code 12572 (Rhinebeck, NY)](bedrooms-per-home-12572.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12572>
+- [Bedrooms per Home in ZIP Code 12575 (Rock Tavern, NY)](bedrooms-per-home-12575.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12575>
+- [Bedrooms per Home in ZIP Code 12577 (Salisbury Mills, NY)](bedrooms-per-home-12577.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12577>
+- [Bedrooms per Home in ZIP Code 12578 (Salt Point, NY)](bedrooms-per-home-12578.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12578>
+- [Bedrooms per Home in ZIP Code 12580 (Staatsburg, NY)](bedrooms-per-home-12580.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12580>
+- [Bedrooms per Home in ZIP Code 12581 (Stanfordville, NY)](bedrooms-per-home-12581.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12581>
+- [Bedrooms per Home in ZIP Code 12582 (Stormville, NY)](bedrooms-per-home-12582.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12582>
+- [Bedrooms per Home in ZIP Code 12583 (Tivoli, NY)](bedrooms-per-home-12583.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12583>
+- [Bedrooms per Home in ZIP Code 12586 (Walden, NY)](bedrooms-per-home-12586.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12586>
+- [Bedrooms per Home in ZIP Code 12589 (Wallkill, NY)](bedrooms-per-home-12589.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12589>
+- [Bedrooms per Home in ZIP Code 12590 (Wappingers Falls, NY)](bedrooms-per-home-12590.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12590>
+- [Bedrooms per Home in ZIP Code 12592 (Wassaic, NY)](bedrooms-per-home-12592.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12592>
+- [Bedrooms per Home in ZIP Code 12594 (Wingdale, NY)](bedrooms-per-home-12594.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12594>
+- [Bedrooms per Home in ZIP Code 12601 (Poughkeepsie, NY)](bedrooms-per-home-12601.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12601>
+- [Bedrooms per Home in ZIP Code 12603 (Poughkeepsie, NY)](bedrooms-per-home-12603.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12603>
+- [Bedrooms per Home in ZIP Code 12701 (Monticello, NY)](bedrooms-per-home-12701.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12701>
+- [Bedrooms per Home in ZIP Code 12719 (Barryville, NY)](bedrooms-per-home-12719.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12719>
+- [Bedrooms per Home in ZIP Code 12721 (Bloomingburg, NY)](bedrooms-per-home-12721.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12721>
+- [Bedrooms per Home in ZIP Code 12723 (Callicoon, NY)](bedrooms-per-home-12723.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12723>
+- [Bedrooms per Home in ZIP Code 12726 (Cochecton, NY)](bedrooms-per-home-12726.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12726>
+- [Bedrooms per Home in ZIP Code 12729 (Cuddebackville, NY)](bedrooms-per-home-12729.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12729>
+- [Bedrooms per Home in ZIP Code 12732 (Eldred, NY)](bedrooms-per-home-12732.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12732>
+- [Bedrooms per Home in ZIP Code 12733 (Fallsburg, NY)](bedrooms-per-home-12733.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12733>
+- [Bedrooms per Home in ZIP Code 12734 (Ferndale, NY)](bedrooms-per-home-12734.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12734>
+- [Bedrooms per Home in ZIP Code 12737 (Glen Spey, NY)](bedrooms-per-home-12737.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12737>
+- [Bedrooms per Home in ZIP Code 12740 (Grahamsville, NY)](bedrooms-per-home-12740.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12740>
+- [Bedrooms per Home in ZIP Code 12747 (Hurleyville, NY)](bedrooms-per-home-12747.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12747>
+- [Bedrooms per Home in ZIP Code 12748 (Jeffersonville, NY)](bedrooms-per-home-12748.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12748>
+- [Bedrooms per Home in ZIP Code 12751 (Kiamesha Lake, NY)](bedrooms-per-home-12751.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12751>
+- [Bedrooms per Home in ZIP Code 12754 (Liberty, NY)](bedrooms-per-home-12754.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12754>
+- [Bedrooms per Home in ZIP Code 12758 (Livingston Manor, NY)](bedrooms-per-home-12758.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12758>
+- [Bedrooms per Home in ZIP Code 12759 (Loch Sheldrake, NY)](bedrooms-per-home-12759.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12759>
+- [Bedrooms per Home in ZIP Code 12763 (Mountain Dale, NY)](bedrooms-per-home-12763.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12763>
+- [Bedrooms per Home in ZIP Code 12764 (Narrowsburg, NY)](bedrooms-per-home-12764.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12764>
+- [Bedrooms per Home in ZIP Code 12768 (Parksville, NY)](bedrooms-per-home-12768.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12768>
+- [Bedrooms per Home in ZIP Code 12771 (Port Jervis, NY)](bedrooms-per-home-12771.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12771>
+- [Bedrooms per Home in ZIP Code 12775 (Rock Hill, NY)](bedrooms-per-home-12775.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12775>
+- [Bedrooms per Home in ZIP Code 12776 (Roscoe, NY)](bedrooms-per-home-12776.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12776>
+- [Bedrooms per Home in ZIP Code 12777 (Forestburgh, NY)](bedrooms-per-home-12777.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12777>
+- [Bedrooms per Home in ZIP Code 12778 (Smallwood, NY)](bedrooms-per-home-12778.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12778>
+- [Bedrooms per Home in ZIP Code 12779 (South Fallsburg, NY)](bedrooms-per-home-12779.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12779>
+- [Bedrooms per Home in ZIP Code 12780 (Sparrow Bush, NY)](bedrooms-per-home-12780.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12780>
+- [Bedrooms per Home in ZIP Code 12783 (Swan Lake, NY)](bedrooms-per-home-12783.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12783>
+- [Bedrooms per Home in ZIP Code 12786 (White Lake, NY)](bedrooms-per-home-12786.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12786>
+- [Bedrooms per Home in ZIP Code 12788 (Woodbourne, NY)](bedrooms-per-home-12788.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12788>
+- [Bedrooms per Home in ZIP Code 12789 (Woodridge, NY)](bedrooms-per-home-12789.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12789>
+- [Bedrooms per Home in ZIP Code 12790 (Wurtsboro, NY)](bedrooms-per-home-12790.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12790>
+- [Bedrooms per Home in ZIP Code 12801 (Glens Falls, NY)](bedrooms-per-home-12801.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12801>
+- [Bedrooms per Home in ZIP Code 12803 (South Glens Falls, NY)](bedrooms-per-home-12803.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12803>
+- [Bedrooms per Home in ZIP Code 12804 (Queensbury, NY)](bedrooms-per-home-12804.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12804>
+- [Bedrooms per Home in ZIP Code 12809 (Argyle, NY)](bedrooms-per-home-12809.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12809>
+- [Bedrooms per Home in ZIP Code 12814 (Bolton Landing, NY)](bedrooms-per-home-12814.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12814>
+- [Bedrooms per Home in ZIP Code 12815 (Brant Lake, NY)](bedrooms-per-home-12815.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12815>
+- [Bedrooms per Home in ZIP Code 12816 (Cambridge, NY)](bedrooms-per-home-12816.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12816>
+- [Bedrooms per Home in ZIP Code 12817 (Chestertown, NY)](bedrooms-per-home-12817.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12817>
+- [Bedrooms per Home in ZIP Code 12822 (Corinth, NY)](bedrooms-per-home-12822.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12822>
+- [Bedrooms per Home in ZIP Code 12824 (Diamond Point, NY)](bedrooms-per-home-12824.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12824>
+- [Bedrooms per Home in ZIP Code 12827 (Fort Ann, NY)](bedrooms-per-home-12827.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12827>
+- [Bedrooms per Home in ZIP Code 12828 (Fort Edward, NY)](bedrooms-per-home-12828.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12828>
+- [Bedrooms per Home in ZIP Code 12831 (Gansevoort, NY)](bedrooms-per-home-12831.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12831>
+- [Bedrooms per Home in ZIP Code 12832 (Granville, NY)](bedrooms-per-home-12832.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12832>
+- [Bedrooms per Home in ZIP Code 12833 (Greenfield Center, NY)](bedrooms-per-home-12833.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12833>
+- [Bedrooms per Home in ZIP Code 12834 (Greenwich, NY)](bedrooms-per-home-12834.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12834>
+- [Bedrooms per Home in ZIP Code 12835 (Hadley, NY)](bedrooms-per-home-12835.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12835>
+- [Bedrooms per Home in ZIP Code 12836 (Hague, NY): 25.9% Have 4 or More Bedrooms](bedrooms-per-home-12836.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12836>
+- [Bedrooms per Home in ZIP Code 12839 (Hudson Falls, NY)](bedrooms-per-home-12839.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12839>
+- [Bedrooms per Home in ZIP Code 12842 (Indian Lake, NY)](bedrooms-per-home-12842.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12842>
+- [Bedrooms per Home in ZIP Code 12845 (Lake George, NY)](bedrooms-per-home-12845.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12845>
+- [Bedrooms per Home in ZIP Code 12846 (Lake Luzerne, NY)](bedrooms-per-home-12846.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12846>
+- [Bedrooms per Home in ZIP Code 12847 (Long Lake, NY)](bedrooms-per-home-12847.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12847>
+- [Bedrooms per Home in ZIP Code 12850 (Middle Grove, NY)](bedrooms-per-home-12850.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12850>
+- [Bedrooms per Home in ZIP Code 12852 (Newcomb, NY)](bedrooms-per-home-12852.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12852>
+- [Bedrooms per Home in ZIP Code 12853 (North Creek, NY)](bedrooms-per-home-12853.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12853>
+- [Bedrooms per Home in ZIP Code 12857 (Olmstedville, NY)](bedrooms-per-home-12857.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12857>
+- [Bedrooms per Home in ZIP Code 12859 (Porter Corners, NY)](bedrooms-per-home-12859.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12859>
+- [Bedrooms per Home in ZIP Code 12861 (Putnam Station, NY)](bedrooms-per-home-12861.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12861>
+- [Bedrooms per Home in ZIP Code 12865 (Salem, NY): 22.8% Have 4 or More Bedrooms](bedrooms-per-home-12865.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12865>
+- [Bedrooms per Home in ZIP Code 12866 (Saratoga Springs, NY)](bedrooms-per-home-12866.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12866>
+- [Bedrooms per Home in ZIP Code 12870 (Schroon Lake, NY)](bedrooms-per-home-12870.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12870>
+- [Bedrooms per Home in ZIP Code 12871 (Schuylerville, NY)](bedrooms-per-home-12871.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12871>
+- [Bedrooms per Home in ZIP Code 12883 (Ticonderoga, NY)](bedrooms-per-home-12883.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12883>
+- [Bedrooms per Home in ZIP Code 12885 (Warrensburg, NY)](bedrooms-per-home-12885.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12885>
+- [Bedrooms per Home in ZIP Code 12887 (Whitehall, NY)](bedrooms-per-home-12887.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12887>
+- [Bedrooms per Home in ZIP Code 12901 (Plattsburgh, NY)](bedrooms-per-home-12901.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12901>
+- [Bedrooms per Home in ZIP Code 12903 (Plattsburgh, NY)](bedrooms-per-home-12903.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12903>
+- [Bedrooms per Home in ZIP Code 12910 (Altona, NY)](bedrooms-per-home-12910.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12910>
+- [Bedrooms per Home in ZIP Code 12912 (Au Sable Forks, NY)](bedrooms-per-home-12912.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12912>
+- [Bedrooms per Home in ZIP Code 12913 (Bloomingdale, NY)](bedrooms-per-home-12913.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12913>
+- [Bedrooms per Home in ZIP Code 12916 (Brushton, NY)](bedrooms-per-home-12916.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12916>
+- [Bedrooms per Home in ZIP Code 12917 (Burke, NY): 19.9% Have 4 or More Bedrooms](bedrooms-per-home-12917.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12917>
+- [Bedrooms per Home in ZIP Code 12918 (Cadyville, NY)](bedrooms-per-home-12918.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12918>
+- [Bedrooms per Home in ZIP Code 12919 (Champlain, NY)](bedrooms-per-home-12919.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12919>
+- [Bedrooms per Home in ZIP Code 12920 (Chateaugay, NY)](bedrooms-per-home-12920.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12920>
+- [Bedrooms per Home in ZIP Code 12921 (Chazy, NY): 24.8% Have 4 or More Bedrooms](bedrooms-per-home-12921.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12921>
+- [Bedrooms per Home in ZIP Code 12926 (Constable, NY)](bedrooms-per-home-12926.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12926>
+- [Bedrooms per Home in ZIP Code 12927 (Cranberry Lake, NY)](bedrooms-per-home-12927.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12927>
+- [Bedrooms per Home in ZIP Code 12928 (Crown Point, NY)](bedrooms-per-home-12928.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12928>
+- [Bedrooms per Home in ZIP Code 12932 (Elizabethtown, NY)](bedrooms-per-home-12932.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12932>
+- [Bedrooms per Home in ZIP Code 12934 (Ellenburg Center, NY)](bedrooms-per-home-12934.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12934>
+- [Bedrooms per Home in ZIP Code 12935 (Ellenburg Depot, NY)](bedrooms-per-home-12935.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12935>
+- [Bedrooms per Home in ZIP Code 12936 (Essex, NY): 31.2% Have 4 or More Bedrooms](bedrooms-per-home-12936.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12936>
+- [Bedrooms per Home in ZIP Code 12937 (Fort Covington, NY)](bedrooms-per-home-12937.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12937>
+- [Bedrooms per Home in ZIP Code 12941 (Jay, NY): 17.9% Have 4 or More Bedrooms](bedrooms-per-home-12941.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12941>
+- [Bedrooms per Home in ZIP Code 12942 (Keene, NY): 28.3% Have 4 or More Bedrooms](bedrooms-per-home-12942.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12942>
+- [Bedrooms per Home in ZIP Code 12944 (Keeseville, NY)](bedrooms-per-home-12944.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12944>
+- [Bedrooms per Home in ZIP Code 12946 (Lake Placid, NY)](bedrooms-per-home-12946.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12946>
+- [Bedrooms per Home in ZIP Code 12953 (Malone, NY)](bedrooms-per-home-12953.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12953>
+- [Bedrooms per Home in ZIP Code 12956 (Mineville, NY)](bedrooms-per-home-12956.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12956>
+- [Bedrooms per Home in ZIP Code 12957 (Moira, NY): 8.9% Have 4 or More Bedrooms](bedrooms-per-home-12957.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12957>
+- [Bedrooms per Home in ZIP Code 12958 (Mooers, NY)](bedrooms-per-home-12958.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12958>
+- [Bedrooms per Home in ZIP Code 12959 (Mooers Forks, NY)](bedrooms-per-home-12959.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12959>
+- [Bedrooms per Home in ZIP Code 12960 (Moriah, NY)](bedrooms-per-home-12960.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12960>
+- [Bedrooms per Home in ZIP Code 12962 (Morrisonville, NY)](bedrooms-per-home-12962.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12962>
+- [Bedrooms per Home in ZIP Code 12966 (North Bangor, NY)](bedrooms-per-home-12966.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12966>
+- [Bedrooms per Home in ZIP Code 12972 (Peru, NY): 18.7% Have 4 or More Bedrooms](bedrooms-per-home-12972.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12972>
+- [Bedrooms per Home in ZIP Code 12974 (Port Henry, NY)](bedrooms-per-home-12974.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12974>
+- [Bedrooms per Home in ZIP Code 12979 (Rouses Point, NY)](bedrooms-per-home-12979.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12979>
+- [Bedrooms per Home in ZIP Code 12980 (Saint Regis Falls, NY)](bedrooms-per-home-12980.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12980>
+- [Bedrooms per Home in ZIP Code 12981 (Saranac, NY)](bedrooms-per-home-12981.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12981>
+- [Bedrooms per Home in ZIP Code 12983 (Saranac Lake, NY)](bedrooms-per-home-12983.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12983>
+- [Bedrooms per Home in ZIP Code 12986 (Tupper Lake, NY)](bedrooms-per-home-12986.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12986>
+- [Bedrooms per Home in ZIP Code 12989 (Vermontville, NY)](bedrooms-per-home-12989.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12989>
+- [Bedrooms per Home in ZIP Code 12992 (West Chazy, NY)](bedrooms-per-home-12992.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12992>
+- [Bedrooms per Home in ZIP Code 12993 (Westport, NY)](bedrooms-per-home-12993.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12993>
+- [Bedrooms per Home in ZIP Code 12996 (Willsboro, NY)](bedrooms-per-home-12996.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12996>
+- [Bedrooms per Home in ZIP Code 12997 (Wilmington, NY)](bedrooms-per-home-12997.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/12997>
+- [Bedrooms per Home in ZIP Code 13021 (Auburn, NY)](bedrooms-per-home-13021.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/13021>
+- [Bedrooms per Home in ZIP Code 13026 (Aurora, NY)](bedrooms-per-home-13026.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/13026>
+- [Bedrooms per Home in ZIP Code 13027 (Baldwinsville, NY)](bedrooms-per-home-13027.md) — source: <https://www.aptologia.com/us/studies/bedrooms-per-home/13027>

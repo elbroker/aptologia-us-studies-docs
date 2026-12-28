@@ -1,0 +1,106 @@
+---
+title: "Bedrooms per Home in ZIP Code 12567 (Pine Plains, NY)"
+description: "In ZIP Code 12567 (Pine Plains, NY), 22.3% of homes have four or more bedrooms. That is about the same as the U.S. share (22.5%). It also stands out o"
+---
+
+# Bedrooms per Home in ZIP Code 12567 (Pine Plains, NY)
+
+In ZIP Code 12567 (Pine Plains, NY), 22.3% of homes have four or more bedrooms. That is about the same as the U.S. share (22.5%). It also stands out on “1…
+
+In ZIP Code 12567 (Pine Plains, NY), 22.3% of homes have four or more bedrooms. That is about the same as the U.S. share (22.5%).
+
+It also stands out on “1 bedroom”: 4.3%, against 10.9% nationwide.
+
+ZIP 12567 has the 616th highest share of 1,344 New York ZIP codes.
+
+## How it compares
+
+ZIP 12567 22.3% Dutchess County 23.9% New York 17.9% United States 22.5%
+
+## The full picture in ZIP 12567
+
+The dark line marks the U.S. share.
+
+Studio 0.9% 1 bedroom 4.3% 2 bedrooms 30.4% 3 bedrooms 42.2% 4 bedrooms 17.1% 5 or more 5.1% Group Homes Share New York U.S.
+
+Studio 12 0.9% 5.4% 2.9%
+
+1 bedroom 59 4.3% 19.0% 10.9%
+
+2 bedrooms 421 30.4% 26.6% 25.0%
+
+3 bedrooms 584 42.2% 31.1% 38.7%
+
+4 bedrooms 237 17.1% 13.5% 17.5%
+
+5 or more 71 5.1% 4.4% 4.9%
+
+## Where ZIP 12567 falls among New York ZIP codes
+
+Each bar counts New York ZIP codes. The purple bar is where ZIP 12567 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,280 New York ZIP codes with 1,000 or more residents, those with a higher share of households that rent tend to have a lower share of homes with four or more bedrooms (correlation -0.60). ZIP 12567's share of households that rent is 16.0%. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 27.7%. It is 22.3%.
+
+↑ Share of homes with four or more bedrooms (1.1% to 61.7%) Share of households that rent (2.1% to 92.8%) → Each dot is one of the New York ZIP codes; 256 of 1,280 are drawn. The purple dot is ZIP 12567. Two things moving together does not mean one causes the other.
+
+## ZIP 12567's statistical twins
+
+We compared ZIP 12567 with 1,295 other New York ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 12526.
+
+ZIP code Residents Share of homes with four or more bedrooms
+
+ZIP 12567 2,695 22.3%
+
+ZIP 12526 3,548 26.4%
+
+ZIP 13108 6,093 28.2%
+
+ZIP 12015 3,852 24.3%
+
+ZIP 12184 7,787 20.8%
+
+ZIP 12764 1,861 20.7%
+
+## What else is unusual about ZIP 12567
+
+Measure ZIP 12567 Against U.S. ZIP codes
+
+Share of remote workers aged 25 to 44 20.9% lower than about 98%
+
+Share of renters spending 30% or more on rent 31.9% lower than about 96%
+
+Share of homes built since 2010 1.5% lower than about 94%
+
+## Highest and lowest in Dutchess County
+
+ZIP code Share of homes with four or more bedrooms
+
+ZIP 12570 42.0%
+
+ZIP 12533 40.7%
+
+ZIP 12540 39.4%
+
+ZIP 12531 37.2%
+
+ZIP 12564 32.5%
+
+ZIP 12524 17.2%
+
+ZIP 12572 17.2%
+
+ZIP 12601 15.2%
+
+ZIP 12508 12.7%
+
+ZIP 12592 10.9%
+
+27 ZIP codes in Dutchess County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/12567](https://www.aptologia.com/us/studies/bedrooms-per-home/12567)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
