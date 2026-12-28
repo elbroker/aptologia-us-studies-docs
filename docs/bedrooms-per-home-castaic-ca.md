@@ -1,0 +1,110 @@
+---
+title: "Bedrooms per Home in Castaic, CA: 46.8% Have 4 or More Bedrooms"
+description: "In Castaic, CA, 46.8% of homes have four or more bedrooms. That is 2.1 times the U.S. share (22.5%). It also stands out on “4 bedrooms”: 35.1%, agains"
+---
+
+# Bedrooms per Home in Castaic, CA: 46.8% Have 4 or More Bedrooms
+
+In Castaic, CA, 46.8% of homes have four or more bedrooms. That is 2.1 times the U.S. share (22.5%). It also stands out on “4 bedrooms”: 35.1%, against 17.
+
+In Castaic, CA, 46.8% of homes have four or more bedrooms. That is 2.1 times the U.S. share (22.5%). It also stands out on “4 bedrooms”: 35.1%, against 17.5%…
+
+## Bedrooms per Home in Castaic, CA
+
+In Castaic, CA, 46.8% of homes have four or more bedrooms. That is 2.1 times the U.S. share (22.5%).
+
+It also stands out on “4 bedrooms”: 35.1%, against 17.5% nationwide.
+
+It is higher than in about 93% of U.S. cities and towns.
+
+Castaic has the 82nd highest share of 1,038 California cities and towns.
+
+## How it compares
+
+Castaic 46.8% Los Angeles County 16.0% California 22.1% United States 22.5%
+
+## The full picture in Castaic
+
+The dark line marks the U.S. share.
+
+Studio 0.7% 1 bedroom 5.2% 2 bedrooms 10.2% 3 bedrooms 37.1% 4 bedrooms 35.1% 5 or more 11.7% Group Homes Share California U.S.
+
+Studio 39 0.7% 5.0% 2.9%
+
+1 bedroom 305 5.2% 13.2% 10.9%
+
+2 bedrooms 597 10.2% 26.9% 25.0%
+
+3 bedrooms 2,177 37.1% 32.8% 38.7%
+
+4 bedrooms 2,060 35.1% 17.6% 17.5%
+
+5 or more 687 11.7% 4.5% 4.9%
+
+## Where Castaic falls among California cities and towns
+
+Each bar counts California cities and towns. The purple bar is where Castaic falls. The ends group the lowest and highest 1%.
+
+## Castaic breaks a California pattern
+
+Across 1,053 California cities and towns with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with four or more bedrooms (correlation 0.66). Castaic's median household income is $129,863. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 28.6%. It is 46.8%, much higher than expected.
+
+↑ Share of homes with four or more bedrooms (1.2% to 77.0%) Median household income ($34,583 to over $250,000) → Each dot is one of the California cities and towns; 211 of 1,053 are drawn. The purple dot is Castaic. Two things moving together does not mean one causes the other.
+
+## Castaic's statistical twins
+
+We compared Castaic with 1,061 other California cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Simi Valley.
+
+City or town Residents Share of homes with four or more bedrooms
+
+Castaic 17,999 46.8%
+
+Simi Valley 125,634 40.7%
+
+Moorpark 35,854 48.8%
+
+Santa Clarita 230,221 34.9%
+
+La Mirada 47,180 29.8%
+
+American Canyon 21,691 41.9%
+
+## What else is unusual about Castaic
+
+Measure Castaic Against U.S. cities and towns
+
+Share of homeowners with no mortgage 14.9% lower than about 99%
+
+Share of renters spending 30% or more on rent 72.6% higher than about 98%
+
+## Highest and lowest in Los Angeles County
+
+City or town Share of homes with four or more bedrooms
+
+Hidden Hills 90.9%
+
+Rolling Hills 66.1%
+
+Walnut 62.9%
+
+San Marino 56.5%
+
+Palos Verdes Estates 56.1%
+
+Maywood 3.5%
+
+Lennox 2.8%
+
+Bell 2.8%
+
+West Hollywood 1.3%
+
+Marina del Rey 0.0%
+
+133 cities and towns in Los Angeles County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/castaic-ca](https://www.aptologia.com/us/studies/bedrooms-per-home/castaic-ca)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
