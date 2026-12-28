@@ -1,0 +1,102 @@
+---
+title: "Bedrooms per Home in ZIP Code 21030 (Cockeysville, MD)"
+description: "In ZIP Code 21030 (Cockeysville, MD), 22.9% of homes have four or more bedrooms. That is about the same as the U.S. share (22.5%). It also stands out "
+---
+
+# Bedrooms per Home in ZIP Code 21030 (Cockeysville, MD)
+
+In ZIP Code 21030 (Cockeysville, MD), 22.9% of homes have four or more bedrooms. That is about the same as the U.S. share (22.5%). It also stands out on “1
+
+In ZIP Code 21030 (Cockeysville, MD), 22.9% of homes have four or more bedrooms. That is about the same as the U.S. share (22.5%).
+
+It also stands out on “1 bedroom”: 22.8%, against 10.9% nationwide.
+
+ZIP 21030 has the 96th lowest share of 341 Maryland ZIP codes.
+
+## How it compares
+
+ZIP 21030 22.9% Baltimore County 24.9% Maryland 30.5% United States 22.5%
+
+## The full picture in ZIP 21030
+
+The dark line marks the U.S. share.
+
+Studio 2.7% 1 bedroom 22.8% 2 bedrooms 29.5% 3 bedrooms 22.1% 4 bedrooms 14.0% 5 or more 8.9% Group Homes Share Maryland U.S.
+
+Studio 310 2.7% 2.1% 2.9%
+
+1 bedroom 2,604 22.8% 10.3% 10.9%
+
+2 bedrooms 3,369 29.5% 21.3% 25.0%
+
+3 bedrooms 2,521 22.1% 35.8% 38.7%
+
+4 bedrooms 1,598 14.0% 22.1% 17.5%
+
+5 or more 1,019 8.9% 8.4% 4.9%
+
+## Where ZIP 21030 falls among Maryland ZIP codes
+
+Each bar counts Maryland ZIP codes. The purple bar is where ZIP 21030 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 342 Maryland ZIP codes with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with four or more bedrooms (correlation 0.82). ZIP 21030's median household income is $89,015. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 26.7%. It is 22.9%, close to what you would expect.
+
+↑ Share of homes with four or more bedrooms (6.8% to 83.8%) Median household income ($43,176 to over $250,000) → Each dot is one of the Maryland ZIP codes; 171 of 342 are drawn. The purple dot is ZIP 21030. Two things moving together does not mean one causes the other.
+
+## ZIP 21030's statistical twins
+
+We compared ZIP 21030 with 348 other Maryland ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 21117.
+
+ZIP code Residents Share of homes with four or more bedrooms
+
+ZIP 21030 25,827 22.9%
+
+ZIP 21117 62,816 23.3%
+
+ZIP 20904 58,646 30.2%
+
+ZIP 20707 37,278 23.3%
+
+ZIP 21286 21,853 19.0%
+
+ZIP 20708 27,593 23.2%
+
+## What else is unusual about ZIP 21030
+
+Measure ZIP 21030 Against U.S. ZIP codes
+
+Share of homes in buildings with 10 or more units 38.5% higher than about 97%
+
+## Highest and lowest in Baltimore County
+
+ZIP code Share of homes with four or more bedrooms
+
+ZIP 21131 76.4%
+
+ZIP 21120 64.9%
+
+ZIP 21013 64.2%
+
+ZIP 21057 58.6%
+
+ZIP 21111 51.6%
+
+ZIP 21237 18.7%
+
+ZIP 21221 17.6%
+
+ZIP 21234 17.5%
+
+ZIP 21244 17.0%
+
+ZIP 21222 15.2%
+
+32 ZIP codes in Baltimore County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/21030](https://www.aptologia.com/us/studies/bedrooms-per-home/21030)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

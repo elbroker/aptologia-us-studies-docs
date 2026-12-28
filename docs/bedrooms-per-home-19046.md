@@ -1,0 +1,112 @@
+---
+title: "Bedrooms per Home in ZIP Code 19046 (Jenkintown, PA)"
+description: "In ZIP Code 19046 (Jenkintown, PA), 29.4% of homes have four or more bedrooms. That is 6.9 percentage points above the U.S. share (22.5%). It also sta"
+---
+
+# Bedrooms per Home in ZIP Code 19046 (Jenkintown, PA)
+
+In ZIP Code 19046 (Jenkintown, PA), 29.4% of homes have four or more bedrooms. That is 6.9 percentage points above the U.S. share (22.5%). It also stands o
+
+In ZIP Code 19046 (Jenkintown, PA), 29.4% of homes have four or more bedrooms. That is 6.9 percentage points above the U.S. share (22.5%). It also stands out…
+
+In ZIP Code 19046 (Jenkintown, PA), 29.4% of homes have four or more bedrooms. That is 6.9 percentage points above the U.S. share (22.5%).
+
+It also stands out on “1 bedroom”: 22.0%, against 10.9% nationwide.
+
+ZIP 19046 has the 225th highest share of 1,148 Pennsylvania ZIP codes.
+
+## How it compares
+
+ZIP 19046 29.4% Montgomery County 32.1% Pennsylvania 22.5% United States 22.5%
+
+## The full picture in ZIP 19046
+
+The dark line marks the U.S. share.
+
+Studio 1.9% 1 bedroom 22.0% 2 bedrooms 18.5% 3 bedrooms 28.1% 4 bedrooms 19.8% 5 or more 9.6% Group Homes Share Pennsylvania U.S.
+
+Studio 164 1.9% 2.3% 2.9%
+
+1 bedroom 1,879 22.0% 10.4% 10.9%
+
+2 bedrooms 1,580 18.5% 22.5% 25.0%
+
+3 bedrooms 2,397 28.1% 42.3% 38.7%
+
+4 bedrooms 1,684 19.8% 18.0% 17.5%
+
+5 or more 821 9.6% 4.6% 4.9%
+
+## Where ZIP 19046 falls among Pennsylvania ZIP codes
+
+Each bar counts Pennsylvania ZIP codes. The purple bar is where ZIP 19046 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,145 Pennsylvania ZIP codes with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with four or more bedrooms (correlation 0.75). ZIP 19046's median household income is $109,818. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 31.1%. It is 29.4%, close to what you would expect.
+
+↑ Share of homes with four or more bedrooms (4.4% to 59.7%) Median household income ($34,582 to $184,833) → Each dot is one of the Pennsylvania ZIP codes; 229 of 1,145 are drawn. The purple dot is ZIP 19046. Two things moving together does not mean one causes the other.
+
+## ZIP 19046's statistical twins
+
+We compared ZIP 19046 with 1,154 other Pennsylvania ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 19027.
+
+ZIP code Residents Share of homes with four or more bedrooms
+
+ZIP 19046 19,640 29.4%
+
+ZIP 19027 20,420 30.0%
+
+ZIP 19119 28,356 25.9%
+
+ZIP 19063 38,172 33.9%
+
+ZIP 19403 44,017 32.1%
+
+ZIP 19006 23,443 42.9%
+
+## What else is unusual about ZIP 19046
+
+Measure ZIP 19046 Against U.S. ZIP codes
+
+Share of workers who work from home 28.9% higher than about 96%
+
+Share of adults with a bachelor's degree 63.6% higher than about 95%
+
+Share of workers in education and health care 34.5% higher than about 95%
+
+Share of households with only a smartphone 2.4% lower than about 94%
+
+Share of homes in buildings with 10 or more units 28.1% higher than about 94%
+
+## Highest and lowest in Montgomery County
+
+ZIP code Share of homes with four or more bedrooms
+
+ZIP 19035 74.6%
+
+ZIP 19066 70.0%
+
+ZIP 19025 53.4%
+
+ZIP 19034 51.2%
+
+ZIP 19426 46.1%
+
+ZIP 19492 17.4%
+
+ZIP 19401 16.0%
+
+ZIP 19428 15.8%
+
+ZIP 19405 12.9%
+
+ZIP 19453 12.7%
+
+47 ZIP codes in Montgomery County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/19046](https://www.aptologia.com/us/studies/bedrooms-per-home/19046)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
