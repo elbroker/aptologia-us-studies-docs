@@ -1,0 +1,98 @@
+---
+title: "Cars per Household in ZIP Code 41074 (Dayton, KY): 11.7% Have No Car"
+description: "In ZIP Code 41074 (Dayton, KY), 11.7% of households have no car. That is 3.3 percentage points above the U.S. share (8.4%). ZIP 41074 has the 41st hig"
+---
+
+# Cars per Household in ZIP Code 41074 (Dayton, KY): 11.7% Have No Car
+
+In ZIP Code 41074 (Dayton, KY), 11.7% of households have no car. That is 3.3 percentage points above the U.S. share (8.4%). ZIP 41074 has the 41st highest…
+
+## Cars per Household in ZIP Code 41074 (Dayton, KY)
+
+In ZIP Code 41074 (Dayton, KY), 11.7% of households have no car. That is 3.3 percentage points above the U.S. share (8.4%).
+
+ZIP 41074 has the 41st highest share of 403 Kentucky ZIP codes.
+
+## How it compares
+
+ZIP 41074 11.7% Campbell County 5.7% Kentucky 6.8% United States 8.4%
+
+## The full picture in ZIP 41074
+
+The dark line marks the U.S. share.
+
+No car 11.7% 1 car 36.2% 2 cars 34.7% 3 cars 13.6% 4 or more 3.8% Group Households Share Kentucky U.S.
+
+No car 297 11.7% 6.8% 8.4%
+
+1 car 920 36.2% 32.4% 33.1%
+
+2 cars 882 34.7% 37.1% 36.6%
+
+3 cars 345 13.6% 15.7% 14.5%
+
+4 or more 96 3.8% 8.0% 7.4%
+
+## Where ZIP 41074 falls among Kentucky ZIP codes
+
+Each bar counts Kentucky ZIP codes. The purple bar is where ZIP 41074 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 443 Kentucky ZIP codes with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households without a car (correlation 0.55). ZIP 41074's share of households that rent is 42.8%. Going by that alone, you would expect its share of households without a car to be about 10.1%. It is 11.7%, close to what you would expect.
+
+↑ Share of households without a car (0.0% to 30.0%) Share of households that rent (3.9% to 73.8%) → Each dot is one of the Kentucky ZIP codes; 222 of 443 are drawn. The purple dot is ZIP 41074. Two things moving together does not mean one causes the other.
+
+## ZIP 41074's statistical twins
+
+We compared ZIP 41074 with 444 other Kentucky ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 41018.
+
+ZIP code Residents Share of households without a car
+
+ZIP 41074 5,756 11.7%
+
+ZIP 41018 28,940 4.0%
+
+ZIP 41071 19,680 12.1%
+
+ZIP 40219 39,909 8.7%
+
+ZIP 41042 57,634 6.3%
+
+ZIP 42301 45,445 8.9%
+
+## What else is unusual about ZIP 41074
+
+Measure ZIP 41074 Against U.S. ZIP codes
+
+Share of commuters traveling an hour or more 0.5% lower than about 99%
+
+Share of residents who came from another state 7.1% higher than about 96%
+
+## Highest and lowest in Campbell County
+
+ZIP code Share of households without a car
+
+ZIP 41071 12.1%
+
+ZIP 41074 11.7%
+
+ZIP 41059 4.4%
+
+ZIP 41073 4.2%
+
+ZIP 41075 3.4%
+
+ZIP 41076 3.0%
+
+ZIP 41001 1.6%
+
+ZIP 41007 0.5%
+
+8 ZIP codes in Campbell County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/41074](https://www.aptologia.com/us/studies/cars-per-household/41074)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
