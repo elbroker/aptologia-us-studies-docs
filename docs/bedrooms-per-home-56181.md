@@ -1,0 +1,92 @@
+---
+title: "Bedrooms per Home in ZIP Code 56181 (Welcome, MN)"
+description: "In ZIP Code 56181 (Welcome, MN), 30.5% of homes have four or more bedrooms. That is 8.0 percentage points above the U.S. share (22.5%). It also stands"
+---
+
+# Bedrooms per Home in ZIP Code 56181 (Welcome, MN)
+
+In ZIP Code 56181 (Welcome, MN), 30.5% of homes have four or more bedrooms. That is 8.0 percentage points above the U.S. share (22.5%). It also stands out
+
+In ZIP Code 56181 (Welcome, MN), 30.5% of homes have four or more bedrooms. That is 8.0 percentage points above the U.S. share (22.5%). It also stands out on…
+
+In ZIP Code 56181 (Welcome, MN), 30.5% of homes have four or more bedrooms. That is 8.0 percentage points above the U.S. share (22.5%).
+
+It also stands out on “1 bedroom”: 5.0%, against 10.9% nationwide.
+
+ZIP 56181 has the 248th highest share of 568 Minnesota ZIP codes.
+
+## How it compares
+
+ZIP 56181 30.5% Martin County 27.5% Minnesota 29.1% United States 22.5%
+
+## The full picture in ZIP 56181
+
+The dark line marks the U.S. share.
+
+Studio 0.4% 1 bedroom 5.0% 2 bedrooms 28.1% 3 bedrooms 36.0% 4 bedrooms 22.2% 5 or more 8.3% Group Homes Share Minnesota U.S.
+
+Studio 2 0.4% 2.7% 2.9%
+
+1 bedroom 27 5.0% 11.4% 10.9%
+
+2 bedrooms 153 28.1% 24.5% 25.0%
+
+3 bedrooms 196 36.0% 32.2% 38.7%
+
+4 bedrooms 121 22.2% 21.6% 17.5%
+
+5 or more 45 8.3% 7.5% 4.9%
+
+## Where ZIP 56181 falls among Minnesota ZIP codes
+
+Each bar counts Minnesota ZIP codes. The purple bar is where ZIP 56181 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 562 Minnesota ZIP codes with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with four or more bedrooms (correlation 0.71). ZIP 56181's median household income is $55,750. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 20.3%. It is 30.5%.
+
+↑ Share of homes with four or more bedrooms (5.0% to 61.0%) Median household income ($48,315 to $168,693) → Each dot is one of the Minnesota ZIP codes; 188 of 562 are drawn. The purple dot is ZIP 56181. Two things moving together does not mean one causes the other.
+
+## ZIP 56181's statistical twins
+
+We compared ZIP 56181 with 564 other Minnesota ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 55924.
+
+ZIP code Residents Share of homes with four or more bedrooms
+
+ZIP 56181 1,280 30.5%
+
+ZIP 55924 1,170 35.3%
+
+ZIP 56057 3,919 32.2%
+
+ZIP 56209 2,570 33.1%
+
+ZIP 56098 1,970 26.7%
+
+ZIP 55385 1,337 26.0%
+
+## What else is unusual about ZIP 56181
+
+Measure ZIP 56181 Against U.S. ZIP codes
+
+Share of homes heated with electricity 5.6% lower than about 96%
+
+## Highest and lowest in Martin County
+
+ZIP code Share of homes with four or more bedrooms
+
+ZIP 56088 32.4%
+
+ZIP 56181 30.5%
+
+ZIP 56171 29.7%
+
+ZIP 56031 25.0%
+
+4 ZIP codes in Martin County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/56181](https://www.aptologia.com/us/studies/bedrooms-per-home/56181)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

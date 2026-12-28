@@ -1,0 +1,92 @@
+---
+title: "Bedrooms per Home in ZIP Code 53565 (Mineral Point, WI)"
+description: "In ZIP Code 53565 (Mineral Point, WI), 27.0% of homes have four or more bedrooms. That is 4.5 percentage points above the U.S. share (22.5%). ZIP 5356"
+---
+
+# Bedrooms per Home in ZIP Code 53565 (Mineral Point, WI)
+
+In ZIP Code 53565 (Mineral Point, WI), 27.0% of homes have four or more bedrooms. That is 4.5 percentage points above the U.S. share (22.5%). ZIP 53565 has
+
+In ZIP Code 53565 (Mineral Point, WI), 27.0% of homes have four or more bedrooms. That is 4.5 percentage points above the U.S. share (22.5%).
+
+ZIP 53565 has the 135th highest share of 636 Wisconsin ZIP codes.
+
+## How it compares
+
+ZIP 53565 27.0% Iowa County 22.4% Wisconsin 20.2% United States 22.5%
+
+## The full picture in ZIP 53565
+
+The dark line marks the U.S. share.
+
+Studio 1.2% 1 bedroom 7.4% 2 bedrooms 26.1% 3 bedrooms 38.4% 4 bedrooms 21.4% 5 or more 5.6% Group Homes Share Wisconsin U.S.
+
+Studio 25 1.2% 2.1% 2.9%
+
+1 bedroom 154 7.4% 10.0% 10.9%
+
+2 bedrooms 543 26.1% 27.8% 25.0%
+
+3 bedrooms 800 38.4% 40.0% 38.7%
+
+4 bedrooms 446 21.4% 16.0% 17.5%
+
+5 or more 116 5.6% 4.1% 4.9%
+
+## Where ZIP 53565 falls among Wisconsin ZIP codes
+
+Each bar counts Wisconsin ZIP codes. The purple bar is where ZIP 53565 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 626 Wisconsin ZIP codes with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with four or more bedrooms (correlation 0.60). ZIP 53565's median household income is $84,589. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 23.3%. It is 27.0%.
+
+↑ Share of homes with four or more bedrooms (6.7% to 40.1%) Median household income ($46,752 to $135,023) → Each dot is one of the Wisconsin ZIP codes; 209 of 626 are drawn. The purple dot is ZIP 53565. Two things moving together does not mean one causes the other.
+
+## ZIP 53565's statistical twins
+
+We compared ZIP 53565 with 627 other Wisconsin ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 53955.
+
+ZIP code Residents Share of homes with four or more bedrooms
+
+ZIP 53565 4,778 27.0%
+
+ZIP 53955 6,125 26.4%
+
+ZIP 54755 7,389 26.9%
+
+ZIP 53502 2,393 24.0%
+
+ZIP 53813 6,222 27.6%
+
+ZIP 54208 6,231 31.0%
+
+## What else is unusual about ZIP 53565
+
+Measure ZIP 53565 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 22.4% lower than about 99%
+
+## Highest and lowest in Iowa County
+
+ZIP code Share of homes with four or more bedrooms
+
+ZIP 53543 27.3%
+
+ZIP 53507 27.1%
+
+ZIP 53565 27.0%
+
+ZIP 53506 21.1%
+
+ZIP 53503 18.5%
+
+ZIP 53533 17.3%
+
+6 ZIP codes in Iowa County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/53565](https://www.aptologia.com/us/studies/bedrooms-per-home/53565)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

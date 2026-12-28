@@ -1,0 +1,94 @@
+---
+title: "Bedrooms per Home in ZIP Code 56477 (Sebeka, MN)"
+description: "In ZIP Code 56477 (Sebeka, MN), 27.2% of homes have four or more bedrooms. That is 4.7 percentage points above the U.S. share (22.5%). It also stands "
+---
+
+# Bedrooms per Home in ZIP Code 56477 (Sebeka, MN)
+
+In ZIP Code 56477 (Sebeka, MN), 27.2% of homes have four or more bedrooms. That is 4.7 percentage points above the U.S. share (22.5%). It also stands out o
+
+In ZIP Code 56477 (Sebeka, MN), 27.2% of homes have four or more bedrooms. That is 4.7 percentage points above the U.S. share (22.5%). It also stands out on…
+
+In ZIP Code 56477 (Sebeka, MN), 27.2% of homes have four or more bedrooms. That is 4.7 percentage points above the U.S. share (22.5%).
+
+It also stands out on “1 bedroom”: 4.2%, against 10.9% nationwide.
+
+ZIP 56477 has the 253rd lowest share of 568 Minnesota ZIP codes.
+
+## How it compares
+
+ZIP 56477 27.2% Wadena County 26.6% Minnesota 29.1% United States 22.5%
+
+## The full picture in ZIP 56477
+
+The dark line marks the U.S. share.
+
+Studio 2.5% 1 bedroom 4.2% 2 bedrooms 23.1% 3 bedrooms 43.1% 4 bedrooms 22.6% 5 or more 4.5% Group Homes Share Minnesota U.S.
+
+Studio 36 2.5% 2.7% 2.9%
+
+1 bedroom 60 4.2% 11.4% 10.9%
+
+2 bedrooms 332 23.1% 24.5% 25.0%
+
+3 bedrooms 621 43.1% 32.2% 38.7%
+
+4 bedrooms 326 22.6% 21.6% 17.5%
+
+5 or more 65 4.5% 7.5% 4.9%
+
+## Where ZIP 56477 falls among Minnesota ZIP codes
+
+Each bar counts Minnesota ZIP codes. The purple bar is where ZIP 56477 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 562 Minnesota ZIP codes with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with four or more bedrooms (correlation 0.71). ZIP 56477's median household income is $57,857. Going by that alone, you would expect its share of homes with four or more bedrooms to be about 20.9%. It is 27.2%.
+
+↑ Share of homes with four or more bedrooms (5.0% to 61.0%) Median household income ($48,315 to $168,693) → Each dot is one of the Minnesota ZIP codes; 188 of 562 are drawn. The purple dot is ZIP 56477. Two things moving together does not mean one causes the other.
+
+## ZIP 56477's statistical twins
+
+We compared ZIP 56477 with 564 other Minnesota ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 55396.
+
+ZIP code Residents Share of homes with four or more bedrooms
+
+ZIP 56477 2,594 27.2%
+
+ZIP 55396 2,288 28.4%
+
+ZIP 56551 2,387 26.7%
+
+ZIP 56345 15,008 29.4%
+
+ZIP 56464 5,053 21.9%
+
+ZIP 55734 6,265 18.6%
+
+## What else is unusual about ZIP 56477
+
+Measure ZIP 56477 Against U.S. ZIP codes
+
+Median rent $693 lower than about 97%
+
+Share of renters spending 30% or more on rent 33.2% lower than about 95%
+
+## Highest and lowest in Wadena County
+
+ZIP code Share of homes with four or more bedrooms
+
+ZIP 56481 33.0%
+
+ZIP 56482 29.1%
+
+ZIP 56477 27.2%
+
+ZIP 56464 21.9%
+
+4 ZIP codes in Wadena County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/bedrooms-per-home/56477](https://www.aptologia.com/us/studies/bedrooms-per-home/56477)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
