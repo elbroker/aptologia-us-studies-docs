@@ -1,0 +1,92 @@
+---
+title: "Age Distribution in Prineville Lake Acres, OR: 35.3% Are 65 or Older"
+description: "In Prineville Lake Acres, OR, 35.3% of residents are 65 or older. That is twice the U.S. share (17.2%). It also stands out on “65–74”: 22.2%, against "
+---
+
+# Age Distribution in Prineville Lake Acres, OR: 35.3% Are 65 or Older
+
+In Prineville Lake Acres, OR, 35.3% of residents are 65 or older. That is twice the U.S. share (17.2%). It also stands out on “65–74”: 22.2%, against 10.2%
+
+## Age Distribution in Prineville Lake Acres, OR
+
+In Prineville Lake Acres, OR, 35.3% of residents are 65 or older. That is twice the U.S. share (17.2%).
+
+It also stands out on “65–74”: 22.2%, against 10.2% nationwide.
+
+It is higher than in about 95% of U.S. cities and towns.
+
+Prineville Lake Acres has the 38th highest share of 282 Oregon cities and towns.
+
+## How it compares
+
+Prineville Lake Acres 35.3% Crook County 25.3% Oregon 19.1% United States 17.2%
+
+## The full picture in Prineville Lake Acres
+
+The dark line marks the U.S. share.
+
+Under 18 19.4% 18–24 0.0% 25–34 15.4% 35–44 2.6% 45–54 17.1% 55–64 10.2% 65–74 22.2% 75–84 10.4% 85 and older 2.7% Group Residents Share Oregon U.S.
+
+Under 18 290 19.4% 19.9% 22.0%
+
+18–24 0 0.0% 8.5% 9.1%
+
+25–34 231 15.4% 14.0% 13.7%
+
+35–44 39 2.6% 14.1% 13.2%
+
+45–54 256 17.1% 12.3% 12.2%
+
+55–64 153 10.2% 12.2% 12.7%
+
+65–74 332 22.2% 11.5% 10.2%
+
+75–84 156 10.4% 5.5% 5.1%
+
+85 and older 40 2.7% 2.1% 1.9%
+
+## Where Prineville Lake Acres falls among Oregon cities and towns
+
+Each bar counts Oregon cities and towns. The purple bar is where Prineville Lake Acres falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 227 Oregon cities and towns with 1,000 or more residents, those with a higher share of homeowners with no mortgage tend to have a higher share of residents 65 or older (correlation 0.53). Prineville Lake Acres's share of homeowners with no mortgage is 51.5%. Going by that alone, you would expect its share of residents 65 or older to be about 29.5%. It is 35.3%.
+
+↑ Share of residents 65 or older (6.2% to 56.2%) Share of homeowners with no mortgage (16.3% to 61.4%) → Each dot is one of the Oregon cities and towns. The purple dot is Prineville Lake Acres. Two things moving together does not mean one causes the other.
+
+## Prineville Lake Acres's statistical twins
+
+We compared Prineville Lake Acres with 226 other Oregon cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Florence.
+
+City or town Residents Share of residents 65 or older
+
+Prineville Lake Acres 1,497 35.3%
+
+Florence 9,482 43.3%
+
+Lakeside 1,870 41.6%
+
+Glide 1,823 30.1%
+
+Rockaway Beach 1,562 31.9%
+
+Barview 1,684 35.3%
+
+## What else is unusual about Prineville Lake Acres
+
+Measure Prineville Lake Acres Against U.S. cities and towns
+
+Share of homes with four or more bedrooms 3.5% lower than about 99%
+
+Share of residents who came from another state 14.5% higher than about 99%
+
+Share of adults who are veterans 18.4% higher than about 99%
+
+Share of commuters traveling an hour or more 20.2% higher than about 95%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/prineville-lake-acres-or](https://www.aptologia.com/us/studies/age-distribution/prineville-lake-acres-or)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

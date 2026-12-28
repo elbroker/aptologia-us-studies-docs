@@ -1,0 +1,110 @@
+---
+title: "Age Distribution in Port Hueneme, CA: 15.3% Are 65 or Older"
+description: "In Port Hueneme, CA, 15.3% of residents are 65 or older. That is 1.9 percentage points below the U.S. share (17.2%). Port Hueneme has the 492nd lowest"
+---
+
+# Age Distribution in Port Hueneme, CA: 15.3% Are 65 or Older
+
+In Port Hueneme, CA, 15.3% of residents are 65 or older. That is 1.9 percentage points below the U.S. share (17.2%). Port Hueneme has the 492nd lowest shar
+
+In Port Hueneme, CA, 15.3% of residents are 65 or older. That is 1.9 percentage points below the U.S. share (17.2%). Port Hueneme has the 492nd lowest share…
+
+## Age Distribution in Port Hueneme, CA
+
+In Port Hueneme, CA, 15.3% of residents are 65 or older. That is 1.9 percentage points below the U.S. share (17.2%).
+
+Port Hueneme has the 492nd lowest share of 1,212 California cities and towns.
+
+## How it compares
+
+Port Hueneme 15.3% Ventura County 17.4% California 15.7% United States 17.2%
+
+## The full picture in Port Hueneme
+
+The dark line marks the U.S. share.
+
+Under 18 20.9% 18–24 9.5% 25–34 14.3% 35–44 17.2% 45–54 10.9% 55–64 11.9% 65–74 7.8% 75–84 5.1% 85 and older 2.5% Group Residents Share California U.S.
+
+Under 18 4,514 20.9% 22.0% 22.0%
+
+18–24 2,052 9.5% 9.1% 9.1%
+
+25–34 3,077 14.3% 14.8% 13.7%
+
+35–44 3,712 17.2% 13.9% 13.2%
+
+45–54 2,347 10.9% 12.5% 12.2%
+
+55–64 2,573 11.9% 12.1% 12.7%
+
+65–74 1,681 7.8% 9.2% 10.2%
+
+75–84 1,093 5.1% 4.6% 5.1%
+
+85 and older 533 2.5% 1.9% 1.9%
+
+## Where Port Hueneme falls among California cities and towns
+
+Each bar counts California cities and towns. The purple bar is where Port Hueneme falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 772 California cities and towns with 1,000 or more residents, those with a higher share of vacant homes kept for seasonal use tend to have a higher share of residents 65 or older (correlation 0.54). Port Hueneme's share of vacant homes kept for seasonal use is 32.0%. Going by that alone, you would expect its share of residents 65 or older to be about 20.4%. It is 15.3%.
+
+↑ Share of residents 65 or older (5.1% to 52.5%) Share of vacant homes kept for seasonal use (0.0% to 95.8%) → Each dot is one of the California cities and towns; 258 of 772 are drawn. The purple dot is Port Hueneme. Two things moving together does not mean one causes the other.
+
+## Port Hueneme's statistical twins
+
+We compared Port Hueneme with 1,061 other California cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Alondra Park.
+
+City or town Residents Share of residents 65 or older
+
+Port Hueneme 21,582 15.3%
+
+Alondra Park 8,373 16.9%
+
+Gardena 59,422 16.9%
+
+Vista 99,114 13.0%
+
+Lawndale 30,781 10.9%
+
+Santa Rosa 177,090 19.0%
+
+## What else is unusual about Port Hueneme
+
+Measure Port Hueneme Against U.S. cities and towns
+
+Share of renters paying $2,000 or more 66.7% higher than about 94%
+
+## Highest and lowest in Ventura County
+
+City or town Share of residents 65 or older
+
+Mira Monte 34.7%
+
+Lake Sherwood 31.2%
+
+Meiners Oaks 29.1%
+
+Ojai 26.6%
+
+Santa Rosa Valley 26.5%
+
+Santa Paula 14.5%
+
+Fillmore 14.1%
+
+Casa Conejo 12.5%
+
+Oxnard 12.2%
+
+El Rio 10.6%
+
+23 cities and towns in Ventura County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/age-distribution/port-hueneme-ca](https://www.aptologia.com/us/studies/age-distribution/port-hueneme-ca)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
