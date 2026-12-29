@@ -214829,3 +214829,1000 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Cars per Household in ZIP Code 76044 (Godley, TX): 1.6% Have No Car](cars-per-household-76044.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76044>
 - [Cars per Household in ZIP Code 76048 (Granbury, TX): 4.1% Have No Car](cars-per-household-76048.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76048>
 - [Cars per Household in ZIP Code 76049 (Granbury, TX): 1.4% Have No Car](cars-per-household-76049.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76049>
+- [Cars per Household in ZIP Code 76050 (Grandview, TX): 3.6% Have No Car](cars-per-household-76050.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76050>
+- [Cars per Household in ZIP Code 76051 (Grapevine, TX): 4.3% Have No Car](cars-per-household-76051.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76051>
+- [Cars per Household in ZIP Code 76052 (Haslet, TX): 1.7% Have No Car](cars-per-household-76052.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76052>
+- [Cars per Household in ZIP Code 76053 (Hurst, TX): 3.8% Have No Car](cars-per-household-76053.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76053>
+- [Cars per Household in ZIP Code 76054 (Hurst, TX): 1.3% Have No Car](cars-per-household-76054.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76054>
+- [Cars per Household in ZIP Code 76055 (Itasca, TX): 0.5% Have No Car](cars-per-household-76055.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76055>
+- [Cars per Household in ZIP Code 76058 (Joshua, TX): 1.7% Have No Car](cars-per-household-76058.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76058>
+- [Cars per Household in ZIP Code 76059 (Keene, TX): 3.4% Have No Car](cars-per-household-76059.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76059>
+- [Cars per Household in ZIP Code 76060 (Kennedale, TX): 3.8% Have No Car](cars-per-household-76060.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76060>
+- [Cars per Household in ZIP Code 76064 (Maypearl, TX): 0.0% Have No Car](cars-per-household-76064.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76064>
+- [Cars per Household in ZIP Code 76065 (Midlothian, TX): 1.7% Have No Car](cars-per-household-76065.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76065>
+- [Cars per Household in ZIP Code 76066 (Millsap, TX): 2.5% Have No Car](cars-per-household-76066.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76066>
+- [Cars per Household in ZIP Code 76067 (Mineral Wells, TX): 5.0% Have No Car](cars-per-household-76067.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76067>
+- [Cars per Household in ZIP Code 76071 (Newark, TX): 2.6% Have No Car](cars-per-household-76071.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76071>
+- [Cars per Household in ZIP Code 76073 (Paradise, TX): 1.0% Have No Car](cars-per-household-76073.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76073>
+- [Cars per Household in ZIP Code 76078 (Rhome, TX): 1.4% Have No Car](cars-per-household-76078.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76078>
+- [Cars per Household in ZIP Code 76082 (Springtown, TX): 2.2% Have No Car](cars-per-household-76082.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76082>
+- [Cars per Household in ZIP Code 76084 (Venus, TX): 2.3% Have No Car](cars-per-household-76084.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76084>
+- [Cars per Household in ZIP Code 76085 (Weatherford, TX): 2.1% Have No Car](cars-per-household-76085.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76085>
+- [Cars per Household in ZIP Code 76086 (Weatherford, TX): 8.6% Have No Car](cars-per-household-76086.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76086>
+- [Cars per Household in ZIP Code 76087 (Weatherford, TX): 1.9% Have No Car](cars-per-household-76087.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76087>
+- [Cars per Household in ZIP Code 76088 (Weatherford, TX): 5.6% Have No Car](cars-per-household-76088.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76088>
+- [Cars per Household in ZIP Code 76092 (Southlake, TX): 1.9% Have No Car](cars-per-household-76092.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76092>
+- [Cars per Household in ZIP Code 76093 (Rio Vista, TX): 6.4% Have No Car](cars-per-household-76093.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76093>
+- [Cars per Household in ZIP Code 76102 (Fort Worth, TX): 8.4% Have No Car](cars-per-household-76102.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76102>
+- [Cars per Household in ZIP Code 76103 (Fort Worth, TX): 6.0% Have No Car](cars-per-household-76103.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76103>
+- [Cars per Household in ZIP Code 76104 (Fort Worth, TX): 9.3% Have No Car](cars-per-household-76104.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76104>
+- [Cars per Household in ZIP Code 76105 (Fort Worth, TX): 10.0% Have No Car](cars-per-household-76105.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76105>
+- [Cars per Household in ZIP Code 76106 (Fort Worth, TX): 4.5% Have No Car](cars-per-household-76106.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76106>
+- [Cars per Household in ZIP Code 76107 (Fort Worth, TX): 6.2% Have No Car](cars-per-household-76107.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76107>
+- [Cars per Household in ZIP Code 76108 (Fort Worth, TX): 1.8% Have No Car](cars-per-household-76108.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76108>
+- [Cars per Household in ZIP Code 76109 (Fort Worth, TX): 3.7% Have No Car](cars-per-household-76109.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76109>
+- [Cars per Household in ZIP Code 76110 (Fort Worth, TX): 7.4% Have No Car](cars-per-household-76110.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76110>
+- [Cars per Household in ZIP Code 76111 (Fort Worth, TX): 4.1% Have No Car](cars-per-household-76111.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76111>
+- [Cars per Household in ZIP Code 76112 (Fort Worth, TX): 8.9% Have No Car](cars-per-household-76112.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76112>
+- [Cars per Household in ZIP Code 76114 (Fort Worth, TX): 8.6% Have No Car](cars-per-household-76114.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76114>
+- [Cars per Household in ZIP Code 76115 (Fort Worth, TX): 3.8% Have No Car](cars-per-household-76115.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76115>
+- [Cars per Household in ZIP Code 76116 (Fort Worth, TX): 14.6% Have No Car](cars-per-household-76116.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76116>
+- [Cars per Household in ZIP Code 76117 (Haltom City, TX): 2.8% Have No Car](cars-per-household-76117.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76117>
+- [Cars per Household in ZIP Code 76118 (Fort Worth, TX): 2.0% Have No Car](cars-per-household-76118.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76118>
+- [Cars per Household in ZIP Code 76119 (Fort Worth, TX): 10.8% Have No Car](cars-per-household-76119.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76119>
+- [Cars per Household in ZIP Code 76120 (Fort Worth, TX): 4.2% Have No Car](cars-per-household-76120.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76120>
+- [Cars per Household in ZIP Code 76123 (Fort Worth, TX): 3.5% Have No Car](cars-per-household-76123.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76123>
+- [Cars per Household in ZIP Code 76126 (Fort Worth, TX): 0.7% Have No Car](cars-per-household-76126.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76126>
+- [Cars per Household in ZIP Code 76131 (Fort Worth, TX): 2.7% Have No Car](cars-per-household-76131.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76131>
+- [Cars per Household in ZIP Code 76132 (Fort Worth, TX): 10.3% Have No Car](cars-per-household-76132.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76132>
+- [Cars per Household in ZIP Code 76133 (Fort Worth, TX): 5.9% Have No Car](cars-per-household-76133.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76133>
+- [Cars per Household in ZIP Code 76134 (Fort Worth, TX): 6.8% Have No Car](cars-per-household-76134.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76134>
+- [Cars per Household in ZIP Code 76135 (Fort Worth, TX): 4.8% Have No Car](cars-per-household-76135.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76135>
+- [Cars per Household in ZIP Code 76140 (Fort Worth, TX): 6.3% Have No Car](cars-per-household-76140.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76140>
+- [Cars per Household in ZIP Code 76148 (Fort Worth, TX): 2.0% Have No Car](cars-per-household-76148.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76148>
+- [Cars per Household in ZIP Code 76155 (Fort Worth, TX): 2.8% Have No Car](cars-per-household-76155.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76155>
+- [Cars per Household in ZIP Code 76164 (Fort Worth, TX): 7.0% Have No Car](cars-per-household-76164.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76164>
+- [Cars per Household in ZIP Code 76177 (Fort Worth, TX): 4.6% Have No Car](cars-per-household-76177.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76177>
+- [Cars per Household in ZIP Code 76180 (North Richland Hills, TX)](cars-per-household-76180.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76180>
+- [Cars per Household in ZIP Code 76182 (North Richland Hills, TX)](cars-per-household-76182.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76182>
+- [Cars per Household in ZIP Code 76201 (Denton, TX): 11.5% Have No Car](cars-per-household-76201.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76201>
+- [Cars per Household in ZIP Code 76205 (Denton, TX): 4.0% Have No Car](cars-per-household-76205.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76205>
+- [Cars per Household in ZIP Code 76207 (Denton, TX): 2.2% Have No Car](cars-per-household-76207.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76207>
+- [Cars per Household in ZIP Code 76208 (Denton, TX): 3.9% Have No Car](cars-per-household-76208.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76208>
+- [Cars per Household in ZIP Code 76209 (Denton, TX): 4.8% Have No Car](cars-per-household-76209.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76209>
+- [Cars per Household in ZIP Code 76210 (Denton, TX): 2.5% Have No Car](cars-per-household-76210.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76210>
+- [Cars per Household in ZIP Code 76225 (Alvord, TX): 0.5% Have No Car](cars-per-household-76225.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76225>
+- [Cars per Household in ZIP Code 76226 (Argyle, TX): 0.9% Have No Car](cars-per-household-76226.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76226>
+- [Cars per Household in ZIP Code 76230 (Bowie, TX): 7.2% Have No Car](cars-per-household-76230.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76230>
+- [Cars per Household in ZIP Code 76233 (Collinsville, TX): 0.9% Have No Car](cars-per-household-76233.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76233>
+- [Cars per Household in ZIP Code 76234 (Decatur, TX): 3.7% Have No Car](cars-per-household-76234.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76234>
+- [Cars per Household in ZIP Code 76239 (Forestburg, TX): 1.2% Have No Car](cars-per-household-76239.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76239>
+- [Cars per Household in ZIP Code 76240 (Gainesville, TX): 4.8% Have No Car](cars-per-household-76240.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76240>
+- [Cars per Household in ZIP Code 76245 (Gordonville, TX): 2.1% Have No Car](cars-per-household-76245.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76245>
+- [Cars per Household in ZIP Code 76247 (Justin, TX): 2.7% Have No Car](cars-per-household-76247.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76247>
+- [Cars per Household in ZIP Code 76248 (Keller, TX): 3.4% Have No Car](cars-per-household-76248.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76248>
+- [Cars per Household in ZIP Code 76249 (Krum, TX): 2.7% Have No Car](cars-per-household-76249.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76249>
+- [Cars per Household in ZIP Code 76252 (Muenster, TX): 1.0% Have No Car](cars-per-household-76252.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76252>
+- [Cars per Household in ZIP Code 76255 (Nocona, TX): 6.0% Have No Car](cars-per-household-76255.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76255>
+- [Cars per Household in ZIP Code 76258 (Pilot Point, TX): 2.5% Have No Car](cars-per-household-76258.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76258>
+- [Cars per Household in ZIP Code 76259 (Ponder, TX): 4.1% Have No Car](cars-per-household-76259.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76259>
+- [Cars per Household in ZIP Code 76262 (Roanoke, TX): 2.9% Have No Car](cars-per-household-76262.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76262>
+- [Cars per Household in ZIP Code 76265 (Saint Jo, TX): 6.8% Have No Car](cars-per-household-76265.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76265>
+- [Cars per Household in ZIP Code 76266 (Sanger, TX): 1.8% Have No Car](cars-per-household-76266.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76266>
+- [Cars per Household in ZIP Code 76270 (Sunset, TX): 1.1% Have No Car](cars-per-household-76270.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76270>
+- [Cars per Household in ZIP Code 76271 (Tioga, TX): 1.4% Have No Car](cars-per-household-76271.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76271>
+- [Cars per Household in ZIP Code 76272 (Valley View, TX): 0.7% Have No Car](cars-per-household-76272.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76272>
+- [Cars per Household in ZIP Code 76273 (Whitesboro, TX): 5.1% Have No Car](cars-per-household-76273.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76273>
+- [Cars per Household in ZIP Code 76301 (Wichita Falls, TX): 13.2% Have No Car](cars-per-household-76301.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76301>
+- [Cars per Household in ZIP Code 76302 (Wichita Falls, TX): 8.7% Have No Car](cars-per-household-76302.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76302>
+- [Cars per Household in ZIP Code 76305 (Wichita Falls, TX): 3.1% Have No Car](cars-per-household-76305.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76305>
+- [Cars per Household in ZIP Code 76306 (Wichita Falls, TX): 6.6% Have No Car](cars-per-household-76306.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76306>
+- [Cars per Household in ZIP Code 76308 (Wichita Falls, TX): 5.3% Have No Car](cars-per-household-76308.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76308>
+- [Cars per Household in ZIP Code 76309 (Wichita Falls, TX): 7.9% Have No Car](cars-per-household-76309.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76309>
+- [Cars per Household in ZIP Code 76310 (Wichita Falls, TX): 3.1% Have No Car](cars-per-household-76310.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76310>
+- [Cars per Household in ZIP Code 76311 (Sheppard Afb, TX): 5.5% Have No Car](cars-per-household-76311.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76311>
+- [Cars per Household in ZIP Code 76351 (Archer City, TX): 2.7% Have No Car](cars-per-household-76351.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76351>
+- [Cars per Household in ZIP Code 76354 (Burkburnett, TX): 7.8% Have No Car](cars-per-household-76354.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76354>
+- [Cars per Household in ZIP Code 76360 (Electra, TX): 6.2% Have No Car](cars-per-household-76360.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76360>
+- [Cars per Household in ZIP Code 76365 (Henrietta, TX): 3.9% Have No Car](cars-per-household-76365.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76365>
+- [Cars per Household in ZIP Code 76366 (Holliday, TX): 1.2% Have No Car](cars-per-household-76366.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76366>
+- [Cars per Household in ZIP Code 76367 (Iowa Park, TX): 5.3% Have No Car](cars-per-household-76367.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76367>
+- [Cars per Household in ZIP Code 76371 (Munday, TX): 8.1% Have No Car](cars-per-household-76371.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76371>
+- [Cars per Household in ZIP Code 76374 (Olney, TX): 7.5% Have No Car](cars-per-household-76374.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76374>
+- [Cars per Household in ZIP Code 76380 (Seymour, TX): 6.9% Have No Car](cars-per-household-76380.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76380>
+- [Cars per Household in ZIP Code 76384 (Vernon, TX): 5.5% Have No Car](cars-per-household-76384.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76384>
+- [Cars per Household in ZIP Code 76389 (Windthorst, TX): 0.5% Have No Car](cars-per-household-76389.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76389>
+- [Cars per Household in ZIP Code 76401 (Stephenville, TX): 4.8% Have No Car](cars-per-household-76401.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76401>
+- [Cars per Household in ZIP Code 76424 (Breckenridge, TX): 9.2% Have No Car](cars-per-household-76424.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76424>
+- [Cars per Household in ZIP Code 76426 (Bridgeport, TX): 0.5% Have No Car](cars-per-household-76426.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76426>
+- [Cars per Household in ZIP Code 76430 (Albany, TX): 3.2% Have No Car](cars-per-household-76430.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76430>
+- [Cars per Household in ZIP Code 76431 (Chico, TX): 4.6% Have No Car](cars-per-household-76431.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76431>
+- [Cars per Household in ZIP Code 76433 (Bluff Dale, TX): 0.7% Have No Car](cars-per-household-76433.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76433>
+- [Cars per Household in ZIP Code 76437 (Cisco, TX): 1.8% Have No Car](cars-per-household-76437.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76437>
+- [Cars per Household in ZIP Code 76442 (Comanche, TX): 3.0% Have No Car](cars-per-household-76442.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76442>
+- [Cars per Household in ZIP Code 76443 (Cross Plains, TX): 4.7% Have No Car](cars-per-household-76443.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76443>
+- [Cars per Household in ZIP Code 76444 (De Leon, TX): 9.2% Have No Car](cars-per-household-76444.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76444>
+- [Cars per Household in ZIP Code 76446 (Dublin, TX): 6.7% Have No Car](cars-per-household-76446.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76446>
+- [Cars per Household in ZIP Code 76448 (Eastland, TX): 5.7% Have No Car](cars-per-household-76448.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76448>
+- [Cars per Household in ZIP Code 76449 (Graford, TX): 0.9% Have No Car](cars-per-household-76449.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76449>
+- [Cars per Household in ZIP Code 76450 (Graham, TX): 6.5% Have No Car](cars-per-household-76450.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76450>
+- [Cars per Household in ZIP Code 76453 (Gordon, TX): 0.3% Have No Car](cars-per-household-76453.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76453>
+- [Cars per Household in ZIP Code 76454 (Gorman, TX): 3.3% Have No Car](cars-per-household-76454.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76454>
+- [Cars per Household in ZIP Code 76457 (Hico, TX): 6.5% Have No Car](cars-per-household-76457.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76457>
+- [Cars per Household in ZIP Code 76458 (Jacksboro, TX): 14.5% Have No Car](cars-per-household-76458.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76458>
+- [Cars per Household in ZIP Code 76462 (Lipan, TX): 1.3% Have No Car](cars-per-household-76462.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76462>
+- [Cars per Household in ZIP Code 76470 (Ranger, TX): 6.6% Have No Car](cars-per-household-76470.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76470>
+- [Cars per Household in ZIP Code 76471 (Rising Star, TX): 9.6% Have No Car](cars-per-household-76471.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76471>
+- [Cars per Household in ZIP Code 76472 (Santo, TX): 2.0% Have No Car](cars-per-household-76472.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76472>
+- [Cars per Household in ZIP Code 76476 (Tolar, TX): 1.7% Have No Car](cars-per-household-76476.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76476>
+- [Cars per Household in ZIP Code 76487 (Poolville, TX): 1.0% Have No Car](cars-per-household-76487.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76487>
+- [Cars per Household in ZIP Code 76501 (Temple, TX): 10.9% Have No Car](cars-per-household-76501.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76501>
+- [Cars per Household in ZIP Code 76502 (Temple, TX): 5.1% Have No Car](cars-per-household-76502.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76502>
+- [Cars per Household in ZIP Code 76504 (Temple, TX): 6.7% Have No Car](cars-per-household-76504.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76504>
+- [Cars per Household in ZIP Code 76511 (Bartlett, TX): 1.5% Have No Car](cars-per-household-76511.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76511>
+- [Cars per Household in ZIP Code 76513 (Belton, TX): 3.9% Have No Car](cars-per-household-76513.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76513>
+- [Cars per Household in ZIP Code 76520 (Cameron, TX): 7.5% Have No Car](cars-per-household-76520.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76520>
+- [Cars per Household in ZIP Code 76522 (Copperas Cove, TX): 7.2% Have No Car](cars-per-household-76522.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76522>
+- [Cars per Household in ZIP Code 76524 (Eddy, TX): 1.7% Have No Car](cars-per-household-76524.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76524>
+- [Cars per Household in ZIP Code 76525 (Evant, TX): 5.1% Have No Car](cars-per-household-76525.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76525>
+- [Cars per Household in ZIP Code 76527 (Florence, TX): 4.3% Have No Car](cars-per-household-76527.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76527>
+- [Cars per Household in ZIP Code 76528 (Gatesville, TX): 4.3% Have No Car](cars-per-household-76528.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76528>
+- [Cars per Household in ZIP Code 76530 (Granger, TX): 1.0% Have No Car](cars-per-household-76530.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76530>
+- [Cars per Household in ZIP Code 76531 (Hamilton, TX): 2.9% Have No Car](cars-per-household-76531.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76531>
+- [Cars per Household in ZIP Code 76534 (Holland, TX): 6.5% Have No Car](cars-per-household-76534.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76534>
+- [Cars per Household in ZIP Code 76537 (Jarrell, TX): 2.6% Have No Car](cars-per-household-76537.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76537>
+- [Cars per Household in ZIP Code 76539 (Kempner, TX): 0.7% Have No Car](cars-per-household-76539.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76539>
+- [Cars per Household in ZIP Code 76541 (Killeen, TX): 15.7% Have No Car](cars-per-household-76541.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76541>
+- [Cars per Household in ZIP Code 76542 (Killeen, TX): 3.3% Have No Car](cars-per-household-76542.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76542>
+- [Cars per Household in ZIP Code 76543 (Killeen, TX): 4.2% Have No Car](cars-per-household-76543.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76543>
+- [Cars per Household in ZIP Code 76544 (Fort Hood, TX): 0.8% Have No Car](cars-per-household-76544.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76544>
+- [Cars per Household in ZIP Code 76548 (Harker Heights, TX): 7.3% Have No Car](cars-per-household-76548.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76548>
+- [Cars per Household in ZIP Code 76549 (Killeen, TX): 2.4% Have No Car](cars-per-household-76549.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76549>
+- [Cars per Household in ZIP Code 76550 (Lampasas, TX): 4.1% Have No Car](cars-per-household-76550.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76550>
+- [Cars per Household in ZIP Code 76554 (Little River Academy, TX)](cars-per-household-76554.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76554>
+- [Cars per Household in ZIP Code 76556 (Milano, TX): 1.1% Have No Car](cars-per-household-76556.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76556>
+- [Cars per Household in ZIP Code 76557 (Moody, TX): 3.0% Have No Car](cars-per-household-76557.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76557>
+- [Cars per Household in ZIP Code 76559 (Nolanville, TX): 2.7% Have No Car](cars-per-household-76559.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76559>
+- [Cars per Household in ZIP Code 76567 (Rockdale, TX): 5.7% Have No Car](cars-per-household-76567.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76567>
+- [Cars per Household in ZIP Code 76569 (Rogers, TX): 2.8% Have No Car](cars-per-household-76569.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76569>
+- [Cars per Household in ZIP Code 76570 (Rosebud, TX): 3.1% Have No Car](cars-per-household-76570.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76570>
+- [Cars per Household in ZIP Code 76571 (Salado, TX): 1.0% Have No Car](cars-per-household-76571.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76571>
+- [Cars per Household in ZIP Code 76574 (Taylor, TX): 3.3% Have No Car](cars-per-household-76574.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76574>
+- [Cars per Household in ZIP Code 76577 (Thorndale, TX): 5.9% Have No Car](cars-per-household-76577.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76577>
+- [Cars per Household in ZIP Code 76578 (Thrall, TX): 1.2% Have No Car](cars-per-household-76578.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76578>
+- [Cars per Household in ZIP Code 76579 (Troy, TX): 10.2% Have No Car](cars-per-household-76579.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76579>
+- [Cars per Household in ZIP Code 76624 (Axtell, TX): 0.7% Have No Car](cars-per-household-76624.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76624>
+- [Cars per Household in ZIP Code 76627 (Blum, TX): 3.7% Have No Car](cars-per-household-76627.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76627>
+- [Cars per Household in ZIP Code 76629 (Bremond, TX): 8.4% Have No Car](cars-per-household-76629.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76629>
+- [Cars per Household in ZIP Code 76630 (Bruceville, TX): 2.3% Have No Car](cars-per-household-76630.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76630>
+- [Cars per Household in ZIP Code 76633 (China Spring, TX): 0.8% Have No Car](cars-per-household-76633.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76633>
+- [Cars per Household in ZIP Code 76634 (Clifton, TX): 3.2% Have No Car](cars-per-household-76634.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76634>
+- [Cars per Household in ZIP Code 76636 (Covington, TX): 3.0% Have No Car](cars-per-household-76636.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76636>
+- [Cars per Household in ZIP Code 76638 (Crawford, TX): 1.7% Have No Car](cars-per-household-76638.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76638>
+- [Cars per Household in ZIP Code 76639 (Dawson, TX): 6.9% Have No Car](cars-per-household-76639.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76639>
+- [Cars per Household in ZIP Code 76640 (Elm Mott, TX): 2.2% Have No Car](cars-per-household-76640.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76640>
+- [Cars per Household in ZIP Code 76641 (Frost, TX): 2.0% Have No Car](cars-per-household-76641.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76641>
+- [Cars per Household in ZIP Code 76642 (Groesbeck, TX): 2.7% Have No Car](cars-per-household-76642.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76642>
+- [Cars per Household in ZIP Code 76643 (Hewitt, TX): 2.4% Have No Car](cars-per-household-76643.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76643>
+- [Cars per Household in ZIP Code 76645 (Hillsboro, TX): 8.7% Have No Car](cars-per-household-76645.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76645>
+- [Cars per Household in ZIP Code 76648 (Hubbard, TX): 6.4% Have No Car](cars-per-household-76648.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76648>
+- [Cars per Household in ZIP Code 76651 (Italy, TX): 4.2% Have No Car](cars-per-household-76651.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76651>
+- [Cars per Household in ZIP Code 76653 (Kosse, TX): 0.2% Have No Car](cars-per-household-76653.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76653>
+- [Cars per Household in ZIP Code 76655 (Lorena, TX): 6.0% Have No Car](cars-per-household-76655.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76655>
+- [Cars per Household in ZIP Code 76656 (Lott, TX): 1.8% Have No Car](cars-per-household-76656.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76656>
+- [Cars per Household in ZIP Code 76657 (Mc Gregor, TX): 6.1% Have No Car](cars-per-household-76657.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76657>
+- [Cars per Household in ZIP Code 76661 (Marlin, TX): 9.0% Have No Car](cars-per-household-76661.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76661>
+- [Cars per Household in ZIP Code 76664 (Mart, TX): 5.9% Have No Car](cars-per-household-76664.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76664>
+- [Cars per Household in ZIP Code 76665 (Meridian, TX): 3.7% Have No Car](cars-per-household-76665.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76665>
+- [Cars per Household in ZIP Code 76667 (Mexia, TX): 4.8% Have No Car](cars-per-household-76667.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76667>
+- [Cars per Household in ZIP Code 76670 (Milford, TX): 5.6% Have No Car](cars-per-household-76670.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76670>
+- [Cars per Household in ZIP Code 76671 (Morgan, TX): 2.3% Have No Car](cars-per-household-76671.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76671>
+- [Cars per Household in ZIP Code 76682 (Riesel, TX): 4.9% Have No Car](cars-per-household-76682.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76682>
+- [Cars per Household in ZIP Code 76687 (Thornton, TX): 2.2% Have No Car](cars-per-household-76687.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76687>
+- [Cars per Household in ZIP Code 76689 (Valley Mills, TX): 1.9% Have No Car](cars-per-household-76689.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76689>
+- [Cars per Household in ZIP Code 76691 (West, TX): 2.5% Have No Car](cars-per-household-76691.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76691>
+- [Cars per Household in ZIP Code 76692 (Whitney, TX): 5.1% Have No Car](cars-per-household-76692.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76692>
+- [Cars per Household in ZIP Code 76693 (Wortham, TX): 2.9% Have No Car](cars-per-household-76693.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76693>
+- [Cars per Household in ZIP Code 76701 (Waco, TX): 18.1% Have No Car](cars-per-household-76701.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76701>
+- [Cars per Household in ZIP Code 76704 (Waco, TX): 16.4% Have No Car](cars-per-household-76704.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76704>
+- [Cars per Household in ZIP Code 76705 (Waco, TX): 3.3% Have No Car](cars-per-household-76705.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76705>
+- [Cars per Household in ZIP Code 76706 (Waco, TX): 5.7% Have No Car](cars-per-household-76706.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76706>
+- [Cars per Household in ZIP Code 76707 (Waco, TX): 12.2% Have No Car](cars-per-household-76707.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76707>
+- [Cars per Household in ZIP Code 76708 (Waco, TX): 4.8% Have No Car](cars-per-household-76708.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76708>
+- [Cars per Household in ZIP Code 76710 (Waco, TX): 6.4% Have No Car](cars-per-household-76710.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76710>
+- [Cars per Household in ZIP Code 76711 (Waco, TX): 4.0% Have No Car](cars-per-household-76711.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76711>
+- [Cars per Household in ZIP Code 76712 (Woodway, TX): 3.4% Have No Car](cars-per-household-76712.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76712>
+- [Cars per Household in ZIP Code 76801 (Brownwood, TX): 9.1% Have No Car](cars-per-household-76801.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76801>
+- [Cars per Household in ZIP Code 76802 (Early, TX): 1.9% Have No Car](cars-per-household-76802.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76802>
+- [Cars per Household in ZIP Code 76821 (Ballinger, TX): 1.4% Have No Car](cars-per-household-76821.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76821>
+- [Cars per Household in ZIP Code 76823 (Bangs, TX): 2.3% Have No Car](cars-per-household-76823.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76823>
+- [Cars per Household in ZIP Code 76825 (Brady, TX): 5.1% Have No Car](cars-per-household-76825.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76825>
+- [Cars per Household in ZIP Code 76834 (Coleman, TX): 10.3% Have No Car](cars-per-household-76834.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76834>
+- [Cars per Household in ZIP Code 76844 (Goldthwaite, TX): 2.2% Have No Car](cars-per-household-76844.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76844>
+- [Cars per Household in ZIP Code 76849 (Junction, TX): 6.3% Have No Car](cars-per-household-76849.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76849>
+- [Cars per Household in ZIP Code 76853 (Lometa, TX): 1.7% Have No Car](cars-per-household-76853.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76853>
+- [Cars per Household in ZIP Code 76856 (Mason, TX): 3.5% Have No Car](cars-per-household-76856.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76856>
+- [Cars per Household in ZIP Code 76857 (May, TX): 0.6% Have No Car](cars-per-household-76857.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76857>
+- [Cars per Household in ZIP Code 76859 (Menard, TX): 0.3% Have No Car](cars-per-household-76859.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76859>
+- [Cars per Household in ZIP Code 76861 (Miles, TX): 1.0% Have No Car](cars-per-household-76861.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76861>
+- [Cars per Household in ZIP Code 76877 (San Saba, TX): 2.1% Have No Car](cars-per-household-76877.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76877>
+- [Cars per Household in ZIP Code 76878 (Santa Anna, TX): 8.8% Have No Car](cars-per-household-76878.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76878>
+- [Cars per Household in ZIP Code 76901 (San Angelo, TX): 5.3% Have No Car](cars-per-household-76901.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76901>
+- [Cars per Household in ZIP Code 76903 (San Angelo, TX): 9.0% Have No Car](cars-per-household-76903.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76903>
+- [Cars per Household in ZIP Code 76904 (San Angelo, TX): 3.2% Have No Car](cars-per-household-76904.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76904>
+- [Cars per Household in ZIP Code 76905 (San Angelo, TX): 0.9% Have No Car](cars-per-household-76905.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76905>
+- [Cars per Household in ZIP Code 76932 (Big Lake, TX): 1.9% Have No Car](cars-per-household-76932.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76932>
+- [Cars per Household in ZIP Code 76933 (Bronte, TX): 1.6% Have No Car](cars-per-household-76933.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76933>
+- [Cars per Household in ZIP Code 76935 (Christoval, TX): 0.0% Have No Car](cars-per-household-76935.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76935>
+- [Cars per Household in ZIP Code 76936 (Eldorado, TX): 4.2% Have No Car](cars-per-household-76936.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76936>
+- [Cars per Household in ZIP Code 76943 (Ozona, TX): 0.0% Have No Car](cars-per-household-76943.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76943>
+- [Cars per Household in ZIP Code 76945 (Robert Lee, TX): 5.6% Have No Car](cars-per-household-76945.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76945>
+- [Cars per Household in ZIP Code 76950 (Sonora, TX): 3.8% Have No Car](cars-per-household-76950.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/76950>
+- [Cars per Household in ZIP Code 77002 (Houston, TX): 16.3% Have No Car](cars-per-household-77002.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77002>
+- [Cars per Household in ZIP Code 77003 (Houston, TX): 19.1% Have No Car](cars-per-household-77003.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77003>
+- [Cars per Household in ZIP Code 77004 (Houston, TX): 14.9% Have No Car](cars-per-household-77004.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77004>
+- [Cars per Household in ZIP Code 77005 (Houston, TX): 6.7% Have No Car](cars-per-household-77005.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77005>
+- [Cars per Household in ZIP Code 77006 (Houston, TX): 6.1% Have No Car](cars-per-household-77006.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77006>
+- [Cars per Household in ZIP Code 77007 (Houston, TX): 2.0% Have No Car](cars-per-household-77007.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77007>
+- [Cars per Household in ZIP Code 77008 (Houston, TX): 4.5% Have No Car](cars-per-household-77008.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77008>
+- [Cars per Household in ZIP Code 77009 (Houston, TX): 9.8% Have No Car](cars-per-household-77009.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77009>
+- [Cars per Household in ZIP Code 77011 (Houston, TX): 13.0% Have No Car](cars-per-household-77011.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77011>
+- [Cars per Household in ZIP Code 77012 (Houston, TX): 10.9% Have No Car](cars-per-household-77012.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77012>
+- [Cars per Household in ZIP Code 77013 (Houston, TX): 8.0% Have No Car](cars-per-household-77013.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77013>
+- [Cars per Household in ZIP Code 77014 (Houston, TX): 10.4% Have No Car](cars-per-household-77014.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77014>
+- [Cars per Household in ZIP Code 77015 (Houston, TX): 6.6% Have No Car](cars-per-household-77015.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77015>
+- [Cars per Household in ZIP Code 77016 (Houston, TX): 8.5% Have No Car](cars-per-household-77016.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77016>
+- [Cars per Household in ZIP Code 77017 (Houston, TX): 8.7% Have No Car](cars-per-household-77017.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77017>
+- [Cars per Household in ZIP Code 77018 (Houston, TX): 5.4% Have No Car](cars-per-household-77018.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77018>
+- [Cars per Household in ZIP Code 77019 (Houston, TX): 5.2% Have No Car](cars-per-household-77019.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77019>
+- [Cars per Household in ZIP Code 77020 (Houston, TX): 17.2% Have No Car](cars-per-household-77020.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77020>
+- [Cars per Household in ZIP Code 77021 (Houston, TX): 20.3% Have No Car](cars-per-household-77021.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77021>
+- [Cars per Household in ZIP Code 77022 (Houston, TX): 14.7% Have No Car](cars-per-household-77022.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77022>
+- [Cars per Household in ZIP Code 77023 (Houston, TX): 15.1% Have No Car](cars-per-household-77023.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77023>
+- [Cars per Household in ZIP Code 77024 (Houston, TX): 4.7% Have No Car](cars-per-household-77024.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77024>
+- [Cars per Household in ZIP Code 77025 (Houston, TX): 12.0% Have No Car](cars-per-household-77025.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77025>
+- [Cars per Household in ZIP Code 77026 (Houston, TX): 16.8% Have No Car](cars-per-household-77026.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77026>
+- [Cars per Household in ZIP Code 77027 (Houston, TX): 4.4% Have No Car](cars-per-household-77027.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77027>
+- [Cars per Household in ZIP Code 77028 (Houston, TX): 12.0% Have No Car](cars-per-household-77028.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77028>
+- [Cars per Household in ZIP Code 77029 (Houston, TX): 11.0% Have No Car](cars-per-household-77029.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77029>
+- [Cars per Household in ZIP Code 77030 (Houston, TX): 13.6% Have No Car](cars-per-household-77030.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77030>
+- [Cars per Household in ZIP Code 77031 (Houston, TX): 11.1% Have No Car](cars-per-household-77031.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77031>
+- [Cars per Household in ZIP Code 77032 (Houston, TX): 11.2% Have No Car](cars-per-household-77032.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77032>
+- [Cars per Household in ZIP Code 77033 (Houston, TX): 10.6% Have No Car](cars-per-household-77033.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77033>
+- [Cars per Household in ZIP Code 77034 (Houston, TX): 9.4% Have No Car](cars-per-household-77034.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77034>
+- [Cars per Household in ZIP Code 77035 (Houston, TX): 14.3% Have No Car](cars-per-household-77035.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77035>
+- [Cars per Household in ZIP Code 77037 (Houston, TX): 1.7% Have No Car](cars-per-household-77037.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77037>
+- [Cars per Household in ZIP Code 77038 (Houston, TX): 6.6% Have No Car](cars-per-household-77038.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77038>
+- [Cars per Household in ZIP Code 77039 (Houston, TX): 9.4% Have No Car](cars-per-household-77039.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77039>
+- [Cars per Household in ZIP Code 77040 (Houston, TX): 4.8% Have No Car](cars-per-household-77040.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77040>
+- [Cars per Household in ZIP Code 77041 (Houston, TX): 1.2% Have No Car](cars-per-household-77041.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77041>
+- [Cars per Household in ZIP Code 77042 (Houston, TX): 9.1% Have No Car](cars-per-household-77042.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77042>
+- [Cars per Household in ZIP Code 77043 (Houston, TX): 6.0% Have No Car](cars-per-household-77043.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77043>
+- [Cars per Household in ZIP Code 77044 (Houston, TX): 5.9% Have No Car](cars-per-household-77044.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77044>
+- [Cars per Household in ZIP Code 77045 (Houston, TX): 6.2% Have No Car](cars-per-household-77045.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77045>
+- [Cars per Household in ZIP Code 77046 (Houston, TX): 10.5% Have No Car](cars-per-household-77046.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77046>
+- [Cars per Household in ZIP Code 77047 (Houston, TX): 7.0% Have No Car](cars-per-household-77047.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77047>
+- [Cars per Household in ZIP Code 77048 (Houston, TX): 9.7% Have No Car](cars-per-household-77048.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77048>
+- [Cars per Household in ZIP Code 77049 (Houston, TX): 5.2% Have No Car](cars-per-household-77049.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77049>
+- [Cars per Household in ZIP Code 77050 (Houston, TX): 1.9% Have No Car](cars-per-household-77050.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77050>
+- [Cars per Household in ZIP Code 77051 (Houston, TX): 19.5% Have No Car](cars-per-household-77051.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77051>
+- [Cars per Household in ZIP Code 77053 (Houston, TX): 4.4% Have No Car](cars-per-household-77053.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77053>
+- [Cars per Household in ZIP Code 77054 (Houston, TX): 15.1% Have No Car](cars-per-household-77054.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77054>
+- [Cars per Household in ZIP Code 77055 (Houston, TX): 9.4% Have No Car](cars-per-household-77055.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77055>
+- [Cars per Household in ZIP Code 77056 (Houston, TX): 5.6% Have No Car](cars-per-household-77056.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77056>
+- [Cars per Household in ZIP Code 77057 (Houston, TX): 11.8% Have No Car](cars-per-household-77057.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77057>
+- [Cars per Household in ZIP Code 77058 (Houston, TX): 4.5% Have No Car](cars-per-household-77058.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77058>
+- [Cars per Household in ZIP Code 77059 (Houston, TX): 0.3% Have No Car](cars-per-household-77059.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77059>
+- [Cars per Household in ZIP Code 77060 (Houston, TX): 13.5% Have No Car](cars-per-household-77060.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77060>
+- [Cars per Household in ZIP Code 77061 (Houston, TX): 13.3% Have No Car](cars-per-household-77061.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77061>
+- [Cars per Household in ZIP Code 77062 (Houston, TX): 4.2% Have No Car](cars-per-household-77062.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77062>
+- [Cars per Household in ZIP Code 77063 (Houston, TX): 13.9% Have No Car](cars-per-household-77063.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77063>
+- [Cars per Household in ZIP Code 77064 (Houston, TX): 3.1% Have No Car](cars-per-household-77064.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77064>
+- [Cars per Household in ZIP Code 77065 (Houston, TX): 6.2% Have No Car](cars-per-household-77065.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77065>
+- [Cars per Household in ZIP Code 77066 (Houston, TX): 3.8% Have No Car](cars-per-household-77066.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77066>
+- [Cars per Household in ZIP Code 77067 (Houston, TX): 8.5% Have No Car](cars-per-household-77067.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77067>
+- [Cars per Household in ZIP Code 77068 (Houston, TX): 4.3% Have No Car](cars-per-household-77068.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77068>
+- [Cars per Household in ZIP Code 77069 (Houston, TX): 4.6% Have No Car](cars-per-household-77069.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77069>
+- [Cars per Household in ZIP Code 77070 (Houston, TX): 5.9% Have No Car](cars-per-household-77070.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77070>
+- [Cars per Household in ZIP Code 77071 (Houston, TX): 11.3% Have No Car](cars-per-household-77071.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77071>
+- [Cars per Household in ZIP Code 77072 (Houston, TX): 9.4% Have No Car](cars-per-household-77072.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77072>
+- [Cars per Household in ZIP Code 77073 (Houston, TX): 3.1% Have No Car](cars-per-household-77073.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77073>
+- [Cars per Household in ZIP Code 77074 (Houston, TX): 16.6% Have No Car](cars-per-household-77074.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77074>
+- [Cars per Household in ZIP Code 77075 (Houston, TX): 5.6% Have No Car](cars-per-household-77075.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77075>
+- [Cars per Household in ZIP Code 77076 (Houston, TX): 11.4% Have No Car](cars-per-household-77076.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77076>
+- [Cars per Household in ZIP Code 77078 (Houston, TX): 15.9% Have No Car](cars-per-household-77078.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77078>
+- [Cars per Household in ZIP Code 77079 (Houston, TX): 2.8% Have No Car](cars-per-household-77079.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77079>
+- [Cars per Household in ZIP Code 77080 (Houston, TX): 7.0% Have No Car](cars-per-household-77080.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77080>
+- [Cars per Household in ZIP Code 77081 (Houston, TX): 20.7% Have No Car](cars-per-household-77081.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77081>
+- [Cars per Household in ZIP Code 77085 (Houston, TX): 4.5% Have No Car](cars-per-household-77085.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77085>
+- [Cars per Household in ZIP Code 77086 (Houston, TX): 7.3% Have No Car](cars-per-household-77086.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77086>
+- [Cars per Household in ZIP Code 77087 (Houston, TX): 7.7% Have No Car](cars-per-household-77087.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77087>
+- [Cars per Household in ZIP Code 77088 (Houston, TX): 10.9% Have No Car](cars-per-household-77088.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77088>
+- [Cars per Household in ZIP Code 77089 (Houston, TX): 3.1% Have No Car](cars-per-household-77089.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77089>
+- [Cars per Household in ZIP Code 77090 (Houston, TX): 8.4% Have No Car](cars-per-household-77090.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77090>
+- [Cars per Household in ZIP Code 77091 (Houston, TX): 16.4% Have No Car](cars-per-household-77091.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77091>
+- [Cars per Household in ZIP Code 77092 (Houston, TX): 6.4% Have No Car](cars-per-household-77092.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77092>
+- [Cars per Household in ZIP Code 77093 (Houston, TX): 8.5% Have No Car](cars-per-household-77093.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77093>
+- [Cars per Household in ZIP Code 77094 (Houston, TX): 1.6% Have No Car](cars-per-household-77094.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77094>
+- [Cars per Household in ZIP Code 77096 (Houston, TX): 8.3% Have No Car](cars-per-household-77096.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77096>
+- [Cars per Household in ZIP Code 77098 (Houston, TX): 7.6% Have No Car](cars-per-household-77098.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77098>
+- [Cars per Household in ZIP Code 77099 (Houston, TX): 8.9% Have No Car](cars-per-household-77099.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77099>
+- [Cars per Household in ZIP Code 77301 (Conroe, TX): 5.0% Have No Car](cars-per-household-77301.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77301>
+- [Cars per Household in ZIP Code 77302 (Conroe, TX): 3.0% Have No Car](cars-per-household-77302.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77302>
+- [Cars per Household in ZIP Code 77303 (Conroe, TX): 1.6% Have No Car](cars-per-household-77303.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77303>
+- [Cars per Household in ZIP Code 77304 (Conroe, TX): 4.4% Have No Car](cars-per-household-77304.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77304>
+- [Cars per Household in ZIP Code 77306 (Conroe, TX): 0.2% Have No Car](cars-per-household-77306.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77306>
+- [Cars per Household in ZIP Code 77316 (Montgomery, TX): 2.4% Have No Car](cars-per-household-77316.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77316>
+- [Cars per Household in ZIP Code 77318 (Willis, TX): 2.4% Have No Car](cars-per-household-77318.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77318>
+- [Cars per Household in ZIP Code 77320 (Huntsville, TX): 6.5% Have No Car](cars-per-household-77320.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77320>
+- [Cars per Household in ZIP Code 77327 (Cleveland, TX): 4.9% Have No Car](cars-per-household-77327.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77327>
+- [Cars per Household in ZIP Code 77328 (Cleveland, TX): 2.0% Have No Car](cars-per-household-77328.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77328>
+- [Cars per Household in ZIP Code 77331 (Coldspring, TX): 5.5% Have No Car](cars-per-household-77331.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77331>
+- [Cars per Household in ZIP Code 77335 (Goodrich, TX): 1.4% Have No Car](cars-per-household-77335.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77335>
+- [Cars per Household in ZIP Code 77336 (Huffman, TX): 3.6% Have No Car](cars-per-household-77336.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77336>
+- [Cars per Household in ZIP Code 77338 (Humble, TX): 6.3% Have No Car](cars-per-household-77338.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77338>
+- [Cars per Household in ZIP Code 77339 (Kingwood, TX): 7.4% Have No Car](cars-per-household-77339.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77339>
+- [Cars per Household in ZIP Code 77340 (Huntsville, TX): 8.5% Have No Car](cars-per-household-77340.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77340>
+- [Cars per Household in ZIP Code 77345 (Kingwood, TX): 1.7% Have No Car](cars-per-household-77345.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77345>
+- [Cars per Household in ZIP Code 77351 (Livingston, TX): 3.6% Have No Car](cars-per-household-77351.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77351>
+- [Cars per Household in ZIP Code 77354 (Magnolia, TX): 1.9% Have No Car](cars-per-household-77354.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77354>
+- [Cars per Household in ZIP Code 77355 (Magnolia, TX): 3.4% Have No Car](cars-per-household-77355.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77355>
+- [Cars per Household in ZIP Code 77356 (Montgomery, TX): 4.8% Have No Car](cars-per-household-77356.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77356>
+- [Cars per Household in ZIP Code 77357 (New Caney, TX): 3.1% Have No Car](cars-per-household-77357.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77357>
+- [Cars per Household in ZIP Code 77358 (New Waverly, TX): 10.5% Have No Car](cars-per-household-77358.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77358>
+- [Cars per Household in ZIP Code 77360 (Onalaska, TX): 2.7% Have No Car](cars-per-household-77360.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77360>
+- [Cars per Household in ZIP Code 77362 (Pinehurst, TX): 6.3% Have No Car](cars-per-household-77362.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77362>
+- [Cars per Household in ZIP Code 77363 (Plantersville, TX): 6.8% Have No Car](cars-per-household-77363.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77363>
+- [Cars per Household in ZIP Code 77364 (Pointblank, TX): 3.8% Have No Car](cars-per-household-77364.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77364>
+- [Cars per Household in ZIP Code 77365 (Porter, TX): 1.1% Have No Car](cars-per-household-77365.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77365>
+- [Cars per Household in ZIP Code 77371 (Shepherd, TX): 4.3% Have No Car](cars-per-household-77371.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77371>
+- [Cars per Household in ZIP Code 77372 (Splendora, TX): 2.5% Have No Car](cars-per-household-77372.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77372>
+- [Cars per Household in ZIP Code 77377 (Tomball, TX): 1.1% Have No Car](cars-per-household-77377.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77377>
+- [Cars per Household in ZIP Code 77378 (Willis, TX): 6.2% Have No Car](cars-per-household-77378.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77378>
+- [Cars per Household in ZIP Code 77380 (Spring, TX): 4.6% Have No Car](cars-per-household-77380.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77380>
+- [Cars per Household in ZIP Code 77381 (Spring, TX): 5.8% Have No Car](cars-per-household-77381.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77381>
+- [Cars per Household in ZIP Code 77382 (Spring, TX): 2.2% Have No Car](cars-per-household-77382.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77382>
+- [Cars per Household in ZIP Code 77384 (Conroe, TX): 5.3% Have No Car](cars-per-household-77384.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77384>
+- [Cars per Household in ZIP Code 77385 (Conroe, TX): 1.5% Have No Car](cars-per-household-77385.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77385>
+- [Cars per Household in ZIP Code 77388 (Spring, TX): 2.1% Have No Car](cars-per-household-77388.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77388>
+- [Cars per Household in ZIP Code 77389 (Spring, TX): 1.3% Have No Car](cars-per-household-77389.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77389>
+- [Cars per Household in ZIP Code 77401 (Bellaire, TX): 2.5% Have No Car](cars-per-household-77401.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77401>
+- [Cars per Household in ZIP Code 77414 (Bay City, TX): 7.1% Have No Car](cars-per-household-77414.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77414>
+- [Cars per Household in ZIP Code 77417 (Beasley, TX): 3.8% Have No Car](cars-per-household-77417.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77417>
+- [Cars per Household in ZIP Code 77418 (Bellville, TX): 2.4% Have No Car](cars-per-household-77418.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77418>
+- [Cars per Household in ZIP Code 77420 (Boling, TX): 0.0% Have No Car](cars-per-household-77420.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77420>
+- [Cars per Household in ZIP Code 77422 (Brazoria, TX): 4.1% Have No Car](cars-per-household-77422.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77422>
+- [Cars per Household in ZIP Code 77423 (Brookshire, TX): 1.6% Have No Car](cars-per-household-77423.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77423>
+- [Cars per Household in ZIP Code 77426 (Chappell Hill, TX): 8.1% Have No Car](cars-per-household-77426.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77426>
+- [Cars per Household in ZIP Code 77430 (Damon, TX): 1.3% Have No Car](cars-per-household-77430.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77430>
+- [Cars per Household in ZIP Code 77434 (Eagle Lake, TX): 3.7% Have No Car](cars-per-household-77434.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77434>
+- [Cars per Household in ZIP Code 77435 (East Bernard, TX): 5.5% Have No Car](cars-per-household-77435.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77435>
+- [Cars per Household in ZIP Code 77437 (El Campo, TX): 5.0% Have No Car](cars-per-household-77437.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77437>
+- [Cars per Household in ZIP Code 77441 (Fulshear, TX): 0.8% Have No Car](cars-per-household-77441.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77441>
+- [Cars per Household in ZIP Code 77445 (Hempstead, TX): 4.8% Have No Car](cars-per-household-77445.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77445>
+- [Cars per Household in ZIP Code 77446 (Prairie View, TX): 0.0% Have No Car](cars-per-household-77446.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77446>
+- [Cars per Household in ZIP Code 77447 (Hockley, TX): 2.9% Have No Car](cars-per-household-77447.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77447>
+- [Cars per Household in ZIP Code 77455 (Louise, TX): 5.4% Have No Car](cars-per-household-77455.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77455>
+- [Cars per Household in ZIP Code 77461 (Needville, TX): 4.1% Have No Car](cars-per-household-77461.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77461>
+- [Cars per Household in ZIP Code 77465 (Palacios, TX): 4.8% Have No Car](cars-per-household-77465.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77465>
+- [Cars per Household in ZIP Code 77471 (Rosenberg, TX): 5.8% Have No Car](cars-per-household-77471.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77471>
+- [Cars per Household in ZIP Code 77474 (Sealy, TX): 2.9% Have No Car](cars-per-household-77474.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77474>
+- [Cars per Household in ZIP Code 77477 (Stafford, TX): 6.1% Have No Car](cars-per-household-77477.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77477>
+- [Cars per Household in ZIP Code 77478 (Sugar Land, TX): 3.5% Have No Car](cars-per-household-77478.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77478>
+- [Cars per Household in ZIP Code 77480 (Sweeny, TX): 1.6% Have No Car](cars-per-household-77480.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77480>
+- [Cars per Household in ZIP Code 77482 (Van Vleck, TX): 2.2% Have No Car](cars-per-household-77482.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77482>
+- [Cars per Household in ZIP Code 77484 (Waller, TX): 4.9% Have No Car](cars-per-household-77484.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77484>
+- [Cars per Household in ZIP Code 77485 (Wallis, TX): 4.0% Have No Car](cars-per-household-77485.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77485>
+- [Cars per Household in ZIP Code 77486 (West Columbia, TX): 3.2% Have No Car](cars-per-household-77486.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77486>
+- [Cars per Household in ZIP Code 77488 (Wharton, TX): 11.6% Have No Car](cars-per-household-77488.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77488>
+- [Cars per Household in ZIP Code 77489 (Missouri City, TX): 2.1% Have No Car](cars-per-household-77489.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77489>
+- [Cars per Household in ZIP Code 77498 (Sugar Land, TX): 3.1% Have No Car](cars-per-household-77498.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77498>
+- [Cars per Household in ZIP Code 77502 (Pasadena, TX): 8.9% Have No Car](cars-per-household-77502.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77502>
+- [Cars per Household in ZIP Code 77503 (Pasadena, TX): 5.4% Have No Car](cars-per-household-77503.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77503>
+- [Cars per Household in ZIP Code 77504 (Pasadena, TX): 7.1% Have No Car](cars-per-household-77504.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77504>
+- [Cars per Household in ZIP Code 77505 (Pasadena, TX): 3.8% Have No Car](cars-per-household-77505.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77505>
+- [Cars per Household in ZIP Code 77506 (Pasadena, TX): 6.4% Have No Car](cars-per-household-77506.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77506>
+- [Cars per Household in ZIP Code 77510 (Santa Fe, TX): 2.3% Have No Car](cars-per-household-77510.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77510>
+- [Cars per Household in ZIP Code 77511 (Alvin, TX): 4.7% Have No Car](cars-per-household-77511.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77511>
+- [Cars per Household in ZIP Code 77514 (Anahuac, TX): 5.5% Have No Car](cars-per-household-77514.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77514>
+- [Cars per Household in ZIP Code 77515 (Angleton, TX): 3.8% Have No Car](cars-per-household-77515.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77515>
+- [Cars per Household in ZIP Code 77517 (Santa Fe, TX): 2.7% Have No Car](cars-per-household-77517.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77517>
+- [Cars per Household in ZIP Code 77518 (Bacliff, TX): 4.4% Have No Car](cars-per-household-77518.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77518>
+- [Cars per Household in ZIP Code 77520 (Baytown, TX): 10.9% Have No Car](cars-per-household-77520.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77520>
+- [Cars per Household in ZIP Code 77523 (Baytown, TX): 2.7% Have No Car](cars-per-household-77523.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77523>
+- [Cars per Household in ZIP Code 77530 (Channelview, TX): 4.4% Have No Car](cars-per-household-77530.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77530>
+- [Cars per Household in ZIP Code 77531 (Clute, TX): 5.6% Have No Car](cars-per-household-77531.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77531>
+- [Cars per Household in ZIP Code 77532 (Crosby, TX): 4.0% Have No Car](cars-per-household-77532.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77532>
+- [Cars per Household in ZIP Code 77534 (Danbury, TX): 0.7% Have No Car](cars-per-household-77534.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77534>
+- [Cars per Household in ZIP Code 77535 (Dayton, TX): 4.7% Have No Car](cars-per-household-77535.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77535>
+- [Cars per Household in ZIP Code 77536 (Deer Park, TX): 3.2% Have No Car](cars-per-household-77536.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77536>
+- [Cars per Household in ZIP Code 77539 (Dickinson, TX): 4.0% Have No Car](cars-per-household-77539.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77539>
+- [Cars per Household in ZIP Code 77541 (Freeport, TX): 4.1% Have No Car](cars-per-household-77541.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77541>
+- [Cars per Household in ZIP Code 77545 (Fresno, TX): 2.2% Have No Car](cars-per-household-77545.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77545>
+- [Cars per Household in ZIP Code 77546 (Friendswood, TX): 5.1% Have No Car](cars-per-household-77546.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77546>
+- [Cars per Household in ZIP Code 77547 (Galena Park, TX): 2.4% Have No Car](cars-per-household-77547.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77547>
+- [Cars per Household in ZIP Code 77550 (Galveston, TX): 14.9% Have No Car](cars-per-household-77550.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77550>
+- [Cars per Household in ZIP Code 77551 (Galveston, TX): 8.2% Have No Car](cars-per-household-77551.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77551>
+- [Cars per Household in ZIP Code 77554 (Galveston, TX): 3.3% Have No Car](cars-per-household-77554.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77554>
+- [Cars per Household in ZIP Code 77562 (Highlands, TX): 4.5% Have No Car](cars-per-household-77562.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77562>
+- [Cars per Household in ZIP Code 77563 (Hitchcock, TX): 3.6% Have No Car](cars-per-household-77563.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77563>
+- [Cars per Household in ZIP Code 77564 (Hull, TX): 3.6% Have No Car](cars-per-household-77564.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77564>
+- [Cars per Household in ZIP Code 77565 (Kemah, TX): 2.9% Have No Car](cars-per-household-77565.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77565>
+- [Cars per Household in ZIP Code 77566 (Lake Jackson, TX): 3.7% Have No Car](cars-per-household-77566.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77566>
+- [Cars per Household in ZIP Code 77568 (La Marque, TX): 5.6% Have No Car](cars-per-household-77568.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77568>
+- [Cars per Household in ZIP Code 77571 (La Porte, TX): 5.8% Have No Car](cars-per-household-77571.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77571>
+- [Cars per Household in ZIP Code 77575 (Liberty, TX): 4.7% Have No Car](cars-per-household-77575.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77575>
+- [Cars per Household in ZIP Code 77577 (Liverpool, TX): 3.9% Have No Car](cars-per-household-77577.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77577>
+- [Cars per Household in ZIP Code 77578 (Manvel, TX): 1.5% Have No Car](cars-per-household-77578.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77578>
+- [Cars per Household in ZIP Code 77581 (Pearland, TX): 1.8% Have No Car](cars-per-household-77581.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77581>
+- [Cars per Household in ZIP Code 77583 (Rosharon, TX): 2.1% Have No Car](cars-per-household-77583.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77583>
+- [Cars per Household in ZIP Code 77586 (Seabrook, TX): 0.9% Have No Car](cars-per-household-77586.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77586>
+- [Cars per Household in ZIP Code 77587 (South Houston, TX): 2.6% Have No Car](cars-per-household-77587.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77587>
+- [Cars per Household in ZIP Code 77590 (Texas City, TX): 7.0% Have No Car](cars-per-household-77590.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77590>
+- [Cars per Household in ZIP Code 77591 (Texas City, TX): 7.1% Have No Car](cars-per-household-77591.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77591>
+- [Cars per Household in ZIP Code 77598 (Webster, TX): 7.4% Have No Car](cars-per-household-77598.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77598>
+- [Cars per Household in ZIP Code 77611 (Bridge City, TX): 2.6% Have No Car](cars-per-household-77611.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77611>
+- [Cars per Household in ZIP Code 77612 (Buna, TX): 0.8% Have No Car](cars-per-household-77612.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77612>
+- [Cars per Household in ZIP Code 77619 (Groves, TX): 4.9% Have No Car](cars-per-household-77619.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77619>
+- [Cars per Household in ZIP Code 77622 (Hamshire, TX): 5.6% Have No Car](cars-per-household-77622.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77622>
+- [Cars per Household in ZIP Code 77625 (Kountze, TX): 5.1% Have No Car](cars-per-household-77625.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77625>
+- [Cars per Household in ZIP Code 77627 (Nederland, TX): 5.2% Have No Car](cars-per-household-77627.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77627>
+- [Cars per Household in ZIP Code 77630 (Orange, TX): 7.0% Have No Car](cars-per-household-77630.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77630>
+- [Cars per Household in ZIP Code 77632 (Orange, TX): 2.8% Have No Car](cars-per-household-77632.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77632>
+- [Cars per Household in ZIP Code 77640 (Port Arthur, TX): 10.8% Have No Car](cars-per-household-77640.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77640>
+- [Cars per Household in ZIP Code 77642 (Port Arthur, TX): 11.0% Have No Car](cars-per-household-77642.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77642>
+- [Cars per Household in ZIP Code 77650 (Port Bolivar, TX): 0.0% Have No Car](cars-per-household-77650.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77650>
+- [Cars per Household in ZIP Code 77651 (Port Neches, TX): 1.6% Have No Car](cars-per-household-77651.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77651>
+- [Cars per Household in ZIP Code 77656 (Silsbee, TX): 5.6% Have No Car](cars-per-household-77656.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77656>
+- [Cars per Household in ZIP Code 77657 (Lumberton, TX): 2.9% Have No Car](cars-per-household-77657.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77657>
+- [Cars per Household in ZIP Code 77659 (Sour Lake, TX): 1.4% Have No Car](cars-per-household-77659.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77659>
+- [Cars per Household in ZIP Code 77662 (Vidor, TX): 4.9% Have No Car](cars-per-household-77662.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77662>
+- [Cars per Household in ZIP Code 77664 (Warren, TX): 7.5% Have No Car](cars-per-household-77664.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77664>
+- [Cars per Household in ZIP Code 77665 (Winnie, TX): 1.2% Have No Car](cars-per-household-77665.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77665>
+- [Cars per Household in ZIP Code 77701 (Beaumont, TX): 13.4% Have No Car](cars-per-household-77701.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77701>
+- [Cars per Household in ZIP Code 77702 (Beaumont, TX): 2.6% Have No Car](cars-per-household-77702.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77702>
+- [Cars per Household in ZIP Code 77703 (Beaumont, TX): 16.4% Have No Car](cars-per-household-77703.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77703>
+- [Cars per Household in ZIP Code 77705 (Beaumont, TX): 8.8% Have No Car](cars-per-household-77705.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77705>
+- [Cars per Household in ZIP Code 77706 (Beaumont, TX): 8.2% Have No Car](cars-per-household-77706.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77706>
+- [Cars per Household in ZIP Code 77707 (Beaumont, TX): 7.3% Have No Car](cars-per-household-77707.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77707>
+- [Cars per Household in ZIP Code 77708 (Beaumont, TX): 9.9% Have No Car](cars-per-household-77708.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77708>
+- [Cars per Household in ZIP Code 77713 (Beaumont, TX): 2.6% Have No Car](cars-per-household-77713.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77713>
+- [Cars per Household in ZIP Code 77801 (Bryan, TX): 8.3% Have No Car](cars-per-household-77801.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77801>
+- [Cars per Household in ZIP Code 77802 (Bryan, TX): 7.5% Have No Car](cars-per-household-77802.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77802>
+- [Cars per Household in ZIP Code 77803 (Bryan, TX): 5.1% Have No Car](cars-per-household-77803.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77803>
+- [Cars per Household in ZIP Code 77807 (Bryan, TX): 7.2% Have No Car](cars-per-household-77807.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77807>
+- [Cars per Household in ZIP Code 77808 (Bryan, TX): 1.7% Have No Car](cars-per-household-77808.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77808>
+- [Cars per Household in ZIP Code 77830 (Anderson, TX): 1.3% Have No Car](cars-per-household-77830.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77830>
+- [Cars per Household in ZIP Code 77831 (Bedias, TX): 13.9% Have No Car](cars-per-household-77831.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77831>
+- [Cars per Household in ZIP Code 77833 (Brenham, TX): 6.2% Have No Car](cars-per-household-77833.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77833>
+- [Cars per Household in ZIP Code 77835 (Burton, TX): 2.4% Have No Car](cars-per-household-77835.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77835>
+- [Cars per Household in ZIP Code 77836 (Caldwell, TX): 4.0% Have No Car](cars-per-household-77836.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77836>
+- [Cars per Household in ZIP Code 77840 (College Station, TX): 10.7% Have No Car](cars-per-household-77840.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77840>
+- [Cars per Household in ZIP Code 77856 (Franklin, TX): 4.4% Have No Car](cars-per-household-77856.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77856>
+- [Cars per Household in ZIP Code 77859 (Hearne, TX): 13.6% Have No Car](cars-per-household-77859.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77859>
+- [Cars per Household in ZIP Code 77861 (Iola, TX): 2.0% Have No Car](cars-per-household-77861.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77861>
+- [Cars per Household in ZIP Code 77864 (Madisonville, TX): 3.9% Have No Car](cars-per-household-77864.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77864>
+- [Cars per Household in ZIP Code 77865 (Marquez, TX): 3.8% Have No Car](cars-per-household-77865.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77865>
+- [Cars per Household in ZIP Code 77868 (Navasota, TX): 5.0% Have No Car](cars-per-household-77868.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77868>
+- [Cars per Household in ZIP Code 77871 (Normangee, TX): 3.1% Have No Car](cars-per-household-77871.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77871>
+- [Cars per Household in ZIP Code 77872 (North Zulch, TX): 4.2% Have No Car](cars-per-household-77872.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77872>
+- [Cars per Household in ZIP Code 77873 (Richards, TX): 0.0% Have No Car](cars-per-household-77873.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77873>
+- [Cars per Household in ZIP Code 77878 (Snook, TX): 1.5% Have No Car](cars-per-household-77878.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77878>
+- [Cars per Household in ZIP Code 77879 (Somerville, TX): 4.8% Have No Car](cars-per-household-77879.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77879>
+- [Cars per Household in ZIP Code 77880 (Washington, TX): 16.0% Have No Car](cars-per-household-77880.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77880>
+- [Cars per Household in ZIP Code 77901 (Victoria, TX): 8.1% Have No Car](cars-per-household-77901.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77901>
+- [Cars per Household in ZIP Code 77904 (Victoria, TX): 5.6% Have No Car](cars-per-household-77904.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77904>
+- [Cars per Household in ZIP Code 77905 (Victoria, TX): 2.7% Have No Car](cars-per-household-77905.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77905>
+- [Cars per Household in ZIP Code 77951 (Bloomington, TX): 12.7% Have No Car](cars-per-household-77951.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77951>
+- [Cars per Household in ZIP Code 77954 (Cuero, TX): 5.9% Have No Car](cars-per-household-77954.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77954>
+- [Cars per Household in ZIP Code 77957 (Edna, TX): 7.4% Have No Car](cars-per-household-77957.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77957>
+- [Cars per Household in ZIP Code 77962 (Ganado, TX): 5.3% Have No Car](cars-per-household-77962.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77962>
+- [Cars per Household in ZIP Code 77963 (Goliad, TX): 6.6% Have No Car](cars-per-household-77963.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77963>
+- [Cars per Household in ZIP Code 77964 (Hallettsville, TX): 3.8% Have No Car](cars-per-household-77964.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77964>
+- [Cars per Household in ZIP Code 77968 (Inez, TX): 1.6% Have No Car](cars-per-household-77968.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77968>
+- [Cars per Household in ZIP Code 77975 (Moulton, TX): 2.1% Have No Car](cars-per-household-77975.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77975>
+- [Cars per Household in ZIP Code 77979 (Port Lavaca, TX): 6.1% Have No Car](cars-per-household-77979.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77979>
+- [Cars per Household in ZIP Code 77983 (Seadrift, TX): 1.4% Have No Car](cars-per-household-77983.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77983>
+- [Cars per Household in ZIP Code 77984 (Shiner, TX): 0.8% Have No Car](cars-per-household-77984.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77984>
+- [Cars per Household in ZIP Code 77995 (Yoakum, TX): 7.1% Have No Car](cars-per-household-77995.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/77995>
+- [Cars per Household in ZIP Code 78002 (Atascosa, TX): 0.4% Have No Car](cars-per-household-78002.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78002>
+- [Cars per Household in ZIP Code 78003 (Bandera, TX): 2.2% Have No Car](cars-per-household-78003.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78003>
+- [Cars per Household in ZIP Code 78005 (Bigfoot, TX): 0.0% Have No Car](cars-per-household-78005.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78005>
+- [Cars per Household in ZIP Code 78006 (Boerne, TX): 3.0% Have No Car](cars-per-household-78006.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78006>
+- [Cars per Household in ZIP Code 78009 (Castroville, TX): 3.3% Have No Car](cars-per-household-78009.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78009>
+- [Cars per Household in ZIP Code 78010 (Center Point, TX): 4.9% Have No Car](cars-per-household-78010.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78010>
+- [Cars per Household in ZIP Code 78011 (Charlotte, TX): 9.9% Have No Car](cars-per-household-78011.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78011>
+- [Cars per Household in ZIP Code 78013 (Comfort, TX): 0.0% Have No Car](cars-per-household-78013.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78013>
+- [Cars per Household in ZIP Code 78014 (Cotulla, TX): 4.5% Have No Car](cars-per-household-78014.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78014>
+- [Cars per Household in ZIP Code 78015 (Boerne, TX): 1.0% Have No Car](cars-per-household-78015.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78015>
+- [Cars per Household in ZIP Code 78016 (Devine, TX): 4.6% Have No Car](cars-per-household-78016.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78016>
+- [Cars per Household in ZIP Code 78017 (Dilley, TX): 14.3% Have No Car](cars-per-household-78017.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78017>
+- [Cars per Household in ZIP Code 78019 (Encinal, TX): 12.3% Have No Car](cars-per-household-78019.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78019>
+- [Cars per Household in ZIP Code 78022 (George West, TX): 7.6% Have No Car](cars-per-household-78022.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78022>
+- [Cars per Household in ZIP Code 78023 (Helotes, TX): 1.4% Have No Car](cars-per-household-78023.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78023>
+- [Cars per Household in ZIP Code 78024 (Hunt, TX): 0.0% Have No Car](cars-per-household-78024.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78024>
+- [Cars per Household in ZIP Code 78025 (Ingram, TX): 0.8% Have No Car](cars-per-household-78025.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78025>
+- [Cars per Household in ZIP Code 78026 (Jourdanton, TX): 8.1% Have No Car](cars-per-household-78026.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78026>
+- [Cars per Household in ZIP Code 78028 (Kerrville, TX): 7.2% Have No Car](cars-per-household-78028.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78028>
+- [Cars per Household in ZIP Code 78039 (La Coste, TX): 3.3% Have No Car](cars-per-household-78039.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78039>
+- [Cars per Household in ZIP Code 78040 (Laredo, TX): 16.2% Have No Car](cars-per-household-78040.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78040>
+- [Cars per Household in ZIP Code 78041 (Laredo, TX): 7.8% Have No Car](cars-per-household-78041.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78041>
+- [Cars per Household in ZIP Code 78043 (Laredo, TX): 6.4% Have No Car](cars-per-household-78043.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78043>
+- [Cars per Household in ZIP Code 78052 (Lytle, TX): 1.5% Have No Car](cars-per-household-78052.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78052>
+- [Cars per Household in ZIP Code 78055 (Medina, TX): 0.8% Have No Car](cars-per-household-78055.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78055>
+- [Cars per Household in ZIP Code 78056 (Mico, TX): 1.1% Have No Car](cars-per-household-78056.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78056>
+- [Cars per Household in ZIP Code 78059 (Natalia, TX): 2.0% Have No Car](cars-per-household-78059.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78059>
+- [Cars per Household in ZIP Code 78061 (Pearsall, TX): 10.6% Have No Car](cars-per-household-78061.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78061>
+- [Cars per Household in ZIP Code 78063 (Pipe Creek, TX): 1.4% Have No Car](cars-per-household-78063.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78063>
+- [Cars per Household in ZIP Code 78064 (Pleasanton, TX): 4.3% Have No Car](cars-per-household-78064.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78064>
+- [Cars per Household in ZIP Code 78065 (Poteet, TX): 5.4% Have No Car](cars-per-household-78065.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78065>
+- [Cars per Household in ZIP Code 78069 (Somerset, TX): 3.8% Have No Car](cars-per-household-78069.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78069>
+- [Cars per Household in ZIP Code 78070 (Spring Branch, TX): 2.4% Have No Car](cars-per-household-78070.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78070>
+- [Cars per Household in ZIP Code 78071 (Three Rivers, TX): 10.3% Have No Car](cars-per-household-78071.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78071>
+- [Cars per Household in ZIP Code 78073 (Von Ormy, TX): 3.8% Have No Car](cars-per-household-78073.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78073>
+- [Cars per Household in ZIP Code 78076 (Zapata, TX): 8.1% Have No Car](cars-per-household-78076.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78076>
+- [Cars per Household in ZIP Code 78101 (Adkins, TX): 4.5% Have No Car](cars-per-household-78101.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78101>
+- [Cars per Household in ZIP Code 78102 (Beeville, TX): 5.8% Have No Car](cars-per-household-78102.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78102>
+- [Cars per Household in ZIP Code 78108 (Cibolo, TX): 1.7% Have No Car](cars-per-household-78108.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78108>
+- [Cars per Household in ZIP Code 78112 (Elmendorf, TX): 3.9% Have No Car](cars-per-household-78112.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78112>
+- [Cars per Household in ZIP Code 78113 (Falls City, TX): 6.2% Have No Car](cars-per-household-78113.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78113>
+- [Cars per Household in ZIP Code 78114 (Floresville, TX): 3.0% Have No Car](cars-per-household-78114.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78114>
+- [Cars per Household in ZIP Code 78118 (Karnes City, TX): 9.0% Have No Car](cars-per-household-78118.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78118>
+- [Cars per Household in ZIP Code 78119 (Kenedy, TX): 14.4% Have No Car](cars-per-household-78119.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78119>
+- [Cars per Household in ZIP Code 78121 (La Vernia, TX): 1.7% Have No Car](cars-per-household-78121.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78121>
+- [Cars per Household in ZIP Code 78123 (Mc Queeney, TX): 2.1% Have No Car](cars-per-household-78123.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78123>
+- [Cars per Household in ZIP Code 78124 (Marion, TX): 2.4% Have No Car](cars-per-household-78124.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78124>
+- [Cars per Household in ZIP Code 78132 (New Braunfels, TX): 1.0% Have No Car](cars-per-household-78132.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78132>
+- [Cars per Household in ZIP Code 78133 (Canyon Lake, TX): 3.1% Have No Car](cars-per-household-78133.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78133>
+- [Cars per Household in ZIP Code 78140 (Nixon, TX): 10.8% Have No Car](cars-per-household-78140.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78140>
+- [Cars per Household in ZIP Code 78147 (Poth, TX): 2.2% Have No Car](cars-per-household-78147.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78147>
+- [Cars per Household in ZIP Code 78148 (Universal City, TX): 1.9% Have No Car](cars-per-household-78148.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78148>
+- [Cars per Household in ZIP Code 78151 (Runge, TX): 4.9% Have No Car](cars-per-household-78151.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78151>
+- [Cars per Household in ZIP Code 78152 (Saint Hedwig, TX): 1.8% Have No Car](cars-per-household-78152.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78152>
+- [Cars per Household in ZIP Code 78154 (Schertz, TX): 1.5% Have No Car](cars-per-household-78154.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78154>
+- [Cars per Household in ZIP Code 78155 (Seguin, TX): 5.6% Have No Car](cars-per-household-78155.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78155>
+- [Cars per Household in ZIP Code 78160 (Stockdale, TX): 8.0% Have No Car](cars-per-household-78160.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78160>
+- [Cars per Household in ZIP Code 78163 (Bulverde, TX): 1.0% Have No Car](cars-per-household-78163.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78163>
+- [Cars per Household in ZIP Code 78164 (Yorktown, TX): 3.2% Have No Car](cars-per-household-78164.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78164>
+- [Cars per Household in ZIP Code 78201 (San Antonio, TX): 12.7% Have No Car](cars-per-household-78201.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78201>
+- [Cars per Household in ZIP Code 78202 (San Antonio, TX): 14.4% Have No Car](cars-per-household-78202.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78202>
+- [Cars per Household in ZIP Code 78203 (San Antonio, TX): 14.7% Have No Car](cars-per-household-78203.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78203>
+- [Cars per Household in ZIP Code 78204 (San Antonio, TX): 11.9% Have No Car](cars-per-household-78204.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78204>
+- [Cars per Household in ZIP Code 78205 (San Antonio, TX): 47.0% Have No Car](cars-per-household-78205.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78205>
+- [Cars per Household in ZIP Code 78207 (San Antonio, TX): 19.0% Have No Car](cars-per-household-78207.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78207>
+- [Cars per Household in ZIP Code 78208 (San Antonio, TX): 21.4% Have No Car](cars-per-household-78208.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78208>
+- [Cars per Household in ZIP Code 78209 (San Antonio, TX): 6.0% Have No Car](cars-per-household-78209.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78209>
+- [Cars per Household in ZIP Code 78210 (San Antonio, TX): 10.4% Have No Car](cars-per-household-78210.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78210>
+- [Cars per Household in ZIP Code 78211 (San Antonio, TX): 7.2% Have No Car](cars-per-household-78211.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78211>
+- [Cars per Household in ZIP Code 78212 (San Antonio, TX): 11.7% Have No Car](cars-per-household-78212.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78212>
+- [Cars per Household in ZIP Code 78213 (San Antonio, TX): 7.7% Have No Car](cars-per-household-78213.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78213>
+- [Cars per Household in ZIP Code 78214 (San Antonio, TX): 11.6% Have No Car](cars-per-household-78214.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78214>
+- [Cars per Household in ZIP Code 78215 (San Antonio, TX): 4.8% Have No Car](cars-per-household-78215.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78215>
+- [Cars per Household in ZIP Code 78216 (San Antonio, TX): 9.2% Have No Car](cars-per-household-78216.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78216>
+- [Cars per Household in ZIP Code 78217 (San Antonio, TX): 8.4% Have No Car](cars-per-household-78217.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78217>
+- [Cars per Household in ZIP Code 78218 (San Antonio, TX): 9.2% Have No Car](cars-per-household-78218.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78218>
+- [Cars per Household in ZIP Code 78219 (San Antonio, TX): 8.5% Have No Car](cars-per-household-78219.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78219>
+- [Cars per Household in ZIP Code 78220 (San Antonio, TX): 14.5% Have No Car](cars-per-household-78220.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78220>
+- [Cars per Household in ZIP Code 78221 (San Antonio, TX): 9.6% Have No Car](cars-per-household-78221.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78221>
+- [Cars per Household in ZIP Code 78222 (San Antonio, TX): 8.3% Have No Car](cars-per-household-78222.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78222>
+- [Cars per Household in ZIP Code 78223 (San Antonio, TX): 11.4% Have No Car](cars-per-household-78223.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78223>
+- [Cars per Household in ZIP Code 78224 (San Antonio, TX): 5.0% Have No Car](cars-per-household-78224.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78224>
+- [Cars per Household in ZIP Code 78225 (San Antonio, TX): 10.8% Have No Car](cars-per-household-78225.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78225>
+- [Cars per Household in ZIP Code 78226 (San Antonio, TX): 13.7% Have No Car](cars-per-household-78226.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78226>
+- [Cars per Household in ZIP Code 78227 (San Antonio, TX): 9.2% Have No Car](cars-per-household-78227.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78227>
+- [Cars per Household in ZIP Code 78228 (San Antonio, TX): 9.8% Have No Car](cars-per-household-78228.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78228>
+- [Cars per Household in ZIP Code 78229 (San Antonio, TX): 9.6% Have No Car](cars-per-household-78229.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78229>
+- [Cars per Household in ZIP Code 78230 (San Antonio, TX): 4.7% Have No Car](cars-per-household-78230.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78230>
+- [Cars per Household in ZIP Code 78231 (San Antonio, TX): 1.1% Have No Car](cars-per-household-78231.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78231>
+- [Cars per Household in ZIP Code 78232 (San Antonio, TX): 4.6% Have No Car](cars-per-household-78232.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78232>
+- [Cars per Household in ZIP Code 78233 (San Antonio, TX): 5.6% Have No Car](cars-per-household-78233.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78233>
+- [Cars per Household in ZIP Code 78234 (Jbsa Ft Sam Houston, TX)](cars-per-household-78234.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78234>
+- [Cars per Household in ZIP Code 78235 (San Antonio, TX): 0.0% Have No Car](cars-per-household-78235.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78235>
+- [Cars per Household in ZIP Code 78237 (San Antonio, TX): 13.1% Have No Car](cars-per-household-78237.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78237>
+- [Cars per Household in ZIP Code 78238 (San Antonio, TX): 13.0% Have No Car](cars-per-household-78238.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78238>
+- [Cars per Household in ZIP Code 78239 (San Antonio, TX): 3.4% Have No Car](cars-per-household-78239.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78239>
+- [Cars per Household in ZIP Code 78240 (San Antonio, TX): 8.1% Have No Car](cars-per-household-78240.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78240>
+- [Cars per Household in ZIP Code 78242 (San Antonio, TX): 5.3% Have No Car](cars-per-household-78242.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78242>
+- [Cars per Household in ZIP Code 78244 (San Antonio, TX): 2.7% Have No Car](cars-per-household-78244.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78244>
+- [Cars per Household in ZIP Code 78247 (San Antonio, TX): 2.0% Have No Car](cars-per-household-78247.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78247>
+- [Cars per Household in ZIP Code 78248 (San Antonio, TX): 3.3% Have No Car](cars-per-household-78248.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78248>
+- [Cars per Household in ZIP Code 78250 (San Antonio, TX): 2.9% Have No Car](cars-per-household-78250.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78250>
+- [Cars per Household in ZIP Code 78252 (San Antonio, TX): 2.4% Have No Car](cars-per-household-78252.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78252>
+- [Cars per Household in ZIP Code 78255 (San Antonio, TX): 1.5% Have No Car](cars-per-household-78255.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78255>
+- [Cars per Household in ZIP Code 78256 (San Antonio, TX): 10.2% Have No Car](cars-per-household-78256.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78256>
+- [Cars per Household in ZIP Code 78257 (San Antonio, TX): 2.0% Have No Car](cars-per-household-78257.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78257>
+- [Cars per Household in ZIP Code 78258 (San Antonio, TX): 2.5% Have No Car](cars-per-household-78258.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78258>
+- [Cars per Household in ZIP Code 78259 (San Antonio, TX): 2.1% Have No Car](cars-per-household-78259.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78259>
+- [Cars per Household in ZIP Code 78260 (San Antonio, TX): 0.7% Have No Car](cars-per-household-78260.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78260>
+- [Cars per Household in ZIP Code 78261 (San Antonio, TX): 1.7% Have No Car](cars-per-household-78261.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78261>
+- [Cars per Household in ZIP Code 78263 (San Antonio, TX): 4.7% Have No Car](cars-per-household-78263.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78263>
+- [Cars per Household in ZIP Code 78264 (San Antonio, TX): 1.5% Have No Car](cars-per-household-78264.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78264>
+- [Cars per Household in ZIP Code 78266 (San Antonio, TX): 1.6% Have No Car](cars-per-household-78266.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78266>
+- [Cars per Household in ZIP Code 78332 (Alice, TX): 7.7% Have No Car](cars-per-household-78332.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78332>
+- [Cars per Household in ZIP Code 78336 (Aransas Pass, TX): 10.0% Have No Car](cars-per-household-78336.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78336>
+- [Cars per Household in ZIP Code 78343 (Bishop, TX): 3.5% Have No Car](cars-per-household-78343.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78343>
+- [Cars per Household in ZIP Code 78355 (Falfurrias, TX): 25.1% Have No Car](cars-per-household-78355.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78355>
+- [Cars per Household in ZIP Code 78357 (Freer, TX): 3.1% Have No Car](cars-per-household-78357.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78357>
+- [Cars per Household in ZIP Code 78359 (Gregory, TX): 6.2% Have No Car](cars-per-household-78359.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78359>
+- [Cars per Household in ZIP Code 78361 (Hebbronville, TX): 7.5% Have No Car](cars-per-household-78361.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78361>
+- [Cars per Household in ZIP Code 78362 (Ingleside, TX): 5.5% Have No Car](cars-per-household-78362.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78362>
+- [Cars per Household in ZIP Code 78363 (Kingsville, TX): 6.0% Have No Car](cars-per-household-78363.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78363>
+- [Cars per Household in ZIP Code 78368 (Mathis, TX): 10.5% Have No Car](cars-per-household-78368.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78368>
+- [Cars per Household in ZIP Code 78370 (Odem, TX): 9.4% Have No Car](cars-per-household-78370.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78370>
+- [Cars per Household in ZIP Code 78372 (Orange Grove, TX): 2.6% Have No Car](cars-per-household-78372.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78372>
+- [Cars per Household in ZIP Code 78373 (Port Aransas, TX): 1.7% Have No Car](cars-per-household-78373.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78373>
+- [Cars per Household in ZIP Code 78374 (Portland, TX): 4.8% Have No Car](cars-per-household-78374.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78374>
+- [Cars per Household in ZIP Code 78375 (Premont, TX): 11.3% Have No Car](cars-per-household-78375.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78375>
+- [Cars per Household in ZIP Code 78377 (Refugio, TX): 16.4% Have No Car](cars-per-household-78377.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78377>
+- [Cars per Household in ZIP Code 78379 (Riviera, TX): 3.9% Have No Car](cars-per-household-78379.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78379>
+- [Cars per Household in ZIP Code 78380 (Robstown, TX): 8.3% Have No Car](cars-per-household-78380.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78380>
+- [Cars per Household in ZIP Code 78382 (Rockport, TX): 4.8% Have No Car](cars-per-household-78382.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78382>
+- [Cars per Household in ZIP Code 78383 (Sandia, TX): 14.0% Have No Car](cars-per-household-78383.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78383>
+- [Cars per Household in ZIP Code 78384 (San Diego, TX): 12.1% Have No Car](cars-per-household-78384.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78384>
+- [Cars per Household in ZIP Code 78387 (Sinton, TX): 4.1% Have No Car](cars-per-household-78387.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78387>
+- [Cars per Household in ZIP Code 78389 (Skidmore, TX): 12.1% Have No Car](cars-per-household-78389.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78389>
+- [Cars per Household in ZIP Code 78390 (Taft, TX): 4.6% Have No Car](cars-per-household-78390.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78390>
+- [Cars per Household in ZIP Code 78393 (Woodsboro, TX): 2.8% Have No Car](cars-per-household-78393.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78393>
+- [Cars per Household in ZIP Code 78401 (Corpus Christi, TX): 31.8% Have No Car](cars-per-household-78401.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78401>
+- [Cars per Household in ZIP Code 78404 (Corpus Christi, TX): 11.7% Have No Car](cars-per-household-78404.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78404>
+- [Cars per Household in ZIP Code 78405 (Corpus Christi, TX): 16.1% Have No Car](cars-per-household-78405.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78405>
+- [Cars per Household in ZIP Code 78407 (Corpus Christi, TX): 16.0% Have No Car](cars-per-household-78407.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78407>
+- [Cars per Household in ZIP Code 78408 (Corpus Christi, TX): 15.3% Have No Car](cars-per-household-78408.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78408>
+- [Cars per Household in ZIP Code 78409 (Corpus Christi, TX): 2.4% Have No Car](cars-per-household-78409.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78409>
+- [Cars per Household in ZIP Code 78410 (Corpus Christi, TX): 4.2% Have No Car](cars-per-household-78410.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78410>
+- [Cars per Household in ZIP Code 78411 (Corpus Christi, TX): 8.1% Have No Car](cars-per-household-78411.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78411>
+- [Cars per Household in ZIP Code 78412 (Corpus Christi, TX): 3.1% Have No Car](cars-per-household-78412.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78412>
+- [Cars per Household in ZIP Code 78413 (Corpus Christi, TX): 5.9% Have No Car](cars-per-household-78413.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78413>
+- [Cars per Household in ZIP Code 78414 (Corpus Christi, TX): 4.2% Have No Car](cars-per-household-78414.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78414>
+- [Cars per Household in ZIP Code 78415 (Corpus Christi, TX): 7.2% Have No Car](cars-per-household-78415.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78415>
+- [Cars per Household in ZIP Code 78416 (Corpus Christi, TX): 9.2% Have No Car](cars-per-household-78416.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78416>
+- [Cars per Household in ZIP Code 78417 (Corpus Christi, TX): 4.8% Have No Car](cars-per-household-78417.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78417>
+- [Cars per Household in ZIP Code 78418 (Corpus Christi, TX): 5.9% Have No Car](cars-per-household-78418.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78418>
+- [Cars per Household in ZIP Code 78501 (Mcallen, TX): 8.6% Have No Car](cars-per-household-78501.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78501>
+- [Cars per Household in ZIP Code 78503 (Mcallen, TX): 7.0% Have No Car](cars-per-household-78503.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78503>
+- [Cars per Household in ZIP Code 78516 (Alamo, TX): 2.9% Have No Car](cars-per-household-78516.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78516>
+- [Cars per Household in ZIP Code 78537 (Donna, TX): 5.4% Have No Car](cars-per-household-78537.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78537>
+- [Cars per Household in ZIP Code 78538 (Edcouch, TX): 8.6% Have No Car](cars-per-household-78538.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78538>
+- [Cars per Household in ZIP Code 78539 (Edinburg, TX): 4.7% Have No Car](cars-per-household-78539.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78539>
+- [Cars per Household in ZIP Code 78541 (Edinburg, TX): 4.4% Have No Car](cars-per-household-78541.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78541>
+- [Cars per Household in ZIP Code 78543 (Elsa, TX): 8.7% Have No Car](cars-per-household-78543.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78543>
+- [Cars per Household in ZIP Code 78550 (Harlingen, TX): 7.3% Have No Car](cars-per-household-78550.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78550>
+- [Cars per Household in ZIP Code 78552 (Harlingen, TX): 3.1% Have No Car](cars-per-household-78552.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78552>
+- [Cars per Household in ZIP Code 78557 (Hidalgo, TX): 2.8% Have No Car](cars-per-household-78557.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78557>
+- [Cars per Household in ZIP Code 78559 (La Feria, TX): 8.0% Have No Car](cars-per-household-78559.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78559>
+- [Cars per Household in ZIP Code 78560 (La Joya, TX): 10.0% Have No Car](cars-per-household-78560.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78560>
+- [Cars per Household in ZIP Code 78562 (La Villa, TX): 13.9% Have No Car](cars-per-household-78562.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78562>
+- [Cars per Household in ZIP Code 78566 (Los Fresnos, TX): 4.8% Have No Car](cars-per-household-78566.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78566>
+- [Cars per Household in ZIP Code 78569 (Lyford, TX): 5.3% Have No Car](cars-per-household-78569.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78569>
+- [Cars per Household in ZIP Code 78570 (Mercedes, TX): 7.1% Have No Car](cars-per-household-78570.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78570>
+- [Cars per Household in ZIP Code 78573 (Mission, TX): 5.1% Have No Car](cars-per-household-78573.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78573>
+- [Cars per Household in ZIP Code 78575 (Olmito, TX): 5.6% Have No Car](cars-per-household-78575.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78575>
+- [Cars per Household in ZIP Code 78576 (Penitas, TX): 0.6% Have No Car](cars-per-household-78576.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78576>
+- [Cars per Household in ZIP Code 78578 (Port Isabel, TX): 3.8% Have No Car](cars-per-household-78578.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78578>
+- [Cars per Household in ZIP Code 78579 (Progreso, TX): 0.0% Have No Car](cars-per-household-78579.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78579>
+- [Cars per Household in ZIP Code 78580 (Raymondville, TX): 7.2% Have No Car](cars-per-household-78580.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78580>
+- [Cars per Household in ZIP Code 78582 (Rio Grande City, TX): 8.9% Have No Car](cars-per-household-78582.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78582>
+- [Cars per Household in ZIP Code 78583 (Rio Hondo, TX): 8.5% Have No Car](cars-per-household-78583.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78583>
+- [Cars per Household in ZIP Code 78584 (Roma, TX): 14.4% Have No Car](cars-per-household-78584.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78584>
+- [Cars per Household in ZIP Code 78586 (San Benito, TX): 6.5% Have No Car](cars-per-household-78586.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78586>
+- [Cars per Household in ZIP Code 78589 (San Juan, TX): 4.4% Have No Car](cars-per-household-78589.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78589>
+- [Cars per Household in ZIP Code 78593 (Santa Rosa, TX): 7.0% Have No Car](cars-per-household-78593.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78593>
+- [Cars per Household in ZIP Code 78595 (Sullivan City, TX): 4.3% Have No Car](cars-per-household-78595.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78595>
+- [Cars per Household in ZIP Code 78596 (Weslaco, TX): 10.8% Have No Car](cars-per-household-78596.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78596>
+- [Cars per Household in ZIP Code 78597 (South Padre Island, TX)](cars-per-household-78597.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78597>
+- [Cars per Household in ZIP Code 78599 (Weslaco, TX): 4.4% Have No Car](cars-per-household-78599.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78599>
+- [Cars per Household in ZIP Code 78602 (Bastrop, TX): 4.2% Have No Car](cars-per-household-78602.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78602>
+- [Cars per Household in ZIP Code 78605 (Bertram, TX): 3.2% Have No Car](cars-per-household-78605.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78605>
+- [Cars per Household in ZIP Code 78606 (Blanco, TX): 1.2% Have No Car](cars-per-household-78606.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78606>
+- [Cars per Household in ZIP Code 78609 (Buchanan Dam, TX): 8.3% Have No Car](cars-per-household-78609.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78609>
+- [Cars per Household in ZIP Code 78610 (Buda, TX): 1.7% Have No Car](cars-per-household-78610.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78610>
+- [Cars per Household in ZIP Code 78611 (Burnet, TX): 6.1% Have No Car](cars-per-household-78611.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78611>
+- [Cars per Household in ZIP Code 78612 (Cedar Creek, TX): 3.7% Have No Car](cars-per-household-78612.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78612>
+- [Cars per Household in ZIP Code 78615 (Coupland, TX): 0.4% Have No Car](cars-per-household-78615.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78615>
+- [Cars per Household in ZIP Code 78616 (Dale, TX): 1.7% Have No Car](cars-per-household-78616.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78616>
+- [Cars per Household in ZIP Code 78617 (Del Valle, TX): 2.5% Have No Car](cars-per-household-78617.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78617>
+- [Cars per Household in ZIP Code 78619 (Driftwood, TX): 0.0% Have No Car](cars-per-household-78619.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78619>
+- [Cars per Household in ZIP Code 78620 (Dripping Springs, TX): 0.9% Have No Car](cars-per-household-78620.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78620>
+- [Cars per Household in ZIP Code 78621 (Elgin, TX): 3.2% Have No Car](cars-per-household-78621.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78621>
+- [Cars per Household in ZIP Code 78623 (Fischer, TX): 2.5% Have No Car](cars-per-household-78623.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78623>
+- [Cars per Household in ZIP Code 78624 (Fredericksburg, TX): 6.2% Have No Car](cars-per-household-78624.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78624>
+- [Cars per Household in ZIP Code 78626 (Georgetown, TX): 2.3% Have No Car](cars-per-household-78626.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78626>
+- [Cars per Household in ZIP Code 78628 (Georgetown, TX): 4.8% Have No Car](cars-per-household-78628.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78628>
+- [Cars per Household in ZIP Code 78629 (Gonzales, TX): 8.7% Have No Car](cars-per-household-78629.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78629>
+- [Cars per Household in ZIP Code 78631 (Harper, TX): 0.0% Have No Car](cars-per-household-78631.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78631>
+- [Cars per Household in ZIP Code 78632 (Harwood, TX): 1.5% Have No Car](cars-per-household-78632.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78632>
+- [Cars per Household in ZIP Code 78633 (Georgetown, TX): 1.6% Have No Car](cars-per-household-78633.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78633>
+- [Cars per Household in ZIP Code 78634 (Hutto, TX): 1.8% Have No Car](cars-per-household-78634.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78634>
+- [Cars per Household in ZIP Code 78636 (Johnson City, TX): 3.3% Have No Car](cars-per-household-78636.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78636>
+- [Cars per Household in ZIP Code 78638 (Kingsbury, TX): 3.5% Have No Car](cars-per-household-78638.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78638>
+- [Cars per Household in ZIP Code 78639 (Kingsland, TX): 4.5% Have No Car](cars-per-household-78639.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78639>
+- [Cars per Household in ZIP Code 78642 (Liberty Hill, TX): 2.1% Have No Car](cars-per-household-78642.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78642>
+- [Cars per Household in ZIP Code 78643 (Llano, TX): 3.8% Have No Car](cars-per-household-78643.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78643>
+- [Cars per Household in ZIP Code 78644 (Lockhart, TX): 2.1% Have No Car](cars-per-household-78644.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78644>
+- [Cars per Household in ZIP Code 78645 (Leander, TX): 3.8% Have No Car](cars-per-household-78645.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78645>
+- [Cars per Household in ZIP Code 78648 (Luling, TX): 8.2% Have No Car](cars-per-household-78648.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78648>
+- [Cars per Household in ZIP Code 78650 (Mc Dade, TX): 4.6% Have No Car](cars-per-household-78650.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78650>
+- [Cars per Household in ZIP Code 78652 (Manchaca, TX): 1.1% Have No Car](cars-per-household-78652.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78652>
+- [Cars per Household in ZIP Code 78653 (Manor, TX): 2.7% Have No Car](cars-per-household-78653.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78653>
+- [Cars per Household in ZIP Code 78654 (Marble Falls, TX): 3.6% Have No Car](cars-per-household-78654.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78654>
+- [Cars per Household in ZIP Code 78655 (Martindale, TX): 1.0% Have No Car](cars-per-household-78655.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78655>
+- [Cars per Household in ZIP Code 78656 (Maxwell, TX): 7.8% Have No Car](cars-per-household-78656.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78656>
+- [Cars per Household in ZIP Code 78657 (Horseshoe Bay, TX): 1.8% Have No Car](cars-per-household-78657.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78657>
+- [Cars per Household in ZIP Code 78659 (Paige, TX): 4.0% Have No Car](cars-per-household-78659.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78659>
+- [Cars per Household in ZIP Code 78662 (Red Rock, TX): 0.0% Have No Car](cars-per-household-78662.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78662>
+- [Cars per Household in ZIP Code 78669 (Spicewood, TX): 0.8% Have No Car](cars-per-household-78669.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78669>
+- [Cars per Household in ZIP Code 78676 (Wimberley, TX): 3.2% Have No Car](cars-per-household-78676.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78676>
+- [Cars per Household in ZIP Code 78681 (Round Rock, TX): 3.5% Have No Car](cars-per-household-78681.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78681>
+- [Cars per Household in ZIP Code 78701 (Austin, TX): 12.5% Have No Car](cars-per-household-78701.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78701>
+- [Cars per Household in ZIP Code 78702 (Austin, TX): 13.8% Have No Car](cars-per-household-78702.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78702>
+- [Cars per Household in ZIP Code 78703 (Austin, TX): 6.6% Have No Car](cars-per-household-78703.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78703>
+- [Cars per Household in ZIP Code 78704 (Austin, TX): 9.1% Have No Car](cars-per-household-78704.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78704>
+- [Cars per Household in ZIP Code 78705 (Austin, TX): 21.6% Have No Car](cars-per-household-78705.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78705>
+- [Cars per Household in ZIP Code 78717 (Austin, TX): 3.6% Have No Car](cars-per-household-78717.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78717>
+- [Cars per Household in ZIP Code 78719 (Austin, TX): 2.2% Have No Car](cars-per-household-78719.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78719>
+- [Cars per Household in ZIP Code 78721 (Austin, TX): 10.2% Have No Car](cars-per-household-78721.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78721>
+- [Cars per Household in ZIP Code 78722 (Austin, TX): 5.0% Have No Car](cars-per-household-78722.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78722>
+- [Cars per Household in ZIP Code 78723 (Austin, TX): 8.4% Have No Car](cars-per-household-78723.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78723>
+- [Cars per Household in ZIP Code 78724 (Austin, TX): 7.1% Have No Car](cars-per-household-78724.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78724>
+- [Cars per Household in ZIP Code 78725 (Austin, TX): 4.0% Have No Car](cars-per-household-78725.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78725>
+- [Cars per Household in ZIP Code 78726 (Austin, TX): 3.1% Have No Car](cars-per-household-78726.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78726>
+- [Cars per Household in ZIP Code 78727 (Austin, TX): 3.9% Have No Car](cars-per-household-78727.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78727>
+- [Cars per Household in ZIP Code 78728 (Austin, TX): 4.5% Have No Car](cars-per-household-78728.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78728>
+- [Cars per Household in ZIP Code 78729 (Austin, TX): 4.8% Have No Car](cars-per-household-78729.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78729>
+- [Cars per Household in ZIP Code 78730 (Austin, TX): 1.8% Have No Car](cars-per-household-78730.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78730>
+- [Cars per Household in ZIP Code 78731 (Austin, TX): 6.3% Have No Car](cars-per-household-78731.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78731>
+- [Cars per Household in ZIP Code 78732 (Austin, TX): 5.2% Have No Car](cars-per-household-78732.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78732>
+- [Cars per Household in ZIP Code 78733 (Austin, TX): 2.0% Have No Car](cars-per-household-78733.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78733>
+- [Cars per Household in ZIP Code 78734 (Austin, TX): 1.5% Have No Car](cars-per-household-78734.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78734>
+- [Cars per Household in ZIP Code 78735 (Austin, TX): 2.9% Have No Car](cars-per-household-78735.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78735>
+- [Cars per Household in ZIP Code 78736 (Austin, TX): 0.0% Have No Car](cars-per-household-78736.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78736>
+- [Cars per Household in ZIP Code 78737 (Austin, TX): 3.4% Have No Car](cars-per-household-78737.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78737>
+- [Cars per Household in ZIP Code 78738 (Austin, TX): 1.5% Have No Car](cars-per-household-78738.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78738>
+- [Cars per Household in ZIP Code 78739 (Austin, TX): 0.3% Have No Car](cars-per-household-78739.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78739>
+- [Cars per Household in ZIP Code 78741 (Austin, TX): 10.2% Have No Car](cars-per-household-78741.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78741>
+- [Cars per Household in ZIP Code 78744 (Austin, TX): 4.6% Have No Car](cars-per-household-78744.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78744>
+- [Cars per Household in ZIP Code 78746 (Austin, TX): 4.4% Have No Car](cars-per-household-78746.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78746>
+- [Cars per Household in ZIP Code 78747 (Austin, TX): 3.4% Have No Car](cars-per-household-78747.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78747>
+- [Cars per Household in ZIP Code 78748 (Austin, TX): 2.3% Have No Car](cars-per-household-78748.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78748>
+- [Cars per Household in ZIP Code 78749 (Austin, TX): 2.2% Have No Car](cars-per-household-78749.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78749>
+- [Cars per Household in ZIP Code 78750 (Austin, TX): 2.4% Have No Car](cars-per-household-78750.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78750>
+- [Cars per Household in ZIP Code 78751 (Austin, TX): 13.6% Have No Car](cars-per-household-78751.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78751>
+- [Cars per Household in ZIP Code 78752 (Austin, TX): 7.8% Have No Car](cars-per-household-78752.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78752>
+- [Cars per Household in ZIP Code 78753 (Austin, TX): 9.3% Have No Car](cars-per-household-78753.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78753>
+- [Cars per Household in ZIP Code 78754 (Austin, TX): 4.6% Have No Car](cars-per-household-78754.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78754>
+- [Cars per Household in ZIP Code 78756 (Austin, TX): 14.3% Have No Car](cars-per-household-78756.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78756>
+- [Cars per Household in ZIP Code 78757 (Austin, TX): 3.8% Have No Car](cars-per-household-78757.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78757>
+- [Cars per Household in ZIP Code 78758 (Austin, TX): 12.0% Have No Car](cars-per-household-78758.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78758>
+- [Cars per Household in ZIP Code 78759 (Austin, TX): 4.5% Have No Car](cars-per-household-78759.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78759>
+- [Cars per Household in ZIP Code 78801 (Uvalde, TX): 6.0% Have No Car](cars-per-household-78801.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78801>
+- [Cars per Household in ZIP Code 78832 (Brackettville, TX): 5.1% Have No Car](cars-per-household-78832.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78832>
+- [Cars per Household in ZIP Code 78834 (Carrizo Springs, TX): 16.6% Have No Car](cars-per-household-78834.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78834>
+- [Cars per Household in ZIP Code 78839 (Crystal City, TX): 7.8% Have No Car](cars-per-household-78839.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78839>
+- [Cars per Household in ZIP Code 78840 (Del Rio, TX): 6.0% Have No Car](cars-per-household-78840.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78840>
+- [Cars per Household in ZIP Code 78852 (Eagle Pass, TX): 6.7% Have No Car](cars-per-household-78852.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78852>
+- [Cars per Household in ZIP Code 78861 (Hondo, TX): 5.5% Have No Car](cars-per-household-78861.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78861>
+- [Cars per Household in ZIP Code 78873 (Leakey, TX): 2.7% Have No Car](cars-per-household-78873.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78873>
+- [Cars per Household in ZIP Code 78933 (Cat Spring, TX): 0.0% Have No Car](cars-per-household-78933.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78933>
+- [Cars per Household in ZIP Code 78934 (Columbus, TX): 4.7% Have No Car](cars-per-household-78934.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78934>
+- [Cars per Household in ZIP Code 78940 (Fayetteville, TX): 3.0% Have No Car](cars-per-household-78940.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78940>
+- [Cars per Household in ZIP Code 78941 (Flatonia, TX): 8.6% Have No Car](cars-per-household-78941.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78941>
+- [Cars per Household in ZIP Code 78942 (Giddings, TX): 3.3% Have No Car](cars-per-household-78942.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78942>
+- [Cars per Household in ZIP Code 78945 (La Grange, TX): 7.4% Have No Car](cars-per-household-78945.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78945>
+- [Cars per Household in ZIP Code 78947 (Lexington, TX): 3.9% Have No Car](cars-per-household-78947.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78947>
+- [Cars per Household in ZIP Code 78950 (New Ulm, TX): 6.5% Have No Car](cars-per-household-78950.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78950>
+- [Cars per Household in ZIP Code 78953 (Rosanky, TX): 0.0% Have No Car](cars-per-household-78953.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78953>
+- [Cars per Household in ZIP Code 78954 (Round Top, TX): 0.0% Have No Car](cars-per-household-78954.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78954>
+- [Cars per Household in ZIP Code 78956 (Schulenburg, TX): 7.4% Have No Car](cars-per-household-78956.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78956>
+- [Cars per Household in ZIP Code 78957 (Smithville, TX): 3.1% Have No Car](cars-per-household-78957.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78957>
+- [Cars per Household in ZIP Code 78959 (Waelder, TX): 2.6% Have No Car](cars-per-household-78959.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78959>
+- [Cars per Household in ZIP Code 78962 (Weimar, TX): 6.3% Have No Car](cars-per-household-78962.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/78962>
+- [Cars per Household in ZIP Code 79005 (Booker, TX): 1.3% Have No Car](cars-per-household-79005.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79005>
+- [Cars per Household in ZIP Code 79007 (Borger, TX): 5.0% Have No Car](cars-per-household-79007.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79007>
+- [Cars per Household in ZIP Code 79009 (Bovina, TX): 4.2% Have No Car](cars-per-household-79009.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79009>
+- [Cars per Household in ZIP Code 79013 (Cactus, TX): 26.7% Have No Car](cars-per-household-79013.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79013>
+- [Cars per Household in ZIP Code 79014 (Canadian, TX): 6.4% Have No Car](cars-per-household-79014.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79014>
+- [Cars per Household in ZIP Code 79015 (Canyon, TX): 3.2% Have No Car](cars-per-household-79015.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79015>
+- [Cars per Household in ZIP Code 79019 (Claude, TX): 0.6% Have No Car](cars-per-household-79019.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79019>
+- [Cars per Household in ZIP Code 79022 (Dalhart, TX): 1.8% Have No Car](cars-per-household-79022.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79022>
+- [Cars per Household in ZIP Code 79027 (Dimmitt, TX): 1.0% Have No Car](cars-per-household-79027.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79027>
+- [Cars per Household in ZIP Code 79029 (Dumas, TX): 3.4% Have No Car](cars-per-household-79029.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79029>
+- [Cars per Household in ZIP Code 79035 (Friona, TX): 2.8% Have No Car](cars-per-household-79035.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79035>
+- [Cars per Household in ZIP Code 79036 (Fritch, TX): 2.1% Have No Car](cars-per-household-79036.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79036>
+- [Cars per Household in ZIP Code 79040 (Gruver, TX): 1.2% Have No Car](cars-per-household-79040.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79040>
+- [Cars per Household in ZIP Code 79041 (Hale Center, TX): 8.0% Have No Car](cars-per-household-79041.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79041>
+- [Cars per Household in ZIP Code 79045 (Hereford, TX): 4.6% Have No Car](cars-per-household-79045.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79045>
+- [Cars per Household in ZIP Code 79064 (Olton, TX): 7.5% Have No Car](cars-per-household-79064.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79064>
+- [Cars per Household in ZIP Code 79065 (Pampa, TX): 4.2% Have No Car](cars-per-household-79065.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79065>
+- [Cars per Household in ZIP Code 79068 (Panhandle, TX): 6.4% Have No Car](cars-per-household-79068.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79068>
+- [Cars per Household in ZIP Code 79070 (Perryton, TX): 5.4% Have No Car](cars-per-household-79070.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79070>
+- [Cars per Household in ZIP Code 79072 (Plainview, TX): 7.0% Have No Car](cars-per-household-79072.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79072>
+- [Cars per Household in ZIP Code 79079 (Shamrock, TX): 11.0% Have No Car](cars-per-household-79079.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79079>
+- [Cars per Household in ZIP Code 79081 (Spearman, TX): 7.7% Have No Car](cars-per-household-79081.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79081>
+- [Cars per Household in ZIP Code 79083 (Stinnett, TX): 0.0% Have No Car](cars-per-household-79083.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79083>
+- [Cars per Household in ZIP Code 79084 (Stratford, TX): 0.0% Have No Car](cars-per-household-79084.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79084>
+- [Cars per Household in ZIP Code 79086 (Sunray, TX): 4.5% Have No Car](cars-per-household-79086.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79086>
+- [Cars per Household in ZIP Code 79088 (Tulia, TX): 7.4% Have No Car](cars-per-household-79088.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79088>
+- [Cars per Household in ZIP Code 79095 (Wellington, TX): 2.1% Have No Car](cars-per-household-79095.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79095>
+- [Cars per Household in ZIP Code 79096 (Wheeler, TX): 0.0% Have No Car](cars-per-household-79096.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79096>
+- [Cars per Household in ZIP Code 79101 (Amarillo, TX): 37.0% Have No Car](cars-per-household-79101.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79101>
+- [Cars per Household in ZIP Code 79102 (Amarillo, TX): 10.5% Have No Car](cars-per-household-79102.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79102>
+- [Cars per Household in ZIP Code 79103 (Amarillo, TX): 4.6% Have No Car](cars-per-household-79103.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79103>
+- [Cars per Household in ZIP Code 79104 (Amarillo, TX): 9.0% Have No Car](cars-per-household-79104.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79104>
+- [Cars per Household in ZIP Code 79106 (Amarillo, TX): 9.0% Have No Car](cars-per-household-79106.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79106>
+- [Cars per Household in ZIP Code 79107 (Amarillo, TX): 6.5% Have No Car](cars-per-household-79107.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79107>
+- [Cars per Household in ZIP Code 79108 (Amarillo, TX): 5.1% Have No Car](cars-per-household-79108.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79108>
+- [Cars per Household in ZIP Code 79109 (Amarillo, TX): 6.2% Have No Car](cars-per-household-79109.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79109>
+- [Cars per Household in ZIP Code 79110 (Amarillo, TX): 1.3% Have No Car](cars-per-household-79110.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79110>
+- [Cars per Household in ZIP Code 79118 (Amarillo, TX): 2.5% Have No Car](cars-per-household-79118.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79118>
+- [Cars per Household in ZIP Code 79119 (Amarillo, TX): 0.9% Have No Car](cars-per-household-79119.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79119>
+- [Cars per Household in ZIP Code 79121 (Amarillo, TX): 2.8% Have No Car](cars-per-household-79121.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79121>
+- [Cars per Household in ZIP Code 79124 (Amarillo, TX): 1.3% Have No Car](cars-per-household-79124.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79124>
+- [Cars per Household in ZIP Code 79201 (Childress, TX): 4.6% Have No Car](cars-per-household-79201.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79201>
+- [Cars per Household in ZIP Code 79226 (Clarendon, TX): 3.5% Have No Car](cars-per-household-79226.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79226>
+- [Cars per Household in ZIP Code 79235 (Floydada, TX): 10.9% Have No Car](cars-per-household-79235.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79235>
+- [Cars per Household in ZIP Code 79241 (Lockney, TX): 1.8% Have No Car](cars-per-household-79241.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79241>
+- [Cars per Household in ZIP Code 79245 (Memphis, TX): 4.4% Have No Car](cars-per-household-79245.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79245>
+- [Cars per Household in ZIP Code 79248 (Paducah, TX): 3.0% Have No Car](cars-per-household-79248.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79248>
+- [Cars per Household in ZIP Code 79252 (Quanah, TX): 1.8% Have No Car](cars-per-household-79252.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79252>
+- [Cars per Household in ZIP Code 79311 (Abernathy, TX): 3.6% Have No Car](cars-per-household-79311.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79311>
+- [Cars per Household in ZIP Code 79313 (Anton, TX): 8.2% Have No Car](cars-per-household-79313.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79313>
+- [Cars per Household in ZIP Code 79316 (Brownfield, TX): 4.9% Have No Car](cars-per-household-79316.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79316>
+- [Cars per Household in ZIP Code 79322 (Crosbyton, TX): 4.1% Have No Car](cars-per-household-79322.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79322>
+- [Cars per Household in ZIP Code 79323 (Denver City, TX): 3.6% Have No Car](cars-per-household-79323.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79323>
+- [Cars per Household in ZIP Code 79325 (Farwell, TX): 0.0% Have No Car](cars-per-household-79325.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79325>
+- [Cars per Household in ZIP Code 79329 (Idalou, TX): 5.4% Have No Car](cars-per-household-79329.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79329>
+- [Cars per Household in ZIP Code 79331 (Lamesa, TX): 5.3% Have No Car](cars-per-household-79331.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79331>
+- [Cars per Household in ZIP Code 79336 (Levelland, TX): 4.7% Have No Car](cars-per-household-79336.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79336>
+- [Cars per Household in ZIP Code 79339 (Littlefield, TX): 1.4% Have No Car](cars-per-household-79339.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79339>
+- [Cars per Household in ZIP Code 79346 (Morton, TX): 5.7% Have No Car](cars-per-household-79346.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79346>
+- [Cars per Household in ZIP Code 79347 (Muleshoe, TX): 9.9% Have No Car](cars-per-household-79347.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79347>
+- [Cars per Household in ZIP Code 79355 (Plains, TX): 2.3% Have No Car](cars-per-household-79355.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79355>
+- [Cars per Household in ZIP Code 79356 (Post, TX): 8.0% Have No Car](cars-per-household-79356.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79356>
+- [Cars per Household in ZIP Code 79357 (Ralls, TX): 5.9% Have No Car](cars-per-household-79357.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79357>
+- [Cars per Household in ZIP Code 79358 (Ropesville, TX): 0.9% Have No Car](cars-per-household-79358.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79358>
+- [Cars per Household in ZIP Code 79359 (Seagraves, TX): 8.1% Have No Car](cars-per-household-79359.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79359>
+- [Cars per Household in ZIP Code 79360 (Seminole, TX): 5.4% Have No Car](cars-per-household-79360.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79360>
+- [Cars per Household in ZIP Code 79363 (Shallowater, TX): 4.7% Have No Car](cars-per-household-79363.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79363>
+- [Cars per Household in ZIP Code 79364 (Slaton, TX): 6.2% Have No Car](cars-per-household-79364.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79364>
+- [Cars per Household in ZIP Code 79370 (Spur, TX): 7.7% Have No Car](cars-per-household-79370.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79370>
+- [Cars per Household in ZIP Code 79371 (Sudan, TX): 4.3% Have No Car](cars-per-household-79371.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79371>
+- [Cars per Household in ZIP Code 79373 (Tahoka, TX): 5.2% Have No Car](cars-per-household-79373.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79373>
+- [Cars per Household in ZIP Code 79381 (Wilson, TX): 0.8% Have No Car](cars-per-household-79381.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79381>
+- [Cars per Household in ZIP Code 79382 (Wolfforth, TX): 0.9% Have No Car](cars-per-household-79382.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79382>
+- [Cars per Household in ZIP Code 79401 (Lubbock, TX): 14.2% Have No Car](cars-per-household-79401.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79401>
+- [Cars per Household in ZIP Code 79403 (Lubbock, TX): 7.4% Have No Car](cars-per-household-79403.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79403>
+- [Cars per Household in ZIP Code 79404 (Lubbock, TX): 6.9% Have No Car](cars-per-household-79404.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79404>
+- [Cars per Household in ZIP Code 79407 (Lubbock, TX): 4.9% Have No Car](cars-per-household-79407.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79407>
+- [Cars per Household in ZIP Code 79410 (Lubbock, TX): 6.2% Have No Car](cars-per-household-79410.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79410>
+- [Cars per Household in ZIP Code 79411 (Lubbock, TX): 12.2% Have No Car](cars-per-household-79411.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79411>
+- [Cars per Household in ZIP Code 79412 (Lubbock, TX): 10.8% Have No Car](cars-per-household-79412.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79412>
+- [Cars per Household in ZIP Code 79413 (Lubbock, TX): 3.2% Have No Car](cars-per-household-79413.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79413>
+- [Cars per Household in ZIP Code 79414 (Lubbock, TX): 8.3% Have No Car](cars-per-household-79414.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79414>
+- [Cars per Household in ZIP Code 79415 (Lubbock, TX): 12.9% Have No Car](cars-per-household-79415.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79415>
+- [Cars per Household in ZIP Code 79416 (Lubbock, TX): 4.1% Have No Car](cars-per-household-79416.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79416>
+- [Cars per Household in ZIP Code 79423 (Lubbock, TX): 4.3% Have No Car](cars-per-household-79423.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79423>
+- [Cars per Household in ZIP Code 79424 (Lubbock, TX): 3.3% Have No Car](cars-per-household-79424.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79424>
+- [Cars per Household in ZIP Code 79501 (Anson, TX): 3.3% Have No Car](cars-per-household-79501.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79501>
+- [Cars per Household in ZIP Code 79504 (Baird, TX): 2.3% Have No Car](cars-per-household-79504.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79504>
+- [Cars per Household in ZIP Code 79510 (Clyde, TX): 2.7% Have No Car](cars-per-household-79510.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79510>
+- [Cars per Household in ZIP Code 79511 (Coahoma, TX): 0.0% Have No Car](cars-per-household-79511.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79511>
+- [Cars per Household in ZIP Code 79512 (Colorado City, TX): 2.6% Have No Car](cars-per-household-79512.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79512>
+- [Cars per Household in ZIP Code 79520 (Hamlin, TX): 5.9% Have No Car](cars-per-household-79520.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79520>
+- [Cars per Household in ZIP Code 79521 (Haskell, TX): 3.5% Have No Car](cars-per-household-79521.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79521>
+- [Cars per Household in ZIP Code 79525 (Hawley, TX): 4.6% Have No Car](cars-per-household-79525.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79525>
+- [Cars per Household in ZIP Code 79536 (Merkel, TX): 1.0% Have No Car](cars-per-household-79536.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79536>
+- [Cars per Household in ZIP Code 79541 (Ovalo, TX): 0.0% Have No Car](cars-per-household-79541.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79541>
+- [Cars per Household in ZIP Code 79545 (Roscoe, TX): 0.4% Have No Car](cars-per-household-79545.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79545>
+- [Cars per Household in ZIP Code 79546 (Rotan, TX): 3.5% Have No Car](cars-per-household-79546.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79546>
+- [Cars per Household in ZIP Code 79549 (Snyder, TX): 5.8% Have No Car](cars-per-household-79549.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79549>
+- [Cars per Household in ZIP Code 79553 (Stamford, TX): 12.0% Have No Car](cars-per-household-79553.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79553>
+- [Cars per Household in ZIP Code 79556 (Sweetwater, TX): 9.6% Have No Car](cars-per-household-79556.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79556>
+- [Cars per Household in ZIP Code 79562 (Tuscola, TX): 0.1% Have No Car](cars-per-household-79562.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79562>
+- [Cars per Household in ZIP Code 79567 (Winters, TX): 5.6% Have No Car](cars-per-household-79567.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79567>
+- [Cars per Household in ZIP Code 79601 (Abilene, TX): 3.4% Have No Car](cars-per-household-79601.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79601>
+- [Cars per Household in ZIP Code 79602 (Abilene, TX): 4.0% Have No Car](cars-per-household-79602.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79602>
+- [Cars per Household in ZIP Code 79603 (Abilene, TX): 6.6% Have No Car](cars-per-household-79603.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79603>
+- [Cars per Household in ZIP Code 79605 (Abilene, TX): 4.7% Have No Car](cars-per-household-79605.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79605>
+- [Cars per Household in ZIP Code 79606 (Abilene, TX): 2.2% Have No Car](cars-per-household-79606.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79606>
+- [Cars per Household in ZIP Code 79607 (Dyess Afb, TX): 0.0% Have No Car](cars-per-household-79607.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79607>
+- [Cars per Household in ZIP Code 79701 (Midland, TX): 6.8% Have No Car](cars-per-household-79701.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79701>
+- [Cars per Household in ZIP Code 79703 (Midland, TX): 5.2% Have No Car](cars-per-household-79703.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79703>
+- [Cars per Household in ZIP Code 79705 (Midland, TX): 3.6% Have No Car](cars-per-household-79705.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79705>
+- [Cars per Household in ZIP Code 79706 (Midland, TX): 2.9% Have No Car](cars-per-household-79706.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79706>
+- [Cars per Household in ZIP Code 79707 (Midland, TX): 5.2% Have No Car](cars-per-household-79707.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79707>
+- [Cars per Household in ZIP Code 79714 (Andrews, TX): 4.5% Have No Car](cars-per-household-79714.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79714>
+- [Cars per Household in ZIP Code 79720 (Big Spring, TX): 6.6% Have No Car](cars-per-household-79720.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79720>
+- [Cars per Household in ZIP Code 79731 (Crane, TX): 12.6% Have No Car](cars-per-household-79731.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79731>
+- [Cars per Household in ZIP Code 79734 (Fort Davis, TX): 2.6% Have No Car](cars-per-household-79734.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79734>
+- [Cars per Household in ZIP Code 79735 (Fort Stockton, TX): 7.9% Have No Car](cars-per-household-79735.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79735>
+- [Cars per Household in ZIP Code 79744 (Iraan, TX): 0.0% Have No Car](cars-per-household-79744.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79744>
+- [Cars per Household in ZIP Code 79745 (Kermit, TX): 3.1% Have No Car](cars-per-household-79745.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79745>
+- [Cars per Household in ZIP Code 79752 (Mc Camey, TX): 2.7% Have No Car](cars-per-household-79752.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79752>
+- [Cars per Household in ZIP Code 79756 (Monahans, TX): 5.8% Have No Car](cars-per-household-79756.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79756>
+- [Cars per Household in ZIP Code 79758 (Gardendale, TX): 4.0% Have No Car](cars-per-household-79758.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79758>
+- [Cars per Household in ZIP Code 79761 (Odessa, TX): 9.4% Have No Car](cars-per-household-79761.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79761>
+- [Cars per Household in ZIP Code 79762 (Odessa, TX): 4.8% Have No Car](cars-per-household-79762.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79762>
+- [Cars per Household in ZIP Code 79763 (Odessa, TX): 5.5% Have No Car](cars-per-household-79763.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79763>
+- [Cars per Household in ZIP Code 79764 (Odessa, TX): 4.9% Have No Car](cars-per-household-79764.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79764>
+- [Cars per Household in ZIP Code 79765 (Odessa, TX): 5.5% Have No Car](cars-per-household-79765.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79765>
+- [Cars per Household in ZIP Code 79766 (Odessa, TX): 3.3% Have No Car](cars-per-household-79766.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79766>
+- [Cars per Household in ZIP Code 79772 (Pecos, TX): 6.3% Have No Car](cars-per-household-79772.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79772>
+- [Cars per Household in ZIP Code 79778 (Rankin, TX): 3.2% Have No Car](cars-per-household-79778.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79778>
+- [Cars per Household in ZIP Code 79782 (Stanton, TX): 0.0% Have No Car](cars-per-household-79782.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79782>
+- [Cars per Household in ZIP Code 79789 (Wink, TX): 3.1% Have No Car](cars-per-household-79789.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79789>
+- [Cars per Household in ZIP Code 79821 (Anthony, TX): 5.4% Have No Car](cars-per-household-79821.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79821>
+- [Cars per Household in ZIP Code 79830 (Alpine, TX): 6.4% Have No Car](cars-per-household-79830.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79830>
+- [Cars per Household in ZIP Code 79835 (Canutillo, TX): 5.9% Have No Car](cars-per-household-79835.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79835>
+- [Cars per Household in ZIP Code 79836 (Clint, TX): 0.0% Have No Car](cars-per-household-79836.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79836>
+- [Cars per Household in ZIP Code 79838 (Fabens, TX): 3.9% Have No Car](cars-per-household-79838.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79838>
+- [Cars per Household in ZIP Code 79843 (Marfa, TX): 7.6% Have No Car](cars-per-household-79843.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79843>
+- [Cars per Household in ZIP Code 79845 (Presidio, TX): 3.7% Have No Car](cars-per-household-79845.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79845>
+- [Cars per Household in ZIP Code 79849 (San Elizario, TX): 4.4% Have No Car](cars-per-household-79849.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79849>
+- [Cars per Household in ZIP Code 79853 (Tornillo, TX): 5.6% Have No Car](cars-per-household-79853.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79853>
+- [Cars per Household in ZIP Code 79855 (Van Horn, TX): 5.2% Have No Car](cars-per-household-79855.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79855>
+- [Cars per Household in ZIP Code 79901 (El Paso, TX): 49.4% Have No Car](cars-per-household-79901.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79901>
+- [Cars per Household in ZIP Code 79902 (El Paso, TX): 16.4% Have No Car](cars-per-household-79902.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79902>
+- [Cars per Household in ZIP Code 79903 (El Paso, TX): 17.5% Have No Car](cars-per-household-79903.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79903>
+- [Cars per Household in ZIP Code 79904 (El Paso, TX): 12.3% Have No Car](cars-per-household-79904.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79904>
+- [Cars per Household in ZIP Code 79905 (El Paso, TX): 16.0% Have No Car](cars-per-household-79905.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79905>
+- [Cars per Household in ZIP Code 79906 (El Paso, TX): 4.9% Have No Car](cars-per-household-79906.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79906>
+- [Cars per Household in ZIP Code 79907 (El Paso, TX): 8.0% Have No Car](cars-per-household-79907.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79907>
+- [Cars per Household in ZIP Code 79908 (El Paso, TX): 10.5% Have No Car](cars-per-household-79908.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79908>
+- [Cars per Household in ZIP Code 79911 (El Paso, TX): 0.0% Have No Car](cars-per-household-79911.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79911>
+- [Cars per Household in ZIP Code 79915 (El Paso, TX): 8.9% Have No Car](cars-per-household-79915.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79915>
+- [Cars per Household in ZIP Code 79922 (El Paso, TX): 0.8% Have No Car](cars-per-household-79922.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79922>
+- [Cars per Household in ZIP Code 79925 (El Paso, TX): 6.2% Have No Car](cars-per-household-79925.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79925>
+- [Cars per Household in ZIP Code 79927 (El Paso, TX): 4.8% Have No Car](cars-per-household-79927.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79927>
+- [Cars per Household in ZIP Code 79930 (El Paso, TX): 8.5% Have No Car](cars-per-household-79930.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79930>
+- [Cars per Household in ZIP Code 79932 (El Paso, TX): 4.4% Have No Car](cars-per-household-79932.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79932>
+- [Cars per Household in ZIP Code 79934 (El Paso, TX): 3.2% Have No Car](cars-per-household-79934.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79934>
+- [Cars per Household in ZIP Code 79935 (El Paso, TX): 4.3% Have No Car](cars-per-household-79935.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/79935>
+- [Cars per Household in ZIP Code 80002 (Arvada, CO): 3.5% Have No Car](cars-per-household-80002.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80002>
+- [Cars per Household in ZIP Code 80005 (Arvada, CO): 1.5% Have No Car](cars-per-household-80005.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80005>
+- [Cars per Household in ZIP Code 80007 (Arvada, CO): 1.1% Have No Car](cars-per-household-80007.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80007>
+- [Cars per Household in ZIP Code 80018 (Aurora, CO): 1.0% Have No Car](cars-per-household-80018.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80018>
+- [Cars per Household in ZIP Code 80019 (Aurora, CO): 0.0% Have No Car](cars-per-household-80019.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80019>
+- [Cars per Household in ZIP Code 80023 (Broomfield, CO): 3.5% Have No Car](cars-per-household-80023.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80023>
+- [Cars per Household in ZIP Code 80030 (Westminster, CO): 7.3% Have No Car](cars-per-household-80030.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80030>
+- [Cars per Household in ZIP Code 80033 (Wheat Ridge, CO): 7.5% Have No Car](cars-per-household-80033.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80033>
+- [Cars per Household in ZIP Code 80045 (Aurora, CO): 10.1% Have No Car](cars-per-household-80045.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80045>
+- [Cars per Household in ZIP Code 80102 (Bennett, CO): 2.7% Have No Car](cars-per-household-80102.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80102>
+- [Cars per Household in ZIP Code 80103 (Byers, CO): 4.7% Have No Car](cars-per-household-80103.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80103>
+- [Cars per Household in ZIP Code 80105 (Deer Trail, CO): 1.1% Have No Car](cars-per-household-80105.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80105>
+- [Cars per Household in ZIP Code 80106 (Elbert, CO): 0.2% Have No Car](cars-per-household-80106.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80106>
+- [Cars per Household in ZIP Code 80107 (Elizabeth, CO): 1.8% Have No Car](cars-per-household-80107.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80107>
+- [Cars per Household in ZIP Code 80109 (Castle Rock, CO): 3.5% Have No Car](cars-per-household-80109.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80109>
+- [Cars per Household in ZIP Code 80110 (Englewood, CO): 5.4% Have No Car](cars-per-household-80110.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80110>
+- [Cars per Household in ZIP Code 80113 (Englewood, CO): 10.5% Have No Car](cars-per-household-80113.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80113>
+- [Cars per Household in ZIP Code 80116 (Franktown, CO): 0.4% Have No Car](cars-per-household-80116.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80116>
+- [Cars per Household in ZIP Code 80117 (Kiowa, CO): 1.2% Have No Car](cars-per-household-80117.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80117>
+- [Cars per Household in ZIP Code 80118 (Larkspur, CO): 0.5% Have No Car](cars-per-household-80118.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80118>
+- [Cars per Household in ZIP Code 80120 (Littleton, CO): 6.6% Have No Car](cars-per-household-80120.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80120>
+- [Cars per Household in ZIP Code 80121 (Littleton, CO): 4.7% Have No Car](cars-per-household-80121.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80121>
+- [Cars per Household in ZIP Code 80124 (Lone Tree, CO): 5.3% Have No Car](cars-per-household-80124.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80124>
+- [Cars per Household in ZIP Code 80125 (Littleton, CO): 0.6% Have No Car](cars-per-household-80125.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80125>
+- [Cars per Household in ZIP Code 80130 (Littleton, CO): 0.7% Have No Car](cars-per-household-80130.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80130>
+- [Cars per Household in ZIP Code 80133 (Palmer Lake, CO): 0.3% Have No Car](cars-per-household-80133.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80133>
+- [Cars per Household in ZIP Code 80135 (Sedalia, CO): 2.4% Have No Car](cars-per-household-80135.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80135>
+- [Cars per Household in ZIP Code 80136 (Strasburg, CO): 0.0% Have No Car](cars-per-household-80136.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80136>
+- [Cars per Household in ZIP Code 80137 (Watkins, CO): 0.0% Have No Car](cars-per-household-80137.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80137>
+- [Cars per Household in ZIP Code 80202 (Denver, CO): 22.8% Have No Car](cars-per-household-80202.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80202>
+- [Cars per Household in ZIP Code 80203 (Denver, CO): 20.6% Have No Car](cars-per-household-80203.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80203>
+- [Cars per Household in ZIP Code 80206 (Denver, CO): 7.7% Have No Car](cars-per-household-80206.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80206>
+- [Cars per Household in ZIP Code 80207 (Denver, CO): 6.3% Have No Car](cars-per-household-80207.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80207>
+- [Cars per Household in ZIP Code 80209 (Denver, CO): 8.8% Have No Car](cars-per-household-80209.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80209>
+- [Cars per Household in ZIP Code 80212 (Denver, CO): 5.4% Have No Car](cars-per-household-80212.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80212>
+- [Cars per Household in ZIP Code 80214 (Denver, CO): 11.7% Have No Car](cars-per-household-80214.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80214>
+- [Cars per Household in ZIP Code 80215 (Denver, CO): 5.9% Have No Car](cars-per-household-80215.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80215>
+- [Cars per Household in ZIP Code 80216 (Denver, CO): 11.2% Have No Car](cars-per-household-80216.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80216>
+- [Cars per Household in ZIP Code 80218 (Denver, CO): 20.9% Have No Car](cars-per-household-80218.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80218>
+- [Cars per Household in ZIP Code 80222 (Denver, CO): 10.2% Have No Car](cars-per-household-80222.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80222>
+- [Cars per Household in ZIP Code 80223 (Denver, CO): 14.3% Have No Car](cars-per-household-80223.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80223>
+- [Cars per Household in ZIP Code 80224 (Denver, CO): 10.5% Have No Car](cars-per-household-80224.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80224>
+- [Cars per Household in ZIP Code 80230 (Denver, CO): 14.2% Have No Car](cars-per-household-80230.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80230>
+- [Cars per Household in ZIP Code 80232 (Denver, CO): 3.4% Have No Car](cars-per-household-80232.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80232>
+- [Cars per Household in ZIP Code 80234 (Denver, CO): 5.4% Have No Car](cars-per-household-80234.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80234>
+- [Cars per Household in ZIP Code 80235 (Denver, CO): 5.2% Have No Car](cars-per-household-80235.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80235>
+- [Cars per Household in ZIP Code 80236 (Denver, CO): 6.5% Have No Car](cars-per-household-80236.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80236>
+- [Cars per Household in ZIP Code 80237 (Denver, CO): 7.5% Have No Car](cars-per-household-80237.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80237>
+- [Cars per Household in ZIP Code 80246 (Denver, CO): 6.8% Have No Car](cars-per-household-80246.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/80246>

@@ -1,0 +1,100 @@
+---
+title: "Cars per Household in ZIP Code 76471 (Rising Star, TX): 9.6% Have No Car"
+description: "In ZIP Code 76471 (Rising Star, TX), 9.6% of households have no car. That is 1.2 percentage points above the U.S. share (8.4%). It is the highest of t"
+---
+
+# Cars per Household in ZIP Code 76471 (Rising Star, TX): 9.6% Have No Car
+
+In ZIP Code 76471 (Rising Star, TX), 9.6% of households have no car. That is 1.2 percentage points above the U.S. share (8.4%). It is the highest of the 5…
+
+## Cars per Household in ZIP Code 76471 (Rising Star, TX)
+
+In ZIP Code 76471 (Rising Star, TX), 9.6% of households have no car. That is 1.2 percentage points above the U.S. share (8.4%).
+
+It is the highest of the 5 ZIP codes measured in Eastland County.
+
+It also stands out on “1 car”: 38.8%, against 33.1% nationwide.
+
+ZIP 76471 has the 175th highest share of 1,371 Texas ZIP codes.
+
+## How it compares
+
+ZIP 76471 9.6% Eastland County 5.0% Texas 5.4% United States 8.4%
+
+## The full picture in ZIP 76471
+
+The dark line marks the U.S. share.
+
+No car 9.6% 1 car 38.8% 2 cars 31.3% 3 cars 11.9% 4 or more 8.4% Group Households Share Texas U.S.
+
+No car 65 9.6% 5.4% 8.4%
+
+1 car 264 38.8% 33.0% 33.1%
+
+2 cars 213 31.3% 39.3% 36.6%
+
+3 cars 81 11.9% 15.2% 14.5%
+
+4 or more 57 8.4% 7.2% 7.4%
+
+## Where ZIP 76471 falls among Texas ZIP codes
+
+Each bar counts Texas ZIP codes. The purple bar is where ZIP 76471 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,455 Texas ZIP codes with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households without a car (correlation 0.53). ZIP 76471's share of households that rent is 26.5%. Going by that alone, you would expect its share of households without a car to be about 4.6%. It is 9.6%.
+
+↑ Share of households without a car (0.0% to 19.1%) Share of households that rent (4.0% to 93.4%) → Each dot is one of the Texas ZIP codes; 243 of 1,455 are drawn. The purple dot is ZIP 76471. Two things moving together does not mean one causes the other.
+
+## ZIP 76471's statistical twins
+
+We compared ZIP 76471 with 1,469 other Texas ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 79502.
+
+ZIP code Residents Share of households without a car
+
+ZIP 76471 1,484 9.6%
+
+ZIP 79502 1,135 5.2%
+
+ZIP 75925 3,657 5.5%
+
+ZIP 76444 4,081 9.2%
+
+ZIP 75972 5,708 10.2%
+
+ZIP 76531 4,703 2.9%
+
+## What else is unusual about ZIP 76471
+
+Measure ZIP 76471 Against U.S. ZIP codes
+
+Share of homeowners with no mortgage 79.2% higher than about 99%
+
+Median rent $700 lower than about 97%
+
+Share of households with only a smartphone 24.9% higher than about 96%
+
+Share of homes with nine or more rooms 2.8% lower than about 94%
+
+## Highest and lowest in Eastland County
+
+ZIP code Share of households without a car
+
+ZIP 76471 9.6%
+
+ZIP 76470 6.6%
+
+ZIP 76448 5.7%
+
+ZIP 76454 3.3%
+
+ZIP 76437 1.8%
+
+5 ZIP codes in Eastland County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/76471](https://www.aptologia.com/us/studies/cars-per-household/76471)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
