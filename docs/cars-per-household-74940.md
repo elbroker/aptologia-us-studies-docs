@@ -1,0 +1,106 @@
+---
+title: "Cars per Household in ZIP Code 74940 (Howe, OK): 3.1% Have No Car"
+description: "In ZIP Code 74940 (Howe, OK), 3.1% of households have no car. That is less than half the U.S. share (8.4%). It also stands out on “1 car”: 20.5%, agai"
+---
+
+# Cars per Household in ZIP Code 74940 (Howe, OK): 3.1% Have No Car
+
+In ZIP Code 74940 (Howe, OK), 3.1% of households have no car. That is less than half the U.S. share (8.4%). It also stands out on “1 car”: 20.5%, against…
+
+## Cars per Household in ZIP Code 74940 (Howe, OK)
+
+In ZIP Code 74940 (Howe, OK), 3.1% of households have no car. That is less than half the U.S. share (8.4%).
+
+It also stands out on “1 car”: 20.5%, against 33.1% nationwide.
+
+ZIP 74940 has the 102nd lowest share of 363 Oklahoma ZIP codes.
+
+## How it compares
+
+ZIP 74940 3.1% Le Flore County 6.3% Oklahoma 5.6% United States 8.4%
+
+## The full picture in ZIP 74940
+
+The dark line marks the U.S. share.
+
+No car 3.1% 1 car 20.5% 2 cars 44.3% 3 cars 22.8% 4 or more 9.3% Group Households Share Oklahoma U.S.
+
+No car 24 3.1% 5.6% 8.4%
+
+1 car 161 20.5% 32.5% 33.1%
+
+2 cars 348 44.3% 37.8% 36.6%
+
+3 cars 179 22.8% 16.0% 14.5%
+
+4 or more 73 9.3% 8.1% 7.4%
+
+## Where ZIP 74940 falls among Oklahoma ZIP codes
+
+Each bar counts Oklahoma ZIP codes. The purple bar is where ZIP 74940 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 396 Oklahoma ZIP codes with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households without a car (correlation 0.57). ZIP 74940's share of households that rent is 22.0%. Going by that alone, you would expect its share of households without a car to be about 4.2%. It is 3.1%, close to what you would expect.
+
+↑ Share of households without a car (0.0% to 20.8%) Share of households that rent (4.4% to 92.6%) → Each dot is one of the Oklahoma ZIP codes; 198 of 396 are drawn. The purple dot is ZIP 74940. Two things moving together does not mean one causes the other.
+
+## ZIP 74940's statistical twins
+
+We compared ZIP 74940 with 399 other Oklahoma ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 74523.
+
+ZIP code Residents Share of households without a car
+
+ZIP 74940 2,504 3.1%
+
+ZIP 74523 5,817 8.2%
+
+ZIP 74948 12,382 3.1%
+
+ZIP 74960 11,971 10.5%
+
+ZIP 74338 5,069 2.6%
+
+ZIP 74301 11,244 6.7%
+
+## What else is unusual about ZIP 74940
+
+Measure ZIP 74940 Against U.S. ZIP codes
+
+Share of households without internet 25.1% higher than about 98%
+
+Share of workers who work from home 2.6% lower than about 95%
+
+Median rent $747 lower than about 94%
+
+## Highest and lowest in Le Flore County
+
+ZIP code Share of households without a car
+
+ZIP 74901 11.6%
+
+ZIP 74937 10.2%
+
+ZIP 74951 8.5%
+
+ZIP 74953 6.9%
+
+ZIP 74959 6.1%
+
+ZIP 74902 3.7%
+
+ZIP 74956 3.3%
+
+ZIP 74940 3.1%
+
+ZIP 74966 2.8%
+
+ZIP 74930 1.2%
+
+11 ZIP codes in Le Flore County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/74940](https://www.aptologia.com/us/studies/cars-per-household/74940)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
