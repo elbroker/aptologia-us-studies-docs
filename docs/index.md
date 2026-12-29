@@ -211853,3 +211853,997 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Cars per Household in ZIP Code 55975 (Spring Valley, MN): 3.9% Have No Car](cars-per-household-55975.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/55975>
 - [Cars per Household in ZIP Code 55976 (Stewartville, MN): 2.3% Have No Car](cars-per-household-55976.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/55976>
 - [Cars per Household in ZIP Code 55981 (Wabasha, MN): 7.6% Have No Car](cars-per-household-55981.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/55981>
+- [Cars per Household in ZIP Code 55983 (Wanamingo, MN): 9.8% Have No Car](cars-per-household-55983.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/55983>
+- [Cars per Household in ZIP Code 55985 (West Concord, MN): 1.8% Have No Car](cars-per-household-55985.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/55985>
+- [Cars per Household in ZIP Code 55991 (Zumbro Falls, MN): 2.1% Have No Car](cars-per-household-55991.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/55991>
+- [Cars per Household in ZIP Code 55992 (Zumbrota, MN): 6.0% Have No Car](cars-per-household-55992.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/55992>
+- [Cars per Household in ZIP Code 56003 (Mankato, MN): 3.5% Have No Car](cars-per-household-56003.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56003>
+- [Cars per Household in ZIP Code 56007 (Albert Lea, MN): 7.1% Have No Car](cars-per-household-56007.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56007>
+- [Cars per Household in ZIP Code 56009 (Alden, MN): 3.8% Have No Car](cars-per-household-56009.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56009>
+- [Cars per Household in ZIP Code 56011 (Belle Plaine, MN): 2.8% Have No Car](cars-per-household-56011.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56011>
+- [Cars per Household in ZIP Code 56013 (Blue Earth, MN): 6.3% Have No Car](cars-per-household-56013.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56013>
+- [Cars per Household in ZIP Code 56017 (Cleveland, MN): 0.5% Have No Car](cars-per-household-56017.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56017>
+- [Cars per Household in ZIP Code 56024 (Eagle Lake, MN): 1.3% Have No Car](cars-per-household-56024.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56024>
+- [Cars per Household in ZIP Code 56026 (Ellendale, MN): 2.6% Have No Car](cars-per-household-56026.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56026>
+- [Cars per Household in ZIP Code 56031 (Fairmont, MN): 14.1% Have No Car](cars-per-household-56031.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56031>
+- [Cars per Household in ZIP Code 56036 (Glenville, MN): 2.0% Have No Car](cars-per-household-56036.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56036>
+- [Cars per Household in ZIP Code 56037 (Good Thunder, MN): 1.9% Have No Car](cars-per-household-56037.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56037>
+- [Cars per Household in ZIP Code 56044 (Henderson, MN): 2.8% Have No Car](cars-per-household-56044.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56044>
+- [Cars per Household in ZIP Code 56048 (Janesville, MN): 3.0% Have No Car](cars-per-household-56048.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56048>
+- [Cars per Household in ZIP Code 56050 (Kasota, MN): 2.5% Have No Car](cars-per-household-56050.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56050>
+- [Cars per Household in ZIP Code 56055 (Lake Crystal, MN): 2.6% Have No Car](cars-per-household-56055.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56055>
+- [Cars per Household in ZIP Code 56057 (Le Center, MN): 5.3% Have No Car](cars-per-household-56057.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56057>
+- [Cars per Household in ZIP Code 56058 (Le Sueur, MN): 5.6% Have No Car](cars-per-household-56058.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56058>
+- [Cars per Household in ZIP Code 56062 (Madelia, MN): 5.6% Have No Car](cars-per-household-56062.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56062>
+- [Cars per Household in ZIP Code 56063 (Madison Lake, MN): 1.1% Have No Car](cars-per-household-56063.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56063>
+- [Cars per Household in ZIP Code 56065 (Mapleton, MN): 3.3% Have No Car](cars-per-household-56065.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56065>
+- [Cars per Household in ZIP Code 56069 (Montgomery, MN): 3.8% Have No Car](cars-per-household-56069.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56069>
+- [Cars per Household in ZIP Code 56071 (New Prague, MN): 1.6% Have No Car](cars-per-household-56071.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56071>
+- [Cars per Household in ZIP Code 56072 (New Richland, MN): 3.5% Have No Car](cars-per-household-56072.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56072>
+- [Cars per Household in ZIP Code 56073 (New Ulm, MN): 4.0% Have No Car](cars-per-household-56073.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56073>
+- [Cars per Household in ZIP Code 56074 (Nicollet, MN): 3.0% Have No Car](cars-per-household-56074.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56074>
+- [Cars per Household in ZIP Code 56081 (Saint James, MN): 10.6% Have No Car](cars-per-household-56081.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56081>
+- [Cars per Household in ZIP Code 56082 (Saint Peter, MN): 5.1% Have No Car](cars-per-household-56082.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56082>
+- [Cars per Household in ZIP Code 56085 (Sleepy Eye, MN): 7.0% Have No Car](cars-per-household-56085.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56085>
+- [Cars per Household in ZIP Code 56087 (Springfield, MN): 5.3% Have No Car](cars-per-household-56087.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56087>
+- [Cars per Household in ZIP Code 56088 (Truman, MN): 5.1% Have No Car](cars-per-household-56088.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56088>
+- [Cars per Household in ZIP Code 56093 (Waseca, MN): 5.8% Have No Car](cars-per-household-56093.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56093>
+- [Cars per Household in ZIP Code 56096 (Waterville, MN): 3.4% Have No Car](cars-per-household-56096.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56096>
+- [Cars per Household in ZIP Code 56097 (Wells, MN): 4.6% Have No Car](cars-per-household-56097.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56097>
+- [Cars per Household in ZIP Code 56098 (Winnebago, MN): 4.5% Have No Car](cars-per-household-56098.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56098>
+- [Cars per Household in ZIP Code 56101 (Windom, MN): 7.9% Have No Car](cars-per-household-56101.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56101>
+- [Cars per Household in ZIP Code 56110 (Adrian, MN): 4.2% Have No Car](cars-per-household-56110.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56110>
+- [Cars per Household in ZIP Code 56115 (Balaton, MN): 6.5% Have No Car](cars-per-household-56115.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56115>
+- [Cars per Household in ZIP Code 56128 (Edgerton, MN): 3.9% Have No Car](cars-per-household-56128.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56128>
+- [Cars per Household in ZIP Code 56131 (Fulda, MN): 3.3% Have No Car](cars-per-household-56131.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56131>
+- [Cars per Household in ZIP Code 56136 (Hendricks, MN): 4.4% Have No Car](cars-per-household-56136.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56136>
+- [Cars per Household in ZIP Code 56143 (Jackson, MN): 5.6% Have No Car](cars-per-household-56143.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56143>
+- [Cars per Household in ZIP Code 56149 (Lake Benton, MN): 5.2% Have No Car](cars-per-household-56149.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56149>
+- [Cars per Household in ZIP Code 56150 (Lakefield, MN): 2.3% Have No Car](cars-per-household-56150.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56150>
+- [Cars per Household in ZIP Code 56152 (Lamberton, MN): 3.1% Have No Car](cars-per-household-56152.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56152>
+- [Cars per Household in ZIP Code 56156 (Luverne, MN): 7.7% Have No Car](cars-per-household-56156.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56156>
+- [Cars per Household in ZIP Code 56159 (Mountain Lake, MN): 6.0% Have No Car](cars-per-household-56159.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56159>
+- [Cars per Household in ZIP Code 56164 (Pipestone, MN): 7.9% Have No Car](cars-per-household-56164.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56164>
+- [Cars per Household in ZIP Code 56171 (Sherburn, MN): 2.2% Have No Car](cars-per-household-56171.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56171>
+- [Cars per Household in ZIP Code 56172 (Slayton, MN): 7.7% Have No Car](cars-per-household-56172.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56172>
+- [Cars per Household in ZIP Code 56175 (Tracy, MN): 2.9% Have No Car](cars-per-household-56175.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56175>
+- [Cars per Household in ZIP Code 56178 (Tyler, MN): 2.0% Have No Car](cars-per-household-56178.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56178>
+- [Cars per Household in ZIP Code 56180 (Walnut Grove, MN): 4.6% Have No Car](cars-per-household-56180.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56180>
+- [Cars per Household in ZIP Code 56183 (Westbrook, MN): 1.8% Have No Car](cars-per-household-56183.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56183>
+- [Cars per Household in ZIP Code 56187 (Worthington, MN): 6.9% Have No Car](cars-per-household-56187.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56187>
+- [Cars per Household in ZIP Code 56208 (Appleton, MN): 4.3% Have No Car](cars-per-household-56208.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56208>
+- [Cars per Household in ZIP Code 56209 (Atwater, MN): 1.8% Have No Car](cars-per-household-56209.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56209>
+- [Cars per Household in ZIP Code 56215 (Benson, MN): 7.9% Have No Car](cars-per-household-56215.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56215>
+- [Cars per Household in ZIP Code 56220 (Canby, MN): 5.6% Have No Car](cars-per-household-56220.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56220>
+- [Cars per Household in ZIP Code 56222 (Clara City, MN): 2.0% Have No Car](cars-per-household-56222.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56222>
+- [Cars per Household in ZIP Code 56223 (Clarkfield, MN): 4.7% Have No Car](cars-per-household-56223.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56223>
+- [Cars per Household in ZIP Code 56229 (Cottonwood, MN): 4.0% Have No Car](cars-per-household-56229.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56229>
+- [Cars per Household in ZIP Code 56232 (Dawson, MN): 4.3% Have No Car](cars-per-household-56232.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56232>
+- [Cars per Household in ZIP Code 56241 (Granite Falls, MN): 6.4% Have No Car](cars-per-household-56241.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56241>
+- [Cars per Household in ZIP Code 56243 (Grove City, MN): 1.2% Have No Car](cars-per-household-56243.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56243>
+- [Cars per Household in ZIP Code 56244 (Hancock, MN): 0.8% Have No Car](cars-per-household-56244.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56244>
+- [Cars per Household in ZIP Code 56252 (Kerkhoven, MN): 3.0% Have No Car](cars-per-household-56252.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56252>
+- [Cars per Household in ZIP Code 56256 (Madison, MN): 4.2% Have No Car](cars-per-household-56256.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56256>
+- [Cars per Household in ZIP Code 56258 (Marshall, MN): 11.0% Have No Car](cars-per-household-56258.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56258>
+- [Cars per Household in ZIP Code 56264 (Minneota, MN): 4.8% Have No Car](cars-per-household-56264.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56264>
+- [Cars per Household in ZIP Code 56265 (Montevideo, MN): 8.7% Have No Car](cars-per-household-56265.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56265>
+- [Cars per Household in ZIP Code 56266 (Morgan, MN): 1.9% Have No Car](cars-per-household-56266.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56266>
+- [Cars per Household in ZIP Code 56267 (Morris, MN): 6.5% Have No Car](cars-per-household-56267.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56267>
+- [Cars per Household in ZIP Code 56271 (Murdock, MN): 15.3% Have No Car](cars-per-household-56271.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56271>
+- [Cars per Household in ZIP Code 56273 (New London, MN): 1.9% Have No Car](cars-per-household-56273.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56273>
+- [Cars per Household in ZIP Code 56277 (Olivia, MN): 9.7% Have No Car](cars-per-household-56277.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56277>
+- [Cars per Household in ZIP Code 56278 (Ortonville, MN): 3.7% Have No Car](cars-per-household-56278.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56278>
+- [Cars per Household in ZIP Code 56282 (Raymond, MN): 4.1% Have No Car](cars-per-household-56282.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56282>
+- [Cars per Household in ZIP Code 56283 (Redwood Falls, MN): 8.7% Have No Car](cars-per-household-56283.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56283>
+- [Cars per Household in ZIP Code 56284 (Renville, MN): 5.5% Have No Car](cars-per-household-56284.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56284>
+- [Cars per Household in ZIP Code 56288 (Spicer, MN): 2.4% Have No Car](cars-per-household-56288.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56288>
+- [Cars per Household in ZIP Code 56296 (Wheaton, MN): 6.1% Have No Car](cars-per-household-56296.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56296>
+- [Cars per Household in ZIP Code 56304 (Saint Cloud, MN): 11.0% Have No Car](cars-per-household-56304.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56304>
+- [Cars per Household in ZIP Code 56307 (Albany, MN): 8.9% Have No Car](cars-per-household-56307.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56307>
+- [Cars per Household in ZIP Code 56309 (Ashby, MN): 3.5% Have No Car](cars-per-household-56309.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56309>
+- [Cars per Household in ZIP Code 56310 (Avon, MN): 2.1% Have No Car](cars-per-household-56310.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56310>
+- [Cars per Household in ZIP Code 56312 (Belgrade, MN): 2.9% Have No Car](cars-per-household-56312.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56312>
+- [Cars per Household in ZIP Code 56315 (Brandon, MN): 1.6% Have No Car](cars-per-household-56315.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56315>
+- [Cars per Household in ZIP Code 56316 (Brooten, MN): 5.9% Have No Car](cars-per-household-56316.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56316>
+- [Cars per Household in ZIP Code 56318 (Burtrum, MN): 0.4% Have No Car](cars-per-household-56318.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56318>
+- [Cars per Household in ZIP Code 56319 (Carlos, MN): 1.4% Have No Car](cars-per-household-56319.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56319>
+- [Cars per Household in ZIP Code 56320 (Cold Spring, MN): 8.2% Have No Car](cars-per-household-56320.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56320>
+- [Cars per Household in ZIP Code 56326 (Evansville, MN): 3.2% Have No Car](cars-per-household-56326.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56326>
+- [Cars per Household in ZIP Code 56329 (Foley, MN): 4.9% Have No Car](cars-per-household-56329.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56329>
+- [Cars per Household in ZIP Code 56330 (Foreston, MN): 0.7% Have No Car](cars-per-household-56330.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56330>
+- [Cars per Household in ZIP Code 56331 (Freeport, MN): 1.7% Have No Car](cars-per-household-56331.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56331>
+- [Cars per Household in ZIP Code 56332 (Garfield, MN): 1.2% Have No Car](cars-per-household-56332.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56332>
+- [Cars per Household in ZIP Code 56334 (Glenwood, MN): 9.4% Have No Car](cars-per-household-56334.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56334>
+- [Cars per Household in ZIP Code 56336 (Grey Eagle, MN): 1.6% Have No Car](cars-per-household-56336.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56336>
+- [Cars per Household in ZIP Code 56338 (Hillman, MN): 2.4% Have No Car](cars-per-household-56338.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56338>
+- [Cars per Household in ZIP Code 56340 (Holdingford, MN): 1.4% Have No Car](cars-per-household-56340.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56340>
+- [Cars per Household in ZIP Code 56342 (Isle, MN): 4.5% Have No Car](cars-per-household-56342.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56342>
+- [Cars per Household in ZIP Code 56345 (Little Falls, MN): 6.6% Have No Car](cars-per-household-56345.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56345>
+- [Cars per Household in ZIP Code 56347 (Long Prairie, MN): 8.2% Have No Car](cars-per-household-56347.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56347>
+- [Cars per Household in ZIP Code 56352 (Melrose, MN): 5.2% Have No Car](cars-per-household-56352.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56352>
+- [Cars per Household in ZIP Code 56353 (Milaca, MN): 8.0% Have No Car](cars-per-household-56353.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56353>
+- [Cars per Household in ZIP Code 56354 (Miltona, MN): 1.8% Have No Car](cars-per-household-56354.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56354>
+- [Cars per Household in ZIP Code 56358 (Ogilvie, MN): 1.5% Have No Car](cars-per-household-56358.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56358>
+- [Cars per Household in ZIP Code 56359 (Onamia, MN): 10.4% Have No Car](cars-per-household-56359.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56359>
+- [Cars per Household in ZIP Code 56360 (Osakis, MN): 8.5% Have No Car](cars-per-household-56360.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56360>
+- [Cars per Household in ZIP Code 56361 (Parkers Prairie, MN): 2.7% Have No Car](cars-per-household-56361.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56361>
+- [Cars per Household in ZIP Code 56362 (Paynesville, MN): 4.0% Have No Car](cars-per-household-56362.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56362>
+- [Cars per Household in ZIP Code 56364 (Pierz, MN): 2.5% Have No Car](cars-per-household-56364.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56364>
+- [Cars per Household in ZIP Code 56367 (Rice, MN): 2.1% Have No Car](cars-per-household-56367.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56367>
+- [Cars per Household in ZIP Code 56368 (Richmond, MN): 0.7% Have No Car](cars-per-household-56368.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56368>
+- [Cars per Household in ZIP Code 56373 (Royalton, MN): 4.8% Have No Car](cars-per-household-56373.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56373>
+- [Cars per Household in ZIP Code 56374 (Saint Joseph, MN): 2.6% Have No Car](cars-per-household-56374.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56374>
+- [Cars per Household in ZIP Code 56377 (Sartell, MN): 3.4% Have No Car](cars-per-household-56377.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56377>
+- [Cars per Household in ZIP Code 56378 (Sauk Centre, MN): 8.5% Have No Car](cars-per-household-56378.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56378>
+- [Cars per Household in ZIP Code 56379 (Sauk Rapids, MN): 7.3% Have No Car](cars-per-household-56379.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56379>
+- [Cars per Household in ZIP Code 56381 (Starbuck, MN): 3.2% Have No Car](cars-per-household-56381.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56381>
+- [Cars per Household in ZIP Code 56382 (Swanville, MN): 0.5% Have No Car](cars-per-household-56382.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56382>
+- [Cars per Household in ZIP Code 56387 (Waite Park, MN): 10.5% Have No Car](cars-per-household-56387.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56387>
+- [Cars per Household in ZIP Code 56425 (Baxter, MN): 6.4% Have No Car](cars-per-household-56425.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56425>
+- [Cars per Household in ZIP Code 56431 (Aitkin, MN): 5.5% Have No Car](cars-per-household-56431.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56431>
+- [Cars per Household in ZIP Code 56433 (Akeley, MN): 3.4% Have No Car](cars-per-household-56433.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56433>
+- [Cars per Household in ZIP Code 56435 (Backus, MN): 2.5% Have No Car](cars-per-household-56435.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56435>
+- [Cars per Household in ZIP Code 56437 (Bertha, MN): 17.4% Have No Car](cars-per-household-56437.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56437>
+- [Cars per Household in ZIP Code 56438 (Browerville, MN): 3.7% Have No Car](cars-per-household-56438.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56438>
+- [Cars per Household in ZIP Code 56440 (Clarissa, MN): 12.8% Have No Car](cars-per-household-56440.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56440>
+- [Cars per Household in ZIP Code 56441 (Crosby, MN): 6.7% Have No Car](cars-per-household-56441.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56441>
+- [Cars per Household in ZIP Code 56442 (Crosslake, MN): 3.0% Have No Car](cars-per-household-56442.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56442>
+- [Cars per Household in ZIP Code 56443 (Cushing, MN): 4.9% Have No Car](cars-per-household-56443.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56443>
+- [Cars per Household in ZIP Code 56444 (Deerwood, MN): 0.9% Have No Car](cars-per-household-56444.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56444>
+- [Cars per Household in ZIP Code 56446 (Eagle Bend, MN): 2.9% Have No Car](cars-per-household-56446.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56446>
+- [Cars per Household in ZIP Code 56449 (Fort Ripley, MN): 0.8% Have No Car](cars-per-household-56449.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56449>
+- [Cars per Household in ZIP Code 56452 (Hackensack, MN): 3.0% Have No Car](cars-per-household-56452.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56452>
+- [Cars per Household in ZIP Code 56455 (Ironton, MN): 3.2% Have No Car](cars-per-household-56455.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56455>
+- [Cars per Household in ZIP Code 56461 (Laporte, MN): 2.6% Have No Car](cars-per-household-56461.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56461>
+- [Cars per Household in ZIP Code 56464 (Menahga, MN): 3.3% Have No Car](cars-per-household-56464.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56464>
+- [Cars per Household in ZIP Code 56465 (Merrifield, MN): 2.4% Have No Car](cars-per-household-56465.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56465>
+- [Cars per Household in ZIP Code 56466 (Motley, MN): 4.5% Have No Car](cars-per-household-56466.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56466>
+- [Cars per Household in ZIP Code 56467 (Nevis, MN): 2.5% Have No Car](cars-per-household-56467.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56467>
+- [Cars per Household in ZIP Code 56468 (Nisswa, MN): 0.7% Have No Car](cars-per-household-56468.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56468>
+- [Cars per Household in ZIP Code 56470 (Park Rapids, MN): 6.7% Have No Car](cars-per-household-56470.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56470>
+- [Cars per Household in ZIP Code 56472 (Pequot Lakes, MN): 2.1% Have No Car](cars-per-household-56472.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56472>
+- [Cars per Household in ZIP Code 56473 (Pillager, MN): 1.6% Have No Car](cars-per-household-56473.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56473>
+- [Cars per Household in ZIP Code 56474 (Pine River, MN): 5.6% Have No Car](cars-per-household-56474.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56474>
+- [Cars per Household in ZIP Code 56475 (Randall, MN): 2.1% Have No Car](cars-per-household-56475.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56475>
+- [Cars per Household in ZIP Code 56477 (Sebeka, MN): 4.2% Have No Car](cars-per-household-56477.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56477>
+- [Cars per Household in ZIP Code 56479 (Staples, MN): 8.1% Have No Car](cars-per-household-56479.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56479>
+- [Cars per Household in ZIP Code 56481 (Verndale, MN): 2.2% Have No Car](cars-per-household-56481.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56481>
+- [Cars per Household in ZIP Code 56482 (Wadena, MN): 11.0% Have No Car](cars-per-household-56482.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56482>
+- [Cars per Household in ZIP Code 56484 (Walker, MN): 8.4% Have No Car](cars-per-household-56484.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56484>
+- [Cars per Household in ZIP Code 56501 (Detroit Lakes, MN): 6.7% Have No Car](cars-per-household-56501.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56501>
+- [Cars per Household in ZIP Code 56510 (Ada, MN): 9.3% Have No Car](cars-per-household-56510.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56510>
+- [Cars per Household in ZIP Code 56511 (Audubon, MN): 1.3% Have No Car](cars-per-household-56511.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56511>
+- [Cars per Household in ZIP Code 56514 (Barnesville, MN): 2.1% Have No Car](cars-per-household-56514.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56514>
+- [Cars per Household in ZIP Code 56515 (Battle Lake, MN): 5.7% Have No Car](cars-per-household-56515.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56515>
+- [Cars per Household in ZIP Code 56520 (Breckenridge, MN): 9.5% Have No Car](cars-per-household-56520.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56520>
+- [Cars per Household in ZIP Code 56528 (Dent, MN): 3.0% Have No Car](cars-per-household-56528.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56528>
+- [Cars per Household in ZIP Code 56529 (Dilworth, MN): 10.0% Have No Car](cars-per-household-56529.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56529>
+- [Cars per Household in ZIP Code 56531 (Elbow Lake, MN): 5.4% Have No Car](cars-per-household-56531.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56531>
+- [Cars per Household in ZIP Code 56534 (Erhard, MN): 6.1% Have No Car](cars-per-household-56534.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56534>
+- [Cars per Household in ZIP Code 56535 (Erskine, MN): 4.8% Have No Car](cars-per-household-56535.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56535>
+- [Cars per Household in ZIP Code 56537 (Fergus Falls, MN): 7.9% Have No Car](cars-per-household-56537.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56537>
+- [Cars per Household in ZIP Code 56540 (Fertile, MN): 4.1% Have No Car](cars-per-household-56540.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56540>
+- [Cars per Household in ZIP Code 56542 (Fosston, MN): 7.4% Have No Car](cars-per-household-56542.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56542>
+- [Cars per Household in ZIP Code 56544 (Frazee, MN): 5.6% Have No Car](cars-per-household-56544.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56544>
+- [Cars per Household in ZIP Code 56547 (Glyndon, MN): 1.5% Have No Car](cars-per-household-56547.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56547>
+- [Cars per Household in ZIP Code 56549 (Hawley, MN): 2.3% Have No Car](cars-per-household-56549.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56549>
+- [Cars per Household in ZIP Code 56551 (Henning, MN): 2.9% Have No Car](cars-per-household-56551.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56551>
+- [Cars per Household in ZIP Code 56554 (Lake Park, MN): 1.8% Have No Car](cars-per-household-56554.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56554>
+- [Cars per Household in ZIP Code 56557 (Mahnomen, MN): 8.3% Have No Car](cars-per-household-56557.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56557>
+- [Cars per Household in ZIP Code 56567 (New York Mills, MN): 5.6% Have No Car](cars-per-household-56567.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56567>
+- [Cars per Household in ZIP Code 56571 (Ottertail, MN): 1.5% Have No Car](cars-per-household-56571.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56571>
+- [Cars per Household in ZIP Code 56572 (Pelican Rapids, MN): 5.3% Have No Car](cars-per-household-56572.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56572>
+- [Cars per Household in ZIP Code 56573 (Perham, MN): 6.8% Have No Car](cars-per-household-56573.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56573>
+- [Cars per Household in ZIP Code 56584 (Twin Valley, MN): 1.5% Have No Car](cars-per-household-56584.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56584>
+- [Cars per Household in ZIP Code 56586 (Underwood, MN): 1.4% Have No Car](cars-per-household-56586.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56586>
+- [Cars per Household in ZIP Code 56587 (Vergas, MN): 2.7% Have No Car](cars-per-household-56587.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56587>
+- [Cars per Household in ZIP Code 56589 (Waubun, MN): 5.5% Have No Car](cars-per-household-56589.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56589>
+- [Cars per Household in ZIP Code 56621 (Bagley, MN): 8.2% Have No Car](cars-per-household-56621.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56621>
+- [Cars per Household in ZIP Code 56623 (Baudette, MN): 2.4% Have No Car](cars-per-household-56623.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56623>
+- [Cars per Household in ZIP Code 56628 (Bigfork, MN): 8.3% Have No Car](cars-per-household-56628.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56628>
+- [Cars per Household in ZIP Code 56630 (Blackduck, MN): 5.3% Have No Car](cars-per-household-56630.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56630>
+- [Cars per Household in ZIP Code 56633 (Cass Lake, MN): 7.4% Have No Car](cars-per-household-56633.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56633>
+- [Cars per Household in ZIP Code 56634 (Clearbrook, MN): 13.8% Have No Car](cars-per-household-56634.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56634>
+- [Cars per Household in ZIP Code 56636 (Deer River, MN): 5.2% Have No Car](cars-per-household-56636.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56636>
+- [Cars per Household in ZIP Code 56649 (International Falls, MN)](cars-per-household-56649.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56649>
+- [Cars per Household in ZIP Code 56653 (Littlefork, MN): 3.9% Have No Car](cars-per-household-56653.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56653>
+- [Cars per Household in ZIP Code 56655 (Longville, MN): 5.2% Have No Car](cars-per-household-56655.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56655>
+- [Cars per Household in ZIP Code 56671 (Redlake, MN): 15.7% Have No Car](cars-per-household-56671.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56671>
+- [Cars per Household in ZIP Code 56672 (Remer, MN): 2.3% Have No Car](cars-per-household-56672.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56672>
+- [Cars per Household in ZIP Code 56676 (Shevlin, MN): 4.1% Have No Car](cars-per-household-56676.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56676>
+- [Cars per Household in ZIP Code 56678 (Solway, MN): 2.7% Have No Car](cars-per-household-56678.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56678>
+- [Cars per Household in ZIP Code 56701 (Thief River Falls, MN): 6.0% Have No Car](cars-per-household-56701.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56701>
+- [Cars per Household in ZIP Code 56716 (Crookston, MN): 9.6% Have No Car](cars-per-household-56716.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56716>
+- [Cars per Household in ZIP Code 56721 (East Grand Forks, MN): 8.3% Have No Car](cars-per-household-56721.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56721>
+- [Cars per Household in ZIP Code 56726 (Greenbush, MN): 0.8% Have No Car](cars-per-household-56726.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56726>
+- [Cars per Household in ZIP Code 56738 (Newfolden, MN): 2.7% Have No Car](cars-per-household-56738.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56738>
+- [Cars per Household in ZIP Code 56750 (Red Lake Falls, MN): 4.0% Have No Car](cars-per-household-56750.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56750>
+- [Cars per Household in ZIP Code 56751 (Roseau, MN): 4.6% Have No Car](cars-per-household-56751.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56751>
+- [Cars per Household in ZIP Code 56762 (Warren, MN): 8.8% Have No Car](cars-per-household-56762.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56762>
+- [Cars per Household in ZIP Code 56763 (Warroad, MN): 11.2% Have No Car](cars-per-household-56763.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/56763>
+- [Cars per Household in ZIP Code 57001 (Alcester, SD): 3.6% Have No Car](cars-per-household-57001.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/57001>
+- [Cars per Household in ZIP Code 57002 (Aurora, SD): 2.0% Have No Car](cars-per-household-57002.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/57002>
+- [Cars per Household in ZIP Code 57014 (Centerville, SD): 3.3% Have No Car](cars-per-household-57014.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/57014>
+- [Cars per Household in ZIP Code 57017 (Colman, SD): 1.7% Have No Car](cars-per-household-57017.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/57017>
+- [Cars per Household in ZIP Code 57018 (Colton, SD): 4.5% Have No Car](cars-per-household-57018.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/57018>
+- [Cars per Household in ZIP Code 57020 (Crooks, SD): 0.0% Have No Car](cars-per-household-57020.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/57020>
+- [Cars per Household in ZIP Code 57026 (Elkton, SD): 3.0% Have No Car](cars-per-household-57026.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/57026>
+- [Cars per Household in ZIP Code 57035 (Humboldt, SD): 1.4% Have No Car](cars-per-household-57035.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/57035>
+- [Cars per Household in ZIP Code 57043 (Marion, SD): 3.2% Have No Car](cars-per-household-57043.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/57043>
+- [Cars per Household in ZIP Code 57055 (Renner, SD): 1.9% Have No Car](cars-per-household-57055.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/57055>
+- [Cars per Household in ZIP Code 57059 (Scotland, SD): 6.2% Have No Car](cars-per-household-57059.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/57059>
+- [Cars per Household in ZIP Code 57066 (Tyndall, SD): 4.2% Have No Car](cars-per-household-57066.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/57066>
+- [Cars per Household in ZIP Code 57068 (Valley Springs, SD): 0.0% Have No Car](cars-per-household-57068.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/57068>
+- [Cars per Household in ZIP Code 57070 (Viborg, SD): 5.6% Have No Car](cars-per-household-57070.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/57070>
+- [Cars per Household in ZIP Code 57075 (Wentworth, SD): 1.1% Have No Car](cars-per-household-57075.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/57075>
+- [Cars per Household in ZIP Code 57077 (Worthing, SD): 2.6% Have No Car](cars-per-household-57077.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/57077>
+- [Cars per Household in ZIP Code 57216 (Big Stone City, SD): 1.6% Have No Car](cars-per-household-57216.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/57216>
+- [Cars per Household in ZIP Code 57223 (Castlewood, SD): 2.7% Have No Car](cars-per-household-57223.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/57223>
+- [Cars per Household in ZIP Code 57328 (Corsica, SD): 3.5% Have No Car](cars-per-household-57328.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/57328>
+- [Cars per Household in ZIP Code 57349 (Howard, SD): 4.9% Have No Car](cars-per-household-57349.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/57349>
+- [Cars per Household in ZIP Code 57382 (Wessington Springs, SD)](cars-per-household-57382.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/57382>
+- [Cars per Household in ZIP Code 57385 (Woonsocket, SD): 7.1% Have No Car](cars-per-household-57385.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/57385>
+- [Cars per Household in ZIP Code 57437 (Eureka, SD): 1.6% Have No Car](cars-per-household-57437.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/57437>
+- [Cars per Household in ZIP Code 57533 (Gregory, SD): 1.6% Have No Car](cars-per-household-57533.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/57533>
+- [Cars per Household in ZIP Code 59001 (Absarokee, MT): 1.8% Have No Car](cars-per-household-59001.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59001>
+- [Cars per Household in ZIP Code 59003 (Ashland, MT): 10.6% Have No Car](cars-per-household-59003.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59003>
+- [Cars per Household in ZIP Code 59014 (Bridger, MT): 3.0% Have No Car](cars-per-household-59014.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59014>
+- [Cars per Household in ZIP Code 59022 (Crow Agency, MT): 8.1% Have No Car](cars-per-household-59022.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59022>
+- [Cars per Household in ZIP Code 59030 (Gardiner, MT): 3.2% Have No Car](cars-per-household-59030.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59030>
+- [Cars per Household in ZIP Code 59036 (Harlowton, MT): 2.6% Have No Car](cars-per-household-59036.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59036>
+- [Cars per Household in ZIP Code 59041 (Joliet, MT): 3.4% Have No Car](cars-per-household-59041.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59041>
+- [Cars per Household in ZIP Code 59063 (Park City, MT): 0.6% Have No Car](cars-per-household-59063.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59063>
+- [Cars per Household in ZIP Code 59221 (Fairview, MT): 7.5% Have No Car](cars-per-household-59221.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59221>
+- [Cars per Household in ZIP Code 59254 (Plentywood, MT): 8.1% Have No Car](cars-per-household-59254.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59254>
+- [Cars per Household in ZIP Code 59263 (Scobey, MT): 2.6% Have No Car](cars-per-household-59263.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59263>
+- [Cars per Household in ZIP Code 59313 (Baker, MT): 6.6% Have No Car](cars-per-household-59313.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59313>
+- [Cars per Household in ZIP Code 59323 (Colstrip, MT): 4.2% Have No Car](cars-per-household-59323.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59323>
+- [Cars per Household in ZIP Code 59412 (Belt, MT): 5.0% Have No Car](cars-per-household-59412.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59412>
+- [Cars per Household in ZIP Code 59421 (Cascade, MT): 3.8% Have No Car](cars-per-household-59421.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59421>
+- [Cars per Household in ZIP Code 59436 (Fairfield, MT): 5.8% Have No Car](cars-per-household-59436.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59436>
+- [Cars per Household in ZIP Code 59442 (Fort Benton, MT): 1.3% Have No Car](cars-per-household-59442.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59442>
+- [Cars per Household in ZIP Code 59487 (Vaughn, MT): 2.0% Have No Car](cars-per-household-59487.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59487>
+- [Cars per Household in ZIP Code 59526 (Harlem, MT): 13.6% Have No Car](cars-per-household-59526.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59526>
+- [Cars per Household in ZIP Code 59639 (Lincoln, MT): 4.1% Have No Car](cars-per-household-59639.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59639>
+- [Cars per Household in ZIP Code 59645 (White Sulphur Springs, MT)](cars-per-household-59645.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59645>
+- [Cars per Household in ZIP Code 59716 (Big Sky, MT): 0.0% Have No Car](cars-per-household-59716.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59716>
+- [Cars per Household in ZIP Code 59749 (Sheridan, MT): 1.6% Have No Car](cars-per-household-59749.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59749>
+- [Cars per Household in ZIP Code 59758 (West Yellowstone, MT): 4.5% Have No Car](cars-per-household-59758.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59758>
+- [Cars per Household in ZIP Code 59820 (Alberton, MT): 1.2% Have No Car](cars-per-household-59820.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59820>
+- [Cars per Household in ZIP Code 59823 (Bonner, MT): 1.7% Have No Car](cars-per-household-59823.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59823>
+- [Cars per Household in ZIP Code 59824 (Charlo, MT): 2.9% Have No Car](cars-per-household-59824.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59824>
+- [Cars per Household in ZIP Code 59829 (Darby, MT): 2.1% Have No Car](cars-per-household-59829.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59829>
+- [Cars per Household in ZIP Code 59845 (Hot Springs, MT): 5.2% Have No Car](cars-per-household-59845.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59845>
+- [Cars per Household in ZIP Code 59846 (Huson, MT): 9.5% Have No Car](cars-per-household-59846.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59846>
+- [Cars per Household in ZIP Code 59858 (Philipsburg, MT): 6.8% Have No Car](cars-per-household-59858.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59858>
+- [Cars per Household in ZIP Code 59866 (Saint Regis, MT): 1.8% Have No Car](cars-per-household-59866.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59866>
+- [Cars per Household in ZIP Code 59868 (Seeley Lake, MT): 0.0% Have No Car](cars-per-household-59868.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59868>
+- [Cars per Household in ZIP Code 59874 (Trout Creek, MT): 0.0% Have No Car](cars-per-household-59874.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59874>
+- [Cars per Household in ZIP Code 59920 (Kila, MT): 0.0% Have No Car](cars-per-household-59920.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59920>
+- [Cars per Household in ZIP Code 59925 (Marion, MT): 5.6% Have No Car](cars-per-household-59925.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59925>
+- [Cars per Household in ZIP Code 59932 (Somers, MT): 0.0% Have No Car](cars-per-household-59932.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/59932>
+- [Cars per Household in ZIP Code 60002 (Antioch, IL): 3.2% Have No Car](cars-per-household-60002.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60002>
+- [Cars per Household in ZIP Code 60005 (Arlington Heights, IL): 6.0% Have No Car](cars-per-household-60005.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60005>
+- [Cars per Household in ZIP Code 60007 (Elk Grove Village, IL): 5.7% Have No Car](cars-per-household-60007.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60007>
+- [Cars per Household in ZIP Code 60008 (Rolling Meadows, IL): 4.6% Have No Car](cars-per-household-60008.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60008>
+- [Cars per Household in ZIP Code 60012 (Crystal Lake, IL): 1.5% Have No Car](cars-per-household-60012.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60012>
+- [Cars per Household in ZIP Code 60013 (Cary, IL): 2.4% Have No Car](cars-per-household-60013.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60013>
+- [Cars per Household in ZIP Code 60015 (Deerfield, IL): 5.8% Have No Car](cars-per-household-60015.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60015>
+- [Cars per Household in ZIP Code 60018 (Des Plaines, IL): 5.7% Have No Car](cars-per-household-60018.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60018>
+- [Cars per Household in ZIP Code 60020 (Fox Lake, IL): 5.6% Have No Car](cars-per-household-60020.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60020>
+- [Cars per Household in ZIP Code 60021 (Fox River Grove, IL): 7.9% Have No Car](cars-per-household-60021.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60021>
+- [Cars per Household in ZIP Code 60022 (Glencoe, IL): 0.6% Have No Car](cars-per-household-60022.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60022>
+- [Cars per Household in ZIP Code 60026 (Glenview, IL): 7.6% Have No Car](cars-per-household-60026.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60026>
+- [Cars per Household in ZIP Code 60030 (Grayslake, IL): 5.0% Have No Car](cars-per-household-60030.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60030>
+- [Cars per Household in ZIP Code 60031 (Gurnee, IL): 4.5% Have No Car](cars-per-household-60031.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60031>
+- [Cars per Household in ZIP Code 60033 (Harvard, IL): 3.6% Have No Car](cars-per-household-60033.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60033>
+- [Cars per Household in ZIP Code 60034 (Hebron, IL): 2.6% Have No Car](cars-per-household-60034.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60034>
+- [Cars per Household in ZIP Code 60035 (Highland Park, IL): 2.7% Have No Car](cars-per-household-60035.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60035>
+- [Cars per Household in ZIP Code 60040 (Highwood, IL): 1.7% Have No Car](cars-per-household-60040.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60040>
+- [Cars per Household in ZIP Code 60041 (Ingleside, IL): 0.9% Have No Car](cars-per-household-60041.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60041>
+- [Cars per Household in ZIP Code 60042 (Island Lake, IL): 1.6% Have No Car](cars-per-household-60042.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60042>
+- [Cars per Household in ZIP Code 60043 (Kenilworth, IL): 1.3% Have No Car](cars-per-household-60043.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60043>
+- [Cars per Household in ZIP Code 60044 (Lake Bluff, IL): 3.4% Have No Car](cars-per-household-60044.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60044>
+- [Cars per Household in ZIP Code 60045 (Lake Forest, IL): 3.3% Have No Car](cars-per-household-60045.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60045>
+- [Cars per Household in ZIP Code 60046 (Lake Villa, IL): 1.8% Have No Car](cars-per-household-60046.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60046>
+- [Cars per Household in ZIP Code 60048 (Libertyville, IL): 3.4% Have No Car](cars-per-household-60048.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60048>
+- [Cars per Household in ZIP Code 60050 (Mchenry, IL): 5.2% Have No Car](cars-per-household-60050.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60050>
+- [Cars per Household in ZIP Code 60051 (Mchenry, IL): 3.4% Have No Car](cars-per-household-60051.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60051>
+- [Cars per Household in ZIP Code 60053 (Morton Grove, IL): 5.7% Have No Car](cars-per-household-60053.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60053>
+- [Cars per Household in ZIP Code 60060 (Mundelein, IL): 1.5% Have No Car](cars-per-household-60060.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60060>
+- [Cars per Household in ZIP Code 60061 (Vernon Hills, IL): 5.6% Have No Car](cars-per-household-60061.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60061>
+- [Cars per Household in ZIP Code 60064 (North Chicago, IL): 15.9% Have No Car](cars-per-household-60064.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60064>
+- [Cars per Household in ZIP Code 60067 (Palatine, IL): 2.3% Have No Car](cars-per-household-60067.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60067>
+- [Cars per Household in ZIP Code 60068 (Park Ridge, IL): 4.6% Have No Car](cars-per-household-60068.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60068>
+- [Cars per Household in ZIP Code 60069 (Lincolnshire, IL): 8.7% Have No Car](cars-per-household-60069.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60069>
+- [Cars per Household in ZIP Code 60070 (Prospect Heights, IL): 7.6% Have No Car](cars-per-household-60070.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60070>
+- [Cars per Household in ZIP Code 60071 (Richmond, IL): 3.6% Have No Car](cars-per-household-60071.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60071>
+- [Cars per Household in ZIP Code 60074 (Palatine, IL): 6.3% Have No Car](cars-per-household-60074.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60074>
+- [Cars per Household in ZIP Code 60076 (Skokie, IL): 5.5% Have No Car](cars-per-household-60076.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60076>
+- [Cars per Household in ZIP Code 60077 (Skokie, IL): 9.1% Have No Car](cars-per-household-60077.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60077>
+- [Cars per Household in ZIP Code 60081 (Spring Grove, IL): 2.0% Have No Car](cars-per-household-60081.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60081>
+- [Cars per Household in ZIP Code 60083 (Wadsworth, IL): 1.4% Have No Car](cars-per-household-60083.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60083>
+- [Cars per Household in ZIP Code 60084 (Wauconda, IL): 3.1% Have No Car](cars-per-household-60084.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60084>
+- [Cars per Household in ZIP Code 60087 (Waukegan, IL): 6.1% Have No Car](cars-per-household-60087.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60087>
+- [Cars per Household in ZIP Code 60088 (Great Lakes, IL): 11.8% Have No Car](cars-per-household-60088.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60088>
+- [Cars per Household in ZIP Code 60090 (Wheeling, IL): 5.2% Have No Car](cars-per-household-60090.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60090>
+- [Cars per Household in ZIP Code 60091 (Wilmette, IL): 6.3% Have No Car](cars-per-household-60091.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60091>
+- [Cars per Household in ZIP Code 60093 (Winnetka, IL): 3.1% Have No Car](cars-per-household-60093.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60093>
+- [Cars per Household in ZIP Code 60096 (Winthrop Harbor, IL): 5.2% Have No Car](cars-per-household-60096.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60096>
+- [Cars per Household in ZIP Code 60097 (Wonder Lake, IL): 3.1% Have No Car](cars-per-household-60097.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60097>
+- [Cars per Household in ZIP Code 60098 (Woodstock, IL): 5.9% Have No Car](cars-per-household-60098.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60098>
+- [Cars per Household in ZIP Code 60099 (Zion, IL): 7.2% Have No Car](cars-per-household-60099.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60099>
+- [Cars per Household in ZIP Code 60101 (Addison, IL): 3.8% Have No Car](cars-per-household-60101.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60101>
+- [Cars per Household in ZIP Code 60102 (Algonquin, IL): 5.8% Have No Car](cars-per-household-60102.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60102>
+- [Cars per Household in ZIP Code 60104 (Bellwood, IL): 7.0% Have No Car](cars-per-household-60104.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60104>
+- [Cars per Household in ZIP Code 60106 (Bensenville, IL): 7.3% Have No Car](cars-per-household-60106.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60106>
+- [Cars per Household in ZIP Code 60108 (Bloomingdale, IL): 5.5% Have No Car](cars-per-household-60108.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60108>
+- [Cars per Household in ZIP Code 60110 (Carpentersville, IL): 3.5% Have No Car](cars-per-household-60110.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60110>
+- [Cars per Household in ZIP Code 60112 (Cortland, IL): 2.7% Have No Car](cars-per-household-60112.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60112>
+- [Cars per Household in ZIP Code 60118 (Dundee, IL): 3.6% Have No Car](cars-per-household-60118.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60118>
+- [Cars per Household in ZIP Code 60119 (Elburn, IL): 2.7% Have No Car](cars-per-household-60119.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60119>
+- [Cars per Household in ZIP Code 60124 (Elgin, IL): 1.5% Have No Car](cars-per-household-60124.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60124>
+- [Cars per Household in ZIP Code 60130 (Forest Park, IL): 11.7% Have No Car](cars-per-household-60130.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60130>
+- [Cars per Household in ZIP Code 60131 (Franklin Park, IL): 5.7% Have No Car](cars-per-household-60131.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60131>
+- [Cars per Household in ZIP Code 60133 (Hanover Park, IL): 5.9% Have No Car](cars-per-household-60133.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60133>
+- [Cars per Household in ZIP Code 60134 (Geneva, IL): 1.8% Have No Car](cars-per-household-60134.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60134>
+- [Cars per Household in ZIP Code 60135 (Genoa, IL): 1.0% Have No Car](cars-per-household-60135.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60135>
+- [Cars per Household in ZIP Code 60136 (Gilberts, IL): 1.6% Have No Car](cars-per-household-60136.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60136>
+- [Cars per Household in ZIP Code 60137 (Glen Ellyn, IL): 5.7% Have No Car](cars-per-household-60137.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60137>
+- [Cars per Household in ZIP Code 60139 (Glendale Heights, IL): 7.7% Have No Car](cars-per-household-60139.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60139>
+- [Cars per Household in ZIP Code 60140 (Hampshire, IL): 1.2% Have No Car](cars-per-household-60140.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60140>
+- [Cars per Household in ZIP Code 60142 (Huntley, IL): 4.1% Have No Car](cars-per-household-60142.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60142>
+- [Cars per Household in ZIP Code 60143 (Itasca, IL): 3.4% Have No Car](cars-per-household-60143.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60143>
+- [Cars per Household in ZIP Code 60145 (Kingston, IL): 0.9% Have No Car](cars-per-household-60145.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60145>
+- [Cars per Household in ZIP Code 60146 (Kirkland, IL): 1.0% Have No Car](cars-per-household-60146.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60146>
+- [Cars per Household in ZIP Code 60150 (Malta, IL): 8.0% Have No Car](cars-per-household-60150.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60150>
+- [Cars per Household in ZIP Code 60151 (Maple Park, IL): 2.7% Have No Car](cars-per-household-60151.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60151>
+- [Cars per Household in ZIP Code 60152 (Marengo, IL): 3.7% Have No Car](cars-per-household-60152.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60152>
+- [Cars per Household in ZIP Code 60153 (Maywood, IL): 10.3% Have No Car](cars-per-household-60153.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60153>
+- [Cars per Household in ZIP Code 60154 (Westchester, IL): 5.5% Have No Car](cars-per-household-60154.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60154>
+- [Cars per Household in ZIP Code 60155 (Broadview, IL): 6.3% Have No Car](cars-per-household-60155.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60155>
+- [Cars per Household in ZIP Code 60156 (Lake In The Hills, IL): 1.8% Have No Car](cars-per-household-60156.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60156>
+- [Cars per Household in ZIP Code 60157 (Medinah, IL): 0.0% Have No Car](cars-per-household-60157.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60157>
+- [Cars per Household in ZIP Code 60160 (Melrose Park, IL): 10.2% Have No Car](cars-per-household-60160.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60160>
+- [Cars per Household in ZIP Code 60162 (Hillside, IL): 16.9% Have No Car](cars-per-household-60162.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60162>
+- [Cars per Household in ZIP Code 60163 (Berkeley, IL): 7.7% Have No Car](cars-per-household-60163.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60163>
+- [Cars per Household in ZIP Code 60164 (Melrose Park, IL): 8.1% Have No Car](cars-per-household-60164.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60164>
+- [Cars per Household in ZIP Code 60165 (Stone Park, IL): 4.5% Have No Car](cars-per-household-60165.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60165>
+- [Cars per Household in ZIP Code 60169 (Hoffman Estates, IL): 6.4% Have No Car](cars-per-household-60169.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60169>
+- [Cars per Household in ZIP Code 60171 (River Grove, IL): 14.8% Have No Car](cars-per-household-60171.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60171>
+- [Cars per Household in ZIP Code 60172 (Roselle, IL): 5.2% Have No Car](cars-per-household-60172.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60172>
+- [Cars per Household in ZIP Code 60173 (Schaumburg, IL): 4.7% Have No Car](cars-per-household-60173.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60173>
+- [Cars per Household in ZIP Code 60174 (Saint Charles, IL): 2.7% Have No Car](cars-per-household-60174.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60174>
+- [Cars per Household in ZIP Code 60175 (Saint Charles, IL): 1.1% Have No Car](cars-per-household-60175.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60175>
+- [Cars per Household in ZIP Code 60176 (Schiller Park, IL): 5.6% Have No Car](cars-per-household-60176.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60176>
+- [Cars per Household in ZIP Code 60177 (South Elgin, IL): 8.1% Have No Car](cars-per-household-60177.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60177>
+- [Cars per Household in ZIP Code 60178 (Sycamore, IL): 4.4% Have No Car](cars-per-household-60178.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60178>
+- [Cars per Household in ZIP Code 60180 (Union, IL): 5.3% Have No Car](cars-per-household-60180.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60180>
+- [Cars per Household in ZIP Code 60181 (Villa Park, IL): 3.1% Have No Car](cars-per-household-60181.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60181>
+- [Cars per Household in ZIP Code 60184 (Wayne, IL): 1.3% Have No Car](cars-per-household-60184.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60184>
+- [Cars per Household in ZIP Code 60185 (West Chicago, IL): 5.2% Have No Car](cars-per-household-60185.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60185>
+- [Cars per Household in ZIP Code 60187 (Wheaton, IL): 4.8% Have No Car](cars-per-household-60187.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60187>
+- [Cars per Household in ZIP Code 60189 (Wheaton, IL): 5.1% Have No Car](cars-per-household-60189.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60189>
+- [Cars per Household in ZIP Code 60190 (Winfield, IL): 1.7% Have No Car](cars-per-household-60190.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60190>
+- [Cars per Household in ZIP Code 60191 (Wood Dale, IL): 3.1% Have No Car](cars-per-household-60191.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60191>
+- [Cars per Household in ZIP Code 60192 (Hoffman Estates, IL): 1.1% Have No Car](cars-per-household-60192.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60192>
+- [Cars per Household in ZIP Code 60194 (Schaumburg, IL): 7.8% Have No Car](cars-per-household-60194.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60194>
+- [Cars per Household in ZIP Code 60195 (Schaumburg, IL): 4.3% Have No Car](cars-per-household-60195.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60195>
+- [Cars per Household in ZIP Code 60202 (Evanston, IL): 13.6% Have No Car](cars-per-household-60202.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60202>
+- [Cars per Household in ZIP Code 60203 (Evanston, IL): 3.1% Have No Car](cars-per-household-60203.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60203>
+- [Cars per Household in ZIP Code 60301 (Oak Park, IL): 18.1% Have No Car](cars-per-household-60301.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60301>
+- [Cars per Household in ZIP Code 60302 (Oak Park, IL): 13.3% Have No Car](cars-per-household-60302.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60302>
+- [Cars per Household in ZIP Code 60304 (Oak Park, IL): 6.0% Have No Car](cars-per-household-60304.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60304>
+- [Cars per Household in ZIP Code 60305 (River Forest, IL): 5.1% Have No Car](cars-per-household-60305.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60305>
+- [Cars per Household in ZIP Code 60401 (Beecher, IL): 3.0% Have No Car](cars-per-household-60401.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60401>
+- [Cars per Household in ZIP Code 60403 (Crest Hill, IL): 6.4% Have No Car](cars-per-household-60403.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60403>
+- [Cars per Household in ZIP Code 60404 (Shorewood, IL): 3.5% Have No Car](cars-per-household-60404.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60404>
+- [Cars per Household in ZIP Code 60406 (Blue Island, IL): 16.2% Have No Car](cars-per-household-60406.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60406>
+- [Cars per Household in ZIP Code 60407 (Braceville, IL): 3.2% Have No Car](cars-per-household-60407.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60407>
+- [Cars per Household in ZIP Code 60408 (Braidwood, IL): 6.0% Have No Car](cars-per-household-60408.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60408>
+- [Cars per Household in ZIP Code 60409 (Calumet City, IL): 15.6% Have No Car](cars-per-household-60409.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60409>
+- [Cars per Household in ZIP Code 60410 (Channahon, IL): 1.6% Have No Car](cars-per-household-60410.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60410>
+- [Cars per Household in ZIP Code 60415 (Chicago Ridge, IL): 10.4% Have No Car](cars-per-household-60415.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60415>
+- [Cars per Household in ZIP Code 60416 (Coal City, IL): 2.0% Have No Car](cars-per-household-60416.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60416>
+- [Cars per Household in ZIP Code 60417 (Crete, IL): 4.4% Have No Car](cars-per-household-60417.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60417>
+- [Cars per Household in ZIP Code 60418 (Crestwood, IL): 9.3% Have No Car](cars-per-household-60418.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60418>
+- [Cars per Household in ZIP Code 60419 (Dolton, IL): 13.6% Have No Car](cars-per-household-60419.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60419>
+- [Cars per Household in ZIP Code 60420 (Dwight, IL): 9.6% Have No Car](cars-per-household-60420.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60420>
+- [Cars per Household in ZIP Code 60421 (Elwood, IL): 3.4% Have No Car](cars-per-household-60421.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60421>
+- [Cars per Household in ZIP Code 60422 (Flossmoor, IL): 0.4% Have No Car](cars-per-household-60422.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60422>
+- [Cars per Household in ZIP Code 60423 (Frankfort, IL): 3.1% Have No Car](cars-per-household-60423.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60423>
+- [Cars per Household in ZIP Code 60424 (Gardner, IL): 3.7% Have No Car](cars-per-household-60424.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60424>
+- [Cars per Household in ZIP Code 60425 (Glenwood, IL): 6.3% Have No Car](cars-per-household-60425.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60425>
+- [Cars per Household in ZIP Code 60426 (Harvey, IL): 21.5% Have No Car](cars-per-household-60426.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60426>
+- [Cars per Household in ZIP Code 60428 (Markham, IL): 7.2% Have No Car](cars-per-household-60428.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60428>
+- [Cars per Household in ZIP Code 60429 (Hazel Crest, IL): 13.2% Have No Car](cars-per-household-60429.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60429>
+- [Cars per Household in ZIP Code 60430 (Homewood, IL): 5.8% Have No Car](cars-per-household-60430.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60430>
+- [Cars per Household in ZIP Code 60431 (Joliet, IL): 2.8% Have No Car](cars-per-household-60431.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60431>
+- [Cars per Household in ZIP Code 60432 (Joliet, IL): 7.1% Have No Car](cars-per-household-60432.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60432>
+- [Cars per Household in ZIP Code 60433 (Joliet, IL): 6.8% Have No Car](cars-per-household-60433.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60433>
+- [Cars per Household in ZIP Code 60436 (Joliet, IL): 9.6% Have No Car](cars-per-household-60436.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60436>
+- [Cars per Household in ZIP Code 60438 (Lansing, IL): 6.3% Have No Car](cars-per-household-60438.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60438>
+- [Cars per Household in ZIP Code 60439 (Lemont, IL): 4.9% Have No Car](cars-per-household-60439.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60439>
+- [Cars per Household in ZIP Code 60441 (Lockport, IL): 2.6% Have No Car](cars-per-household-60441.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60441>
+- [Cars per Household in ZIP Code 60442 (Manhattan, IL): 2.1% Have No Car](cars-per-household-60442.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60442>
+- [Cars per Household in ZIP Code 60443 (Matteson, IL): 7.6% Have No Car](cars-per-household-60443.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60443>
+- [Cars per Household in ZIP Code 60444 (Mazon, IL): 7.7% Have No Car](cars-per-household-60444.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60444>
+- [Cars per Household in ZIP Code 60445 (Midlothian, IL): 4.0% Have No Car](cars-per-household-60445.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60445>
+- [Cars per Household in ZIP Code 60447 (Minooka, IL): 2.2% Have No Car](cars-per-household-60447.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60447>
+- [Cars per Household in ZIP Code 60448 (Mokena, IL): 4.2% Have No Car](cars-per-household-60448.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60448>
+- [Cars per Household in ZIP Code 60449 (Monee, IL): 1.2% Have No Car](cars-per-household-60449.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60449>
+- [Cars per Household in ZIP Code 60450 (Morris, IL): 5.9% Have No Car](cars-per-household-60450.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60450>
+- [Cars per Household in ZIP Code 60451 (New Lenox, IL): 2.8% Have No Car](cars-per-household-60451.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60451>
+- [Cars per Household in ZIP Code 60452 (Oak Forest, IL): 4.2% Have No Car](cars-per-household-60452.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60452>
+- [Cars per Household in ZIP Code 60455 (Bridgeview, IL): 8.7% Have No Car](cars-per-household-60455.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60455>
+- [Cars per Household in ZIP Code 60456 (Hometown, IL): 2.5% Have No Car](cars-per-household-60456.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60456>
+- [Cars per Household in ZIP Code 60457 (Hickory Hills, IL): 5.2% Have No Car](cars-per-household-60457.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60457>
+- [Cars per Household in ZIP Code 60458 (Justice, IL): 10.8% Have No Car](cars-per-household-60458.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60458>
+- [Cars per Household in ZIP Code 60459 (Burbank, IL): 5.8% Have No Car](cars-per-household-60459.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60459>
+- [Cars per Household in ZIP Code 60460 (Odell, IL): 0.0% Have No Car](cars-per-household-60460.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60460>
+- [Cars per Household in ZIP Code 60461 (Olympia Fields, IL): 8.8% Have No Car](cars-per-household-60461.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60461>
+- [Cars per Household in ZIP Code 60463 (Palos Heights, IL): 6.0% Have No Car](cars-per-household-60463.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60463>
+- [Cars per Household in ZIP Code 60464 (Palos Park, IL): 4.7% Have No Car](cars-per-household-60464.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60464>
+- [Cars per Household in ZIP Code 60465 (Palos Hills, IL): 6.0% Have No Car](cars-per-household-60465.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60465>
+- [Cars per Household in ZIP Code 60466 (Park Forest, IL): 5.6% Have No Car](cars-per-household-60466.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60466>
+- [Cars per Household in ZIP Code 60467 (Orland Park, IL): 5.4% Have No Car](cars-per-household-60467.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60467>
+- [Cars per Household in ZIP Code 60468 (Peotone, IL): 3.1% Have No Car](cars-per-household-60468.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60468>
+- [Cars per Household in ZIP Code 60469 (Posen, IL): 2.4% Have No Car](cars-per-household-60469.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60469>
+- [Cars per Household in ZIP Code 60471 (Richton Park, IL): 10.0% Have No Car](cars-per-household-60471.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60471>
+- [Cars per Household in ZIP Code 60472 (Robbins, IL): 15.8% Have No Car](cars-per-household-60472.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60472>
+- [Cars per Household in ZIP Code 60473 (South Holland, IL): 3.3% Have No Car](cars-per-household-60473.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60473>
+- [Cars per Household in ZIP Code 60475 (Steger, IL): 6.3% Have No Car](cars-per-household-60475.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60475>
+- [Cars per Household in ZIP Code 60476 (Thornton, IL): 3.3% Have No Car](cars-per-household-60476.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60476>
+- [Cars per Household in ZIP Code 60477 (Tinley Park, IL): 3.9% Have No Car](cars-per-household-60477.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60477>
+- [Cars per Household in ZIP Code 60478 (Country Club Hills, IL)](cars-per-household-60478.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60478>
+- [Cars per Household in ZIP Code 60480 (Willow Springs, IL): 3.5% Have No Car](cars-per-household-60480.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60480>
+- [Cars per Household in ZIP Code 60481 (Wilmington, IL): 5.6% Have No Car](cars-per-household-60481.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60481>
+- [Cars per Household in ZIP Code 60482 (Worth, IL): 8.2% Have No Car](cars-per-household-60482.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60482>
+- [Cars per Household in ZIP Code 60484 (University Park, IL): 5.3% Have No Car](cars-per-household-60484.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60484>
+- [Cars per Household in ZIP Code 60487 (Tinley Park, IL): 2.0% Have No Car](cars-per-household-60487.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60487>
+- [Cars per Household in ZIP Code 60490 (Bolingbrook, IL): 0.9% Have No Car](cars-per-household-60490.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60490>
+- [Cars per Household in ZIP Code 60491 (Homer Glen, IL): 2.2% Have No Car](cars-per-household-60491.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60491>
+- [Cars per Household in ZIP Code 60501 (Summit Argo, IL): 8.4% Have No Car](cars-per-household-60501.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60501>
+- [Cars per Household in ZIP Code 60502 (Aurora, IL): 2.0% Have No Car](cars-per-household-60502.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60502>
+- [Cars per Household in ZIP Code 60503 (Aurora, IL): 2.9% Have No Car](cars-per-household-60503.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60503>
+- [Cars per Household in ZIP Code 60510 (Batavia, IL): 5.6% Have No Car](cars-per-household-60510.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60510>
+- [Cars per Household in ZIP Code 60511 (Big Rock, IL): 0.5% Have No Car](cars-per-household-60511.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60511>
+- [Cars per Household in ZIP Code 60513 (Brookfield, IL): 4.4% Have No Car](cars-per-household-60513.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60513>
+- [Cars per Household in ZIP Code 60514 (Clarendon Hills, IL): 2.7% Have No Car](cars-per-household-60514.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60514>
+- [Cars per Household in ZIP Code 60515 (Downers Grove, IL): 6.6% Have No Car](cars-per-household-60515.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60515>
+- [Cars per Household in ZIP Code 60516 (Downers Grove, IL): 3.0% Have No Car](cars-per-household-60516.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60516>
+- [Cars per Household in ZIP Code 60517 (Woodridge, IL): 4.2% Have No Car](cars-per-household-60517.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60517>
+- [Cars per Household in ZIP Code 60518 (Earlville, IL): 4.6% Have No Car](cars-per-household-60518.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60518>
+- [Cars per Household in ZIP Code 60520 (Hinckley, IL): 4.1% Have No Car](cars-per-household-60520.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60520>
+- [Cars per Household in ZIP Code 60521 (Hinsdale, IL): 2.1% Have No Car](cars-per-household-60521.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60521>
+- [Cars per Household in ZIP Code 60523 (Oak Brook, IL): 6.8% Have No Car](cars-per-household-60523.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60523>
+- [Cars per Household in ZIP Code 60525 (La Grange, IL): 3.4% Have No Car](cars-per-household-60525.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60525>
+- [Cars per Household in ZIP Code 60526 (La Grange Park, IL): 8.3% Have No Car](cars-per-household-60526.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60526>
+- [Cars per Household in ZIP Code 60527 (Willowbrook, IL): 7.4% Have No Car](cars-per-household-60527.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60527>
+- [Cars per Household in ZIP Code 60531 (Leland, IL): 6.5% Have No Car](cars-per-household-60531.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60531>
+- [Cars per Household in ZIP Code 60532 (Lisle, IL): 4.8% Have No Car](cars-per-household-60532.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60532>
+- [Cars per Household in ZIP Code 60534 (Lyons, IL): 8.9% Have No Car](cars-per-household-60534.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60534>
+- [Cars per Household in ZIP Code 60538 (Montgomery, IL): 1.0% Have No Car](cars-per-household-60538.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60538>
+- [Cars per Household in ZIP Code 60541 (Newark, IL): 3.0% Have No Car](cars-per-household-60541.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60541>
+- [Cars per Household in ZIP Code 60542 (North Aurora, IL): 5.7% Have No Car](cars-per-household-60542.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60542>
+- [Cars per Household in ZIP Code 60544 (Plainfield, IL): 4.4% Have No Car](cars-per-household-60544.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60544>
+- [Cars per Household in ZIP Code 60545 (Plano, IL): 0.6% Have No Car](cars-per-household-60545.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60545>
+- [Cars per Household in ZIP Code 60546 (Riverside, IL): 8.4% Have No Car](cars-per-household-60546.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60546>
+- [Cars per Household in ZIP Code 60548 (Sandwich, IL): 5.2% Have No Car](cars-per-household-60548.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60548>
+- [Cars per Household in ZIP Code 60551 (Sheridan, IL): 3.1% Have No Car](cars-per-household-60551.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60551>
+- [Cars per Household in ZIP Code 60552 (Somonauk, IL): 4.9% Have No Car](cars-per-household-60552.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60552>
+- [Cars per Household in ZIP Code 60554 (Sugar Grove, IL): 2.0% Have No Car](cars-per-household-60554.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60554>
+- [Cars per Household in ZIP Code 60555 (Warrenville, IL): 3.5% Have No Car](cars-per-household-60555.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60555>
+- [Cars per Household in ZIP Code 60556 (Waterman, IL): 1.4% Have No Car](cars-per-household-60556.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60556>
+- [Cars per Household in ZIP Code 60558 (Western Springs, IL): 2.3% Have No Car](cars-per-household-60558.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60558>
+- [Cars per Household in ZIP Code 60559 (Westmont, IL): 4.8% Have No Car](cars-per-household-60559.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60559>
+- [Cars per Household in ZIP Code 60560 (Yorkville, IL): 4.1% Have No Car](cars-per-household-60560.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60560>
+- [Cars per Household in ZIP Code 60561 (Darien, IL): 3.6% Have No Car](cars-per-household-60561.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60561>
+- [Cars per Household in ZIP Code 60585 (Plainfield, IL): 1.2% Have No Car](cars-per-household-60585.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60585>
+- [Cars per Household in ZIP Code 60601 (Chicago, IL): 45.4% Have No Car](cars-per-household-60601.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60601>
+- [Cars per Household in ZIP Code 60602 (Chicago, IL): 55.2% Have No Car](cars-per-household-60602.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60602>
+- [Cars per Household in ZIP Code 60603 (Chicago, IL): 36.7% Have No Car](cars-per-household-60603.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60603>
+- [Cars per Household in ZIP Code 60605 (Chicago, IL): 39.1% Have No Car](cars-per-household-60605.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60605>
+- [Cars per Household in ZIP Code 60606 (Chicago, IL): 54.9% Have No Car](cars-per-household-60606.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60606>
+- [Cars per Household in ZIP Code 60607 (Chicago, IL): 30.1% Have No Car](cars-per-household-60607.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60607>
+- [Cars per Household in ZIP Code 60611 (Chicago, IL): 46.2% Have No Car](cars-per-household-60611.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60611>
+- [Cars per Household in ZIP Code 60612 (Chicago, IL): 33.7% Have No Car](cars-per-household-60612.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60612>
+- [Cars per Household in ZIP Code 60621 (Chicago, IL): 41.7% Have No Car](cars-per-household-60621.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60621>
+- [Cars per Household in ZIP Code 60624 (Chicago, IL): 33.6% Have No Car](cars-per-household-60624.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60624>
+- [Cars per Household in ZIP Code 60631 (Chicago, IL): 8.5% Have No Car](cars-per-household-60631.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60631>
+- [Cars per Household in ZIP Code 60633 (Chicago, IL): 9.1% Have No Car](cars-per-household-60633.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60633>
+- [Cars per Household in ZIP Code 60636 (Chicago, IL): 27.8% Have No Car](cars-per-household-60636.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60636>
+- [Cars per Household in ZIP Code 60642 (Chicago, IL): 27.9% Have No Car](cars-per-household-60642.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60642>
+- [Cars per Household in ZIP Code 60646 (Chicago, IL): 7.3% Have No Car](cars-per-household-60646.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60646>
+- [Cars per Household in ZIP Code 60653 (Chicago, IL): 37.6% Have No Car](cars-per-household-60653.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60653>
+- [Cars per Household in ZIP Code 60654 (Chicago, IL): 45.4% Have No Car](cars-per-household-60654.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60654>
+- [Cars per Household in ZIP Code 60655 (Chicago, IL): 4.2% Have No Car](cars-per-household-60655.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60655>
+- [Cars per Household in ZIP Code 60656 (Chicago, IL): 6.3% Have No Car](cars-per-household-60656.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60656>
+- [Cars per Household in ZIP Code 60661 (Chicago, IL): 40.7% Have No Car](cars-per-household-60661.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60661>
+- [Cars per Household in ZIP Code 60706 (Harwood Heights, IL): 10.0% Have No Car](cars-per-household-60706.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60706>
+- [Cars per Household in ZIP Code 60712 (Lincolnwood, IL): 7.2% Have No Car](cars-per-household-60712.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60712>
+- [Cars per Household in ZIP Code 60714 (Niles, IL): 13.8% Have No Car](cars-per-household-60714.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60714>
+- [Cars per Household in ZIP Code 60803 (Alsip, IL): 6.7% Have No Car](cars-per-household-60803.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60803>
+- [Cars per Household in ZIP Code 60805 (Evergreen Park, IL): 3.2% Have No Car](cars-per-household-60805.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60805>
+- [Cars per Household in ZIP Code 60827 (Riverdale, IL): 21.9% Have No Car](cars-per-household-60827.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60827>
+- [Cars per Household in ZIP Code 60901 (Kankakee, IL): 11.1% Have No Car](cars-per-household-60901.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60901>
+- [Cars per Household in ZIP Code 60911 (Ashkum, IL): 5.0% Have No Car](cars-per-household-60911.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60911>
+- [Cars per Household in ZIP Code 60913 (Bonfield, IL): 0.6% Have No Car](cars-per-household-60913.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60913>
+- [Cars per Household in ZIP Code 60914 (Bourbonnais, IL): 3.7% Have No Car](cars-per-household-60914.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60914>
+- [Cars per Household in ZIP Code 60915 (Bradley, IL): 8.4% Have No Car](cars-per-household-60915.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60915>
+- [Cars per Household in ZIP Code 60921 (Chatsworth, IL): 5.8% Have No Car](cars-per-household-60921.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60921>
+- [Cars per Household in ZIP Code 60922 (Chebanse, IL): 4.5% Have No Car](cars-per-household-60922.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60922>
+- [Cars per Household in ZIP Code 60924 (Cissna Park, IL): 6.4% Have No Car](cars-per-household-60924.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60924>
+- [Cars per Household in ZIP Code 60927 (Clifton, IL): 4.0% Have No Car](cars-per-household-60927.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60927>
+- [Cars per Household in ZIP Code 60936 (Gibson City, IL): 17.1% Have No Car](cars-per-household-60936.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60936>
+- [Cars per Household in ZIP Code 60938 (Gilman, IL): 3.8% Have No Car](cars-per-household-60938.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60938>
+- [Cars per Household in ZIP Code 60940 (Grant Park, IL): 4.5% Have No Car](cars-per-household-60940.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60940>
+- [Cars per Household in ZIP Code 60941 (Herscher, IL): 3.4% Have No Car](cars-per-household-60941.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60941>
+- [Cars per Household in ZIP Code 60942 (Hoopeston, IL): 8.7% Have No Car](cars-per-household-60942.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60942>
+- [Cars per Household in ZIP Code 60948 (Loda, IL): 1.3% Have No Car](cars-per-household-60948.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60948>
+- [Cars per Household in ZIP Code 60950 (Manteno, IL): 4.0% Have No Car](cars-per-household-60950.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60950>
+- [Cars per Household in ZIP Code 60953 (Milford, IL): 4.3% Have No Car](cars-per-household-60953.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60953>
+- [Cars per Household in ZIP Code 60954 (Momence, IL): 4.9% Have No Car](cars-per-household-60954.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60954>
+- [Cars per Household in ZIP Code 60955 (Onarga, IL): 2.4% Have No Car](cars-per-household-60955.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60955>
+- [Cars per Household in ZIP Code 60957 (Paxton, IL): 5.8% Have No Car](cars-per-household-60957.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60957>
+- [Cars per Household in ZIP Code 60958 (Pembroke Township, IL): 9.2% Have No Car](cars-per-household-60958.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60958>
+- [Cars per Household in ZIP Code 60963 (Rossville, IL): 4.7% Have No Car](cars-per-household-60963.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60963>
+- [Cars per Household in ZIP Code 60964 (Saint Anne, IL): 4.0% Have No Car](cars-per-household-60964.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60964>
+- [Cars per Household in ZIP Code 60966 (Sheldon, IL): 8.3% Have No Car](cars-per-household-60966.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60966>
+- [Cars per Household in ZIP Code 60970 (Watseka, IL): 5.6% Have No Car](cars-per-household-60970.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/60970>
+- [Cars per Household in ZIP Code 61001 (Apple River, IL): 2.5% Have No Car](cars-per-household-61001.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61001>
+- [Cars per Household in ZIP Code 61006 (Ashton, IL): 2.8% Have No Car](cars-per-household-61006.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61006>
+- [Cars per Household in ZIP Code 61008 (Belvidere, IL): 5.4% Have No Car](cars-per-household-61008.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61008>
+- [Cars per Household in ZIP Code 61010 (Byron, IL): 5.0% Have No Car](cars-per-household-61010.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61010>
+- [Cars per Household in ZIP Code 61011 (Caledonia, IL): 1.4% Have No Car](cars-per-household-61011.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61011>
+- [Cars per Household in ZIP Code 61012 (Capron, IL): 2.5% Have No Car](cars-per-household-61012.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61012>
+- [Cars per Household in ZIP Code 61016 (Cherry Valley, IL): 0.0% Have No Car](cars-per-household-61016.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61016>
+- [Cars per Household in ZIP Code 61019 (Davis, IL): 1.5% Have No Car](cars-per-household-61019.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61019>
+- [Cars per Household in ZIP Code 61020 (Davis Junction, IL): 0.0% Have No Car](cars-per-household-61020.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61020>
+- [Cars per Household in ZIP Code 61021 (Dixon, IL): 7.6% Have No Car](cars-per-household-61021.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61021>
+- [Cars per Household in ZIP Code 61024 (Durand, IL): 8.5% Have No Car](cars-per-household-61024.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61024>
+- [Cars per Household in ZIP Code 61025 (East Dubuque, IL): 9.6% Have No Car](cars-per-household-61025.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61025>
+- [Cars per Household in ZIP Code 61028 (Elizabeth, IL): 6.0% Have No Car](cars-per-household-61028.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61028>
+- [Cars per Household in ZIP Code 61030 (Forreston, IL): 4.6% Have No Car](cars-per-household-61030.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61030>
+- [Cars per Household in ZIP Code 61031 (Franklin Grove, IL): 5.3% Have No Car](cars-per-household-61031.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61031>
+- [Cars per Household in ZIP Code 61032 (Freeport, IL): 9.6% Have No Car](cars-per-household-61032.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61032>
+- [Cars per Household in ZIP Code 61036 (Galena, IL): 8.9% Have No Car](cars-per-household-61036.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61036>
+- [Cars per Household in ZIP Code 61041 (Hanover, IL): 3.6% Have No Car](cars-per-household-61041.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61041>
+- [Cars per Household in ZIP Code 61046 (Lanark, IL): 2.4% Have No Car](cars-per-household-61046.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61046>
+- [Cars per Household in ZIP Code 61047 (Leaf River, IL): 6.0% Have No Car](cars-per-household-61047.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61047>
+- [Cars per Household in ZIP Code 61048 (Lena, IL): 3.9% Have No Car](cars-per-household-61048.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61048>
+- [Cars per Household in ZIP Code 61051 (Milledgeville, IL): 2.3% Have No Car](cars-per-household-61051.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61051>
+- [Cars per Household in ZIP Code 61053 (Mount Carroll, IL): 1.9% Have No Car](cars-per-household-61053.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61053>
+- [Cars per Household in ZIP Code 61054 (Mount Morris, IL): 16.1% Have No Car](cars-per-household-61054.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61054>
+- [Cars per Household in ZIP Code 61060 (Orangeville, IL): 11.4% Have No Car](cars-per-household-61060.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61060>
+- [Cars per Household in ZIP Code 61061 (Oregon, IL): 7.0% Have No Car](cars-per-household-61061.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61061>
+- [Cars per Household in ZIP Code 61062 (Pearl City, IL): 2.0% Have No Car](cars-per-household-61062.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61062>
+- [Cars per Household in ZIP Code 61063 (Pecatonica, IL): 3.1% Have No Car](cars-per-household-61063.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61063>
+- [Cars per Household in ZIP Code 61064 (Polo, IL): 3.1% Have No Car](cars-per-household-61064.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61064>
+- [Cars per Household in ZIP Code 61065 (Poplar Grove, IL): 1.8% Have No Car](cars-per-household-61065.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61065>
+- [Cars per Household in ZIP Code 61068 (Rochelle, IL): 6.0% Have No Car](cars-per-household-61068.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61068>
+- [Cars per Household in ZIP Code 61071 (Rock Falls, IL): 8.5% Have No Car](cars-per-household-61071.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61071>
+- [Cars per Household in ZIP Code 61072 (Rockton, IL): 0.7% Have No Car](cars-per-household-61072.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61072>
+- [Cars per Household in ZIP Code 61073 (Roscoe, IL): 3.0% Have No Car](cars-per-household-61073.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61073>
+- [Cars per Household in ZIP Code 61074 (Savanna, IL): 5.9% Have No Car](cars-per-household-61074.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61074>
+- [Cars per Household in ZIP Code 61078 (Shannon, IL): 2.8% Have No Car](cars-per-household-61078.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61078>
+- [Cars per Household in ZIP Code 61080 (South Beloit, IL): 2.7% Have No Car](cars-per-household-61080.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61080>
+- [Cars per Household in ZIP Code 61081 (Sterling, IL): 7.3% Have No Car](cars-per-household-61081.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61081>
+- [Cars per Household in ZIP Code 61084 (Stillman Valley, IL): 0.0% Have No Car](cars-per-household-61084.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61084>
+- [Cars per Household in ZIP Code 61085 (Stockton, IL): 6.8% Have No Car](cars-per-household-61085.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61085>
+- [Cars per Household in ZIP Code 61087 (Warren, IL): 3.9% Have No Car](cars-per-household-61087.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61087>
+- [Cars per Household in ZIP Code 61088 (Winnebago, IL): 1.5% Have No Car](cars-per-household-61088.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61088>
+- [Cars per Household in ZIP Code 61101 (Rockford, IL): 12.6% Have No Car](cars-per-household-61101.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61101>
+- [Cars per Household in ZIP Code 61102 (Rockford, IL): 11.1% Have No Car](cars-per-household-61102.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61102>
+- [Cars per Household in ZIP Code 61103 (Rockford, IL): 15.0% Have No Car](cars-per-household-61103.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61103>
+- [Cars per Household in ZIP Code 61104 (Rockford, IL): 20.7% Have No Car](cars-per-household-61104.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61104>
+- [Cars per Household in ZIP Code 61107 (Rockford, IL): 8.0% Have No Car](cars-per-household-61107.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61107>
+- [Cars per Household in ZIP Code 61108 (Rockford, IL): 9.9% Have No Car](cars-per-household-61108.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61108>
+- [Cars per Household in ZIP Code 61109 (Rockford, IL): 9.1% Have No Car](cars-per-household-61109.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61109>
+- [Cars per Household in ZIP Code 61111 (Loves Park, IL): 6.2% Have No Car](cars-per-household-61111.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61111>
+- [Cars per Household in ZIP Code 61114 (Rockford, IL): 6.3% Have No Car](cars-per-household-61114.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61114>
+- [Cars per Household in ZIP Code 61115 (Machesney Park, IL): 4.0% Have No Car](cars-per-household-61115.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61115>
+- [Cars per Household in ZIP Code 61201 (Rock Island, IL): 11.9% Have No Car](cars-per-household-61201.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61201>
+- [Cars per Household in ZIP Code 61231 (Aledo, IL): 2.0% Have No Car](cars-per-household-61231.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61231>
+- [Cars per Household in ZIP Code 61232 (Andalusia, IL): 1.4% Have No Car](cars-per-household-61232.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61232>
+- [Cars per Household in ZIP Code 61235 (Atkinson, IL): 3.6% Have No Car](cars-per-household-61235.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61235>
+- [Cars per Household in ZIP Code 61238 (Cambridge, IL): 1.3% Have No Car](cars-per-household-61238.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61238>
+- [Cars per Household in ZIP Code 61240 (Coal Valley, IL): 1.1% Have No Car](cars-per-household-61240.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61240>
+- [Cars per Household in ZIP Code 61241 (Colona, IL): 2.4% Have No Car](cars-per-household-61241.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61241>
+- [Cars per Household in ZIP Code 61244 (East Moline, IL): 11.3% Have No Car](cars-per-household-61244.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61244>
+- [Cars per Household in ZIP Code 61250 (Erie, IL): 1.2% Have No Car](cars-per-household-61250.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61250>
+- [Cars per Household in ZIP Code 61252 (Fulton, IL): 1.3% Have No Car](cars-per-household-61252.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61252>
+- [Cars per Household in ZIP Code 61254 (Geneseo, IL): 5.7% Have No Car](cars-per-household-61254.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61254>
+- [Cars per Household in ZIP Code 61256 (Hampton, IL): 5.0% Have No Car](cars-per-household-61256.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61256>
+- [Cars per Household in ZIP Code 61264 (Milan, IL): 4.9% Have No Car](cars-per-household-61264.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61264>
+- [Cars per Household in ZIP Code 61270 (Morrison, IL): 3.4% Have No Car](cars-per-household-61270.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61270>
+- [Cars per Household in ZIP Code 61272 (New Boston, IL): 0.2% Have No Car](cars-per-household-61272.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61272>
+- [Cars per Household in ZIP Code 61273 (Orion, IL): 3.6% Have No Car](cars-per-household-61273.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61273>
+- [Cars per Household in ZIP Code 61275 (Port Byron, IL): 4.1% Have No Car](cars-per-household-61275.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61275>
+- [Cars per Household in ZIP Code 61277 (Prophetstown, IL): 6.7% Have No Car](cars-per-household-61277.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61277>
+- [Cars per Household in ZIP Code 61281 (Sherrard, IL): 4.7% Have No Car](cars-per-household-61281.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61281>
+- [Cars per Household in ZIP Code 61282 (Silvis, IL): 9.4% Have No Car](cars-per-household-61282.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61282>
+- [Cars per Household in ZIP Code 61284 (Taylor Ridge, IL): 4.4% Have No Car](cars-per-household-61284.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61284>
+- [Cars per Household in ZIP Code 61285 (Thomson, IL): 2.0% Have No Car](cars-per-household-61285.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61285>
+- [Cars per Household in ZIP Code 61301 (La Salle, IL): 9.3% Have No Car](cars-per-household-61301.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61301>
+- [Cars per Household in ZIP Code 61310 (Amboy, IL): 6.0% Have No Car](cars-per-household-61310.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61310>
+- [Cars per Household in ZIP Code 61319 (Cornell, IL): 9.3% Have No Car](cars-per-household-61319.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61319>
+- [Cars per Household in ZIP Code 61322 (Depue, IL): 8.0% Have No Car](cars-per-household-61322.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61322>
+- [Cars per Household in ZIP Code 61326 (Granville, IL): 2.3% Have No Car](cars-per-household-61326.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61326>
+- [Cars per Household in ZIP Code 61327 (Hennepin, IL): 3.1% Have No Car](cars-per-household-61327.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61327>
+- [Cars per Household in ZIP Code 61329 (Ladd, IL): 2.1% Have No Car](cars-per-household-61329.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61329>
+- [Cars per Household in ZIP Code 61341 (Marseilles, IL): 6.6% Have No Car](cars-per-household-61341.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61341>
+- [Cars per Household in ZIP Code 61342 (Mendota, IL): 8.7% Have No Car](cars-per-household-61342.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61342>
+- [Cars per Household in ZIP Code 61348 (Oglesby, IL): 3.8% Have No Car](cars-per-household-61348.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61348>
+- [Cars per Household in ZIP Code 61350 (Ottawa, IL): 6.2% Have No Car](cars-per-household-61350.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61350>
+- [Cars per Household in ZIP Code 61354 (Peru, IL): 8.2% Have No Car](cars-per-household-61354.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61354>
+- [Cars per Household in ZIP Code 61356 (Princeton, IL): 9.2% Have No Car](cars-per-household-61356.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61356>
+- [Cars per Household in ZIP Code 61360 (Seneca, IL): 1.4% Have No Car](cars-per-household-61360.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61360>
+- [Cars per Household in ZIP Code 61361 (Sheffield, IL): 0.5% Have No Car](cars-per-household-61361.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61361>
+- [Cars per Household in ZIP Code 61362 (Spring Valley, IL): 8.0% Have No Car](cars-per-household-61362.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61362>
+- [Cars per Household in ZIP Code 61364 (Streator, IL): 5.0% Have No Car](cars-per-household-61364.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61364>
+- [Cars per Household in ZIP Code 61368 (Tiskilwa, IL): 8.0% Have No Car](cars-per-household-61368.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61368>
+- [Cars per Household in ZIP Code 61369 (Toluca, IL): 0.6% Have No Car](cars-per-household-61369.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61369>
+- [Cars per Household in ZIP Code 61373 (Utica, IL): 3.1% Have No Car](cars-per-household-61373.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61373>
+- [Cars per Household in ZIP Code 61376 (Walnut, IL): 3.6% Have No Car](cars-per-household-61376.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61376>
+- [Cars per Household in ZIP Code 61377 (Wenona, IL): 1.4% Have No Car](cars-per-household-61377.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61377>
+- [Cars per Household in ZIP Code 61379 (Wyanet, IL): 10.0% Have No Car](cars-per-household-61379.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61379>
+- [Cars per Household in ZIP Code 61401 (Galesburg, IL): 11.8% Have No Car](cars-per-household-61401.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61401>
+- [Cars per Household in ZIP Code 61410 (Abingdon, IL): 2.6% Have No Car](cars-per-household-61410.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61410>
+- [Cars per Household in ZIP Code 61412 (Alexis, IL): 4.7% Have No Car](cars-per-household-61412.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61412>
+- [Cars per Household in ZIP Code 61415 (Avon, IL): 2.6% Have No Car](cars-per-household-61415.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61415>
+- [Cars per Household in ZIP Code 61422 (Bushnell, IL): 5.6% Have No Car](cars-per-household-61422.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61422>
+- [Cars per Household in ZIP Code 61427 (Cuba, IL): 5.7% Have No Car](cars-per-household-61427.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61427>
+- [Cars per Household in ZIP Code 61428 (Dahinda, IL): 4.4% Have No Car](cars-per-household-61428.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61428>
+- [Cars per Household in ZIP Code 61434 (Galva, IL): 8.0% Have No Car](cars-per-household-61434.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61434>
+- [Cars per Household in ZIP Code 61443 (Kewanee, IL): 12.7% Have No Car](cars-per-household-61443.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61443>
+- [Cars per Household in ZIP Code 61448 (Knoxville, IL): 4.0% Have No Car](cars-per-household-61448.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61448>
+- [Cars per Household in ZIP Code 61450 (La Harpe, IL): 9.7% Have No Car](cars-per-household-61450.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61450>
+- [Cars per Household in ZIP Code 61455 (Macomb, IL): 11.3% Have No Car](cars-per-household-61455.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61455>
+- [Cars per Household in ZIP Code 61462 (Monmouth, IL): 9.2% Have No Car](cars-per-household-61462.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61462>
+- [Cars per Household in ZIP Code 61465 (New Windsor, IL): 1.3% Have No Car](cars-per-household-61465.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61465>
+- [Cars per Household in ZIP Code 61469 (Oquawka, IL): 4.5% Have No Car](cars-per-household-61469.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61469>
+- [Cars per Household in ZIP Code 61473 (Roseville, IL): 0.5% Have No Car](cars-per-household-61473.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61473>
+- [Cars per Household in ZIP Code 61480 (Stronghurst, IL): 6.0% Have No Car](cars-per-household-61480.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61480>
+- [Cars per Household in ZIP Code 61483 (Toulon, IL): 2.5% Have No Car](cars-per-household-61483.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61483>
+- [Cars per Household in ZIP Code 61486 (Viola, IL): 0.7% Have No Car](cars-per-household-61486.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61486>
+- [Cars per Household in ZIP Code 61490 (Woodhull, IL): 3.1% Have No Car](cars-per-household-61490.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61490>
+- [Cars per Household in ZIP Code 61491 (Wyoming, IL): 1.0% Have No Car](cars-per-household-61491.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61491>
+- [Cars per Household in ZIP Code 61501 (Astoria, IL): 4.2% Have No Car](cars-per-household-61501.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61501>
+- [Cars per Household in ZIP Code 61517 (Brimfield, IL): 3.1% Have No Car](cars-per-household-61517.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61517>
+- [Cars per Household in ZIP Code 61520 (Canton, IL): 5.7% Have No Car](cars-per-household-61520.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61520>
+- [Cars per Household in ZIP Code 61523 (Chillicothe, IL): 3.6% Have No Car](cars-per-household-61523.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61523>
+- [Cars per Household in ZIP Code 61525 (Dunlap, IL): 1.7% Have No Car](cars-per-household-61525.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61525>
+- [Cars per Household in ZIP Code 61528 (Edwards, IL): 2.0% Have No Car](cars-per-household-61528.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61528>
+- [Cars per Household in ZIP Code 61529 (Elmwood, IL): 7.6% Have No Car](cars-per-household-61529.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61529>
+- [Cars per Household in ZIP Code 61530 (Eureka, IL): 5.4% Have No Car](cars-per-household-61530.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61530>
+- [Cars per Household in ZIP Code 61531 (Farmington, IL): 3.8% Have No Car](cars-per-household-61531.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61531>
+- [Cars per Household in ZIP Code 61533 (Glasford, IL): 3.2% Have No Car](cars-per-household-61533.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61533>
+- [Cars per Household in ZIP Code 61534 (Green Valley, IL): 1.6% Have No Car](cars-per-household-61534.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61534>
+- [Cars per Household in ZIP Code 61535 (Groveland, IL): 3.1% Have No Car](cars-per-household-61535.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61535>
+- [Cars per Household in ZIP Code 61536 (Hanna City, IL): 1.9% Have No Car](cars-per-household-61536.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61536>
+- [Cars per Household in ZIP Code 61537 (Henry, IL): 9.2% Have No Car](cars-per-household-61537.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61537>
+- [Cars per Household in ZIP Code 61540 (Lacon, IL): 3.4% Have No Car](cars-per-household-61540.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61540>
+- [Cars per Household in ZIP Code 61542 (Lewistown, IL): 7.2% Have No Car](cars-per-household-61542.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61542>
+- [Cars per Household in ZIP Code 61546 (Manito, IL): 3.5% Have No Car](cars-per-household-61546.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61546>
+- [Cars per Household in ZIP Code 61547 (Mapleton, IL): 1.1% Have No Car](cars-per-household-61547.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61547>
+- [Cars per Household in ZIP Code 61548 (Metamora, IL): 1.9% Have No Car](cars-per-household-61548.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61548>
+- [Cars per Household in ZIP Code 61550 (Morton, IL): 4.6% Have No Car](cars-per-household-61550.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61550>
+- [Cars per Household in ZIP Code 61559 (Princeville, IL): 4.0% Have No Car](cars-per-household-61559.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61559>
+- [Cars per Household in ZIP Code 61561 (Roanoke, IL): 2.1% Have No Car](cars-per-household-61561.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61561>
+- [Cars per Household in ZIP Code 61565 (Sparland, IL): 1.7% Have No Car](cars-per-household-61565.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61565>
+- [Cars per Household in ZIP Code 61568 (Tremont, IL): 2.7% Have No Car](cars-per-household-61568.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61568>
+- [Cars per Household in ZIP Code 61570 (Washburn, IL): 4.2% Have No Car](cars-per-household-61570.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61570>
+- [Cars per Household in ZIP Code 61571 (Washington, IL): 5.2% Have No Car](cars-per-household-61571.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61571>
+- [Cars per Household in ZIP Code 61602 (Peoria, IL): 27.5% Have No Car](cars-per-household-61602.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61602>
+- [Cars per Household in ZIP Code 61603 (Peoria, IL): 9.7% Have No Car](cars-per-household-61603.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61603>
+- [Cars per Household in ZIP Code 61604 (Peoria, IL): 11.5% Have No Car](cars-per-household-61604.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61604>
+- [Cars per Household in ZIP Code 61605 (Peoria, IL): 20.9% Have No Car](cars-per-household-61605.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61605>
+- [Cars per Household in ZIP Code 61606 (Peoria, IL): 23.5% Have No Car](cars-per-household-61606.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61606>
+- [Cars per Household in ZIP Code 61607 (Peoria, IL): 3.4% Have No Car](cars-per-household-61607.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61607>
+- [Cars per Household in ZIP Code 61610 (Creve Coeur, IL): 2.5% Have No Car](cars-per-household-61610.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61610>
+- [Cars per Household in ZIP Code 61611 (East Peoria, IL): 4.6% Have No Car](cars-per-household-61611.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61611>
+- [Cars per Household in ZIP Code 61614 (Peoria, IL): 4.1% Have No Car](cars-per-household-61614.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61614>
+- [Cars per Household in ZIP Code 61615 (Peoria, IL): 5.7% Have No Car](cars-per-household-61615.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61615>
+- [Cars per Household in ZIP Code 61616 (Peoria Heights, IL): 9.4% Have No Car](cars-per-household-61616.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61616>
+- [Cars per Household in ZIP Code 61701 (Bloomington, IL): 10.4% Have No Car](cars-per-household-61701.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61701>
+- [Cars per Household in ZIP Code 61704 (Bloomington, IL): 4.8% Have No Car](cars-per-household-61704.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61704>
+- [Cars per Household in ZIP Code 61705 (Bloomington, IL): 2.9% Have No Car](cars-per-household-61705.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61705>
+- [Cars per Household in ZIP Code 61723 (Atlanta, IL): 1.8% Have No Car](cars-per-household-61723.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61723>
+- [Cars per Household in ZIP Code 61725 (Carlock, IL): 1.3% Have No Car](cars-per-household-61725.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61725>
+- [Cars per Household in ZIP Code 61726 (Chenoa, IL): 1.5% Have No Car](cars-per-household-61726.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61726>
+- [Cars per Household in ZIP Code 61727 (Clinton, IL): 5.3% Have No Car](cars-per-household-61727.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61727>
+- [Cars per Household in ZIP Code 61732 (Danvers, IL): 1.8% Have No Car](cars-per-household-61732.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61732>
+- [Cars per Household in ZIP Code 61734 (Delavan, IL): 4.8% Have No Car](cars-per-household-61734.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61734>
+- [Cars per Household in ZIP Code 61736 (Downs, IL): 2.9% Have No Car](cars-per-household-61736.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61736>
+- [Cars per Household in ZIP Code 61738 (El Paso, IL): 6.5% Have No Car](cars-per-household-61738.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61738>
+- [Cars per Household in ZIP Code 61739 (Fairbury, IL): 4.5% Have No Car](cars-per-household-61739.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61739>
+- [Cars per Household in ZIP Code 61740 (Flanagan, IL): 0.7% Have No Car](cars-per-household-61740.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61740>
+- [Cars per Household in ZIP Code 61741 (Forrest, IL): 0.5% Have No Car](cars-per-household-61741.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61741>
+- [Cars per Household in ZIP Code 61742 (Goodfield, IL): 1.1% Have No Car](cars-per-household-61742.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61742>
+- [Cars per Household in ZIP Code 61744 (Gridley, IL): 2.3% Have No Car](cars-per-household-61744.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61744>
+- [Cars per Household in ZIP Code 61745 (Heyworth, IL): 1.9% Have No Car](cars-per-household-61745.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61745>
+- [Cars per Household in ZIP Code 61747 (Hopedale, IL): 4.7% Have No Car](cars-per-household-61747.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61747>
+- [Cars per Household in ZIP Code 61748 (Hudson, IL): 2.0% Have No Car](cars-per-household-61748.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61748>
+- [Cars per Household in ZIP Code 61752 (Le Roy, IL): 4.5% Have No Car](cars-per-household-61752.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61752>
+- [Cars per Household in ZIP Code 61753 (Lexington, IL): 3.0% Have No Car](cars-per-household-61753.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61753>
+- [Cars per Household in ZIP Code 61755 (Mackinaw, IL): 3.8% Have No Car](cars-per-household-61755.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61755>
+- [Cars per Household in ZIP Code 61756 (Maroa, IL): 2.8% Have No Car](cars-per-household-61756.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61756>
+- [Cars per Household in ZIP Code 61759 (Minier, IL): 1.9% Have No Car](cars-per-household-61759.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61759>
+- [Cars per Household in ZIP Code 61760 (Minonk, IL): 1.5% Have No Car](cars-per-household-61760.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61760>
+- [Cars per Household in ZIP Code 61764 (Pontiac, IL): 7.2% Have No Car](cars-per-household-61764.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61764>
+- [Cars per Household in ZIP Code 61776 (Towanda, IL): 0.6% Have No Car](cars-per-household-61776.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61776>
+- [Cars per Household in ZIP Code 61801 (Urbana, IL): 22.9% Have No Car](cars-per-household-61801.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61801>
+- [Cars per Household in ZIP Code 61802 (Urbana, IL): 12.3% Have No Car](cars-per-household-61802.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61802>
+- [Cars per Household in ZIP Code 61813 (Bement, IL): 3.0% Have No Car](cars-per-household-61813.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61813>
+- [Cars per Household in ZIP Code 61817 (Catlin, IL): 5.6% Have No Car](cars-per-household-61817.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61817>
+- [Cars per Household in ZIP Code 61818 (Cerro Gordo, IL): 1.5% Have No Car](cars-per-household-61818.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61818>
+- [Cars per Household in ZIP Code 61821 (Champaign, IL): 6.5% Have No Car](cars-per-household-61821.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61821>
+- [Cars per Household in ZIP Code 61822 (Champaign, IL): 4.0% Have No Car](cars-per-household-61822.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61822>
+- [Cars per Household in ZIP Code 61832 (Danville, IL): 14.2% Have No Car](cars-per-household-61832.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61832>
+- [Cars per Household in ZIP Code 61833 (Tilton, IL): 4.2% Have No Car](cars-per-household-61833.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61833>
+- [Cars per Household in ZIP Code 61834 (Danville, IL): 5.2% Have No Car](cars-per-household-61834.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61834>
+- [Cars per Household in ZIP Code 61842 (Farmer City, IL): 1.1% Have No Car](cars-per-household-61842.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61842>
+- [Cars per Household in ZIP Code 61843 (Fisher, IL): 0.0% Have No Car](cars-per-household-61843.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61843>
+- [Cars per Household in ZIP Code 61846 (Georgetown, IL): 2.9% Have No Car](cars-per-household-61846.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61846>
+- [Cars per Household in ZIP Code 61849 (Homer, IL): 2.1% Have No Car](cars-per-household-61849.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61849>
+- [Cars per Household in ZIP Code 61853 (Mahomet, IL): 3.7% Have No Car](cars-per-household-61853.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61853>
+- [Cars per Household in ZIP Code 61854 (Mansfield, IL): 0.5% Have No Car](cars-per-household-61854.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61854>
+- [Cars per Household in ZIP Code 61856 (Monticello, IL): 1.9% Have No Car](cars-per-household-61856.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61856>
+- [Cars per Household in ZIP Code 61858 (Oakwood, IL): 2.4% Have No Car](cars-per-household-61858.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61858>
+- [Cars per Household in ZIP Code 61864 (Philo, IL): 0.0% Have No Car](cars-per-household-61864.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61864>
+- [Cars per Household in ZIP Code 61866 (Rantoul, IL): 6.5% Have No Car](cars-per-household-61866.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61866>
+- [Cars per Household in ZIP Code 61873 (Saint Joseph, IL): 1.9% Have No Car](cars-per-household-61873.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61873>
+- [Cars per Household in ZIP Code 61874 (Savoy, IL): 6.7% Have No Car](cars-per-household-61874.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61874>
+- [Cars per Household in ZIP Code 61878 (Thomasboro, IL): 4.4% Have No Car](cars-per-household-61878.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61878>
+- [Cars per Household in ZIP Code 61880 (Tolono, IL): 0.0% Have No Car](cars-per-household-61880.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61880>
+- [Cars per Household in ZIP Code 61883 (Westville, IL): 3.9% Have No Car](cars-per-household-61883.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61883>
+- [Cars per Household in ZIP Code 61910 (Arcola, IL): 18.2% Have No Car](cars-per-household-61910.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61910>
+- [Cars per Household in ZIP Code 61911 (Arthur, IL): 35.1% Have No Car](cars-per-household-61911.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61911>
+- [Cars per Household in ZIP Code 61912 (Ashmore, IL): 4.0% Have No Car](cars-per-household-61912.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61912>
+- [Cars per Household in ZIP Code 61913 (Atwood, IL): 3.1% Have No Car](cars-per-household-61913.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61913>
+- [Cars per Household in ZIP Code 61914 (Bethany, IL): 4.6% Have No Car](cars-per-household-61914.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61914>
+- [Cars per Household in ZIP Code 61920 (Charleston, IL): 8.9% Have No Car](cars-per-household-61920.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61920>
+- [Cars per Household in ZIP Code 61924 (Chrisman, IL): 3.2% Have No Car](cars-per-household-61924.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61924>
+- [Cars per Household in ZIP Code 61931 (Humboldt, IL): 0.4% Have No Car](cars-per-household-61931.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61931>
+- [Cars per Household in ZIP Code 61937 (Lovington, IL): 8.2% Have No Car](cars-per-household-61937.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61937>
+- [Cars per Household in ZIP Code 61938 (Mattoon, IL): 9.3% Have No Car](cars-per-household-61938.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61938>
+- [Cars per Household in ZIP Code 61942 (Newman, IL): 2.8% Have No Car](cars-per-household-61942.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61942>
+- [Cars per Household in ZIP Code 61943 (Oakland, IL): 11.2% Have No Car](cars-per-household-61943.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61943>
+- [Cars per Household in ZIP Code 61944 (Paris, IL): 9.4% Have No Car](cars-per-household-61944.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61944>
+- [Cars per Household in ZIP Code 61951 (Sullivan, IL): 11.4% Have No Car](cars-per-household-61951.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61951>
+- [Cars per Household in ZIP Code 61953 (Tuscola, IL): 6.3% Have No Car](cars-per-household-61953.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61953>
+- [Cars per Household in ZIP Code 61956 (Villa Grove, IL): 5.6% Have No Car](cars-per-household-61956.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61956>
+- [Cars per Household in ZIP Code 61957 (Windsor, IL): 4.9% Have No Car](cars-per-household-61957.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/61957>
+- [Cars per Household in ZIP Code 62001 (Alhambra, IL): 2.8% Have No Car](cars-per-household-62001.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62001>
+- [Cars per Household in ZIP Code 62002 (Alton, IL): 9.4% Have No Car](cars-per-household-62002.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62002>
+- [Cars per Household in ZIP Code 62009 (Benld, IL): 6.3% Have No Car](cars-per-household-62009.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62009>
+- [Cars per Household in ZIP Code 62010 (Bethalto, IL): 3.1% Have No Car](cars-per-household-62010.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62010>
+- [Cars per Household in ZIP Code 62012 (Brighton, IL): 2.4% Have No Car](cars-per-household-62012.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62012>
+- [Cars per Household in ZIP Code 62014 (Bunker Hill, IL): 0.8% Have No Car](cars-per-household-62014.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62014>
+- [Cars per Household in ZIP Code 62016 (Carrollton, IL): 2.8% Have No Car](cars-per-household-62016.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62016>
+- [Cars per Household in ZIP Code 62018 (Cottage Hills, IL): 6.4% Have No Car](cars-per-household-62018.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62018>
+- [Cars per Household in ZIP Code 62024 (East Alton, IL): 6.5% Have No Car](cars-per-household-62024.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62024>
+- [Cars per Household in ZIP Code 62025 (Edwardsville, IL): 3.1% Have No Car](cars-per-household-62025.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62025>
+- [Cars per Household in ZIP Code 62033 (Gillespie, IL): 3.8% Have No Car](cars-per-household-62033.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62033>
+- [Cars per Household in ZIP Code 62034 (Glen Carbon, IL): 4.6% Have No Car](cars-per-household-62034.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62034>
+- [Cars per Household in ZIP Code 62035 (Godfrey, IL): 5.1% Have No Car](cars-per-household-62035.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62035>
+- [Cars per Household in ZIP Code 62037 (Grafton, IL): 2.5% Have No Car](cars-per-household-62037.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62037>
+- [Cars per Household in ZIP Code 62044 (Greenfield, IL): 3.3% Have No Car](cars-per-household-62044.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62044>
+- [Cars per Household in ZIP Code 62048 (Hartford, IL): 3.0% Have No Car](cars-per-household-62048.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62048>
+- [Cars per Household in ZIP Code 62049 (Hillsboro, IL): 5.9% Have No Car](cars-per-household-62049.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62049>
+- [Cars per Household in ZIP Code 62052 (Jerseyville, IL): 5.0% Have No Car](cars-per-household-62052.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62052>
+- [Cars per Household in ZIP Code 62056 (Litchfield, IL): 7.7% Have No Car](cars-per-household-62056.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62056>
+- [Cars per Household in ZIP Code 62060 (Madison, IL): 11.9% Have No Car](cars-per-household-62060.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62060>
+- [Cars per Household in ZIP Code 62061 (Marine, IL): 0.0% Have No Car](cars-per-household-62061.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62061>
+- [Cars per Household in ZIP Code 62062 (Maryville, IL): 0.6% Have No Car](cars-per-household-62062.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62062>
+- [Cars per Household in ZIP Code 62067 (Moro, IL): 3.5% Have No Car](cars-per-household-62067.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62067>
+- [Cars per Household in ZIP Code 62069 (Mount Olive, IL): 8.2% Have No Car](cars-per-household-62069.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62069>
+- [Cars per Household in ZIP Code 62075 (Nokomis, IL): 8.3% Have No Car](cars-per-household-62075.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62075>
+- [Cars per Household in ZIP Code 62080 (Ramsey, IL): 6.2% Have No Car](cars-per-household-62080.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62080>
+- [Cars per Household in ZIP Code 62082 (Roodhouse, IL): 2.4% Have No Car](cars-per-household-62082.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62082>
+- [Cars per Household in ZIP Code 62084 (Roxana, IL): 1.7% Have No Car](cars-per-household-62084.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62084>
+- [Cars per Household in ZIP Code 62087 (South Roxana, IL): 3.6% Have No Car](cars-per-household-62087.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62087>
+- [Cars per Household in ZIP Code 62088 (Staunton, IL): 4.3% Have No Car](cars-per-household-62088.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62088>
+- [Cars per Household in ZIP Code 62092 (White Hall, IL): 11.9% Have No Car](cars-per-household-62092.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62092>
+- [Cars per Household in ZIP Code 62095 (Wood River, IL): 7.3% Have No Car](cars-per-household-62095.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62095>
+- [Cars per Household in ZIP Code 62097 (Worden, IL): 0.5% Have No Car](cars-per-household-62097.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62097>
+- [Cars per Household in ZIP Code 62201 (East Saint Louis, IL): 16.9% Have No Car](cars-per-household-62201.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62201>
+- [Cars per Household in ZIP Code 62203 (East Saint Louis, IL): 11.2% Have No Car](cars-per-household-62203.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62203>
+- [Cars per Household in ZIP Code 62204 (East Saint Louis, IL): 18.9% Have No Car](cars-per-household-62204.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62204>
+- [Cars per Household in ZIP Code 62205 (East Saint Louis, IL): 26.4% Have No Car](cars-per-household-62205.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62205>
+- [Cars per Household in ZIP Code 62206 (East Saint Louis, IL): 16.9% Have No Car](cars-per-household-62206.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62206>
+- [Cars per Household in ZIP Code 62207 (East Saint Louis, IL): 22.1% Have No Car](cars-per-household-62207.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62207>
+- [Cars per Household in ZIP Code 62208 (Fairview Heights, IL): 5.2% Have No Car](cars-per-household-62208.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62208>
+- [Cars per Household in ZIP Code 62215 (Albers, IL): 3.6% Have No Car](cars-per-household-62215.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62215>
+- [Cars per Household in ZIP Code 62216 (Aviston, IL): 1.1% Have No Car](cars-per-household-62216.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62216>
+- [Cars per Household in ZIP Code 62218 (Bartelso, IL): 1.0% Have No Car](cars-per-household-62218.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62218>
+- [Cars per Household in ZIP Code 62220 (Belleville, IL): 6.0% Have No Car](cars-per-household-62220.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62220>
+- [Cars per Household in ZIP Code 62221 (Belleville, IL): 5.4% Have No Car](cars-per-household-62221.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62221>
+- [Cars per Household in ZIP Code 62223 (Belleville, IL): 5.9% Have No Car](cars-per-household-62223.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62223>
+- [Cars per Household in ZIP Code 62225 (Scott Air Force Base, IL)](cars-per-household-62225.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62225>
+- [Cars per Household in ZIP Code 62226 (Belleville, IL): 7.7% Have No Car](cars-per-household-62226.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62226>
+- [Cars per Household in ZIP Code 62230 (Breese, IL): 4.1% Have No Car](cars-per-household-62230.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62230>
+- [Cars per Household in ZIP Code 62231 (Carlyle, IL): 1.8% Have No Car](cars-per-household-62231.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62231>
+- [Cars per Household in ZIP Code 62232 (Caseyville, IL): 5.2% Have No Car](cars-per-household-62232.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62232>
+- [Cars per Household in ZIP Code 62233 (Chester, IL): 7.2% Have No Car](cars-per-household-62233.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62233>
+- [Cars per Household in ZIP Code 62234 (Collinsville, IL): 5.0% Have No Car](cars-per-household-62234.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62234>
+- [Cars per Household in ZIP Code 62236 (Columbia, IL): 4.8% Have No Car](cars-per-household-62236.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62236>
+- [Cars per Household in ZIP Code 62237 (Coulterville, IL): 4.1% Have No Car](cars-per-household-62237.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62237>
+- [Cars per Household in ZIP Code 62239 (Dupo, IL): 7.4% Have No Car](cars-per-household-62239.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62239>
+- [Cars per Household in ZIP Code 62240 (East Carondelet, IL): 4.7% Have No Car](cars-per-household-62240.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62240>
+- [Cars per Household in ZIP Code 62242 (Evansville, IL): 5.8% Have No Car](cars-per-household-62242.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62242>
+- [Cars per Household in ZIP Code 62243 (Freeburg, IL): 1.6% Have No Car](cars-per-household-62243.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62243>
+- [Cars per Household in ZIP Code 62245 (Germantown, IL): 1.9% Have No Car](cars-per-household-62245.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62245>
+- [Cars per Household in ZIP Code 62246 (Greenville, IL): 6.7% Have No Car](cars-per-household-62246.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62246>
+- [Cars per Household in ZIP Code 62249 (Highland, IL): 4.9% Have No Car](cars-per-household-62249.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62249>
+- [Cars per Household in ZIP Code 62254 (Lebanon, IL): 9.2% Have No Car](cars-per-household-62254.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62254>
+- [Cars per Household in ZIP Code 62257 (Marissa, IL): 7.2% Have No Car](cars-per-household-62257.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62257>
+- [Cars per Household in ZIP Code 62258 (Mascoutah, IL): 3.2% Have No Car](cars-per-household-62258.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62258>
+- [Cars per Household in ZIP Code 62260 (Millstadt, IL): 4.1% Have No Car](cars-per-household-62260.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62260>
+- [Cars per Household in ZIP Code 62262 (Mulberry Grove, IL): 8.9% Have No Car](cars-per-household-62262.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62262>
+- [Cars per Household in ZIP Code 62263 (Nashville, IL): 1.5% Have No Car](cars-per-household-62263.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62263>
+- [Cars per Household in ZIP Code 62264 (New Athens, IL): 2.4% Have No Car](cars-per-household-62264.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62264>
+- [Cars per Household in ZIP Code 62265 (New Baden, IL): 0.2% Have No Car](cars-per-household-62265.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62265>
+- [Cars per Household in ZIP Code 62269 (O Fallon, IL): 5.7% Have No Car](cars-per-household-62269.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62269>
+- [Cars per Household in ZIP Code 62271 (Okawville, IL): 0.7% Have No Car](cars-per-household-62271.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62271>
+- [Cars per Household in ZIP Code 62272 (Percy, IL): 2.8% Have No Car](cars-per-household-62272.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62272>
+- [Cars per Household in ZIP Code 62274 (Pinckneyville, IL): 3.0% Have No Car](cars-per-household-62274.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62274>
+- [Cars per Household in ZIP Code 62275 (Pocahontas, IL): 5.8% Have No Car](cars-per-household-62275.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62275>
+- [Cars per Household in ZIP Code 62278 (Red Bud, IL): 3.8% Have No Car](cars-per-household-62278.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62278>
+- [Cars per Household in ZIP Code 62281 (Saint Jacob, IL): 0.3% Have No Car](cars-per-household-62281.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62281>
+- [Cars per Household in ZIP Code 62285 (Smithton, IL): 1.1% Have No Car](cars-per-household-62285.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62285>
+- [Cars per Household in ZIP Code 62286 (Sparta, IL): 12.3% Have No Car](cars-per-household-62286.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62286>
+- [Cars per Household in ZIP Code 62288 (Steeleville, IL): 1.9% Have No Car](cars-per-household-62288.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62288>
+- [Cars per Household in ZIP Code 62293 (Trenton, IL): 4.0% Have No Car](cars-per-household-62293.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62293>
+- [Cars per Household in ZIP Code 62294 (Troy, IL): 3.3% Have No Car](cars-per-household-62294.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62294>
+- [Cars per Household in ZIP Code 62295 (Valmeyer, IL): 2.0% Have No Car](cars-per-household-62295.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62295>
+- [Cars per Household in ZIP Code 62298 (Waterloo, IL): 3.9% Have No Car](cars-per-household-62298.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62298>
+- [Cars per Household in ZIP Code 62301 (Quincy, IL): 11.9% Have No Car](cars-per-household-62301.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62301>
+- [Cars per Household in ZIP Code 62305 (Quincy, IL): 3.1% Have No Car](cars-per-household-62305.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62305>
+- [Cars per Household in ZIP Code 62312 (Barry, IL): 1.5% Have No Car](cars-per-household-62312.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62312>
+- [Cars per Household in ZIP Code 62320 (Camp Point, IL): 7.7% Have No Car](cars-per-household-62320.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62320>
+- [Cars per Household in ZIP Code 62321 (Carthage, IL): 5.1% Have No Car](cars-per-household-62321.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62321>
+- [Cars per Household in ZIP Code 62326 (Colchester, IL): 9.3% Have No Car](cars-per-household-62326.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62326>
+- [Cars per Household in ZIP Code 62330 (Dallas City, IL): 3.7% Have No Car](cars-per-household-62330.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62330>
+- [Cars per Household in ZIP Code 62340 (Griggsville, IL): 4.5% Have No Car](cars-per-household-62340.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62340>
+- [Cars per Household in ZIP Code 62341 (Hamilton, IL): 7.0% Have No Car](cars-per-household-62341.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62341>
+- [Cars per Household in ZIP Code 62347 (Liberty, IL): 0.0% Have No Car](cars-per-household-62347.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62347>
+- [Cars per Household in ZIP Code 62351 (Mendon, IL): 1.4% Have No Car](cars-per-household-62351.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62351>
+- [Cars per Household in ZIP Code 62353 (Mount Sterling, IL): 10.8% Have No Car](cars-per-household-62353.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62353>
+- [Cars per Household in ZIP Code 62354 (Nauvoo, IL): 6.6% Have No Car](cars-per-household-62354.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62354>
+- [Cars per Household in ZIP Code 62360 (Payson, IL): 0.0% Have No Car](cars-per-household-62360.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62360>
+- [Cars per Household in ZIP Code 62363 (Pittsfield, IL): 3.1% Have No Car](cars-per-household-62363.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62363>
+- [Cars per Household in ZIP Code 62367 (Plymouth, IL): 5.5% Have No Car](cars-per-household-62367.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62367>
+- [Cars per Household in ZIP Code 62376 (Ursa, IL): 2.1% Have No Car](cars-per-household-62376.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62376>
+- [Cars per Household in ZIP Code 62379 (Warsaw, IL): 3.0% Have No Car](cars-per-household-62379.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62379>
+- [Cars per Household in ZIP Code 62401 (Effingham, IL): 6.7% Have No Car](cars-per-household-62401.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62401>
+- [Cars per Household in ZIP Code 62411 (Altamont, IL): 4.4% Have No Car](cars-per-household-62411.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62411>
+- [Cars per Household in ZIP Code 62414 (Beecher City, IL): 5.6% Have No Car](cars-per-household-62414.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62414>
+- [Cars per Household in ZIP Code 62417 (Bridgeport, IL): 8.0% Have No Car](cars-per-household-62417.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62417>
+- [Cars per Household in ZIP Code 62418 (Brownstown, IL): 7.7% Have No Car](cars-per-household-62418.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62418>
+- [Cars per Household in ZIP Code 62420 (Casey, IL): 5.9% Have No Car](cars-per-household-62420.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62420>
+- [Cars per Household in ZIP Code 62424 (Dieterich, IL): 5.1% Have No Car](cars-per-household-62424.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62424>
+- [Cars per Household in ZIP Code 62427 (Flat Rock, IL): 5.1% Have No Car](cars-per-household-62427.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62427>
+- [Cars per Household in ZIP Code 62428 (Greenup, IL): 2.7% Have No Car](cars-per-household-62428.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62428>
+- [Cars per Household in ZIP Code 62439 (Lawrenceville, IL): 7.1% Have No Car](cars-per-household-62439.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62439>
+- [Cars per Household in ZIP Code 62441 (Marshall, IL): 5.6% Have No Car](cars-per-household-62441.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62441>
+- [Cars per Household in ZIP Code 62442 (Martinsville, IL): 6.3% Have No Car](cars-per-household-62442.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62442>
+- [Cars per Household in ZIP Code 62443 (Mason, IL): 0.0% Have No Car](cars-per-household-62443.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62443>
+- [Cars per Household in ZIP Code 62447 (Neoga, IL): 5.1% Have No Car](cars-per-household-62447.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62447>
+- [Cars per Household in ZIP Code 62448 (Newton, IL): 6.9% Have No Car](cars-per-household-62448.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62448>
+- [Cars per Household in ZIP Code 62449 (Oblong, IL): 2.5% Have No Car](cars-per-household-62449.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62449>
+- [Cars per Household in ZIP Code 62450 (Olney, IL): 10.2% Have No Car](cars-per-household-62450.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62450>
+- [Cars per Household in ZIP Code 62451 (Palestine, IL): 6.1% Have No Car](cars-per-household-62451.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62451>
+- [Cars per Household in ZIP Code 62454 (Robinson, IL): 6.4% Have No Car](cars-per-household-62454.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62454>
+- [Cars per Household in ZIP Code 62458 (Saint Elmo, IL): 1.5% Have No Car](cars-per-household-62458.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62458>
+- [Cars per Household in ZIP Code 62466 (Sumner, IL): 1.8% Have No Car](cars-per-household-62466.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62466>
+- [Cars per Household in ZIP Code 62467 (Teutopolis, IL): 3.9% Have No Car](cars-per-household-62467.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62467>
+- [Cars per Household in ZIP Code 62468 (Toledo, IL): 6.9% Have No Car](cars-per-household-62468.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62468>
+- [Cars per Household in ZIP Code 62471 (Vandalia, IL): 6.9% Have No Car](cars-per-household-62471.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62471>
+- [Cars per Household in ZIP Code 62473 (Watson, IL): 1.7% Have No Car](cars-per-household-62473.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62473>
+- [Cars per Household in ZIP Code 62476 (West Salem, IL): 3.9% Have No Car](cars-per-household-62476.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62476>
+- [Cars per Household in ZIP Code 62501 (Argenta, IL): 0.2% Have No Car](cars-per-household-62501.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62501>
+- [Cars per Household in ZIP Code 62510 (Assumption, IL): 5.2% Have No Car](cars-per-household-62510.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62510>
+- [Cars per Household in ZIP Code 62513 (Blue Mound, IL): 1.3% Have No Car](cars-per-household-62513.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62513>
+- [Cars per Household in ZIP Code 62520 (Dawson, IL): 0.0% Have No Car](cars-per-household-62520.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62520>
+- [Cars per Household in ZIP Code 62521 (Decatur, IL): 6.3% Have No Car](cars-per-household-62521.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62521>
+- [Cars per Household in ZIP Code 62522 (Decatur, IL): 12.3% Have No Car](cars-per-household-62522.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62522>
+- [Cars per Household in ZIP Code 62526 (Decatur, IL): 14.5% Have No Car](cars-per-household-62526.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62526>
+- [Cars per Household in ZIP Code 62530 (Divernon, IL): 4.9% Have No Car](cars-per-household-62530.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62530>
+- [Cars per Household in ZIP Code 62531 (Edinburg, IL): 2.1% Have No Car](cars-per-household-62531.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62531>
+- [Cars per Household in ZIP Code 62535 (Forsyth, IL): 3.7% Have No Car](cars-per-household-62535.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62535>
+- [Cars per Household in ZIP Code 62539 (Illiopolis, IL): 0.9% Have No Car](cars-per-household-62539.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62539>
+- [Cars per Household in ZIP Code 62540 (Kincaid, IL): 4.7% Have No Car](cars-per-household-62540.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62540>
+- [Cars per Household in ZIP Code 62544 (Macon, IL): 1.0% Have No Car](cars-per-household-62544.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62544>
+- [Cars per Household in ZIP Code 62546 (Morrisonville, IL): 3.4% Have No Car](cars-per-household-62546.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62546>
+- [Cars per Household in ZIP Code 62548 (Mount Pulaski, IL): 1.9% Have No Car](cars-per-household-62548.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62548>
+- [Cars per Household in ZIP Code 62549 (Mt Zion, IL): 4.9% Have No Car](cars-per-household-62549.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62549>
+- [Cars per Household in ZIP Code 62550 (Moweaqua, IL): 4.5% Have No Car](cars-per-household-62550.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62550>
+- [Cars per Household in ZIP Code 62554 (Oreana, IL): 3.3% Have No Car](cars-per-household-62554.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62554>
+- [Cars per Household in ZIP Code 62557 (Pana, IL): 12.2% Have No Car](cars-per-household-62557.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62557>
+- [Cars per Household in ZIP Code 62558 (Pawnee, IL): 1.8% Have No Car](cars-per-household-62558.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62558>
+- [Cars per Household in ZIP Code 62560 (Raymond, IL): 6.1% Have No Car](cars-per-household-62560.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62560>
+- [Cars per Household in ZIP Code 62561 (Riverton, IL): 0.1% Have No Car](cars-per-household-62561.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62561>
+- [Cars per Household in ZIP Code 62563 (Rochester, IL): 2.0% Have No Car](cars-per-household-62563.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62563>
+- [Cars per Household in ZIP Code 62565 (Shelbyville, IL): 7.9% Have No Car](cars-per-household-62565.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62565>
+- [Cars per Household in ZIP Code 62568 (Taylorville, IL): 5.7% Have No Car](cars-per-household-62568.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62568>
+- [Cars per Household in ZIP Code 62571 (Tower Hill, IL): 0.8% Have No Car](cars-per-household-62571.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62571>
+- [Cars per Household in ZIP Code 62612 (Ashland, IL): 3.8% Have No Car](cars-per-household-62612.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62612>
+- [Cars per Household in ZIP Code 62613 (Athens, IL): 2.4% Have No Car](cars-per-household-62613.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62613>
+- [Cars per Household in ZIP Code 62615 (Auburn, IL): 10.0% Have No Car](cars-per-household-62615.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62615>
+- [Cars per Household in ZIP Code 62618 (Beardstown, IL): 5.7% Have No Car](cars-per-household-62618.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62618>
+- [Cars per Household in ZIP Code 62626 (Carlinville, IL): 3.1% Have No Car](cars-per-household-62626.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62626>
+- [Cars per Household in ZIP Code 62629 (Chatham, IL): 0.9% Have No Car](cars-per-household-62629.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62629>
+- [Cars per Household in ZIP Code 62634 (Elkhart, IL): 2.9% Have No Car](cars-per-household-62634.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62634>
+- [Cars per Household in ZIP Code 62638 (Franklin, IL): 1.7% Have No Car](cars-per-household-62638.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62638>
+- [Cars per Household in ZIP Code 62640 (Girard, IL): 3.8% Have No Car](cars-per-household-62640.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62640>
+- [Cars per Household in ZIP Code 62642 (Greenview, IL): 3.2% Have No Car](cars-per-household-62642.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62642>
+- [Cars per Household in ZIP Code 62644 (Havana, IL): 13.2% Have No Car](cars-per-household-62644.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62644>
+- [Cars per Household in ZIP Code 62650 (Jacksonville, IL): 6.6% Have No Car](cars-per-household-62650.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62650>
+- [Cars per Household in ZIP Code 62656 (Lincoln, IL): 9.4% Have No Car](cars-per-household-62656.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62656>
+- [Cars per Household in ZIP Code 62664 (Mason City, IL): 7.5% Have No Car](cars-per-household-62664.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62664>
+- [Cars per Household in ZIP Code 62665 (Meredosia, IL): 4.4% Have No Car](cars-per-household-62665.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62665>
+- [Cars per Household in ZIP Code 62670 (New Berlin, IL): 4.0% Have No Car](cars-per-household-62670.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62670>
+- [Cars per Household in ZIP Code 62674 (Palmyra, IL): 3.5% Have No Car](cars-per-household-62674.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62674>
+- [Cars per Household in ZIP Code 62675 (Petersburg, IL): 8.0% Have No Car](cars-per-household-62675.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62675>
+- [Cars per Household in ZIP Code 62677 (Pleasant Plains, IL): 1.6% Have No Car](cars-per-household-62677.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62677>
+- [Cars per Household in ZIP Code 62681 (Rushville, IL): 5.0% Have No Car](cars-per-household-62681.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62681>
+- [Cars per Household in ZIP Code 62684 (Sherman, IL): 1.3% Have No Car](cars-per-household-62684.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62684>
+- [Cars per Household in ZIP Code 62685 (Shipman, IL): 8.0% Have No Car](cars-per-household-62685.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62685>
+- [Cars per Household in ZIP Code 62690 (Virden, IL): 6.4% Have No Car](cars-per-household-62690.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62690>
+- [Cars per Household in ZIP Code 62691 (Virginia, IL): 2.0% Have No Car](cars-per-household-62691.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62691>
+- [Cars per Household in ZIP Code 62692 (Waverly, IL): 3.1% Have No Car](cars-per-household-62692.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62692>
+- [Cars per Household in ZIP Code 62693 (Williamsville, IL): 2.2% Have No Car](cars-per-household-62693.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62693>
+- [Cars per Household in ZIP Code 62694 (Winchester, IL): 5.1% Have No Car](cars-per-household-62694.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62694>
+- [Cars per Household in ZIP Code 62701 (Springfield, IL): 54.6% Have No Car](cars-per-household-62701.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62701>
+- [Cars per Household in ZIP Code 62702 (Springfield, IL): 12.1% Have No Car](cars-per-household-62702.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62702>
+- [Cars per Household in ZIP Code 62703 (Springfield, IL): 12.1% Have No Car](cars-per-household-62703.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62703>
+- [Cars per Household in ZIP Code 62707 (Springfield, IL): 1.4% Have No Car](cars-per-household-62707.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62707>
+- [Cars per Household in ZIP Code 62711 (Springfield, IL): 4.8% Have No Car](cars-per-household-62711.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62711>
+- [Cars per Household in ZIP Code 62712 (Springfield, IL): 5.6% Have No Car](cars-per-household-62712.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62712>
+- [Cars per Household in ZIP Code 62801 (Centralia, IL): 9.8% Have No Car](cars-per-household-62801.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62801>
+- [Cars per Household in ZIP Code 62806 (Albion, IL): 1.7% Have No Car](cars-per-household-62806.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62806>
+- [Cars per Household in ZIP Code 62808 (Ashley, IL): 0.7% Have No Car](cars-per-household-62808.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62808>
+- [Cars per Household in ZIP Code 62812 (Benton, IL): 5.0% Have No Car](cars-per-household-62812.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62812>
+- [Cars per Household in ZIP Code 62814 (Bluford, IL): 2.5% Have No Car](cars-per-household-62814.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62814>
+- [Cars per Household in ZIP Code 62816 (Bonnie, IL): 3.0% Have No Car](cars-per-household-62816.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62816>
+- [Cars per Household in ZIP Code 62821 (Carmi, IL): 10.3% Have No Car](cars-per-household-62821.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62821>
+- [Cars per Household in ZIP Code 62822 (Christopher, IL): 7.9% Have No Car](cars-per-household-62822.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62822>
+- [Cars per Household in ZIP Code 62823 (Cisne, IL): 3.9% Have No Car](cars-per-household-62823.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62823>
+- [Cars per Household in ZIP Code 62824 (Clay City, IL): 3.2% Have No Car](cars-per-household-62824.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62824>
+- [Cars per Household in ZIP Code 62828 (Dahlgren, IL): 2.8% Have No Car](cars-per-household-62828.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62828>
+- [Cars per Household in ZIP Code 62830 (Dix, IL): 9.7% Have No Car](cars-per-household-62830.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62830>
+- [Cars per Household in ZIP Code 62832 (Du Quoin, IL): 10.5% Have No Car](cars-per-household-62832.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62832>
+- [Cars per Household in ZIP Code 62835 (Enfield, IL): 7.1% Have No Car](cars-per-household-62835.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62835>
+- [Cars per Household in ZIP Code 62837 (Fairfield, IL): 8.5% Have No Car](cars-per-household-62837.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62837>
+- [Cars per Household in ZIP Code 62838 (Farina, IL): 6.2% Have No Car](cars-per-household-62838.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62838>
+- [Cars per Household in ZIP Code 62839 (Flora, IL): 4.3% Have No Car](cars-per-household-62839.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62839>
+- [Cars per Household in ZIP Code 62844 (Grayville, IL): 9.9% Have No Car](cars-per-household-62844.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62844>
+- [Cars per Household in ZIP Code 62849 (Iuka, IL): 5.1% Have No Car](cars-per-household-62849.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62849>
+- [Cars per Household in ZIP Code 62854 (Kinmundy, IL): 3.2% Have No Car](cars-per-household-62854.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62854>
+- [Cars per Household in ZIP Code 62858 (Louisville, IL): 5.5% Have No Car](cars-per-household-62858.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62858>
+- [Cars per Household in ZIP Code 62859 (Mc Leansboro, IL): 6.3% Have No Car](cars-per-household-62859.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62859>
+- [Cars per Household in ZIP Code 62863 (Mount Carmel, IL): 12.5% Have No Car](cars-per-household-62863.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62863>
+- [Cars per Household in ZIP Code 62864 (Mount Vernon, IL): 6.9% Have No Car](cars-per-household-62864.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62864>
+- [Cars per Household in ZIP Code 62865 (Mulkeytown, IL): 2.4% Have No Car](cars-per-household-62865.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62865>
+- [Cars per Household in ZIP Code 62868 (Noble, IL): 4.4% Have No Car](cars-per-household-62868.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62868>
+- [Cars per Household in ZIP Code 62869 (Norris City, IL): 10.9% Have No Car](cars-per-household-62869.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62869>
+- [Cars per Household in ZIP Code 62870 (Odin, IL): 4.0% Have No Car](cars-per-household-62870.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62870>
+- [Cars per Household in ZIP Code 62881 (Salem, IL): 5.8% Have No Car](cars-per-household-62881.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62881>
+- [Cars per Household in ZIP Code 62882 (Sandoval, IL): 8.0% Have No Car](cars-per-household-62882.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62882>
+- [Cars per Household in ZIP Code 62884 (Sesser, IL): 3.5% Have No Car](cars-per-household-62884.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62884>
+- [Cars per Household in ZIP Code 62888 (Tamaroa, IL): 2.3% Have No Car](cars-per-household-62888.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62888>
+- [Cars per Household in ZIP Code 62890 (Thompsonville, IL): 3.5% Have No Car](cars-per-household-62890.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62890>
+- [Cars per Household in ZIP Code 62895 (Wayne City, IL): 1.8% Have No Car](cars-per-household-62895.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62895>
+- [Cars per Household in ZIP Code 62896 (West Frankfort, IL): 9.1% Have No Car](cars-per-household-62896.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62896>
+- [Cars per Household in ZIP Code 62898 (Woodlawn, IL): 1.2% Have No Car](cars-per-household-62898.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62898>
+- [Cars per Household in ZIP Code 62899 (Xenia, IL): 14.0% Have No Car](cars-per-household-62899.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62899>
+- [Cars per Household in ZIP Code 62901 (Carbondale, IL): 17.7% Have No Car](cars-per-household-62901.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62901>
+- [Cars per Household in ZIP Code 62902 (Carbondale, IL): 1.1% Have No Car](cars-per-household-62902.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62902>
+- [Cars per Household in ZIP Code 62903 (Carbondale, IL): 9.9% Have No Car](cars-per-household-62903.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62903>
+- [Cars per Household in ZIP Code 62906 (Anna, IL): 16.9% Have No Car](cars-per-household-62906.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62906>
+- [Cars per Household in ZIP Code 62907 (Ava, IL): 13.6% Have No Car](cars-per-household-62907.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62907>
+- [Cars per Household in ZIP Code 62910 (Brookport, IL): 4.5% Have No Car](cars-per-household-62910.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62910>
+- [Cars per Household in ZIP Code 62912 (Buncombe, IL): 1.7% Have No Car](cars-per-household-62912.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62912>
+- [Cars per Household in ZIP Code 62914 (Cairo, IL): 18.1% Have No Car](cars-per-household-62914.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62914>
