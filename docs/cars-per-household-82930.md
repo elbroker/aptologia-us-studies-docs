@@ -1,0 +1,96 @@
+---
+title: "Cars per Household in ZIP Code 82930 (Evanston, UT): 4.4% Have No Car"
+description: "In ZIP Code 82930 (Evanston, UT), 4.4% of households have no car. That is 4.0 percentage points below the U.S. share (8.4%). It is the highest of the "
+---
+
+# Cars per Household in ZIP Code 82930 (Evanston, UT): 4.4% Have No Car
+
+In ZIP Code 82930 (Evanston, UT), 4.4% of households have no car. That is 4.0 percentage points below the U.S. share (8.4%). It is the highest of the 5 ZIP
+
+## Cars per Household in ZIP Code 82930 (Evanston, UT)
+
+In ZIP Code 82930 (Evanston, UT), 4.4% of households have no car. That is 4.0 percentage points below the U.S. share (8.4%).
+
+It is the highest of the 5 ZIP codes measured in Summit County.
+
+It also stands out on “4 or more”: 13.2%, against 7.4% nationwide.
+
+ZIP 82930 has the 39th highest share of 147 Utah ZIP codes.
+
+## How it compares
+
+ZIP 82930 4.4% Summit County 2.0% Utah 4.1% United States 8.4%
+
+## The full picture in ZIP 82930
+
+The dark line marks the U.S. share.
+
+No car 4.4% 1 car 23.0% 2 cars 38.8% 3 cars 20.7% 4 or more 13.2% Group Households Share Utah U.S.
+
+No car 241 4.4% 4.1% 8.4%
+
+1 car 1,269 23.0% 24.1% 33.1%
+
+2 cars 2,144 38.8% 38.9% 36.6%
+
+3 cars 1,143 20.7% 19.8% 14.5%
+
+4 or more 729 13.2% 13.2% 7.4%
+
+## Where ZIP 82930 falls among Utah ZIP codes
+
+Each bar counts Utah ZIP codes. The purple bar is where ZIP 82930 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 164 Utah ZIP codes with 1,000 or more residents, those with a higher share of homes in buildings with 10 or more units tend to have a higher share of households without a car (correlation 0.64). ZIP 82930's share of homes in buildings with 10 or more units is 5.8%. Going by that alone, you would expect its share of households without a car to be about 3.1%. It is 4.4%, close to what you would expect.
+
+↑ Share of households without a car (0.0% to 18.2%) Share of homes in buildings with 10 or more units (0.0% to 78.4%) → Each dot is one of the Utah ZIP codes. The purple dot is ZIP 82930. Two things moving together does not mean one causes the other.
+
+## ZIP 82930's statistical twins
+
+We compared ZIP 82930 with 164 other Utah ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 84528.
+
+ZIP code Residents Share of households without a car
+
+ZIP 82930 14,435 4.4%
+
+ZIP 84528 2,752 2.3%
+
+ZIP 84754 4,298 4.3%
+
+ZIP 84642 3,501 5.3%
+
+ZIP 84066 15,154 4.2%
+
+ZIP 84701 8,796 6.5%
+
+## What else is unusual about ZIP 82930
+
+Measure ZIP 82930 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 25.6% lower than about 99%
+
+Share of residents who came from another state 5.9% higher than about 94%
+
+## Highest and lowest in Summit County
+
+ZIP code Share of households without a car
+
+ZIP 82930 4.4%
+
+ZIP 84098 2.4%
+
+ZIP 84060 2.4%
+
+ZIP 84017 1.4%
+
+ZIP 84036 0.2%
+
+5 ZIP codes in Summit County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/82930](https://www.aptologia.com/us/studies/cars-per-household/82930)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
