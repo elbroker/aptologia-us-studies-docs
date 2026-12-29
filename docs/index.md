@@ -212847,3 +212847,995 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Cars per Household in ZIP Code 62910 (Brookport, IL): 4.5% Have No Car](cars-per-household-62910.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62910>
 - [Cars per Household in ZIP Code 62912 (Buncombe, IL): 1.7% Have No Car](cars-per-household-62912.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62912>
 - [Cars per Household in ZIP Code 62914 (Cairo, IL): 18.1% Have No Car](cars-per-household-62914.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62914>
+- [Cars per Household in ZIP Code 62917 (Carrier Mills, IL): 6.8% Have No Car](cars-per-household-62917.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62917>
+- [Cars per Household in ZIP Code 62918 (Carterville, IL): 7.3% Have No Car](cars-per-household-62918.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62918>
+- [Cars per Household in ZIP Code 62920 (Cobden, IL): 2.6% Have No Car](cars-per-household-62920.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62920>
+- [Cars per Household in ZIP Code 62922 (Creal Springs, IL): 6.5% Have No Car](cars-per-household-62922.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62922>
+- [Cars per Household in ZIP Code 62924 (De Soto, IL): 5.0% Have No Car](cars-per-household-62924.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62924>
+- [Cars per Household in ZIP Code 62926 (Dongola, IL): 5.9% Have No Car](cars-per-household-62926.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62926>
+- [Cars per Household in ZIP Code 62930 (Eldorado, IL): 8.1% Have No Car](cars-per-household-62930.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62930>
+- [Cars per Household in ZIP Code 62931 (Elizabethtown, IL): 15.1% Have No Car](cars-per-household-62931.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62931>
+- [Cars per Household in ZIP Code 62932 (Elkville, IL): 9.1% Have No Car](cars-per-household-62932.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62932>
+- [Cars per Household in ZIP Code 62935 (Galatia, IL): 3.7% Have No Car](cars-per-household-62935.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62935>
+- [Cars per Household in ZIP Code 62938 (Golconda, IL): 5.9% Have No Car](cars-per-household-62938.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62938>
+- [Cars per Household in ZIP Code 62939 (Goreville, IL): 0.8% Have No Car](cars-per-household-62939.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62939>
+- [Cars per Household in ZIP Code 62946 (Harrisburg, IL): 12.8% Have No Car](cars-per-household-62946.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62946>
+- [Cars per Household in ZIP Code 62948 (Herrin, IL): 5.1% Have No Car](cars-per-household-62948.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62948>
+- [Cars per Household in ZIP Code 62951 (Johnston City, IL): 3.0% Have No Car](cars-per-household-62951.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62951>
+- [Cars per Household in ZIP Code 62952 (Jonesboro, IL): 3.7% Have No Car](cars-per-household-62952.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62952>
+- [Cars per Household in ZIP Code 62958 (Makanda, IL): 4.6% Have No Car](cars-per-household-62958.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62958>
+- [Cars per Household in ZIP Code 62959 (Marion, IL): 7.3% Have No Car](cars-per-household-62959.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62959>
+- [Cars per Household in ZIP Code 62960 (Metropolis, IL): 5.1% Have No Car](cars-per-household-62960.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62960>
+- [Cars per Household in ZIP Code 62966 (Murphysboro, IL): 6.9% Have No Car](cars-per-household-62966.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62966>
+- [Cars per Household in ZIP Code 62974 (Pittsburg, IL): 0.2% Have No Car](cars-per-household-62974.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62974>
+- [Cars per Household in ZIP Code 62983 (Royalton, IL): 3.7% Have No Car](cars-per-household-62983.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62983>
+- [Cars per Household in ZIP Code 62984 (Shawneetown, IL): 8.9% Have No Car](cars-per-household-62984.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62984>
+- [Cars per Household in ZIP Code 62987 (Stonefort, IL): 4.1% Have No Car](cars-per-household-62987.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62987>
+- [Cars per Household in ZIP Code 62995 (Vienna, IL): 8.0% Have No Car](cars-per-household-62995.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62995>
+- [Cars per Household in ZIP Code 62999 (Zeigler, IL): 6.7% Have No Car](cars-per-household-62999.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/62999>
+- [Cars per Household in ZIP Code 63005 (Chesterfield, MO): 1.2% Have No Car](cars-per-household-63005.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63005>
+- [Cars per Household in ZIP Code 63012 (Barnhart, MO): 2.4% Have No Car](cars-per-household-63012.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63012>
+- [Cars per Household in ZIP Code 63015 (Catawissa, MO): 2.4% Have No Car](cars-per-household-63015.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63015>
+- [Cars per Household in ZIP Code 63016 (Cedar Hill, MO): 3.8% Have No Car](cars-per-household-63016.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63016>
+- [Cars per Household in ZIP Code 63019 (Crystal City, MO): 5.3% Have No Car](cars-per-household-63019.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63019>
+- [Cars per Household in ZIP Code 63020 (De Soto, MO): 5.9% Have No Car](cars-per-household-63020.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63020>
+- [Cars per Household in ZIP Code 63023 (Dittmer, MO): 2.3% Have No Car](cars-per-household-63023.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63023>
+- [Cars per Household in ZIP Code 63025 (Eureka, MO): 4.2% Have No Car](cars-per-household-63025.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63025>
+- [Cars per Household in ZIP Code 63034 (Florissant, MO): 1.1% Have No Car](cars-per-household-63034.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63034>
+- [Cars per Household in ZIP Code 63037 (Gerald, MO): 2.3% Have No Car](cars-per-household-63037.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63037>
+- [Cars per Household in ZIP Code 63038 (Glencoe, MO): 0.4% Have No Car](cars-per-household-63038.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63038>
+- [Cars per Household in ZIP Code 63040 (Grover, MO): 1.9% Have No Car](cars-per-household-63040.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63040>
+- [Cars per Household in ZIP Code 63042 (Hazelwood, MO): 8.2% Have No Car](cars-per-household-63042.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63042>
+- [Cars per Household in ZIP Code 63043 (Maryland Heights, MO): 4.8% Have No Car](cars-per-household-63043.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63043>
+- [Cars per Household in ZIP Code 63044 (Bridgeton, MO): 8.5% Have No Car](cars-per-household-63044.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63044>
+- [Cars per Household in ZIP Code 63048 (Herculaneum, MO): 6.8% Have No Car](cars-per-household-63048.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63048>
+- [Cars per Household in ZIP Code 63049 (High Ridge, MO): 3.4% Have No Car](cars-per-household-63049.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63049>
+- [Cars per Household in ZIP Code 63050 (Hillsboro, MO): 2.0% Have No Car](cars-per-household-63050.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63050>
+- [Cars per Household in ZIP Code 63051 (House Springs, MO): 2.0% Have No Car](cars-per-household-63051.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63051>
+- [Cars per Household in ZIP Code 63055 (Labadie, MO): 1.1% Have No Car](cars-per-household-63055.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63055>
+- [Cars per Household in ZIP Code 63056 (Leslie, MO): 0.7% Have No Car](cars-per-household-63056.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63056>
+- [Cars per Household in ZIP Code 63060 (Lonedell, MO): 5.3% Have No Car](cars-per-household-63060.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63060>
+- [Cars per Household in ZIP Code 63068 (New Haven, MO): 4.9% Have No Car](cars-per-household-63068.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63068>
+- [Cars per Household in ZIP Code 63069 (Pacific, MO): 1.7% Have No Car](cars-per-household-63069.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63069>
+- [Cars per Household in ZIP Code 63070 (Pevely, MO): 9.0% Have No Car](cars-per-household-63070.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63070>
+- [Cars per Household in ZIP Code 63072 (Robertsville, MO): 1.6% Have No Car](cars-per-household-63072.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63072>
+- [Cars per Household in ZIP Code 63074 (Saint Ann, MO): 11.2% Have No Car](cars-per-household-63074.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63074>
+- [Cars per Household in ZIP Code 63077 (Saint Clair, MO): 5.5% Have No Car](cars-per-household-63077.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63077>
+- [Cars per Household in ZIP Code 63080 (Sullivan, MO): 4.1% Have No Car](cars-per-household-63080.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63080>
+- [Cars per Household in ZIP Code 63084 (Union, MO): 4.6% Have No Car](cars-per-household-63084.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63084>
+- [Cars per Household in ZIP Code 63088 (Valley Park, MO): 7.7% Have No Car](cars-per-household-63088.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63088>
+- [Cars per Household in ZIP Code 63089 (Villa Ridge, MO): 2.4% Have No Car](cars-per-household-63089.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63089>
+- [Cars per Household in ZIP Code 63091 (Rosebud, MO): 5.7% Have No Car](cars-per-household-63091.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63091>
+- [Cars per Household in ZIP Code 63101 (Saint Louis, MO): 24.2% Have No Car](cars-per-household-63101.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63101>
+- [Cars per Household in ZIP Code 63102 (Saint Louis, MO): 11.2% Have No Car](cars-per-household-63102.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63102>
+- [Cars per Household in ZIP Code 63103 (Saint Louis, MO): 25.6% Have No Car](cars-per-household-63103.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63103>
+- [Cars per Household in ZIP Code 63104 (Saint Louis, MO): 16.3% Have No Car](cars-per-household-63104.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63104>
+- [Cars per Household in ZIP Code 63105 (Saint Louis, MO): 6.6% Have No Car](cars-per-household-63105.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63105>
+- [Cars per Household in ZIP Code 63106 (Saint Louis, MO): 45.1% Have No Car](cars-per-household-63106.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63106>
+- [Cars per Household in ZIP Code 63107 (Saint Louis, MO): 34.9% Have No Car](cars-per-household-63107.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63107>
+- [Cars per Household in ZIP Code 63108 (Saint Louis, MO): 24.6% Have No Car](cars-per-household-63108.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63108>
+- [Cars per Household in ZIP Code 63110 (Saint Louis, MO): 10.9% Have No Car](cars-per-household-63110.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63110>
+- [Cars per Household in ZIP Code 63111 (Saint Louis, MO): 22.9% Have No Car](cars-per-household-63111.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63111>
+- [Cars per Household in ZIP Code 63112 (Saint Louis, MO): 27.0% Have No Car](cars-per-household-63112.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63112>
+- [Cars per Household in ZIP Code 63113 (Saint Louis, MO): 22.8% Have No Car](cars-per-household-63113.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63113>
+- [Cars per Household in ZIP Code 63115 (Saint Louis, MO): 34.6% Have No Car](cars-per-household-63115.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63115>
+- [Cars per Household in ZIP Code 63117 (Saint Louis, MO): 6.0% Have No Car](cars-per-household-63117.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63117>
+- [Cars per Household in ZIP Code 63120 (Saint Louis, MO): 27.9% Have No Car](cars-per-household-63120.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63120>
+- [Cars per Household in ZIP Code 63124 (Saint Louis, MO): 2.7% Have No Car](cars-per-household-63124.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63124>
+- [Cars per Household in ZIP Code 63126 (Saint Louis, MO): 3.8% Have No Car](cars-per-household-63126.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63126>
+- [Cars per Household in ZIP Code 63127 (Saint Louis, MO): 11.2% Have No Car](cars-per-household-63127.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63127>
+- [Cars per Household in ZIP Code 63131 (Saint Louis, MO): 1.7% Have No Car](cars-per-household-63131.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63131>
+- [Cars per Household in ZIP Code 63132 (Saint Louis, MO): 4.9% Have No Car](cars-per-household-63132.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63132>
+- [Cars per Household in ZIP Code 63133 (Saint Louis, MO): 18.6% Have No Car](cars-per-household-63133.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63133>
+- [Cars per Household in ZIP Code 63134 (Saint Louis, MO): 14.7% Have No Car](cars-per-household-63134.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63134>
+- [Cars per Household in ZIP Code 63135 (Saint Louis, MO): 7.1% Have No Car](cars-per-household-63135.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63135>
+- [Cars per Household in ZIP Code 63137 (Saint Louis, MO): 15.2% Have No Car](cars-per-household-63137.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63137>
+- [Cars per Household in ZIP Code 63138 (Saint Louis, MO): 9.8% Have No Car](cars-per-household-63138.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63138>
+- [Cars per Household in ZIP Code 63139 (Saint Louis, MO): 5.2% Have No Car](cars-per-household-63139.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63139>
+- [Cars per Household in ZIP Code 63141 (Saint Louis, MO): 3.2% Have No Car](cars-per-household-63141.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63141>
+- [Cars per Household in ZIP Code 63143 (Saint Louis, MO): 9.2% Have No Car](cars-per-household-63143.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63143>
+- [Cars per Household in ZIP Code 63144 (Saint Louis, MO): 1.5% Have No Car](cars-per-household-63144.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63144>
+- [Cars per Household in ZIP Code 63147 (Saint Louis, MO): 21.6% Have No Car](cars-per-household-63147.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63147>
+- [Cars per Household in ZIP Code 63332 (Augusta, MO): 0.3% Have No Car](cars-per-household-63332.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63332>
+- [Cars per Household in ZIP Code 63334 (Bowling Green, MO): 7.8% Have No Car](cars-per-household-63334.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63334>
+- [Cars per Household in ZIP Code 63341 (Defiance, MO): 7.4% Have No Car](cars-per-household-63341.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63341>
+- [Cars per Household in ZIP Code 63343 (Elsberry, MO): 6.2% Have No Car](cars-per-household-63343.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63343>
+- [Cars per Household in ZIP Code 63344 (Eolia, MO): 4.4% Have No Car](cars-per-household-63344.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63344>
+- [Cars per Household in ZIP Code 63347 (Foley, MO): 3.4% Have No Car](cars-per-household-63347.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63347>
+- [Cars per Household in ZIP Code 63348 (Foristell, MO): 2.4% Have No Car](cars-per-household-63348.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63348>
+- [Cars per Household in ZIP Code 63349 (Hawk Point, MO): 4.2% Have No Car](cars-per-household-63349.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63349>
+- [Cars per Household in ZIP Code 63351 (Jonesburg, MO): 5.4% Have No Car](cars-per-household-63351.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63351>
+- [Cars per Household in ZIP Code 63353 (Louisiana, MO): 8.7% Have No Car](cars-per-household-63353.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63353>
+- [Cars per Household in ZIP Code 63357 (Marthasville, MO): 1.3% Have No Car](cars-per-household-63357.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63357>
+- [Cars per Household in ZIP Code 63359 (Middletown, MO): 4.3% Have No Car](cars-per-household-63359.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63359>
+- [Cars per Household in ZIP Code 63361 (Montgomery City, MO): 5.7% Have No Car](cars-per-household-63361.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63361>
+- [Cars per Household in ZIP Code 63362 (Moscow Mills, MO): 2.5% Have No Car](cars-per-household-63362.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63362>
+- [Cars per Household in ZIP Code 63369 (Old Monroe, MO): 4.4% Have No Car](cars-per-household-63369.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63369>
+- [Cars per Household in ZIP Code 63377 (Silex, MO): 7.2% Have No Car](cars-per-household-63377.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63377>
+- [Cars per Household in ZIP Code 63382 (Vandalia, MO): 3.3% Have No Car](cars-per-household-63382.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63382>
+- [Cars per Household in ZIP Code 63383 (Warrenton, MO): 4.0% Have No Car](cars-per-household-63383.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63383>
+- [Cars per Household in ZIP Code 63384 (Wellsville, MO): 5.6% Have No Car](cars-per-household-63384.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63384>
+- [Cars per Household in ZIP Code 63389 (Winfield, MO): 2.8% Have No Car](cars-per-household-63389.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63389>
+- [Cars per Household in ZIP Code 63390 (Wright City, MO): 2.1% Have No Car](cars-per-household-63390.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63390>
+- [Cars per Household in ZIP Code 63401 (Hannibal, MO): 8.5% Have No Car](cars-per-household-63401.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63401>
+- [Cars per Household in ZIP Code 63435 (Canton, MO): 3.8% Have No Car](cars-per-household-63435.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63435>
+- [Cars per Household in ZIP Code 63436 (Center, MO): 5.5% Have No Car](cars-per-household-63436.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63436>
+- [Cars per Household in ZIP Code 63437 (Clarence, MO): 6.4% Have No Car](cars-per-household-63437.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63437>
+- [Cars per Household in ZIP Code 63445 (Kahoka, MO): 7.3% Have No Car](cars-per-household-63445.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63445>
+- [Cars per Household in ZIP Code 63448 (La Grange, MO): 4.0% Have No Car](cars-per-household-63448.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63448>
+- [Cars per Household in ZIP Code 63456 (Monroe City, MO): 8.4% Have No Car](cars-per-household-63456.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63456>
+- [Cars per Household in ZIP Code 63459 (New London, MO): 2.7% Have No Car](cars-per-household-63459.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63459>
+- [Cars per Household in ZIP Code 63461 (Palmyra, MO): 5.6% Have No Car](cars-per-household-63461.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63461>
+- [Cars per Household in ZIP Code 63462 (Perry, MO): 3.1% Have No Car](cars-per-household-63462.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63462>
+- [Cars per Household in ZIP Code 63468 (Shelbina, MO): 4.9% Have No Car](cars-per-household-63468.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63468>
+- [Cars per Household in ZIP Code 63501 (Kirksville, MO): 7.3% Have No Car](cars-per-household-63501.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63501>
+- [Cars per Household in ZIP Code 63532 (Bevier, MO): 3.4% Have No Car](cars-per-household-63532.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63532>
+- [Cars per Household in ZIP Code 63537 (Edina, MO): 2.4% Have No Car](cars-per-household-63537.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63537>
+- [Cars per Household in ZIP Code 63549 (La Plata, MO): 9.6% Have No Car](cars-per-household-63549.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63549>
+- [Cars per Household in ZIP Code 63552 (Macon, MO): 3.6% Have No Car](cars-per-household-63552.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63552>
+- [Cars per Household in ZIP Code 63555 (Memphis, MO): 2.8% Have No Car](cars-per-household-63555.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63555>
+- [Cars per Household in ZIP Code 63556 (Milan, MO): 3.4% Have No Car](cars-per-household-63556.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63556>
+- [Cars per Household in ZIP Code 63565 (Unionville, MO): 5.9% Have No Car](cars-per-household-63565.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63565>
+- [Cars per Household in ZIP Code 63601 (Park Hills, MO): 7.6% Have No Car](cars-per-household-63601.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63601>
+- [Cars per Household in ZIP Code 63621 (Arcadia, MO): 3.8% Have No Car](cars-per-household-63621.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63621>
+- [Cars per Household in ZIP Code 63624 (Bismarck, MO): 8.4% Have No Car](cars-per-household-63624.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63624>
+- [Cars per Household in ZIP Code 63627 (Bloomsdale, MO): 5.5% Have No Car](cars-per-household-63627.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63627>
+- [Cars per Household in ZIP Code 63628 (Bonne Terre, MO): 7.4% Have No Car](cars-per-household-63628.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63628>
+- [Cars per Household in ZIP Code 63630 (Cadet, MO): 14.9% Have No Car](cars-per-household-63630.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63630>
+- [Cars per Household in ZIP Code 63638 (Ellington, MO): 10.1% Have No Car](cars-per-household-63638.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63638>
+- [Cars per Household in ZIP Code 63645 (Fredericktown, MO): 8.2% Have No Car](cars-per-household-63645.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63645>
+- [Cars per Household in ZIP Code 63648 (Irondale, MO): 4.1% Have No Car](cars-per-household-63648.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63648>
+- [Cars per Household in ZIP Code 63650 (Ironton, MO): 8.0% Have No Car](cars-per-household-63650.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63650>
+- [Cars per Household in ZIP Code 63655 (Marquand, MO): 5.7% Have No Car](cars-per-household-63655.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63655>
+- [Cars per Household in ZIP Code 63660 (Mineral Point, MO): 5.4% Have No Car](cars-per-household-63660.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63660>
+- [Cars per Household in ZIP Code 63664 (Potosi, MO): 11.6% Have No Car](cars-per-household-63664.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63664>
+- [Cars per Household in ZIP Code 63670 (Sainte Genevieve, MO): 4.2% Have No Car](cars-per-household-63670.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63670>
+- [Cars per Household in ZIP Code 63673 (Saint Mary, MO): 2.1% Have No Car](cars-per-household-63673.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63673>
+- [Cars per Household in ZIP Code 63703 (Cape Girardeau, MO): 15.6% Have No Car](cars-per-household-63703.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63703>
+- [Cars per Household in ZIP Code 63730 (Advance, MO): 5.0% Have No Car](cars-per-household-63730.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63730>
+- [Cars per Household in ZIP Code 63736 (Benton, MO): 2.1% Have No Car](cars-per-household-63736.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63736>
+- [Cars per Household in ZIP Code 63740 (Chaffee, MO): 8.5% Have No Car](cars-per-household-63740.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63740>
+- [Cars per Household in ZIP Code 63748 (Frohna, MO): 2.1% Have No Car](cars-per-household-63748.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63748>
+- [Cars per Household in ZIP Code 63764 (Marble Hill, MO): 4.0% Have No Car](cars-per-household-63764.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63764>
+- [Cars per Household in ZIP Code 63766 (Millersville, MO): 0.0% Have No Car](cars-per-household-63766.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63766>
+- [Cars per Household in ZIP Code 63769 (Oak Ridge, MO): 2.0% Have No Car](cars-per-household-63769.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63769>
+- [Cars per Household in ZIP Code 63771 (Oran, MO): 2.2% Have No Car](cars-per-household-63771.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63771>
+- [Cars per Household in ZIP Code 63775 (Perryville, MO): 5.8% Have No Car](cars-per-household-63775.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63775>
+- [Cars per Household in ZIP Code 63780 (Scott City, MO): 3.0% Have No Car](cars-per-household-63780.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63780>
+- [Cars per Household in ZIP Code 63781 (Sedgewickville, MO): 6.7% Have No Car](cars-per-household-63781.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63781>
+- [Cars per Household in ZIP Code 63801 (Sikeston, MO): 5.5% Have No Car](cars-per-household-63801.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63801>
+- [Cars per Household in ZIP Code 63822 (Bernie, MO): 1.8% Have No Car](cars-per-household-63822.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63822>
+- [Cars per Household in ZIP Code 63823 (Bertrand, MO): 7.6% Have No Car](cars-per-household-63823.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63823>
+- [Cars per Household in ZIP Code 63825 (Bloomfield, MO): 5.0% Have No Car](cars-per-household-63825.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63825>
+- [Cars per Household in ZIP Code 63830 (Caruthersville, MO): 11.7% Have No Car](cars-per-household-63830.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63830>
+- [Cars per Household in ZIP Code 63834 (Charleston, MO): 17.1% Have No Car](cars-per-household-63834.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63834>
+- [Cars per Household in ZIP Code 63837 (Clarkton, MO): 9.1% Have No Car](cars-per-household-63837.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63837>
+- [Cars per Household in ZIP Code 63841 (Dexter, MO): 3.1% Have No Car](cars-per-household-63841.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63841>
+- [Cars per Household in ZIP Code 63845 (East Prairie, MO): 13.9% Have No Car](cars-per-household-63845.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63845>
+- [Cars per Household in ZIP Code 63846 (Essex, MO): 7.8% Have No Car](cars-per-household-63846.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63846>
+- [Cars per Household in ZIP Code 63851 (Hayti, MO): 17.2% Have No Car](cars-per-household-63851.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63851>
+- [Cars per Household in ZIP Code 63857 (Kennett, MO): 9.3% Have No Car](cars-per-household-63857.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63857>
+- [Cars per Household in ZIP Code 63863 (Malden, MO): 6.4% Have No Car](cars-per-household-63863.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63863>
+- [Cars per Household in ZIP Code 63869 (New Madrid, MO): 5.0% Have No Car](cars-per-household-63869.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63869>
+- [Cars per Household in ZIP Code 63873 (Portageville, MO): 5.1% Have No Car](cars-per-household-63873.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63873>
+- [Cars per Household in ZIP Code 63876 (Senath, MO): 16.0% Have No Car](cars-per-household-63876.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63876>
+- [Cars per Household in ZIP Code 63877 (Steele, MO): 4.7% Have No Car](cars-per-household-63877.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63877>
+- [Cars per Household in ZIP Code 63933 (Campbell, MO): 3.9% Have No Car](cars-per-household-63933.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63933>
+- [Cars per Household in ZIP Code 63935 (Doniphan, MO): 7.1% Have No Car](cars-per-household-63935.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63935>
+- [Cars per Household in ZIP Code 63937 (Ellsinore, MO): 7.3% Have No Car](cars-per-household-63937.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63937>
+- [Cars per Household in ZIP Code 63944 (Greenville, MO): 3.2% Have No Car](cars-per-household-63944.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63944>
+- [Cars per Household in ZIP Code 63957 (Piedmont, MO): 7.2% Have No Car](cars-per-household-63957.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63957>
+- [Cars per Household in ZIP Code 63960 (Puxico, MO): 3.2% Have No Car](cars-per-household-63960.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63960>
+- [Cars per Household in ZIP Code 63961 (Qulin, MO): 6.3% Have No Car](cars-per-household-63961.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63961>
+- [Cars per Household in ZIP Code 63965 (Van Buren, MO): 19.1% Have No Car](cars-per-household-63965.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63965>
+- [Cars per Household in ZIP Code 63966 (Wappapello, MO): 5.7% Have No Car](cars-per-household-63966.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63966>
+- [Cars per Household in ZIP Code 63967 (Williamsville, MO): 7.9% Have No Car](cars-per-household-63967.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/63967>
+- [Cars per Household in ZIP Code 64011 (Bates City, MO): 0.0% Have No Car](cars-per-household-64011.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64011>
+- [Cars per Household in ZIP Code 64016 (Buckner, MO): 3.2% Have No Car](cars-per-household-64016.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64016>
+- [Cars per Household in ZIP Code 64019 (Centerview, MO): 0.3% Have No Car](cars-per-household-64019.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64019>
+- [Cars per Household in ZIP Code 64020 (Concordia, MO): 5.2% Have No Car](cars-per-household-64020.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64020>
+- [Cars per Household in ZIP Code 64024 (Excelsior Springs, MO): 2.9% Have No Car](cars-per-household-64024.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64024>
+- [Cars per Household in ZIP Code 64029 (Grain Valley, MO): 4.0% Have No Car](cars-per-household-64029.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64029>
+- [Cars per Household in ZIP Code 64034 (Greenwood, MO): 0.7% Have No Car](cars-per-household-64034.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64034>
+- [Cars per Household in ZIP Code 64037 (Higginsville, MO): 2.3% Have No Car](cars-per-household-64037.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64037>
+- [Cars per Household in ZIP Code 64040 (Holden, MO): 5.9% Have No Car](cars-per-household-64040.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64040>
+- [Cars per Household in ZIP Code 64048 (Holt, MO): 0.5% Have No Car](cars-per-household-64048.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64048>
+- [Cars per Household in ZIP Code 64050 (Independence, MO): 11.1% Have No Car](cars-per-household-64050.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64050>
+- [Cars per Household in ZIP Code 64053 (Independence, MO): 18.7% Have No Car](cars-per-household-64053.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64053>
+- [Cars per Household in ZIP Code 64054 (Independence, MO): 4.0% Have No Car](cars-per-household-64054.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64054>
+- [Cars per Household in ZIP Code 64056 (Independence, MO): 8.8% Have No Car](cars-per-household-64056.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64056>
+- [Cars per Household in ZIP Code 64057 (Independence, MO): 8.4% Have No Car](cars-per-household-64057.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64057>
+- [Cars per Household in ZIP Code 64058 (Independence, MO): 1.5% Have No Car](cars-per-household-64058.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64058>
+- [Cars per Household in ZIP Code 64060 (Kearney, MO): 1.9% Have No Car](cars-per-household-64060.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64060>
+- [Cars per Household in ZIP Code 64061 (Kingsville, MO): 1.9% Have No Car](cars-per-household-64061.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64061>
+- [Cars per Household in ZIP Code 64062 (Lawson, MO): 2.5% Have No Car](cars-per-household-64062.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64062>
+- [Cars per Household in ZIP Code 64063 (Lees Summit, MO): 2.1% Have No Car](cars-per-household-64063.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64063>
+- [Cars per Household in ZIP Code 64064 (Lees Summit, MO): 1.1% Have No Car](cars-per-household-64064.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64064>
+- [Cars per Household in ZIP Code 64067 (Lexington, MO): 6.5% Have No Car](cars-per-household-64067.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64067>
+- [Cars per Household in ZIP Code 64070 (Lone Jack, MO): 0.8% Have No Car](cars-per-household-64070.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64070>
+- [Cars per Household in ZIP Code 64075 (Oak Grove, MO): 1.3% Have No Car](cars-per-household-64075.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64075>
+- [Cars per Household in ZIP Code 64076 (Odessa, MO): 2.5% Have No Car](cars-per-household-64076.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64076>
+- [Cars per Household in ZIP Code 64077 (Orrick, MO): 4.2% Have No Car](cars-per-household-64077.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64077>
+- [Cars per Household in ZIP Code 64078 (Peculiar, MO): 2.1% Have No Car](cars-per-household-64078.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64078>
+- [Cars per Household in ZIP Code 64079 (Platte City, MO): 2.3% Have No Car](cars-per-household-64079.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64079>
+- [Cars per Household in ZIP Code 64080 (Pleasant Hill, MO): 2.7% Have No Car](cars-per-household-64080.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64080>
+- [Cars per Household in ZIP Code 64082 (Lees Summit, MO): 0.7% Have No Car](cars-per-household-64082.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64082>
+- [Cars per Household in ZIP Code 64084 (Rayville, MO): 4.9% Have No Car](cars-per-household-64084.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64084>
+- [Cars per Household in ZIP Code 64085 (Richmond, MO): 7.6% Have No Car](cars-per-household-64085.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64085>
+- [Cars per Household in ZIP Code 64089 (Smithville, MO): 2.2% Have No Car](cars-per-household-64089.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64089>
+- [Cars per Household in ZIP Code 64098 (Weston, MO): 2.1% Have No Car](cars-per-household-64098.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64098>
+- [Cars per Household in ZIP Code 64105 (Kansas City, MO): 8.7% Have No Car](cars-per-household-64105.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64105>
+- [Cars per Household in ZIP Code 64106 (Kansas City, MO): 26.7% Have No Car](cars-per-household-64106.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64106>
+- [Cars per Household in ZIP Code 64108 (Kansas City, MO): 8.8% Have No Car](cars-per-household-64108.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64108>
+- [Cars per Household in ZIP Code 64109 (Kansas City, MO): 20.9% Have No Car](cars-per-household-64109.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64109>
+- [Cars per Household in ZIP Code 64110 (Kansas City, MO): 10.6% Have No Car](cars-per-household-64110.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64110>
+- [Cars per Household in ZIP Code 64111 (Kansas City, MO): 11.7% Have No Car](cars-per-household-64111.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64111>
+- [Cars per Household in ZIP Code 64112 (Kansas City, MO): 8.5% Have No Car](cars-per-household-64112.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64112>
+- [Cars per Household in ZIP Code 64113 (Kansas City, MO): 0.6% Have No Car](cars-per-household-64113.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64113>
+- [Cars per Household in ZIP Code 64116 (Kansas City, MO): 6.7% Have No Car](cars-per-household-64116.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64116>
+- [Cars per Household in ZIP Code 64117 (Kansas City, MO): 9.2% Have No Car](cars-per-household-64117.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64117>
+- [Cars per Household in ZIP Code 64123 (Kansas City, MO): 7.2% Have No Car](cars-per-household-64123.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64123>
+- [Cars per Household in ZIP Code 64124 (Kansas City, MO): 14.4% Have No Car](cars-per-household-64124.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64124>
+- [Cars per Household in ZIP Code 64125 (Kansas City, MO): 8.4% Have No Car](cars-per-household-64125.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64125>
+- [Cars per Household in ZIP Code 64126 (Kansas City, MO): 16.5% Have No Car](cars-per-household-64126.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64126>
+- [Cars per Household in ZIP Code 64127 (Kansas City, MO): 19.2% Have No Car](cars-per-household-64127.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64127>
+- [Cars per Household in ZIP Code 64128 (Kansas City, MO): 25.2% Have No Car](cars-per-household-64128.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64128>
+- [Cars per Household in ZIP Code 64129 (Kansas City, MO): 10.4% Have No Car](cars-per-household-64129.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64129>
+- [Cars per Household in ZIP Code 64130 (Kansas City, MO): 21.0% Have No Car](cars-per-household-64130.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64130>
+- [Cars per Household in ZIP Code 64131 (Kansas City, MO): 8.2% Have No Car](cars-per-household-64131.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64131>
+- [Cars per Household in ZIP Code 64132 (Kansas City, MO): 10.0% Have No Car](cars-per-household-64132.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64132>
+- [Cars per Household in ZIP Code 64136 (Kansas City, MO): 11.6% Have No Car](cars-per-household-64136.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64136>
+- [Cars per Household in ZIP Code 64137 (Kansas City, MO): 4.6% Have No Car](cars-per-household-64137.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64137>
+- [Cars per Household in ZIP Code 64139 (Kansas City, MO): 0.0% Have No Car](cars-per-household-64139.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64139>
+- [Cars per Household in ZIP Code 64145 (Kansas City, MO): 6.0% Have No Car](cars-per-household-64145.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64145>
+- [Cars per Household in ZIP Code 64146 (Kansas City, MO): 1.5% Have No Car](cars-per-household-64146.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64146>
+- [Cars per Household in ZIP Code 64150 (Riverside, MO): 5.2% Have No Car](cars-per-household-64150.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64150>
+- [Cars per Household in ZIP Code 64153 (Kansas City, MO): 6.9% Have No Car](cars-per-household-64153.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64153>
+- [Cars per Household in ZIP Code 64154 (Kansas City, MO): 3.6% Have No Car](cars-per-household-64154.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64154>
+- [Cars per Household in ZIP Code 64156 (Kansas City, MO): 2.0% Have No Car](cars-per-household-64156.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64156>
+- [Cars per Household in ZIP Code 64158 (Kansas City, MO): 1.7% Have No Car](cars-per-household-64158.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64158>
+- [Cars per Household in ZIP Code 64163 (Kansas City, MO): 5.3% Have No Car](cars-per-household-64163.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64163>
+- [Cars per Household in ZIP Code 64401 (Agency, MO): 4.3% Have No Car](cars-per-household-64401.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64401>
+- [Cars per Household in ZIP Code 64402 (Albany, MO): 3.9% Have No Car](cars-per-household-64402.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64402>
+- [Cars per Household in ZIP Code 64424 (Bethany, MO): 9.5% Have No Car](cars-per-household-64424.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64424>
+- [Cars per Household in ZIP Code 64429 (Cameron, MO): 4.7% Have No Car](cars-per-household-64429.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64429>
+- [Cars per Household in ZIP Code 64439 (Dearborn, MO): 6.4% Have No Car](cars-per-household-64439.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64439>
+- [Cars per Household in ZIP Code 64454 (Gower, MO): 2.3% Have No Car](cars-per-household-64454.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64454>
+- [Cars per Household in ZIP Code 64456 (Grant City, MO): 3.2% Have No Car](cars-per-household-64456.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64456>
+- [Cars per Household in ZIP Code 64463 (King City, MO): 1.8% Have No Car](cars-per-household-64463.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64463>
+- [Cars per Household in ZIP Code 64465 (Lathrop, MO): 6.7% Have No Car](cars-per-household-64465.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64465>
+- [Cars per Household in ZIP Code 64468 (Maryville, MO): 8.0% Have No Car](cars-per-household-64468.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64468>
+- [Cars per Household in ZIP Code 64469 (Maysville, MO): 4.5% Have No Car](cars-per-household-64469.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64469>
+- [Cars per Household in ZIP Code 64470 (Mound City, MO): 2.0% Have No Car](cars-per-household-64470.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64470>
+- [Cars per Household in ZIP Code 64473 (Oregon, MO): 2.1% Have No Car](cars-per-household-64473.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64473>
+- [Cars per Household in ZIP Code 64477 (Plattsburg, MO): 6.7% Have No Car](cars-per-household-64477.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64477>
+- [Cars per Household in ZIP Code 64482 (Rock Port, MO): 1.8% Have No Car](cars-per-household-64482.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64482>
+- [Cars per Household in ZIP Code 64485 (Savannah, MO): 3.5% Have No Car](cars-per-household-64485.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64485>
+- [Cars per Household in ZIP Code 64489 (Stanberry, MO): 9.6% Have No Car](cars-per-household-64489.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64489>
+- [Cars per Household in ZIP Code 64490 (Stewartsville, MO): 0.6% Have No Car](cars-per-household-64490.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64490>
+- [Cars per Household in ZIP Code 64491 (Tarkio, MO): 6.1% Have No Car](cars-per-household-64491.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64491>
+- [Cars per Household in ZIP Code 64492 (Trimble, MO): 6.6% Have No Car](cars-per-household-64492.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64492>
+- [Cars per Household in ZIP Code 64501 (Saint Joseph, MO): 19.0% Have No Car](cars-per-household-64501.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64501>
+- [Cars per Household in ZIP Code 64503 (Saint Joseph, MO): 7.8% Have No Car](cars-per-household-64503.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64503>
+- [Cars per Household in ZIP Code 64504 (Saint Joseph, MO): 7.5% Have No Car](cars-per-household-64504.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64504>
+- [Cars per Household in ZIP Code 64505 (Saint Joseph, MO): 2.8% Have No Car](cars-per-household-64505.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64505>
+- [Cars per Household in ZIP Code 64506 (Saint Joseph, MO): 8.2% Have No Car](cars-per-household-64506.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64506>
+- [Cars per Household in ZIP Code 64507 (Saint Joseph, MO): 7.4% Have No Car](cars-per-household-64507.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64507>
+- [Cars per Household in ZIP Code 64601 (Chillicothe, MO): 6.2% Have No Car](cars-per-household-64601.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64601>
+- [Cars per Household in ZIP Code 64624 (Braymer, MO): 5.5% Have No Car](cars-per-household-64624.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64624>
+- [Cars per Household in ZIP Code 64628 (Brookfield, MO): 9.2% Have No Car](cars-per-household-64628.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64628>
+- [Cars per Household in ZIP Code 64633 (Carrollton, MO): 3.7% Have No Car](cars-per-household-64633.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64633>
+- [Cars per Household in ZIP Code 64640 (Gallatin, MO): 6.1% Have No Car](cars-per-household-64640.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64640>
+- [Cars per Household in ZIP Code 64644 (Hamilton, MO): 6.7% Have No Car](cars-per-household-64644.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64644>
+- [Cars per Household in ZIP Code 64648 (Jamesport, MO): 27.3% Have No Car](cars-per-household-64648.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64648>
+- [Cars per Household in ZIP Code 64658 (Marceline, MO): 1.6% Have No Car](cars-per-household-64658.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64658>
+- [Cars per Household in ZIP Code 64668 (Norborne, MO): 5.3% Have No Car](cars-per-household-64668.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64668>
+- [Cars per Household in ZIP Code 64671 (Polo, MO): 2.5% Have No Car](cars-per-household-64671.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64671>
+- [Cars per Household in ZIP Code 64673 (Princeton, MO): 5.6% Have No Car](cars-per-household-64673.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64673>
+- [Cars per Household in ZIP Code 64683 (Trenton, MO): 9.4% Have No Car](cars-per-household-64683.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64683>
+- [Cars per Household in ZIP Code 64701 (Harrisonville, MO): 6.1% Have No Car](cars-per-household-64701.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64701>
+- [Cars per Household in ZIP Code 64720 (Adrian, MO): 4.0% Have No Car](cars-per-household-64720.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64720>
+- [Cars per Household in ZIP Code 64724 (Appleton City, MO): 5.7% Have No Car](cars-per-household-64724.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64724>
+- [Cars per Household in ZIP Code 64725 (Archie, MO): 2.0% Have No Car](cars-per-household-64725.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64725>
+- [Cars per Household in ZIP Code 64730 (Butler, MO): 10.8% Have No Car](cars-per-household-64730.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64730>
+- [Cars per Household in ZIP Code 64734 (Cleveland, MO): 1.8% Have No Car](cars-per-household-64734.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64734>
+- [Cars per Household in ZIP Code 64735 (Clinton, MO): 5.6% Have No Car](cars-per-household-64735.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64735>
+- [Cars per Household in ZIP Code 64738 (Collins, MO): 4.0% Have No Car](cars-per-household-64738.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64738>
+- [Cars per Household in ZIP Code 64740 (Deepwater, MO): 1.6% Have No Car](cars-per-household-64740.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64740>
+- [Cars per Household in ZIP Code 64742 (Drexel, MO): 3.6% Have No Car](cars-per-household-64742.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64742>
+- [Cars per Household in ZIP Code 64744 (El Dorado Springs, MO): 9.2% Have No Car](cars-per-household-64744.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64744>
+- [Cars per Household in ZIP Code 64746 (Freeman, MO): 1.1% Have No Car](cars-per-household-64746.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64746>
+- [Cars per Household in ZIP Code 64747 (Garden City, MO): 3.0% Have No Car](cars-per-household-64747.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64747>
+- [Cars per Household in ZIP Code 64755 (Jasper, MO): 5.0% Have No Car](cars-per-household-64755.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64755>
+- [Cars per Household in ZIP Code 64759 (Lamar, MO): 10.4% Have No Car](cars-per-household-64759.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64759>
+- [Cars per Household in ZIP Code 64761 (Leeton, MO): 5.1% Have No Car](cars-per-household-64761.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64761>
+- [Cars per Household in ZIP Code 64762 (Liberal, MO): 4.9% Have No Car](cars-per-household-64762.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64762>
+- [Cars per Household in ZIP Code 64763 (Lowry City, MO): 4.8% Have No Car](cars-per-household-64763.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64763>
+- [Cars per Household in ZIP Code 64770 (Montrose, MO): 4.8% Have No Car](cars-per-household-64770.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64770>
+- [Cars per Household in ZIP Code 64772 (Nevada, MO): 13.5% Have No Car](cars-per-household-64772.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64772>
+- [Cars per Household in ZIP Code 64776 (Osceola, MO): 6.7% Have No Car](cars-per-household-64776.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64776>
+- [Cars per Household in ZIP Code 64779 (Rich Hill, MO): 12.0% Have No Car](cars-per-household-64779.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64779>
+- [Cars per Household in ZIP Code 64784 (Sheldon, MO): 2.0% Have No Car](cars-per-household-64784.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64784>
+- [Cars per Household in ZIP Code 64788 (Urich, MO): 2.2% Have No Car](cars-per-household-64788.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64788>
+- [Cars per Household in ZIP Code 64831 (Anderson, MO): 5.8% Have No Car](cars-per-household-64831.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64831>
+- [Cars per Household in ZIP Code 64834 (Carl Junction, MO): 2.4% Have No Car](cars-per-household-64834.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64834>
+- [Cars per Household in ZIP Code 64835 (Carterville, MO): 4.6% Have No Car](cars-per-household-64835.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64835>
+- [Cars per Household in ZIP Code 64840 (Diamond, MO): 3.0% Have No Car](cars-per-household-64840.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64840>
+- [Cars per Household in ZIP Code 64841 (Duenweg, MO): 6.5% Have No Car](cars-per-household-64841.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64841>
+- [Cars per Household in ZIP Code 64843 (Goodman, MO): 3.1% Have No Car](cars-per-household-64843.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64843>
+- [Cars per Household in ZIP Code 64844 (Granby, MO): 3.6% Have No Car](cars-per-household-64844.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64844>
+- [Cars per Household in ZIP Code 64854 (Noel, MO): 5.8% Have No Car](cars-per-household-64854.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64854>
+- [Cars per Household in ZIP Code 64855 (Oronogo, MO): 2.1% Have No Car](cars-per-household-64855.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64855>
+- [Cars per Household in ZIP Code 64856 (Pineville, MO): 7.4% Have No Car](cars-per-household-64856.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64856>
+- [Cars per Household in ZIP Code 64859 (Reeds, MO): 1.8% Have No Car](cars-per-household-64859.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64859>
+- [Cars per Household in ZIP Code 64861 (Rocky Comfort, MO): 0.0% Have No Car](cars-per-household-64861.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64861>
+- [Cars per Household in ZIP Code 64862 (Sarcoxie, MO): 7.0% Have No Car](cars-per-household-64862.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64862>
+- [Cars per Household in ZIP Code 64863 (South West City, MO): 9.3% Have No Car](cars-per-household-64863.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64863>
+- [Cars per Household in ZIP Code 64865 (Seneca, MO): 1.9% Have No Car](cars-per-household-64865.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64865>
+- [Cars per Household in ZIP Code 64870 (Webb City, MO): 6.4% Have No Car](cars-per-household-64870.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/64870>
+- [Cars per Household in ZIP Code 65010 (Ashland, MO): 3.3% Have No Car](cars-per-household-65010.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65010>
+- [Cars per Household in ZIP Code 65011 (Barnett, MO): 21.0% Have No Car](cars-per-household-65011.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65011>
+- [Cars per Household in ZIP Code 65013 (Belle, MO): 9.2% Have No Car](cars-per-household-65013.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65013>
+- [Cars per Household in ZIP Code 65014 (Bland, MO): 8.4% Have No Car](cars-per-household-65014.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65014>
+- [Cars per Household in ZIP Code 65018 (California, MO): 4.2% Have No Car](cars-per-household-65018.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65018>
+- [Cars per Household in ZIP Code 65020 (Camdenton, MO): 1.6% Have No Car](cars-per-household-65020.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65020>
+- [Cars per Household in ZIP Code 65023 (Centertown, MO): 7.7% Have No Car](cars-per-household-65023.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65023>
+- [Cars per Household in ZIP Code 65026 (Eldon, MO): 6.5% Have No Car](cars-per-household-65026.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65026>
+- [Cars per Household in ZIP Code 65032 (Eugene, MO): 0.8% Have No Car](cars-per-household-65032.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65032>
+- [Cars per Household in ZIP Code 65035 (Freeburg, MO): 8.5% Have No Car](cars-per-household-65035.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65035>
+- [Cars per Household in ZIP Code 65037 (Gravois Mills, MO): 4.7% Have No Car](cars-per-household-65037.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65037>
+- [Cars per Household in ZIP Code 65039 (Hartsburg, MO): 4.7% Have No Car](cars-per-household-65039.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65039>
+- [Cars per Household in ZIP Code 65041 (Hermann, MO): 4.3% Have No Car](cars-per-household-65041.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65041>
+- [Cars per Household in ZIP Code 65043 (Holts Summit, MO): 4.0% Have No Car](cars-per-household-65043.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65043>
+- [Cars per Household in ZIP Code 65047 (Kaiser, MO): 6.5% Have No Car](cars-per-household-65047.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65047>
+- [Cars per Household in ZIP Code 65049 (Lake Ozark, MO): 2.8% Have No Car](cars-per-household-65049.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65049>
+- [Cars per Household in ZIP Code 65051 (Linn, MO): 8.2% Have No Car](cars-per-household-65051.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65051>
+- [Cars per Household in ZIP Code 65052 (Linn Creek, MO): 1.6% Have No Car](cars-per-household-65052.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65052>
+- [Cars per Household in ZIP Code 65053 (Lohman, MO): 0.0% Have No Car](cars-per-household-65053.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65053>
+- [Cars per Household in ZIP Code 65058 (Meta, MO): 5.0% Have No Car](cars-per-household-65058.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65058>
+- [Cars per Household in ZIP Code 65063 (New Bloomfield, MO): 2.7% Have No Car](cars-per-household-65063.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65063>
+- [Cars per Household in ZIP Code 65065 (Osage Beach, MO): 5.9% Have No Car](cars-per-household-65065.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65065>
+- [Cars per Household in ZIP Code 65066 (Owensville, MO): 5.5% Have No Car](cars-per-household-65066.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65066>
+- [Cars per Household in ZIP Code 65072 (Rocky Mount, MO): 4.4% Have No Car](cars-per-household-65072.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65072>
+- [Cars per Household in ZIP Code 65074 (Russellville, MO): 1.9% Have No Car](cars-per-household-65074.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65074>
+- [Cars per Household in ZIP Code 65078 (Stover, MO): 6.1% Have No Car](cars-per-household-65078.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65078>
+- [Cars per Household in ZIP Code 65079 (Sunrise Beach, MO): 3.1% Have No Car](cars-per-household-65079.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65079>
+- [Cars per Household in ZIP Code 65081 (Tipton, MO): 6.2% Have No Car](cars-per-household-65081.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65081>
+- [Cars per Household in ZIP Code 65084 (Versailles, MO): 17.3% Have No Car](cars-per-household-65084.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65084>
+- [Cars per Household in ZIP Code 65231 (Auxvasse, MO): 0.7% Have No Car](cars-per-household-65231.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65231>
+- [Cars per Household in ZIP Code 65233 (Boonville, MO): 5.0% Have No Car](cars-per-household-65233.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65233>
+- [Cars per Household in ZIP Code 65239 (Cairo, MO): 0.6% Have No Car](cars-per-household-65239.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65239>
+- [Cars per Household in ZIP Code 65240 (Centralia, MO): 4.0% Have No Car](cars-per-household-65240.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65240>
+- [Cars per Household in ZIP Code 65243 (Clark, MO): 17.0% Have No Car](cars-per-household-65243.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65243>
+- [Cars per Household in ZIP Code 65248 (Fayette, MO): 3.7% Have No Car](cars-per-household-65248.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65248>
+- [Cars per Household in ZIP Code 65254 (Glasgow, MO): 2.6% Have No Car](cars-per-household-65254.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65254>
+- [Cars per Household in ZIP Code 65255 (Hallsville, MO): 2.6% Have No Car](cars-per-household-65255.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65255>
+- [Cars per Household in ZIP Code 65256 (Harrisburg, MO): 1.0% Have No Car](cars-per-household-65256.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65256>
+- [Cars per Household in ZIP Code 65257 (Higbee, MO): 5.1% Have No Car](cars-per-household-65257.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65257>
+- [Cars per Household in ZIP Code 65259 (Huntsville, MO): 3.0% Have No Car](cars-per-household-65259.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65259>
+- [Cars per Household in ZIP Code 65263 (Madison, MO): 7.9% Have No Car](cars-per-household-65263.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65263>
+- [Cars per Household in ZIP Code 65265 (Mexico, MO): 8.1% Have No Car](cars-per-household-65265.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65265>
+- [Cars per Household in ZIP Code 65270 (Moberly, MO): 7.9% Have No Car](cars-per-household-65270.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65270>
+- [Cars per Household in ZIP Code 65274 (New Franklin, MO): 5.0% Have No Car](cars-per-household-65274.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65274>
+- [Cars per Household in ZIP Code 65275 (Paris, MO): 3.2% Have No Car](cars-per-household-65275.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65275>
+- [Cars per Household in ZIP Code 65276 (Pilot Grove, MO): 6.1% Have No Car](cars-per-household-65276.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65276>
+- [Cars per Household in ZIP Code 65279 (Rocheport, MO): 1.6% Have No Car](cars-per-household-65279.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65279>
+- [Cars per Household in ZIP Code 65281 (Salisbury, MO): 4.7% Have No Car](cars-per-household-65281.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65281>
+- [Cars per Household in ZIP Code 65284 (Sturgeon, MO): 4.7% Have No Car](cars-per-household-65284.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65284>
+- [Cars per Household in ZIP Code 65305 (Whiteman Air Force Base, MO)](cars-per-household-65305.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65305>
+- [Cars per Household in ZIP Code 65324 (Climax Springs, MO): 0.0% Have No Car](cars-per-household-65324.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65324>
+- [Cars per Household in ZIP Code 65325 (Cole Camp, MO): 2.2% Have No Car](cars-per-household-65325.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65325>
+- [Cars per Household in ZIP Code 65326 (Edwards, MO): 3.0% Have No Car](cars-per-household-65326.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65326>
+- [Cars per Household in ZIP Code 65332 (Green Ridge, MO): 0.3% Have No Car](cars-per-household-65332.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65332>
+- [Cars per Household in ZIP Code 65336 (Knob Noster, MO): 0.5% Have No Car](cars-per-household-65336.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65336>
+- [Cars per Household in ZIP Code 65337 (La Monte, MO): 5.5% Have No Car](cars-per-household-65337.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65337>
+- [Cars per Household in ZIP Code 65338 (Lincoln, MO): 2.8% Have No Car](cars-per-household-65338.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65338>
+- [Cars per Household in ZIP Code 65340 (Marshall, MO): 5.2% Have No Car](cars-per-household-65340.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65340>
+- [Cars per Household in ZIP Code 65348 (Otterville, MO): 2.6% Have No Car](cars-per-household-65348.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65348>
+- [Cars per Household in ZIP Code 65349 (Slater, MO): 18.3% Have No Car](cars-per-household-65349.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65349>
+- [Cars per Household in ZIP Code 65350 (Smithton, MO): 9.7% Have No Car](cars-per-household-65350.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65350>
+- [Cars per Household in ZIP Code 65351 (Sweet Springs, MO): 5.2% Have No Car](cars-per-household-65351.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65351>
+- [Cars per Household in ZIP Code 65355 (Warsaw, MO): 4.5% Have No Car](cars-per-household-65355.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65355>
+- [Cars per Household in ZIP Code 65360 (Windsor, MO): 9.4% Have No Car](cars-per-household-65360.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65360>
+- [Cars per Household in ZIP Code 65438 (Birch Tree, MO): 7.2% Have No Car](cars-per-household-65438.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65438>
+- [Cars per Household in ZIP Code 65441 (Bourbon, MO): 4.0% Have No Car](cars-per-household-65441.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65441>
+- [Cars per Household in ZIP Code 65452 (Crocker, MO): 3.5% Have No Car](cars-per-household-65452.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65452>
+- [Cars per Household in ZIP Code 65453 (Cuba, MO): 4.7% Have No Car](cars-per-household-65453.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65453>
+- [Cars per Household in ZIP Code 65459 (Dixon, MO): 2.7% Have No Car](cars-per-household-65459.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65459>
+- [Cars per Household in ZIP Code 65462 (Edgar Springs, MO): 3.4% Have No Car](cars-per-household-65462.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65462>
+- [Cars per Household in ZIP Code 65466 (Eminence, MO): 5.6% Have No Car](cars-per-household-65466.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65466>
+- [Cars per Household in ZIP Code 65473 (Fort Leonard Wood, MO): 5.6% Have No Car](cars-per-household-65473.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65473>
+- [Cars per Household in ZIP Code 65483 (Houston, MO): 11.7% Have No Car](cars-per-household-65483.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65483>
+- [Cars per Household in ZIP Code 65486 (Iberia, MO): 3.0% Have No Car](cars-per-household-65486.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65486>
+- [Cars per Household in ZIP Code 65535 (Leasburg, MO): 6.2% Have No Car](cars-per-household-65535.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65535>
+- [Cars per Household in ZIP Code 65542 (Licking, MO): 10.0% Have No Car](cars-per-household-65542.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65542>
+- [Cars per Household in ZIP Code 65548 (Mountain View, MO): 6.3% Have No Car](cars-per-household-65548.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65548>
+- [Cars per Household in ZIP Code 65550 (Newburg, MO): 3.6% Have No Car](cars-per-household-65550.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65550>
+- [Cars per Household in ZIP Code 65552 (Plato, MO): 0.3% Have No Car](cars-per-household-65552.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65552>
+- [Cars per Household in ZIP Code 65555 (Raymondville, MO): 5.4% Have No Car](cars-per-household-65555.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65555>
+- [Cars per Household in ZIP Code 65556 (Richland, MO): 7.0% Have No Car](cars-per-household-65556.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65556>
+- [Cars per Household in ZIP Code 65559 (Saint James, MO): 5.9% Have No Car](cars-per-household-65559.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65559>
+- [Cars per Household in ZIP Code 65560 (Salem, MO): 5.8% Have No Car](cars-per-household-65560.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65560>
+- [Cars per Household in ZIP Code 65565 (Steelville, MO): 5.7% Have No Car](cars-per-household-65565.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65565>
+- [Cars per Household in ZIP Code 65567 (Stoutland, MO): 3.9% Have No Car](cars-per-household-65567.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65567>
+- [Cars per Household in ZIP Code 65571 (Summersville, MO): 7.0% Have No Car](cars-per-household-65571.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65571>
+- [Cars per Household in ZIP Code 65582 (Vienna, MO): 2.1% Have No Car](cars-per-household-65582.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65582>
+- [Cars per Household in ZIP Code 65583 (Waynesville, MO): 1.6% Have No Car](cars-per-household-65583.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65583>
+- [Cars per Household in ZIP Code 65584 (Saint Robert, MO): 4.4% Have No Car](cars-per-household-65584.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65584>
+- [Cars per Household in ZIP Code 65588 (Winona, MO): 5.0% Have No Car](cars-per-household-65588.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65588>
+- [Cars per Household in ZIP Code 65590 (Long Lane, MO): 2.0% Have No Car](cars-per-household-65590.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65590>
+- [Cars per Household in ZIP Code 65591 (Montreal, MO): 2.0% Have No Car](cars-per-household-65591.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65591>
+- [Cars per Household in ZIP Code 65604 (Ash Grove, MO): 13.7% Have No Car](cars-per-household-65604.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65604>
+- [Cars per Household in ZIP Code 65605 (Aurora, MO): 5.6% Have No Car](cars-per-household-65605.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65605>
+- [Cars per Household in ZIP Code 65606 (Alton, MO): 6.1% Have No Car](cars-per-household-65606.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65606>
+- [Cars per Household in ZIP Code 65608 (Ava, MO): 5.5% Have No Car](cars-per-household-65608.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65608>
+- [Cars per Household in ZIP Code 65610 (Billings, MO): 1.4% Have No Car](cars-per-household-65610.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65610>
+- [Cars per Household in ZIP Code 65611 (Blue Eye, MO): 2.0% Have No Car](cars-per-household-65611.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65611>
+- [Cars per Household in ZIP Code 65612 (Bois D Arc, MO): 0.0% Have No Car](cars-per-household-65612.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65612>
+- [Cars per Household in ZIP Code 65613 (Bolivar, MO): 4.0% Have No Car](cars-per-household-65613.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65613>
+- [Cars per Household in ZIP Code 65617 (Brighton, MO): 0.0% Have No Car](cars-per-household-65617.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65617>
+- [Cars per Household in ZIP Code 65619 (Brookline, MO): 2.0% Have No Car](cars-per-household-65619.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65619>
+- [Cars per Household in ZIP Code 65622 (Buffalo, MO): 3.6% Have No Car](cars-per-household-65622.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65622>
+- [Cars per Household in ZIP Code 65624 (Cape Fair, MO): 1.4% Have No Car](cars-per-household-65624.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65624>
+- [Cars per Household in ZIP Code 65625 (Cassville, MO): 4.7% Have No Car](cars-per-household-65625.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65625>
+- [Cars per Household in ZIP Code 65626 (Caulfield, MO): 3.2% Have No Car](cars-per-household-65626.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65626>
+- [Cars per Household in ZIP Code 65631 (Clever, MO): 2.9% Have No Car](cars-per-household-65631.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65631>
+- [Cars per Household in ZIP Code 65632 (Conway, MO): 9.3% Have No Car](cars-per-household-65632.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65632>
+- [Cars per Household in ZIP Code 65633 (Crane, MO): 6.2% Have No Car](cars-per-household-65633.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65633>
+- [Cars per Household in ZIP Code 65644 (Elkland, MO): 1.5% Have No Car](cars-per-household-65644.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65644>
+- [Cars per Household in ZIP Code 65646 (Everton, MO): 0.9% Have No Car](cars-per-household-65646.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65646>
+- [Cars per Household in ZIP Code 65647 (Exeter, MO): 5.7% Have No Car](cars-per-household-65647.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65647>
+- [Cars per Household in ZIP Code 65648 (Fair Grove, MO): 1.2% Have No Car](cars-per-household-65648.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65648>
+- [Cars per Household in ZIP Code 65649 (Fair Play, MO): 1.8% Have No Car](cars-per-household-65649.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65649>
+- [Cars per Household in ZIP Code 65650 (Flemington, MO): 13.0% Have No Car](cars-per-household-65650.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65650>
+- [Cars per Household in ZIP Code 65652 (Fordland, MO): 3.0% Have No Car](cars-per-household-65652.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65652>
+- [Cars per Household in ZIP Code 65653 (Forsyth, MO): 3.5% Have No Car](cars-per-household-65653.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65653>
+- [Cars per Household in ZIP Code 65655 (Gainesville, MO): 6.5% Have No Car](cars-per-household-65655.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65655>
+- [Cars per Household in ZIP Code 65656 (Galena, MO): 5.0% Have No Car](cars-per-household-65656.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65656>
+- [Cars per Household in ZIP Code 65658 (Golden, MO): 4.4% Have No Car](cars-per-household-65658.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65658>
+- [Cars per Household in ZIP Code 65661 (Greenfield, MO): 8.0% Have No Car](cars-per-household-65661.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65661>
+- [Cars per Household in ZIP Code 65663 (Half Way, MO): 2.6% Have No Car](cars-per-household-65663.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65663>
+- [Cars per Household in ZIP Code 65667 (Hartville, MO): 10.4% Have No Car](cars-per-household-65667.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65667>
+- [Cars per Household in ZIP Code 65668 (Hermitage, MO): 2.1% Have No Car](cars-per-household-65668.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65668>
+- [Cars per Household in ZIP Code 65669 (Highlandville, MO): 1.3% Have No Car](cars-per-household-65669.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65669>
+- [Cars per Household in ZIP Code 65672 (Hollister, MO): 5.9% Have No Car](cars-per-household-65672.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65672>
+- [Cars per Household in ZIP Code 65674 (Humansville, MO): 7.3% Have No Car](cars-per-household-65674.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65674>
+- [Cars per Household in ZIP Code 65679 (Kirbyville, MO): 3.3% Have No Car](cars-per-household-65679.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65679>
+- [Cars per Household in ZIP Code 65681 (Lampe, MO): 6.2% Have No Car](cars-per-household-65681.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65681>
+- [Cars per Household in ZIP Code 65682 (Lockwood, MO): 9.8% Have No Car](cars-per-household-65682.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65682>
+- [Cars per Household in ZIP Code 65686 (Kimberling City, MO): 2.3% Have No Car](cars-per-household-65686.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65686>
+- [Cars per Household in ZIP Code 65689 (Cabool, MO): 11.9% Have No Car](cars-per-household-65689.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65689>
+- [Cars per Household in ZIP Code 65704 (Mansfield, MO): 7.7% Have No Car](cars-per-household-65704.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65704>
+- [Cars per Household in ZIP Code 65705 (Marionville, MO): 6.7% Have No Car](cars-per-household-65705.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65705>
+- [Cars per Household in ZIP Code 65706 (Marshfield, MO): 5.0% Have No Car](cars-per-household-65706.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65706>
+- [Cars per Household in ZIP Code 65707 (Miller, MO): 6.5% Have No Car](cars-per-household-65707.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65707>
+- [Cars per Household in ZIP Code 65708 (Monett, MO): 4.0% Have No Car](cars-per-household-65708.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65708>
+- [Cars per Household in ZIP Code 65710 (Morrisville, MO): 1.9% Have No Car](cars-per-household-65710.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65710>
+- [Cars per Household in ZIP Code 65711 (Mountain Grove, MO): 3.9% Have No Car](cars-per-household-65711.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65711>
+- [Cars per Household in ZIP Code 65712 (Mount Vernon, MO): 9.4% Have No Car](cars-per-household-65712.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65712>
+- [Cars per Household in ZIP Code 65713 (Niangua, MO): 5.4% Have No Car](cars-per-household-65713.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65713>
+- [Cars per Household in ZIP Code 65717 (Norwood, MO): 8.7% Have No Car](cars-per-household-65717.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65717>
+- [Cars per Household in ZIP Code 65723 (Pierce City, MO): 2.6% Have No Car](cars-per-household-65723.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65723>
+- [Cars per Household in ZIP Code 65724 (Pittsburg, MO): 6.9% Have No Car](cars-per-household-65724.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65724>
+- [Cars per Household in ZIP Code 65725 (Pleasant Hope, MO): 6.6% Have No Car](cars-per-household-65725.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65725>
+- [Cars per Household in ZIP Code 65734 (Purdy, MO): 5.7% Have No Car](cars-per-household-65734.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65734>
+- [Cars per Household in ZIP Code 65737 (Reeds Spring, MO): 5.6% Have No Car](cars-per-household-65737.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65737>
+- [Cars per Household in ZIP Code 65738 (Republic, MO): 2.5% Have No Car](cars-per-household-65738.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65738>
+- [Cars per Household in ZIP Code 65740 (Rockaway Beach, MO): 4.5% Have No Car](cars-per-household-65740.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65740>
+- [Cars per Household in ZIP Code 65742 (Rogersville, MO): 1.7% Have No Car](cars-per-household-65742.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65742>
+- [Cars per Household in ZIP Code 65745 (Seligman, MO): 6.6% Have No Car](cars-per-household-65745.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65745>
+- [Cars per Household in ZIP Code 65746 (Seymour, MO): 15.4% Have No Car](cars-per-household-65746.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65746>
+- [Cars per Household in ZIP Code 65747 (Shell Knob, MO): 1.9% Have No Car](cars-per-household-65747.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65747>
+- [Cars per Household in ZIP Code 65753 (Sparta, MO): 3.4% Have No Car](cars-per-household-65753.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65753>
+- [Cars per Household in ZIP Code 65757 (Strafford, MO): 0.8% Have No Car](cars-per-household-65757.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65757>
+- [Cars per Household in ZIP Code 65761 (Theodosia, MO): 3.2% Have No Car](cars-per-household-65761.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65761>
+- [Cars per Household in ZIP Code 65764 (Tunas, MO): 20.0% Have No Car](cars-per-household-65764.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65764>
+- [Cars per Household in ZIP Code 65767 (Urbana, MO): 1.3% Have No Car](cars-per-household-65767.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65767>
+- [Cars per Household in ZIP Code 65769 (Verona, MO): 2.2% Have No Car](cars-per-household-65769.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65769>
+- [Cars per Household in ZIP Code 65770 (Walnut Grove, MO): 0.9% Have No Car](cars-per-household-65770.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65770>
+- [Cars per Household in ZIP Code 65771 (Walnut Shade, MO): 0.9% Have No Car](cars-per-household-65771.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65771>
+- [Cars per Household in ZIP Code 65772 (Washburn, MO): 2.9% Have No Car](cars-per-household-65772.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65772>
+- [Cars per Household in ZIP Code 65779 (Wheatland, MO): 8.0% Have No Car](cars-per-household-65779.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65779>
+- [Cars per Household in ZIP Code 65781 (Willard, MO): 0.9% Have No Car](cars-per-household-65781.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65781>
+- [Cars per Household in ZIP Code 65785 (Stockton, MO): 4.4% Have No Car](cars-per-household-65785.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65785>
+- [Cars per Household in ZIP Code 65786 (Macks Creek, MO): 0.6% Have No Car](cars-per-household-65786.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65786>
+- [Cars per Household in ZIP Code 65787 (Roach, MO): 4.0% Have No Car](cars-per-household-65787.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65787>
+- [Cars per Household in ZIP Code 65789 (Pomona, MO): 7.1% Have No Car](cars-per-household-65789.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65789>
+- [Cars per Household in ZIP Code 65791 (Thayer, MO): 5.2% Have No Car](cars-per-household-65791.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65791>
+- [Cars per Household in ZIP Code 65793 (Willow Springs, MO): 5.5% Have No Car](cars-per-household-65793.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65793>
+- [Cars per Household in ZIP Code 65806 (Springfield, MO): 20.5% Have No Car](cars-per-household-65806.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65806>
+- [Cars per Household in ZIP Code 65809 (Springfield, MO): 3.4% Have No Car](cars-per-household-65809.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/65809>
+- [Cars per Household in ZIP Code 66006 (Baldwin City, KS): 5.8% Have No Car](cars-per-household-66006.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66006>
+- [Cars per Household in ZIP Code 66007 (Basehor, KS): 1.4% Have No Car](cars-per-household-66007.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66007>
+- [Cars per Household in ZIP Code 66012 (Bonner Springs, KS): 1.9% Have No Car](cars-per-household-66012.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66012>
+- [Cars per Household in ZIP Code 66013 (Bucyrus, KS): 0.0% Have No Car](cars-per-household-66013.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66013>
+- [Cars per Household in ZIP Code 66018 (De Soto, KS): 3.0% Have No Car](cars-per-household-66018.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66018>
+- [Cars per Household in ZIP Code 66020 (Easton, KS): 3.2% Have No Car](cars-per-household-66020.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66020>
+- [Cars per Household in ZIP Code 66021 (Edgerton, KS): 0.1% Have No Car](cars-per-household-66021.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66021>
+- [Cars per Household in ZIP Code 66023 (Effingham, KS): 0.7% Have No Car](cars-per-household-66023.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66023>
+- [Cars per Household in ZIP Code 66025 (Eudora, KS): 5.4% Have No Car](cars-per-household-66025.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66025>
+- [Cars per Household in ZIP Code 66027 (Fort Leavenworth, KS): 4.4% Have No Car](cars-per-household-66027.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66027>
+- [Cars per Household in ZIP Code 66032 (Garnett, KS): 9.4% Have No Car](cars-per-household-66032.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66032>
+- [Cars per Household in ZIP Code 66040 (Lacygne, KS): 7.2% Have No Car](cars-per-household-66040.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66040>
+- [Cars per Household in ZIP Code 66043 (Lansing, KS): 1.8% Have No Car](cars-per-household-66043.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66043>
+- [Cars per Household in ZIP Code 66050 (Lecompton, KS): 0.7% Have No Car](cars-per-household-66050.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66050>
+- [Cars per Household in ZIP Code 66052 (Linwood, KS): 0.4% Have No Car](cars-per-household-66052.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66052>
+- [Cars per Household in ZIP Code 66053 (Louisburg, KS): 1.4% Have No Car](cars-per-household-66053.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66053>
+- [Cars per Household in ZIP Code 66054 (Mc Louth, KS): 0.3% Have No Car](cars-per-household-66054.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66054>
+- [Cars per Household in ZIP Code 66056 (Mound City, KS): 2.3% Have No Car](cars-per-household-66056.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66056>
+- [Cars per Household in ZIP Code 66060 (Nortonville, KS): 2.6% Have No Car](cars-per-household-66060.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66060>
+- [Cars per Household in ZIP Code 66064 (Osawatomie, KS): 4.2% Have No Car](cars-per-household-66064.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66064>
+- [Cars per Household in ZIP Code 66066 (Oskaloosa, KS): 0.1% Have No Car](cars-per-household-66066.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66066>
+- [Cars per Household in ZIP Code 66070 (Ozawkie, KS): 2.3% Have No Car](cars-per-household-66070.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66070>
+- [Cars per Household in ZIP Code 66071 (Paola, KS): 2.4% Have No Car](cars-per-household-66071.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66071>
+- [Cars per Household in ZIP Code 66073 (Perry, KS): 1.8% Have No Car](cars-per-household-66073.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66073>
+- [Cars per Household in ZIP Code 66075 (Pleasanton, KS): 5.2% Have No Car](cars-per-household-66075.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66075>
+- [Cars per Household in ZIP Code 66076 (Pomona, KS): 1.2% Have No Car](cars-per-household-66076.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66076>
+- [Cars per Household in ZIP Code 66085 (Stilwell, KS): 1.0% Have No Car](cars-per-household-66085.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66085>
+- [Cars per Household in ZIP Code 66086 (Tonganoxie, KS): 5.1% Have No Car](cars-per-household-66086.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66086>
+- [Cars per Household in ZIP Code 66087 (Troy, KS): 4.3% Have No Car](cars-per-household-66087.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66087>
+- [Cars per Household in ZIP Code 66088 (Valley Falls, KS): 11.9% Have No Car](cars-per-household-66088.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66088>
+- [Cars per Household in ZIP Code 66090 (Wathena, KS): 2.5% Have No Car](cars-per-household-66090.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66090>
+- [Cars per Household in ZIP Code 66092 (Wellsville, KS): 1.9% Have No Car](cars-per-household-66092.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66092>
+- [Cars per Household in ZIP Code 66105 (Kansas City, KS): 6.6% Have No Car](cars-per-household-66105.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66105>
+- [Cars per Household in ZIP Code 66111 (Kansas City, KS): 4.0% Have No Car](cars-per-household-66111.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66111>
+- [Cars per Household in ZIP Code 66206 (Leawood, KS): 3.3% Have No Car](cars-per-household-66206.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66206>
+- [Cars per Household in ZIP Code 66211 (Leawood, KS): 4.3% Have No Car](cars-per-household-66211.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66211>
+- [Cars per Household in ZIP Code 66214 (Overland Park, KS): 5.9% Have No Car](cars-per-household-66214.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66214>
+- [Cars per Household in ZIP Code 66217 (Shawnee, KS): 10.9% Have No Car](cars-per-household-66217.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66217>
+- [Cars per Household in ZIP Code 66218 (Shawnee, KS): 1.0% Have No Car](cars-per-household-66218.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66218>
+- [Cars per Household in ZIP Code 66220 (Lenexa, KS): 1.7% Have No Car](cars-per-household-66220.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66220>
+- [Cars per Household in ZIP Code 66227 (Lenexa, KS): 1.8% Have No Car](cars-per-household-66227.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66227>
+- [Cars per Household in ZIP Code 66401 (Alma, KS): 1.1% Have No Car](cars-per-household-66401.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66401>
+- [Cars per Household in ZIP Code 66402 (Auburn, KS): 5.7% Have No Car](cars-per-household-66402.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66402>
+- [Cars per Household in ZIP Code 66409 (Berryton, KS): 0.0% Have No Car](cars-per-household-66409.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66409>
+- [Cars per Household in ZIP Code 66413 (Burlingame, KS): 2.8% Have No Car](cars-per-household-66413.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66413>
+- [Cars per Household in ZIP Code 66414 (Carbondale, KS): 3.0% Have No Car](cars-per-household-66414.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66414>
+- [Cars per Household in ZIP Code 66427 (Frankfort, KS): 2.9% Have No Car](cars-per-household-66427.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66427>
+- [Cars per Household in ZIP Code 66434 (Hiawatha, KS): 4.2% Have No Car](cars-per-household-66434.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66434>
+- [Cars per Household in ZIP Code 66436 (Holton, KS): 10.3% Have No Car](cars-per-household-66436.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66436>
+- [Cars per Household in ZIP Code 66439 (Horton, KS): 7.9% Have No Car](cars-per-household-66439.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66439>
+- [Cars per Household in ZIP Code 66440 (Hoyt, KS): 1.9% Have No Car](cars-per-household-66440.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66440>
+- [Cars per Household in ZIP Code 66451 (Lyndon, KS): 3.4% Have No Car](cars-per-household-66451.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66451>
+- [Cars per Household in ZIP Code 66508 (Marysville, KS): 5.9% Have No Car](cars-per-household-66508.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66508>
+- [Cars per Household in ZIP Code 66509 (Mayetta, KS): 5.9% Have No Car](cars-per-household-66509.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66509>
+- [Cars per Household in ZIP Code 66512 (Meriden, KS): 7.4% Have No Car](cars-per-household-66512.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66512>
+- [Cars per Household in ZIP Code 66517 (Ogden, KS): 9.2% Have No Car](cars-per-household-66517.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66517>
+- [Cars per Household in ZIP Code 66521 (Onaga, KS): 5.9% Have No Car](cars-per-household-66521.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66521>
+- [Cars per Household in ZIP Code 66523 (Osage City, KS): 4.1% Have No Car](cars-per-household-66523.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66523>
+- [Cars per Household in ZIP Code 66524 (Overbrook, KS): 1.7% Have No Car](cars-per-household-66524.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66524>
+- [Cars per Household in ZIP Code 66531 (Riley, KS): 1.0% Have No Car](cars-per-household-66531.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66531>
+- [Cars per Household in ZIP Code 66533 (Rossville, KS): 4.6% Have No Car](cars-per-household-66533.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66533>
+- [Cars per Household in ZIP Code 66534 (Sabetha, KS): 6.9% Have No Car](cars-per-household-66534.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66534>
+- [Cars per Household in ZIP Code 66535 (Saint George, KS): 0.8% Have No Car](cars-per-household-66535.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66535>
+- [Cars per Household in ZIP Code 66536 (Saint Marys, KS): 2.3% Have No Car](cars-per-household-66536.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66536>
+- [Cars per Household in ZIP Code 66537 (Scranton, KS): 2.7% Have No Car](cars-per-household-66537.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66537>
+- [Cars per Household in ZIP Code 66538 (Seneca, KS): 4.3% Have No Car](cars-per-household-66538.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66538>
+- [Cars per Household in ZIP Code 66539 (Silver Lake, KS): 2.6% Have No Car](cars-per-household-66539.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66539>
+- [Cars per Household in ZIP Code 66542 (Tecumseh, KS): 0.9% Have No Car](cars-per-household-66542.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66542>
+- [Cars per Household in ZIP Code 66547 (Wamego, KS): 1.6% Have No Car](cars-per-household-66547.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66547>
+- [Cars per Household in ZIP Code 66549 (Westmoreland, KS): 2.8% Have No Car](cars-per-household-66549.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66549>
+- [Cars per Household in ZIP Code 66603 (Topeka, KS): 17.9% Have No Car](cars-per-household-66603.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66603>
+- [Cars per Household in ZIP Code 66606 (Topeka, KS): 12.9% Have No Car](cars-per-household-66606.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66606>
+- [Cars per Household in ZIP Code 66607 (Topeka, KS): 21.2% Have No Car](cars-per-household-66607.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66607>
+- [Cars per Household in ZIP Code 66608 (Topeka, KS): 6.8% Have No Car](cars-per-household-66608.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66608>
+- [Cars per Household in ZIP Code 66609 (Topeka, KS): 5.5% Have No Car](cars-per-household-66609.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66609>
+- [Cars per Household in ZIP Code 66610 (Topeka, KS): 0.9% Have No Car](cars-per-household-66610.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66610>
+- [Cars per Household in ZIP Code 66611 (Topeka, KS): 7.9% Have No Car](cars-per-household-66611.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66611>
+- [Cars per Household in ZIP Code 66612 (Topeka, KS): 39.4% Have No Car](cars-per-household-66612.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66612>
+- [Cars per Household in ZIP Code 66615 (Topeka, KS): 6.1% Have No Car](cars-per-household-66615.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66615>
+- [Cars per Household in ZIP Code 66616 (Topeka, KS): 11.8% Have No Car](cars-per-household-66616.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66616>
+- [Cars per Household in ZIP Code 66617 (Topeka, KS): 4.6% Have No Car](cars-per-household-66617.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66617>
+- [Cars per Household in ZIP Code 66618 (Topeka, KS): 1.2% Have No Car](cars-per-household-66618.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66618>
+- [Cars per Household in ZIP Code 66619 (Topeka, KS): 1.7% Have No Car](cars-per-household-66619.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66619>
+- [Cars per Household in ZIP Code 66701 (Fort Scott, KS): 4.5% Have No Car](cars-per-household-66701.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66701>
+- [Cars per Household in ZIP Code 66712 (Arma, KS): 4.3% Have No Car](cars-per-household-66712.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66712>
+- [Cars per Household in ZIP Code 66713 (Baxter Springs, KS): 7.4% Have No Car](cars-per-household-66713.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66713>
+- [Cars per Household in ZIP Code 66720 (Chanute, KS): 4.3% Have No Car](cars-per-household-66720.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66720>
+- [Cars per Household in ZIP Code 66725 (Columbus, KS): 3.7% Have No Car](cars-per-household-66725.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66725>
+- [Cars per Household in ZIP Code 66733 (Erie, KS): 5.1% Have No Car](cars-per-household-66733.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66733>
+- [Cars per Household in ZIP Code 66736 (Fredonia, KS): 5.9% Have No Car](cars-per-household-66736.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66736>
+- [Cars per Household in ZIP Code 66739 (Galena, KS): 5.1% Have No Car](cars-per-household-66739.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66739>
+- [Cars per Household in ZIP Code 66743 (Girard, KS): 6.2% Have No Car](cars-per-household-66743.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66743>
+- [Cars per Household in ZIP Code 66748 (Humboldt, KS): 5.4% Have No Car](cars-per-household-66748.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66748>
+- [Cars per Household in ZIP Code 66749 (Iola, KS): 9.4% Have No Car](cars-per-household-66749.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66749>
+- [Cars per Household in ZIP Code 66757 (Neodesha, KS): 5.8% Have No Car](cars-per-household-66757.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66757>
+- [Cars per Household in ZIP Code 66763 (Frontenac, KS): 3.6% Have No Car](cars-per-household-66763.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66763>
+- [Cars per Household in ZIP Code 66776 (Thayer, KS): 3.8% Have No Car](cars-per-household-66776.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66776>
+- [Cars per Household in ZIP Code 66783 (Yates Center, KS): 4.8% Have No Car](cars-per-household-66783.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66783>
+- [Cars per Household in ZIP Code 66839 (Burlington, KS): 8.1% Have No Car](cars-per-household-66839.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66839>
+- [Cars per Household in ZIP Code 66845 (Cottonwood Falls, KS): 5.1% Have No Car](cars-per-household-66845.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66845>
+- [Cars per Household in ZIP Code 66846 (Council Grove, KS): 8.5% Have No Car](cars-per-household-66846.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66846>
+- [Cars per Household in ZIP Code 66856 (Lebo, KS): 1.3% Have No Car](cars-per-household-66856.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66856>
+- [Cars per Household in ZIP Code 66860 (Madison, KS): 12.1% Have No Car](cars-per-household-66860.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66860>
+- [Cars per Household in ZIP Code 66861 (Marion, KS): 5.0% Have No Car](cars-per-household-66861.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66861>
+- [Cars per Household in ZIP Code 66866 (Peabody, KS): 2.7% Have No Car](cars-per-household-66866.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66866>
+- [Cars per Household in ZIP Code 66871 (Waverly, KS): 1.5% Have No Car](cars-per-household-66871.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66871>
+- [Cars per Household in ZIP Code 66901 (Concordia, KS): 6.9% Have No Car](cars-per-household-66901.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66901>
+- [Cars per Household in ZIP Code 66935 (Belleville, KS): 4.8% Have No Car](cars-per-household-66935.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66935>
+- [Cars per Household in ZIP Code 66938 (Clyde, KS): 4.4% Have No Car](cars-per-household-66938.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66938>
+- [Cars per Household in ZIP Code 66956 (Mankato, KS): 1.9% Have No Car](cars-per-household-66956.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66956>
+- [Cars per Household in ZIP Code 66967 (Smith Center, KS): 3.0% Have No Car](cars-per-household-66967.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66967>
+- [Cars per Household in ZIP Code 66968 (Washington, KS): 1.7% Have No Car](cars-per-household-66968.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/66968>
+- [Cars per Household in ZIP Code 67001 (Andale, KS): 0.4% Have No Car](cars-per-household-67001.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67001>
+- [Cars per Household in ZIP Code 67003 (Anthony, KS): 2.0% Have No Car](cars-per-household-67003.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67003>
+- [Cars per Household in ZIP Code 67013 (Belle Plaine, KS): 5.4% Have No Car](cars-per-household-67013.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67013>
+- [Cars per Household in ZIP Code 67017 (Benton, KS): 4.2% Have No Car](cars-per-household-67017.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67017>
+- [Cars per Household in ZIP Code 67020 (Burrton, KS): 0.4% Have No Car](cars-per-household-67020.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67020>
+- [Cars per Household in ZIP Code 67022 (Caldwell, KS): 5.4% Have No Car](cars-per-household-67022.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67022>
+- [Cars per Household in ZIP Code 67025 (Cheney, KS): 6.5% Have No Car](cars-per-household-67025.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67025>
+- [Cars per Household in ZIP Code 67026 (Clearwater, KS): 1.5% Have No Car](cars-per-household-67026.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67026>
+- [Cars per Household in ZIP Code 67030 (Colwich, KS): 0.7% Have No Car](cars-per-household-67030.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67030>
+- [Cars per Household in ZIP Code 67031 (Conway Springs, KS): 2.8% Have No Car](cars-per-household-67031.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67031>
+- [Cars per Household in ZIP Code 67039 (Douglass, KS): 3.3% Have No Car](cars-per-household-67039.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67039>
+- [Cars per Household in ZIP Code 67045 (Eureka, KS): 4.1% Have No Car](cars-per-household-67045.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67045>
+- [Cars per Household in ZIP Code 67050 (Garden Plain, KS): 0.6% Have No Car](cars-per-household-67050.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67050>
+- [Cars per Household in ZIP Code 67052 (Goddard, KS): 2.2% Have No Car](cars-per-household-67052.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67052>
+- [Cars per Household in ZIP Code 67054 (Greensburg, KS): 4.8% Have No Car](cars-per-household-67054.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67054>
+- [Cars per Household in ZIP Code 67056 (Halstead, KS): 2.8% Have No Car](cars-per-household-67056.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67056>
+- [Cars per Household in ZIP Code 67058 (Harper, KS): 9.4% Have No Car](cars-per-household-67058.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67058>
+- [Cars per Household in ZIP Code 67062 (Hesston, KS): 1.7% Have No Car](cars-per-household-67062.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67062>
+- [Cars per Household in ZIP Code 67063 (Hillsboro, KS): 3.9% Have No Car](cars-per-household-67063.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67063>
+- [Cars per Household in ZIP Code 67067 (Kechi, KS): 2.3% Have No Car](cars-per-household-67067.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67067>
+- [Cars per Household in ZIP Code 67068 (Kingman, KS): 6.0% Have No Car](cars-per-household-67068.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67068>
+- [Cars per Household in ZIP Code 67074 (Leon, KS): 1.6% Have No Car](cars-per-household-67074.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67074>
+- [Cars per Household in ZIP Code 67101 (Maize, KS): 10.7% Have No Car](cars-per-household-67101.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67101>
+- [Cars per Household in ZIP Code 67104 (Medicine Lodge, KS): 4.6% Have No Car](cars-per-household-67104.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67104>
+- [Cars per Household in ZIP Code 67107 (Moundridge, KS): 3.3% Have No Car](cars-per-household-67107.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67107>
+- [Cars per Household in ZIP Code 67108 (Mount Hope, KS): 4.9% Have No Car](cars-per-household-67108.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67108>
+- [Cars per Household in ZIP Code 67110 (Mulvane, KS): 8.1% Have No Car](cars-per-household-67110.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67110>
+- [Cars per Household in ZIP Code 67117 (North Newton, KS): 6.0% Have No Car](cars-per-household-67117.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67117>
+- [Cars per Household in ZIP Code 67119 (Oxford, KS): 9.5% Have No Car](cars-per-household-67119.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67119>
+- [Cars per Household in ZIP Code 67124 (Pratt, KS): 6.2% Have No Car](cars-per-household-67124.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67124>
+- [Cars per Household in ZIP Code 67133 (Rose Hill, KS): 2.6% Have No Car](cars-per-household-67133.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67133>
+- [Cars per Household in ZIP Code 67135 (Sedgwick, KS): 2.4% Have No Car](cars-per-household-67135.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67135>
+- [Cars per Household in ZIP Code 67144 (Towanda, KS): 1.1% Have No Car](cars-per-household-67144.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67144>
+- [Cars per Household in ZIP Code 67146 (Udall, KS): 3.1% Have No Car](cars-per-household-67146.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67146>
+- [Cars per Household in ZIP Code 67147 (Valley Center, KS): 7.4% Have No Car](cars-per-household-67147.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67147>
+- [Cars per Household in ZIP Code 67152 (Wellington, KS): 7.3% Have No Car](cars-per-household-67152.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67152>
+- [Cars per Household in ZIP Code 67154 (Whitewater, KS): 0.5% Have No Car](cars-per-household-67154.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67154>
+- [Cars per Household in ZIP Code 67202 (Wichita, KS): 12.4% Have No Car](cars-per-household-67202.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67202>
+- [Cars per Household in ZIP Code 67210 (Wichita, KS): 10.6% Have No Car](cars-per-household-67210.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67210>
+- [Cars per Household in ZIP Code 67215 (Wichita, KS): 0.7% Have No Car](cars-per-household-67215.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67215>
+- [Cars per Household in ZIP Code 67228 (Wichita, KS): 0.0% Have No Car](cars-per-household-67228.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67228>
+- [Cars per Household in ZIP Code 67230 (Wichita, KS): 0.8% Have No Car](cars-per-household-67230.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67230>
+- [Cars per Household in ZIP Code 67330 (Altamont, KS): 3.1% Have No Car](cars-per-household-67330.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67330>
+- [Cars per Household in ZIP Code 67333 (Caney, KS): 5.2% Have No Car](cars-per-household-67333.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67333>
+- [Cars per Household in ZIP Code 67335 (Cherryvale, KS): 0.3% Have No Car](cars-per-household-67335.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67335>
+- [Cars per Household in ZIP Code 67337 (Coffeyville, KS): 11.2% Have No Car](cars-per-household-67337.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67337>
+- [Cars per Household in ZIP Code 67356 (Oswego, KS): 7.2% Have No Car](cars-per-household-67356.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67356>
+- [Cars per Household in ZIP Code 67357 (Parsons, KS): 4.5% Have No Car](cars-per-household-67357.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67357>
+- [Cars per Household in ZIP Code 67361 (Sedan, KS): 3.4% Have No Car](cars-per-household-67361.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67361>
+- [Cars per Household in ZIP Code 67410 (Abilene, KS): 5.1% Have No Car](cars-per-household-67410.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67410>
+- [Cars per Household in ZIP Code 67420 (Beloit, KS): 9.4% Have No Car](cars-per-household-67420.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67420>
+- [Cars per Household in ZIP Code 67422 (Bennington, KS): 0.6% Have No Car](cars-per-household-67422.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67422>
+- [Cars per Household in ZIP Code 67431 (Chapman, KS): 2.9% Have No Car](cars-per-household-67431.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67431>
+- [Cars per Household in ZIP Code 67432 (Clay Center, KS): 7.7% Have No Car](cars-per-household-67432.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67432>
+- [Cars per Household in ZIP Code 67439 (Ellsworth, KS): 3.5% Have No Car](cars-per-household-67439.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67439>
+- [Cars per Household in ZIP Code 67443 (Galva, KS): 1.0% Have No Car](cars-per-household-67443.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67443>
+- [Cars per Household in ZIP Code 67448 (Gypsum, KS): 0.6% Have No Car](cars-per-household-67448.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67448>
+- [Cars per Household in ZIP Code 67449 (Herington, KS): 3.2% Have No Car](cars-per-household-67449.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67449>
+- [Cars per Household in ZIP Code 67455 (Lincoln, KS): 2.8% Have No Car](cars-per-household-67455.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67455>
+- [Cars per Household in ZIP Code 67456 (Lindsborg, KS): 2.2% Have No Car](cars-per-household-67456.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67456>
+- [Cars per Household in ZIP Code 67467 (Minneapolis, KS): 4.9% Have No Car](cars-per-household-67467.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67467>
+- [Cars per Household in ZIP Code 67473 (Osborne, KS): 1.1% Have No Car](cars-per-household-67473.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67473>
+- [Cars per Household in ZIP Code 67480 (Solomon, KS): 11.1% Have No Car](cars-per-household-67480.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67480>
+- [Cars per Household in ZIP Code 67487 (Wakefield, KS): 1.9% Have No Car](cars-per-household-67487.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67487>
+- [Cars per Household in ZIP Code 67505 (South Hutchinson, KS): 12.2% Have No Car](cars-per-household-67505.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67505>
+- [Cars per Household in ZIP Code 67522 (Buhler, KS): 5.1% Have No Car](cars-per-household-67522.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67522>
+- [Cars per Household in ZIP Code 67526 (Ellinwood, KS): 1.9% Have No Car](cars-per-household-67526.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67526>
+- [Cars per Household in ZIP Code 67543 (Haven, KS): 8.0% Have No Car](cars-per-household-67543.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67543>
+- [Cars per Household in ZIP Code 67544 (Hoisington, KS): 5.5% Have No Car](cars-per-household-67544.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67544>
+- [Cars per Household in ZIP Code 67546 (Inman, KS): 2.3% Have No Car](cars-per-household-67546.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67546>
+- [Cars per Household in ZIP Code 67547 (Kinsley, KS): 7.2% Have No Car](cars-per-household-67547.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67547>
+- [Cars per Household in ZIP Code 67548 (La Crosse, KS): 6.4% Have No Car](cars-per-household-67548.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67548>
+- [Cars per Household in ZIP Code 67550 (Larned, KS): 8.3% Have No Car](cars-per-household-67550.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67550>
+- [Cars per Household in ZIP Code 67554 (Lyons, KS): 4.3% Have No Car](cars-per-household-67554.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67554>
+- [Cars per Household in ZIP Code 67560 (Ness City, KS): 3.1% Have No Car](cars-per-household-67560.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67560>
+- [Cars per Household in ZIP Code 67561 (Nickerson, KS): 6.1% Have No Car](cars-per-household-67561.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67561>
+- [Cars per Household in ZIP Code 67570 (Pretty Prairie, KS): 5.4% Have No Car](cars-per-household-67570.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67570>
+- [Cars per Household in ZIP Code 67576 (St John, KS): 0.9% Have No Car](cars-per-household-67576.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67576>
+- [Cars per Household in ZIP Code 67579 (Sterling, KS): 3.1% Have No Car](cars-per-household-67579.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67579>
+- [Cars per Household in ZIP Code 67637 (Ellis, KS): 6.7% Have No Car](cars-per-household-67637.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67637>
+- [Cars per Household in ZIP Code 67642 (Hill City, KS): 4.3% Have No Car](cars-per-household-67642.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67642>
+- [Cars per Household in ZIP Code 67654 (Norton, KS): 2.9% Have No Car](cars-per-household-67654.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67654>
+- [Cars per Household in ZIP Code 67661 (Phillipsburg, KS): 5.3% Have No Car](cars-per-household-67661.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67661>
+- [Cars per Household in ZIP Code 67663 (Plainville, KS): 6.8% Have No Car](cars-per-household-67663.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67663>
+- [Cars per Household in ZIP Code 67665 (Russell, KS): 3.6% Have No Car](cars-per-household-67665.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67665>
+- [Cars per Household in ZIP Code 67669 (Stockton, KS): 7.1% Have No Car](cars-per-household-67669.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67669>
+- [Cars per Household in ZIP Code 67671 (Victoria, KS): 1.4% Have No Car](cars-per-household-67671.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67671>
+- [Cars per Household in ZIP Code 67672 (Wakeeney, KS): 3.3% Have No Car](cars-per-household-67672.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67672>
+- [Cars per Household in ZIP Code 67701 (Colby, KS): 3.9% Have No Car](cars-per-household-67701.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67701>
+- [Cars per Household in ZIP Code 67730 (Atwood, KS): 2.0% Have No Car](cars-per-household-67730.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67730>
+- [Cars per Household in ZIP Code 67735 (Goodland, KS): 3.2% Have No Car](cars-per-household-67735.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67735>
+- [Cars per Household in ZIP Code 67740 (Hoxie, KS): 2.7% Have No Car](cars-per-household-67740.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67740>
+- [Cars per Household in ZIP Code 67748 (Oakley, KS): 3.0% Have No Car](cars-per-household-67748.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67748>
+- [Cars per Household in ZIP Code 67749 (Oberlin, KS): 3.7% Have No Car](cars-per-household-67749.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67749>
+- [Cars per Household in ZIP Code 67752 (Quinter, KS): 1.2% Have No Car](cars-per-household-67752.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67752>
+- [Cars per Household in ZIP Code 67756 (Saint Francis, KS): 2.1% Have No Car](cars-per-household-67756.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67756>
+- [Cars per Household in ZIP Code 67835 (Cimarron, KS): 1.1% Have No Car](cars-per-household-67835.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67835>
+- [Cars per Household in ZIP Code 67839 (Dighton, KS): 2.1% Have No Car](cars-per-household-67839.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67839>
+- [Cars per Household in ZIP Code 67851 (Holcomb, KS): 2.3% Have No Car](cars-per-household-67851.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67851>
+- [Cars per Household in ZIP Code 67855 (Johnson, KS): 6.9% Have No Car](cars-per-household-67855.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67855>
+- [Cars per Household in ZIP Code 67860 (Lakin, KS): 2.2% Have No Car](cars-per-household-67860.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67860>
+- [Cars per Household in ZIP Code 67861 (Leoti, KS): 5.0% Have No Car](cars-per-household-67861.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67861>
+- [Cars per Household in ZIP Code 67864 (Meade, KS): 4.7% Have No Car](cars-per-household-67864.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67864>
+- [Cars per Household in ZIP Code 67867 (Montezuma, KS): 4.0% Have No Car](cars-per-household-67867.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67867>
+- [Cars per Household in ZIP Code 67870 (Satanta, KS): 8.2% Have No Car](cars-per-household-67870.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67870>
+- [Cars per Household in ZIP Code 67871 (Scott City, KS): 3.2% Have No Car](cars-per-household-67871.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67871>
+- [Cars per Household in ZIP Code 67876 (Spearville, KS): 7.7% Have No Car](cars-per-household-67876.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67876>
+- [Cars per Household in ZIP Code 67877 (Sublette, KS): 0.8% Have No Car](cars-per-household-67877.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67877>
+- [Cars per Household in ZIP Code 67878 (Syracuse, KS): 2.9% Have No Car](cars-per-household-67878.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67878>
+- [Cars per Household in ZIP Code 67879 (Tribune, KS): 4.4% Have No Car](cars-per-household-67879.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67879>
+- [Cars per Household in ZIP Code 67880 (Ulysses, KS): 5.0% Have No Car](cars-per-household-67880.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67880>
+- [Cars per Household in ZIP Code 67950 (Elkhart, KS): 2.7% Have No Car](cars-per-household-67950.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67950>
+- [Cars per Household in ZIP Code 67951 (Hugoton, KS): 4.0% Have No Car](cars-per-household-67951.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/67951>
+- [Cars per Household in ZIP Code 68002 (Arlington, NE): 0.3% Have No Car](cars-per-household-68002.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68002>
+- [Cars per Household in ZIP Code 68003 (Ashland, NE): 3.6% Have No Car](cars-per-household-68003.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68003>
+- [Cars per Household in ZIP Code 68017 (Ceresco, NE): 3.2% Have No Car](cars-per-household-68017.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68017>
+- [Cars per Household in ZIP Code 68023 (Fort Calhoun, NE): 6.2% Have No Car](cars-per-household-68023.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68023>
+- [Cars per Household in ZIP Code 68031 (Hooper, NE): 1.7% Have No Car](cars-per-household-68031.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68031>
+- [Cars per Household in ZIP Code 68037 (Louisville, NE): 1.9% Have No Car](cars-per-household-68037.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68037>
+- [Cars per Household in ZIP Code 68038 (Lyons, NE): 9.9% Have No Car](cars-per-household-68038.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68038>
+- [Cars per Household in ZIP Code 68045 (Oakland, NE): 4.5% Have No Car](cars-per-household-68045.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68045>
+- [Cars per Household in ZIP Code 68047 (Pender, NE): 0.4% Have No Car](cars-per-household-68047.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68047>
+- [Cars per Household in ZIP Code 68057 (Scribner, NE): 1.3% Have No Car](cars-per-household-68057.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68057>
+- [Cars per Household in ZIP Code 68059 (Springfield, NE): 0.5% Have No Car](cars-per-household-68059.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68059>
+- [Cars per Household in ZIP Code 68061 (Tekamah, NE): 5.3% Have No Car](cars-per-household-68061.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68061>
+- [Cars per Household in ZIP Code 68064 (Valley, NE): 4.2% Have No Car](cars-per-household-68064.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68064>
+- [Cars per Household in ZIP Code 68065 (Valparaiso, NE): 0.9% Have No Car](cars-per-household-68065.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68065>
+- [Cars per Household in ZIP Code 68069 (Waterloo, NE): 2.8% Have No Car](cars-per-household-68069.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68069>
+- [Cars per Household in ZIP Code 68071 (Winnebago, NE): 6.3% Have No Car](cars-per-household-68071.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68071>
+- [Cars per Household in ZIP Code 68073 (Yutan, NE): 1.1% Have No Car](cars-per-household-68073.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68073>
+- [Cars per Household in ZIP Code 68142 (Omaha, NE): 1.9% Have No Car](cars-per-household-68142.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68142>
+- [Cars per Household in ZIP Code 68157 (Omaha, NE): 2.2% Have No Car](cars-per-household-68157.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68157>
+- [Cars per Household in ZIP Code 68301 (Adams, NE): 1.8% Have No Car](cars-per-household-68301.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68301>
+- [Cars per Household in ZIP Code 68305 (Auburn, NE): 6.2% Have No Car](cars-per-household-68305.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68305>
+- [Cars per Household in ZIP Code 68317 (Bennet, NE): 1.6% Have No Car](cars-per-household-68317.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68317>
+- [Cars per Household in ZIP Code 68347 (Eagle, NE): 2.2% Have No Car](cars-per-household-68347.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68347>
+- [Cars per Household in ZIP Code 68349 (Elmwood, NE): 6.9% Have No Car](cars-per-household-68349.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68349>
+- [Cars per Household in ZIP Code 68352 (Fairbury, NE): 9.5% Have No Car](cars-per-household-68352.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68352>
+- [Cars per Household in ZIP Code 68355 (Falls City, NE): 10.5% Have No Car](cars-per-household-68355.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68355>
+- [Cars per Household in ZIP Code 68358 (Firth, NE): 0.0% Have No Car](cars-per-household-68358.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68358>
+- [Cars per Household in ZIP Code 68359 (Friend, NE): 1.8% Have No Car](cars-per-household-68359.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68359>
+- [Cars per Household in ZIP Code 68361 (Geneva, NE): 4.5% Have No Car](cars-per-household-68361.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68361>
+- [Cars per Household in ZIP Code 68370 (Hebron, NE): 6.4% Have No Car](cars-per-household-68370.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68370>
+- [Cars per Household in ZIP Code 68371 (Henderson, NE): 3.4% Have No Car](cars-per-household-68371.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68371>
+- [Cars per Household in ZIP Code 68372 (Hickman, NE): 3.3% Have No Car](cars-per-household-68372.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68372>
+- [Cars per Household in ZIP Code 68376 (Humboldt, NE): 7.0% Have No Car](cars-per-household-68376.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68376>
+- [Cars per Household in ZIP Code 68402 (Malcolm, NE): 0.4% Have No Car](cars-per-household-68402.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68402>
+- [Cars per Household in ZIP Code 68405 (Milford, NE): 5.0% Have No Car](cars-per-household-68405.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68405>
+- [Cars per Household in ZIP Code 68420 (Pawnee City, NE): 6.5% Have No Car](cars-per-household-68420.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68420>
+- [Cars per Household in ZIP Code 68428 (Raymond, NE): 3.0% Have No Car](cars-per-household-68428.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68428>
+- [Cars per Household in ZIP Code 68430 (Roca, NE): 0.3% Have No Car](cars-per-household-68430.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68430>
+- [Cars per Household in ZIP Code 68446 (Syracuse, NE): 5.3% Have No Car](cars-per-household-68446.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68446>
+- [Cars per Household in ZIP Code 68450 (Tecumseh, NE): 11.2% Have No Car](cars-per-household-68450.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68450>
+- [Cars per Household in ZIP Code 68462 (Waverly, NE): 1.2% Have No Car](cars-per-household-68462.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68462>
+- [Cars per Household in ZIP Code 68463 (Weeping Water, NE): 5.0% Have No Car](cars-per-household-68463.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68463>
+- [Cars per Household in ZIP Code 68465 (Wilber, NE): 5.3% Have No Car](cars-per-household-68465.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68465>
+- [Cars per Household in ZIP Code 68466 (Wymore, NE): 6.0% Have No Car](cars-per-household-68466.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68466>
+- [Cars per Household in ZIP Code 68520 (Lincoln, NE): 4.2% Have No Car](cars-per-household-68520.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68520>
+- [Cars per Household in ZIP Code 68523 (Lincoln, NE): 0.0% Have No Car](cars-per-household-68523.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68523>
+- [Cars per Household in ZIP Code 68527 (Lincoln, NE): 1.2% Have No Car](cars-per-household-68527.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68527>
+- [Cars per Household in ZIP Code 68620 (Albion, NE): 3.2% Have No Car](cars-per-household-68620.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68620>
+- [Cars per Household in ZIP Code 68632 (David City, NE): 6.1% Have No Car](cars-per-household-68632.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68632>
+- [Cars per Household in ZIP Code 68636 (Elgin, NE): 1.7% Have No Car](cars-per-household-68636.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68636>
+- [Cars per Household in ZIP Code 68638 (Fullerton, NE): 2.6% Have No Car](cars-per-household-68638.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68638>
+- [Cars per Household in ZIP Code 68642 (Humphrey, NE): 3.3% Have No Car](cars-per-household-68642.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68642>
+- [Cars per Household in ZIP Code 68649 (North Bend, NE): 1.4% Have No Car](cars-per-household-68649.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68649>
+- [Cars per Household in ZIP Code 68651 (Osceola, NE): 4.3% Have No Car](cars-per-household-68651.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68651>
+- [Cars per Household in ZIP Code 68666 (Stromsburg, NE): 1.9% Have No Car](cars-per-household-68666.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68666>
+- [Cars per Household in ZIP Code 68713 (Atkinson, NE): 1.4% Have No Car](cars-per-household-68713.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68713>
+- [Cars per Household in ZIP Code 68714 (Bassett, NE): 6.7% Have No Car](cars-per-household-68714.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68714>
+- [Cars per Household in ZIP Code 68715 (Battle Creek, NE): 3.0% Have No Car](cars-per-household-68715.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68715>
+- [Cars per Household in ZIP Code 68718 (Bloomfield, NE): 4.1% Have No Car](cars-per-household-68718.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68718>
+- [Cars per Household in ZIP Code 68729 (Creighton, NE): 6.5% Have No Car](cars-per-household-68729.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68729>
+- [Cars per Household in ZIP Code 68730 (Crofton, NE): 1.2% Have No Car](cars-per-household-68730.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68730>
+- [Cars per Household in ZIP Code 68731 (Dakota City, NE): 1.9% Have No Car](cars-per-household-68731.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68731>
+- [Cars per Household in ZIP Code 68739 (Hartington, NE): 0.5% Have No Car](cars-per-household-68739.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68739>
+- [Cars per Household in ZIP Code 68745 (Laurel, NE): 1.6% Have No Car](cars-per-household-68745.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68745>
+- [Cars per Household in ZIP Code 68748 (Madison, NE): 4.4% Have No Car](cars-per-household-68748.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68748>
+- [Cars per Household in ZIP Code 68756 (Neligh, NE): 5.9% Have No Car](cars-per-household-68756.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68756>
+- [Cars per Household in ZIP Code 68763 (Oneill, NE): 6.1% Have No Car](cars-per-household-68763.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68763>
+- [Cars per Household in ZIP Code 68767 (Pierce, NE): 4.1% Have No Car](cars-per-household-68767.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68767>
+- [Cars per Household in ZIP Code 68769 (Plainview, NE): 4.0% Have No Car](cars-per-household-68769.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68769>
+- [Cars per Household in ZIP Code 68770 (Ponca, NE): 0.8% Have No Car](cars-per-household-68770.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68770>
+- [Cars per Household in ZIP Code 68771 (Randolph, NE): 1.5% Have No Car](cars-per-household-68771.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68771>
+- [Cars per Household in ZIP Code 68779 (Stanton, NE): 4.1% Have No Car](cars-per-household-68779.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68779>
+- [Cars per Household in ZIP Code 68781 (Tilden, NE): 3.5% Have No Car](cars-per-household-68781.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68781>
+- [Cars per Household in ZIP Code 68784 (Wakefield, NE): 1.7% Have No Car](cars-per-household-68784.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68784>
+- [Cars per Household in ZIP Code 68788 (West Point, NE): 4.2% Have No Car](cars-per-household-68788.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68788>
+- [Cars per Household in ZIP Code 68791 (Wisner, NE): 0.8% Have No Car](cars-per-household-68791.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68791>
+- [Cars per Household in ZIP Code 68818 (Aurora, NE): 1.8% Have No Car](cars-per-household-68818.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68818>
+- [Cars per Household in ZIP Code 68822 (Broken Bow, NE): 6.6% Have No Car](cars-per-household-68822.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68822>
+- [Cars per Household in ZIP Code 68823 (Burwell, NE): 5.9% Have No Car](cars-per-household-68823.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68823>
+- [Cars per Household in ZIP Code 68824 (Cairo, NE): 3.0% Have No Car](cars-per-household-68824.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68824>
+- [Cars per Household in ZIP Code 68826 (Central City, NE): 3.1% Have No Car](cars-per-household-68826.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68826>
+- [Cars per Household in ZIP Code 68832 (Doniphan, NE): 1.7% Have No Car](cars-per-household-68832.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68832>
+- [Cars per Household in ZIP Code 68836 (Elm Creek, NE): 1.2% Have No Car](cars-per-household-68836.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68836>
+- [Cars per Household in ZIP Code 68840 (Gibbon, NE): 1.7% Have No Car](cars-per-household-68840.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68840>
+- [Cars per Household in ZIP Code 68853 (Loup City, NE): 11.0% Have No Car](cars-per-household-68853.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68853>
+- [Cars per Household in ZIP Code 68862 (Ord, NE): 4.3% Have No Car](cars-per-household-68862.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68862>
+- [Cars per Household in ZIP Code 68863 (Overton, NE): 0.5% Have No Car](cars-per-household-68863.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68863>
+- [Cars per Household in ZIP Code 68869 (Ravenna, NE): 6.0% Have No Car](cars-per-household-68869.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68869>
+- [Cars per Household in ZIP Code 68873 (Saint Paul, NE): 1.7% Have No Car](cars-per-household-68873.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68873>
+- [Cars per Household in ZIP Code 68876 (Shelton, NE): 2.0% Have No Car](cars-per-household-68876.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68876>
+- [Cars per Household in ZIP Code 68883 (Wood River, NE): 1.8% Have No Car](cars-per-household-68883.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68883>
+- [Cars per Household in ZIP Code 68920 (Alma, NE): 1.7% Have No Car](cars-per-household-68920.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68920>
+- [Cars per Household in ZIP Code 68922 (Arapahoe, NE): 8.4% Have No Car](cars-per-household-68922.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68922>
+- [Cars per Household in ZIP Code 68924 (Axtell, NE): 2.6% Have No Car](cars-per-household-68924.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68924>
+- [Cars per Household in ZIP Code 68930 (Blue Hill, NE): 1.7% Have No Car](cars-per-household-68930.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68930>
+- [Cars per Household in ZIP Code 68937 (Elwood, NE): 1.0% Have No Car](cars-per-household-68937.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68937>
+- [Cars per Household in ZIP Code 68939 (Franklin, NE): 2.4% Have No Car](cars-per-household-68939.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68939>
+- [Cars per Household in ZIP Code 68944 (Harvard, NE): 2.7% Have No Car](cars-per-household-68944.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68944>
+- [Cars per Household in ZIP Code 68955 (Juniata, NE): 4.3% Have No Car](cars-per-household-68955.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68955>
+- [Cars per Household in ZIP Code 68959 (Minden, NE): 0.4% Have No Car](cars-per-household-68959.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68959>
+- [Cars per Household in ZIP Code 68970 (Red Cloud, NE): 6.2% Have No Car](cars-per-household-68970.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68970>
+- [Cars per Household in ZIP Code 68978 (Superior, NE): 4.9% Have No Car](cars-per-household-68978.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68978>
+- [Cars per Household in ZIP Code 68979 (Sutton, NE): 6.0% Have No Car](cars-per-household-68979.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/68979>
+- [Cars per Household in ZIP Code 69021 (Benkelman, NE): 3.1% Have No Car](cars-per-household-69021.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/69021>
+- [Cars per Household in ZIP Code 69022 (Cambridge, NE): 3.3% Have No Car](cars-per-household-69022.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/69022>
+- [Cars per Household in ZIP Code 69033 (Imperial, NE): 1.4% Have No Car](cars-per-household-69033.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/69033>
+- [Cars per Household in ZIP Code 69129 (Chappell, NE): 4.8% Have No Car](cars-per-household-69129.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/69129>
+- [Cars per Household in ZIP Code 69130 (Cozad, NE): 10.0% Have No Car](cars-per-household-69130.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/69130>
+- [Cars per Household in ZIP Code 69138 (Gothenburg, NE): 4.1% Have No Car](cars-per-household-69138.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/69138>
+- [Cars per Household in ZIP Code 69140 (Grant, NE): 2.1% Have No Car](cars-per-household-69140.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/69140>
+- [Cars per Household in ZIP Code 69143 (Hershey, NE): 0.7% Have No Car](cars-per-household-69143.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/69143>
+- [Cars per Household in ZIP Code 69145 (Kimball, NE): 3.4% Have No Car](cars-per-household-69145.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/69145>
+- [Cars per Household in ZIP Code 69153 (Ogallala, NE): 7.7% Have No Car](cars-per-household-69153.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/69153>
+- [Cars per Household in ZIP Code 69154 (Oshkosh, NE): 2.4% Have No Car](cars-per-household-69154.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/69154>
+- [Cars per Household in ZIP Code 69165 (Sutherland, NE): 2.4% Have No Car](cars-per-household-69165.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/69165>
+- [Cars per Household in ZIP Code 69201 (Valentine, NE): 7.6% Have No Car](cars-per-household-69201.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/69201>
+- [Cars per Household in ZIP Code 69210 (Ainsworth, NE): 5.1% Have No Car](cars-per-household-69210.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/69210>
+- [Cars per Household in ZIP Code 69334 (Bayard, NE): 2.8% Have No Car](cars-per-household-69334.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/69334>
+- [Cars per Household in ZIP Code 69336 (Bridgeport, NE): 7.0% Have No Car](cars-per-household-69336.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/69336>
+- [Cars per Household in ZIP Code 69339 (Crawford, NE): 7.0% Have No Car](cars-per-household-69339.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/69339>
+- [Cars per Household in ZIP Code 69343 (Gordon, NE): 5.0% Have No Car](cars-per-household-69343.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/69343>
+- [Cars per Household in ZIP Code 69347 (Hay Springs, NE): 2.5% Have No Car](cars-per-household-69347.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/69347>
+- [Cars per Household in ZIP Code 69348 (Hemingford, NE): 2.7% Have No Car](cars-per-household-69348.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/69348>
+- [Cars per Household in ZIP Code 69356 (Minatare, NE): 9.3% Have No Car](cars-per-household-69356.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/69356>
+- [Cars per Household in ZIP Code 69357 (Mitchell, NE): 6.0% Have No Car](cars-per-household-69357.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/69357>
+- [Cars per Household in ZIP Code 69358 (Morrill, NE): 6.1% Have No Car](cars-per-household-69358.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/69358>
+- [Cars per Household in ZIP Code 70002 (Metairie, LA): 7.5% Have No Car](cars-per-household-70002.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70002>
+- [Cars per Household in ZIP Code 70006 (Metairie, LA): 2.0% Have No Car](cars-per-household-70006.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70006>
+- [Cars per Household in ZIP Code 70030 (Des Allemands, LA): 0.9% Have No Car](cars-per-household-70030.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70030>
+- [Cars per Household in ZIP Code 70031 (Ama, LA): 0.5% Have No Car](cars-per-household-70031.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70031>
+- [Cars per Household in ZIP Code 70032 (Arabi, LA): 10.9% Have No Car](cars-per-household-70032.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70032>
+- [Cars per Household in ZIP Code 70037 (Belle Chasse, LA): 0.9% Have No Car](cars-per-household-70037.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70037>
+- [Cars per Household in ZIP Code 70039 (Boutte, LA): 10.7% Have No Car](cars-per-household-70039.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70039>
+- [Cars per Household in ZIP Code 70041 (Buras, LA): 5.9% Have No Car](cars-per-household-70041.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70041>
+- [Cars per Household in ZIP Code 70047 (Destrehan, LA): 2.1% Have No Car](cars-per-household-70047.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70047>
+- [Cars per Household in ZIP Code 70049 (Edgard, LA): 5.7% Have No Car](cars-per-household-70049.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70049>
+- [Cars per Household in ZIP Code 70051 (Garyville, LA): 1.8% Have No Car](cars-per-household-70051.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70051>
+- [Cars per Household in ZIP Code 70052 (Gramercy, LA): 5.7% Have No Car](cars-per-household-70052.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70052>
+- [Cars per Household in ZIP Code 70053 (Gretna, LA): 16.9% Have No Car](cars-per-household-70053.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70053>
+- [Cars per Household in ZIP Code 70057 (Hahnville, LA): 3.1% Have No Car](cars-per-household-70057.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70057>
+- [Cars per Household in ZIP Code 70062 (Kenner, LA): 12.9% Have No Car](cars-per-household-70062.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70062>
+- [Cars per Household in ZIP Code 70067 (Lafitte, LA): 4.3% Have No Car](cars-per-household-70067.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70067>
+- [Cars per Household in ZIP Code 70070 (Luling, LA): 2.2% Have No Car](cars-per-household-70070.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70070>
+- [Cars per Household in ZIP Code 70071 (Lutcher, LA): 5.2% Have No Car](cars-per-household-70071.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70071>
+- [Cars per Household in ZIP Code 70075 (Meraux, LA): 3.7% Have No Car](cars-per-household-70075.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70075>
+- [Cars per Household in ZIP Code 70079 (Norco, LA): 2.2% Have No Car](cars-per-household-70079.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70079>
+- [Cars per Household in ZIP Code 70083 (Port Sulphur, LA): 3.3% Have No Car](cars-per-household-70083.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70083>
+- [Cars per Household in ZIP Code 70084 (Reserve, LA): 3.5% Have No Car](cars-per-household-70084.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70084>
+- [Cars per Household in ZIP Code 70085 (Saint Bernard, LA): 7.7% Have No Car](cars-per-household-70085.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70085>
+- [Cars per Household in ZIP Code 70086 (Saint James, LA): 6.6% Have No Car](cars-per-household-70086.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70086>
+- [Cars per Household in ZIP Code 70087 (Saint Rose, LA): 2.3% Have No Car](cars-per-household-70087.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70087>
+- [Cars per Household in ZIP Code 70090 (Vacherie, LA): 7.6% Have No Car](cars-per-household-70090.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70090>
+- [Cars per Household in ZIP Code 70092 (Violet, LA): 11.0% Have No Car](cars-per-household-70092.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70092>
+- [Cars per Household in ZIP Code 70112 (New Orleans, LA): 42.6% Have No Car](cars-per-household-70112.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70112>
+- [Cars per Household in ZIP Code 70113 (New Orleans, LA): 35.1% Have No Car](cars-per-household-70113.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70113>
+- [Cars per Household in ZIP Code 70116 (New Orleans, LA): 30.2% Have No Car](cars-per-household-70116.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70116>
+- [Cars per Household in ZIP Code 70121 (New Orleans, LA): 10.6% Have No Car](cars-per-household-70121.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70121>
+- [Cars per Household in ZIP Code 70125 (New Orleans, LA): 19.1% Have No Car](cars-per-household-70125.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70125>
+- [Cars per Household in ZIP Code 70129 (New Orleans, LA): 12.4% Have No Car](cars-per-household-70129.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70129>
+- [Cars per Household in ZIP Code 70130 (New Orleans, LA): 21.8% Have No Car](cars-per-household-70130.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70130>
+- [Cars per Household in ZIP Code 70339 (Pierre Part, LA): 5.8% Have No Car](cars-per-household-70339.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70339>
+- [Cars per Household in ZIP Code 70341 (Belle Rose, LA): 16.9% Have No Car](cars-per-household-70341.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70341>
+- [Cars per Household in ZIP Code 70342 (Berwick, LA): 7.6% Have No Car](cars-per-household-70342.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70342>
+- [Cars per Household in ZIP Code 70343 (Bourg, LA): 2.9% Have No Car](cars-per-household-70343.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70343>
+- [Cars per Household in ZIP Code 70344 (Chauvin, LA): 10.3% Have No Car](cars-per-household-70344.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70344>
+- [Cars per Household in ZIP Code 70345 (Cut Off, LA): 7.9% Have No Car](cars-per-household-70345.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70345>
+- [Cars per Household in ZIP Code 70346 (Donaldsonville, LA): 24.6% Have No Car](cars-per-household-70346.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70346>
+- [Cars per Household in ZIP Code 70354 (Galliano, LA): 2.6% Have No Car](cars-per-household-70354.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70354>
+- [Cars per Household in ZIP Code 70356 (Gibson, LA): 8.0% Have No Car](cars-per-household-70356.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70356>
+- [Cars per Household in ZIP Code 70357 (Golden Meadow, LA): 11.1% Have No Car](cars-per-household-70357.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70357>
+- [Cars per Household in ZIP Code 70359 (Gray, LA): 5.7% Have No Car](cars-per-household-70359.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70359>
+- [Cars per Household in ZIP Code 70372 (Labadieville, LA): 10.9% Have No Car](cars-per-household-70372.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70372>
+- [Cars per Household in ZIP Code 70373 (Larose, LA): 3.2% Have No Car](cars-per-household-70373.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70373>
+- [Cars per Household in ZIP Code 70374 (Lockport, LA): 4.6% Have No Car](cars-per-household-70374.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70374>
+- [Cars per Household in ZIP Code 70377 (Montegut, LA): 4.1% Have No Car](cars-per-household-70377.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70377>
+- [Cars per Household in ZIP Code 70380 (Morgan City, LA): 10.4% Have No Car](cars-per-household-70380.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70380>
+- [Cars per Household in ZIP Code 70390 (Napoleonville, LA): 9.7% Have No Car](cars-per-household-70390.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70390>
+- [Cars per Household in ZIP Code 70392 (Patterson, LA): 11.0% Have No Car](cars-per-household-70392.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70392>
+- [Cars per Household in ZIP Code 70394 (Raceland, LA): 6.8% Have No Car](cars-per-household-70394.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70394>
+- [Cars per Household in ZIP Code 70395 (Schriever, LA): 2.7% Have No Car](cars-per-household-70395.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70395>
+- [Cars per Household in ZIP Code 70401 (Hammond, LA): 7.0% Have No Car](cars-per-household-70401.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70401>
+- [Cars per Household in ZIP Code 70420 (Abita Springs, LA): 3.1% Have No Car](cars-per-household-70420.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70420>
+- [Cars per Household in ZIP Code 70422 (Amite, LA): 7.1% Have No Car](cars-per-household-70422.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70422>
+- [Cars per Household in ZIP Code 70426 (Angie, LA): 8.7% Have No Car](cars-per-household-70426.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70426>
+- [Cars per Household in ZIP Code 70427 (Bogalusa, LA): 14.7% Have No Car](cars-per-household-70427.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70427>
+- [Cars per Household in ZIP Code 70431 (Bush, LA): 1.2% Have No Car](cars-per-household-70431.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70431>
+- [Cars per Household in ZIP Code 70437 (Folsom, LA): 3.0% Have No Car](cars-per-household-70437.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70437>
+- [Cars per Household in ZIP Code 70438 (Franklinton, LA): 8.7% Have No Car](cars-per-household-70438.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70438>
+- [Cars per Household in ZIP Code 70441 (Greensburg, LA): 13.3% Have No Car](cars-per-household-70441.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70441>
+- [Cars per Household in ZIP Code 70443 (Independence, LA): 6.3% Have No Car](cars-per-household-70443.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70443>
+- [Cars per Household in ZIP Code 70444 (Kentwood, LA): 5.5% Have No Car](cars-per-household-70444.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70444>
+- [Cars per Household in ZIP Code 70445 (Lacombe, LA): 5.9% Have No Car](cars-per-household-70445.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70445>
+- [Cars per Household in ZIP Code 70446 (Loranger, LA): 7.6% Have No Car](cars-per-household-70446.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70446>
+- [Cars per Household in ZIP Code 70447 (Madisonville, LA): 1.5% Have No Car](cars-per-household-70447.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70447>
+- [Cars per Household in ZIP Code 70449 (Maurepas, LA): 4.9% Have No Car](cars-per-household-70449.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70449>
+- [Cars per Household in ZIP Code 70450 (Mount Hermon, LA): 13.3% Have No Car](cars-per-household-70450.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70450>
+- [Cars per Household in ZIP Code 70452 (Pearl River, LA): 6.0% Have No Car](cars-per-household-70452.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70452>
+- [Cars per Household in ZIP Code 70453 (Pine Grove, LA): 4.6% Have No Car](cars-per-household-70453.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70453>
+- [Cars per Household in ZIP Code 70455 (Robert, LA): 6.7% Have No Car](cars-per-household-70455.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70455>
+- [Cars per Household in ZIP Code 70456 (Roseland, LA): 14.5% Have No Car](cars-per-household-70456.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70456>
+- [Cars per Household in ZIP Code 70462 (Springfield, LA): 0.5% Have No Car](cars-per-household-70462.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70462>
+- [Cars per Household in ZIP Code 70466 (Tickfaw, LA): 1.9% Have No Car](cars-per-household-70466.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70466>
+- [Cars per Household in ZIP Code 70507 (Lafayette, LA): 7.8% Have No Car](cars-per-household-70507.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70507>
+- [Cars per Household in ZIP Code 70512 (Arnaudville, LA): 5.7% Have No Car](cars-per-household-70512.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70512>
+- [Cars per Household in ZIP Code 70514 (Baldwin, LA): 38.5% Have No Car](cars-per-household-70514.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70514>
+- [Cars per Household in ZIP Code 70515 (Basile, LA): 4.2% Have No Car](cars-per-household-70515.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70515>
+- [Cars per Household in ZIP Code 70518 (Broussard, LA): 5.4% Have No Car](cars-per-household-70518.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70518>
+- [Cars per Household in ZIP Code 70520 (Carencro, LA): 5.1% Have No Car](cars-per-household-70520.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70520>
+- [Cars per Household in ZIP Code 70525 (Church Point, LA): 7.0% Have No Car](cars-per-household-70525.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70525>
+- [Cars per Household in ZIP Code 70526 (Crowley, LA): 16.1% Have No Car](cars-per-household-70526.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70526>
+- [Cars per Household in ZIP Code 70528 (Delcambre, LA): 4.0% Have No Car](cars-per-household-70528.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70528>
+- [Cars per Household in ZIP Code 70529 (Duson, LA): 4.9% Have No Car](cars-per-household-70529.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70529>
+- [Cars per Household in ZIP Code 70531 (Egan, LA): 3.1% Have No Car](cars-per-household-70531.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70531>
+- [Cars per Household in ZIP Code 70532 (Elton, LA): 14.9% Have No Car](cars-per-household-70532.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70532>
+- [Cars per Household in ZIP Code 70533 (Erath, LA): 6.2% Have No Car](cars-per-household-70533.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70533>
+- [Cars per Household in ZIP Code 70535 (Eunice, LA): 8.4% Have No Car](cars-per-household-70535.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70535>
+- [Cars per Household in ZIP Code 70538 (Franklin, LA): 9.6% Have No Car](cars-per-household-70538.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70538>
+- [Cars per Household in ZIP Code 70542 (Gueydan, LA): 2.8% Have No Car](cars-per-household-70542.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70542>
+- [Cars per Household in ZIP Code 70543 (Iota, LA): 7.6% Have No Car](cars-per-household-70543.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70543>
+- [Cars per Household in ZIP Code 70544 (Jeanerette, LA): 7.4% Have No Car](cars-per-household-70544.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70544>
+- [Cars per Household in ZIP Code 70546 (Jennings, LA): 6.7% Have No Car](cars-per-household-70546.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70546>
+- [Cars per Household in ZIP Code 70548 (Kaplan, LA): 9.4% Have No Car](cars-per-household-70548.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70548>
+- [Cars per Household in ZIP Code 70549 (Lake Arthur, LA): 7.7% Have No Car](cars-per-household-70549.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70549>
+- [Cars per Household in ZIP Code 70554 (Mamou, LA): 12.7% Have No Car](cars-per-household-70554.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70554>
+- [Cars per Household in ZIP Code 70555 (Maurice, LA): 1.3% Have No Car](cars-per-household-70555.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70555>
+- [Cars per Household in ZIP Code 70559 (Morse, LA): 5.9% Have No Car](cars-per-household-70559.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70559>
+- [Cars per Household in ZIP Code 70563 (New Iberia, LA): 4.9% Have No Car](cars-per-household-70563.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70563>
+- [Cars per Household in ZIP Code 70577 (Port Barre, LA): 6.2% Have No Car](cars-per-household-70577.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70577>
+- [Cars per Household in ZIP Code 70578 (Rayne, LA): 7.4% Have No Car](cars-per-household-70578.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70578>
+- [Cars per Household in ZIP Code 70582 (Saint Martinville, LA)](cars-per-household-70582.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70582>
+- [Cars per Household in ZIP Code 70583 (Scott, LA): 8.9% Have No Car](cars-per-household-70583.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70583>
+- [Cars per Household in ZIP Code 70584 (Sunset, LA): 7.6% Have No Car](cars-per-household-70584.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70584>
+- [Cars per Household in ZIP Code 70586 (Ville Platte, LA): 15.0% Have No Car](cars-per-household-70586.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70586>
+- [Cars per Household in ZIP Code 70589 (Washington, LA): 1.1% Have No Car](cars-per-household-70589.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70589>
+- [Cars per Household in ZIP Code 70591 (Welsh, LA): 3.4% Have No Car](cars-per-household-70591.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70591>
+- [Cars per Household in ZIP Code 70615 (Lake Charles, LA): 12.6% Have No Car](cars-per-household-70615.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70615>
+- [Cars per Household in ZIP Code 70633 (Dequincy, LA): 7.0% Have No Car](cars-per-household-70633.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70633>
+- [Cars per Household in ZIP Code 70647 (Iowa, LA): 1.8% Have No Car](cars-per-household-70647.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70647>
+- [Cars per Household in ZIP Code 70648 (Kinder, LA): 5.6% Have No Car](cars-per-household-70648.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70648>
+- [Cars per Household in ZIP Code 70652 (Longville, LA): 7.1% Have No Car](cars-per-household-70652.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70652>
+- [Cars per Household in ZIP Code 70653 (Merryville, LA): 7.1% Have No Car](cars-per-household-70653.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70653>
+- [Cars per Household in ZIP Code 70655 (Oberlin, LA): 11.7% Have No Car](cars-per-household-70655.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70655>
+- [Cars per Household in ZIP Code 70656 (Pitkin, LA): 1.0% Have No Car](cars-per-household-70656.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70656>
+- [Cars per Household in ZIP Code 70657 (Ragley, LA): 0.8% Have No Car](cars-per-household-70657.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70657>
+- [Cars per Household in ZIP Code 70659 (Rosepine, LA): 3.1% Have No Car](cars-per-household-70659.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70659>
+- [Cars per Household in ZIP Code 70660 (Singer, LA): 4.7% Have No Car](cars-per-household-70660.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70660>
+- [Cars per Household in ZIP Code 70661 (Starks, LA): 17.9% Have No Car](cars-per-household-70661.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70661>
+- [Cars per Household in ZIP Code 70665 (Sulphur, LA): 4.8% Have No Car](cars-per-household-70665.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70665>
+- [Cars per Household in ZIP Code 70668 (Vinton, LA): 8.0% Have No Car](cars-per-household-70668.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70668>
+- [Cars per Household in ZIP Code 70669 (Westlake, LA): 5.4% Have No Car](cars-per-household-70669.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70669>
+- [Cars per Household in ZIP Code 70710 (Addis, LA): 3.4% Have No Car](cars-per-household-70710.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70710>
+- [Cars per Household in ZIP Code 70711 (Albany, LA): 2.6% Have No Car](cars-per-household-70711.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70711>
+- [Cars per Household in ZIP Code 70714 (Baker, LA): 4.1% Have No Car](cars-per-household-70714.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70714>
+- [Cars per Household in ZIP Code 70719 (Brusly, LA): 2.8% Have No Car](cars-per-household-70719.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70719>
+- [Cars per Household in ZIP Code 70722 (Clinton, LA): 7.1% Have No Car](cars-per-household-70722.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70722>
+- [Cars per Household in ZIP Code 70725 (Darrow, LA): 6.6% Have No Car](cars-per-household-70725.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70725>
+- [Cars per Household in ZIP Code 70730 (Ethel, LA): 0.2% Have No Car](cars-per-household-70730.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70730>
+- [Cars per Household in ZIP Code 70733 (French Settlement, LA): 2.0% Have No Car](cars-per-household-70733.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70733>
+- [Cars per Household in ZIP Code 70734 (Geismar, LA): 3.4% Have No Car](cars-per-household-70734.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70734>
+- [Cars per Household in ZIP Code 70739 (Greenwell Springs, LA): 2.9% Have No Car](cars-per-household-70739.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70739>
+- [Cars per Household in ZIP Code 70744 (Holden, LA): 3.5% Have No Car](cars-per-household-70744.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70744>
+- [Cars per Household in ZIP Code 70748 (Jackson, LA): 7.1% Have No Car](cars-per-household-70748.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70748>
+- [Cars per Household in ZIP Code 70749 (Jarreau, LA): 0.7% Have No Car](cars-per-household-70749.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70749>
+- [Cars per Household in ZIP Code 70750 (Krotz Springs, LA): 1.2% Have No Car](cars-per-household-70750.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70750>
+- [Cars per Household in ZIP Code 70754 (Livingston, LA): 6.2% Have No Car](cars-per-household-70754.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70754>
+- [Cars per Household in ZIP Code 70755 (Livonia, LA): 3.7% Have No Car](cars-per-household-70755.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70755>
+- [Cars per Household in ZIP Code 70757 (Maringouin, LA): 8.6% Have No Car](cars-per-household-70757.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70757>
+- [Cars per Household in ZIP Code 70760 (New Roads, LA): 10.6% Have No Car](cars-per-household-70760.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70760>
+- [Cars per Household in ZIP Code 70763 (Paulina, LA): 3.4% Have No Car](cars-per-household-70763.md) — source: <https://www.aptologia.com/us/studies/cars-per-household/70763>

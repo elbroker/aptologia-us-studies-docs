@@ -1,0 +1,98 @@
+---
+title: "Cars per Household in ZIP Code 64084 (Rayville, MO): 4.9% Have No Car"
+description: "In ZIP Code 64084 (Rayville, MO), 4.9% of households have no car. That is 3.5 percentage points below the U.S. share (8.4%). It also stands out on “4 "
+---
+
+# Cars per Household in ZIP Code 64084 (Rayville, MO): 4.9% Have No Car
+
+In ZIP Code 64084 (Rayville, MO), 4.9% of households have no car. That is 3.5 percentage points below the U.S. share (8.4%). It also stands out on “4 or…
+
+## Cars per Household in ZIP Code 64084 (Rayville, MO)
+
+In ZIP Code 64084 (Rayville, MO), 4.9% of households have no car. That is 3.5 percentage points below the U.S. share (8.4%).
+
+It also stands out on “4 or more”: 27.1%, against 7.4% nationwide.
+
+ZIP 64084 has the 265th lowest share of 552 Missouri ZIP codes.
+
+## How it compares
+
+ZIP 64084 4.9% Ray County 4.9% Missouri 6.6% United States 8.4%
+
+## The full picture in ZIP 64084
+
+The dark line marks the U.S. share.
+
+No car 4.9% 1 car 13.1% 2 cars 42.8% 3 cars 12.2% 4 or more 27.1% Group Households Share Missouri U.S.
+
+No car 28 4.9% 6.6% 8.4%
+
+1 car 75 13.1% 33.0% 33.1%
+
+2 cars 245 42.8% 37.5% 36.6%
+
+3 cars 70 12.2% 15.3% 14.5%
+
+4 or more 155 27.1% 7.5% 7.4%
+
+## Where ZIP 64084 falls among Missouri ZIP codes
+
+Each bar counts Missouri ZIP codes. The purple bar is where ZIP 64084 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 619 Missouri ZIP codes with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households without a car (correlation 0.58). ZIP 64084's share of households that rent is 5.6%. Going by that alone, you would expect its share of households without a car to be about 1.8%. It is 4.9%.
+
+↑ Share of households without a car (0.0% to 26.7%) Share of households that rent (2.6% to 83.0%) → Each dot is one of the Missouri ZIP codes; 207 of 619 are drawn. The purple dot is ZIP 64084. Two things moving together does not mean one causes the other.
+
+## ZIP 64084's statistical twins
+
+We compared ZIP 64084 with 620 other Missouri ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 64866.
+
+ZIP code Residents Share of households without a car
+
+ZIP 64084 1,380 4.9%
+
+ZIP 64866 1,113 5.4%
+
+ZIP 65769 2,409 2.2%
+
+ZIP 65770 2,599 0.9%
+
+ZIP 65013 3,137 9.2%
+
+ZIP 63010 34,478 3.3%
+
+## What else is unusual about ZIP 64084
+
+Measure ZIP 64084 Against U.S. ZIP codes
+
+Share of workers in education and health care 6.8% lower than about 99%
+
+Share of remote workers aged 25 to 44 15.8% lower than about 99%
+
+Share of households that rent 5.6% lower than about 98%
+
+Income gap between owners and renters 1.10 times lower than about 95%
+
+Share of commuters who leave before 6 a.m. 28.8% higher than about 94%
+
+## Highest and lowest in Ray County
+
+ZIP code Share of households without a car
+
+ZIP 64085 7.6%
+
+ZIP 64084 4.9%
+
+ZIP 64077 4.2%
+
+ZIP 64062 2.5%
+
+4 ZIP codes in Ray County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/64084](https://www.aptologia.com/us/studies/cars-per-household/64084)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

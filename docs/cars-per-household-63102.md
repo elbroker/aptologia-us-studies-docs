@@ -1,0 +1,112 @@
+---
+title: "Cars per Household in ZIP Code 63102 (Saint Louis, MO): 11.2% Have No Car"
+description: "In ZIP Code 63102 (Saint Louis, MO), 11.2% of households have no car. That is 2.8 percentage points above the U.S. share (8.4%). It also stands out on"
+---
+
+# Cars per Household in ZIP Code 63102 (Saint Louis, MO): 11.2% Have No Car
+
+In ZIP Code 63102 (Saint Louis, MO), 11.2% of households have no car. That is 2.8 percentage points above the U.S. share (8.4%). It also stands out on “1…
+
+## Cars per Household in ZIP Code 63102 (Saint Louis, MO)
+
+In ZIP Code 63102 (Saint Louis, MO), 11.2% of households have no car. That is 2.8 percentage points above the U.S. share (8.4%).
+
+It also stands out on “1 car”: 66.1%, against 33.1% nationwide.
+
+ZIP 63102 has the 55th highest share of 552 Missouri ZIP codes.
+
+## How it compares
+
+ZIP 63102 11.2% St. Louis city 18.5% Missouri 6.6% United States 8.4%
+
+## The full picture in ZIP 63102
+
+The dark line marks the U.S. share.
+
+No car 11.2% 1 car 66.1% 2 cars 22.7% 3 cars 0.0% 4 or more 0.0% Group Households Share Missouri U.S.
+
+No car 196 11.2% 6.6% 8.4%
+
+1 car 1,159 66.1% 33.0% 33.1%
+
+2 cars 398 22.7% 37.5% 36.6%
+
+3 cars 0 0.0% 15.3% 14.5%
+
+4 or more 0 0.0% 7.5% 7.4%
+
+## Where ZIP 63102 falls among Missouri ZIP codes
+
+Each bar counts Missouri ZIP codes. The purple bar is where ZIP 63102 falls. The ends group the lowest and highest 1%.
+
+## ZIP 63102 breaks a Missouri pattern
+
+Across 619 Missouri ZIP codes with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households without a car (correlation 0.58). ZIP 63102's share of households that rent is 95.9%. Going by that alone, you would expect its share of households without a car to be about 19.7%. It is 11.2%, much lower than expected.
+
+↑ Share of households without a car (0.0% to 26.7%) Share of households that rent (2.6% to 95.9%) → Each dot is one of the Missouri ZIP codes; 207 of 619 are drawn. The purple dot is ZIP 63102. Two things moving together does not mean one causes the other.
+
+## ZIP 63102's statistical twins
+
+We compared ZIP 63102 with 620 other Missouri ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 63103.
+
+ZIP code Residents Share of households without a car
+
+ZIP 63102 2,882 11.2%
+
+ZIP 63103 8,778 25.6%
+
+ZIP 64105 6,312 8.7%
+
+ZIP 64108 10,495 8.8%
+
+ZIP 63101 3,130 24.2%
+
+ZIP 63108 21,336 24.6%
+
+## What else is unusual about ZIP 63102
+
+Measure ZIP 63102 Against U.S. ZIP codes
+
+Share of households that moved in since 2020 52.6% higher than about 99%
+
+Share of one-person households 69.9% higher than about 99%
+
+Share of households that rent 95.9% higher than about 99%
+
+Share of workers in management, science and arts 73.4% higher than about 99%
+
+Share of residents 65 or older 8.2% lower than about 97%
+
+Income gap between owners and renters 1.01 times lower than about 97%
+
+## Highest and lowest in St. Louis city
+
+ZIP code Share of households without a car
+
+ZIP 63106 45.1%
+
+ZIP 63107 34.9%
+
+ZIP 63115 34.6%
+
+ZIP 63120 27.9%
+
+ZIP 63112 27.0%
+
+ZIP 63116 12.2%
+
+ZIP 63102 11.2%
+
+ZIP 63110 10.9%
+
+ZIP 63109 6.8%
+
+ZIP 63139 5.2%
+
+18 ZIP codes in St. Louis city have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/cars-per-household/63102](https://www.aptologia.com/us/studies/cars-per-household/63102)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
